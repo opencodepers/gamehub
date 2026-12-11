@@ -26,6 +26,7 @@ body {
 }
 
 body {
+  overflow-x: hidden;
   background: var(--bg);
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -345,7 +346,24 @@ input {
   }
 
   .topbar {
-    padding: 0 14px;
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .topbar .topbar-link .label {
+    display: none;
+  }
+
+  .topbar .topbar-link {
+    padding: 8px 10px;
+  }
+
+  .search {
+    max-width: none;
+  }
+
+  .nav-link {
+    white-space: nowrap;
   }
 
   .tabs {
