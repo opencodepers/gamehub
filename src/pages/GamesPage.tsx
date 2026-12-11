@@ -14,7 +14,7 @@ const COPY: Record<GamesList, { title: string; sub: string; empty: string }> = {
   },
   new: {
     title: 'New this week',
-    sub: 'The most recent open-source releases that run in a browser.',
+    sub: 'Games added to the catalogue in the last seven days.',
     empty: 'No new games match those filters. Try another genre.',
   },
 };

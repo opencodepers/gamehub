@@ -14,4 +14,6 @@ export interface Game {
   thumbnail: string;
   year: number;
   players: Players;
+  /** ISO date this entry was added to the catalogue. */
+  added: string;
 }

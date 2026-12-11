@@ -4,6 +4,7 @@ import rawGames from '../../data/games.json';
 import type { Game } from '../types';
 
 const games = rawGames as Game[];
+
 const REQUIRED = [
   'slug',
   'title',
@@ -18,27 +19,114 @@ const REQUIRED = [
   'thumbnail',
   'year',
   'players',
+  'added',
 ] as const;
 
+/** OSI-approved or free-licence SPDX ids the catalogue accepts. */
+const LICENCES = new Set([
+  'MIT',
+  'ISC',
+  'BSD-2-Clause',
+  'BSD-3-Clause',
+  'Apache-2.0',
+  'MPL-2.0',
+  'Zlib',
+  'Unlicense',
+  'CC0-1.0',
+  'CC-BY-SA-3.0',
+  'NGPL',
+  'GPL-2.0-only',
+  'GPL-3.0-only',
+  'LGPL-2.1-only',
+  'AGPL-3.0-only',
+]);
+
+const GENRES = new Set([
+  'Action',
+  'Platformer',
+  'Puzzle',
+  'Strategy',
+  'RPG',
+  'Simulation',
+  'Idle',
+  'Board & Cards',
+]);
+
+type Rule = (game: Game) => string | undefined;
+
+/** Each rule returns a message when the entry breaks a catalogue rule. */
+const RULES: Rule[] = [
+  (game) => {
+    const missing = REQUIRED.filter((field) => game[field] === undefined || game[field] === '');
+    return missing.length ? `${game.slug} is missing ${missing.join(', ')}` : undefined;
+  },
+  (game) => (game.playUrl.startsWith('https://') ? undefined : `${game.slug} has a non-https play URL`),
+  (game) => (!game.licence ? `${game.slug} has no licence` : undefined),
+  (game) => (LICENCES.has(game.licence) ? undefined : `${game.slug} has a bad licence id: ${game.licence}`),
+];
+
+/** Duplicate slugs are a property of the list, not of one entry. */
+const duplicateSlugs = (list: Game[]) => {
+  const seen = new Map<string, number>();
+  for (const game of list) seen.set(game.slug, (seen.get(game.slug) ?? 0) + 1);
+  return [...seen.entries()]
+    .filter(([, count]) => count > 1)
+    .map(([slug, count]) => `${slug} appears ${count} times`);
+};
+
+const violations = (list: Game[]) => [
+  ...duplicateSlugs(list),
+  ...list.flatMap((game) => RULES.flatMap((rule) => rule(game) ?? [])),
+];
+
 describe('catalogue', () => {
-  it('holds at least 60 games', () => {
-    expect(games.length).toBeGreaterThanOrEqual(60);
+  it('holds at least 150 games', () => {
+    expect(games.length).toBeGreaterThanOrEqual(150);
   });
 
-  it('has every required field on every game', () => {
+  it('has clean entries', () => {
+    expect(violations(games)).toEqual([]);
+  });
+
+  it('fails on a duplicate slug', () => {
+    const broken = [...games, { ...games[0] }];
+    expect(violations(broken).some((message) => message.includes('appears 2 times'))).toBe(true);
+  });
+
+  it('fails on a missing field', () => {
+    const broken = [{ ...games[0], pitch: undefined as unknown as string }];
+    expect(violations(broken).join(' ')).toContain('is missing pitch');
+  });
+
+  it('fails on a non-https play URL', () => {
+    const broken = [{ ...games[0], playUrl: 'http://example.com/game' }];
+    expect(violations(broken).join(' ')).toContain('non-https');
+  });
+
+  it('fails on a missing licence', () => {
+    const broken = [{ ...games[0], licence: '' }];
+    expect(violations(broken).join(' ')).toContain('has no licence');
+  });
+
+  it('fails on a bad licence id', () => {
+    const broken = [{ ...games[0], licence: 'CC BY-NC-SA 4.0' }];
+    expect(violations(broken).join(' ')).toContain('bad licence id');
+  });
+
+  it('has every required field with the right shape', () => {
     for (const game of games) {
-      for (const field of REQUIRED) {
-        expect(game[field], `${game.slug} is missing ${field}`).toBeDefined();
-      }
       expect(typeof game.title).toBe('string');
       expect(game.title.length).toBeGreaterThanOrEqual(2);
       expect(game.pitch.length).toBeGreaterThan(10);
       expect(game.description.length).toBeGreaterThan(40);
-      expect(game.tags.length).toBeGreaterThan(0);
+      expect(game.tags.length).toBeGreaterThanOrEqual(3);
+      expect(game.tags.length).toBeLessThanOrEqual(6);
       expect(typeof game.embed).toBe('boolean');
       expect(Number.isInteger(game.year)).toBe(true);
       expect(game.year).toBeGreaterThan(1980);
       expect(['single', 'multi', 'both']).toContain(game.players);
+      expect(game.added, game.slug).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(GENRES.has(game.genre), `${game.slug} genre ${game.genre}`).toBe(true);
     }
   });
 
@@ -50,7 +138,7 @@ describe('catalogue', () => {
   it('links to secure, well-formed URLs', () => {
     for (const game of games) {
       expect(game.repo, game.slug).toMatch(/^https:\/\/github\.com\/[^/\s]+\/[^/\s]+\/?$/);
-      expect(game.playUrl, game.slug).toMatch(/^https?:\/\/[^\s]+$/);
+      expect(game.playUrl, game.slug).toMatch(/^https:\/\/[^\s]+$/);
     }
   });
 
@@ -62,9 +150,6 @@ describe('catalogue', () => {
   });
 
   it('marks embed games and browser pages consistently', () => {
-    for (const game of games) {
-      expect(game.playUrl.startsWith('https://') || game.playUrl.startsWith('http://')).toBe(true);
-    }
     expect(games.some((game) => game.embed)).toBe(true);
     expect(games.some((game) => !game.embed)).toBe(true);
   });

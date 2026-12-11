@@ -1,52 +1,54 @@
-import { useMemo, useState } from 'react';
-import { GameCard } from '../components/GameCard';
-import { games } from '../lib/catalogue';
+import { useMemo } from 'react';
+import { games, gamesByGenre } from '../lib/catalogue';
 import { listGenres } from '../lib/filters';
 import { href } from '../lib/router';
 
 export function GenresPage() {
   const genres = useMemo(() => listGenres(games), []);
-  const [open, setOpen] = useState<string>(genres[0]?.name ?? '');
-  const current = genres.find((genre) => genre.name === open) ?? genres[0];
-  const list = games.filter((game) => game.genre === current?.name);
+  const covers = useMemo(
+    () => new Map(genres.map((genre) => [genre.slug, gamesByGenre(genre.name)[0]])),
+    [genres],
+  );
 
   return (
     <>
       <div className="page-head">
         <div>
           <h1 className="page-title">Genres</h1>
-          <p className="page-sub">Pick a lane. Every genre is one click from a game.</p>
+          <p className="page-sub">Every genre has its own link. Share one and the grid opens on it.</p>
         </div>
         <span className="page-sub">{genres.length} genres</span>
       </div>
 
-      <div className="filters" role="group" aria-label="Genres">
-        {genres.map((genre) => (
-          <button
-            key={genre.name}
-            type="button"
-            className="chip"
-            aria-pressed={genre.name === current?.name}
-            onClick={() => setOpen(genre.name)}
-          >
-            {genre.name}
-            <span className="count">{genre.count}</span>
-          </button>
-        ))}
-      </div>
-
-      <div className="page-head">
-        <div>
-          <h2 className="page-title">{current?.name}</h2>
-          <p className="page-sub">
-            {list.length} games · <a href={href('/games')}>browse all</a>
-          </p>
-        </div>
-      </div>
-
       <div className="grid">
-        {list.slice(0, 12).map((game) => (
-          <GameCard key={game.slug} game={game} />
+        {genres.map((genre) => (
+          <article className="card genre-card" key={genre.slug}>
+            <div className="thumb">
+              <a className="card-link" href={href(`/genre/${genre.slug}`)} aria-label={`Browse ${genre.name}`}>
+                {covers.get(genre.slug) && (
+                  <img
+                    src={`${import.meta.env.BASE_URL}${covers.get(genre.slug)!.thumbnail}`}
+                    alt={`Screenshot of ${covers.get(genre.slug)!.title}`}
+                    loading="lazy"
+                    decoding="async"
+                    width={880}
+                    height={495}
+                  />
+                )}
+              </a>
+            </div>
+            <div className="card-body">
+              <a className="card-title" href={href(`/genre/${genre.slug}`)}>
+                {genre.name}
+              </a>
+              <div className="card-meta">
+                <span className="card-genre">{genre.count} games</span>
+                <span className="marks">
+                  <span className="mark">#/genre/{genre.slug}</span>
+                </span>
+              </div>
+            </div>
+          </article>
         ))}
       </div>
     </>

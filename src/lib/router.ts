@@ -5,6 +5,7 @@ export type RouteName =
   | 'games'
   | 'new'
   | 'genres'
+  | 'genre'
   | 'library'
   | 'wishlist'
   | 'play'
@@ -16,7 +17,7 @@ export interface Route {
   path: string;
 }
 
-/** Parse "#/play/mindustry" or "/play/mindustry" into a route. */
+/** Parse "#/genre/strategy" or "/play/mindustry" into a route. */
 export function parsePath(input: string): Route {
   const path = input.replace(/^#/, '').replace(/^\/+/, '').replace(/\/+$/, '');
   if (!path) return { name: 'discover', path: '/' };
@@ -28,6 +29,9 @@ export function parsePath(input: string): Route {
       return { name: 'new', path };
     case 'genres':
       return { name: 'genres', path };
+    case 'genre':
+      if (second) return { name: 'genre', slug: decodeURIComponent(second), path };
+      return { name: 'genres', path: 'genres' };
     case 'library':
       return { name: 'library', path };
     case 'wishlist':

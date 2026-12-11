@@ -13,17 +13,15 @@ describe('filters', () => {
   });
 
   it('filters by one genre', () => {
-    const result = filterGames(games, { genres: ['Roguelike'], worksInTab: false });
+    const result = filterGames(games, { genres: ['RPG'], worksInTab: false });
     expect(result.length).toBeGreaterThan(3);
-    expect(result.every((game) => game.genre === 'Roguelike')).toBe(true);
+    expect(result.every((game) => game.genre === 'RPG')).toBe(true);
   });
 
   it('filters by several genres at once', () => {
-    const result = filterGames(games, { genres: ['Roguelike', 'Shooter'], worksInTab: false });
-    expect(result.every((game) => game.genre === 'Roguelike' || game.genre === 'Shooter')).toBe(true);
-    expect(result.length).toBeGreaterThan(
-      filterGames(games, { genres: ['Roguelike'], worksInTab: false }).length,
-    );
+    const result = filterGames(games, { genres: ['RPG', 'Action'], worksInTab: false });
+    expect(result.every((game) => game.genre === 'RPG' || game.genre === 'Action')).toBe(true);
+    expect(result.length).toBeGreaterThan(filterGames(games, { genres: ['RPG'], worksInTab: false }).length);
   });
 
   it('keeps only games that load in this tab', () => {
@@ -33,8 +31,8 @@ describe('filters', () => {
   });
 
   it('combines the genre and tab filters', () => {
-    const result = filterGames(games, { genres: ['Shooter'], worksInTab: true });
-    expect(result.every((game) => game.genre === 'Shooter' && game.embed)).toBe(true);
+    const result = filterGames(games, { genres: ['Action'], worksInTab: true });
+    expect(result.every((game) => game.genre === 'Action' && game.embed)).toBe(true);
   });
 
   it('matches a single game', () => {
@@ -45,12 +43,13 @@ describe('filters', () => {
   it('toggles genres on and off', () => {
     expect(toggleGenre([], 'Puzzle')).toEqual(['Puzzle']);
     expect(toggleGenre(['Puzzle'], 'Puzzle')).toEqual([]);
-    expect(toggleGenre(['Puzzle'], 'Shooter')).toEqual(['Puzzle', 'Shooter']);
+    expect(toggleGenre(['Puzzle'], 'Action')).toEqual(['Puzzle', 'Action']);
   });
 
   it('lists genres with counts that add up', () => {
     const genres = listGenres(games);
-    expect(genres.length).toBeGreaterThan(3);
+    expect(genres.length).toBeGreaterThanOrEqual(6);
+    expect(genres.map((genre) => genre.slug)).toContain('board-cards');
     const total = genres.reduce((sum, genre) => sum + genre.count, 0);
     expect(total).toBe(games.length);
   });

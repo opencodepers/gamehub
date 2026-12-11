@@ -33,7 +33,11 @@ export function Sidebar({ route }: { route: Route }) {
         {link(
           '/games',
           'All games',
-          route.name === 'games' || route.name === 'play' || route.name === 'genres' || route.name === 'new',
+          route.name === 'games' ||
+            route.name === 'play' ||
+            route.name === 'genres' ||
+            route.name === 'genre' ||
+            route.name === 'new',
         )}
         {link('/new', 'New', route.name === 'new')}
         <button

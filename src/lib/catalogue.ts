@@ -7,6 +7,7 @@ export const gameBySlug = new Map(games.map((game) => [game.slug, game]));
 
 export const FEATURED_SLUG = 'mindustry';
 const SIDEKICK_SLUGS = ['openttd', 'dcss', 'xonotic'];
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 
 export function shotUrl(game: Game): string {
   return `${import.meta.env.BASE_URL}${game.thumbnail}`;
@@ -20,13 +21,25 @@ export function sidekickGames(): Game[] {
   return SIDEKICK_SLUGS.map((slug) => gameBySlug.get(slug)).filter((game): game is Game => Boolean(game));
 }
 
-/** Newest releases first; used by the "New this week" tab. */
-export function newestGames(): Game[] {
-  return [...games].sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
+/** Newest first-release year first; used inside a genre view. */
+export function newestGames(list: Game[] = games): Game[] {
+  return [...list].sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
 }
 
-export function newThisWeek(limit = 24): Game[] {
-  return newestGames().slice(0, limit);
+export function gamesByGenre(genre: string): Game[] {
+  return newestGames(games.filter((game) => game.genre === genre));
+}
+
+/**
+ * Games added to the catalogue in the last seven days, measured from the most
+ * recent date in the data so the list stays honest without a build clock.
+ */
+export function newThisWeek(): Game[] {
+  const latest = games.reduce((max, game) => (game.added > max ? game.added : max), '');
+  const cutoff = new Date(Date.parse(latest) - WEEK_MS).toISOString().slice(0, 10);
+  return games
+    .filter((game) => game.added >= cutoff)
+    .sort((a, b) => b.added.localeCompare(a.added) || a.title.localeCompare(b.title));
 }
 
 export function neighbours(slug: string): { prev?: Game; next?: Game } {

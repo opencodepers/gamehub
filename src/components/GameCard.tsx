@@ -1,4 +1,5 @@
 import { shotUrl } from '../lib/catalogue';
+import { genreSlug } from '../lib/filters';
 import { href } from '../lib/router';
 import type { Game } from '../types';
 import { HeartButton } from './HeartButton';
@@ -26,7 +27,9 @@ export function GameCard({ game }: { game: Game }) {
           {game.title}
         </a>
         <div className="card-meta">
-          <span className="card-genre">{game.genre}</span>
+          <a className="card-genre" href={href(`/genre/${genreSlug(game.genre)}`)}>
+            {game.genre}
+          </a>
           <span className="marks">
             <span className="mark">open source</span>
             <span className={game.embed ? 'mark mark-embed' : 'mark'} title={game.embed ? 'Plays in this tab' : 'Opens in a new tab'}>

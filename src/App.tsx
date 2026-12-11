@@ -4,6 +4,7 @@ import { TopBar } from './components/TopBar';
 import { CollectionPage } from './pages/CollectionPage';
 import { DiscoverPage } from './pages/DiscoverPage';
 import { GamesPage } from './pages/GamesPage';
+import { GenrePage } from './pages/GenrePage';
 import { GenresPage } from './pages/GenresPage';
 import { PlayPage } from './pages/PlayPage';
 import { href, useRoute, type Route } from './lib/router';
@@ -19,6 +20,8 @@ function Page({ route }: { route: Route }) {
       return <GamesPage list="new" />;
     case 'genres':
       return <GenresPage />;
+    case 'genre':
+      return <GenrePage slug={route.slug ?? ''} />;
     case 'library':
       return <CollectionPage kind="library" />;
     case 'wishlist':
