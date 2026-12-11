@@ -1,10 +1,12 @@
-/* Basis cascade: raw tokens first, responsive overrides last. */
+/* Basis cascade: tokens first, responsive overrides last. */
 @import './styles/base/tokens.css';
+@import './styles/base/elements.css';
 @import './styles/sidebar.css';
 @import './styles/layout.css';
 @import './styles/search.css';
 @import './styles/hero.css';
 @import './styles/controls.css';
+@import './styles/filters.css';
 @import './styles/cards.css';
 @import './styles/play.css';
 @import './styles/details.css';
