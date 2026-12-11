@@ -2017,27 +2017,6 @@
     "embed": false
   },
   {
-    "slug": "infinite-pokemon",
-    "title": "Infinite Pokémon",
-    "pitch": "A monster-catching adventure that generates itself.",
-    "description": "A Pokémon-style RPG where maps and encounters are generated as you walk. Catch a team, level it up and keep going past the usual edge of the map.",
-    "genre": "RPG",
-    "tags": [
-      "monsters",
-      "generated",
-      "adventure",
-      "retro"
-    ],
-    "repo": "https://github.com/Shellishack/infinite-pokemon",
-    "licence": "MIT",
-    "playUrl": "https://infinite-pokemon-blond.vercel.app/",
-    "year": 2026,
-    "players": "single",
-    "thumbnail": "shots/infinite-pokemon.webp",
-    "added": "2026-12-11",
-    "embed": true
-  },
-  {
     "slug": "ironhold",
     "title": "Operation Ironhold",
     "pitch": "A whole first-person shooter in one HTML file.",
@@ -2202,27 +2181,6 @@
     "year": 2017,
     "players": "single",
     "thumbnail": "shots/lost-in-obstacles.webp",
-    "added": "2026-12-11",
-    "embed": false
-  },
-  {
-    "slug": "lost-square",
-    "title": "Lost Square",
-    "pitch": "A square looking for its way home.",
-    "description": "A js13k 2017 entry with a minimal look and a simple goal: move the square to the exit. The levels get less simple.",
-    "genre": "Puzzle",
-    "tags": [
-      "minimal",
-      "logic",
-      "square",
-      "js13k"
-    ],
-    "repo": "https://github.com/js13kGames/lost-square",
-    "licence": "MIT",
-    "playUrl": "https://play.js13kgames.com/lost-square/",
-    "year": 2017,
-    "players": "single",
-    "thumbnail": "shots/lost-square.webp",
     "added": "2026-12-11",
     "embed": false
   },
@@ -2731,27 +2689,6 @@
     "embed": true
   },
   {
-    "slug": "the-unseen-network",
-    "title": "The Unseen Network",
-    "pitch": "A story about the things that connect us.",
-    "description": "A js13k 2020 entry about links you cannot see. Short, atmospheric and mostly about what you find while looking.",
-    "genre": "Puzzle",
-    "tags": [
-      "story",
-      "atmosphere",
-      "short",
-      "js13k"
-    ],
-    "repo": "https://github.com/js13kGames/the-unseen-network",
-    "licence": "MIT",
-    "playUrl": "https://play.js13kgames.com/the-unseen-network/",
-    "year": 2020,
-    "players": "single",
-    "thumbnail": "shots/the-unseen-network.webp",
-    "added": "2026-12-11",
-    "embed": false
-  },
-  {
     "slug": "thehumanbox",
     "title": "The Human Box",
     "pitch": "A civilisation in a box, inventing itself.",
@@ -3256,27 +3193,6 @@
     "added": "2026-12-11"
   },
   {
-    "slug": "aeroflap",
-    "title": "Aeroflap",
-    "pitch": "Fly a paper plane through an endless sky.",
-    "description": "An endless arcade game about a paper plane that must keep flying. Built with React, TypeScript and Babylon.js, and drawn like a sketchbook.",
-    "genre": "Action",
-    "tags": [
-      "flying",
-      "endless",
-      "arcade",
-      "paper"
-    ],
-    "repo": "https://github.com/vincenzo-afk/AEROFLAP",
-    "licence": "MIT",
-    "playUrl": "https://aeroflap.vercel.app",
-    "embed": true,
-    "thumbnail": "shots/aeroflap.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-11"
-  },
-  {
     "slug": "ai-death-game",
     "title": "AI Death Game",
     "pitch": "Watch five AI agents argue, then step in as game master.",
@@ -3718,48 +3634,6 @@
     "added": "2026-12-11"
   },
   {
-    "slug": "euphrosine-wants-ten-dots",
-    "title": "Euphrosine Wants Ten Dots",
-    "pitch": "Help a ladybug collect ten dots.",
-    "description": "A small platform game about a ladybug with a simple goal: gather ten dots. Short levels and a hand-drawn look.",
-    "genre": "Platformer",
-    "tags": [
-      "ladybug",
-      "platformer",
-      "short",
-      "indie"
-    ],
-    "repo": "https://github.com/Quinten/euphrosine-wants-ten-dots",
-    "licence": "MIT",
-    "playUrl": "https://quinten.github.io/euphrosine-wants-ten-dots/",
-    "embed": true,
-    "thumbnail": "shots/euphrosine-wants-ten-dots.webp",
-    "year": 2016,
-    "players": "single",
-    "added": "2026-12-11"
-  },
-  {
-    "slug": "expo-crossy-road",
-    "title": "Crossy Road (Expo)",
-    "pitch": "Hop a chicken across a road that never stops.",
-    "description": "A Crossy Road clone built with Expo, React Native and three.js. It runs on the web as well as on phones, and the traffic does not wait.",
-    "genre": "Action",
-    "tags": [
-      "endless",
-      "hopping",
-      "3d",
-      "arcade"
-    ],
-    "repo": "https://github.com/EvanBacon/Expo-Crossy-Road",
-    "licence": "MIT",
-    "playUrl": "https://crossyroad.expo.app",
-    "embed": true,
-    "thumbnail": "shots/expo-crossy-road.webp",
-    "year": 2017,
-    "players": "single",
-    "added": "2026-12-11"
-  },
-  {
     "slug": "factors-game",
     "title": "Factors Game",
     "pitch": "Build numbers from their factors on a grid.",
@@ -3903,27 +3777,6 @@
     "embed": true,
     "thumbnail": "shots/flexboxfroggy.webp",
     "year": 2015,
-    "players": "single",
-    "added": "2026-12-11"
-  },
-  {
-    "slug": "fortdmin",
-    "title": "Fort@dmin",
-    "pitch": "A thirteen-kilobyte fort game from js13k 2023.",
-    "description": "A js13k 2023 entry by @cyanmint, built to fit inside thirteen kilobytes of code. It runs straight from the jam's play page.",
-    "genre": "Strategy",
-    "tags": [
-      "js13k",
-      "tiny",
-      "fort",
-      "jam"
-    ],
-    "repo": "https://github.com/js13kGames/fortdmin",
-    "licence": "CC0-1.0",
-    "playUrl": "https://play.js13kgames.com/fortdmin/",
-    "embed": false,
-    "thumbnail": "shots/fortdmin.webp",
-    "year": 2023,
     "players": "single",
     "added": "2026-12-11"
   },
@@ -5310,6 +5163,153 @@
     "embed": true,
     "thumbnail": "shots/littlejsworld.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "hexapipes",
+    "title": "Hexapipes",
+    "pitch": "Lay hexagonal pipes to join every pair of coloured ends.",
+    "description": "A hexagonal take on the pipe-connection puzzle: rotate tiles until every matching pair of terminals is linked and the board is full.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "hexagonal",
+      "logic",
+      "browser"
+    ],
+    "repo": "https://github.com/gereleth/hexapipes",
+    "licence": "MIT",
+    "playUrl": "https://hexapipes.vercel.app/hexagonal/5",
+    "embed": true,
+    "thumbnail": "shots/hexapipes.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "nonogram",
+    "title": "Nonogram",
+    "pitch": "Fill the grid from the numbers to reveal the picture.",
+    "description": "A nonogram (picross) player with a level editor and saved progress, drawn in the browser.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "picross",
+      "logic",
+      "grid"
+    ],
+    "repo": "https://github.com/HandsomeOne/Nonogram",
+    "licence": "MIT",
+    "playUrl": "https://handsomeone.github.io/Nonogram/",
+    "embed": true,
+    "thumbnail": "shots/nonogram.webp",
+    "year": 2015,
+    "players": "single",
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "stacks",
+    "title": "Stacks",
+    "pitch": "Climb three towers of stacked blocks, level by level.",
+    "description": "A block-stacking platformer with hundreds of levels split across three towers and a progress screen for each.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "blocks",
+      "levels",
+      "arcade"
+    ],
+    "repo": "https://github.com/stackshub/stacks",
+    "licence": "MIT",
+    "playUrl": "https://stackshub.github.io/stacks/",
+    "embed": true,
+    "thumbnail": "shots/stacks.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "pathfinding-race",
+    "title": "Pathfinding Race",
+    "pitch": "Race a search algorithm across a maze to the goal.",
+    "description": "A maze where several pathfinding algorithms run at once, so you can watch breadth-first search compete with A*.",
+    "genre": "Puzzle",
+    "tags": [
+      "maze",
+      "algorithms",
+      "visualisation",
+      "grid"
+    ],
+    "repo": "https://github.com/vik-ma/pathfinding-race",
+    "licence": "MIT",
+    "playUrl": "https://vik-ma.github.io/pathfinding-race/",
+    "embed": true,
+    "thumbnail": "shots/pathfinding-race.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "ridge-run",
+    "title": "Ridge Run",
+    "pitch": "Drive a car along a mountain ridge at speed.",
+    "description": "A 3D driving game set on a winding mountain road, built for the browser with a small engine.",
+    "genre": "Action",
+    "tags": [
+      "racing",
+      "3d",
+      "driving",
+      "arcade"
+    ],
+    "repo": "https://github.com/dcjaychou-design/Ridge-Run",
+    "licence": "MIT",
+    "playUrl": "https://dcjaychou-design.github.io/Ridge-Run/",
+    "embed": true,
+    "thumbnail": "shots/ridge-run.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "chime-valley",
+    "title": "Chime Valley",
+    "pitch": "Run a small valley through the four seasons.",
+    "description": "A calm management game about a valley that changes with the seasons, with a Chinese-language interface.",
+    "genre": "Simulation",
+    "tags": [
+      "management",
+      "seasons",
+      "cozy",
+      "valley"
+    ],
+    "repo": "https://github.com/wangshengithub/chime-valley",
+    "licence": "MIT",
+    "playUrl": "https://chime-valley.pages.dev/",
+    "embed": true,
+    "thumbnail": "shots/chime-valley.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "skyline-builder",
+    "title": "Skyline Builder",
+    "pitch": "Stack a city skyline one block at a time.",
+    "description": "A one-button stacking game where each block you drop becomes part of a growing skyline.",
+    "genre": "Action",
+    "tags": [
+      "stacking",
+      "one-button",
+      "city",
+      "arcade"
+    ],
+    "repo": "https://github.com/hardickraj/skyline-builder",
+    "licence": "MIT",
+    "playUrl": "https://skyline-builder.hardickraj.in/",
+    "embed": true,
+    "thumbnail": "shots/skyline-builder.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-11"
   }
