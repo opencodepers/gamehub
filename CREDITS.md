@@ -18,13 +18,11 @@ Screenshots in `public/shots/` were taken from the running web builds and belong
 | Abyssal Infinite | MIT | [alexz006/abyssal-infinite](https://github.com/alexz006/abyssal-infinite) |
 | Action Hero Academy | MIT | [js13kGames/action-hero-academy-shooting-range](https://github.com/js13kGames/action-hero-academy-shooting-range) |
 | Aerofoil | GPL-2.0-only | [elasota/Aerofoil](https://github.com/elasota/Aerofoil) |
-| AI Death Game | MIT | [yami-inc/ai-death-game](https://github.com/yami-inc/ai-death-game) |
 | AI, Begone! | MIT | [js13kGames/ai-begone](https://github.com/js13kGames/ai-begone) |
 | Andromeda Invaders | MIT | [susam/invaders](https://github.com/susam/invaders) |
 | Angband | GPL-2.0-only | [angband/angband](https://github.com/angband/angband) |
 | Antimatter Dimensions | MIT | [IvarK/AntimatterDimensionsSourceCode](https://github.com/IvarK/AntimatterDimensionsSourceCode) |
 | ArchaicQuest | MIT | [LiamKenneth/ArchaicQuest](https://github.com/LiamKenneth/ArchaicQuest) |
-| Ashfolk | MIT | [imsvidskiy/ashfolk](https://github.com/imsvidskiy/ashfolk) |
 | Astray | Unlicense | [wwwtyro/Astray](https://github.com/wwwtyro/Astray) |
 | Back to Exploration | MIT | [js13kGames/back-to-exploration](https://github.com/js13kGames/back-to-exploration) |
 | Back to Game | MIT | [js13kGames/back-to-game](https://github.com/js13kGames/back-to-game) |
@@ -118,7 +116,6 @@ Screenshots in `public/shots/` were taken from the running web builds and belong
 | Jazz Jackrabbit 2 | GPL-3.0-only | [deathkiller/jazz2](https://github.com/deathkiller/jazz2) |
 | Jewelsback | MIT | [ErickPetru/js13k-jewelsback](https://github.com/ErickPetru/js13k-jewelsback) |
 | Junk Magnet | MIT | [SafaElmali/junk-magnet](https://github.com/SafaElmali/junk-magnet) |
-| Kinema | MIT | [2600th/Kinema](https://github.com/2600th/Kinema) |
 | Krida | MIT | [shubhattin/krida](https://github.com/shubhattin/krida) |
 | Last Stand | MIT | [VictorZakharov/last-stand](https://github.com/VictorZakharov/last-stand) |
 | Leonida | MIT | [bridge-mind/leonida](https://github.com/bridge-mind/leonida) |

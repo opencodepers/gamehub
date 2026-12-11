@@ -1387,27 +1387,6 @@
     "embed": false
   },
   {
-    "slug": "ashfolk",
-    "title": "Ashfolk",
-    "pitch": "Lead a small tribe through a burning world.",
-    "description": "A browser strategy game about survival after a disaster. Send your people out for food and wood, then decide who comes back.",
-    "genre": "Strategy",
-    "tags": [
-      "survival",
-      "tribe",
-      "management",
-      "indie"
-    ],
-    "repo": "https://github.com/imsvidskiy/ashfolk",
-    "licence": "MIT",
-    "playUrl": "https://ashfolk.com",
-    "year": 2026,
-    "players": "single",
-    "thumbnail": "shots/ashfolk.webp",
-    "added": "2026-12-11",
-    "embed": true
-  },
-  {
     "slug": "back-to-exploration",
     "title": "Back to Exploration",
     "pitch": "A tiny game about heading back out into the unknown.",
@@ -2041,7 +2020,7 @@
     "slug": "jazz2",
     "title": "Jazz Jackrabbit 2",
     "pitch": "A green rabbit with a big gun, in the browser.",
-    "description": "The Jazz² Resurrection engine running Jazz Jackrabbit 2 in WebAssembly. Run, jump and blast through the original levels with the original music.",
+    "description": "The Jazz\u00b2 Resurrection engine running Jazz Jackrabbit 2 in WebAssembly. Run, jump and blast through the original levels with the original music.",
     "genre": "Platformer",
     "tags": [
       "classic",
@@ -2076,27 +2055,6 @@
     "year": 2019,
     "players": "single",
     "thumbnail": "shots/jewelsback.webp",
-    "added": "2026-12-11",
-    "embed": true
-  },
-  {
-    "slug": "kinema",
-    "title": "Kinema",
-    "pitch": "A third-person playground for browser 3D games.",
-    "description": "A 3D platformer framework you can drive around: a tuned third-person controller, creatures, portals and vehicles in one scene. Walk up to the demos and try them.",
-    "genre": "Platformer",
-    "tags": [
-      "3d",
-      "controller",
-      "demo",
-      "three.js"
-    ],
-    "repo": "https://github.com/2600th/Kinema",
-    "licence": "MIT",
-    "playUrl": "https://kinema-play.vercel.app",
-    "year": 2026,
-    "players": "single",
-    "thumbnail": "shots/kinema.webp",
     "added": "2026-12-11",
     "embed": true
   },
@@ -3190,27 +3148,6 @@
     "thumbnail": "shots/abyssal-infinite.webp",
     "year": 2026,
     "players": "multi",
-    "added": "2026-12-11"
-  },
-  {
-    "slug": "ai-death-game",
-    "title": "AI Death Game",
-    "pitch": "Watch five AI agents argue, then step in as game master.",
-    "description": "A browser simulator where five AI agents debate and vote each other out. You watch the arguments and intervene as the game master.",
-    "genre": "Simulation",
-    "tags": [
-      "ai",
-      "simulation",
-      "experiment",
-      "story"
-    ],
-    "repo": "https://github.com/yami-inc/ai-death-game",
-    "licence": "MIT",
-    "playUrl": "https://deathgame.ai.yami.net/",
-    "embed": true,
-    "thumbnail": "shots/ai-death-game.webp",
-    "year": 2026,
-    "players": "single",
     "added": "2026-12-11"
   },
   {

@@ -83,6 +83,10 @@
     max-width: none;
   }
 
+  .kbd {
+    display: none;
+  }
+
   .tabs {
     padding: 0 var(--core-3);
   }

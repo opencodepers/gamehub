@@ -172,6 +172,23 @@
   border-bottom: 1px solid var(--border-color-subtle);
 }
 
+.sort {
+  position: relative;
+  display: inline-flex;
+}
+
+.sort::after {
+  content: '';
+  position: absolute;
+  right: var(--core-3);
+  top: 50%;
+  margin-top: calc(var(--core) * -0.5);
+  border-left: var(--core-1) solid transparent;
+  border-right: var(--core-1) solid transparent;
+  border-top: calc(var(--core-1) + 1px) solid var(--neutral-700);
+  pointer-events: none;
+}
+
 .sort select {
   height: calc(var(--core) * 8);
   padding: 0 calc(var(--core) * 8) 0 var(--core-3);
