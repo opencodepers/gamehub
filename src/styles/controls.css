@@ -150,7 +150,8 @@
   z-index: 15;
   padding: 10px 0 8px;
   margin-bottom: 6px;
-  background: linear-gradient(var(--bg) 78%, rgba(14, 17, 16, 0));
+  background: var(--bg);
+  box-shadow: 0 10px 14px -10px rgba(0, 0, 0, 0.9);
 }
 
 .sort select {

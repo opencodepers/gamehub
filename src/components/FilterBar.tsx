@@ -17,6 +17,7 @@ export function FilterBar({ filters, onChange, count }: Props) {
   return (
     <div className="filters-wrap">
       <div className="filters" role="group" aria-label="Filters">
+        <div className="filters-genres">
         <button
           type="button"
           className="chip"
@@ -40,7 +41,9 @@ export function FilterBar({ filters, onChange, count }: Props) {
           </button>
         ))}
 
-        <span className="filters-spacer" />
+        </div>
+
+        <div className="filters-tools">
 
         <button
           type="button"
@@ -72,6 +75,7 @@ export function FilterBar({ filters, onChange, count }: Props) {
           </svg>
           Surprise me
         </button>
+        </div>
       </div>
 
       {typeof count === 'number' && (

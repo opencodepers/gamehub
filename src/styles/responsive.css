@@ -135,3 +135,29 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* One scrolling row of genre chips keeps the sticky bar short on phones */
+.filters-genres {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.filters-genres::-webkit-scrollbar {
+  display: none;
+}
+
+.filters-genres > .chip {
+  flex: 0 0 auto;
+}
+
+.filters-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
