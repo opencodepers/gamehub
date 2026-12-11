@@ -1,5 +1,5 @@
-/* Cascade order matters: tokens first, responsive overrides last. */
-@import './styles/tokens.css';
+/* Basis cascade: raw tokens first, responsive overrides last. */
+@import './styles/base/tokens.css';
 @import './styles/sidebar.css';
 @import './styles/layout.css';
 @import './styles/search.css';

@@ -1,44 +1,58 @@
-/* Suggest a game */
+/* Suggest a game --------------------------------------------------------- */
+
 .suggest-form {
   display: grid;
-  gap: 14px;
-  max-width: 560px;
+  gap: var(--core-4);
+  max-width: calc(var(--core) * 140);
 }
 
 .suggest-form label {
   display: grid;
-  gap: 6px;
-  font-size: 13px;
-  color: var(--muted);
+  gap: var(--core-1);
+  font-size: var(--type-size-14);
+  line-height: var(--type-height-20);
+  font-weight: var(--font-weight-600);
+  color: var(--type-color-default);
 }
 
 .suggest-form input,
-.suggest-form textarea {
+.suggest-form textarea,
+.credits-filter {
   width: 100%;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--panel);
-  color: var(--text);
+  padding: var(--core-2) var(--core-3);
+  border: 1px solid var(--border-color-default);
+  border-radius: var(--border-radius-2);
+  background: var(--bg-color-default);
+  color: var(--type-color-default);
   font: inherit;
-  font-size: 14px;
+  font-size: var(--type-size-14);
+  line-height: var(--type-height-20);
+  font-weight: var(--font-weight-400);
   resize: vertical;
+  transition: border-color var(--anim-duration-sm) var(--anim-ease-out),
+    box-shadow var(--anim-duration-sm) var(--anim-ease-out);
+}
+
+.suggest-form input:hover,
+.suggest-form textarea:hover {
+  border-color: var(--border-color-disabled);
 }
 
 .suggest-form input:focus-visible,
 .suggest-form textarea:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 1px;
+  outline: none;
+  border-color: var(--blue-600);
+  box-shadow: var(--shadow-1);
+}
+
+.suggest-form input::placeholder,
+.suggest-form textarea::placeholder {
+  color: var(--type-color-disabled);
 }
 
 .suggest-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
-}
-
-.btn.is-disabled {
-  opacity: 0.45;
-  pointer-events: none;
+  gap: var(--core-3);
 }

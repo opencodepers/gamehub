@@ -90,7 +90,7 @@ export function SuggestPage() {
         </div>
       </form>
 
-      <section className="panel" style={{ marginTop: 20 }}>
+      <section className="panel panel-spaced">
         <h2>What gets accepted</h2>
         <p>
           Open-source licence with no non-commercial clause, free to play, a real web build, and a play link that

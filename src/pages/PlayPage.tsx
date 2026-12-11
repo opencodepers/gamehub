@@ -101,10 +101,9 @@ export function PlayPage({ slug }: { slug: string }) {
             )}
             <button
               type="button"
-              className="icon-btn"
+              className="icon-btn frame-fullscreen"
               onClick={enterFullscreen}
               aria-label="Toggle fullscreen"
-              style={{ position: 'absolute', right: 12, bottom: 12 }}
             >
               <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M2 2h5v2H4v3H2V2zm12 0v5h-2V4h-3V2h5zM2 9h2v3h3v2H2V9zm12 0v5H9v-2h3V9h2z" />
@@ -116,7 +115,7 @@ export function PlayPage({ slug }: { slug: string }) {
             <img className="frame-shot" src={shotUrl(game)} alt={`Screenshot of ${game.title}`} width={880} height={495} />
             <div className="frame-overlay">
               <div>
-                <p style={{ marginBottom: 12 }}>
+                <p>
                   {game.title} does not allow its page inside another site, so it opens in its own tab.
                 </p>
                 <a className="btn btn-primary" href={game.playUrl} target="_blank" rel="noreferrer noopener">

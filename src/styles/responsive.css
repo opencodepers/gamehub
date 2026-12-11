@@ -1,7 +1,9 @@
+/* Responsive overrides, kept last in the cascade -------------------------- */
+
 @media (max-width: 860px) {
   :root {
     --sidebar: 0px;
-    --topbar: 60px;
+    --topbar: calc(var(--core) * 15);
   }
 
   .sidebar {
@@ -11,10 +13,10 @@
     max-width: 100vw;
     flex-direction: row;
     align-items: center;
-    gap: 12px;
-    padding: 10px 14px;
+    gap: var(--core-3);
+    padding: var(--core-2) var(--core-3);
     border-right: 0;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--border-color-default);
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scrollbar-width: none;
@@ -27,7 +29,7 @@
   .sidebar .nav-group {
     flex-direction: row;
     align-items: center;
-    gap: 2px;
+    gap: var(--core-1);
   }
 
   .nav-label,
@@ -37,8 +39,13 @@
   }
 
   .nav-link {
-    padding: 7px 9px;
-    font-size: 13px;
+    padding: var(--core-1) var(--core-2);
+    font-size: var(--type-size-14);
+    white-space: nowrap;
+  }
+
+  .nav-link .dot {
+    display: none;
   }
 
   .sidebar-foot {
@@ -48,7 +55,7 @@
 
   .suggest {
     white-space: nowrap;
-    padding: 7px 10px;
+    padding: var(--core-1) var(--core-2);
   }
 
   .app {
@@ -60,8 +67,8 @@
   }
 
   .topbar {
-    padding: 0 12px;
-    gap: 8px;
+    padding: 0 var(--core-3);
+    gap: var(--core-2);
   }
 
   .topbar .topbar-link .label {
@@ -69,29 +76,23 @@
   }
 
   .topbar .topbar-link {
-    padding: 8px 10px;
+    padding: var(--core-2);
   }
 
   .search {
     max-width: none;
   }
 
-  .nav-link {
-    white-space: nowrap;
-  }
-
   .tabs {
-    padding: 0 14px;
+    padding: 0 var(--core-3);
   }
 
   .content {
-    padding: 16px 14px 70px;
+    padding: var(--core-4) var(--core-3) calc(var(--core) * 18);
   }
-}
 
-@media (max-width: 1199px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .play-cols {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero {
@@ -103,36 +104,45 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+@media (max-width: 1199px) {
+  .grid,
+  .loading-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 699px) {
-  .grid {
+  .grid,
+  .loading-row {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .hero-main {
-    min-height: 300px;
+    min-height: calc(var(--core) * 75);
   }
 
   .hero-body {
-    padding: 18px;
+    padding: var(--core-4);
+  }
+
+  .hero-title {
+    font-size: var(--type-size-24);
+    line-height: var(--type-height-32);
   }
 
   .hero-side {
     grid-template-columns: minmax(0, 1fr);
   }
-}
-@media (max-width: 1199px) {
-  .loading-row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  .content {
+    padding: var(--core-4) var(--core-3) calc(var(--core) * 18);
   }
-}
-@media (max-width: 699px) {
-  .loading-row {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-@media (max-width: 980px) {
-  .play-cols {
-    grid-template-columns: minmax(0, 1fr);
+
+  .page-title,
+  .play-title {
+    font-size: var(--type-size-20);
+    line-height: var(--type-height-24);
   }
 }
 
@@ -140,10 +150,10 @@
 .filters-genres {
   display: flex;
   flex-wrap: nowrap;
-  gap: 8px;
+  gap: var(--core-2);
   overflow-x: auto;
   scrollbar-width: none;
-  padding-bottom: 2px;
+  padding-bottom: var(--core-1);
 }
 
 .filters-genres::-webkit-scrollbar {
@@ -158,6 +168,6 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  margin-top: 8px;
+  gap: var(--core-2);
+  margin-top: var(--core-2);
 }

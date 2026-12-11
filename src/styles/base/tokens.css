@@ -1,0 +1,228 @@
+/* Basis tokens ------------------------------------------------------------
+   Raw values from design.basis.com (Tokens, Colors, Spacing, Typography,
+   Borders, Shadows, Animation). Names match Basis so the code reads like
+   the system. Nothing here is invented. */
+
+:root {
+  /* Neutrals */
+  --neutral-0: #ffffff;
+  --neutral-50: #f2f2f2;
+  --neutral-100: #eaeaea;
+  --neutral-200: #e0e0e0;
+  --neutral-300: #d5d5d5;
+  --neutral-400: #cccccc;
+  --neutral-500: #ababab;
+  --neutral-600: #969696;
+  --neutral-700: #737373;
+  --neutral-800: #5b5b5b;
+  --neutral-900: #3d3d3d;
+  --neutral-1000: #2e2e2e;
+  --neutral-1100: #222222;
+  --neutral-1200: #1b1b1b;
+
+  /* Blue */
+  --blue-50: #eff4fe;
+  --blue-100: #cde3fc;
+  --blue-200: #b7d5f7;
+  --blue-300: #9fc6f4;
+  --blue-400: #6faaef;
+  --blue-500: #3f8eea;
+  --blue-600: #006ae5;
+  --blue-700: #005ac3;
+  --blue-800: #004392;
+
+  /* Orange */
+  --orange-50: #fff7e6;
+  --orange-100: #ffe7ba;
+  --orange-200: #ffd591;
+  --orange-300: #ffc069;
+  --orange-400: #ffa940;
+  --orange-500: #fa8c16;
+  --orange-600: #d46b08;
+  --orange-700: #ad4e00;
+  --orange-800: #873800;
+
+  /* Green, red and gold, for status only */
+  --green-50: #e6f6ec;
+  --green-100: #d1eddd;
+  --green-500: #52ba7f;
+  --green-600: #28a960;
+  --green-700: #20874d;
+  --red-50: #feefec;
+  --red-400: #fa7e66;
+  --red-600: #f62800;
+  --gold-50: #fffbed;
+  --gold-400: #fce694;
+
+  /* Spacing: --core is the 4px unit */
+  --core: 4px;
+  --core-1: 4px;
+  --core-2: 8px;
+  --core-3: 12px;
+  --core-4: 16px;
+  --core-5: 20px;
+  --core-6: 24px;
+  --core-7: 28px;
+  --core-8: 32px;
+  --core-9: 36px;
+  --core-10: 40px;
+
+  /* Type */
+  --inter: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --source-sans-pro-sc: 'Source Sans Pro SC', 'Source Sans 3 SC', var(--inter);
+  --type-size-12: 12px;
+  --type-size-14: 14px;
+  --type-size-16: 16px;
+  --type-size-20: 20px;
+  --type-size-24: 24px;
+  --type-size-26: 26px;
+  --type-size-28: 28px;
+  --type-size-32: 32px;
+  --type-size-60: 60px;
+  --type-height-16: 16px;
+  --type-height-20: 20px;
+  --type-height-24: 24px;
+  --type-height-32: 32px;
+  --type-height-36: 36px;
+  --type-height-40: 40px;
+  --type-height-72: 72px;
+  --font-weight-300: 300;
+  --font-weight-400: 400;
+  --font-weight-600: 600;
+
+  /* Radii */
+  --border-radius-0: 0px;
+  --border-radius-1: 4px;
+  --border-radius-1pt5: 6px;
+  --border-radius-2: 8px;
+  --border-radius-2pt5: 10px;
+  --border-radius-3: 12px;
+  --border-radius-4: 16px;
+  --border-radius-5: 20px;
+  --border-radius-circle: 100%;
+
+  /* Shadows */
+  --shadow-0: none;
+  --shadow-1: 0px 1px 2px 1px rgba(10, 13, 16, 0.09);
+  --shadow-2: 0px 2px 4px 2px rgba(10, 13, 16, 0.1);
+  --shadow-3: 0px 3px 6px 3px rgba(10, 13, 16, 0.11);
+  --shadow-4: 0px 4px 8px 4px rgba(10, 13, 16, 0.12);
+
+  /* Animation */
+  --anim-duration-sm: 100ms;
+  --anim-duration-md: 300ms;
+  --anim-duration-lg: 500ms;
+  --anim-ease-in: ease-in;
+  --anim-ease-out: ease-out;
+  --anim-ease-in-out: ease-in-out;
+
+  /* Semantic colour styles (light theme) */
+  --bg-color-default: var(--neutral-0);
+  --bg-color-backdrop: var(--neutral-50);
+  --bg-color-hover: var(--neutral-50);
+  --bg-color-disabled: var(--neutral-200);
+  --bg-color-solid: var(--neutral-300);
+  --bg-color-blue: var(--blue-50);
+  --bg-color-blue-solid: var(--blue-600);
+  --bg-color-green: var(--green-50);
+  --bg-color-orange: var(--orange-50);
+  --bg-color-overlay: rgba(27, 27, 27, 0.2);
+  --bg-transparent: transparent;
+
+  --border-color-default: var(--neutral-300);
+  --border-color-subtle: var(--neutral-200);
+  --border-color-disabled: var(--neutral-400);
+  --border-color-blue: var(--blue-200);
+
+  --type-color-heading: var(--neutral-1200);
+  --type-color-default: var(--neutral-900);
+  --type-color-subtle: var(--neutral-700);
+  --type-color-disabled: var(--neutral-500);
+  --type-color-blue: var(--blue-600);
+  --type-color-blue-strong: var(--blue-700);
+  --type-color-green: var(--green-700);
+  --type-color-red: var(--red-600);
+  --type-color-orange: var(--orange-800);
+  --type-color-on-solid: var(--neutral-0);
+
+  --icon-color-default: var(--neutral-600);
+  --icon-color-subtle: var(--neutral-500);
+  --icon-color-blue: var(--blue-600);
+
+  /* App layout, in core units */
+  --sidebar: calc(var(--core) * 58);
+  --topbar: calc(var(--core) * 17);
+}
+
+/* Base ------------------------------------------------------------------- */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--bg-color-default);
+  color: var(--type-color-default);
+  font-family: var(--inter);
+  font-size: var(--type-size-14);
+  line-height: var(--type-height-20);
+  font-weight: var(--font-weight-400);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue-600);
+  outline-offset: 2px;
+  border-radius: var(--border-radius-1);
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--core-3);
+  top: calc(var(--core) * -12);
+  z-index: 60;
+  background: var(--bg-color-blue-solid);
+  color: var(--type-color-on-solid);
+  padding: var(--core-2) var(--core-3);
+  border-radius: var(--border-radius-2);
+  font-weight: var(--font-weight-600);
+}
+
+.skip-link:focus {
+  top: var(--core-3);
+}
+
+.app {
+  min-height: 100vh;
+}

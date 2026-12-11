@@ -1,28 +1,35 @@
-/* About & credits */
+/* About and credits ------------------------------------------------------ */
+
 .credits {
-  border: 1px solid var(--line);
-  border-radius: 12px;
+  border: 1px solid var(--border-color-default);
+  border-radius: var(--border-radius-3);
   overflow: hidden;
-  background: var(--panel);
+  background: var(--bg-color-default);
 }
 
 .credits table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13px;
+  font-size: var(--type-size-14);
+  line-height: var(--type-height-20);
 }
 
 .credits th,
 .credits td {
-  padding: 8px 12px;
+  padding: var(--core-2) var(--core-3);
   text-align: left;
-  border-bottom: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--border-color-subtle);
 }
 
 .credits th {
-  color: var(--muted);
-  font-weight: 500;
-  background: var(--panel-2, #1a201d);
+  font-family: var(--source-sans-pro-sc);
+  font-size: var(--type-size-12);
+  line-height: var(--type-height-16);
+  letter-spacing: 0.75px;
+  text-transform: uppercase;
+  color: var(--type-color-subtle);
+  font-weight: var(--font-weight-600);
+  background: var(--bg-color-backdrop);
 }
 
 .credits tr:last-child td {
@@ -30,11 +37,12 @@
 }
 
 .credits td a {
-  color: var(--text);
+  color: var(--type-color-blue);
 }
 
 .credits td a:hover {
-  color: var(--lime, #c6f06a);
+  color: var(--type-color-blue-strong);
+  text-decoration: underline;
 }
 
 @media (max-width: 640px) {
@@ -45,18 +53,19 @@
 
 .credits-filter {
   width: 100%;
-  max-width: 360px;
-  margin-bottom: 16px;
-  padding: 9px 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--panel);
-  color: var(--text);
+  max-width: calc(var(--core) * 90);
+  margin-bottom: var(--core-4);
+  padding: 0 var(--core-3);
+  height: var(--core-10);
+  border: 1px solid var(--border-color-default);
+  border-radius: var(--border-radius-2);
+  background: var(--bg-color-default);
+  color: var(--type-color-default);
   font: inherit;
-  font-size: 13.5px;
+  font-size: var(--type-size-14);
 }
 
 .credits-filter:focus-visible {
-  outline: 2px solid var(--accent, #c6f06a);
+  outline: 2px solid var(--blue-600);
   outline-offset: 1px;
 }

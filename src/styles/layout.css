@@ -13,57 +13,63 @@
   z-index: 20;
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: var(--core-4);
   height: var(--topbar);
-  padding: 0 28px;
-  background: rgba(14, 17, 16, 0.92);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
+  padding: 0 var(--core-7);
+  background: var(--bg-color-default);
+  border-bottom: 1px solid var(--border-color-default);
 }
 
 .content {
   width: 100%;
-  max-width: 1420px;
-  padding: 20px 28px 90px;
+  max-width: calc(var(--core) * 355);
+  padding: var(--core-5) var(--core-7) calc(var(--core) * 22);
   margin: 0 auto;
   flex: 1;
 }
 
 .tabs {
   display: flex;
-  gap: 4px;
-  padding: 0 28px;
-  border-bottom: 1px solid var(--line);
-  background: var(--bg);
+  gap: var(--core-1);
+  padding: 0 var(--core-7);
+  border-bottom: 1px solid var(--border-color-default);
+  background: var(--bg-color-default);
   overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
 }
 
 .tab {
   position: relative;
-  padding: 14px 12px 13px;
-  font-size: 14px;
-  color: var(--muted);
+  padding: var(--core-3) var(--core-3) var(--core-3);
+  font-size: var(--type-size-14);
+  line-height: var(--type-height-20);
+  color: var(--type-color-subtle);
   white-space: nowrap;
+  transition: color var(--anim-duration-sm) var(--anim-ease-out);
 }
 
 .tab:hover {
-  color: var(--text);
+  color: var(--type-color-heading);
 }
 
 .tab[aria-current='page'] {
-  color: var(--text);
-  font-weight: 600;
+  color: var(--type-color-heading);
+  font-weight: var(--font-weight-600);
 }
 
 .tab[aria-current='page']::after {
   content: '';
   position: absolute;
-  left: 8px;
-  right: 8px;
+  left: var(--core-2);
+  right: var(--core-2);
   bottom: -1px;
   height: 2px;
-  border-radius: 2px;
-  background: var(--accent);
+  border-radius: var(--border-radius-1);
+  background: var(--blue-600);
 }
 
 .page-head {
@@ -71,19 +77,21 @@
   flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 12px;
-  margin: 4px 0 18px;
+  gap: var(--core-3);
+  margin: var(--core-1) 0 var(--core-5);
 }
 
 .page-title {
   margin: 0;
-  font-size: 26px;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-size: var(--type-size-24);
+  line-height: var(--type-height-32);
+  font-weight: var(--font-weight-600);
+  color: var(--type-color-heading);
 }
 
 .page-sub {
-  margin: 4px 0 0;
-  color: var(--muted);
-  font-size: 13.5px;
+  margin: var(--core-1) 0 0;
+  color: var(--type-color-subtle);
+  font-size: var(--type-size-14);
+  line-height: var(--type-height-20);
 }

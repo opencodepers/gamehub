@@ -3,70 +3,86 @@
 .back-link {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  font-size: 13px;
-  color: var(--muted);
-  margin-bottom: 14px;
+  gap: var(--core-2);
+  font-size: var(--type-size-14);
+  line-height: var(--type-height-20);
+  color: var(--type-color-blue);
+  margin-bottom: var(--core-3);
 }
 
 .back-link:hover {
-  color: var(--text);
+  color: var(--type-color-blue-strong);
+  text-decoration: underline;
 }
 
 .play-head {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
+  gap: var(--core-5);
   justify-content: space-between;
   align-items: flex-start;
-  margin-bottom: 18px;
+  margin-bottom: var(--core-5);
 }
 
 .play-title {
   margin: 0;
-  font-size: clamp(26px, 3.4vw, 38px);
-  font-weight: 800;
-  letter-spacing: -0.035em;
-  line-height: 1.05;
+  font-size: var(--type-size-32);
+  line-height: var(--type-height-40);
+  font-weight: var(--font-weight-600);
+  color: var(--type-color-heading);
 }
 
 .play-pitch {
-  margin: 6px 0 0;
-  color: #cfd8d3;
+  margin: var(--core-2) 0 0;
+  color: var(--type-color-subtle);
   max-width: 62ch;
 }
 
 .badges {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
+  gap: var(--core-2);
+  margin-top: var(--core-3);
 }
 
 .badge {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 5px 10px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  font-size: 12px;
-  color: #c8d2cc;
-  background: #161c19;
+  gap: var(--core-1);
+  padding: 0 var(--core-2);
+  border: 1px solid var(--border-color-subtle);
+  border-radius: var(--border-radius-1);
+  font-size: var(--type-size-12);
+  line-height: var(--type-height-20);
+  color: var(--type-color-default);
+  background: var(--bg-color-hover);
+}
+
+.badge-blue {
+  background: var(--bg-color-blue);
+  border-color: var(--border-color-blue);
+  color: var(--type-color-blue-strong);
+}
+
+.badge-green {
+  background: var(--bg-color-green);
+  border-color: var(--green-100);
+  color: var(--type-color-green);
 }
 
 a.badge:hover {
-  border-color: #3a463f;
-  color: var(--text);
+  border-color: var(--border-color-default);
+  color: var(--type-color-heading);
 }
 
 .frame {
   position: relative;
   aspect-ratio: 16 / 9;
-  border-radius: var(--radius-card);
-  border: 1px solid var(--line);
-  background: #0b0f0d;
+  border-radius: var(--border-radius-3);
+  border: 1px solid var(--border-color-default);
+  background: var(--neutral-1200);
   overflow: hidden;
+  box-shadow: var(--shadow-1);
 }
 
 .frame iframe {
@@ -87,30 +103,30 @@ a.badge:hover {
   inset: 0;
   display: grid;
   place-items: center;
-  gap: 12px;
+  gap: var(--core-3);
   text-align: center;
-  padding: 24px;
-  background: rgba(9, 12, 10, 0.72);
-  backdrop-filter: blur(2px);
+  padding: var(--core-6);
+  background: color-mix(in srgb, var(--neutral-1200) 72%, transparent);
 }
 
 .frame-note {
   position: absolute;
   inset: auto 0 0 0;
-  padding: 10px 14px;
-  font-size: 12px;
-  color: var(--muted);
-  background: rgba(9, 12, 10, 0.86);
-  border-top: 1px solid var(--line-soft);
+  padding: var(--core-2) var(--core-3);
+  font-size: var(--type-size-12);
+  line-height: var(--type-height-16);
+  color: var(--type-color-subtle);
+  background: var(--bg-color-default);
+  border-top: 1px solid var(--border-color-subtle);
 }
 
 .spinner {
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  border: 2px solid #2d3733;
-  border-top-color: var(--accent);
-  animation: spin 0.8s linear infinite;
+  width: calc(var(--core) * 7);
+  height: calc(var(--core) * 7);
+  border-radius: var(--border-radius-circle);
+  border: 2px solid var(--border-color-subtle);
+  border-top-color: var(--blue-600);
+  animation: spin var(--anim-duration-lg) linear infinite;
   margin: 0 auto;
 }
 
@@ -118,4 +134,18 @@ a.badge:hover {
   to {
     transform: rotate(360deg);
   }
+}
+
+.frame-fullscreen {
+  position: absolute;
+  right: var(--core-3);
+  bottom: var(--core-3);
+}
+
+.frame-overlay p {
+  margin: 0 0 var(--core-3);
+  font-size: var(--type-size-14);
+  line-height: var(--type-height-20);
+  color: var(--neutral-100);
+  max-width: 40ch;
 }
