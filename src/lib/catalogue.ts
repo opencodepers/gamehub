@@ -6,7 +6,7 @@ export const games: Game[] = rawGames as Game[];
 export const gameBySlug = new Map(games.map((game) => [game.slug, game]));
 
 export const FEATURED_SLUG = 'mindustry';
-const SIDEKICK_SLUGS = ['openttd', 'shatteredpd', 'xonotic'];
+const SIDEKICK_SLUGS = ['openttd', 'dcss', 'xonotic'];
 
 export function shotUrl(game: Game): string {
   return `${import.meta.env.BASE_URL}${game.thumbnail}`;
