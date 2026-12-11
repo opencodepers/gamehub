@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { FilterBar } from '../components/FilterBar';
 import { GameGrid } from '../components/GameGrid';
+import { useCollection } from '../collection';
 import { games, newThisWeek } from '../lib/catalogue';
 import { emptyFilters, filterGames, type FilterState } from '../lib/filters';
 
@@ -9,7 +10,7 @@ export type GamesList = 'all' | 'new';
 const COPY: Record<GamesList, { title: string; sub: string; empty: string }> = {
   all: {
     title: 'All games',
-    sub: 'The whole catalogue, newest first when you filter nothing.',
+    sub: 'The whole catalogue. Sort it, filter it, or press Surprise me.',
     empty: 'Try another genre, or turn the tab filter off.',
   },
   new: {
@@ -21,8 +22,9 @@ const COPY: Record<GamesList, { title: string; sub: string; empty: string }> = {
 
 export function GamesPage({ list = 'all' }: { list?: GamesList }) {
   const [filters, setFilters] = useState<FilterState>(emptyFilters);
-  const source = list === 'new' ? newThisWeek() : games;
-  const filtered = useMemo(() => filterGames(source, filters), [source, filters]);
+  const { plays } = useCollection();
+  const source = useMemo(() => (list === 'new' ? newThisWeek() : games), [list]);
+  const filtered = useMemo(() => filterGames(source, filters, plays), [source, filters, plays]);
   const copy = COPY[list];
 
   return (
@@ -35,7 +37,7 @@ export function GamesPage({ list = 'all' }: { list?: GamesList }) {
         <span className="page-sub">{filtered.length} games</span>
       </div>
 
-      <FilterBar filters={filters} onChange={setFilters} />
+      <FilterBar filters={filters} onChange={setFilters} count={filtered.length} />
       <GameGrid games={filtered} emptyText={copy.empty} />
     </>
   );

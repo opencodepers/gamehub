@@ -1,11 +1,21 @@
 import type { Game } from '../types';
+import type { PlayCounts } from './storage';
+
+export type SortKey = 'newest' | 'az' | 'played';
 
 export interface FilterState {
   genres: string[];
   worksInTab: boolean;
+  sort: SortKey;
 }
 
-export const emptyFilters: FilterState = { genres: [], worksInTab: false };
+export const emptyFilters: FilterState = { genres: [], worksInTab: false, sort: 'newest' };
+
+export const SORT_LABELS: Record<SortKey, string> = {
+  newest: 'Newest first',
+  az: 'A to Z',
+  played: 'Most played here',
+};
 
 export function matchesFilters(game: Game, filters: FilterState): boolean {
   if (filters.genres.length > 0 && !filters.genres.includes(game.genre)) return false;
@@ -13,8 +23,19 @@ export function matchesFilters(game: Game, filters: FilterState): boolean {
   return true;
 }
 
-export function filterGames(games: Game[], filters: FilterState): Game[] {
-  return games.filter((game) => matchesFilters(game, filters));
+export function sortGames(games: Game[], sort: SortKey, plays: PlayCounts = {}): Game[] {
+  const list = [...games];
+  if (sort === 'az') return list.sort((a, b) => a.title.localeCompare(b.title));
+  if (sort === 'played') {
+    return list.sort(
+      (a, b) => (plays[b.slug] ?? 0) - (plays[a.slug] ?? 0) || a.title.localeCompare(b.title),
+    );
+  }
+  return list.sort((a, b) => b.added.localeCompare(a.added) || b.year - a.year || a.title.localeCompare(b.title));
+}
+
+export function filterGames(games: Game[], filters: FilterState, plays: PlayCounts = {}): Game[] {
+  return sortGames(games.filter((game) => matchesFilters(game, filters)), filters.sort, plays);
 }
 
 export function toggleGenre(genres: string[], genre: string): string[] {

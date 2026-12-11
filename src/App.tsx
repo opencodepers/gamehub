@@ -8,6 +8,7 @@ import { GamesPage } from './pages/GamesPage';
 import { GenrePage } from './pages/GenrePage';
 import { GenresPage } from './pages/GenresPage';
 import { PlayPage } from './pages/PlayPage';
+import { SuggestPage } from './pages/SuggestPage';
 import { href, useRoute, type Route } from './lib/router';
 import { CollectionProvider } from './collection';
 
@@ -25,6 +26,8 @@ function Page({ route }: { route: Route }) {
       return <GenrePage slug={route.slug ?? ''} />;
     case 'about':
       return <AboutPage />;
+    case 'suggest':
+      return <SuggestPage />;
     case 'library':
       return <CollectionPage kind="library" />;
     case 'wishlist':

@@ -3,8 +3,7 @@ import { href, navigate, type Route } from '../lib/router';
 import { randomGame } from '../lib/catalogue';
 import { useCollection } from '../collection';
 
-const SUGGEST_URL =
-  'https://github.com/opencodepers/gamehub/issues/new?title=Suggest%20a%20game&labels=suggestion';
+const SUGGEST_URL = '#/suggest';
 
 export function Sidebar({ route }: { route: Route }) {
   const { library, wishlist } = useCollection();
@@ -82,7 +81,7 @@ export function Sidebar({ route }: { route: Route }) {
           <span className="dot" aria-hidden="true" />
           About &amp; credits
         </a>
-        <a className="suggest" href={SUGGEST_URL} target="_blank" rel="noreferrer noopener">
+        <a className="suggest" href={SUGGEST_URL}>
           <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
             <path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm1 10H7V9h2v2zm0-3H7V4h2v4z" />
           </svg>
