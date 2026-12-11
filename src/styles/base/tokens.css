@@ -48,6 +48,7 @@
   --green-500: #52ba7f;
   --green-600: #28a960;
   --green-700: #20874d;
+  --green-800: #18653a;
   --red-50: #feefec;
   --red-400: #fa7e66;
   --red-600: #f62800;
@@ -140,7 +141,7 @@
   --type-color-disabled: var(--neutral-500);
   --type-color-blue: var(--blue-600);
   --type-color-blue-strong: var(--blue-700);
-  --type-color-green: var(--green-700);
+  --type-color-green: var(--green-800);
   --type-color-red: var(--red-600);
   --type-color-orange: var(--orange-800);
   --type-color-on-solid: var(--neutral-0);
