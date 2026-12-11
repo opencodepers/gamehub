@@ -34,7 +34,6 @@ export function GamesPage({ list = 'all' }: { list?: GamesList }) {
           <h1 className="page-title">{copy.title}</h1>
           <p className="page-sub">{copy.sub}</p>
         </div>
-        <span className="page-sub">{filtered.length} games</span>
       </div>
 
       <FilterBar filters={filters} onChange={setFilters} count={filtered.length} />
