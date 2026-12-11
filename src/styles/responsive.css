@@ -17,6 +17,11 @@
     border-bottom: 1px solid var(--line);
     overflow-x: auto;
     overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .sidebar::-webkit-scrollbar {
+    display: none;
   }
 
   .sidebar .nav-group {
