@@ -1,0 +1,1223 @@
+[
+  {
+    "slug": "mindustry",
+    "title": "Mindustry",
+    "pitch": "Automate a factory while you hold the line against waves of enemies.",
+    "description": "A tower-defence and automation game: mine ore, feed conveyor belts and build turrets that defend your core. The browser build runs the full campaign in one tab.",
+    "genre": "Strategy",
+    "tags": [
+      "automation",
+      "tower defense",
+      "factory",
+      "pixel"
+    ],
+    "repo": "https://github.com/Anuken/Mindustry",
+    "licence": "GPL-3.0",
+    "playUrl": "https://khoichon.dev/mindustry-web/offlinemode/build/",
+    "embed": true,
+    "thumbnail": "shots/mindustry.webp",
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "openttd",
+    "title": "OpenTTD",
+    "pitch": "Run a transport empire of trains, trucks, ships and planes.",
+    "description": "A transport tycoon game built on the open-sourced Transport Tycoon Deluxe engine. Build rail networks, roads, docks and airports, then watch the towns grow around them.",
+    "genre": "Strategy",
+    "tags": [
+      "transport",
+      "tycoon",
+      "rail",
+      "simulation"
+    ],
+    "repo": "https://github.com/OpenTTD/OpenTTD",
+    "licence": "GPL-2.0",
+    "playUrl": "https://wasmga.me/games/openttd",
+    "embed": false,
+    "thumbnail": "shots/openttd.webp",
+    "year": 2004,
+    "players": "single"
+  },
+  {
+    "slug": "wesnoth",
+    "title": "The Battle for Wesnoth",
+    "pitch": "Turn-based fantasy battles on a hex map.",
+    "description": "A tactical strategy game with six factions and hundreds of hand-made scenarios. Units level up between missions, so every battle changes your army.",
+    "genre": "Strategy",
+    "tags": [
+      "turn based",
+      "fantasy",
+      "hex",
+      "campaign"
+    ],
+    "repo": "https://github.com/wesnoth/wesnoth",
+    "licence": "GPL-2.0",
+    "playUrl": "https://rosebud.ai/play/battle-for-wesnoth",
+    "embed": false,
+    "thumbnail": "shots/wesnoth.webp",
+    "year": 2003,
+    "players": "single"
+  },
+  {
+    "slug": "supertuxkart",
+    "title": "SuperTuxKart",
+    "pitch": "Kart racing with penguins, tanks and nitro.",
+    "description": "A cartoon kart racer with a dozen cups, split-screen racing and unlockable characters. The web build runs on WebAssembly and starts from the menu.",
+    "genre": "Racing",
+    "tags": [
+      "kart",
+      "3d",
+      "multiplayer",
+      "arcade"
+    ],
+    "repo": "https://github.com/supertuxkart/stk-code",
+    "licence": "GPL-3.0",
+    "playUrl": "https://supertuxkart.pages.dev/",
+    "embed": true,
+    "thumbnail": "shots/supertuxkart.webp",
+    "year": 2006,
+    "players": "both"
+  },
+  {
+    "slug": "openra",
+    "title": "OpenRA",
+    "pitch": "Classic Command and Conquer battles, rebuilt.",
+    "description": "An updated engine for Red Alert, Tiberian Dawn and Dune 2000. The web client plays the original missions with modern controls.",
+    "genre": "Strategy",
+    "tags": [
+      "rts",
+      "command and conquer",
+      "retro",
+      "military"
+    ],
+    "repo": "https://github.com/OpenRA/OpenRA",
+    "licence": "GPL-3.0",
+    "playUrl": "https://play.ra.lanhouse.app/",
+    "embed": false,
+    "thumbnail": "shots/openra.webp",
+    "year": 2007,
+    "players": "both"
+  },
+  {
+    "slug": "cdda",
+    "title": "Cataclysm: Dark Days Ahead",
+    "pitch": "Survive the end of the world, one turn at a time.",
+    "description": "A deep survival roguelike set after a cataclysm: scavenge, craft, drive and fight through a huge open world. It is famously detailed and famously hard.",
+    "genre": "Roguelike",
+    "tags": [
+      "survival",
+      "zombies",
+      "crafting",
+      "open world"
+    ],
+    "repo": "https://github.com/CleverRaven/Cataclysm-DDA",
+    "licence": "CC BY-SA 3.0",
+    "playUrl": "https://nornagon.github.io/play-cdda/",
+    "embed": true,
+    "thumbnail": "shots/cdda.webp",
+    "year": 2013,
+    "players": "single"
+  },
+  {
+    "slug": "endlesssky",
+    "title": "Endless Sky",
+    "pitch": "Fly a starship, trade cargo, take sides in a war.",
+    "description": "An open-world space trading and combat game inspired by Escape Velocity. Buy ships, hire escorts and follow a long story of rival factions.",
+    "genre": "Simulation",
+    "tags": [
+      "space",
+      "trading",
+      "open world",
+      "2d"
+    ],
+    "repo": "https://github.com/endless-sky/endless-sky",
+    "licence": "GPL-3.0",
+    "playUrl": "https://play-endless-sky.com/",
+    "embed": true,
+    "thumbnail": "shots/endlesssky.webp",
+    "year": 2015,
+    "players": "single"
+  },
+  {
+    "slug": "luanti",
+    "title": "Luanti (Minetest)",
+    "pitch": "A blocky sandbox you can build anything in.",
+    "description": "The engine behind Minetest: dig, craft and build in a voxel world, with mods and texture packs. The browser build loads the Minetest Game world.",
+    "genre": "Sandbox",
+    "tags": [
+      "voxel",
+      "building",
+      "mining",
+      "mods"
+    ],
+    "repo": "https://github.com/luanti-org/luanti",
+    "licence": "LGPL-2.1",
+    "playUrl": "https://wasmga.me/games/luanti",
+    "embed": false,
+    "thumbnail": "shots/luanti.webp",
+    "year": 2010,
+    "players": "single"
+  },
+  {
+    "slug": "xonotic",
+    "title": "Xonotic",
+    "pitch": "A fast arena shooter with rocket jumps.",
+    "description": "A Quake-style arena shooter with more than twenty maps, vehicles and bots. The browser port loads a match in a few seconds.",
+    "genre": "Shooter",
+    "tags": [
+      "arena",
+      "fps",
+      "multiplayer",
+      "fast"
+    ],
+    "repo": "https://github.com/xonotic/xonotic",
+    "licence": "GPL-2.0",
+    "playUrl": "https://xonotic.fps.gratis/",
+    "embed": true,
+    "thumbnail": "shots/xonotic.webp",
+    "year": 2011,
+    "players": "both"
+  },
+  {
+    "slug": "widelands",
+    "title": "Widelands",
+    "pitch": "Settle a frontier and build a working economy.",
+    "description": "A real-time strategy game about tribes, wood, ore and supply chains. Every building needs workers and goods, and the map runs on real logistics.",
+    "genre": "Strategy",
+    "tags": [
+      "rts",
+      "economy",
+      "settlers",
+      "campaign"
+    ],
+    "repo": "https://github.com/widelands/widelands",
+    "licence": "GPL-2.0",
+    "playUrl": "https://turch.in/widelands/",
+    "embed": true,
+    "thumbnail": "shots/widelands.webp",
+    "year": 2001,
+    "players": "single"
+  },
+  {
+    "slug": "openrct2",
+    "title": "OpenRCT2",
+    "pitch": "Build the theme park of your childhood dreams.",
+    "description": "An open reimplementation of RollerCoaster Tycoon 2 with new tools and fixes. Design coasters, set prices and keep the guests happy.",
+    "genre": "Simulation",
+    "tags": [
+      "theme park",
+      "tycoon",
+      "rollercoaster",
+      "management"
+    ],
+    "repo": "https://github.com/OpenRCT2/OpenRCT2",
+    "licence": "GPL-3.0",
+    "playUrl": "https://play.openrct2online.com/",
+    "embed": true,
+    "thumbnail": "shots/openrct2.webp",
+    "year": 2014,
+    "players": "both"
+  },
+  {
+    "slug": "dcss",
+    "title": "Dungeon Crawl Stone Soup",
+    "pitch": "A deep dungeon crawl with dozens of species.",
+    "description": "A classic roguelike with 27 species, 26 backgrounds and a huge spell list. Play in the browser on the official WebTiles servers and pick up your run from any machine.",
+    "genre": "Roguelike",
+    "tags": [
+      "dungeon",
+      "turn based",
+      "permadeath",
+      "magic"
+    ],
+    "repo": "https://github.com/crawl/crawl",
+    "licence": "GPL-2.0",
+    "playUrl": "https://crawl.develz.org/play.htm",
+    "embed": true,
+    "thumbnail": "shots/dcss.webp",
+    "year": 2006,
+    "players": "single"
+  },
+  {
+    "slug": "nethack",
+    "title": "NetHack",
+    "pitch": "The original dungeon roguelike, still unforgiving.",
+    "description": "Descend fifty levels for the Amulet of Yendor and learn the rules the hard way. The WebTiles build is the real game, running on a public server.",
+    "genre": "Roguelike",
+    "tags": [
+      "dungeon",
+      "classic",
+      "permadeath",
+      "ascii"
+    ],
+    "repo": "https://github.com/NetHack/NetHack",
+    "licence": "NetHack General Public License",
+    "playUrl": "https://nethack.live/",
+    "embed": true,
+    "thumbnail": "shots/nethack.webp",
+    "year": 1987,
+    "players": "single"
+  },
+  {
+    "slug": "angband",
+    "title": "Angband",
+    "pitch": "A hundred dungeon levels of Tolkien-inspired monsters.",
+    "description": "A long-running roguelike about diving into Angband, killing Morgoth's minions and coming back alive. angband.live hosts it in the browser with all the variants.",
+    "genre": "Roguelike",
+    "tags": [
+      "dungeon",
+      "tolkien",
+      "permadeath",
+      "classic"
+    ],
+    "repo": "https://github.com/angband/angband",
+    "licence": "GPL-2.0",
+    "playUrl": "https://angband.live/",
+    "embed": true,
+    "thumbnail": "shots/angband.webp",
+    "year": 1990,
+    "players": "single"
+  },
+  {
+    "slug": "brogue",
+    "title": "Brogue",
+    "pitch": "A beautiful, minimal roguelike with no classes.",
+    "description": "Brogue strips the genre down to twenty-six dungeon levels, one character and clever item interactions. Every level is generated and every death is your own fault.",
+    "genre": "Roguelike",
+    "tags": [
+      "dungeon",
+      "minimal",
+      "permadeath",
+      "tiles"
+    ],
+    "repo": "https://github.com/tmewett/BrogueCE",
+    "licence": "AGPL-3.0",
+    "playUrl": "https://brogue.roguelikelike.com/",
+    "embed": true,
+    "thumbnail": "shots/brogue.webp",
+    "year": 2009,
+    "players": "single"
+  },
+  {
+    "slug": "zangband",
+    "title": "ZAngband",
+    "pitch": "Angband with a wild, chaotic wilderness.",
+    "description": "A classic Angband variant with an overworld, new monsters and strange magic. The browser build runs the whole game in one tab.",
+    "genre": "Roguelike",
+    "tags": [
+      "dungeon",
+      "variant",
+      "classic",
+      "permadeath"
+    ],
+    "repo": "https://github.com/z88kat/ZangbandTK",
+    "licence": "Angband licence",
+    "playUrl": "https://zangbandtk.com/play/",
+    "embed": true,
+    "thumbnail": "shots/zangband.webp",
+    "year": 1997,
+    "players": "single"
+  },
+  {
+    "slug": "freeciv",
+    "title": "Freeciv",
+    "pitch": "Build an empire from the stone age to space.",
+    "description": "A turn-based empire builder in the spirit of Civilization, with dozens of nations and rulesets. freeciv-web keeps your game on the server so you can come back to it.",
+    "genre": "Strategy",
+    "tags": [
+      "4x",
+      "civilization",
+      "turn based",
+      "empire"
+    ],
+    "repo": "https://github.com/freeciv/freeciv-web",
+    "licence": "GPL-2.0",
+    "playUrl": "https://freecivweb.com/webclient/?action=new&type=singleplayer",
+    "embed": true,
+    "thumbnail": "shots/freeciv.webp",
+    "year": 1996,
+    "players": "both"
+  },
+  {
+    "slug": "warzone",
+    "title": "Warzone 2100",
+    "pitch": "3D real-time strategy with a campaign of its own.",
+    "description": "A post-apocalyptic RTS with unit design, artillery and a long campaign. The WebAssembly edition runs the single-player game in the browser.",
+    "genre": "Strategy",
+    "tags": [
+      "rts",
+      "3d",
+      "post apocalyptic",
+      "campaign"
+    ],
+    "repo": "https://github.com/Warzone2100/warzone2100",
+    "licence": "GPL-2.0",
+    "playUrl": "https://play.wz2100.net/",
+    "embed": false,
+    "thumbnail": "shots/warzone.webp",
+    "year": 1999,
+    "players": "single"
+  },
+  {
+    "slug": "supertux",
+    "title": "SuperTux",
+    "pitch": "A penguin platformer in the Mario tradition.",
+    "description": "Run and jump through ice worlds, collect coins and fight bosses. The official site plays the latest release straight in the browser.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "penguin",
+      "jump and run",
+      "family"
+    ],
+    "repo": "https://github.com/SuperTux/supertux",
+    "licence": "GPL-3.0",
+    "playUrl": "https://play.supertux.org/play",
+    "embed": true,
+    "thumbnail": "shots/supertux.webp",
+    "year": 2000,
+    "players": "single"
+  },
+  {
+    "slug": "mari0",
+    "title": "Mari0",
+    "pitch": "Mario with a portal gun.",
+    "description": "Super Mario Bros with a portal gun that bends every level. Stabyourself ported it to the browser themselves.",
+    "genre": "Platformer",
+    "tags": [
+      "mario",
+      "portal",
+      "puzzle",
+      "retro"
+    ],
+    "repo": "https://github.com/Stabyourself/mari0",
+    "licence": "MIT",
+    "playUrl": "https://games.stabyourself.net/mari0/",
+    "embed": true,
+    "thumbnail": "shots/mari0.webp",
+    "year": 2012,
+    "players": "both"
+  },
+  {
+    "slug": "flare",
+    "title": "Flare",
+    "pitch": "A Diablo-style action RPG built on open assets.",
+    "description": "Click to move, fight through dungeons and level up a hero in a dark fantasy world. The Emscripten build by the maintainer runs the full game.",
+    "genre": "RPG",
+    "tags": [
+      "action rpg",
+      "dungeon",
+      "fantasy",
+      "loot"
+    ],
+    "repo": "https://github.com/flareteam/flare-engine",
+    "licence": "GPL-3.0",
+    "playUrl": "https://dorkster.itch.io/flare-emscripten-version",
+    "embed": false,
+    "thumbnail": "shots/flare.webp",
+    "year": 2012,
+    "players": "single"
+  },
+  {
+    "slug": "doom",
+    "title": "Doom",
+    "pitch": "The 1993 shooter that started it all.",
+    "description": "Fight through Phobos and Deimos with a shotgun and a chainsaw. This WebAssembly build of PrBoom runs the shareware episode in the browser.",
+    "genre": "Shooter",
+    "tags": [
+      "fps",
+      "classic",
+      "retro",
+      "shareware"
+    ],
+    "repo": "https://github.com/GMH-Code/Dwasm",
+    "licence": "GPL-2.0",
+    "playUrl": "https://gmh-code.github.io/dwasm/",
+    "embed": true,
+    "thumbnail": "shots/doom.webp",
+    "year": 1993,
+    "players": "single"
+  },
+  {
+    "slug": "wolf3d",
+    "title": "Wolfenstein 3D",
+    "pitch": "Escape Castle Wolfenstein, one guard at a time.",
+    "description": "The original first-person shooter, running on the open Wolf4SDL engine with the shareware levels. Sneak, shoot and find the elevator.",
+    "genre": "Shooter",
+    "tags": [
+      "fps",
+      "classic",
+      "retro",
+      "ww2"
+    ],
+    "repo": "https://github.com/midzer/wolf4sdl",
+    "licence": "GPL-2.0",
+    "playUrl": "https://wolfenstein.netlify.app/",
+    "embed": true,
+    "thumbnail": "shots/wolf3d.webp",
+    "year": 1992,
+    "players": "single"
+  },
+  {
+    "slug": "quake",
+    "title": "Quake",
+    "pitch": "Fast, dark and still one of the best shooters.",
+    "description": "id's 1996 classic, running on the ioquake3 engine in WebAssembly. Deathmatch, rockets and the shareware maps, straight in the tab.",
+    "genre": "Shooter",
+    "tags": [
+      "fps",
+      "classic",
+      "deathmatch",
+      "id software"
+    ],
+    "repo": "https://github.com/GMH-Code/Qwasm",
+    "licence": "GPL-2.0",
+    "playUrl": "https://gmh-code.github.io/qwasm/",
+    "embed": true,
+    "thumbnail": "shots/quake.webp",
+    "year": 1996,
+    "players": "both"
+  },
+  {
+    "slug": "doom3",
+    "title": "Doom 3",
+    "pitch": "The 2004 horror shooter, now in the browser.",
+    "description": "A WebAssembly port of the id Tech 4 engine with the Doom 3 demo. It is heavy, so expect a long first load.",
+    "genre": "Shooter",
+    "tags": [
+      "fps",
+      "horror",
+      "3d",
+      "id tech 4"
+    ],
+    "repo": "https://github.com/gabrielcuvillier/d3wasm",
+    "licence": "GPL-3.0",
+    "playUrl": "https://wasm.continuation-labs.com/d3demo/",
+    "embed": true,
+    "thumbnail": "shots/doom3.webp",
+    "year": 2004,
+    "players": "single"
+  },
+  {
+    "slug": "teeworlds",
+    "title": "Teeworlds",
+    "pitch": "Tiny 2D shooters with grappling hooks.",
+    "description": "A fast 2D multiplayer shooter with a grappling hook and a lot of maps. The web client joins the public server list.",
+    "genre": "Shooter",
+    "tags": [
+      "2d",
+      "multiplayer",
+      "grappling hook",
+      "fast"
+    ],
+    "repo": "https://github.com/leaningtech/teeworlds-web",
+    "licence": "zlib",
+    "playUrl": "https://teeworlds.leaningtech.com/",
+    "embed": true,
+    "thumbnail": "shots/teeworlds.webp",
+    "year": 2007,
+    "players": "multi"
+  },
+  {
+    "slug": "openxcom",
+    "title": "OpenXcom",
+    "pitch": "X-COM: UFO Defense, fixed and extended.",
+    "description": "An open-source rebuild of the 1994 UFO game: base building, interceptors and turn-based squad combat. The web build needs your own copy of the original data files.",
+    "genre": "Strategy",
+    "tags": [
+      "turn based",
+      "sci fi",
+      "squad",
+      "classic"
+    ],
+    "repo": "https://github.com/mrmrcoleman/OpenXcomWASM",
+    "licence": "GPL-3.0",
+    "playUrl": "https://playxcom.online/play.html",
+    "embed": true,
+    "thumbnail": "shots/openxcom.webp",
+    "year": 2013,
+    "players": "single"
+  },
+  {
+    "slug": "glob2",
+    "title": "Globulation 2",
+    "pitch": "An RTS where you set goals, not orders.",
+    "description": "Globulation 2 asks you to place buildings and flags; the little globs decide the rest. A gentle, unusual take on real-time strategy.",
+    "genre": "Strategy",
+    "tags": [
+      "rts",
+      "automation",
+      "economy",
+      "indie"
+    ],
+    "repo": "https://github.com/Globulation2/glob2",
+    "licence": "GPL-3.0",
+    "playUrl": "https://app.glob2.online/play/",
+    "embed": false,
+    "thumbnail": "shots/glob2.webp",
+    "year": 2005,
+    "players": "both"
+  },
+  {
+    "slug": "solaris",
+    "title": "Solaris",
+    "pitch": "A slow, browser-first space strategy game.",
+    "description": "Claim stars, build fleets and fight for territory in games that run for days. Everything happens in the browser, so you check in when you like.",
+    "genre": "Strategy",
+    "tags": [
+      "space",
+      "multiplayer",
+      "4x",
+      "persistent"
+    ],
+    "repo": "https://github.com/solaris-games/solaris",
+    "licence": "GPL-3.0",
+    "playUrl": "https://solaris.games/",
+    "embed": false,
+    "thumbnail": "shots/solaris.webp",
+    "year": 2022,
+    "players": "multi"
+  },
+  {
+    "slug": "pychess",
+    "title": "PyChess",
+    "pitch": "Chess and a dozen chess variants.",
+    "description": "Live chess, correspondence games and variants like Crazyhouse and Shogi. Play people or the built-in engines.",
+    "genre": "Card & Board",
+    "tags": [
+      "chess",
+      "variants",
+      "multiplayer",
+      "board"
+    ],
+    "repo": "https://github.com/gbtami/pychess-variants",
+    "licence": "AGPL-3.0",
+    "playUrl": "https://www.pychess.org/",
+    "embed": true,
+    "thumbnail": "shots/pychess.webp",
+    "year": 2010,
+    "players": "multi"
+  },
+  {
+    "slug": "playstrategy",
+    "title": "PlayStrategy",
+    "pitch": "Chess, draughts, Go and more in one place.",
+    "description": "A Lichess-style site for strategy games: chess, shogi, xiangqi, draughts, Go and reversi. Free, no ads and open source.",
+    "genre": "Card & Board",
+    "tags": [
+      "chess",
+      "shogi",
+      "draughts",
+      "multiplayer",
+      "board"
+    ],
+    "repo": "https://github.com/Mind-Sports-Games/lila",
+    "licence": "AGPL-3.0",
+    "playUrl": "https://playstrategy.org/",
+    "embed": true,
+    "thumbnail": "shots/playstrategy.webp",
+    "year": 2019,
+    "players": "multi"
+  },
+  {
+    "slug": "2048",
+    "title": "2048",
+    "pitch": "Slide the tiles, reach 2048.",
+    "description": "The puzzle that ate the internet: merge equal tiles until you hit 2048. Five minutes to learn, a lot longer to beat.",
+    "genre": "Puzzle",
+    "tags": [
+      "numbers",
+      "sliding",
+      "casual",
+      "classic"
+    ],
+    "repo": "https://github.com/gabrielecirulli/2048",
+    "licence": "MIT",
+    "playUrl": "https://play2048.co/",
+    "embed": false,
+    "thumbnail": "shots/2048.webp",
+    "year": 2014,
+    "players": "single"
+  },
+  {
+    "slug": "adarkroom",
+    "title": "A Dark Room",
+    "pitch": "A text adventure that grows into a village.",
+    "description": "Start with a fire and a stranger, then build a settlement, explore and uncover what happened. Minimal words, a lot of atmosphere.",
+    "genre": "Idle",
+    "tags": [
+      "text",
+      "survival",
+      "incremental",
+      "story"
+    ],
+    "repo": "https://github.com/doublespeakgames/adarkroom",
+    "licence": "MPL-2.0",
+    "playUrl": "https://adarkroom.doublespeakgames.com/",
+    "embed": true,
+    "thumbnail": "shots/adarkroom.webp",
+    "year": 2013,
+    "players": "single"
+  },
+  {
+    "slug": "q1k3",
+    "title": "Q1K3",
+    "pitch": "A whole Quake-style FPS in 13 kilobytes.",
+    "description": "Two levels of fast, low-poly shooting packed into a tiny web build. Built for a size-coding competition, plays like a full game.",
+    "genre": "Shooter",
+    "tags": [
+      "fps",
+      "tiny",
+      "retro",
+      "single player"
+    ],
+    "repo": "https://github.com/phoboslab/q1k3",
+    "licence": "MIT",
+    "playUrl": "https://phoboslab.org/q1k3/",
+    "embed": true,
+    "thumbnail": "shots/q1k3.webp",
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "sandspiel",
+    "title": "Sandspiel",
+    "pitch": "A falling-sand sandbox with fire and water.",
+    "description": "Paint elements onto a grid and watch them react: fire spreads, water flows, plants grow. A calm toy for people who like physics.",
+    "genre": "Sandbox",
+    "tags": [
+      "falling sand",
+      "physics",
+      "toy",
+      "experiment"
+    ],
+    "repo": "https://github.com/MaxBittker/sandspiel",
+    "licence": "MIT",
+    "playUrl": "https://sandspiel.club/",
+    "embed": true,
+    "thumbnail": "shots/sandspiel.webp",
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "tessel",
+    "title": "Tessel",
+    "pitch": "Rotate tiles to complete the pattern.",
+    "description": "A gentle puzzle game about fitting shapes into a grid. Short levels, no timer and a very calm look.",
+    "genre": "Puzzle",
+    "tags": [
+      "tiles",
+      "logic",
+      "minimal",
+      "relaxing"
+    ],
+    "repo": "https://github.com/gvtulder/tessel",
+    "licence": "GPL-3.0",
+    "playUrl": "https://play.tessel.at/",
+    "embed": true,
+    "thumbnail": "shots/tessel.webp",
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "antimatter",
+    "title": "Antimatter Dimensions",
+    "pitch": "Numbers go up, then they go up faster.",
+    "description": "An incremental game about dimensions, galaxies and infinity. It looks simple and then eats your evening.",
+    "genre": "Idle",
+    "tags": [
+      "incremental",
+      "numbers",
+      "clicker",
+      "long"
+    ],
+    "repo": "https://github.com/IvarK/AntimatterDimensionsSourceCode",
+    "licence": "MIT",
+    "playUrl": "https://ivark.github.io/AntimatterDimensions/",
+    "embed": true,
+    "thumbnail": "shots/antimatter.webp",
+    "year": 2016,
+    "players": "single"
+  },
+  {
+    "slug": "elevatorsaga",
+    "title": "Elevator Saga",
+    "pitch": "Write JavaScript to run an elevator system.",
+    "description": "A programming puzzle: the game gives you the elevator API and the passengers, you write the logic. Twenty levels of scheduling pain.",
+    "genre": "Puzzle",
+    "tags": [
+      "programming",
+      "javascript",
+      "logic",
+      "sandbox"
+    ],
+    "repo": "https://github.com/magwo/elevatorsaga",
+    "licence": "MIT",
+    "playUrl": "https://play.elevatorsaga.com/",
+    "embed": true,
+    "thumbnail": "shots/elevatorsaga.webp",
+    "year": 2014,
+    "players": "single"
+  },
+  {
+    "slug": "cubecomposer",
+    "title": "Cube Composer",
+    "pitch": "A puzzle about functions, built from cubes.",
+    "description": "Move cubes through a grid and combine them with function blocks. A clean, short puzzle game that teaches a little about code.",
+    "genre": "Puzzle",
+    "tags": [
+      "cubes",
+      "logic",
+      "functions",
+      "minimal"
+    ],
+    "repo": "https://github.com/sharkdp/cube-composer",
+    "licence": "MIT",
+    "playUrl": "https://david-peter.de/cube-composer",
+    "embed": true,
+    "thumbnail": "shots/cubecomposer.webp",
+    "year": 2015,
+    "players": "single"
+  },
+  {
+    "slug": "opengolf",
+    "title": "Open Golf",
+    "pitch": "Mini golf with physics and 3D greens.",
+    "description": "Drag to aim, release to putt, and fight the terrain. A WebGL mini golf game with a level editor.",
+    "genre": "Sports",
+    "tags": [
+      "golf",
+      "3d",
+      "physics",
+      "casual"
+    ],
+    "repo": "https://github.com/mgerdes/Open-Golf",
+    "licence": "MIT",
+    "playUrl": "https://mgerdes.github.io/minigolf.html",
+    "embed": true,
+    "thumbnail": "shots/opengolf.webp",
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "clumsybird",
+    "title": "Clumsy Bird",
+    "pitch": "A Flappy Bird clone with a clumsy bird.",
+    "description": "Tap to flap and avoid the pipes. A small Phaser game made in a weekend and still hard.",
+    "genre": "Arcade",
+    "tags": [
+      "flappy",
+      "one button",
+      "casual",
+      "phaser"
+    ],
+    "repo": "https://github.com/ellisonleao/clumsy-bird",
+    "licence": "GPL-3.0",
+    "playUrl": "https://ellisonleao.github.io/clumsy-bird/",
+    "embed": true,
+    "thumbnail": "shots/clumsybird.webp",
+    "year": 2014,
+    "players": "single"
+  },
+  {
+    "slug": "invaders",
+    "title": "Andromeda Invaders",
+    "pitch": "A modern take on Space Invaders.",
+    "description": "Shoot waves of invaders while they close in. Written in plain JavaScript, with a score to beat.",
+    "genre": "Arcade",
+    "tags": [
+      "space",
+      "shooter",
+      "arcade",
+      "classic"
+    ],
+    "repo": "https://github.com/susam/invaders",
+    "licence": "MIT",
+    "playUrl": "https://susam.net/invaders.html",
+    "embed": true,
+    "thumbnail": "shots/invaders.webp",
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "paratrooper",
+    "title": "Paratrooper",
+    "pitch": "Defend the ground from falling paratroopers.",
+    "description": "A remake of the old DOS game: rotate your turret and shoot the planes and paratroopers before they land. Simple, quick and addictive.",
+    "genre": "Arcade",
+    "tags": [
+      "dos",
+      "turret",
+      "retro",
+      "remake"
+    ],
+    "repo": "https://github.com/begoon/paratrooper",
+    "licence": "MIT",
+    "playUrl": "https://begoon.github.io/paratrooper",
+    "embed": true,
+    "thumbnail": "shots/paratrooper.webp",
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "fusegrid",
+    "title": "FUSE/GRID",
+    "pitch": "A neon arcade grid you have to survive.",
+    "description": "Move, dodge and collect on a grid that keeps changing. Fast rounds, bright colours and a loud soundtrack.",
+    "genre": "Arcade",
+    "tags": [
+      "neon",
+      "grid",
+      "survival",
+      "fast"
+    ],
+    "repo": "https://github.com/HMarzban/fusegrid",
+    "licence": "MIT",
+    "playUrl": "https://hmarzban.github.io/fusegrid/",
+    "embed": true,
+    "thumbnail": "shots/fusegrid.webp",
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "rainline",
+    "title": "Rainline",
+    "pitch": "Drift a bike down a rainy road.",
+    "description": "A small racing game about speed, drifting and not hitting the wall. One track, one bike, a score attack.",
+    "genre": "Racing",
+    "tags": [
+      "drifting",
+      "bike",
+      "3d",
+      "score attack"
+    ],
+    "repo": "https://github.com/marginsystems/rainline",
+    "licence": "MIT",
+    "playUrl": "https://rainline.openwebarcade.com/",
+    "embed": true,
+    "thumbnail": "shots/rainline.webp",
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "castledefense",
+    "title": "Castle Defense",
+    "pitch": "Hold a castle against waves of attackers.",
+    "description": "Place towers, spend gold and keep the gate closed. A compact tower defence game with a hand-drawn look.",
+    "genre": "Strategy",
+    "tags": [
+      "tower defense",
+      "castle",
+      "waves",
+      "indie"
+    ],
+    "repo": "https://github.com/rupertgermann/castle-defense",
+    "licence": "MIT",
+    "playUrl": "https://rupertgermann.github.io/castle-defense/",
+    "embed": true,
+    "thumbnail": "shots/castledefense.webp",
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "sunniesnow",
+    "title": "Sunniesnow",
+    "pitch": "A rhythm game with a level editor.",
+    "description": "Tap notes to the beat, or make your own charts and share them. Built in HTML5 and open source.",
+    "genre": "Rhythm",
+    "tags": [
+      "rhythm",
+      "music",
+      "editor",
+      "anime"
+    ],
+    "repo": "https://github.com/sunniesnow/sunniesnow",
+    "licence": "AGPL-3.0",
+    "playUrl": "https://sunniesnow.github.io/game",
+    "embed": true,
+    "thumbnail": "shots/sunniesnow.webp",
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "jsnake",
+    "title": "JavaScript Snake",
+    "pitch": "The classic Snake game, playable now.",
+    "description": "Eat, grow, and do not hit the walls or yourself. A small JavaScript version of the Nokia classic.",
+    "genre": "Arcade",
+    "tags": [
+      "snake",
+      "classic",
+      "one more go",
+      "keyboard"
+    ],
+    "repo": "https://github.com/patorjk/JavaScript-Snake",
+    "licence": "MIT",
+    "playUrl": "https://patorjk.com/games/snake",
+    "embed": false,
+    "thumbnail": "shots/jsnake.webp",
+    "year": 2012,
+    "players": "single"
+  },
+  {
+    "slug": "city3d",
+    "title": "3d.city",
+    "pitch": "A 3D city simulator in the browser.",
+    "description": "Build roads, zones and power for a growing city, with a 3D view you can fly through. A WebGL take on the original Micropolis.",
+    "genre": "Simulation",
+    "tags": [
+      "city builder",
+      "3d",
+      "webgl",
+      "simcity"
+    ],
+    "repo": "https://github.com/lo-th/3d.city",
+    "licence": "GPL-3.0",
+    "playUrl": "https://lo-th.github.io/3d.city/index.html",
+    "embed": true,
+    "thumbnail": "shots/city3d.webp",
+    "year": 2015,
+    "players": "single"
+  },
+  {
+    "slug": "c4",
+    "title": "C4",
+    "pitch": "Connect Four against a person or the computer.",
+    "description": "Drop discs and build a line of four. Plays locally, against an AI, or online.",
+    "genre": "Card & Board",
+    "tags": [
+      "connect four",
+      "board",
+      "ai",
+      "multiplayer"
+    ],
+    "repo": "https://github.com/kenrick95/c4",
+    "licence": "MIT",
+    "playUrl": "https://kenrick95.github.io/c4/",
+    "embed": true,
+    "thumbnail": "shots/c4.webp",
+    "year": 2016,
+    "players": "both"
+  },
+  {
+    "slug": "junkmagnet",
+    "title": "Junk Magnet",
+    "pitch": "Survive the scrap storm with a magnet.",
+    "description": "A small 3D survival game where you pull junk toward you and fight with it. Quick runs and a lot of things flying.",
+    "genre": "Arcade",
+    "tags": [
+      "3d",
+      "survival",
+      "action",
+      "indie"
+    ],
+    "repo": "https://github.com/SafaElmali/junk-magnet",
+    "licence": "MIT",
+    "playUrl": "https://playjunkmagnet.com/",
+    "embed": true,
+    "thumbnail": "shots/junkmagnet.webp",
+    "year": 2024,
+    "players": "single"
+  },
+  {
+    "slug": "sauerbraten",
+    "title": "Cube 2: Sauerbraten",
+    "pitch": "Fast arena shooting with a built-in level editor.",
+    "description": "A long-running free arena shooter where the map editor ships with the game. The WebAssembly build runs a match in the browser.",
+    "genre": "Shooter",
+    "tags": [
+      "fps",
+      "arena",
+      "editing",
+      "multiplayer"
+    ],
+    "repo": "https://github.com/Dr1mS/Cube2-Sauerbraten",
+    "licence": "zlib",
+    "playUrl": "https://sauerbraten.pages.dev/",
+    "embed": true,
+    "thumbnail": "shots/sauerbraten.webp",
+    "year": 2004,
+    "players": "both"
+  },
+  {
+    "slug": "astray",
+    "title": "Astray",
+    "pitch": "A WebGL maze whose walls you move.",
+    "description": "Guide a marble through a labyrinth by tilting the whole world. A small, clever puzzle game in 3D.",
+    "genre": "Puzzle",
+    "tags": [
+      "maze",
+      "webgl",
+      "3d",
+      "marble"
+    ],
+    "repo": "https://github.com/wwwtyro/Astray",
+    "licence": "Unlicense",
+    "playUrl": "https://wwwtyro.github.io/Astray/",
+    "embed": true,
+    "thumbnail": "shots/astray.webp",
+    "year": 2013,
+    "players": "single"
+  },
+  {
+    "slug": "trex",
+    "title": "T-Rex Runner",
+    "pitch": "The dinosaur game from the offline page.",
+    "description": "Jump the cacti and duck the birds. The Chrome offline runner, open source and playable in any browser.",
+    "genre": "Arcade",
+    "tags": [
+      "runner",
+      "endless",
+      "chrome",
+      "one button"
+    ],
+    "repo": "https://github.com/wayou/t-rex-runner",
+    "licence": "BSD-3-Clause",
+    "playUrl": "https://wayou.github.io/t-rex-runner/",
+    "embed": true,
+    "thumbnail": "shots/trex.webp",
+    "year": 2014,
+    "players": "single"
+  },
+  {
+    "slug": "sandboxels",
+    "title": "Sandboxels",
+    "pitch": "A pixel sandbox with hundreds of elements.",
+    "description": "Drop sand, water, acid, fire and a hundred other elements and watch them react. A browser toy with a huge element list.",
+    "genre": "Sandbox",
+    "tags": [
+      "falling sand",
+      "elements",
+      "physics",
+      "experiment"
+    ],
+    "repo": "https://github.com/R74nCom/sandboxels",
+    "licence": "MIT",
+    "playUrl": "https://sandboxels.r74n.com/",
+    "embed": true,
+    "thumbnail": "shots/sandboxels.webp",
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "spacecompany",
+    "title": "Space Company",
+    "pitch": "Build a space company from one miner.",
+    "description": "Mine, research and expand from a single machine to a fleet of spaceships. An incremental game with a lot of branches.",
+    "genre": "Idle",
+    "tags": [
+      "incremental",
+      "space",
+      "mining",
+      "management"
+    ],
+    "repo": "https://github.com/sparticle999/SpaceCompany",
+    "licence": "MIT",
+    "playUrl": "https://sparticle999.github.io/SpaceCompany/",
+    "embed": true,
+    "thumbnail": "shots/spacecompany.webp",
+    "year": 2017,
+    "players": "single"
+  },
+  {
+    "slug": "evolve",
+    "title": "Evolve",
+    "pitch": "An incremental game about a civilisation.",
+    "description": "Guide a species from the stone age to space, choosing what to research and what to build. Deep, slow and very long.",
+    "genre": "Idle",
+    "tags": [
+      "incremental",
+      "civilization",
+      "management",
+      "long"
+    ],
+    "repo": "https://github.com/pmotschmann/Evolve",
+    "licence": "MPL-2.0",
+    "playUrl": "https://pmotschmann.github.io/Evolve/",
+    "embed": true,
+    "thumbnail": "shots/evolve.webp",
+    "year": 2016,
+    "players": "single"
+  },
+  {
+    "slug": "trimps",
+    "title": "Trimps",
+    "pitch": "A quirky idle game with a lot of numbers.",
+    "description": "Send Trimps to fight, gather and build, then prestige and do it faster. One of the big ones in the incremental genre.",
+    "genre": "Idle",
+    "tags": [
+      "incremental",
+      "prestige",
+      "battle",
+      "long"
+    ],
+    "repo": "https://github.com/Trimps/Trimps.github.io",
+    "licence": "GPL-2.0",
+    "playUrl": "https://trimps.github.io/",
+    "embed": true,
+    "thumbnail": "shots/trimps.webp",
+    "year": 2015,
+    "players": "single"
+  },
+  {
+    "slug": "opendominion",
+    "title": "OpenDominion",
+    "pitch": "A round-based fantasy domination game.",
+    "description": "Pick a race, build a dominion and raid your neighbours in a round that lasts a few weeks. A browser strategy game with no downloads.",
+    "genre": "Strategy",
+    "tags": [
+      "multiplayer",
+      "fantasy",
+      "round based",
+      "browser"
+    ],
+    "repo": "https://github.com/WaveHack/OpenDominion",
+    "licence": "AGPL-3.0",
+    "playUrl": "https://opendominion.net/",
+    "embed": false,
+    "thumbnail": "shots/opendominion.webp",
+    "year": 2016,
+    "players": "multi"
+  },
+  {
+    "slug": "pyxyzzy",
+    "title": "Pretend You're Xyzzy",
+    "pitch": "Cards Against Humanity, in a browser.",
+    "description": "Open a room, share the link and play with friends. The open-source clone of the party card game.",
+    "genre": "Card & Board",
+    "tags": [
+      "party",
+      "cards",
+      "multiplayer",
+      "humour"
+    ],
+    "repo": "https://github.com/ajanata/PretendYoureXyzzy",
+    "licence": "BSD-2-Clause",
+    "playUrl": "https://pretendyoure.xyz/zy/",
+    "embed": true,
+    "thumbnail": "shots/pyxyzzy.webp",
+    "year": 2013,
+    "players": "multi"
+  },
+  {
+    "slug": "classicube",
+    "title": "ClassiCube",
+    "pitch": "Minecraft Classic in your browser.",
+    "description": "A fast client for Minecraft Classic servers, rebuilt from scratch. Build with friends in a world of blocks.",
+    "genre": "Sandbox",
+    "tags": [
+      "minecraft",
+      "voxel",
+      "building",
+      "multiplayer"
+    ],
+    "repo": "https://github.com/ClassiCube/ClassiCube",
+    "licence": "BSD-3-Clause",
+    "playUrl": "https://www.classicube.net/server/play/",
+    "embed": true,
+    "thumbnail": "shots/classicube.webp",
+    "year": 2016,
+    "players": "both"
+  }
+]
