@@ -1,0 +1,62 @@
+/* About & credits */
+.credits {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.credits table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.credits th,
+.credits td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.credits th {
+  color: var(--muted);
+  font-weight: 500;
+  background: var(--panel-2, #1a201d);
+}
+
+.credits tr:last-child td {
+  border-bottom: 0;
+}
+
+.credits td a {
+  color: var(--text);
+}
+
+.credits td a:hover {
+  color: var(--lime, #c6f06a);
+}
+
+@media (max-width: 640px) {
+  .credits td:nth-child(3) {
+    display: none;
+  }
+}
+
+.credits-filter {
+  width: 100%;
+  max-width: 360px;
+  margin-bottom: 16px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 13.5px;
+}
+
+.credits-filter:focus-visible {
+  outline: 2px solid var(--accent, #c6f06a);
+  outline-offset: 1px;
+}

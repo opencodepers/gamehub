@@ -6,6 +6,7 @@ export type RouteName =
   | 'new'
   | 'genres'
   | 'genre'
+  | 'about'
   | 'library'
   | 'wishlist'
   | 'play'
@@ -32,6 +33,8 @@ export function parsePath(input: string): Route {
     case 'genre':
       if (second) return { name: 'genre', slug: decodeURIComponent(second), path };
       return { name: 'genres', path: 'genres' };
+    case 'about':
+      return { name: 'about', path };
     case 'library':
       return { name: 'library', path };
     case 'wishlist':

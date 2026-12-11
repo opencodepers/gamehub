@@ -1,6 +1,7 @@
 import { Sidebar } from './components/Sidebar';
 import { Tabs } from './components/Tabs';
 import { TopBar } from './components/TopBar';
+import { AboutPage } from './pages/AboutPage';
 import { CollectionPage } from './pages/CollectionPage';
 import { DiscoverPage } from './pages/DiscoverPage';
 import { GamesPage } from './pages/GamesPage';
@@ -22,6 +23,8 @@ function Page({ route }: { route: Route }) {
       return <GenresPage />;
     case 'genre':
       return <GenrePage slug={route.slug ?? ''} />;
+    case 'about':
+      return <AboutPage />;
     case 'library':
       return <CollectionPage kind="library" />;
     case 'wishlist':

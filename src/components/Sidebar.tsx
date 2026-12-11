@@ -74,6 +74,14 @@ export function Sidebar({ route }: { route: Route }) {
 
       <div className="sidebar-foot">
         <span className="sidebar-note">{games.length} open-source games. Free, forever.</span>
+        <a
+          className="nav-link"
+          href={href('/about')}
+          aria-current={route.name === 'about' ? 'page' : undefined}
+        >
+          <span className="dot" aria-hidden="true" />
+          About &amp; credits
+        </a>
         <a className="suggest" href={SUGGEST_URL} target="_blank" rel="noreferrer noopener">
           <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
             <path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm1 10H7V9h2v2zm0-3H7V4h2v4z" />

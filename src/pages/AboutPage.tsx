@@ -1,0 +1,106 @@
+import { useMemo, useState } from 'react';
+import { games } from '../lib/catalogue';
+import { href } from '../lib/router';
+
+const REPO = 'https://github.com/opencodepers/gamehub';
+
+export function AboutPage() {
+  const [query, setQuery] = useState('');
+  const sorted = useMemo(() => [...games].sort((a, b) => a.title.localeCompare(b.title)), []);
+  const shown = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return sorted;
+    return sorted.filter((game) => `${game.title} ${game.licence} ${game.repo}`.toLowerCase().includes(q));
+  }, [query, sorted]);
+
+  const licences = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const game of games) counts.set(game.licence, (counts.get(game.licence) ?? 0) + 1);
+    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  }, []);
+
+  return (
+    <>
+      <div className="page-head">
+        <div>
+          <h1 className="page-title">About &amp; credits</h1>
+          <p className="page-sub">
+            {games.length} games, {licences.length} licences, one catalogue. Every game belongs to its own project.
+          </p>
+        </div>
+        <a className="btn" href={REPO} target="_blank" rel="noreferrer noopener">
+          Source on GitHub
+        </a>
+      </div>
+
+      <div className="play-cols">
+        <section className="panel">
+          <h2>What this is</h2>
+          <p>
+            GameHub lists free games that are open source and run in a browser. Each entry links to the
+            project&apos;s own web build and to its source repository. Nothing here is hosted by GameHub: the
+            games load from the sites their makers publish.
+          </p>
+          <p>
+            The catalogue code is MIT licensed. The games are not: each one keeps its own licence, shown
+            below and on its play page.
+          </p>
+        </section>
+        <section className="panel">
+          <h2>Licences in use</h2>
+          <div className="tag-row">
+            {licences.map(([name, count]) => (
+              <span key={name} className="tag">
+                {name} · {count}
+              </span>
+            ))}
+          </div>
+        </section>
+      </div>
+
+      <div className="page-head">
+        <div>
+          <h2 className="page-title">Every game</h2>
+          <p className="page-sub">The same list as CREDITS.md in the repository.</p>
+        </div>
+        <span className="page-sub">{shown.length} shown</span>
+      </div>
+
+      <input
+        className="credits-filter"
+        type="search"
+        value={query}
+        onChange={(event) => setQuery(event.target.value)}
+        placeholder="Filter credits…"
+        aria-label="Filter credits"
+      />
+
+      <div className="credits">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Game</th>
+              <th scope="col">Licence</th>
+              <th scope="col">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            {shown.map((game) => (
+              <tr key={game.slug}>
+                <td>
+                  <a href={href(`/play/${game.slug}`)}>{game.title}</a>
+                </td>
+                <td>{game.licence}</td>
+                <td>
+                  <a href={game.repo} target="_blank" rel="noreferrer noopener">
+                    {game.repo.replace('https://github.com/', '')}
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  );
+}

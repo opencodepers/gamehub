@@ -305,6 +305,8 @@ input {
   .sidebar {
     position: static;
     width: 100%;
+    min-width: 0;
+    max-width: 100vw;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -312,6 +314,7 @@ input {
     border-right: 0;
     border-bottom: 1px solid var(--line);
     overflow-x: auto;
+    overscroll-behavior-x: contain;
   }
 
   .sidebar .nav-group {
@@ -339,6 +342,10 @@ input {
   .suggest {
     white-space: nowrap;
     padding: 7px 10px;
+  }
+
+  .app {
+    overflow-x: clip;
   }
 
   .main {
