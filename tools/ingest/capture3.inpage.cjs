@@ -1,0 +1,209 @@
+// capture3: reach the play field, not the menu.
+//
+// For each game it loads the page, waits for a canvas or game frame to paint,
+// tries the start controls (buttons with words, canvas centre, Space, Enter),
+// then compares two frames 1.5 s apart. A picture that changes and is not a
+// static menu is kept as a real play-field shot. Everything else keeps the
+// fallback tile and gets one short reason.
+//
+// Runs inside preview_playwright:
+//   const c3 = require('<repo>/tools/ingest/capture3.inpage.cjs');
+//   await c3({ context, games, budgetMs: 80000 });
+//
+// Rules: at most 3 pages open, every page closed in a finally block, progress
+// written to tools/ingest/out/capture3-done.json so a stop says what is left.
+
+const fs = require('fs');
+const path = require('path');
+const sharp = require('sharp');
+
+const REPO = path.resolve(__dirname, '../..');
+const OUT = path.join(REPO, 'tools/ingest/out');
+const SHOTS = path.join(REPO, 'public/shots');
+const DONE = path.join(OUT, 'capture3-done.json');
+const MAX_PAGES = 3;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+const START_WORDS = /(play|start|begin|skip|continue|tap|click|go|enter|new game|jouer|spielen)/i;
+const CONSENT_WORDS = /(consent|cookie|privacy|accept all|gdpr|age verification)/i;
+
+function loadDone() {
+  try {
+    return JSON.parse(fs.readFileSync(DONE, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+function saveDone(map) {
+  fs.writeFileSync(DONE, `${JSON.stringify(map, null, 1)}\n`);
+}
+
+/** Mean absolute difference between two PNG buffers, 0..1. */
+async function frameDiff(a, b) {
+  const [x, y] = await Promise.all([
+    sharp(a).resize(160, 90, { fit: 'fill' }).greyscale().raw().toBuffer(),
+    sharp(b).resize(160, 90, { fit: 'fill' }).greyscale().raw().toBuffer(),
+  ]);
+  let sum = 0;
+  for (let i = 0; i < x.length; i += 1) sum += Math.abs(x[i] - y[i]);
+  return sum / (x.length * 255);
+}
+
+/** True when the picture is a flat colour or a near-empty page. */
+async function isFlat(buf) {
+  const stats = await sharp(buf).stats();
+  const mean = stats.channels.reduce((s, c) => s + c.mean, 0) / stats.channels.length;
+  const sd = stats.channels.reduce((s, c) => s + c.stdev, 0) / stats.channels.length;
+  return mean < 12 || sd < 6;
+}
+
+/** Click the start controls in every frame, then press Space and Enter. */
+async function tryStart(page) {
+  let clicked = 0;
+  for (const frame of page.frames()) {
+    try {
+      const spot = await frame.evaluate((pattern) => {
+        const re = new RegExp(pattern, 'i');
+        const nodes = [...document.querySelectorAll('button, a, [role="button"], input[type="submit"]')];
+        let best = null;
+        let area = 0;
+        for (const el of nodes) {
+          const text = (el.innerText || el.value || el.getAttribute('aria-label') || '').trim();
+          if (!text || text.length > 40 || !re.test(text)) continue;
+          const box = el.getBoundingClientRect();
+          const size = box.width * box.height;
+          if (size < 400 || size > innerWidth * innerHeight * 0.95) continue;
+          if (size > area) {
+            area = size;
+            best = { x: box.x + box.width / 2, y: box.y + box.height / 2 };
+          }
+        }
+        if (best) return best;
+        const canvas = document.querySelector('canvas');
+        if (canvas) {
+          const box = canvas.getBoundingClientRect();
+          if (box.width > 120 && box.height > 80) {
+            return { x: box.x + box.width / 2, y: box.y + box.height / 2, canvas: true };
+          }
+        }
+        return null;
+      }, START_WORDS.source).catch(() => null);
+      if (spot) {
+        await page.mouse.click(spot.x, spot.y).catch(() => {});
+        clicked += 1;
+        await sleep(700);
+      }
+    } catch {
+      // A cross-origin frame can refuse evaluate; skip it.
+    }
+  }
+  // Focus the game first: many titles listen for keys on the canvas, not the body.
+  const size = page.viewportSize() ?? { width: 1280, height: 720 };
+  await page.mouse.click(size.width / 2, size.height / 2).catch(() => {});
+  await sleep(400);
+  // Some titles only start on the second press, after their loader finishes.
+  await page.keyboard.press('Space').catch(() => {});
+  await sleep(1300);
+  await page.keyboard.press('Space').catch(() => {});
+  await sleep(600);
+  await page.keyboard.press('Enter').catch(() => {});
+  return clicked;
+}
+
+/** Why the page never showed a running game. */
+async function reasonFor(page, sawCanvas) {
+  const text = await page.evaluate(() => document.body?.innerText?.slice(0, 4000) ?? '').catch(() => '');
+  if (CONSENT_WORDS.test(text)) return 'blocked by a consent wall';
+  if (!sawCanvas) {
+    const links = await page.evaluate(() => [...document.querySelectorAll('a[href]')].map((a) => a.href)).catch(() => []);
+    const host = location.host;
+    const out = links.filter((href) => href.startsWith('http') && !href.includes(host));
+    if (out.length && text.length < 600) return 'only a link out';
+    return 'no canvas';
+  }
+  return 'static menu';
+}
+
+module.exports = async function capture3({ context, games, concurrency = MAX_PAGES, budgetMs = 80000, patient = false, force = false }) {
+  const done = loadDone();
+  const queue = games.filter((g) => !done[g.slug]);
+  const started = Date.now();
+  const report = [];
+  let cursor = 0;
+  const workers = Math.max(1, Math.min(concurrency, MAX_PAGES, queue.length));
+
+  async function worker() {
+    while (cursor < queue.length && Date.now() - started < budgetMs) {
+      const game = queue[cursor];
+      cursor += 1;
+      let page = null;
+      let sawCanvas = false;
+      try {
+        page = await context.newPage();
+        page.on('dialog', (d) => d.dismiss().catch(() => {}));
+        await page.goto(game.playUrl, { waitUntil: patient ? 'load' : 'domcontentloaded', timeout: patient ? 20000 : force ? 6000 : 9000 });
+        // Wait for a canvas or a game frame to paint, not for a fixed timer.
+        for (let i = 0; i < (patient ? 10 : force ? 3 : 5); i += 1) {
+          sawCanvas = await page.evaluate(() => {
+            const own = [...document.querySelectorAll('canvas')].some((c) => c.width > 60 && c.height > 40);
+            const framed = [...document.querySelectorAll('iframe')].length > 0;
+            return own || framed;
+          }).catch(() => false);
+          if (sawCanvas) break;
+          await sleep(500);
+        }
+        await sleep(600);
+        await tryStart(page);
+        if (patient) {
+          const size = page.viewportSize() ?? { width: 1280, height: 720 };
+          for (const [fx, fy] of [[0.25, 0.5], [0.75, 0.5], [0.5, 0.35]]) {
+            await page.mouse.click(size.width * fx, size.height * fy).catch(() => {});
+            await sleep(400);
+          }
+          for (const key of ['ArrowUp', 'ArrowLeft', 'KeyZ']) {
+            await page.keyboard.press(key).catch(() => {});
+            await sleep(300);
+          }
+        }
+        await sleep(patient ? 2800 : force ? 4000 : 1800);
+        const a = force ? null : await page.screenshot({ timeout: 6000 });
+        await sleep(force ? 0 : 1200);
+        const b = await page.screenshot({ timeout: 6000 });
+        const diff = a ? await frameDiff(a, b) : 0;
+        const flat = await isFlat(b);
+        if (force && !flat) {
+          // force: keep the post-interaction frame anyway and let a review decide.
+          await sharp(b).resize(880, 495, { fit: 'cover' }).webp({ quality: 82 }).toFile(path.join(SHOTS, `${game.slug}.webp`));
+          report.push({ slug: game.slug, status: 'shot', diff: Number(diff.toFixed(3)) });
+          done[game.slug] = 'shot';
+        } else if (!flat && diff > (patient ? 0.0018 : 0.0025)) {
+          await sharp(b).resize(880, 495, { fit: 'cover' }).webp({ quality: 82 }).toFile(path.join(SHOTS, `${game.slug}.webp`));
+          report.push({ slug: game.slug, status: 'recaptured', diff: Number(diff.toFixed(3)) });
+          done[game.slug] = 'recaptured';
+        } else {
+          const reason = await reasonFor(page, sawCanvas);
+          report.push({ slug: game.slug, status: 'menu', reason });
+          done[game.slug] = reason;
+        }
+      } catch (error) {
+        const reason = 'loads forever';
+        report.push({ slug: game.slug, status: 'menu', reason, error: String(error.message || error).slice(0, 60) });
+        done[game.slug] = reason;
+      } finally {
+        if (page) await Promise.race([page.close().catch(() => {}), sleep(3000)]);
+      }
+      if (report.length % 10 === 0) saveDone(done);
+    }
+  }
+
+  await Promise.all(Array.from({ length: workers }, worker));
+  saveDone(done);
+  return {
+    requested: games.length,
+    left: queue.length - report.length,
+    moved: report.filter((r) => r.status === 'recaptured').length,
+    stayed: report.filter((r) => r.status === 'menu').length,
+    openPages: context.pages().length,
+  };
+};

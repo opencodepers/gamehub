@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-12T05:15:25.742Z",
+ "checkedAt": "2026-12-12T06:24:51.122Z",
  "total": 800,
  "dead": [],
  "results": [
@@ -658,9 +658,9 @@
   {
    "slug": "blastoff",
    "playUrl": "https://ranger-nf.itch.io/blastoff",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "blitz-tactics",
@@ -1827,9 +1827,9 @@
   {
    "slug": "flare",
    "playUrl": "https://dorkster.itch.io/flare-emscripten-version",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "flexboxfroggy",
@@ -1960,9 +1960,9 @@
   {
    "slug": "gaia-maker",
    "playUrl": "https://garkimasera.itch.io/gaia-maker",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "game-of-life-fight-to-the-death",
@@ -2114,9 +2114,9 @@
   {
    "slug": "gravity-shift",
    "playUrl": "https://ubejelly.itch.io/gravity-shift",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "green-vs-parking-space",
@@ -2184,9 +2184,9 @@
   {
    "slug": "hayan-mara",
    "playUrl": "https://vylod.itch.io/hm",
-   "ok": true,
-   "status": 302,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "heal-the-world",
@@ -2681,9 +2681,9 @@
   {
    "slug": "keepyoursheep",
    "playUrl": "https://vmikhav.itch.io/keep-your-sheep",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "kharos",
@@ -2842,9 +2842,9 @@
   {
    "slug": "little-spy",
    "playUrl": "https://wimpress.itch.io/little-spy",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "littlejsworld",
@@ -2940,9 +2940,9 @@
   {
    "slug": "lowrezjam2024motionparadox",
    "playUrl": "https://constance012.itch.io/motion-paradox",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "luanti",
@@ -3073,9 +3073,9 @@
   {
    "slug": "mi-game",
    "playUrl": "https://hamschter-hsb.itch.io/pizzadelivery",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "miami-mice",
@@ -3696,9 +3696,9 @@
   {
    "slug": "project-ascent",
    "playUrl": "https://p4inz-code.itch.io/project-ascent",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "project4d",
@@ -4173,9 +4173,9 @@
   {
    "slug": "satirogue",
    "playUrl": "https://tetrismckenna.itch.io/satirogue",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "sauerbraten",

@@ -2,8 +2,17 @@ import { useMemo, useState } from 'react';
 import links from '../../data/links.json';
 import { games } from '../lib/catalogue';
 import { href } from '../lib/router';
+import { screenStats } from '../lib/screens';
 
 const REPO = 'https://github.com/opencodepers/gamehub';
+
+const BUCKET_LABEL: Record<string, string> = {
+  'stays on a menu': 'stay on a title or menu screen',
+  'loads forever': 'load forever',
+  'blocked by a consent wall': 'sit behind a consent wall',
+  'no canvas': 'show no game canvas',
+  'only a link out': 'only link out to the game',
+};
 
 export function AboutPage() {
   const [query, setQuery] = useState('');
@@ -13,6 +22,8 @@ export function AboutPage() {
     if (!q) return sorted;
     return sorted.filter((game) => `${game.title} ${game.licence} ${game.repo}`.toLowerCase().includes(q));
   }, [query, sorted]);
+
+  const stats = useMemo(() => screenStats(), []);
 
   const licences = useMemo(() => {
     const counts = new Map<string, number>();
@@ -45,6 +56,17 @@ export function AboutPage() {
           <p>
             Links last checked on {new Date(links.checkedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
             : {links.live} of {links.total} play pages answered. The check runs from <code>tools/check/links.mjs</code>.
+          </p>
+          <p>
+            Pictures: {stats.real} of {stats.total} cards show a real play field. The other {stats.fallback}{' '}
+            show the designed fallback tile:{' '}
+            {stats.buckets.map(({ bucket, count }, index) => (
+              <span key={bucket}>
+                {index > 0 ? ', ' : ''}
+                {count} {BUCKET_LABEL[bucket]}
+              </span>
+            ))}
+            . The capture pass records one reason per card in <code>data/screens.json</code>.
           </p>
           <p>
             The catalogue code is MIT licensed. The games are not: each one keeps its own licence, shown

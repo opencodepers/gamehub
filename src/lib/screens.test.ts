@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import games from '../../data/games.json';
 import screens from '../../data/screens.json';
+import { MENU_BUCKETS, menuBucket, screenStats } from './screens';
 
 /**
  * Every card must have a reviewed screenshot. `data/screens.json` records the
@@ -35,6 +36,26 @@ describe('screenshot decisions', () => {
       expect(LIVE.has(row.status)).toBe(true);
       expect(row.reason.length).toBeGreaterThan(3);
     }
+  });
+
+  it('gives every menu row a reason that says why it stayed a menu', () => {
+    // The capture pass records one short reason per card. Hand-written notes
+    // from earlier passes must still fold into one of the five buckets.
+    const allowed = new Set<string>(MENU_BUCKETS);
+    const bad = rows
+      .filter((row) => row.status === 'menu')
+      .filter((row) => !allowed.has(menuBucket(row.reason)) || row.reason.trim().length === 0)
+      .map((row) => `${row.slug}: ${row.reason}`);
+    expect(bad).toEqual([]);
+  });
+
+  it('counts real shots and fallback tiles for the About page', () => {
+    const stats = screenStats();
+    expect(stats.total).toBe(games.length);
+    expect(stats.real + stats.fallback).toBe(stats.total);
+    expect(stats.buckets.reduce((sum, entry) => sum + entry.count, 0)).toBe(stats.fallback);
+    // The whole point of the capture pass: most cards show a real play field.
+    expect(stats.real).toBeGreaterThanOrEqual(500);
   });
 
   it('has one row per slug and prints the totals', () => {
