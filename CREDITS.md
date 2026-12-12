@@ -4,7 +4,7 @@ GameHub is a catalogue. Every game here was made by other people and stays under
 The table lists each game with the licence recorded in `data/games.json` and the source repository.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 1431.
+Games: 1432.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -1151,6 +1151,7 @@ Games: 1431.
 | Space4 | MIT | [Jorger/Space4](https://github.com/Jorger/Space4) |
 | SpaceCadetPinball | MIT | [k4zmu2a/SpaceCadetPinball.git](https://github.com/k4zmu2a/SpaceCadetPinball.git) |
 | SPACECRAFT | MIT | [tricsi/spacecraft](https://github.com/tricsi/spacecraft) |
+| Spacecraft Game | MIT | [danialdezfouli/spacecraft-game](https://github.com/danialdezfouli/spacecraft-game) |
 | Spaceducts | MIT | [js13kGames/spaceducts](https://github.com/js13kGames/spaceducts) |
 | Spaceinvader | MIT | [FranciscoKnebel/spaceinvader](https://github.com/FranciscoKnebel/spaceinvader) |
 | SpaceMiner | MIT | [mrbid/SpaceMiner](https://github.com/mrbid/SpaceMiner) |

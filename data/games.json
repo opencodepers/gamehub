@@ -23691,6 +23691,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "spacecraft-game",
+    "title": "Spacecraft Game",
+    "pitch": "Amazing Spacecraft - Vanilla JS browser game",
+    "description": "Amazing Spacecraft - Vanilla JS browser game. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "space"
+    ],
+    "repo": "https://github.com/danialdezfouli/spacecraft-game",
+    "licence": "MIT",
+    "playUrl": "https://spacecraft.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/spacecraft-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "spaceducts",
     "title": "Spaceducts",
     "pitch": "SpaceDucts!",
