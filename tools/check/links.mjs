@@ -45,7 +45,14 @@ async function check(url) {
 }
 
 async function main() {
-  const games = JSON.parse(fs.readFileSync('data/games.json', 'utf8'));
+  const all = JSON.parse(fs.readFileSync('data/games.json', 'utf8'));
+  // --only <file.json> checks just the slugs listed there, for a new batch.
+  // A partial run never writes data/links.json, which the About page reads.
+  const onlyArg = process.argv.find((arg) => arg.startsWith('--only='));
+  const only = onlyArg
+    ? new Set(JSON.parse(fs.readFileSync(onlyArg.slice('--only='.length), 'utf8')).map((item) => (typeof item === 'string' ? item : item.slug)))
+    : null;
+  const games = only ? all.filter((game) => only.has(game.slug)) : all;
   const results = new Array(games.length);
   let cursor = 0;
 
@@ -74,12 +81,14 @@ async function main() {
   const checkedAt = new Date().toISOString();
   fs.mkdirSync('tools/check/out', { recursive: true });
   fs.writeFileSync('tools/check/out/links-report.json', `${JSON.stringify({ checkedAt, total: games.length, dead, results }, null, 1)}\n`);
-  fs.writeFileSync(
-    'data/links.json',
-    `${JSON.stringify({ checkedAt, total: games.length, live: games.length - dead.length, dead: dead.map((d) => d.slug) }, null, 2)}\n`,
-  );
+  if (!only) {
+    fs.writeFileSync(
+      'data/links.json',
+      `${JSON.stringify({ checkedAt, total: games.length, live: games.length - dead.length, dead: dead.map((d) => d.slug) }, null, 2)}\n`,
+    );
+  }
 
-  console.log(`checked ${games.length}, live ${games.length - dead.length}, dead ${dead.length}, rate limited ${limited.length}`);
+  console.log(`${only ? 'new games only: ' : ''}checked ${games.length}, live ${games.length - dead.length}, dead ${dead.length}, rate limited ${limited.length}`);
   for (const item of dead.slice(0, 20)) console.log(`  dead: ${item.slug} (${item.status}) ${item.playUrl}`);
   if (dead.length > 20) console.log(`  ... and ${dead.length - 20} more in tools/check/out/links-report.json`);
 }

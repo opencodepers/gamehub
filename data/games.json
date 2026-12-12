@@ -105,6 +105,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "13-drums",
+    "title": "13 Drums",
+    "pitch": "A cozy little game set in the 13th century of North America",
+    "description": "A cozy little game set in the 13th century of North America. js13kGames 2023, by Justin Sullard. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/justinsullard/js13kgames2023",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/13-drums",
+    "embed": true,
+    "thumbnail": "shots/13-drums.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "13-low",
+    "title": "13% LOW",
+    "pitch": "This game illustrates the chaos of charging cables when your phone’s battery is running low",
+    "description": "This game illustrates the chaos of charging cables when your phone’s battery is running low. js13kGames 2024, by Marvin. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/WMAR-9/2024-JS13K",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/13-low",
+    "embed": true,
+    "thumbnail": "shots/13-low.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "13-samurai",
     "title": "13 Samurai",
     "pitch": "Lead a band of thirteen samurai through a dark battlefield.",
@@ -122,6 +162,26 @@
     "embed": true,
     "thumbnail": "shots/13-samurai.webp",
     "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "13-squared",
+    "title": "13 Squared",
+    "pitch": "We need help",
+    "description": "We need help. See, people don’t like the #13. They seem to be a little… stitious. We’ll need to blow up all the #13s we have. But. js13kGames 2024, by Thomas Brown. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/thbrown/13-squared",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/13-squared",
+    "embed": true,
+    "thumbnail": "shots/13-squared.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -162,6 +222,26 @@
     "embed": false,
     "thumbnail": "shots/13kars.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "13kb-404",
+    "title": "13kb-404",
+    "pitch": "Find the blue light",
+    "description": "Find the blue light. js13kGames 2020, by mrdoob. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/mrdoob/13kb-404",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/13kb-404",
+    "embed": true,
+    "thumbnail": "shots/13kb-404.webp",
+    "year": 2020,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -539,6 +619,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "404-rhythm-not-found",
+    "title": "404 Rhythm not found",
+    "pitch": "Dance robot dance!",
+    "description": "Dance robot dance! Find the rhythm within your circuits and beat the five super P.U.L.S.E. robot masters in head to head dance sta. js13kGames 2020, by Giovanny Beltrán. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/slashman/js13k2020",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/404-rhythm-not-found",
+    "embed": true,
+    "thumbnail": "shots/404-rhythm-not-found.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "404-search-for-the-missing-pages",
     "title": "404: Search for the Missing Pages",
     "pitch": "Search a small world for the pages that went missing.",
@@ -766,6 +866,26 @@
     "embed": true,
     "thumbnail": "shots/a-kings-journey-chapter-3-trapped-poisoned.webp",
     "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "a-ship-in-time",
+    "title": "A ship in time",
+    "pitch": "A action game from js13kGames 2019",
+    "description": "Oh no ! Your ship is trapped in a parallel dimension, where it is going back in time ! Instead of gaining upgrade and becoming mor. js13kGames 2019, by dodormeur. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/dodormeur/js13k2019",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/a-ship-in-time",
+    "embed": true,
+    "thumbnail": "shots/a-ship-in-time.webp",
+    "year": 2019,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -1329,6 +1449,26 @@
     "embed": true,
     "thumbnail": "shots/alien-war-begins.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "alley-cat-noir",
+    "title": "Alley Cat Noir",
+    "pitch": "Welcome to the Alley Cat Noir",
+    "description": "Welcome to the Alley Cat Noir. js13kGames 2025, by Justin Sullard. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/justinsullard/js13kgames2025",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/alley-cat-noir",
+    "embed": true,
+    "thumbnail": "shots/alley-cat-noir.webp",
+    "year": 2025,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -1910,6 +2050,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "astroach",
+    "title": "Astroach",
+    "pitch": "“Astroach” is a speedy action game in which you fight on 4x4 tiles",
+    "description": "“Astroach” is a speedy action game in which you fight on 4x4 tiles. js13kGames 2021, by Won Gyo Seo. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Shubidumdu/astroach-13kjs",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/astroach",
+    "embed": true,
+    "thumbnail": "shots/astroach.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "astrorunner",
     "title": "AstroRunner",
     "pitch": "GMTK 2024. A spaceship escape game. Avoid obstacles and fly as long as you can…",
@@ -2088,6 +2248,26 @@
     "embed": true,
     "thumbnail": "shots/aurora-manual.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "aurora-snap",
+    "title": "Aurora Snap",
+    "pitch": "You’ve been sent out into the wilderness to photograph the aurora borealis",
+    "description": "You’ve been sent out into the wilderness to photograph the aurora borealis. js13kGames 2024, by Jared York. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jaredyork/js13k-2024",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/aurora-snap",
+    "embed": true,
+    "thumbnail": "shots/aurora-snap.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -2419,6 +2599,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "back-to-earth",
+    "title": "Back to Earth",
+    "pitch": "DESTROY OR BE DESTROYED!",
+    "description": "DESTROY OR BE DESTROYED!. js13kGames 2019, by Matthew Diamant. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/matthewdiamant/back-to-earth",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/back-to-earth",
+    "embed": true,
+    "thumbnail": "shots/back-to-earth.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "back-to-exploration",
     "title": "Back to Exploration",
     "pitch": "A tiny game about heading back out into the unknown.",
@@ -2477,6 +2677,26 @@
     "embed": false,
     "thumbnail": "shots/back-to-space.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "back-to-the-80s",
+    "title": "Back to the 80s",
+    "pitch": "Move - WASD Avoid the rocks and hit the blue orbs for a psychedelic bonus!",
+    "description": "Move - WASD Avoid the rocks and hit the blue orbs for a psychedelic bonus!. js13kGames 2019, by Ed Lynch. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/EdLynch/JS13K-back-to-the-80s",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/back-to-the-80s",
+    "embed": true,
+    "thumbnail": "shots/back-to-the-80s.webp",
+    "year": 2019,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -2563,6 +2783,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "backlit-treasure-escape",
+    "title": "Backlit - Treasure Escape",
+    "pitch": "Backlit - The moon is lined up perfectly to solve the puzzles and bring back an ancient treasure, the Golden Scarab!",
+    "description": "Backlit - The moon is lined up perfectly to solve the puzzles and bring back an ancient treasure, the Golden Scarab!. js13kGames 2019, by Alex Swan. Open source under ISC.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/BoldBigflank/backlit-js13k-2019",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/backlit-treasure-escape",
+    "embed": true,
+    "thumbnail": "shots/backlit-treasure-escape.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "backout",
     "title": "Backout",
     "pitch": "Backout — a js13kGames 2019 game by @eguneys.",
@@ -2625,6 +2865,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "backshot-tactics",
+    "title": "Backshot Tactics",
+    "pitch": "Pick your ships and try to destroy your opponent 1 VS 1 tactical game Multiplayer online Elo based rankings Play VS a bot",
+    "description": "Pick your ships and try to destroy your opponent 1 VS 1 tactical game Multiplayer online Elo based rankings Play VS a bot. js13kGames 2019, by Antonio Salvati. Open source under MIT.",
+    "genre": "Strategy",
+    "tags": [
+      "strategy",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/salvan13/backshot-tactics",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/backshot-tactics",
+    "embed": true,
+    "thumbnail": "shots/backshot-tactics.webp",
+    "year": 2019,
+    "players": "multi",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "backspace-return-to-planet-figadore",
     "title": "Backspace Return To Planet Figadore",
     "pitch": "BACKSPACE - Return to planet Figadore — a js13kGames 2019 game by @picosonic.",
@@ -2641,6 +2901,26 @@
     "playUrl": "https://play.js13kgames.com/backspace-return-to-planet-figadore",
     "embed": true,
     "thumbnail": "shots/backspace-return-to-planet-figadore.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "backstabber-hero",
+    "title": "Backstabber Hero",
+    "pitch": "This is the story of the mysterious backstabber hero",
+    "description": "This is the story of the mysterious backstabber hero. js13kGames 2019, by Niklas Berg. Open source under MIT.",
+    "genre": "RPG",
+    "tags": [
+      "rpg",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/nkholski/backstabberhero",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/backstabber-hero",
+    "embed": true,
+    "thumbnail": "shots/backstabber-hero.webp",
     "year": 2019,
     "players": "single",
     "added": "2026-12-12"
@@ -2729,6 +3009,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "barry-in-space",
+    "title": "Barry In Space",
+    "pitch": "After Barry The Bird handled followers and haters last year, now he’s got to deal with alien haters in space",
+    "description": "After Barry The Bird handled followers and haters last year, now he’s got to deal with alien haters in space. js13kGames 2021, by Marco Fernandes. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/ZYXPlay/js13k-2021-entry",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/barry-in-space",
+    "embed": true,
+    "thumbnail": "shots/barry-in-space.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "bartender-en",
     "title": "Bartender",
     "pitch": "Serve cocktails to a cast of odd customers.",
@@ -2810,6 +3110,26 @@
     "year": 2017,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "be-the-wind",
+    "title": "Be The Wind!",
+    "pitch": "Just be the wind!",
+    "description": "Just be the wind! Glitch of the nature is waiting for these leaves :). js13kGames 2016, by Viktor Uhryn. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/vik-13/bethewind",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/be-the-wind",
+    "embed": true,
+    "thumbnail": "shots/be-the-wind.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "beachy-beachy-ball",
@@ -2972,6 +3292,26 @@
     "embed": true,
     "thumbnail": "shots/big-bang-incremental.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "big-fish",
+    "title": "Big Fish",
+    "pitch": "Become the biggest fish in the pond",
+    "description": "Become the biggest fish in the pond. js13kGames 2019, by Mark Racette. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/mracette/big-fish",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/big-fish",
+    "embed": true,
+    "thumbnail": "shots/big-fish.webp",
+    "year": 2019,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -3249,6 +3589,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "black-cat-detective-agency",
+    "title": "Black Cat Detective Agency",
+    "pitch": "You’re a detective at the Black Cat Detective Agency: don’t even think about crossing us!",
+    "description": "You’re a detective at the Black Cat Detective Agency: don’t even think about crossing us!. js13kGames 2025, by Sarah Hubschman. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/githubschman/js13k-githubschman",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/black-cat-detective-agency",
+    "embed": true,
+    "thumbnail": "shots/black-cat-detective-agency.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "black-cat-on-a-hot-tin-roof",
     "title": "Black Cat ON A Hot Tin Roof",
     "pitch": "Black Cat on a Hot Tin Roof — a js13kGames 2025 game by @tricsi",
@@ -3370,6 +3730,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "blade-gunner",
+    "title": "Blade Gunner",
+    "pitch": "You’re a Blade Gunner, chasing down glitchy androids before they inflict casualties amongst civilians",
+    "description": "You’re a Blade Gunner, chasing down glitchy androids before they inflict casualties amongst civilians. js13kGames 2016, by Jerome Lecomte. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/herebefrogs/bladegunner",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/blade-gunner",
+    "embed": true,
+    "thumbnail": "shots/blade-gunner.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "blast-13-kilobytes",
     "title": "Blast 13 Kilobytes",
     "pitch": "Blast 13 kilobytes — a js13kGames 2014 game by @mvasilkov.",
@@ -3430,6 +3810,26 @@
     "thumbnail": "shots/blastoff.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "blinker",
+    "title": "Blinker",
+    "pitch": "You are lost in space!",
+    "description": "You are lost in space!. js13kGames 2021, by Jose Barrientos. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/ClassicalJo/blinker13",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/blinker",
+    "embed": true,
+    "thumbnail": "shots/blinker.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "blitz-tactics",
@@ -4199,6 +4599,26 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "cable-in-forest",
+    "title": "Cable in forest",
+    "pitch": "Route the cable over forest",
+    "description": "Route the cable over forest. js13kGames 2018, by Eprincev Egor. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/eprincev-egor/wood",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/cable-in-forest",
+    "embed": true,
+    "thumbnail": "shots/cable-in-forest.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "cadenza",
     "title": "Cadenza",
     "pitch": "Name the composer from a short classical music clip.",
@@ -4367,6 +4787,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "cardice",
+    "title": "Cardice",
+    "pitch": "Cardice is a roguelike deck building game",
+    "description": "Cardice is a roguelike deck building game. js13kGames 2020, by Jonathan Vallet. Open source under ISC.",
+    "genre": "Simulation",
+    "tags": [
+      "simulation",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/jonathan-vallet/js13k-2020",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/cardice",
+    "embed": true,
+    "thumbnail": "shots/cardice.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "cards-n-castles",
     "title": "Cards N Castles",
     "pitch": "Medieval strategy autobattling deckbuilder",
@@ -4470,6 +4910,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "casual-crusade",
+    "title": "Casual Crusade",
+    "pitch": "Use your deck of tiles to build a path covering all the lands spreading the good word while also pillaging some rewards as additio",
+    "description": "Use your deck of tiles to build a path covering all the lands spreading the good word while also pillaging some rewards as additio. js13kGames 2023, by Antti Haavikko. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/anttihaavikko/casual-crusade",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/casual-crusade",
+    "embed": true,
+    "thumbnail": "shots/casual-crusade.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "cat-apult",
     "title": "Cat-apult",
     "pitch": "Launch cats from a catapult and hit the target.",
@@ -4489,6 +4949,26 @@
     "year": 2025,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "cat-astrophe",
+    "title": "Cat-astrophe",
+    "pitch": "Welcome to Cat-astrophe!",
+    "description": "Welcome to Cat-astrophe!. js13kGames 2025, by Filip Paulů. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/ingSlonik/cat-astrophe",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/cat-astrophe",
+    "embed": true,
+    "thumbnail": "shots/cat-astrophe.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "cat-goric-escape-from-the-warp-chamber",
@@ -4651,6 +5131,26 @@
     "embed": true,
     "thumbnail": "shots/catch-the-signal.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "catculus",
+    "title": "Catculus",
+    "pitch": "Catculus puts your maths skills and memory to the test!",
+    "description": "Catculus puts your maths skills and memory to the test!. js13kGames 2025, by Antti Haavikko. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/anttihaavikko/catculus",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/catculus",
+    "embed": true,
+    "thumbnail": "shots/catculus.webp",
+    "year": 2025,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -5173,6 +5673,26 @@
     "embed": false
   },
   {
+    "slug": "clawdia",
+    "title": "Clawdia",
+    "pitch": "🐾 Clawdia: The Meanest Cat Around 🐾 Objectives; 🐈‍⬛ You are Clawdia",
+    "description": "🐾 Clawdia: The Meanest Cat Around 🐾 Objectives; 🐈‍⬛ You are Clawdia. js13kGames 2025, by Shauna Lynch. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/lynchbyte/js13k_Clawdia",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/clawdia",
+    "embed": true,
+    "thumbnail": "shots/clawdia.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "clawz",
     "title": "Clawz",
     "pitch": "CLAWZ — a js13kGames 2025 game by @fdoganis",
@@ -5230,6 +5750,26 @@
     "embed": true,
     "thumbnail": "shots/clickerultimategithubio.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "clone-not-found",
+    "title": "Clone not found",
+    "pitch": "The teleportation pad is broken and the clones won’t move unless all of their friends are brought back",
+    "description": "The teleportation pad is broken and the clones won’t move unless all of their friends are brought back. js13kGames 2020, by Sergiu Lucutar. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/sergiulucutar/js15KGames2020",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/clone-not-found",
+    "embed": true,
+    "thumbnail": "shots/clone-not-found.webp",
+    "year": 2020,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -5643,6 +6183,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "coup-ahoo",
+    "title": "Coup Ahoo",
+    "pitch": "You’re finally fed up with your fleet and their incompetence",
+    "description": "You’re finally fed up with your fleet and their incompetence. js13kGames 2024, by Antti Haavikko. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/anttihaavikko/js13k-2024",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/coup-ahoo",
+    "embed": true,
+    "thumbnail": "shots/coup-ahoo.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "covid-fighters",
     "title": "Covid Fighters",
     "pitch": "Fight the virus in a small canvas game.",
@@ -5761,6 +6321,26 @@
     "embed": true,
     "thumbnail": "shots/crater-space.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "crusaders-and-their-journeys",
+    "title": "Crusaders and their Journeys",
+    "pitch": "Move up: W / ↑ Move right: D / → Move down: S / ↓ Move left: A / ← Fire: Left mouse button (🖰)",
+    "description": "Move up: W / ↑ Move right: D / → Move down: S / ↓ Move left: A / ← Fire: Left mouse button (🖰). js13kGames 2023, by Roman Miniv. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/RomanMiniv/js13k-2023-Crusaders-and-their-Journeys",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/crusaders-and-their-journeys",
+    "embed": true,
+    "thumbnail": "shots/crusaders-and-their-journeys.webp",
+    "year": 2023,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -5988,6 +6568,26 @@
     "playUrl": "https://play.js13kgames.com/dante",
     "embed": true,
     "thumbnail": "shots/dante.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "dantes-dev-hell",
+    "title": "Dante's Dev Hell",
+    "pitch": "In this addictive game, you are Dante, a developer who died and went to the Developer’s Hell",
+    "description": "In this addictive game, you are Dante, a developer who died and went to the Developer’s Hell. js13kGames 2022, by Michel Sabchuk. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/michelts/dante-dev-hell",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/dantes-dev-hell",
+    "embed": true,
+    "thumbnail": "shots/dantes-dev-hell.webp",
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
@@ -6239,6 +6839,26 @@
     "thumbnail": "shots/death-hole.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "death-march",
+    "title": "Death March",
+    "pitch": "In Death Match the goal is to clear as many rows and columns as possible using as less movements as possible",
+    "description": "In Death Match the goal is to clear as many rows and columns as possible using as less movements as possible. js13kGames 2022, by Jorge Rubiano. Open source under MIT.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Jorger/deathmatch-online",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/death-march",
+    "embed": true,
+    "thumbnail": "shots/death-march.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "death-rider",
@@ -6647,6 +7267,26 @@
     "embed": true,
     "thumbnail": "shots/digger.webp",
     "year": 2015,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "dinner-for-two",
+    "title": "Dinner for Two",
+    "pitch": "Time to set the table!",
+    "description": "Time to set the table!. js13kGames 2025, by Feenposhleen. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Feenposhleen/js13k25",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/dinner-for-two",
+    "embed": true,
+    "thumbnail": "shots/dinner-for-two.webp",
+    "year": 2025,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -7063,6 +7703,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "dragoom",
+    "title": "Dragoom",
+    "pitch": "Enter the world of Dragoom, where fire-breathing dragons rule the skies and towns blaze in roaring flames!",
+    "description": "Enter the world of Dragoom, where fire-breathing dragons rule the skies and towns blaze in roaring flames!. js13kGames 2023, by Zachary Rankin. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/cityscapedview/noodle",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/dragoom",
+    "embed": true,
+    "thumbnail": "shots/dragoom.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "dream-arcade",
     "title": "Dream Arcade",
     "pitch": "Three small arcade modes in one demo.",
@@ -7393,6 +8053,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "edge-not-found",
+    "title": "Edge Not Found",
+    "pitch": "Edge Not Found is a Sokoban-style puzzle game set on an infinitely repeating grid",
+    "description": "Edge Not Found is a Sokoban-style puzzle game set on an infinitely repeating grid. js13kGames 2020, by Tom Hermans. Open source under MIT.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Auroriax/js13k-2020",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/edge-not-found",
+    "embed": true,
+    "thumbnail": "shots/edge-not-found.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "egui",
     "title": "Egui",
     "pitch": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native",
@@ -7470,6 +8150,26 @@
     "playUrl": "https://play.js13kgames.com/elematter",
     "embed": true,
     "thumbnail": "shots/elematter.webp",
+    "year": 2014,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "element-war",
+    "title": "Element War",
+    "pitch": "In the future elements are rare and it is your mission to collect those that are needed by your planet",
+    "description": "In the future elements are rare and it is your mission to collect those that are needed by your planet. js13kGames 2014, by John Kilmister. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/blueboxes/JS13K-2014",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/element-war",
+    "embed": true,
+    "thumbnail": "shots/element-war.webp",
     "year": 2014,
     "players": "single",
     "added": "2026-12-12"
@@ -7682,6 +8382,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "employee-not-found",
+    "title": "Employee Not Found",
+    "pitch": "Deliver mail as a mail delivery office robot!",
+    "description": "Deliver mail as a mail delivery office robot!. js13kGames 2020, by jayther. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jayther/js13k-2020-404",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/employee-not-found",
+    "embed": true,
+    "thumbnail": "shots/employee-not-found.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "end-of-the-line",
     "title": "end of the line",
     "pitch": "2D Unity platformer made for the GMTK 2021 game jam",
@@ -7886,6 +8606,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "escape-from-flip-city",
+    "title": "Escape from Flip City",
+    "pitch": "The Monochromist party won in Flip red-blue city",
+    "description": "The Monochromist party won in Flip red-blue city. js13kGames 2015, by GameAlchemist. Open source under MIT.",
+    "genre": "Strategy",
+    "tags": [
+      "strategy",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/gamealchemist/Escape",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/escape-from-flip-city",
+    "embed": true,
+    "thumbnail": "shots/escape-from-flip-city.webp",
+    "year": 2015,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "escape-or-die",
     "title": "escape-or-die",
     "pitch": "escape-or-die is a 13 kB js13kGames 2022 entry by @hjplumtree and @ryusiin.",
@@ -7965,6 +8705,46 @@
     "playUrl": "https://quinten.github.io/euphrosine-wants-ten-dots",
     "embed": true,
     "thumbnail": "shots/euphrosine-wants-ten-dots.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "every-alien-loves-404",
+    "title": "Every Alien Loves 404",
+    "pitch": "===== Game Background ===== You are an alien visiting the Earth",
+    "description": "===== Game Background ===== You are an alien visiting the Earth. js13kGames 2020, by Wenli Zhang. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/devyumao/js13k-every-alien-loves-404",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/every-alien-loves-404",
+    "embed": true,
+    "thumbnail": "shots/every-alien-loves-404.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "evil-glitch",
+    "title": "Evil Glitch",
+    "pitch": "Strange glitches appear in your dimension, could you stop them to assimilate your world?",
+    "description": "Strange glitches appear in your dimension, could you stop them to assimilate your world?. js13kGames 2016, by Giovanny Beltrán. Open source under ISC.",
+    "genre": "Simulation",
+    "tags": [
+      "simulation",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/agar3s/devil-glitches",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/evil-glitch",
+    "embed": true,
+    "thumbnail": "shots/evil-glitch.webp",
     "year": 2016,
     "players": "single",
     "added": "2026-12-12"
@@ -8193,6 +8973,26 @@
     "year": 2016,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "fall-back-hero",
+    "title": "FALL BACK HERO",
+    "pitch": "In 2091 a meteor landed on earth, and an alien lifeform appeared with it",
+    "description": "In 2091 a meteor landed on earth, and an alien lifeform appeared with it. js13kGames 2019, by Csaba Csecskedi. Open source under MIT.",
+    "genre": "Simulation",
+    "tags": [
+      "simulation",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/tricsi/back",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/fall-back-hero",
+    "embed": true,
+    "thumbnail": "shots/fall-back-hero.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "fall-down",
@@ -8590,6 +9390,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "final-lift",
+    "title": "Final Lift",
+    "pitch": "You’ve awoken in a strange elevator that doesn’t seem to indicate what floor it is on",
+    "description": "You’ve awoken in a strange elevator that doesn’t seem to indicate what floor it is on. js13kGames 2024, by Daniel Whiffing. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/dwhiffing/final-lift-js13k",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/final-lift",
+    "embed": true,
+    "thumbnail": "shots/final-lift.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "find-all-pages",
     "title": "find-all-pages",
     "pitch": "Follow the arrows and find every page in the grid.",
@@ -8814,6 +9634,26 @@
     "embed": true,
     "thumbnail": "shots/flappy-bird-ai.webp",
     "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "flappy-box",
+    "title": "Flappy Box",
+    "pitch": "Control the Box in this hostile strange world of his",
+    "description": "Control the Box in this hostile strange world of his. js13kGames 2015, by Matei Copot. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/towc/flappyBox",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/flappy-box",
+    "embed": true,
+    "thumbnail": "shots/flappy-box.webp",
+    "year": 2015,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9068,6 +9908,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "fort-knight",
+    "title": "Fort Knight",
+    "pitch": "WASD / Arrows to move Attack with Spacebar or Left Mouse Button (Hold to charge up) Change weapon with number keys 1 to 4 or click",
+    "description": "WASD / Arrows to move Attack with Spacebar or Left Mouse Button (Hold to charge up) Change weapon with number keys 1 to 4 or click. js13kGames 2023, by Ryan Tyler. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/tyler6699/js13k2023",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/fort-knight",
+    "embed": true,
+    "thumbnail": "shots/fort-knight.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "fortify",
     "title": "Fortify",
     "pitch": "Place walls and blocks to keep Teddy safe from incoming hazards.",
@@ -9249,6 +10109,26 @@
     "embed": true,
     "thumbnail": "shots/fri3.webp",
     "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "friendly-alien",
+    "title": "Friendly Alien",
+    "pitch": "You are a friendly alien who helps human",
+    "description": "You are a friendly alien who helps human. js13kGames 2018, by Duke Tran. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/ducmtran/js13k-2018",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/friendly-alien",
+    "embed": true,
+    "thumbnail": "shots/friendly-alien.webp",
+    "year": 2018,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9600,6 +10480,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "gecko-blaster",
+    "title": "Gecko Blaster",
+    "pitch": "Mile 13 in the Desert of Doom is feared by all Geckos",
+    "description": "Mile 13 in the Desert of Doom is feared by all Geckos. js13kGames 2024, by Eoin McGrath. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/eoinmcg/gecko",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/gecko-blaster",
+    "embed": true,
+    "thumbnail": "shots/gecko-blaster.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "generic-space-shooter",
     "title": "Generic Space Shooter",
     "pitch": "A HTML5, javascript browser game",
@@ -9657,6 +10557,46 @@
     "embed": true,
     "thumbnail": "shots/geoguessr-clone.webp",
     "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "get-back-up",
+    "title": "Get Back Up",
+    "pitch": "Help the egg get back up the tree",
+    "description": "Help the egg get back up the tree. js13kGames 2019, by David Durham. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/daviddurham/back-up",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/get-back-up",
+    "embed": true,
+    "thumbnail": "shots/get-back-up.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "get-gerry-home",
+    "title": "Get Gerry Home",
+    "pitch": "Gerry is a tiny green man in a maze of villains, but all he wants to do is get home to his family",
+    "description": "Gerry is a tiny green man in a maze of villains, but all he wants to do is get home to his family. js13kGames 2017, by Jacob Gardner. Open source under ISC.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jacobgardner/js13k",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/get-gerry-home",
+    "embed": true,
+    "thumbnail": "shots/get-gerry-home.webp",
+    "year": 2017,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9719,6 +10659,26 @@
     "embed": true,
     "thumbnail": "shots/gib.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "gibbonacci",
+    "title": "Gibbonacci",
+    "pitch": "Gibbonacci is an idle/incremental game about you getting bunch of monkeys to check numbers for you to find all that belong to Fibo",
+    "description": "Gibbonacci is an idle/incremental game about you getting bunch of monkeys to check numbers for you to find all that belong to Fibo. js13kGames 2023, by Martin Tale. Open source under MIT.",
+    "genre": "Idle",
+    "tags": [
+      "idle",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/martin-tale-archive/gibbonacci",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/gibbonacci",
+    "embed": true,
+    "thumbnail": "shots/gibbonacci.webp",
+    "year": 2023,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9801,6 +10761,66 @@
     "playUrl": "https://play.js13kgames.com/glitch-cube",
     "embed": true,
     "thumbnail": "shots/glitch-cube.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "glitch-hunters",
+    "title": "Glitch Hunters",
+    "pitch": "Glitchmonsters are trying to take over the world!",
+    "description": "Glitchmonsters are trying to take over the world!. js13kGames 2016, by peters. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/coding-monkey-business/glitch-hunters",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/glitch-hunters",
+    "embed": true,
+    "thumbnail": "shots/glitch-hunters.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "glitch-switcher",
+    "title": "Glitch Switcher",
+    "pitch": "A platformer where the platforms have glitched out; they’ve been tangled up with your movement controls!",
+    "description": "A platformer where the platforms have glitched out; they’ve been tangled up with your movement controls!. js13kGames 2016, by Kev Adsett. Open source under ISC.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/kevadsett/js13kgames2016",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/glitch-switcher",
+    "embed": true,
+    "thumbnail": "shots/glitch-switcher.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "glitch-wizard",
+    "title": "Glitch Wizard",
+    "pitch": "Our hero is the Glitch Wizard",
+    "description": "Our hero is the Glitch Wizard. js13kGames 2016, by Stephen Murray. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/spmurrayzzz/glitchwizard",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/glitch-wizard",
+    "embed": true,
+    "thumbnail": "shots/glitch-wizard.webp",
     "year": 2016,
     "players": "single",
     "added": "2026-12-12"
@@ -9906,6 +10926,26 @@
     "embed": true,
     "thumbnail": "shots/glyph-o-tron.webp",
     "year": 2015,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "gnomedom",
+    "title": "Gnomedom",
+    "pitch": "Lost in the land of the gnomes, only the tenacious will survive",
+    "description": "Lost in the land of the gnomes, only the tenacious will survive. js13kGames 2017, by Jordan Watkins. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jordanjwatkins/gnomedom",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/gnomedom",
+    "embed": true,
+    "thumbnail": "shots/gnomedom.webp",
+    "year": 2017,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -10324,6 +11364,26 @@
     "embed": true
   },
   {
+    "slug": "gunturion-shoot-the-purple-buildings",
+    "title": "Gunturion (Shoot the purple buildings)",
+    "pitch": "Strange phenomena has overtaken the city, rumour has it that there is a quarantine zone somewhere near the middle, but the route t",
+    "description": "Strange phenomena has overtaken the city, rumour has it that there is a quarantine zone somewhere near the middle, but the route t. js13kGames 2018, by Chris Glover. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/madmaw/gunturion",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/gunturion-shoot-the-purple-buildings",
+    "embed": true,
+    "thumbnail": "shots/gunturion-shoot-the-purple-buildings.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "hades-defence",
     "title": "Hades Defence",
     "pitch": "A js13kGames entry, Hades Defence",
@@ -10382,6 +11442,26 @@
     "embed": true,
     "thumbnail": "shots/hangman.webp",
     "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "hans-fixes-the-internet",
+    "title": "Hans Fixes the Internet",
+    "pitch": "Hans the Giants’ internet has broken Help the man from the ISP get to Hans’ giant house",
+    "description": "Hans the Giants’ internet has broken Help the man from the ISP get to Hans’ giant house. js13kGames 2018, by madmarcel. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/madmarcel/js13k2018",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/hans-fixes-the-internet",
+    "embed": true,
+    "thumbnail": "shots/hans-fixes-the-internet.webp",
+    "year": 2018,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -10505,6 +11585,26 @@
     "embed": true,
     "thumbnail": "shots/heal-the-world.webp",
     "year": 2014,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "heart-of-the-gods",
+    "title": "Heart of the Gods",
+    "pitch": "In this game you take on the navy of the Underworld on the river Styx in your quest to destroy the very things that give the gods",
+    "description": "In this game you take on the navy of the Underworld on the river Styx in your quest to destroy the very things that give the gods. js13kGames 2022, by Benjamin Brown. Open source under MIT.",
+    "genre": "RPG",
+    "tags": [
+      "rpg",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/benjamin-t-brown/heart-of-the-gods",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/heart-of-the-gods",
+    "embed": true,
+    "thumbnail": "shots/heart-of-the-gods.webp",
+    "year": 2022,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -10774,6 +11874,26 @@
     "embed": false,
     "thumbnail": "shots/housefly.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "hoverla",
+    "title": "[Hoverla]",
+    "pitch": "A action game from js13kGames 2018",
+    "description": "No friends. No smartphones. No Internet. No one helps you. Just you and the mountain. Could you reach the peak? You can use only y. js13kGames 2018, by Viktor Uhryn. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/vik-13/hoverla",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/hoverla",
+    "embed": true,
+    "thumbnail": "shots/hoverla.webp",
+    "year": 2018,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -11104,6 +12224,26 @@
     "embed": false,
     "thumbnail": "shots/i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ibex",
+    "title": "IBEX",
+    "pitch": "The world is burning, Protect and Escort a group of wild ibex away from the inferno",
+    "description": "The world is burning, Protect and Escort a group of wild ibex away from the inferno. js13kGames 2014, by greweb. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/gre/ibex",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/ibex",
+    "embed": true,
+    "thumbnail": "shots/ibex.webp",
+    "year": 2014,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -11830,6 +12970,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "join-the-cubes",
+    "title": "Join the cubes",
+    "pitch": "Objectives: Connect all lighter blocks of the same color using darker blocks",
+    "description": "Objectives: Connect all lighter blocks of the same color using darker blocks. js13kGames 2021, by FoggyMist. Open source under MIT.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/FoggyMist/js13k_GITHUB",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/join-the-cubes",
+    "embed": true,
+    "thumbnail": "shots/join-the-cubes.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "js-15-puzzle",
     "title": "Fifteen Puzzle",
     "pitch": "Slide the numbered tiles back into order.",
@@ -12208,6 +13368,26 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "juan-vs-the-trump",
+    "title": "Juan vs. The Trump",
+    "pitch": "Our hero is Juan",
+    "description": "Our hero is Juan. His desires in life are simple: collect coins and stay alive. His lifelong rival is the Trump, who just likes to. js13kGames 2015, by Stephen Murray. Open source under MIT.",
+    "genre": "Simulation",
+    "tags": [
+      "simulation",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/spmurrayzzz/JuanVsTheTrump",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/juan-vs-the-trump",
+    "embed": true,
+    "thumbnail": "shots/juan-vs-the-trump.webp",
+    "year": 2015,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "juego-memorama-js-html5",
     "title": "Memorama",
     "pitch": "Flip the cards and match every pair.",
@@ -12413,6 +13593,26 @@
     "embed": true,
     "thumbnail": "shots/keep-calm.webp",
     "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "keep-online",
+    "title": "Keep online",
+    "pitch": "Destroy the enemy, keep online",
+    "description": "Destroy the enemy, keep online. js13kGames 2018, by langq235. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/langq235/keeponline",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/keep-online",
+    "embed": true,
+    "thumbnail": "shots/keep-online.webp",
+    "year": 2018,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -12624,6 +13824,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "kite-kaos",
+    "title": "Kite Kaos",
+    "pitch": "By the 13th century, the Taoist monks had made man-carrying kites into a common technology",
+    "description": "By the 13th century, the Taoist monks had made man-carrying kites into a common technology. js13kGames 2023, by Daniel Jeffery. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/d-jeffery/js13k2023-kitekaos",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/kite-kaos",
+    "embed": true,
+    "thumbnail": "shots/kite-kaos.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "kittens-crossing",
     "title": "Kittens Crossing",
     "pitch": "Kittens Crossing — a js13kGames 2025 game by @SamuelVanEgmond",
@@ -12828,6 +14048,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "labyrinth-vr-experience",
+    "title": "Labyrinth Vr Experience",
+    "pitch": "Back: In childhood many kids was playing labyrinths - thanks to books/magazines: “Back in time…” One of Greek mythology was about",
+    "description": "Back: In childhood many kids was playing labyrinths - thanks to books/magazines: “Back in time…” One of Greek mythology was about. js13kGames 2019, by Dawid Szadurski. Open source under ISC.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Nienormalny/labyrinth-game",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/labyrinth-vr-experience",
+    "embed": true,
+    "thumbnail": "shots/labyrinth-vr-experience.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "lambdahack-github-io",
     "title": "Lambdahack.github.io",
     "pitch": "The page where the JS version of the game runs from:",
@@ -12926,6 +14166,26 @@
     "embed": true,
     "thumbnail": "shots/last-unicorn.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "last-viking",
+    "title": "Last Viking",
+    "pitch": "The year is 1262",
+    "description": "The year is 1262. Iceland should be brought under Norwegian rule. For peace, they say. To replace the Gods by the Christian one, O. js13kGames 2023, by Sacer. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/sacerdev/last-viking",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/last-viking",
+    "embed": true,
+    "thumbnail": "shots/last-viking.webp",
+    "year": 2023,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -13134,6 +14394,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "legacy-of-space-travelers",
+    "title": "Legacy of Space Travelers",
+    "pitch": "Your goal is to reach your home planet",
+    "description": "Your goal is to reach your home planet. js13kGames 2017, by Thiago Romão Barcala. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/thiagorb/lost",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/legacy-of-space-travelers",
+    "embed": true,
+    "thumbnail": "shots/legacy-of-space-travelers.webp",
+    "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "lemmicorns",
     "title": "Lemmicorns",
     "pitch": "Lemmicorns — a js13kGames 2026 game by @DerBenniBanni",
@@ -13191,6 +14471,26 @@
     "embed": true,
     "thumbnail": "shots/lepricons-rush.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "librecraft",
+    "title": "LibreCraft",
+    "pitch": "LibreCraft is the liberation of the famous voxel game for all browsers",
+    "description": "LibreCraft is the liberation of the famous voxel game for all browsers. js13kGames 2019, by Indigo McDonald. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/psiie/13k-voxelcraft",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/librecraft",
+    "embed": true,
+    "thumbnail": "shots/librecraft.webp",
+    "year": 2019,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -13254,6 +14554,26 @@
     "embed": true,
     "thumbnail": "shots/lido-space.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "life-and-death",
+    "title": "life-and-death",
+    "pitch": "Will you survive or just let yourself go with the flow!",
+    "description": "Will you survive or just let yourself go with the flow!. js13kGames 2022, by aydinugur. Open source under ISC.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/aydinugur/life-and-death",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/life-and-death",
+    "embed": true,
+    "thumbnail": "shots/life-and-death.webp",
+    "year": 2022,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -13338,6 +14658,26 @@
     "year": 2017,
     "players": "both",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "liminal-gap-runner",
+    "title": "Liminal Gap Runner",
+    "pitch": "Welcome to the World of Liminal Gap",
+    "description": "Welcome to the World of Liminal Gap. js13kGames 2024, by Igor Khotin. Open source under ISC.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/invadium/liminal.13k",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/liminal-gap-runner",
+    "embed": true,
+    "thumbnail": "shots/liminal-gap-runner.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "linjat",
@@ -13525,6 +14865,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "logic-shooter",
+    "title": "Logic Shooter",
+    "pitch": "Logic Shooter is a game which you have to destroy the error that doesn’t allow the page to be found",
+    "description": "Logic Shooter is a game which you have to destroy the error that doesn’t allow the page to be found. js13kGames 2020, by Jorge Trad. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jorgetrad99/LogicShooter",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/logic-shooter",
+    "embed": true,
+    "thumbnail": "shots/logic-shooter.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "logicbot",
     "title": "LogicBot",
     "pitch": "Practise algorithmic thinking one level at a time.",
@@ -13567,6 +14927,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "lost-and-angry",
+    "title": "LOST AND ANGRY",
+    "pitch": "Getting lost in a multiverse makes me angry… would you help me get back home?",
+    "description": "Getting lost in a multiverse makes me angry… would you help me get back home?. js13kGames 2017, by Jesús Olmos. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jesusolmossanchez/lost_and_angry",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/lost-and-angry",
+    "embed": true,
+    "thumbnail": "shots/lost-and-angry.webp",
+    "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "lost-compass",
     "title": "Lost Compass",
     "pitch": "Turn the compass pieces on the board until the path points home.",
@@ -13583,6 +14963,26 @@
     "playUrl": "https://play.js13kgames.com/lost-compass",
     "embed": true,
     "thumbnail": "shots/lost-compass.webp",
+    "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "lost-cruise",
+    "title": "Lost Cruise",
+    "pitch": "Cruise is lost in the sea when it enters the black portal",
+    "description": "Cruise is lost in the sea when it enters the black portal. js13kGames 2017, by Gaurav Nanda. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/gauravmuk/lost-cruise-js13k17",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/lost-cruise",
+    "embed": true,
+    "thumbnail": "shots/lost-cruise.webp",
     "year": 2017,
     "players": "single",
     "added": "2026-12-12"
@@ -13770,6 +15170,26 @@
     "embed": true,
     "thumbnail": "shots/lost-robot.webp",
     "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "lost-soul",
+    "title": "Lost Soul",
+    "pitch": "Will you make it through the torment of hell in this bullet hell?",
+    "description": "Will you make it through the torment of hell in this bullet hell?. js13kGames 2017, by dodormeur. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/dodormeur/Lost-Soul",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/lost-soul",
+    "embed": true,
+    "thumbnail": "shots/lost-soul.webp",
+    "year": 2017,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -14059,6 +15479,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "magna-carta",
+    "title": "Magna Carta",
+    "pitch": "Try to fit all the given words on the provided space",
+    "description": "Try to fit all the given words on the provided space. js13kGames 2023, by Antti Haavikko. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/anttihaavikko/magna-carta",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/magna-carta",
+    "embed": true,
+    "thumbnail": "shots/magna-carta.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "maligna-kodera-classic",
     "title": "Maligna Kodera",
     "pitch": "A small puzzle prototype from Bevy Jam 7.",
@@ -14325,6 +15765,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "mavi",
+    "title": "Mavi",
+    "pitch": "Rhythm avoidance game, try to avoid cylinders",
+    "description": "Rhythm avoidance game, try to avoid cylinders. js13kGames 2022, by Emre Guneyler. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/eguneys/mavi-js2022",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/mavi",
+    "embed": true,
+    "thumbnail": "shots/mavi.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "mawlight",
     "title": "Mawlight",
     "pitch": "MawLight — a js13kGames 2026 game by @JustGibas",
@@ -14341,6 +15801,26 @@
     "embed": true,
     "thumbnail": "shots/mawlight.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "max-damage-crisis-mode",
+    "title": "Max Damage: Crisis Mode",
+    "pitch": "GAMEPLAY: Land on three or more enemies of the same color to trigger your planted bombs",
+    "description": "GAMEPLAY: Land on three or more enemies of the same color to trigger your planted bombs. js13kGames 2021, by Rob Louie. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/roblouie/max-damage-crisis-mode",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/max-damage-crisis-mode",
+    "embed": true,
+    "thumbnail": "shots/max-damage-crisis-mode.webp",
+    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -14362,6 +15842,26 @@
     "embed": true,
     "thumbnail": "shots/maxpayne-re.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "maz",
+    "title": "Maz",
+    "pitch": "Maze game with mutating monsters on clearing a level",
+    "description": "Maze game with mutating monsters on clearing a level. js13kGames 2016, by Chris Glover. Open source under ISC.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/madmaw/maz",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/maz",
+    "embed": true,
+    "thumbnail": "shots/maz.webp",
+    "year": 2016,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -14812,6 +16312,26 @@
     "playUrl": "https://play.js13kgames.com/midnight-paws",
     "embed": true,
     "thumbnail": "shots/midnight-paws.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "midnight-prowler",
+    "title": "Midnight Prowler",
+    "pitch": "A fast-paced, first-person shooter built with a custom raycasting engine in JavaScript",
+    "description": "A fast-paced, first-person shooter built with a custom raycasting engine in JavaScript. js13kGames 2025, by Liang-CH. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Liang-CH/Midnight-Prowler",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/midnight-prowler",
+    "embed": true,
+    "thumbnail": "shots/midnight-prowler.webp",
     "year": 2025,
     "players": "single",
     "added": "2026-12-12"
@@ -16230,6 +17750,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "offline-paradise",
+    "title": "Offline Paradise",
+    "pitch": "The world, a paradise, has gone offline; everything has become grey and dangerous",
+    "description": "The world, a paradise, has gone offline; everything has become grey and dangerous. js13kGames 2018, by Pim Schreurs. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/sirxemic/js13k-game",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/offline-paradise",
+    "embed": true,
+    "thumbnail": "shots/offline-paradise.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "offline-pizza",
     "title": "Offline Pizza",
     "pitch": "A js13kGames entry, Offline Pizza",
@@ -16246,6 +17786,46 @@
     "embed": false,
     "thumbnail": "shots/offline-pizza.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "offline-race",
+    "title": "Offline Race",
+    "pitch": "Offline Race is an online game where you have to defeat to your rival in a race to get connection",
+    "description": "Offline Race is an online game where you have to defeat to your rival in a race to get connection. js13kGames 2018, by Leandro del Olmo. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/ldoc/offline-race",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/offline-race",
+    "embed": true,
+    "thumbnail": "shots/offline-race.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "oggys-curse",
+    "title": "Oggy's Curse",
+    "pitch": "You are Oggy, a black cat caught in the middle of your witch master’s duels",
+    "description": "You are Oggy, a black cat caught in the middle of your witch master’s duels. js13kGames 2025, by Romain Arnaud. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Rominou34/oggys-curse",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/oggys-curse",
+    "embed": true,
+    "thumbnail": "shots/oggys-curse.webp",
+    "year": 2025,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -16749,6 +18329,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "overclockexe",
+    "title": "OVERCLOCK.EXE",
+    "pitch": "A action game from js13kGames 2016",
+    "description": "Yeesh! These bullet-hell shoot-em-ups are so crazy difficult! If only you could cheat by glitching out the game. Unlock the power. js13kGames 2016, by Andrew McPherson. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/ehgoodenough/overclock",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/overclockexe",
+    "embed": true,
+    "thumbnail": "shots/overclockexe.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "overrun",
     "title": "Overrun",
     "pitch": "Hold an arena against waves, teams and squad royale rounds.",
@@ -16851,6 +18451,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "pandemia",
+    "title": "Pandemia",
+    "pitch": "Pandemia is a zombie survival shooter game with Minecraft inspired graphics where you have to come through hordes of zombies in or",
+    "description": "Pandemia is a zombie survival shooter game with Minecraft inspired graphics where you have to come through hordes of zombies in or. js13kGames 2017, by satanas. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/satanas/pandemia",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/pandemia",
+    "embed": true,
+    "thumbnail": "shots/pandemia.webp",
+    "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "panzercorn",
     "title": "Panzercorn",
     "pitch": "Panzercorn — a js13kGames 2026 game by @csubagio",
@@ -16867,6 +18487,26 @@
     "embed": true,
     "thumbnail": "shots/panzercorn.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "paperback",
+    "title": "Paperback",
+    "pitch": "This is a platformer game, with the goal of saving the princess from the 13 vicious enemies",
+    "description": "This is a platformer game, with the goal of saving the princess from the 13 vicious enemies. js13kGames 2019, by Zalan Vegvari. Open source under ISC.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/zalan24/Paperback",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/paperback",
+    "embed": true,
+    "thumbnail": "shots/paperback.webp",
+    "year": 2019,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -17617,6 +19257,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "play-back",
+    "title": "Play Back",
+    "pitch": "Oh no, you’ve been kicked out of the castle!",
+    "description": "Oh no, you’ve been kicked out of the castle!. js13kGames 2019, by Chris Glover. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/madmaw/playback",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/play-back",
+    "embed": true,
+    "thumbnail": "shots/play-back.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "playload",
     "title": "playload",
     "pitch": "Share a whole game as a URL.",
@@ -18156,6 +19816,26 @@
     "embed": false
   },
   {
+    "slug": "push-back",
+    "title": "Push Back",
+    "pitch": "In Push Back you create currents to help the stranded boats get back to the mainland",
+    "description": "In Push Back you create currents to help the stranded boats get back to the mainland. js13kGames 2019, by Erik Sombroek. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/ErikSom/js13k-pushback",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/push-back",
+    "embed": true,
+    "thumbnail": "shots/push-back.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "put-back-the-toys",
     "title": "Put BACK the Toys",
     "pitch": "Tidy the room before anyone notices.",
@@ -18384,6 +20064,26 @@
     "year": 2026,
     "players": "multi",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "qress-sqace",
+    "title": "qress sqace",
+    "pitch": "This game works only in Google Chrome because I use Audio time to control animation (nobody should ever do that), sorry",
+    "description": "This game works only in Google Chrome because I use Audio time to control animation (nobody should ever do that), sorry. js13kGames 2021, by Tomáš Nesrovnal. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/nesro/js13k-2021-press-space",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/qress-sqace",
+    "embed": true,
+    "thumbnail": "shots/qress-sqace.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "quadrilactic",
@@ -19025,6 +20725,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "rebound",
+    "title": "Rebound",
+    "pitch": "Action RTS game in pixel art village world (This is Poland for sure - look at the cows!) This is duel game to be played by 2 playe",
+    "description": "Action RTS game in pixel art village world (This is Poland for sure - look at the cows!) This is duel game to be played by 2 playe. js13kGames 2019, by Michał Skowronek. Open source under ISC.",
+    "genre": "Simulation",
+    "tags": [
+      "simulation",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/coderitual/rebound",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/rebound",
+    "embed": true,
+    "thumbnail": "shots/rebound.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "red-billion",
     "title": "Red Billion",
     "pitch": "A small red world, a billion things to do in it.",
@@ -19124,6 +20844,46 @@
     "embed": false,
     "thumbnail": "shots/regravy.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "regresso",
+    "title": "Regresso",
+    "pitch": "Your ship wrecked in an unknown land",
+    "description": "Your ship wrecked in an unknown land. js13kGames 2019, by João Lopes. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/lopis/regresso",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/regresso",
+    "embed": true,
+    "thumbnail": "shots/regresso.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "repeewsenim",
+    "title": "Repeewsenim",
+    "pitch": "“Repeewsenim” is derived from the classic game of Minesweeper",
+    "description": "“Repeewsenim” is derived from the classic game of Minesweeper. js13kGames 2019, by Kushagra Gour. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/chinchang/js13k-2019",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/repeewsenim",
+    "embed": true,
+    "thumbnail": "shots/repeewsenim.webp",
+    "year": 2019,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -19479,6 +21239,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "riversed",
+    "title": "Riversed",
+    "pitch": "2D boat racing game, grab bonuses to mesmerize your opponents and be the first one to cross finish line",
+    "description": "2D boat racing game, grab bonuses to mesmerize your opponents and be the first one to cross finish line. js13kGames 2015, by Grzegorz Tańczyk. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/gtanczyk/riversed",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/riversed",
+    "embed": true,
+    "thumbnail": "shots/riversed.webp",
+    "year": 2015,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "road-the-game",
     "title": "Road The Game",
     "pitch": "Road: The Game — a js13kGames 2014 game by @TimPietrusky & @Mobilpadde",
@@ -19520,6 +21300,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "robin-of-thirteensley",
+    "title": "Robin of Thirteensley",
+    "pitch": "The year is Nineteen Seventy Thirteen",
+    "description": "The year is Nineteen Seventy Thirteen. js13kGames 2023, by Chris Subagio. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/csubagio/js13k-robin",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/robin-of-thirteensley",
+    "embed": true,
+    "thumbnail": "shots/robin-of-thirteensley.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "robo-galactic-shooter",
     "title": "Robo Galactic Shooter",
     "pitch": "Fly a robot ship and shoot through the galaxy.",
@@ -19537,6 +21337,26 @@
     "embed": true,
     "thumbnail": "shots/robo-galactic-shooter.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "robo-slayer-3000",
+    "title": "ROBO SLAYER 3000",
+    "pitch": "Imagine a game that’s half Halo 3, half Mario Kart 64, with a little bit of Minecraft mixed in",
+    "description": "Imagine a game that’s half Halo 3, half Mario Kart 64, with a little bit of Minecraft mixed in. js13kGames 2016, by Andy Fleming. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/andyfleming/js13k-game",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/robo-slayer-3000",
+    "embed": true,
+    "thumbnail": "shots/robo-slayer-3000.webp",
+    "year": 2016,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -20557,6 +22377,26 @@
     "embed": true
   },
   {
+    "slug": "shadow-of-the-keening-star",
+    "title": "Shadow of the Keening Star",
+    "pitch": "In this retro text-based puzzle adventure game, you’ve been led to an abandoned New England house by a mysterious letter",
+    "description": "In this retro text-based puzzle adventure game, you’ve been led to an abandoned New England house by a mysterious letter. js13kGames 2021, by Elliot Nelson. Open source under MIT.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/elliot-nelson/js13k-2021-keening-star",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/shadow-of-the-keening-star",
+    "embed": true,
+    "thumbnail": "shots/shadow-of-the-keening-star.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "shapeblocks",
     "title": "ShapeBlocks",
     "pitch": "Cut the shapes on the paper field into matching pieces.",
@@ -20615,6 +22455,26 @@
     "embed": true,
     "thumbnail": "shots/shapez.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "sharks-and-trains",
+    "title": "Sharks and Trains",
+    "pitch": "Sharks or Trains, your choice",
+    "description": "Sharks or Trains, your choice. js13kGames 2024, by bitwhirlpool. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/bitwhirlpool/Sharks",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/sharks-and-trains",
+    "embed": true,
+    "thumbnail": "shots/sharks-and-trains.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -20722,6 +22582,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "shooty-alien-game",
+    "title": "Shooty Alien Game",
+    "pitch": "Small game where you shoot aliens!",
+    "description": "Small game where you shoot aliens!. js13kGames 2020, by Niki Gawlik. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/nikigawlik/js13k2020",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/shooty-alien-game",
+    "embed": true,
+    "thumbnail": "shots/shooty-alien-game.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "shramkogsfpv",
     "title": "FPV Drone Sim",
     "pitch": "Fly a racing drone through a scanned building.",
@@ -20763,6 +22643,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "shuttledeck",
+    "title": "SHUTTLEDECK",
+    "pitch": "🚀🃏 SHUTTLEDECK 🃏🚀 is a game inspired by infinite-runners merged with deck-builders",
+    "description": "🚀🃏 SHUTTLEDECK 🃏🚀 is a game inspired by infinite-runners merged with deck-builders. js13kGames 2021, by Ariel Wexler. Open source under ISC.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/arikwex/space-js13k2021",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/shuttledeck",
+    "embed": true,
+    "thumbnail": "shots/shuttledeck.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "signal-decay",
     "title": "Signal Decay",
     "pitch": "A js13kGames entry, Signal Decay",
@@ -20779,6 +22679,26 @@
     "embed": false,
     "thumbnail": "shots/signal-decay.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "silent-network",
+    "title": "Silent network",
+    "pitch": "From blue to red, travel the network, but be careful, you can use path only once",
+    "description": "From blue to red, travel the network, but be careful, you can use path only once. js13kGames 2018, by Julien Laville. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Julien-laville/js13k2018",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/silent-network",
+    "embed": true,
+    "thumbnail": "shots/silent-network.webp",
+    "year": 2018,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -21405,6 +23325,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "space-force",
+    "title": "Space Force",
+    "pitch": "CONTROLS: Desktop: Move: WASD/QZSD/Arrows Shoot: Mouse/Space Mobile: -dual stick shooter style Move: Left side Shoot: Right side A",
+    "description": "CONTROLS: Desktop: Move: WASD/QZSD/Arrows Shoot: Mouse/Space Mobile: -dual stick shooter style Move: Left side Shoot: Right side A. js13kGames 2018, by Keith Karnage. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/KeithKarnage/SpaceForce",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/space-force",
+    "embed": true,
+    "thumbnail": "shots/space-force.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "space-game",
     "title": "Space Game",
     "pitch": "A js13kGames entry, Space Game",
@@ -21503,6 +23443,46 @@
     "embed": true,
     "thumbnail": "shots/space-invaders-reimagined.webp",
     "year": 2014,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "space-jam",
+    "title": "SPACE JAM",
+    "pitch": "You are the first to reach the planet Mixolydia, where the only resource is sound",
+    "description": "You are the first to reach the planet Mixolydia, where the only resource is sound. js13kGames 2021, by Mark Racette. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/mracette/space-jam",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/space-jam",
+    "embed": true,
+    "thumbnail": "shots/space-jam.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "space-refuel-service",
+    "title": "Space refuel service",
+    "pitch": "An abstract puzzle game",
+    "description": "An abstract puzzle game. js13kGames 2021, by Mohammed Saud. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/rottencandy/js13k2021",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/space-refuel-service",
+    "embed": true,
+    "thumbnail": "shots/space-refuel-service.webp",
+    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -21610,6 +23590,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "space-wizard-toast-spinning",
+    "title": "Space Wizard Toast Spinning",
+    "pitch": "Click or point and drag to cast magick on a spinning slice of toast!",
+    "description": "Click or point and drag to cast magick on a spinning slice of toast!. js13kGames 2019, by fatfisz. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/fatfisz/toast",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/space-wizard-toast-spinning",
+    "embed": true,
+    "thumbnail": "shots/space-wizard-toast-spinning.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "space4",
+    "title": "Space4",
+    "pitch": "In Space4 you must complete four meteorites to win",
+    "description": "In Space4 you must complete four meteorites to win. js13kGames 2021, by Jorge Rubiano. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Jorger/Space4",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/space4",
+    "embed": true,
+    "thumbnail": "shots/space4.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "spacecadetpinball",
     "title": "SpaceCadetPinball",
     "pitch": "Reverse engineering of 3D Pinball for Windows – Space Cadet",
@@ -21649,6 +23669,26 @@
     "year": 2017,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "spacecraft",
+    "title": "SPACECRAFT",
+    "pitch": "“Space, the final frontier” is your ultimate destination in SPACECRAFT",
+    "description": "“Space, the final frontier” is your ultimate destination in SPACECRAFT. js13kGames 2018, by Csaba Csecskedi. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/tricsi/spacecraft",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/spacecraft",
+    "embed": true,
+    "thumbnail": "shots/spacecraft.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "spaceducts",
@@ -21729,6 +23769,46 @@
     "embed": false,
     "thumbnail": "shots/spacepi.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "spaces-in-space",
+    "title": "Spaces in space",
+    "pitch": "A spaceship collects stars in outer space",
+    "description": "A spaceship collects stars in outer space. js13kGames 2021, by Mik39sch. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Mik39sch/js13kgames2021",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/spaces-in-space",
+    "embed": true,
+    "thumbnail": "shots/spaces-in-space.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "spaceship-resurrection",
+    "title": "Spaceship Resurrection",
+    "pitch": "Your ship has crashed!",
+    "description": "Your ship has crashed!. js13kGames 2022, by Thomas Brown. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/thbrown/spaceship-resurrection",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/spaceship-resurrection",
+    "embed": true,
+    "thumbnail": "shots/spaceship-resurrection.webp",
+    "year": 2022,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -22167,6 +24247,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "starshmup",
+    "title": "Starshmup",
+    "pitch": "A minimalistic 2D shoot ’em up in space",
+    "description": "A minimalistic 2D shoot ’em up in space. js13kGames 2021, by Alfi Sumadi. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/alfi-s/starshmup",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/starshmup",
+    "embed": true,
+    "thumbnail": "shots/starshmup.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "staticchess",
     "title": "Static Chess",
     "pitch": "Play a full game of chess with the standard rules.",
@@ -22224,6 +24324,46 @@
     "embed": true,
     "thumbnail": "shots/steamshot-13.webp",
     "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "steer-clear",
+    "title": "Steer Clear",
+    "pitch": "Steer Clear is a game about navigating your tugboat and barge through tedious waters and delivering crates to factories along the",
+    "description": "Steer Clear is a game about navigating your tugboat and barge through tedious waters and delivering crates to factories along the. js13kGames 2022, by Jared York. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jaredyork/js13k-2022",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/steer-clear",
+    "embed": true,
+    "thumbnail": "shots/steer-clear.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "stella-proelium",
+    "title": "Stella Proelium",
+    "pitch": "Your home planet has been taken over and is being held hostage",
+    "description": "Your home planet has been taken over and is being held hostage. js13kGames 2021, by Jared York. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jaredyork/stella-proelium",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/stella-proelium",
+    "embed": true,
+    "thumbnail": "shots/stella-proelium.webp",
+    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -22394,6 +24534,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "sub13",
+    "title": "SUB13",
+    "pitch": "SUB13 is a lane-racer where you need to keep a high speed by picking up speed boost power-ups",
+    "description": "SUB13 is a lane-racer where you need to keep a high speed by picking up speed boost power-ups. js13kGames 2024, by Feenposhleen. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/Feenposhleen/js13k24sub13",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/sub13",
+    "embed": true,
+    "thumbnail": "shots/sub13.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "submersible-warship-2063",
     "title": "Submersible Warship 2063",
     "pitch": "Steer a submarine through dark water on a sonar grid.",
@@ -22431,6 +24591,26 @@
     "embed": true,
     "thumbnail": "shots/subsandpubs.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "subspace-zero",
+    "title": "SubSpace-Zero",
+    "pitch": "Drop into Subspace and battle other bots and players",
+    "description": "Drop into Subspace and battle other bots and players. js13kGames 2021, by Alex Delderfield. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/AD-Edge/SubSpace-Zero",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/subspace-zero",
+    "embed": true,
+    "thumbnail": "shots/subspace-zero.webp",
+    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -22597,6 +24777,26 @@
     "embed": true,
     "thumbnail": "shots/super-bunny-strikes-back.webp",
     "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "super-dragon-rescue",
+    "title": "Super Dragon Rescue",
+    "pitch": "Dinky the Dragon must rescue his friend Sir Knight from the Firebreathing Princess!",
+    "description": "Dinky the Dragon must rescue his friend Sir Knight from the Firebreathing Princess!. js13kGames 2015, by madmarcel. Open source under MIT.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/madmarcel/js13k-boilerplate-platformer",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/super-dragon-rescue",
+    "embed": true,
+    "thumbnail": "shots/super-dragon-rescue.webp",
+    "year": 2015,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -22786,6 +24986,26 @@
     "embed": true,
     "thumbnail": "shots/surviving-the-elements.webp",
     "year": 2014,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "survivors",
+    "title": "Survivors",
+    "pitch": "A action game from js13kGames 2022",
+    "description": "FIGHT! KILL ALL ZOMBIES!!! Desktop: Use WASD for moving, mouse for rotation. Mobile: Use left joystick for moving, right joystick. js13kGames 2022, by Clark Kent. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/superman2211/survivors",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/survivors",
+    "embed": true,
+    "thumbnail": "shots/survivors.webp",
+    "year": 2022,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -23266,6 +25486,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "the-black-cross-cat",
+    "title": "The Black Cross-Cat",
+    "pitch": "A project for the 2025 JS13K Game Jam for fun!",
+    "description": "A project for the 2025 JS13K Game Jam for fun!. js13kGames 2025, by nclbiagio. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/nclbiagio/the-black-crosscat-js13k",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/the-black-cross-cat",
+    "embed": true,
+    "thumbnail": "shots/the-black-cross-cat.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "the-browsing-of-isaac",
     "title": "The Browsing OF Isaac",
     "pitch": "The Binding of Isaac: Repentance+ recompiled to WebAssembly, playable in the browser",
@@ -23323,6 +25563,26 @@
     "embed": true,
     "thumbnail": "shots/the-city-without-that-number.webp",
     "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "the-colorful-journey",
+    "title": "The Colorful Journey",
+    "pitch": "Colors have disappeared from the world of robots!",
+    "description": "Colors have disappeared from the world of robots!. js13kGames 2020, by Dohee Kang. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/DoheeKang/The_Colorful_journey",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/the-colorful-journey",
+    "embed": true,
+    "thumbnail": "shots/the-colorful-journey.webp",
+    "year": 2020,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -23404,6 +25664,66 @@
     "embed": true,
     "thumbnail": "shots/the-fast-and-the-furious-unicorn-drift.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "the-fear-factory",
+    "title": "The Fear Factory",
+    "pitch": "All Demons have one thing in common , on their dreaded 13th birthday they must face their fears!",
+    "description": "All Demons have one thing in common , on their dreaded 13th birthday they must face their fears!. js13kGames 2024, by Ryan Tyler. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/tyler6699/js13k2024",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/the-fear-factory",
+    "embed": true,
+    "thumbnail": "shots/the-fear-factory.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "the-first-horde",
+    "title": "The First Horde",
+    "pitch": "After having gained intelligence during the battle of Kalka River in may 1223, the Mongol army retreated",
+    "description": "After having gained intelligence during the battle of Kalka River in may 1223, the Mongol army retreated. js13kGames 2023, by Santiago Zapata. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/slashman/js13k2023",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/the-first-horde",
+    "embed": true,
+    "thumbnail": "shots/the-first-horde.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "the-forest",
+    "title": "The Forest",
+    "pitch": "You awake in the forest",
+    "description": "You awake in the forest. js13kGames 2017, by Alex Porter. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/streetalchemist/JS13K2017-The-Forest",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/the-forest",
+    "embed": true,
+    "thumbnail": "shots/the-forest.webp",
+    "year": 2017,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -23511,6 +25831,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "the-last-tear",
+    "title": "The Last Tear",
+    "pitch": "The Last Tear is a short story game",
+    "description": "The Last Tear is a short story game. js13kGames 2022, by Corentin Pillet. Open source under ISC.",
+    "genre": "RPG",
+    "tags": [
+      "rpg",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/corpille/the-last-tear",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/the-last-tear",
+    "embed": true,
+    "thumbnail": "shots/the-last-tear.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "the-line",
     "title": "The Line",
     "pitch": "Move a purple cube through a white room to the exit.",
@@ -23570,6 +25910,26 @@
     "thumbnail": "shots/the-lost-storm.webp",
     "year": 2026,
     "players": "both",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "the-matr13k",
+    "title": "The Matr13k",
+    "pitch": "After saving Morpheus, Neo needs to find an exit from this JavaScript version of the matrix",
+    "description": "After saving Morpheus, Neo needs to find an exit from this JavaScript version of the matrix. js13kGames 2018, by Giovanny Beltrán. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/agar3s/js13k2018",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/the-matr13k",
+    "embed": true,
+    "thumbnail": "shots/the-matr13k.webp",
+    "year": 2018,
+    "players": "single",
     "added": "2026-12-12"
   },
   {
@@ -24170,6 +26530,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "tic-tac-woe",
+    "title": "Tic Tac Woe",
+    "pitch": "Tic Tac Woe 😢😢😢 The aim, to get three red toruses in line, either horizontally, vertically, diagonally 2d or diagonally 3D",
+    "description": "Tic Tac Woe 😢😢😢 The aim, to get three red toruses in line, either horizontally, vertically, diagonally 2d or diagonally 3D. js13kGames 2022, by Shauna Lynch. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/lynchbyte/js13k_Death",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/tic-tac-woe",
+    "embed": true,
+    "thumbnail": "shots/tic-tac-woe.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "tide-templars",
     "title": "Tide of the Templars",
     "pitch": "Hold the beach against the tide.",
@@ -24227,6 +26607,46 @@
     "embed": true,
     "thumbnail": "shots/tim-e-scape.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "time-of-enjoy",
+    "title": "Time of enjoy",
+    "pitch": "Use an arrows on keybord to control the game: left, right, down and up",
+    "description": "Use an arrows on keybord to control the game: left, right, down and up. js13kGames 2020, by Alexander. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/alex00712/tetris",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/time-of-enjoy",
+    "embed": true,
+    "thumbnail": "shots/time-of-enjoy.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "time-runner",
+    "title": "Time Runner",
+    "pitch": "Time Runner is a game where you have to use your agility to stay on the path",
+    "description": "Time Runner is a game where you have to use your agility to stay on the path. js13kGames 2019, by Marek Łabuz. Open source under ISC.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/MarekLabuz/time-runner",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/time-runner",
+    "embed": true,
+    "thumbnail": "shots/time-runner.webp",
+    "year": 2019,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -24601,6 +27021,26 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "triangle-man-escape",
+    "title": "Triangle Man: Escape",
+    "pitch": "Another little story of triangle man!",
+    "description": "Another little story of triangle man!. js13kGames 2020, by Viktor Uhryn. Open source under ISC.",
+    "genre": "RPG",
+    "tags": [
+      "rpg",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/vik-13/triangle-man-escape",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/triangle-man-escape",
+    "embed": true,
+    "thumbnail": "shots/triangle-man-escape.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "trifle-psychotic",
     "title": "Trifle Psychotic",
     "pitch": "Jump and shoot through a retro sci-fi platformer.",
@@ -24845,6 +27285,26 @@
     "players": "single",
     "added": "2026-12-12",
     "year": 2026
+  },
+  {
+    "slug": "turtleback",
+    "title": "Turtleback",
+    "pitch": "Oh no the turtle is on its back!",
+    "description": "Oh no the turtle is on its back!. js13kGames 2019, by jayther. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/jayther/js13k-2019-back",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/turtleback",
+    "embed": true,
+    "thumbnail": "shots/turtleback.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "tuts-tomb",
@@ -25499,6 +27959,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "vaid",
+    "title": "VÅiD",
+    "pitch": "Move forward with [W], turn with [A] and [D]",
+    "description": "Move forward with [W], turn with [A] and [D]. js13kGames 2021, by Stefan Forsberg. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/stefanforsberg/js13k2021",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/vaid",
+    "embed": true,
+    "thumbnail": "shots/vaid.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "vegananagame",
     "title": "Veganana",
     "pitch": "Eat falling fruit as a vegan banana and chase the high score.",
@@ -26137,6 +28617,26 @@
     "embed": true,
     "thumbnail": "shots/where-were-going-we-do-need-roads.webp",
     "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "whirled-on-the-spirit-spiral",
+    "title": "Whirled on the Spirit Spiral",
+    "pitch": "This is VR experiment with a little interaction, just look at objects to move forward",
+    "description": "This is VR experiment with a little interaction, just look at objects to move forward. js13kGames 2018, by Andras Serfozo. Open source under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/SubZtep/js13k-2018",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/whirled-on-the-spirit-spiral",
+    "embed": true,
+    "thumbnail": "shots/whirled-on-the-spirit-spiral.webp",
+    "year": 2018,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -26785,6 +29285,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "zabobon",
+    "title": "Zabobon",
+    "pitch": "Zabobon Guide a mischievous black cat with a laser pointer and spread “bad luck” by crossing people’s paths",
+    "description": "Zabobon Guide a mischievous black cat with a laser pointer and spread “bad luck” by crossing people’s paths. js13kGames 2025, by Bartosz Cytrowski. Open source under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "js13k"
+    ],
+    "repo": "https://github.com/cytrowski/js13k-zabobon",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/zabobon",
+    "embed": true,
+    "thumbnail": "shots/zabobon.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "zangband",
     "title": "ZAngband",
     "pitch": "Angband with a wild, chaotic wilderness.",
@@ -26842,6 +29362,26 @@
     "embed": false,
     "thumbnail": "shots/zigclimb-reborn.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "zigzagoon-overdrive-tower-defense",
+    "title": "Zigzagoon Overdrive: Tower defense",
+    "pitch": "It’s tower defense building game",
+    "description": "It’s tower defense building game. js13kGames 2021, by Alexey Kalmakov. Open source under MIT.",
+    "genre": "Strategy",
+    "tags": [
+      "strategy",
+      "long",
+      "js13k"
+    ],
+    "repo": "https://github.com/rndD/js13k_2021",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/zigzagoon-overdrive-tower-defense",
+    "embed": true,
+    "thumbnail": "shots/zigzagoon-overdrive-tower-defense.webp",
+    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
