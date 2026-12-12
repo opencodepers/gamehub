@@ -10,7 +10,7 @@ in the tab or in a new one.
 
 ## What you get
 
-- **652 games**, each with a genre, tags, an SPDX licence, a source link and a real screenshot.
+- **1164 games**, each with a genre, tags, an SPDX licence, a source link and a real screenshot.
 - **Eight genres with shareable URLs**, for example `#/genre/strategy` or `#/genre/board-cards`.
 - **Search** with `Ctrl K`, plus a Library and a Wishlist kept in `localStorage`.
 - **"Works in this tab"** filter for the games that allow framing; the rest open in a new tab.
@@ -70,6 +70,23 @@ hash, so a deep link such as `/gamehub/play/hexgl` still lands on the right page
 
 3. **Run `npm test`.** The catalogue test fails on a duplicate slug, a missing field, a non-https
    URL, a missing licence or an unknown licence id.
+
+## Where the games come from
+
+One harvester per source, all under `tools/ingest/`, each with a `--dry` mode that prints what it
+found and writes nothing. Every harvester deduplicates by repository URL and by play URL against
+`data/games.json` and the pool before it writes a candidate.
+
+| Source | Tool | What it takes |
+| --- | --- | --- |
+| js13kGames, 2012 to 2026 | `harvest-js13k.mjs` | Every entry in the site sitemap, with the licence read from the js13kGames GitHub org |
+| GitHub topics `html5-game`, `browser-game`, `phaser`, `babylonjs`, `threejs`, `godot` | `harvest-topics.mjs` | Repos with a live build URL that needs no server or login |
+| GitHub topics and jam entries, `game-jam`, Ludum Dare, GMTK | `harvest-jams.mjs` | Jam repos whose play page is on GitHub Pages |
+| GitHub search by engine named in the README | `deps.mjs` | Repos that name phaser, kaboom, pixi.js, three, excalibur, melonjs or littlejs and publish a build |
+| itch.io free HTML5 games | `harvest-itch.mjs` | Pages that state a free licence or link a repository |
+
+After the harvest, `filter.mjs` checks the licence and the play URL, `capture3.inpage.cjs` opens
+each page in a browser to prove it loads, and `append.mjs` writes the entries that pass.
 
 ## Catalogue rules
 
