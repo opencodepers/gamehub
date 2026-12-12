@@ -1,0 +1,747 @@
+[
+ {
+  "slug": "piano-flow",
+  "title": "Piano Flow",
+  "pitch": "A music game follows the piano flows",
+  "description": "A music game follows the piano flows. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/SuneBear/Piano-Flow",
+  "licence": "MIT",
+  "playUrl": "https://sunebear.github.io/Piano-Flow",
+  "embed": true,
+  "year": 2023,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "pixi-game-match3",
+  "title": "Pixi Game Match3",
+  "pitch": "基于pixi.js及其相关技术栈开发的Web小游戏《消消乐》",
+  "description": "基于pixi.js及其相关技术栈开发的Web小游戏《消消乐》. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/xiaozhu188/pixi-game-match3",
+  "licence": "MIT",
+  "playUrl": "https://xiaozhu188.github.io/pixi-game-match3",
+  "embed": true,
+  "year": 2024,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "bounce-tales",
+  "title": "Bounce Tales",
+  "pitch": "Bounce Tales Nokia game Clone in JavaScript",
+  "description": "Bounce Tales Nokia game Clone in JavaScript. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "melonjs",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/abdellatifAhammad/bounce_tales",
+  "licence": "MIT",
+  "playUrl": "https://abdellatifahammad.github.io/bounce_tales",
+  "embed": true,
+  "year": 2023,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "labyrinth",
+  "title": "Labyrinth",
+  "pitch": "Labyrinth survival - a melonJS game",
+  "description": "Labyrinth survival - a melonJS game. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "melonjs",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/codeKonami/labyrinth",
+  "licence": "MIT",
+  "playUrl": "https://codekonami.github.io/labyrinth",
+  "embed": true,
+  "year": 2018,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "mazegame",
+  "title": "Mazegame",
+  "pitch": "threejs 3D maze game!",
+  "description": "threejs 3D maze game!. Open source under Unlicense, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "three",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/joppiesaus/mazegame",
+  "licence": "Unlicense",
+  "playUrl": "https://joppiesaus.github.io/mazegame",
+  "embed": true,
+  "year": 2023,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "miniraid-melon",
+  "title": "MiniRAID Melon",
+  "pitch": "A WebGL 2D RPG game based on MelonJS !",
+  "description": "A WebGL 2D RPG game based on MelonJS !. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "melonjs",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Fairy-Neko/miniRAID_melon",
+  "licence": "MIT",
+  "playUrl": "https://fairy-neko.github.io/miniRAID_melon",
+  "embed": true,
+  "year": 2022,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "sussy-bird",
+  "title": "Sussy Bird",
+  "pitch": "Sussy Bird, A browser-based game built with Kaboom.js",
+  "description": "Sussy Bird, A browser-based game built with Kaboom.js. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Platformer",
+  "tags": [
+   "kaboom",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/AmanRai8/sussy_bird",
+  "licence": "MIT",
+  "playUrl": "https://sussy-bird69.netlify.app",
+  "embed": true,
+  "year": 2025,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "dragon-city",
+  "title": "Dragon City",
+  "pitch": "🐉 Dragon City-style idle breeding game in Godot 4.7 — isometric island, hybrid dragons, elemental 3v3 battles",
+  "description": "🐉 Dragon City-style idle breeding game in Godot 4.7 — isometric island, hybrid dragons, elemental 3v3 battles. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "godot-web-export",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/escalopa/dragon-city",
+  "licence": "MIT",
+  "playUrl": "https://dragon-city-omega.vercel.app",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "3d-ball-maze",
+  "title": "3D Ball Maze",
+  "pitch": "3D-Ball-Maze is a 3D ball maze game with procedurally generated levels and realistic physics",
+  "description": "3D-Ball-Maze is a 3D ball maze game with procedurally generated levels and realistic physics. Open source under Unlicense, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "three",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/IsaacOlmstead/3D-Ball-Maze",
+  "licence": "Unlicense",
+  "playUrl": "https://isaacolmstead.github.io/3D-Ball-Maze",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "fireball-minigame",
+  "title": "Fireball Minigame",
+  "pitch": "A little game made with Three.js (old student project, 2018)",
+  "description": "A little game made with Three.js (old student project, 2018). Open source under Unlicense, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "three",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/valsan-azerty-boi/fireball-minigame",
+  "licence": "Unlicense",
+  "playUrl": "https://valsan-azerty-boi.github.io/fireball-minigame",
+  "embed": true,
+  "year": 2022,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "fractured-flicks",
+  "title": "Fractured Flicks",
+  "pitch": "🎞️ A web-based jigsaw puzzle game where players put pieces of a video back together",
+  "description": "🎞️ A web-based jigsaw puzzle game where players put pieces of a video back together. Open source under BSD-2-Clause, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/mstop4/fractured-flicks",
+  "licence": "BSD-2-Clause",
+  "playUrl": "https://mstop4.github.io/fractured-flicks",
+  "embed": true,
+  "year": 2019,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "spaceinvader",
+  "title": "Spaceinvader",
+  "pitch": "MelonJS Space Invaders-like space shooter game implementation",
+  "description": "MelonJS Space Invaders-like space shooter game implementation. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "melonjs",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/FranciscoKnebel/spaceinvader",
+  "licence": "MIT",
+  "playUrl": "https://franciscoknebel.github.io/spaceinvader",
+  "embed": true,
+  "year": 2018,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "wahoo",
+  "title": "Wahoo",
+  "pitch": "Wahoo Board Game, on the web",
+  "description": "Wahoo Board Game, on the web. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Board & Cards",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/RobLoach/wahoo",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://robloach.github.io/wahoo",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "pixi-breakout",
+  "title": "Pixi Breakout",
+  "pitch": "TypeScript reimplementation of Juicy Breakout using Pixi.js",
+  "description": "TypeScript reimplementation of Juicy Breakout using Pixi.js. Open source under Unlicense, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/vangelov/pixi-breakout",
+  "licence": "Unlicense",
+  "playUrl": "https://vangelov.github.io/pixi-breakout",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "counterfire",
+  "title": "Counterfire",
+  "pitch": "A browser tribute to Return Fire, the 1995 capture-the-flag vehicle combat game: tank, helicopter, ASV and jeep, solo…",
+  "description": "A browser tribute to Return Fire, the 1995 capture-the-flag vehicle combat game: tank, helicopter, ASV and jeep, solo…. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "littlejsengine",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/moebiusmania/counterfire",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://moebiusmania.github.io/counterfire",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "subsandpubs",
+  "title": "SubsAndPubs",
+  "pitch": "Post Apocalypse Submarine Game That Answers Where All The Rum Has Gone",
+  "description": "Post Apocalypse Submarine Game That Answers Where All The Rum Has Gone. Open source under Unlicense, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "godot-web-export",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/23skdu/SubsAndPubs",
+  "licence": "Unlicense",
+  "playUrl": "https://23skdu.github.io/SubsAndPubs",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "mario-browser-game",
+  "title": "Mario Browser Game",
+  "pitch": "A Mario game for browser",
+  "description": "A Mario game for browser. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "kaboom",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/dtellz/mario-browser-game",
+  "licence": "Apache-2.0",
+  "playUrl": "https://dtellz.github.io/mario-browser-game",
+  "embed": true,
+  "year": 2021,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "highseas-arcade",
+  "title": "Highseas Arcade",
+  "pitch": "Your favorite classic games redesigned!",
+  "description": "Your favorite classic games redesigned!. Open source under MPL-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "kaboom",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/incognitobot-official/highseas-arcade",
+  "licence": "MPL-2.0",
+  "playUrl": "https://incognitobot-official.github.io/highseas_arcade/index.html",
+  "embed": true,
+  "year": 2025,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "dodgeball",
+  "title": "Dodgeball",
+  "pitch": "A small \"game\" written with Pixi.JS",
+  "description": "A small \"game\" written with Pixi.JS. Open source under Unlicense, with a browser build from its own repository.",
+  "genre": "Platformer",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/tahlilma/dodgeball",
+  "licence": "Unlicense",
+  "playUrl": "https://kkkescape.netlify.app",
+  "embed": true,
+  "year": 2024,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "snake-with-kaboom",
+  "title": "Snake With Kaboom",
+  "pitch": "Snake built using Kaboom.js",
+  "description": "Snake built using Kaboom.js. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "kaboom",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/jondjones-poc/snake-with-kaboom",
+  "licence": "Apache-2.0",
+  "playUrl": "https://snake-with-kaboom.netlify.app",
+  "embed": true,
+  "year": 2021,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "wanderers-inevitable",
+  "title": "Wanderers Inevitable",
+  "pitch": "A Wanderers Cycle game for LD50",
+  "description": "A Wanderers Cycle game for LD50. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "littlejsengine",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/psema4/wanderers-inevitable",
+  "licence": "MIT",
+  "playUrl": "https://psema4.github.io/wanderers-inevitable",
+  "embed": true,
+  "year": 2022,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "hn-commando",
+  "title": "Hn Commando",
+  "pitch": "HN Commando - a free retro run-and-gun browser game by Hobbyist Nirvana",
+  "description": "HN Commando - a free retro run-and-gun browser game by Hobbyist Nirvana. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "littlejsengine",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/adecentrai/hn-commando",
+  "licence": "MIT",
+  "playUrl": "https://adecentrai.github.io/hn-commando",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "little-last-light-web",
+  "title": "Little Last Light Web",
+  "pitch": "A tiny Godot idle defense prototype",
+  "description": "A tiny Godot idle defense prototype. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Strategy",
+  "tags": [
+   "godot-web-export",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/pelletiermaxime/little-last-light-web",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://pelletiermaxime.github.io/little-last-light-web",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "mythical-meadows-godot",
+  "title": "Mythical Meadows Godot",
+  "pitch": "Mythical Meadows — a top-down 2D LoreQuest for Threadbare, built with Godot 4.7 & GDScript",
+  "description": "Mythical Meadows — a top-down 2D LoreQuest for Threadbare, built with Godot 4.7 & GDScript. Open source under MPL-2.0, with a browser build from its own repository.",
+  "genre": "RPG",
+  "tags": [
+   "godot-web-export",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/jhanp12/mythical-meadows-godot",
+  "licence": "MPL-2.0",
+  "playUrl": "https://jhanp12.github.io/mythical-meadows-godot",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "wallnuss",
+  "title": "Wallnuss",
+  "pitch": "Play Wallnuss in your browser, straight from its open-source repository.",
+  "description": "Play Wallnuss in your browser, straight from its open-source repository.. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "littlejsengine",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/we-art-o-nauts/wallnuss",
+  "licence": "Apache-2.0",
+  "playUrl": "https://we-art-o-nauts.github.io/wallnuss",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "lost-island",
+  "title": "Lost Island",
+  "pitch": "Lost Island — a js13kGames 2017 game by @floriico",
+  "description": "Lost Island — a js13kGames 2017 game by @floriico. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/lost-island",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/lost-island",
+  "embed": false,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "turnometry",
+  "title": "Turnometry",
+  "pitch": "Turnometry — a js13kGames 2015 game by @AmaanC & @mikedidthis",
+  "description": "Turnometry — a js13kGames 2015 game by @AmaanC & @mikedidthis. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/turnometry",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/turnometry",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "polyhedron-runner",
+  "title": "Polyhedron Runner",
+  "pitch": "Polyhedron Runner — a js13kGames 2017 game by @BoldBigflank",
+  "description": "Polyhedron Runner — a js13kGames 2017 game by @BoldBigflank. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Platformer",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/polyhedron-runner",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/polyhedron-runner",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "enmeshed",
+  "title": "Enmeshed",
+  "pitch": "Enmeshed — a js13kGames 2018 game by @mdbarr",
+  "description": "Enmeshed — a js13kGames 2018 game by @mdbarr. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/enmeshed",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/enmeshed",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "interplanetary-postal-service",
+  "title": "Interplanetary Postal Service",
+  "pitch": "Interplanetary Postal Service — a js13kGames 2018 game by @s-macke",
+  "description": "Interplanetary Postal Service — a js13kGames 2018 game by @s-macke. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/interplanetary-postal-service",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/interplanetary-postal-service",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "nomis-2",
+  "title": "Nomis 2",
+  "pitch": "Nomis 2 — a js13kGames 2016 game by @NickBranstein",
+  "description": "Nomis 2 — a js13kGames 2016 game by @NickBranstein. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/nomis-2",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/nomis-2",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "run-chicken-run",
+  "title": "Run Chicken Run",
+  "pitch": "Run Chicken Run — a js13kGames 2017 game by @hemartin",
+  "description": "Run Chicken Run — a js13kGames 2017 game by @hemartin. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/run-chicken-run",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/run-chicken-run",
+  "embed": false,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "bo-the-dog",
+  "title": "bo The Dog",
+  "pitch": "Bo the dog — a js13kGames 2018 game by @asisaa",
+  "description": "Bo the dog — a js13kGames 2018 game by @asisaa. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/bo-the-dog",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/bo-the-dog",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "backcountry",
+  "title": "Backcountry",
+  "pitch": "Backcountry — a js13kGames 2019 game by @michalbe & @stasm",
+  "description": "Backcountry — a js13kGames 2019 game by @michalbe & @stasm. Open source under ISC, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/backcountry",
+  "licence": "ISC",
+  "playUrl": "https://play.js13kgames.com/backcountry",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "the-unseen-network",
+  "title": "The Unseen Network",
+  "pitch": "The Unseen Network — a js13kGames 2020 game by @imscary",
+  "description": "The Unseen Network — a js13kGames 2020 game by @imscary. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/the-unseen-network",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/the-unseen-network",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "operation-cleanaholeic",
+  "title": "Operation Cleanaholeic",
+  "pitch": "Operation Cleanaholeic — a js13kGames 2021 game by @gheja",
+  "description": "Operation Cleanaholeic — a js13kGames 2021 game by @gheja. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/operation-cleanaholeic",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/operation-cleanaholeic",
+  "embed": false,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "delph",
+  "title": "Delph",
+  "pitch": "Delph — a js13kGames 2021 game by @Platane",
+  "description": "Delph — a js13kGames 2021 game by @Platane. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/delph",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/delph",
+  "embed": false,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "book-of-death",
+  "title": "Book of Death",
+  "pitch": "Book of Death — a js13kGames 2022 game by @t4khosu & @coronoro",
+  "description": "Book of Death — a js13kGames 2022 game by @t4khosu & @coronoro. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/book-of-death",
+  "licence": "Apache-2.0",
+  "playUrl": "https://play.js13kgames.com/book-of-death",
+  "embed": false,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "please-play-again",
+  "title": "Please Play Again",
+  "pitch": "Please Play Again — a js13kGames 2013 game by @yourpalal",
+  "description": "Please Play Again — a js13kGames 2013 game by @yourpalal. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/please-play-again",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://play.js13kgames.com/please-play-again",
+  "embed": false,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "how-to-send-back",
+  "title": "How to Send Back",
+  "pitch": "How to send back… — a js13kGames 2019 game by @sebadorn",
+  "description": "How to send back… — a js13kGames 2019 game by @sebadorn. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/how-to-send-back",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/how-to-send-back",
+  "embed": false,
+  "players": "single",
+  "menu": true
+ }
+]

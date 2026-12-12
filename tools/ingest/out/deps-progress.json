@@ -1,0 +1,577 @@
+{
+ "started": "2026-12-12T06:48:37.548Z",
+ "queries": [
+  {
+   "q": "phaser in:readme license:mit",
+   "page": 1,
+   "total": 494565,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:apache-2.0",
+   "page": 1,
+   "total": 98707,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:gpl-3.0",
+   "page": 1,
+   "total": 47830,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:gpl-2.0",
+   "page": 1,
+   "total": 6450,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:agpl-3.0",
+   "page": 1,
+   "total": 17144,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:lgpl-3.0",
+   "page": 1,
+   "total": 1678,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:mpl-2.0",
+   "page": 1,
+   "total": 3070,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:cc0-1.0",
+   "page": 1,
+   "total": 5261,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:bsd-3-clause",
+   "page": 1,
+   "total": 7647,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:bsd-2-clause",
+   "page": 1,
+   "total": 2151,
+   "got": 100
+  },
+  {
+   "q": "phaser in:readme license:unlicense",
+   "page": 1,
+   "total": 3432,
+   "got": 100
+  },
+  {
+   "q": "kaboom in:readme license:mit",
+   "page": 1,
+   "total": 1001,
+   "got": 100
+  },
+  {
+   "q": "kaboom in:readme license:apache-2.0",
+   "page": 1,
+   "total": 58,
+   "got": 58
+  },
+  {
+   "q": "kaboom in:readme license:gpl-3.0",
+   "page": 1,
+   "total": 91,
+   "got": 91
+  },
+  {
+   "q": "kaboom in:readme license:gpl-2.0",
+   "page": 1,
+   "total": 32,
+   "got": 32
+  },
+  {
+   "q": "kaboom in:readme license:agpl-3.0",
+   "page": 1,
+   "total": 10,
+   "got": 10
+  },
+  {
+   "q": "kaboom in:readme license:lgpl-3.0",
+   "page": 1,
+   "total": 1,
+   "got": 1
+  },
+  {
+   "q": "kaboom in:readme license:mpl-2.0",
+   "page": 1,
+   "total": 10,
+   "got": 10
+  },
+  {
+   "q": "kaboom in:readme license:cc0-1.0",
+   "page": 1,
+   "total": 120,
+   "got": 100
+  },
+  {
+   "q": "kaboom in:readme license:bsd-3-clause",
+   "page": 1,
+   "total": 12,
+   "got": 12
+  },
+  {
+   "q": "kaboom in:readme license:bsd-2-clause",
+   "page": 1,
+   "total": 8,
+   "got": 8
+  },
+  {
+   "q": "kaboom in:readme license:unlicense",
+   "page": 1,
+   "error": "fetch failed"
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:mit",
+   "page": 1,
+   "total": 2515,
+   "got": 100
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:apache-2.0",
+   "page": 1,
+   "total": 224,
+   "got": 100
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:gpl-3.0",
+   "page": 1,
+   "total": 147,
+   "got": 100
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:gpl-2.0",
+   "page": 1,
+   "total": 25,
+   "got": 25
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:agpl-3.0",
+   "page": 1,
+   "total": 72,
+   "got": 72
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:lgpl-3.0",
+   "page": 1,
+   "total": 6,
+   "got": 6
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:mpl-2.0",
+   "page": 1,
+   "total": 32,
+   "got": 32
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:cc0-1.0",
+   "page": 1,
+   "total": 118,
+   "got": 100
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:bsd-3-clause",
+   "page": 1,
+   "total": 13,
+   "got": 13
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:bsd-2-clause",
+   "page": 1,
+   "total": 6,
+   "got": 6
+  },
+  {
+   "q": "\"pixi.js\" in:readme license:unlicense",
+   "page": 1,
+   "total": 37,
+   "got": 37
+  },
+  {
+   "q": "\"three.js\" in:readme license:mit",
+   "page": 1,
+   "total": 84902,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:apache-2.0",
+   "page": 1,
+   "total": 7517,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:gpl-3.0",
+   "page": 1,
+   "total": 4349,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:gpl-2.0",
+   "page": 1,
+   "total": 469,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:agpl-3.0",
+   "page": 1,
+   "total": 2343,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:lgpl-3.0",
+   "page": 1,
+   "total": 81,
+   "got": 81
+  },
+  {
+   "q": "\"three.js\" in:readme license:mpl-2.0",
+   "page": 1,
+   "total": 293,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:cc0-1.0",
+   "page": 1,
+   "total": 1115,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:bsd-3-clause",
+   "page": 1,
+   "total": 342,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:bsd-2-clause",
+   "page": 1,
+   "total": 125,
+   "got": 100
+  },
+  {
+   "q": "\"three.js\" in:readme license:unlicense",
+   "page": 1,
+   "total": 483,
+   "got": 100
+  },
+  {
+   "q": "excalibur in:readme license:mit",
+   "page": 1,
+   "total": 516,
+   "got": 100
+  },
+  {
+   "q": "excalibur in:readme license:apache-2.0",
+   "page": 1,
+   "total": 116,
+   "got": 100
+  },
+  {
+   "q": "excalibur in:readme license:gpl-3.0",
+   "page": 1,
+   "total": 281,
+   "got": 100
+  },
+  {
+   "q": "excalibur in:readme license:gpl-2.0",
+   "page": 1,
+   "total": 42,
+   "got": 42
+  },
+  {
+   "q": "excalibur in:readme license:agpl-3.0",
+   "page": 1,
+   "total": 23,
+   "got": 23
+  },
+  {
+   "q": "excalibur in:readme license:lgpl-3.0",
+   "page": 1,
+   "total": 5,
+   "got": 5
+  },
+  {
+   "q": "excalibur in:readme license:mpl-2.0",
+   "page": 1,
+   "total": 4,
+   "got": 4
+  },
+  {
+   "q": "excalibur in:readme license:cc0-1.0",
+   "page": 1,
+   "total": 26,
+   "got": 26
+  },
+  {
+   "q": "excalibur in:readme license:bsd-3-clause",
+   "page": 1,
+   "total": 17,
+   "got": 17
+  },
+  {
+   "q": "excalibur in:readme license:bsd-2-clause",
+   "page": 1,
+   "total": 271,
+   "got": 100
+  },
+  {
+   "q": "excalibur in:readme license:unlicense",
+   "page": 1,
+   "total": 15,
+   "got": 15
+  },
+  {
+   "q": "melonjs in:readme license:mit",
+   "page": 1,
+   "total": 661,
+   "got": 100
+  },
+  {
+   "q": "melonjs in:readme license:apache-2.0",
+   "page": 1,
+   "total": 16,
+   "got": 16
+  },
+  {
+   "q": "melonjs in:readme license:gpl-3.0",
+   "page": 1,
+   "total": 207,
+   "got": 100
+  },
+  {
+   "q": "melonjs in:readme license:gpl-2.0",
+   "page": 1,
+   "total": 5,
+   "got": 5
+  },
+  {
+   "q": "melonjs in:readme license:agpl-3.0",
+   "page": 1,
+   "total": 2,
+   "got": 2
+  },
+  {
+   "q": "melonjs in:readme license:lgpl-3.0",
+   "page": 1,
+   "total": 1,
+   "got": 1
+  },
+  {
+   "q": "melonjs in:readme license:mpl-2.0",
+   "page": 1,
+   "total": 1,
+   "got": 1
+  },
+  {
+   "q": "melonjs in:readme license:cc0-1.0",
+   "page": 1,
+   "total": 15,
+   "got": 15
+  },
+  {
+   "q": "melonjs in:readme license:bsd-3-clause",
+   "page": 1,
+   "total": 0,
+   "got": 0
+  },
+  {
+   "q": "melonjs in:readme license:bsd-2-clause",
+   "page": 1,
+   "total": 2,
+   "got": 2
+  },
+  {
+   "q": "melonjs in:readme license:unlicense",
+   "page": 1,
+   "total": 3,
+   "got": 3
+  },
+  {
+   "q": "\"littlejs\" in:readme license:mit",
+   "page": 1,
+   "total": 91,
+   "got": 91
+  },
+  {
+   "q": "\"littlejs\" in:readme license:apache-2.0",
+   "page": 1,
+   "total": 7,
+   "got": 7
+  },
+  {
+   "q": "\"littlejs\" in:readme license:gpl-3.0",
+   "page": 1,
+   "total": 10,
+   "got": 10
+  },
+  {
+   "q": "\"littlejs\" in:readme license:gpl-2.0",
+   "page": 1,
+   "total": 0,
+   "got": 0
+  },
+  {
+   "q": "\"littlejs\" in:readme license:agpl-3.0",
+   "page": 1,
+   "total": 2,
+   "got": 2
+  },
+  {
+   "q": "\"littlejs\" in:readme license:lgpl-3.0",
+   "page": 1,
+   "total": 0,
+   "got": 0
+  },
+  {
+   "q": "\"littlejs\" in:readme license:mpl-2.0",
+   "page": 1,
+   "total": 2,
+   "got": 2
+  },
+  {
+   "q": "\"littlejs\" in:readme license:cc0-1.0",
+   "page": 1,
+   "total": 11,
+   "got": 11
+  },
+  {
+   "q": "\"littlejs\" in:readme license:bsd-3-clause",
+   "page": 1,
+   "total": 0,
+   "got": 0
+  },
+  {
+   "q": "\"littlejs\" in:readme license:bsd-2-clause",
+   "page": 1,
+   "total": 0,
+   "got": 0
+  },
+  {
+   "q": "\"littlejs\" in:readme license:unlicense",
+   "page": 1,
+   "total": 1,
+   "got": 1
+  },
+  {
+   "q": "godot \"web export\" in:readme license:mit",
+   "page": 1,
+   "total": 962,
+   "got": 100
+  },
+  {
+   "q": "godot \"web export\" in:readme license:apache-2.0",
+   "page": 1,
+   "total": 68,
+   "got": 68
+  },
+  {
+   "q": "godot \"web export\" in:readme license:gpl-3.0",
+   "page": 1,
+   "total": 54,
+   "got": 54
+  },
+  {
+   "q": "godot \"web export\" in:readme license:gpl-2.0",
+   "page": 1,
+   "total": 9,
+   "got": 9
+  },
+  {
+   "q": "godot \"web export\" in:readme license:agpl-3.0",
+   "page": 1,
+   "total": 22,
+   "got": 22
+  },
+  {
+   "q": "godot \"web export\" in:readme license:lgpl-3.0",
+   "page": 1,
+   "total": 2,
+   "got": 2
+  },
+  {
+   "q": "godot \"web export\" in:readme license:mpl-2.0",
+   "page": 1,
+   "total": 1,
+   "got": 1
+  },
+  {
+   "q": "godot \"web export\" in:readme license:cc0-1.0",
+   "page": 1,
+   "total": 15,
+   "got": 15
+  },
+  {
+   "q": "godot \"web export\" in:readme license:bsd-3-clause",
+   "page": 1,
+   "total": 3,
+   "got": 3
+  },
+  {
+   "q": "godot \"web export\" in:readme license:bsd-2-clause",
+   "page": 1,
+   "total": 0,
+   "got": 0
+  },
+  {
+   "q": "godot \"web export\" in:readme license:unlicense",
+   "page": 1,
+   "total": 20,
+   "got": 20
+  }
+ ],
+ "rateLimited": [],
+ "keywords": {
+  "phaser": {
+   "searched": 1100,
+   "withHomepage": 193,
+   "kept": 193
+  },
+  "kaboom": {
+   "searched": 422,
+   "withHomepage": 58,
+   "kept": 58
+  },
+  "pixi.js": {
+   "searched": 591,
+   "withHomepage": 70,
+   "kept": 70
+  },
+  "three": {
+   "searched": 1081,
+   "withHomepage": 220,
+   "kept": 220
+  },
+  "excalibur": {
+   "searched": 532,
+   "withHomepage": 51,
+   "kept": 51
+  },
+  "melonjs": {
+   "searched": 245,
+   "withHomepage": 25,
+   "kept": 25
+  },
+  "littlejsengine": {
+   "searched": 124,
+   "withHomepage": 20,
+   "kept": 20
+  },
+  "godot-web-export": {
+   "searched": 294,
+   "withHomepage": 54,
+   "kept": 54
+  }
+ },
+ "finished": "2026-12-12T07:02:22.663Z",
+ "candidates": 691
+}

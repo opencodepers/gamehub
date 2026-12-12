@@ -52,7 +52,9 @@ function main() {
         rejects.push({ slug: entry.slug, reason: 'play url is not https' });
         continue;
       }
-      if (!fs.existsSync(path.join('public/shots', `${entry.slug}.webp`))) {
+      // A game whose best picture is still a menu keeps the designed fallback
+      // tile, so it needs no file on disk. Everything else needs a shot.
+      if (entry.menu !== true && !fs.existsSync(path.join('public/shots', `${entry.slug}.webp`))) {
         rejects.push({ slug: entry.slug, reason: 'no screenshot' });
         continue;
       }
