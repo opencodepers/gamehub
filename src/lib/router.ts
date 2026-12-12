@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { rememberScroll, savedScroll } from './scroll';
 
 export type RouteName =
   | 'discover'
@@ -19,7 +20,7 @@ export interface Route {
   path: string;
 }
 
-/** Parse "#/genre/strategy" or "/play/mindustry" into a route. */
+/** Parse "#/genre/strategy", "#/game/hexgl" or "/play/mindustry" into a route. */
 export function parsePath(input: string): Route {
   const path = input.replace(/^#/, '').replace(/^\/+/, '').replace(/\/+$/, '');
   if (!path) return { name: 'discover', path: '/' };
@@ -42,8 +43,11 @@ export function parsePath(input: string): Route {
       return { name: 'library', path };
     case 'wishlist':
       return { name: 'wishlist', path };
+    // A game has one URL. /game/<slug> is the name the front door uses, and
+    // /play/<slug> is the older link, so both open the same page.
+    case 'game':
     case 'play':
-      if (second) return { name: 'play', slug: decodeURIComponent(second), path };
+      if (second) return { name: 'play', slug: decodeURIComponent(second), path: `play/${second}` };
       return { name: 'notfound', path };
     default:
       return { name: 'notfound', path };
@@ -61,6 +65,7 @@ export function navigate(path: string): void {
 
 export function useRoute(): Route {
   const [route, setRoute] = useState<Route>(() => parsePath(window.location.hash));
+  const last = useRef<Route>(route);
 
   useEffect(() => {
     const onHashChange = () => setRoute(parsePath(window.location.hash));
@@ -69,7 +74,29 @@ export function useRoute(): Route {
   }, []);
 
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
+    const previous = last.current;
+    if (previous.path !== route.path) {
+      rememberScroll(previous.path, window.scrollY);
+      last.current = route;
+    }
+
+    const mark = savedScroll(route.path);
+    if (mark === null) {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
+      return;
+    }
+
+    // The grid is windowed, so the page grows as rows come back. Try a few
+    // frames until the browser can actually reach the stored position.
+    let frame = 0;
+    let tries = 0;
+    const step = () => {
+      window.scrollTo({ top: mark, left: 0, behavior: 'instant' as ScrollBehavior });
+      tries += 1;
+      if (tries < 8 && Math.abs(window.scrollY - mark) > 2) frame = window.requestAnimationFrame(step);
+    };
+    frame = window.requestAnimationFrame(step);
+    return () => window.cancelAnimationFrame(frame);
   }, [route.path]);
 
   return route;

@@ -1,0 +1,92 @@
+import { useMemo, useState } from 'react';
+import { FilterBar } from '../components/FilterBar';
+import { GameGrid } from '../components/GameGrid';
+import { GameRow } from '../components/GameRow';
+import { HomeSearch } from '../components/HomeSearch';
+import { useCollection } from '../collection';
+import { games } from '../lib/catalogue';
+import { CHIPS, curatedRows, gamesForChip } from '../lib/discover';
+import { emptyFilters, filterGames, type FilterState } from '../lib/filters';
+import { screenStats } from '../lib/screens';
+
+/**
+ * The front door: a short hero with the live count and one search box, the
+ * chips, five curated rows, then the catalogue itself with the ending-less
+ * scroll it always had.
+ */
+export function HomePage() {
+  const [filters, setFilters] = useState<FilterState>(emptyFilters);
+  const [chip, setChip] = useState<string | null>(null);
+  const { plays } = useCollection();
+
+  const rows = useMemo(() => curatedRows(), []);
+  const stats = useMemo(() => screenStats(), []);
+  const chipGames = useMemo(() => gamesForChip(chip), [chip]);
+
+  const source = chipGames ?? games;
+  const filtered = useMemo(() => filterGames(source, filters, plays), [source, filters, plays]);
+  const filteredActive = filters.genres.length > 0 || filters.worksInTab;
+  const chipLabel = CHIPS.find((item) => item.id === chip)?.label;
+
+  return (
+    <>
+      <section className="home-hero" aria-labelledby="home-title">
+        <p className="label">Free and open source · in the browser</p>
+        <h1 className="home-title" id="home-title">
+          {games.length.toLocaleString('en-GB')} games, one tab.
+        </h1>
+        <p className="home-lead">
+          Play in the browser, no account and no ads. Every entry credits its own repository, and{' '}
+          {stats.real.toLocaleString('en-GB')} of them have a screenshot of the play field.
+        </p>
+        <HomeSearch />
+        <div className="chips" role="group" aria-label="Quick filters">
+          {CHIPS.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              className="chip"
+              aria-pressed={chip === item.id}
+              onClick={() => {
+                setChip(chip === item.id ? null : item.id);
+                setFilters(emptyFilters);
+                document.getElementById('catalogue')?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+              }}
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <div className="rows">
+        {rows.map((row) => (
+          <GameRow key={row.id} row={row} />
+        ))}
+      </div>
+
+      <section id="catalogue" aria-labelledby="catalogue-title">
+        <div className="catalogue-head">
+          <div>
+            <h2 className="page-title" id="catalogue-title">
+              {chipLabel ? `${chipLabel} — ${filtered.length} games` : filteredActive ? 'Filtered games' : 'The whole catalogue'}
+            </h2>
+            <p className="page-sub">
+              {chipLabel
+                ? 'A quick filter from the top of the page. Clear it to see all games.'
+                : 'Free, open source, no account. Scroll and it keeps going.'}
+            </p>
+          </div>
+          {chipLabel && (
+            <button type="button" className="btn btn-ghost" onClick={() => setChip(null)}>
+              Clear “{chipLabel}”
+            </button>
+          )}
+        </div>
+
+        <FilterBar filters={filters} onChange={setFilters} count={filtered.length} />
+        <GameGrid games={filtered} emptyText="Try another genre, or turn the tab filter off." />
+      </section>
+    </>
+  );
+}

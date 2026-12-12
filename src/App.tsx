@@ -3,7 +3,7 @@ import { Tabs } from './components/Tabs';
 import { TopBar } from './components/TopBar';
 import { AboutPage } from './pages/AboutPage';
 import { CollectionPage } from './pages/CollectionPage';
-import { DiscoverPage } from './pages/DiscoverPage';
+import { HomePage } from './pages/HomePage';
 import { GamesPage } from './pages/GamesPage';
 import { GenrePage } from './pages/GenrePage';
 import { GenresPage } from './pages/GenresPage';
@@ -15,7 +15,7 @@ import { CollectionProvider } from './collection';
 function Page({ route }: { route: Route }) {
   switch (route.name) {
     case 'discover':
-      return <DiscoverPage />;
+      return <HomePage />;
     case 'games':
       return <GamesPage list="all" />;
     case 'new':
