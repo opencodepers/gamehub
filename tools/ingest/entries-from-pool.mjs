@@ -31,7 +31,24 @@ const OVERRIDES = {
   },
 };
 
-const SKIP = new Set(['javaskript', 'continuum', 'decho', 'lelion', 'flip-a-coin', 'tinynedo']);
+const SKIP = new Set([
+  'javaskript',
+  'continuum',
+  'decho',
+  'lelion',
+  'flip-a-coin',
+  'tinynedo',
+  // Fan remakes of commercial games. A licence on the page does not make them free.
+  'baldis-fun-new-school-remastered',
+  'plants-vs-zombies-ds',
+  'plants-vs-zombies-ds-port',
+  // Not a single game: a demo hub, an index page, a sleeping app or a 404.
+  'capylabsbabylonjs',
+  'first-godot-game',
+  'multiplayer-snake',
+  'packer-app',
+  'palace',
+]);
 
 const GENRE_RULES = [
   [/shooter|shoot|invader|commando|space|galax|raid|blast|war|battle|fight/i, 'Action'],

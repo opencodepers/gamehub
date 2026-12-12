@@ -125,7 +125,7 @@ async function reasonFor(page, sawCanvas) {
   return 'static menu';
 }
 
-module.exports = async function capture3({ context, games, concurrency = MAX_PAGES, budgetMs = 80000, patient = false, force = false, batch = Infinity, note = '' }) {
+module.exports = async function capture3({ context, games, concurrency = MAX_PAGES, budgetMs = 80000, patient = false, force = false, fastReject = false, cleanup = false, batch = Infinity, note = '' }) {
   // A page whose close() hangs leaves a tab behind, and enough of them wedge
   // the whole browser connection. Sweep them before and after every run.
   async function sweep() {
@@ -135,6 +135,11 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
       await Promise.race([page.close().catch(() => {}), sleep(1500)]);
     }
   }
+
+  // A run that keeps its tabs open lets a heavy WebGL page sit on the browser
+  // between batches, and the next connection then times out. In cleanup mode
+  // every tab is closed at the end of the run.
+  if (cleanup || fastReject) await sweep();
 
   const done = loadDone();
   const taken = new Set();
@@ -173,6 +178,32 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
       const one = (async () => {
         try {
           await page.goto(game.playUrl, { waitUntil: patient ? 'load' : 'domcontentloaded', timeout: patient ? 20000 : force ? 6000 : 9000 });
+          // Fast reject: 8 s to show a game area or a start control, else stop
+          // here. The noisy sources are full of docs pages and portfolios, and
+          // a full capture on those wastes the whole batch.
+          if (fastReject) {
+            const ready = await page.evaluate(async () => {
+              const pick = () => {
+                const own = [...document.querySelectorAll('canvas')].some((c) => c.width > 60 && c.height > 40);
+                const framed = document.querySelectorAll('iframe').length > 0;
+                const button = [...document.querySelectorAll('button, a, [role="button"], input[type="button"], input[type="submit"]')].some((el) =>
+                  /\b(start|play|begin|enter|tap|launch|continue|new game)\b/i.test((el.textContent || el.value || '').trim()),
+                );
+                const node = document.querySelector('#game, .game, #gameCanvas, #unity-canvas, [id*="game"], [class*="game"]');
+                return own || framed || button || Boolean(node);
+              };
+              for (let i = 0; i < 16; i += 1) {
+                if (pick()) return true;
+                await new Promise((r) => setTimeout(r, 500));
+              }
+              return false;
+            }).catch(() => false);
+            if (!ready) {
+              report.push({ slug: game.slug, status: 'menu', reason: 'no play field' });
+              done[game.slug] = 'no play field';
+              return;
+            }
+          }
           // Wait for a canvas or a game frame to paint, not for a fixed timer.
           for (let i = 0; i < (patient ? 10 : force ? 3 : 5); i += 1) {
             sawCanvas = await page.evaluate(() => {
@@ -246,7 +277,22 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
       await Promise.race([one, sleep(22000)]);
       saveDone(done); // write every result as it lands, so a stop resumes here
     }
-    // Leave the page open on purpose: the next run adopts it.
+    // Leave the page open on purpose: the next run adopts it. Cleanup mode
+    // closes it instead, so a heavy page cannot wedge the next connection.
+    if (cleanup || fastReject) {
+      // Keep exactly one light tab. With no tab at all the next run has nowhere
+      // to attach, so the survivor goes to a blank page before it stays.
+      const live = context.pages().filter((p) => !/freebuff\.site/.test(p.url()));
+      const keep = page ?? live[0];
+      for (const p of live) {
+        if (p === keep) continue;
+        await Promise.race([p.close().catch(() => {}), sleep(1500)]);
+      }
+      // A blank page does not count as a tab for the browser panel, so the
+      // survivor goes to a light real page instead.
+      if (keep) await Promise.race([keep.goto('https://example.com/', { timeout: 8000 }).catch(() => {}), sleep(9000)]);
+      page = keep ?? null;
+    }
   }
 
   await Promise.all(Array.from({ length: workers }, worker));

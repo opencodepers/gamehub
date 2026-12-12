@@ -25,6 +25,10 @@ const LIST_PAGES = pagesArg > -1 ? Number(process.argv[pagesArg + 1]) : 3;
 const maxArg = process.argv.indexOf('--max');
 const MAX_GAMES = maxArg > -1 ? Number(process.argv[maxArg + 1]) : 60;
 const skipArg = process.argv.indexOf('--skip');
+// Fan remakes of commercial games: never add these.
+const BLOCKED = new Set(['baldis-fun-new-school-remastered', 'plants-vs-zombies-ds', 'plants-vs-zombies-ds-port']);
+const REMAKES = /baldi|plants\s*(vs\.?|versus)\s*zombies|pvz/i;
+
 const SKIP = skipArg > -1 ? Number(process.argv[skipArg + 1]) : 0;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -214,6 +218,11 @@ async function main() {
     }
     const playUrl = url.replace(/\/+$/, '');
     const slug = slugFrom(playUrl);
+    // Fan remakes of commercial games: a licence on the page does not make them free.
+    if (BLOCKED.has(slug) || REMAKES.test(titleFrom(html, playUrl))) {
+      rejects.blocked = (rejects.blocked || 0) + 1;
+      continue;
+    }
     if (known.urls.has(playUrl.toLowerCase()) || known.slugs.has(slug)) {
       rejects.duplicate += 1;
       continue;
