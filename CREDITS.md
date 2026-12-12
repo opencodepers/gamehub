@@ -4,7 +4,7 @@ GameHub is a catalogue. Every game here was made by other people and stays under
 The table lists each game with the licence recorded in `data/games.json` and the source repository.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 1432.
+Games: 1433.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -689,6 +689,7 @@ Games: 1432.
 | Kristal Quest | MIT | [samme/kristal-quest](https://github.com/samme/kristal-quest) |
 | Kulon | GPL-3.0-only | [devanka761/kulon](https://github.com/devanka761/kulon) |
 | Kuro Neko Market | GPL-3.0-only | [js13kGames/kuro-neko-market](https://github.com/js13kGames/kuro-neko-market) |
+| La kolektanto | GPL-3.0-only | [moisesjbc/la-kolektanto](https://github.com/moisesjbc/la-kolektanto) |
 | Labyio | GPL-3.0-only | [js13kGames/labyio](https://github.com/js13kGames/labyio) |
 | Labyrinth | MIT | [codeKonami/labyrinth](https://github.com/codeKonami/labyrinth) |
 | Labyrinth Vr Experience | ISC | [Nienormalny/labyrinth-game](https://github.com/Nienormalny/labyrinth-game) |
