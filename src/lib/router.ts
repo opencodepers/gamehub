@@ -99,20 +99,27 @@ export function useRoute(): Route {
       // The grid is windowed, so the page grows as rows come back. Try a few
       // frames until the browser can actually reach the stored position.
       restoring = true;
-      let tries = 0;
-      let id = 0;
+      const started = performance.now();
+      let timer = 0;
       const step = () => {
         window.scrollTo({ top: mark, left: 0, behavior: 'instant' as ScrollBehavior });
-        tries += 1;
-        if (tries < 30 && Math.abs(window.scrollY - mark) > 2) {
-          id = window.requestAnimationFrame(step);
-        } else {
+        const reached = Math.abs(window.scrollY - mark) <= 2;
+        if (reached) {
           restoring = false;
+          return;
         }
+        // The windowed grid grows after the first paint, so keep asking for
+        // the same place until the page is tall enough to hold it.
+        if (performance.now() - started > 2400) {
+          restoring = false;
+          rememberScroll(route.path, mark);
+          return;
+        }
+        timer = window.setTimeout(step, 80);
       };
-      id = window.requestAnimationFrame(step);
+      timer = window.setTimeout(step, 60);
       return () => {
-        window.cancelAnimationFrame(id);
+        window.clearTimeout(timer);
         window.removeEventListener('scroll', onScroll);
       };
     }
