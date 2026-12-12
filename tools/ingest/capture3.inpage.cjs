@@ -193,7 +193,7 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
       } finally {
         if (page) await Promise.race([page.close().catch(() => {}), sleep(3000)]);
       }
-      if (report.length % 10 === 0) saveDone(done);
+      saveDone(done); // write every result as it lands, so a stop resumes here
     }
   }
 
