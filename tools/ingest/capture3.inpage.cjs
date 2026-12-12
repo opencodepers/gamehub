@@ -125,7 +125,7 @@ async function reasonFor(page, sawCanvas) {
   return 'static menu';
 }
 
-module.exports = async function capture3({ context, games, concurrency = MAX_PAGES, budgetMs = 80000, patient = false, force = false }) {
+module.exports = async function capture3({ context, games, concurrency = MAX_PAGES, budgetMs = 80000, patient = false, force = false, batch = Infinity, note = '' }) {
   // A page whose close() hangs leaves a tab behind, and enough of them wedge
   // the whole browser connection. Sweep them before and after every run.
   async function sweep() {
@@ -137,7 +137,8 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
   }
 
   const done = loadDone();
-  const queue = games.filter((g) => !done[g.slug]);
+  const taken = new Set();
+  const queue = games.filter((g) => !done[g.slug]).slice(0, Number.isFinite(batch) ? batch : undefined);
   const started = Date.now();
   const report = [];
   let cursor = 0;
@@ -147,14 +148,16 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
     // One page per worker, reused for every game. Creating and closing a page
     // per game leaked a tab whenever close() hung, and that wedged the browser.
     let page = null;
-    // Adopt a tab left over from an earlier run: closing tabs is what wedged
-    // the browser, so the pass keeps its three pages and only navigates them.
-    const idle = context.pages().find((p) => !/freebuff\.site|about:blank/.test(p.url()));
+    // Adopt a tab left over from an earlier run, one per worker: two workers
+    // must never share a page, or their navigations fight.
+    const idle = context.pages().find((p) => !/freebuff\.site|about:blank/.test(p.url()) && !taken.has(p));
     if (idle) {
+      taken.add(idle);
       page = idle;
     } else {
       try {
         page = await context.newPage();
+        taken.add(page);
       } catch {
         page = null;
       }
@@ -248,6 +251,24 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
 
   await Promise.all(Array.from({ length: workers }, worker));
   saveDone(done);
+  // One line per batch, so a dropped connection is easy to count afterwards.
+  const logFile = path.join(OUT, 'capture3-log.json');
+  let log = [];
+  try {
+    log = JSON.parse(fs.readFileSync(logFile, 'utf8'));
+  } catch {
+    log = [];
+  }
+  log.push({
+    note: note || `batch-${log.length + 1}`,
+    requested: queue.length,
+    processed: report.length,
+    moved: report.filter((r) => r.status === 'recaptured').length,
+    stayed: report.filter((r) => r.status === 'menu').length,
+    openPages: context.pages().length,
+    at: new Date().toISOString(),
+  });
+  fs.writeFileSync(logFile, `${JSON.stringify(log, null, 1)}\n`);
   return {
     requested: games.length,
     left: queue.length - report.length,

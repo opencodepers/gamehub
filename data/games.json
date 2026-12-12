@@ -106,6 +106,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "13kars",
+    "title": "13kars",
+    "pitch": "13Kars — a js13kGames 2018 game by @kesara",
+    "description": "13Kars — a js13kGames 2018 game by @kesara. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/13kars",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/13kars",
+    "embed": false,
+    "thumbnail": "shots/13kars.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "13th-century-city-builder",
     "title": "13th Century City Builder",
     "pitch": "Raise a medieval town from a patch of grass and a brick wall.",
@@ -148,6 +168,46 @@
     "embed": false
   },
   {
+    "slug": "2021-a-space-opera",
+    "title": "2021 a Space Opera",
+    "pitch": "A js13kGames entry, 2021 a Space Opera",
+    "description": "A js13kGames entry, 2021 a Space Opera. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/2021-a-space-opera",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/2021-a-space-opera",
+    "embed": false,
+    "thumbnail": "shots/2021-a-space-opera.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "20461-dioretsa",
+    "title": "20461 Dioretsa",
+    "pitch": "A js13kGames entry, 20461 Dioretsa",
+    "description": "A js13kGames entry, 20461 Dioretsa. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/20461-dioretsa",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/20461-dioretsa",
+    "embed": false,
+    "thumbnail": "shots/20461-dioretsa.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "2048",
     "title": "2048",
     "pitch": "Slide the tiles, reach 2048.",
@@ -167,6 +227,26 @@
     "year": 2014,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "2ap-backyard-assault",
+    "title": "2ap Backyard Assault",
+    "pitch": "A js13kGames entry, 2ap Backyard Assault",
+    "description": "A js13kGames entry, 2ap Backyard Assault. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/2ap-backyard-assault",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/2ap-backyard-assault",
+    "embed": false,
+    "thumbnail": "shots/2ap-backyard-assault.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "3d-ball-maze",
@@ -271,6 +351,26 @@
     "embed": true,
     "thumbnail": "shots/404-mission.webp",
     "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "404-orbiting-asteroids",
+    "title": "404 Orbiting Asteroids",
+    "pitch": "A js13kGames entry, 404 Orbiting Asteroids",
+    "description": "A js13kGames entry, 404 Orbiting Asteroids. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/404-orbiting-asteroids",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/404-orbiting-asteroids",
+    "embed": false,
+    "thumbnail": "shots/404-orbiting-asteroids.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -465,6 +565,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "a-box-invaders",
+    "title": "a Box Invaders",
+    "pitch": "A-box Invaders — a js13kGames 2017 game by @felipez3r0",
+    "description": "A-box Invaders — a js13kGames 2017 game by @felipez3r0. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/a-box-invaders",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/a-box-invaders",
+    "embed": false,
+    "thumbnail": "shots/a-box-invaders.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "a-day-in-the-life",
     "title": "A Day In The Life",
     "pitch": "Jump and fly a small blue character across a grey world.",
@@ -548,6 +668,26 @@
     "embed": true,
     "thumbnail": "shots/a-snake.webp",
     "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "a-step-in-time",
+    "title": "a step in time",
+    "pitch": "Meta puzzler about mashing together game logic",
+    "description": "Meta puzzler about mashing together game logic. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Puzzle",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/samuelbigos/a_step_in_time",
+    "licence": "MIT",
+    "playUrl": "https://sambigos.itch.io/a-step-in-time",
+    "embed": false,
+    "thumbnail": "shots/a-step-in-time.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -655,6 +795,26 @@
     "embed": true,
     "thumbnail": "shots/absorbed.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ace-cadet",
+    "title": "Ace Cadet",
+    "pitch": "A js13kGames entry, Ace Cadet",
+    "description": "A js13kGames entry, Ace Cadet. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/ace-cadet",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/ace-cadet",
+    "embed": false,
+    "thumbnail": "shots/ace-cadet.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -786,6 +946,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "aelbahkat-the-lost-islands",
+    "title": "Aelbahkat The Lost Islands",
+    "pitch": "Ælbahkat: The Lost Islands — a js13kGames 2017 game by @Lukenickerson",
+    "description": "Ælbahkat: The Lost Islands — a js13kGames 2017 game by @Lukenickerson. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/aelbahkat-the-lost-islands",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/aelbahkat-the-lost-islands",
+    "embed": false,
+    "thumbnail": "shots/aelbahkat-the-lost-islands.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "aerofoil",
     "title": "Aerofoil",
     "pitch": "Fly a glider through floating islands.",
@@ -912,6 +1092,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "alien-spaceship",
+    "title": "Alien Spaceship",
+    "pitch": "A js13kGames entry, Alien Spaceship",
+    "description": "A js13kGames entry, Alien Spaceship. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/alien-spaceship",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/alien-spaceship",
+    "embed": false,
+    "thumbnail": "shots/alien-spaceship.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "alien-war-begins",
     "title": "Alien War Begins",
     "pitch": "Alien War begins — a js13kGames 2018 game by @shashanktmk007.",
@@ -954,6 +1154,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "almostheroic",
+    "title": "AlmostHeroic",
+    "pitch": "Participation to Ludum Dare #33 : You are the monster",
+    "description": "Participation to Ludum Dare #33 : You are the monster. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/RMEx/AlmostHeroic",
+    "licence": "MIT",
+    "playUrl": "https://xvw.itch.io/almost-heroic",
+    "embed": false,
+    "thumbnail": "shots/almostheroic.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "alter",
     "title": "Alter",
     "pitch": "Walk the green field, meet the other figure and trade what you carry.",
@@ -972,6 +1192,46 @@
     "embed": true,
     "thumbnail": "shots/alter.webp",
     "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "an-http-story",
+    "title": "an Http Story",
+    "pitch": "A js13kGames entry, an Http Story",
+    "description": "A js13kGames entry, an Http Story. Open source under MIT, with a browser build from its own repository.",
+    "genre": "RPG",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/an-http-story",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/an-http-story",
+    "embed": false,
+    "thumbnail": "shots/an-http-story.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "an-offline-life",
+    "title": "an Offline Life",
+    "pitch": "An Offline Life — a js13kGames 2018 game by @Ryuno-Ki",
+    "description": "An Offline Life — a js13kGames 2018 game by @Ryuno-Ki. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Simulation",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/an-offline-life",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/an-offline-life",
+    "embed": false,
+    "thumbnail": "shots/an-offline-life.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -1016,6 +1276,26 @@
     "year": 1990,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "angle",
+    "title": "Angle",
+    "pitch": "A js13kGames entry, Angle",
+    "description": "A js13kGames entry, Angle. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/angle",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/angle",
+    "embed": false,
+    "thumbnail": "shots/angle.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "angry-aliens-phaser",
@@ -1079,6 +1359,26 @@
     "year": 2016,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "ap11",
+    "title": "Ap11",
+    "pitch": "ap11 — a js13kGames 2014 game by @aurhe",
+    "description": "ap11 — a js13kGames 2014 game by @aurhe. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/ap11",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/ap11",
+    "embed": false,
+    "thumbnail": "shots/ap11.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "apex-formula-2026",
@@ -1207,6 +1507,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "asteroids-extended",
+    "title": "Asteroids Extended",
+    "pitch": "A js13kGames entry, Asteroids Extended",
+    "description": "A js13kGames entry, Asteroids Extended. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/asteroids-extended",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/asteroids-extended",
+    "embed": false,
+    "thumbnail": "shots/asteroids-extended.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "astray",
     "title": "Astray",
     "pitch": "A WebGL maze whose walls you move.",
@@ -1246,6 +1566,46 @@
     "embed": true,
     "thumbnail": "shots/astro-link.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "astrorunner",
+    "title": "AstroRunner",
+    "pitch": "GMTK 2024. A spaceship escape game. Avoid obstacles and fly as long as you can…",
+    "description": "GMTK 2024. A spaceship escape game. Avoid obstacles and fly as long as you can…. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/OrangoMango/AstroRunner",
+    "licence": "MIT",
+    "playUrl": "https://orangomango.itch.io/astrorunner",
+    "embed": false,
+    "thumbnail": "shots/astrorunner.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "at-journeys-end",
+    "title": "at Journeys End",
+    "pitch": "At Journey's End — a js13kGames 2017 game by @corsonandroski, @toddconley & Kevin Beam",
+    "description": "At Journey's End — a js13kGames 2017 game by @corsonandroski, @toddconley & Kevin Beam. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/at-journeys-end",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/at-journeys-end",
+    "embed": false,
+    "thumbnail": "shots/at-journeys-end.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -1292,6 +1652,146 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "audio-dash",
+    "title": "Audio Dash",
+    "pitch": "A js13kGames entry, Audio Dash",
+    "description": "A js13kGames entry, Audio Dash. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/audio-dash",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/audio-dash",
+    "embed": false,
+    "thumbnail": "shots/audio-dash.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "awesome-decomp-games",
+    "title": "awesome decomp games",
+    "pitch": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports…",
+    "description": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports…. Open source under CC0-1.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/SubmitGame/awesome-decomp-games",
+    "licence": "CC0-1.0",
+    "playUrl": "https://submitgame.github.io/awesome-decomp-games",
+    "embed": true,
+    "thumbnail": "shots/awesome-decomp-games.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "awesome-gamedev-tool",
+    "title": "awesome GameDev tool",
+    "pitch": "🎮 Curated directory of 1,000+ game development tools across 24 categories: game engines, frameworks, 2D/3D & pixel ar…",
+    "description": "🎮 Curated directory of 1,000+ game development tools across 24 categories: game engines, frameworks, 2D/3D & pixel ar…. Open source under CC0-1.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/GameDev-Toolkit/awesome-GameDev-tool",
+    "licence": "CC0-1.0",
+    "playUrl": "https://libresprite.github.io",
+    "embed": true,
+    "thumbnail": "shots/awesome-gamedev-tool.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "awesome-grokbot-templates",
+    "title": "awesome grokbot templates",
+    "pitch": "A curated list of community Grok Bot templates with official x.ai share links",
+    "description": "A curated list of community Grok Bot templates with official x.ai share links. Open source under CC0-1.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/cs68614-hash/awesome-grokbot-templates",
+    "licence": "CC0-1.0",
+    "playUrl": "https://grokbot-templates.com",
+    "embed": true,
+    "thumbnail": "shots/awesome-grokbot-templates.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "awesome-learning-resource",
+    "title": "Awesome Learning Resource",
+    "pitch": "A curated list of all kinds of learning resources, blogs, books, videos and so on",
+    "description": "A curated list of all kinds of learning resources, blogs, books, videos and so on. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/EdisonLeeeee/Awesome-Learning-Resource",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://chvin.github.io/react-tetris/?lan=cn",
+    "embed": true,
+    "thumbnail": "shots/awesome-learning-resource.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "awesome-open-source-games",
+    "title": "awesome open source games",
+    "pitch": "Collection of Games that have the source code available on GitHub",
+    "description": "Collection of Games that have the source code available on GitHub. Open source under CC0-1.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/michelpereira/awesome-open-source-games",
+    "licence": "CC0-1.0",
+    "playUrl": "https://mindustrygame.github.io",
+    "embed": true,
+    "thumbnail": "shots/awesome-open-source-games.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "awesome-rea",
+    "title": "awesome rea",
+    "pitch": "Open-source reverse-engineering projects, reimplementations and compatible alternatives",
+    "description": "Open-source reverse-engineering projects, reimplementations and compatible alternatives. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/kaixinbaba/awesome-rea",
+    "licence": "MIT",
+    "playUrl": "https://awesomerea.com",
+    "embed": false,
+    "thumbnail": "shots/awesome-rea.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "axiom",
     "title": "Axiom",
     "pitch": "Find the hidden rule by testing short strings.",
@@ -1308,6 +1808,46 @@
     "playUrl": "https://therealalexxx.github.io/axiom",
     "embed": true,
     "thumbnail": "shots/axiom.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "azetz",
+    "title": "Azetz",
+    "pitch": "A js13kGames entry, Azetz",
+    "description": "A js13kGames entry, Azetz. Open source under Apache-2.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/azetz",
+    "licence": "Apache-2.0",
+    "playUrl": "https://play.js13kgames.com/azetz",
+    "embed": false,
+    "thumbnail": "shots/azetz.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "baby-please-come-back-home",
+    "title": "Baby Please Come Back Home",
+    "pitch": "Baby, please! Come back home — a js13kGames 2019 game by @wololoa.…",
+    "description": "Baby, please! Come back home — a js13kGames 2019 game by @wololoa.…. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/baby-please-come-back-home",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/baby-please-come-back-home",
+    "embed": false,
+    "thumbnail": "shots/baby-please-come-back-home.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -1441,6 +1981,26 @@
     "embed": false
   },
   {
+    "slug": "back-to-space",
+    "title": "Back to Space",
+    "pitch": "A js13kGames entry, Back to Space",
+    "description": "A js13kGames entry, Back to Space. Open source under Apache-2.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/back-to-space",
+    "licence": "Apache-2.0",
+    "playUrl": "https://play.js13kgames.com/back-to-space",
+    "embed": false,
+    "thumbnail": "shots/back-to-space.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "back-to-the-stars",
     "title": "Back To The Stars",
     "pitch": "Back To The Stars — a js13kGames 2019 game by @vonloxx.",
@@ -1520,6 +2080,26 @@
     "embed": true,
     "thumbnail": "shots/backout.webp",
     "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "backpackless",
+    "title": "backpackless",
+    "pitch": "GMTK Game Jam 2019 entry",
+    "description": "GMTK Game Jam 2019 entry. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/lockie/backpackless",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://awkravchuk.itch.io/backpackless",
+    "embed": false,
+    "thumbnail": "shots/backpackless.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -1756,6 +2336,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "beyonder",
+    "title": "Beyonder",
+    "pitch": "A js13kGames entry, Beyonder",
+    "description": "A js13kGames entry, Beyonder. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/beyonder",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/beyonder",
+    "embed": false,
+    "thumbnail": "shots/beyonder.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "big2small",
     "title": "Big 2 Small",
     "pitch": "Shrink and grow through a Game Boy puzzle adventure.",
@@ -1815,6 +2415,26 @@
     "embed": true,
     "thumbnail": "shots/billiards.webp",
     "year": 2015,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "billionaire-space-golf",
+    "title": "Billionaire Space Golf",
+    "pitch": "A js13kGames entry, Billionaire Space Golf",
+    "description": "A js13kGames entry, Billionaire Space Golf. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/billionaire-space-golf",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/billionaire-space-golf",
+    "embed": false,
+    "thumbnail": "shots/billionaire-space-golf.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -2007,6 +2627,26 @@
     "embed": true,
     "thumbnail": "shots/blast-13-kilobytes.webp",
     "year": 2014,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "blasting-shrapnel",
+    "title": "Blasting Shrapnel",
+    "pitch": "A js13kGames entry, Blasting Shrapnel",
+    "description": "A js13kGames entry, Blasting Shrapnel. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/blasting-shrapnel",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/blasting-shrapnel",
+    "embed": false,
+    "thumbnail": "shots/blasting-shrapnel.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -2345,6 +2985,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "bridge-the-gap",
+    "title": "Bridge The Gap",
+    "pitch": "Bridge The Gap — a js13kGames 2015 game by @softvar",
+    "description": "Bridge The Gap — a js13kGames 2015 game by @softvar. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/bridge-the-gap",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/bridge-the-gap",
+    "embed": false,
+    "thumbnail": "shots/bridge-the-gap.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "bring-the-number-back",
     "title": "Bring The Number Back",
     "pitch": "Bring The Number Back — a js13kGames 2019 game by @serglider.",
@@ -2448,6 +3108,26 @@
     "thumbnail": "shots/bubbleverse.webp",
     "added": "2026-12-11",
     "embed": true
+  },
+  {
+    "slug": "buggytar",
+    "title": "Buggytar",
+    "pitch": "buggytar — a js13kGames 2016 game by Piotr Bogdan",
+    "description": "buggytar — a js13kGames 2016 game by Piotr Bogdan. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/buggytar",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/buggytar",
+    "embed": false,
+    "thumbnail": "shots/buggytar.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "bullethell",
@@ -2677,6 +3357,26 @@
     "playUrl": "https://calculuser.vercel.app",
     "embed": true,
     "thumbnail": "shots/calculuser.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "cant-find-the-page",
+    "title": "Cant Find The Page",
+    "pitch": "A js13kGames entry, Cant Find The Page",
+    "description": "A js13kGames entry, Cant Find The Page. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/cant-find-the-page",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/cant-find-the-page",
+    "embed": false,
+    "thumbnail": "shots/cant-find-the-page.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -3019,6 +3719,26 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "changing-world",
+    "title": "Changing World",
+    "pitch": "Changing World — a js13kGames 2015 game by @adigabai",
+    "description": "Changing World — a js13kGames 2015 game by @adigabai. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/changing-world",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/changing-world",
+    "embed": false,
+    "thumbnail": "shots/changing-world.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "chess-royale",
     "title": "Chess Royale",
     "pitch": "Play chess against an alpha-beta engine with a move coach.",
@@ -3101,6 +3821,26 @@
     "year": 2018,
     "players": "both",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "city-of-lost-drones",
+    "title": "City of Lost Drones",
+    "pitch": "City of Lost Drones — a js13kGames 2017 game by @invadium",
+    "description": "City of Lost Drones — a js13kGames 2017 game by @invadium. Open source under Apache-2.0, with a browser build from its own repository.",
+    "genre": "Strategy",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/city-of-lost-drones",
+    "licence": "Apache-2.0",
+    "playUrl": "https://play.js13kgames.com/city-of-lost-drones",
+    "embed": false,
+    "thumbnail": "shots/city-of-lost-drones.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "city3d",
@@ -3396,6 +4136,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "coler",
+    "title": "Coler",
+    "pitch": "Coler — a js13kGames 2020 game by @eguneys",
+    "description": "Coler — a js13kGames 2020 game by @eguneys. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/coler",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/coler",
+    "embed": false,
+    "thumbnail": "shots/coler.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "coloroid",
+    "title": "coloroid",
+    "pitch": "Play coloroid in your browser, straight from its open-source repository.",
+    "description": "Play coloroid in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/voithos/coloroid",
+    "licence": "MIT",
+    "playUrl": "https://voithos.itch.io/coloroid",
+    "embed": false,
+    "thumbnail": "shots/coloroid.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "comeback",
     "title": "Comeback",
     "pitch": "Comeback — a js13kGames 2019 game by @acamara.",
@@ -3454,6 +4234,66 @@
     "playUrl": "https://condor-andes.pages.dev",
     "embed": false,
     "thumbnail": "shots/condor-andes.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "connection",
+    "title": "Connection",
+    "pitch": "A js13kGames entry, Connection",
+    "description": "A js13kGames entry, Connection. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/connection",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/connection",
+    "embed": false,
+    "thumbnail": "shots/connection.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "constellation-wars",
+    "title": "Constellation Wars",
+    "pitch": "A js13kGames entry, Constellation Wars",
+    "description": "A js13kGames entry, Constellation Wars. Open source under MPL-2.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/constellation-wars",
+    "licence": "MPL-2.0",
+    "playUrl": "https://play.js13kgames.com/constellation-wars",
+    "embed": false,
+    "thumbnail": "shots/constellation-wars.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "control",
+    "title": "Control",
+    "pitch": "Control — a js13kGames 2016 game by @loganfranken",
+    "description": "Control — a js13kGames 2016 game by @loganfranken. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/control",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/control",
+    "embed": false,
+    "thumbnail": "shots/control.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -3522,6 +4362,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "cosmic-shooters",
+    "title": "Cosmic Shooters",
+    "pitch": "Cosmic Shooters — a js13kGames 2016 game by @Nalinc",
+    "description": "Cosmic Shooters — a js13kGames 2016 game by @Nalinc. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/cosmic-shooters",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/cosmic-shooters",
+    "embed": false,
+    "thumbnail": "shots/cosmic-shooters.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "cotfly",
     "title": "CoTFly",
     "pitch": "Fly a fruit fly in a tank helmet through a tiny war.",
@@ -3582,6 +4442,26 @@
     "year": 2020,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "crab-escape",
+    "title": "crab escape",
+    "pitch": "Puzzle game for Trijam #377 - Crabs",
+    "description": "Puzzle game for Trijam #377 - Crabs. Open source under Unlicense, with a browser build from its own repository.",
+    "genre": "Puzzle",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Melchizedek6809/crab-escape",
+    "licence": "Unlicense",
+    "playUrl": "https://melchizedek6809.github.io/crab-escape",
+    "embed": true,
+    "thumbnail": "shots/crab-escape.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "crasis",
@@ -3835,6 +4715,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "darkened-path",
+    "title": "Darkened Path",
+    "pitch": "Darkened Path — a js13kGames 2017 game by @dejanGH",
+    "description": "Darkened Path — a js13kGames 2017 game by @dejanGH. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/darkened-path",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/darkened-path",
+    "embed": false,
+    "thumbnail": "shots/darkened-path.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "darkstone",
     "title": "Darkstone Web",
     "pitch": "Explore a dark fantasy world in a WebGL rebuild of Darkstone.",
@@ -3852,6 +4752,46 @@
     "embed": true,
     "thumbnail": "shots/darkstone.webp",
     "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "datacenter",
+    "title": "Datacenter",
+    "pitch": "data_center — a js13kGames 2018 game by @zac-garby",
+    "description": "data_center — a js13kGames 2018 game by @zac-garby. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/datacenter",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/datacenter",
+    "embed": false,
+    "thumbnail": "shots/datacenter.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "dawn-breaker",
+    "title": "Dawn Breaker",
+    "pitch": "A js13kGames entry, Dawn Breaker",
+    "description": "A js13kGames entry, Dawn Breaker. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/dawn-breaker",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/dawn-breaker",
+    "embed": false,
+    "thumbnail": "shots/dawn-breaker.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -3961,6 +4901,26 @@
     "embed": false
   },
   {
+    "slug": "death-rider",
+    "title": "Death Rider",
+    "pitch": "A js13kGames entry, Death Rider",
+    "description": "A js13kGames entry, Death Rider. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/death-rider",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/death-rider",
+    "embed": false,
+    "thumbnail": "shots/death-rider.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "death-tournament",
     "title": "Death Tournament",
     "pitch": "Move squads of tiny units across a dark map and take the field.",
@@ -4064,6 +5024,66 @@
     "thumbnail": "shots/deep-space.webp",
     "added": "2026-12-11",
     "embed": true
+  },
+  {
+    "slug": "defold-ld50-game",
+    "title": "defold ld50 game",
+    "pitch": "Merge cars of the same colour to escape",
+    "description": "Merge cars of the same colour to escape. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/aglitchman/defold-ld50-game",
+    "licence": "MIT",
+    "playUrl": "https://aglitchman.github.io/defold-ld50-game",
+    "embed": true,
+    "thumbnail": "shots/defold-ld50-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "deglitcher13k",
+    "title": "Deglitcher13k",
+    "pitch": "deglitcher13k — a js13kGames 2016 game by @dustinpfister",
+    "description": "deglitcher13k — a js13kGames 2016 game by @dustinpfister. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/deglitcher13k",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/deglitcher13k",
+    "embed": false,
+    "thumbnail": "shots/deglitcher13k.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "deliwar",
+    "title": "Deliwar",
+    "pitch": "Deliwar game for Ludum Dare 53 game jam",
+    "description": "Deliwar game for Ludum Dare 53 game jam. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/deliteam/Deliwar",
+    "licence": "MIT",
+    "playUrl": "https://graphicedit.itch.io/deliwar",
+    "embed": false,
+    "thumbnail": "shots/deliwar.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "delph",
@@ -4170,6 +5190,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "dicedecidesfate",
+    "title": "DiceDecidesFate",
+    "pitch": "You are at the mercy of some dice in Dice Decides Fate, a game made for GMTK Game Jam 2022",
+    "description": "You are at the mercy of some dice in Dice Decides Fate, a game made for GMTK Game Jam 2022. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/C1200/DiceDecidesFate",
+    "licence": "MIT",
+    "playUrl": "https://c1200.itch.io/dice-decides-fate",
+    "embed": false,
+    "thumbnail": "shots/dicedecidesfate.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "dicethulhu",
+    "title": "dicethulhu",
+    "pitch": "Submission by me and spook for GMTK 2022",
+    "description": "Submission by me and spook for GMTK 2022. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Piturnah/dicethulhu",
+    "licence": "MIT",
+    "playUrl": "https://piturnah.itch.io/dicethulhu",
+    "embed": false,
+    "thumbnail": "shots/dicethulhu.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "digger",
     "title": "Digger",
     "pitch": "Dig through a tile map to find the way out.",
@@ -4250,6 +5310,26 @@
     "embed": true,
     "thumbnail": "shots/doctor-strange.webp",
     "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "dodge-that-shit",
+    "title": "Dodge That Shit",
+    "pitch": "A js13kGames entry, Dodge That Shit",
+    "description": "A js13kGames entry, Dodge That Shit. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Platformer",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/dodge-that-shit",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/dodge-that-shit",
+    "embed": false,
+    "thumbnail": "shots/dodge-that-shit.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -4358,6 +5438,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "dont-risk-your-life",
+    "title": "Dont Risk Your Life",
+    "pitch": "Dont Risk Your Life — a js13kGames 2017 game by @softvar",
+    "description": "Dont Risk Your Life — a js13kGames 2017 game by @softvar. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Simulation",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/dont-risk-your-life",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/dont-risk-your-life",
+    "embed": false,
+    "thumbnail": "shots/dont-risk-your-life.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "doodle-jump",
     "title": "Doodle Jump",
     "pitch": "Bounce up a column of platforms and never stop climbing.",
@@ -4440,6 +5540,26 @@
     "year": 2004,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "double-vision",
+    "title": "Double Vision",
+    "pitch": "Double Vision — a js13kGames 2016 game by @d-jeffery",
+    "description": "Double Vision — a js13kGames 2016 game by @d-jeffery. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/double-vision",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/double-vision",
+    "embed": false,
+    "thumbnail": "shots/double-vision.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "dragon-city",
@@ -4672,6 +5792,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "dwarfs-there-and-back-again",
+    "title": "Dwarfs There And Back Again",
+    "pitch": "A js13kGames entry, Dwarfs There And Back Again",
+    "description": "A js13kGames entry, Dwarfs There And Back Again. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/dwarfs-there-and-back-again",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/dwarfs-there-and-back-again",
+    "embed": false,
+    "thumbnail": "shots/dwarfs-there-and-back-again.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "eaaito",
     "title": "EAAITO",
     "pitch": "Move a purple dot across a checkered board.",
@@ -4693,6 +5833,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "earth-the-orbitless-planet",
+    "title": "Earth The Orbitless Planet",
+    "pitch": "Earth - the orbitless planet — a js13kGames 2017 game by @quangloc99",
+    "description": "Earth - the orbitless planet — a js13kGames 2017 game by @quangloc99. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/earth-the-orbitless-planet",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/earth-the-orbitless-planet",
+    "embed": false,
+    "thumbnail": "shots/earth-the-orbitless-planet.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "electro",
     "title": "Electro",
     "pitch": "Electro — a js13kGames 2019 game by @jonathan-vallet.",
@@ -4710,6 +5870,26 @@
     "embed": true,
     "thumbnail": "shots/electro.webp",
     "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "electron-life-simulator",
+    "title": "Electron Life Simulator",
+    "pitch": "A js13kGames entry, Electron Life Simulator",
+    "description": "A js13kGames entry, Electron Life Simulator. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Simulation",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/electron-life-simulator",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/electron-life-simulator",
+    "embed": false,
+    "thumbnail": "shots/electron-life-simulator.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -4879,6 +6059,46 @@
     "thumbnail": "shots/empire-at-war-browser-edition.webp",
     "year": 2026,
     "players": "both",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "end-of-the-line",
+    "title": "end of the line",
+    "pitch": "2D Unity platformer made for the GMTK 2021 game jam",
+    "description": "2D Unity platformer made for the GMTK 2021 game jam. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Platformer",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/jazibobs/end-of-the-line",
+    "licence": "MIT",
+    "playUrl": "https://jazibobs.itch.io/end-of-the-line",
+    "embed": false,
+    "thumbnail": "shots/end-of-the-line.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "endless-death",
+    "title": "Endless Death",
+    "pitch": "A js13kGames entry, Endless Death",
+    "description": "A js13kGames entry, Endless Death. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/endless-death",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/endless-death",
+    "embed": false,
+    "thumbnail": "shots/endless-death.webp",
+    "year": 2026,
+    "players": "single",
     "added": "2026-12-12"
   },
   {
@@ -5217,6 +6437,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "fallowtide",
+    "title": "Fallowtide",
+    "pitch": "Source for \"Fallowtide\", a spooky farming deckbuilder made in 48 hours for Ludum Dare 52",
+    "description": "Source for \"Fallowtide\", a spooky farming deckbuilder made in 48 hours for Ludum Dare 52. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Simulation",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/jeremycryan/Fallowtide",
+    "licence": "MIT",
+    "playUrl": "https://plasmastarfish.itch.io/fallowtide",
+    "embed": false,
+    "thumbnail": "shots/fallowtide.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "fantastic-monster-chronicles",
     "title": "Fantastic Monster Chronicles",
     "pitch": "Fantastic Monster Chronicles — a js13kGames 2015 game by @ehtd.",
@@ -5511,6 +6751,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "find-an-exit",
+    "title": "Find an Exit",
+    "pitch": "A js13kGames entry, Find an Exit",
+    "description": "A js13kGames entry, Find an Exit. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/find-an-exit",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/find-an-exit",
+    "embed": false,
+    "thumbnail": "shots/find-an-exit.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "find-the-changed-back",
     "title": "Find The Changed Back",
     "pitch": "Find the changed back — a js13kGames 2019 game by @flushpot1125.",
@@ -5590,6 +6850,26 @@
     "embed": true,
     "thumbnail": "shots/first-contact.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "firstgame",
+    "title": "Firstgame",
+    "pitch": "A js13kGames entry, Firstgame",
+    "description": "A js13kGames entry, Firstgame. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/firstgame",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/firstgame",
+    "embed": false,
+    "thumbnail": "shots/firstgame.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -5888,6 +7168,26 @@
     "embed": false
   },
   {
+    "slug": "forsaken",
+    "title": "Forsaken",
+    "pitch": "Forsaken — a js13kGames 2017 game by @dbrad",
+    "description": "Forsaken — a js13kGames 2017 game by @dbrad. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/forsaken",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/forsaken",
+    "embed": false,
+    "thumbnail": "shots/forsaken.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "fortify",
     "title": "Fortify",
     "pitch": "Place walls and blocks to keep Teddy safe from incoming hazards.",
@@ -6139,6 +7439,106 @@
     "embed": true
   },
   {
+    "slug": "galactic-backfire",
+    "title": "Galactic Backfire",
+    "pitch": "Galactic Backfire — a js13kGames 2015 game by @rhmoller",
+    "description": "Galactic Backfire — a js13kGames 2015 game by @rhmoller. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/galactic-backfire",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/galactic-backfire",
+    "embed": false,
+    "thumbnail": "shots/galactic-backfire.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "galactic-communications-inc",
+    "title": "Galactic Communications Inc",
+    "pitch": "A js13kGames entry, Galactic Communications Inc",
+    "description": "A js13kGames entry, Galactic Communications Inc. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/galactic-communications-inc",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/galactic-communications-inc",
+    "embed": false,
+    "thumbnail": "shots/galactic-communications-inc.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "galaxies",
+    "title": "Galaxies",
+    "pitch": "A js13kGames entry, Galaxies",
+    "description": "A js13kGames entry, Galaxies. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/galaxies",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/galaxies",
+    "embed": false,
+    "thumbnail": "shots/galaxies.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "game-jam-js-2026",
+    "title": "game jam js 2026",
+    "pitch": "Play game jam js 2026 in your browser, straight from its open-source repository.",
+    "description": "Play game jam js 2026 in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/jeywithhoody/game-jam-js-2026",
+    "licence": "MIT",
+    "playUrl": "https://demomaker.itch.io/automata",
+    "embed": false,
+    "thumbnail": "shots/game-jam-js-2026.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "game-jam-tools-resources",
+    "title": "Game Jam Tools Resources",
+    "pitch": "A list of many game dev/jam tools & resources",
+    "description": "A list of many game dev/jam tools & resources. Open source under CC0-1.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/kobitoko/Game-Jam-Tools-Resources",
+    "licence": "CC0-1.0",
+    "playUrl": "https://johanpeitz.itch.io/picocad",
+    "embed": false,
+    "thumbnail": "shots/game-jam-tools-resources.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "game-of-life-fight-to-the-death",
     "title": "Game Of Life Fight To The Death",
     "pitch": "Game of Life: Fight To The Death — a js13kGames 2014 game by @serglider.",
@@ -6156,6 +7556,66 @@
     "embed": true,
     "thumbnail": "shots/game-of-life-fight-to-the-death.webp",
     "year": 2014,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "game-starter",
+    "title": "game starter",
+    "pitch": "Simple starter template for PhaserJS + TypeScript based games / animations",
+    "description": "Simple starter template for PhaserJS + TypeScript based games / animations. Open source under Unlicense, with a browser build from its own repository.",
+    "genre": "Simulation",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Melchizedek6809/game-starter",
+    "licence": "Unlicense",
+    "playUrl": "https://melchizedek6809.github.io/game-starter",
+    "embed": true,
+    "thumbnail": "shots/game-starter.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "gamedevjs-2026-machines",
+    "title": "gamedevjs 2026 machines",
+    "pitch": "Entry for Gamedev.js Jam 2026 Machines",
+    "description": "Entry for Gamedev.js Jam 2026 Machines. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/romualdk/gamedevjs-2026-machines",
+    "licence": "MIT",
+    "playUrl": "https://alkakrab.itch.io/free-shooter-synthwave-music-pack",
+    "embed": false,
+    "thumbnail": "shots/gamedevjs-2026-machines.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "gear-of-war",
+    "title": "Gear of War",
+    "pitch": "A js13kGames entry, Gear of War",
+    "description": "A js13kGames entry, Gear of War. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/gear-of-war",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/gear-of-war",
+    "embed": false,
+    "thumbnail": "shots/gear-of-war.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -6197,6 +7657,26 @@
     "embed": true,
     "thumbnail": "shots/geoguessr-clone.webp",
     "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ghost-mode",
+    "title": "Ghost Mode",
+    "pitch": "A js13kGames entry, Ghost Mode",
+    "description": "A js13kGames entry, Ghost Mode. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/ghost-mode",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/ghost-mode",
+    "embed": false,
+    "thumbnail": "shots/ghost-mode.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -6348,6 +7828,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "glitchicken",
+    "title": "Glitchicken",
+    "pitch": "GLITCHICKEN — a js13kGames 2016 game by @MattiaFortunati",
+    "description": "GLITCHICKEN — a js13kGames 2016 game by @MattiaFortunati. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/glitchicken",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/glitchicken",
+    "embed": false,
+    "thumbnail": "shots/glitchicken.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "glob2",
     "title": "Globulation 2",
     "pitch": "An RTS where you set goals, not orders.",
@@ -6386,6 +7886,46 @@
     "embed": true,
     "thumbnail": "shots/glyph-o-tron.webp",
     "year": 2015,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "gmtk-game-jam-2026",
+    "title": "gmtk game jam 2026",
+    "pitch": "Play gmtk game jam 2026 in your browser, straight from its open-source repository.",
+    "description": "Play gmtk game jam 2026 in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/moellh/gmtk-game-jam-2026",
+    "licence": "MIT",
+    "playUrl": "https://sfbgames.itch.io/chiptone",
+    "embed": false,
+    "thumbnail": "shots/gmtk-game-jam-2026.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "gmtk2024",
+    "title": "GMTK2024",
+    "pitch": "Play GMTK2024 in your browser, straight from its open-source repository.",
+    "description": "Play GMTK2024 in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/farkon00/GMTK2024",
+    "licence": "MIT",
+    "playUrl": "https://rostcraft.itch.io/space-scaler",
+    "embed": false,
+    "thumbnail": "shots/gmtk2024.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -6495,6 +8035,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "godot-game-template",
+    "title": "Godot Game Template",
+    "pitch": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene",
+    "description": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Maaack/Godot-Game-Template",
+    "licence": "MIT",
+    "playUrl": "https://maaack.itch.io/godot-game-template",
+    "embed": false,
+    "thumbnail": "shots/godot-game-template.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "godot-roguelike-example",
     "title": "Godot Roguelike",
     "pitch": "Explore a Godot dungeon with vision, inventory and behaviour trees.",
@@ -6512,6 +8072,46 @@
     "embed": true,
     "thumbnail": "shots/godot-roguelike-example.webp",
     "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "godot-wild-jam-18",
+    "title": "godot wild jam 18",
+    "pitch": "Entry for the Godot Wild Jam #18",
+    "description": "Entry for the Godot Wild Jam #18. Open source under Apache-2.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/dsaltares/godot-wild-jam-18",
+    "licence": "Apache-2.0",
+    "playUrl": "https://david-saltares.itch.io/plague",
+    "embed": true,
+    "thumbnail": "shots/godot-wild-jam-18.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "godot-wild-jam-29",
+    "title": "godot wild jam 29",
+    "pitch": "Game for the Godot Wild Jame 29",
+    "description": "Game for the Godot Wild Jame 29. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Mateus-Carmo31/godot-wild-jam-29",
+    "licence": "MIT",
+    "playUrl": "https://carmonosadame.itch.io/nomadyk",
+    "embed": false,
+    "thumbnail": "shots/godot-wild-jam-29.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -6702,6 +8302,26 @@
     "thumbnail": "shots/guitar-bro.webp",
     "added": "2026-12-11",
     "embed": true
+  },
+  {
+    "slug": "hades-defence",
+    "title": "Hades Defence",
+    "pitch": "A js13kGames entry, Hades Defence",
+    "description": "A js13kGames entry, Hades Defence. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Strategy",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/hades-defence",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/hades-defence",
+    "embed": false,
+    "thumbnail": "shots/hades-defence.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "hall-humanite",
@@ -6995,6 +8615,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "hoosdere",
+    "title": "Hoosdere",
+    "pitch": "Hoosdere — a js13kGames 2017 game by @lopis",
+    "description": "Hoosdere — a js13kGames 2017 game by @lopis. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/hoosdere",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/hoosdere",
+    "embed": false,
+    "thumbnail": "shots/hoosdere.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "horizontal-timing",
     "title": "Horizontal Timing",
     "pitch": "Horizontal Timing — a js13kGames 2016 game by @takinaze.",
@@ -7054,6 +8694,26 @@
     "embed": true,
     "thumbnail": "shots/horse-racing-game-javascript.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "housefly",
+    "title": "housefly",
+    "pitch": "My Ludum Dare #23 entry",
+    "description": "My Ludum Dare #23 entry. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/dacap/housefly",
+    "licence": "MIT",
+    "playUrl": "https://dacap.itch.io/housefly",
+    "embed": false,
+    "thumbnail": "shots/housefly.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -7183,6 +8843,26 @@
     "embed": false
   },
   {
+    "slug": "huntharvest",
+    "title": "Huntharvest",
+    "pitch": "A js13kGames entry, Huntharvest",
+    "description": "A js13kGames entry, Huntharvest. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/huntharvest",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/huntharvest",
+    "embed": false,
+    "thumbnail": "shots/huntharvest.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "hyperbullet",
     "title": "HyperBullet",
     "pitch": "Survive wave after wave in a top-down bullet arena.",
@@ -7288,6 +8968,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern",
+    "title": "i Want to Help Fight The Demon Overlord But im Just an Intern",
+    "pitch": "A js13kGames entry, i Want to Help Fight The Demon Overlord But im Just an Intern",
+    "description": "A js13kGames entry, i Want to Help Fight The Demon Overlord But im Just an Intern. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern",
+    "embed": false,
+    "thumbnail": "shots/i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "idle-necromancer",
+    "title": "Idle Necromancer",
+    "pitch": "A js13kGames entry, Idle Necromancer",
+    "description": "A js13kGames entry, Idle Necromancer. Open source under Apache-2.0, with a browser build from its own repository.",
+    "genre": "Idle",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/idle-necromancer",
+    "licence": "Apache-2.0",
+    "playUrl": "https://play.js13kgames.com/idle-necromancer",
+    "embed": false,
+    "thumbnail": "shots/idle-necromancer.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "infinite-pokemon",
     "title": "Infinite Pokemon",
     "pitch": "Explore a Pokémon-style world that keeps generating new maps and non-player characters.",
@@ -7325,6 +9045,26 @@
     "playUrl": "https://aeriszhu.com/interlocking-puzzle",
     "embed": true,
     "thumbnail": "shots/interlocking-puzzle.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "internet-quest",
+    "title": "Internet Quest",
+    "pitch": "A js13kGames entry, Internet Quest",
+    "description": "A js13kGames entry, Internet Quest. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "RPG",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/internet-quest",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/internet-quest",
+    "embed": false,
+    "thumbnail": "shots/internet-quest.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -7455,6 +9195,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "island-hopper",
+    "title": "Island Hopper",
+    "pitch": "Island Hopper — a js13kGames 2017 game by @loganfranken",
+    "description": "Island Hopper — a js13kGames 2017 game by @loganfranken. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/island-hopper",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/island-hopper",
+    "embed": false,
+    "thumbnail": "shots/island-hopper.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "isocity",
     "title": "Isocity",
     "pitch": "Build an isometric city block by block.",
@@ -7514,6 +9274,46 @@
     "embed": true,
     "thumbnail": "shots/ive-lost-my-parents.webp",
     "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "jam-base-code",
+    "title": "jam base code",
+    "pitch": "Play jam base code in your browser, straight from its open-source repository.",
+    "description": "Play jam base code in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Quinten/jam-base-code",
+    "licence": "MIT",
+    "playUrl": "https://supernapie.itch.io/stasis-doodle",
+    "embed": false,
+    "thumbnail": "shots/jam-base-code.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "jambrain",
+    "title": "JamBrain",
+    "pitch": "The software powering Ludum Dare game jam events",
+    "description": "The software powering Ludum Dare game jam events. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/JamBrain/JamBrain",
+    "licence": "MIT",
+    "playUrl": "https://ldjam.com",
+    "embed": false,
+    "thumbnail": "shots/jambrain.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -8317,6 +10117,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "kazukis-escape",
+    "title": "Kazukis Escape",
+    "pitch": "A js13kGames entry, Kazukis Escape",
+    "description": "A js13kGames entry, Kazukis Escape. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/kazukis-escape",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/kazukis-escape",
+    "embed": false,
+    "thumbnail": "shots/kazukis-escape.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "keep-them-off-the-line",
     "title": "Keep Them Off the Line",
     "pitch": "Hold a green line against waves of incoming shapes.",
@@ -8548,6 +10368,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "labyio",
+    "title": "Labyio",
+    "pitch": "LabyIO — a js13kGames 2017 game by @NoNiMad",
+    "description": "LabyIO — a js13kGames 2017 game by @NoNiMad. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/labyio",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/labyio",
+    "embed": false,
+    "thumbnail": "shots/labyio.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "labyrinth",
     "title": "Labyrinth",
     "pitch": "Labyrinth survival - a melonJS game",
@@ -8652,6 +10492,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "ld38",
+    "title": "LD38",
+    "pitch": "Play LD38 in your browser, straight from its open-source repository.",
+    "description": "Play LD38 in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/guillaume-gomez/LD38",
+    "licence": "MIT",
+    "playUrl": "https://guillaume-gomez.github.io/LD38/build",
+    "embed": true,
+    "thumbnail": "shots/ld38.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "ld42-game",
     "title": "No More Space",
     "pitch": "Destroy everything before the screen runs out of room.",
@@ -8673,6 +10533,86 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "ld44",
+    "title": "ld44",
+    "pitch": "Entry for Ludum Dare 44",
+    "description": "Entry for Ludum Dare 44. Open source under Unlicense, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/seb-jones/ld44",
+    "licence": "Unlicense",
+    "playUrl": "https://seb-jones.github.io/ld44",
+    "embed": true,
+    "thumbnail": "shots/ld44.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ld44-stabman",
+    "title": "LD44 Stabman",
+    "pitch": "Ludum Dare 44 Jam, Stabman!",
+    "description": "Ludum Dare 44 Jam, Stabman!. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Noah2610/LD44-Stabman",
+    "licence": "MIT",
+    "playUrl": "https://noahro.itch.io/stabman",
+    "embed": false,
+    "thumbnail": "shots/ld44-stabman.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ld45-sabotage",
+    "title": "ld45 Sabotage",
+    "pitch": "\"You are Colonel Jean-François Hubert from the French army",
+    "description": "\"You are Colonel Jean-François Hubert from the French army. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/deepnight/ld45-Sabotage",
+    "licence": "MIT",
+    "playUrl": "https://deepnight.net/games/sabotage",
+    "embed": true,
+    "thumbnail": "shots/ld45-sabotage.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ld48-sweet-dreams",
+    "title": "ld48 sweet dreams",
+    "pitch": "A 48 hour game made for Ludum Dare",
+    "description": "A 48 hour game made for Ludum Dare. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/LeHaine/ld48-sweet-dreams",
+    "licence": "MIT",
+    "playUrl": "https://lehaine.com/sweet-dreams",
+    "embed": true,
+    "thumbnail": "shots/ld48-sweet-dreams.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "ld55necrogirl",
     "title": "Necrogirl",
     "pitch": "Fight through a top-down world with a strategic action pace.",
@@ -8690,6 +10630,26 @@
     "embed": false,
     "thumbnail": "shots/ld55necrogirl.webp",
     "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ldjam49-unstable-island-farming",
+    "title": "ldjam49 unstable island farming",
+    "pitch": "Yumao and Ovilia's entry for Ludum Dare 49",
+    "description": "Yumao and Ovilia's entry for Ludum Dare 49. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Simulation",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/devyumao/ldjam49-unstable-island-farming",
+    "licence": "MIT",
+    "playUrl": "https://devyumao.github.io/ldjam49-unstable-island-farming/index.html",
+    "embed": true,
+    "thumbnail": "shots/ldjam49-unstable-island-farming.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -8797,6 +10757,26 @@
     "thumbnail": "shots/light-shadow.webp",
     "added": "2026-12-11",
     "embed": true
+  },
+  {
+    "slug": "lights-out",
+    "title": "lights out",
+    "pitch": "💡 Collect power-ups before the lights go out!",
+    "description": "💡 Collect power-ups before the lights go out!. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/remarkablegames/lights-out",
+    "licence": "MIT",
+    "playUrl": "https://remarkablegames.itch.io/lights-out",
+    "embed": false,
+    "thumbnail": "shots/lights-out.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "lil-square-of-eight",
@@ -9028,6 +11008,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "lost-in-a-space-odyssey",
+    "title": "Lost in a Space Odyssey",
+    "pitch": "Lost in a Space Odyssey — a js13kGames 2017 game by @mguinea",
+    "description": "Lost in a Space Odyssey — a js13kGames 2017 game by @mguinea. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/lost-in-a-space-odyssey",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/lost-in-a-space-odyssey",
+    "embed": false,
+    "thumbnail": "shots/lost-in-a-space-odyssey.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "lost-in-cyberspace",
     "title": "Lost In Cyberspace",
     "pitch": "Lost in CYBERSPACE — a js13kGames 2017 game by @Calanthe & @bartaz.",
@@ -9045,6 +11045,26 @@
     "embed": true,
     "thumbnail": "shots/lost-in-cyberspace.webp",
     "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "lost-in-font",
+    "title": "Lost in Font",
+    "pitch": "Lost in Font — a js13kGames 2017 game by @jamesmeister14",
+    "description": "Lost in Font — a js13kGames 2017 game by @jamesmeister14. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/lost-in-font",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/lost-in-font",
+    "embed": false,
+    "thumbnail": "shots/lost-in-font.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9174,6 +11194,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "lost-square",
+    "title": "Lost Square",
+    "pitch": "Lost Square — a js13kGames 2017 game by Steven Copeland",
+    "description": "Lost Square — a js13kGames 2017 game by Steven Copeland. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/lost-square",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/lost-square",
+    "embed": false,
+    "thumbnail": "shots/lost-square.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "lost-tab-the-evil-autoplaying-video-strikes-again",
+    "title": "Lost Tab The Evil Autoplaying Video Strikes Again",
+    "pitch": "Lost Tab: The Evil Autoplaying Video Strikes Again — a js13kGames 2017 game by @arcadiogarcia",
+    "description": "Lost Tab: The Evil Autoplaying Video Strikes Again — a js13kGames 2017 game by @arcadiogarcia. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/lost-tab-the-evil-autoplaying-video-strikes-again",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/lost-tab-the-evil-autoplaying-video-strikes-again",
+    "embed": false,
+    "thumbnail": "shots/lost-tab-the-evil-autoplaying-video-strikes-again.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "lost-time",
     "title": "Lost Time",
     "pitch": "Lost Time — a js13kGames 2017 game by @Dachande663.",
@@ -9191,6 +11251,46 @@
     "embed": true,
     "thumbnail": "shots/lost-time.webp",
     "year": 2017,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "lost-vision",
+    "title": "Lost Vision",
+    "pitch": "A js13kGames entry, Lost Vision",
+    "description": "A js13kGames entry, Lost Vision. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/lost-vision",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/lost-vision",
+    "embed": false,
+    "thumbnail": "shots/lost-vision.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "loud-maze",
+    "title": "Loud Maze",
+    "pitch": "Loud Maze — a js13kGames 2017 game by @towc",
+    "description": "Loud Maze — a js13kGames 2017 game by @towc. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Puzzle",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/loud-maze",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/loud-maze",
+    "embed": false,
+    "thumbnail": "shots/loud-maze.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9235,6 +11335,86 @@
     "year": 2010,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "ludum-dare-42",
+    "title": "ludum dare 42",
+    "pitch": "Play ludum dare 42 in your browser, straight from its open-source repository.",
+    "description": "Play ludum dare 42 in your browser, straight from its open-source repository.. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/zeta0134/ludum-dare-42",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://ldjam.com/events/ludum-dare/42/dysons-fear",
+    "embed": false,
+    "thumbnail": "shots/ludum-dare-42.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ludum-dare-44",
+    "title": "ludum dare 44",
+    "pitch": "🎲 Ludum Dare Game Jam Entry",
+    "description": "🎲 Ludum Dare Game Jam Entry. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/woofers/ludum-dare-44",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://jaxs.onl/projects/ludum-dare-44/play",
+    "embed": true,
+    "thumbnail": "shots/ludum-dare-44.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ludumdare45",
+    "title": "LudumDare45",
+    "pitch": "Super Colonize Bot: A smol game for a Ludum Dare 45",
+    "description": "Super Colonize Bot: A smol game for a Ludum Dare 45. Open source under Unlicense, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Frozenfire92/LudumDare45",
+    "licence": "Unlicense",
+    "playUrl": "https://frozenfire92.github.io/LudumDare45",
+    "embed": true,
+    "thumbnail": "shots/ludumdare45.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "ludumdare51",
+    "title": "ludumdare51",
+    "pitch": "Play ludumdare51 in your browser, straight from its open-source repository.",
+    "description": "Play ludumdare51 in your browser, straight from its open-source repository.. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/rhroberts/ludumdare51",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://rhroberts.github.io/ludumdare51",
+    "embed": true,
+    "thumbnail": "shots/ludumdare51.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "luna-adventures",
@@ -9383,6 +11563,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "marvinc",
+    "title": "MarvInc",
+    "pitch": "Zachlike with an immersive storyline told through emails",
+    "description": "Zachlike with an immersive storyline told through emails. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "RPG",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/MarvellousSoft/MarvInc",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://marvellous.itch.io/marvellous-inc",
+    "embed": false,
+    "thumbnail": "shots/marvinc.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "mastermind",
+    "title": "Mastermind",
+    "pitch": "A js13kGames entry, Mastermind",
+    "description": "A js13kGames entry, Mastermind. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/mastermind",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/mastermind",
+    "embed": false,
+    "thumbnail": "shots/mastermind.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "matchimalsfun",
     "title": "matchimals.fun",
     "pitch": "Match animal cards and clear the board in a turn-based puzzle.",
@@ -9466,6 +11686,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "mazeren",
+    "title": "Mazeren",
+    "pitch": "Mazeren — a js13kGames 2017 game by @gjeck",
+    "description": "Mazeren — a js13kGames 2017 game by @gjeck. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Puzzle",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/mazeren",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/mazeren",
+    "embed": false,
+    "thumbnail": "shots/mazeren.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "mcd-rogue",
     "title": "McRogue",
     "pitch": "Run a McDonald's lunch rush as a one-day roguelike.",
@@ -9482,6 +11722,26 @@
     "playUrl": "https://langlangagowith.github.io/mcd-rogue",
     "embed": true,
     "thumbnail": "shots/mcd-rogue.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "mecha-mayhem",
+    "title": "mecha mayhem",
+    "pitch": "Play mecha mayhem in your browser, straight from its open-source repository.",
+    "description": "Play mecha mayhem in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/blopa/mecha-mayhem",
+    "licence": "MIT",
+    "playUrl": "https://blopa.github.io/mecha-mayhem",
+    "embed": true,
+    "thumbnail": "shots/mecha-mayhem.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -9526,6 +11786,26 @@
     "thumbnail": "shots/mega-man-battle-network-cyberworld-endless.webp",
     "year": 2026,
     "players": "both",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "megafauna-not-found",
+    "title": "Megafauna Not Found",
+    "pitch": "A js13kGames entry, Megafauna Not Found",
+    "description": "A js13kGames entry, Megafauna Not Found. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/megafauna-not-found",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/megafauna-not-found",
+    "embed": false,
+    "thumbnail": "shots/megafauna-not-found.webp",
+    "year": 2026,
+    "players": "single",
     "added": "2026-12-12"
   },
   {
@@ -9634,6 +11914,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "meteor-power",
+    "title": "meteor power",
+    "pitch": "Play meteor power in your browser, straight from its open-source repository.",
+    "description": "Play meteor power in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/SnoringCatGames/meteor_power",
+    "licence": "MIT",
+    "playUrl": "https://snoringcat.games/meteor-power",
+    "embed": true,
+    "thumbnail": "shots/meteor-power.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "mi-game",
     "title": "Pizza Delivery",
     "pitch": "Deliver pizzas before the clock runs out.",
@@ -9695,6 +11995,26 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "midfightmasses",
+    "title": "midfightmasses",
+    "pitch": "Sarvente's Mid-Fight Masses - The Definitive Release",
+    "description": "Sarvente's Mid-Fight Masses - The Definitive Release. Open source under Apache-2.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/toastergoldie/midfightmasses",
+    "licence": "Apache-2.0",
+    "playUrl": "https://gamejolt.com/games/midfightmasses/646339",
+    "embed": false,
+    "thumbnail": "shots/midfightmasses.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "milehigh",
@@ -9818,6 +12138,46 @@
     "embed": true,
     "thumbnail": "shots/miniraid-melon.webp",
     "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "misconnected",
+    "title": "Misconnected",
+    "pitch": "A js13kGames entry, Misconnected",
+    "description": "A js13kGames entry, Misconnected. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/misconnected",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/misconnected",
+    "embed": false,
+    "thumbnail": "shots/misconnected.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "miss-city",
+    "title": "Miss City",
+    "pitch": "Miss City — a js13kGames 2015 game by @michipili",
+    "description": "Miss City — a js13kGames 2015 game by @michipili. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Strategy",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/miss-city",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/miss-city",
+    "embed": false,
+    "thumbnail": "shots/miss-city.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -10032,6 +12392,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "my-first-pong-game",
+    "title": "my First Pong Game",
+    "pitch": "My first pong game — a js13kGames 2016 game by @baylej",
+    "description": "My first pong game — a js13kGames 2016 game by @baylej. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/my-first-pong-game",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/my-first-pong-game",
+    "embed": false,
+    "thumbnail": "shots/my-first-pong-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "mythical-meadows-godot",
     "title": "Mythical Meadows Godot",
     "pitch": "Mythical Meadows — a top-down 2D LoreQuest for Threadbare, built with Godot 4.7 & GDScript",
@@ -10157,6 +12537,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "neon-dungeon",
+    "title": "Neon Dungeon",
+    "pitch": "Neon Dungeon — a js13kGames 2017 game by @attilahorvath",
+    "description": "Neon Dungeon — a js13kGames 2017 game by @attilahorvath. Open source under MIT, with a browser build from its own repository.",
+    "genre": "RPG",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/neon-dungeon",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/neon-dungeon",
+    "embed": false,
+    "thumbnail": "shots/neon-dungeon.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "neptune-blue",
     "title": "Neptune Blue",
     "pitch": "Dodge the wireframe obstacles and hold on to your three lives.",
@@ -10174,6 +12574,26 @@
     "embed": true,
     "thumbnail": "shots/neptune-blue.webp",
     "year": 2014,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "nestling-fears",
+    "title": "Nestling Fears",
+    "pitch": "A js13kGames entry, Nestling Fears",
+    "description": "A js13kGames entry, Nestling Fears. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/nestling-fears",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/nestling-fears",
+    "embed": false,
+    "thumbnail": "shots/nestling-fears.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -10220,6 +12640,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "nexus-overload",
+    "title": "Nexus Overload",
+    "pitch": "Nexus overload — a js13kGames 2016 game by @PixelJerry",
+    "description": "Nexus overload — a js13kGames 2016 game by @PixelJerry. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/nexus-overload",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/nexus-overload",
+    "embed": false,
+    "thumbnail": "shots/nexus-overload.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "nfshp2-web",
     "title": "Need for Speed: Hot Pursuit 2 (Browser)",
     "pitch": "Race and escape the police in a recompiled classic racer.",
@@ -10236,6 +12676,26 @@
     "playUrl": "https://nfshp2.fyi",
     "embed": false,
     "thumbnail": "shots/nfshp2-web.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "night-shift-barista",
+    "title": "Night Shift Barista",
+    "pitch": "Night Shift Barista — a js13kGames 2016 game by @kirbysayshi",
+    "description": "Night Shift Barista — a js13kGames 2016 game by @kirbysayshi. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/night-shift-barista",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/night-shift-barista",
+    "embed": false,
+    "thumbnail": "shots/night-shift-barista.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -10258,6 +12718,26 @@
     "embed": true,
     "thumbnail": "shots/nilo.webp",
     "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "nomis",
+    "title": "Nomis",
+    "pitch": "Nomis — a js13kGames 2015 game by @NickBranstein",
+    "description": "Nomis — a js13kGames 2015 game by @NickBranstein. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/nomis",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/nomis",
+    "embed": false,
+    "thumbnail": "shots/nomis.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -10320,6 +12800,26 @@
     "embed": true,
     "thumbnail": "shots/norman-the-necromancer.webp",
     "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "not-found",
+    "title": "Not Found",
+    "pitch": "A js13kGames entry, Not Found",
+    "description": "A js13kGames entry, Not Found. Open source under BSD-3-Clause, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/not-found",
+    "licence": "BSD-3-Clause",
+    "playUrl": "https://play.js13kgames.com/not-found",
+    "embed": false,
+    "thumbnail": "shots/not-found.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -10408,6 +12908,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "of-all-trades",
+    "title": "of All Trades",
+    "pitch": "A js13kGames entry, of All Trades",
+    "description": "A js13kGames entry, of All Trades. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/of-all-trades",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/of-all-trades",
+    "embed": false,
+    "thumbnail": "shots/of-all-trades.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "off-line",
     "title": "Off Line",
     "pitch": "Off Line — a js13kGames 2018 game by @gllms.",
@@ -10450,6 +12970,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "offline-pizza",
+    "title": "Offline Pizza",
+    "pitch": "A js13kGames entry, Offline Pizza",
+    "description": "A js13kGames entry, Offline Pizza. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/offline-pizza",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/offline-pizza",
+    "embed": false,
+    "thumbnail": "shots/offline-pizza.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "oh-my-blob",
     "title": "Oh My Blob",
     "pitch": "Squish a blob through a series of gaps.",
@@ -10469,6 +13009,46 @@
     "thumbnail": "shots/oh-my-blob.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "oh-no-all-the-textures-are-404",
+    "title": "oh no All The Textures Are 404",
+    "pitch": "A js13kGames entry, oh no All The Textures Are 404",
+    "description": "A js13kGames entry, oh no All The Textures Are 404. Open source under ISC, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/oh-no-all-the-textures-are-404",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/oh-no-all-the-textures-are-404",
+    "embed": false,
+    "thumbnail": "shots/oh-no-all-the-textures-are-404.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "omega-glitch",
+    "title": "Omega Glitch",
+    "pitch": "Omega Glitch — a js13kGames 2016 game by @carsonbarlow",
+    "description": "Omega Glitch — a js13kGames 2016 game by @carsonbarlow. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/omega-glitch",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/omega-glitch",
+    "embed": false,
+    "thumbnail": "shots/omega-glitch.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "one-guard",
@@ -10891,6 +13471,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "packet-thief",
+    "title": "Packet Thief",
+    "pitch": "A js13kGames entry, Packet Thief",
+    "description": "A js13kGames entry, Packet Thief. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/packet-thief",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/packet-thief",
+    "embed": false,
+    "thumbnail": "shots/packet-thief.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "paratrooper",
     "title": "Paratrooper",
     "pitch": "Defend the ground from falling paratroopers.",
@@ -11100,6 +13700,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "phaser-game",
+    "title": "phaser game",
+    "pitch": "This is the repo for \"The super-natural power troll\", a game built with phaser",
+    "description": "This is the repo for \"The super-natural power troll\", a game built with phaser. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/jacklehamster/phaser-game",
+    "licence": "MIT",
+    "playUrl": "https://jacklehamster.github.io/phaser-game",
+    "embed": true,
+    "thumbnail": "shots/phaser-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "phaser3-simple-rpg",
     "title": "Simple RPG",
     "pitch": "Walk a tiled dungeon as a knight and talk to the villagers you meet.",
@@ -11182,6 +13802,26 @@
     "year": 2020,
     "players": "both",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "pigeoncraft",
+    "title": "PigeonCraft",
+    "pitch": "Play the classic Minicraft directly in your browser!",
+    "description": "Play the classic Minicraft directly in your browser!. Open source under Unlicense, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/cookieukw/PigeonCraft",
+    "licence": "Unlicense",
+    "playUrl": "https://pigeoncraft.netlify.app",
+    "embed": true,
+    "thumbnail": "shots/pigeoncraft.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "pillar-valley",
@@ -11645,6 +14285,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "population-404",
+    "title": "Population 404",
+    "pitch": "POPULATION: 404 — a js13kGames 2020 game by @felladrin",
+    "description": "POPULATION: 404 — a js13kGames 2020 game by @felladrin. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/population-404",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/population-404",
+    "embed": false,
+    "thumbnail": "shots/population-404.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "porydrive-20",
     "title": "PoryDrive 2.0",
     "pitch": "Drive a night track with a Porygon riding shotgun.",
@@ -11747,6 +14407,26 @@
     "embed": true,
     "thumbnail": "shots/projection.webp",
     "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "projectstarfish",
+    "title": "projectStarfish",
+    "pitch": "A small, physics based game built in Godot 3.5 for browsers",
+    "description": "A small, physics based game built in Godot 3.5 for browsers. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/nickesc/projectStarfish",
+    "licence": "MIT",
+    "playUrl": "https://nickesc.github.io/projectStarfish",
+    "embed": true,
+    "thumbnail": "shots/projectstarfish.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -12488,6 +15168,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "refuel-the-factory",
+    "title": "Refuel The Factory",
+    "pitch": "A js13kGames entry, Refuel The Factory",
+    "description": "A js13kGames entry, Refuel The Factory. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/refuel-the-factory",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/refuel-the-factory",
+    "embed": false,
+    "thumbnail": "shots/refuel-the-factory.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "regravy",
+    "title": "Regravy",
+    "pitch": "ReGravy — a js13kGames 2015 game by @andrey-avdeev",
+    "description": "ReGravy — a js13kGames 2015 game by @andrey-avdeev. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/regravy",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/regravy",
+    "embed": false,
+    "thumbnail": "shots/regravy.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "republic-of-rome-online",
     "title": "Republic of Rome Online",
     "pitch": "Run Rome with other players in a game of politics.",
@@ -12547,6 +15267,26 @@
     "embed": true,
     "thumbnail": "shots/reverse-gravity-ninja.webp",
     "year": 2015,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "reverse-ground-battle",
+    "title": "Reverse Ground Battle",
+    "pitch": "Reverse Ground Battle — a js13kGames 2015 game by @MattiaFortunati",
+    "description": "Reverse Ground Battle — a js13kGames 2015 game by @MattiaFortunati. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/reverse-ground-battle",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/reverse-ground-battle",
+    "embed": false,
+    "thumbnail": "shots/reverse-ground-battle.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -12635,6 +15375,26 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "right",
+    "title": "Right",
+    "pitch": "right — a js13kGames 2018 game by @ellenbboe",
+    "description": "right — a js13kGames 2018 game by @ellenbboe. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/right",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/right",
+    "embed": false,
+    "thumbnail": "shots/right.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "risky-nav",
     "title": "Risky Nav",
     "pitch": "Risky Nav — a js13kGames 2018 game by @sebadorn.",
@@ -12717,6 +15477,26 @@
     "year": 2017,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "road-the-game",
+    "title": "Road The Game",
+    "pitch": "Road: The Game — a js13kGames 2014 game by @TimPietrusky & @Mobilpadde",
+    "description": "Road: The Game — a js13kGames 2014 game by @TimPietrusky & @Mobilpadde. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/road-the-game",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/road-the-game",
+    "embed": false,
+    "thumbnail": "shots/road-the-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "roar",
@@ -12820,6 +15600,26 @@
     "embed": true,
     "thumbnail": "shots/roguelike.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "roll-tanks",
+    "title": "Roll Tanks",
+    "pitch": "A js13kGames entry, Roll Tanks",
+    "description": "A js13kGames entry, Roll Tanks. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/roll-tanks",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/roll-tanks",
+    "embed": false,
+    "thumbnail": "shots/roll-tanks.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -13245,6 +16045,86 @@
     "embed": true
   },
   {
+    "slug": "sciara-of-colors",
+    "title": "Sciara of Colors",
+    "pitch": "A js13kGames entry, Sciara of Colors",
+    "description": "A js13kGames entry, Sciara of Colors. Open source under Unlicense, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/sciara-of-colors",
+    "licence": "Unlicense",
+    "playUrl": "https://play.js13kgames.com/sciara-of-colors",
+    "embed": false,
+    "thumbnail": "shots/sciara-of-colors.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "scrap-arena",
+    "title": "scrap arena",
+    "pitch": "Play scrap arena in your browser, straight from its open-source repository.",
+    "description": "Play scrap arena in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/Malek-Debug/scrap-arena",
+    "licence": "MIT",
+    "playUrl": "https://malek-debug.github.io/scrap-arena",
+    "embed": true,
+    "thumbnail": "shots/scrap-arena.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "scrapyardsteal",
+    "title": "ScrapyardSteal",
+    "pitch": "Scrapyard Steal is a multiplayer clicker/strategy game built for the Gamedev.js Jam 2026",
+    "description": "Scrapyard Steal is a multiplayer clicker/strategy game built for the Gamedev.js Jam 2026. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Strategy",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/stephthedevops/ScrapyardSteal",
+    "licence": "MIT",
+    "playUrl": "https://felartaillier.itch.io/scrapyardsteal",
+    "embed": false,
+    "thumbnail": "shots/scrapyardsteal.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "scriptfox13k",
+    "title": "Scriptfox13k",
+    "pitch": "A js13kGames entry, Scriptfox13k",
+    "description": "A js13kGames entry, Scriptfox13k. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/scriptfox13k",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/scriptfox13k",
+    "embed": false,
+    "thumbnail": "shots/scriptfox13k.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "scroll-run",
     "title": "Scroll Run",
     "pitch": "Run and scroll through a red track, banking points at each checkpoint.",
@@ -13519,6 +16399,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "shapewars",
+    "title": "Shapewars",
+    "pitch": "Shapewars — a js13kGames 2015 game by @ajakubo1",
+    "description": "Shapewars — a js13kGames 2015 game by @ajakubo1. Open source under Apache-2.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/shapewars",
+    "licence": "Apache-2.0",
+    "playUrl": "https://play.js13kgames.com/shapewars",
+    "embed": false,
+    "thumbnail": "shots/shapewars.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "shield-maiden",
     "title": "Shield Maiden",
     "pitch": "Shield Maiden — a js13kGames 2014 game by @ehtd.",
@@ -13562,6 +16462,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "shooooooot",
+    "title": "Shooooooot",
+    "pitch": "A js13kGames entry, Shooooooot",
+    "description": "A js13kGames entry, Shooooooot. Open source under ISC, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/shooooooot",
+    "licence": "ISC",
+    "playUrl": "https://play.js13kgames.com/shooooooot",
+    "embed": false,
+    "thumbnail": "shots/shooooooot.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "shramkogsfpv",
     "title": "FPV Drone Sim",
     "pitch": "Fly a racing drone through a scanned building.",
@@ -13581,6 +16501,46 @@
     "thumbnail": "shots/shramkogsfpv.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "shutdown",
+    "title": "Shutdown",
+    "pitch": "Shutdown — a js13kGames 2018 game by @goldins",
+    "description": "Shutdown — a js13kGames 2018 game by @goldins. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/shutdown",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/shutdown",
+    "embed": false,
+    "thumbnail": "shots/shutdown.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "signal-decay",
+    "title": "Signal Decay",
+    "pitch": "A js13kGames entry, Signal Decay",
+    "description": "A js13kGames entry, Signal Decay. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/signal-decay",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/signal-decay",
+    "embed": false,
+    "thumbnail": "shots/signal-decay.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "silly-goose-and-moose",
@@ -13836,6 +16796,26 @@
     "embed": false
   },
   {
+    "slug": "snake-vs-invaders",
+    "title": "Snake vs Invaders",
+    "pitch": "A js13kGames entry, Snake vs Invaders",
+    "description": "A js13kGames entry, Snake vs Invaders. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/snake-vs-invaders",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/snake-vs-invaders",
+    "embed": false,
+    "thumbnail": "shots/snake-vs-invaders.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "snake-with-kaboom",
     "title": "Snake With Kaboom",
     "pitch": "Snake built using Kaboom.js",
@@ -13852,6 +16832,26 @@
     "embed": true,
     "thumbnail": "shots/snake-with-kaboom.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "society-sim",
+    "title": "society sim",
+    "pitch": "Play society sim in your browser, straight from its open-source repository.",
+    "description": "Play society sim in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Simulation",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/hoangkhoaa/society-sim",
+    "licence": "MIT",
+    "playUrl": "https://hoangkhoaa.github.io/society-sim",
+    "embed": true,
+    "thumbnail": "shots/society-sim.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -14045,6 +17045,66 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "space-game",
+    "title": "Space Game",
+    "pitch": "A js13kGames entry, Space Game",
+    "description": "A js13kGames entry, Space Game. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/space-game",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/space-game",
+    "embed": false,
+    "thumbnail": "shots/space-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "space-garden",
+    "title": "Space Garden",
+    "pitch": "A js13kGames entry, Space Garden",
+    "description": "A js13kGames entry, Space Garden. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/space-garden",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/space-garden",
+    "embed": false,
+    "thumbnail": "shots/space-garden.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "space-glitchy-invaders",
+    "title": "Space Glitchy Invaders",
+    "pitch": "Space Glitchy Invaders — a js13kGames 2016 game by @mguinea",
+    "description": "Space Glitchy Invaders — a js13kGames 2016 game by @mguinea. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/space-glitchy-invaders",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/space-glitchy-invaders",
+    "embed": false,
+    "thumbnail": "shots/space-glitchy-invaders.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "space-huggers",
     "title": "Space Huggers",
     "pitch": "A run-and-gun platformer in space.",
@@ -14125,6 +17185,26 @@
     "embed": true,
     "thumbnail": "shots/space-saver.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "space-tribute",
+    "title": "Space Tribute",
+    "pitch": "Space Tribute — a js13kGames 2016 game by @GregPeck",
+    "description": "Space Tribute — a js13kGames 2016 game by @GregPeck. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/space-tribute",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/space-tribute",
+    "embed": false,
+    "thumbnail": "shots/space-tribute.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -14229,6 +17309,46 @@
     "embed": true,
     "thumbnail": "shots/spaceminer.webp",
     "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "spacepi",
+    "title": "Spacepi",
+    "pitch": "A js13kGames entry, Spacepi",
+    "description": "A js13kGames entry, Spacepi. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/spacepi",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/spacepi",
+    "embed": false,
+    "thumbnail": "shots/spacepi.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "spaceships",
+    "title": "Spaceships",
+    "pitch": "SPACESHIPS! — a js13kGames 2014 game by @SomeKittens.…",
+    "description": "SPACESHIPS! — a js13kGames 2014 game by @SomeKittens.…. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/spaceships",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/spaceships",
+    "embed": false,
+    "thumbnail": "shots/spaceships.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -14359,6 +17479,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "splitsecond",
+    "title": "SplitSecond",
+    "pitch": "2019 GMTK Game Jam submission",
+    "description": "2019 GMTK Game Jam submission. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/BenjaminNavarro/SplitSecond",
+    "licence": "MIT",
+    "playUrl": "https://benjaminnavarro.itch.io/splitsecond",
+    "embed": false,
+    "thumbnail": "shots/splitsecond.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "stacks",
     "title": "Stacks",
     "pitch": "Climb three towers of stacked blocks, level by level.",
@@ -14443,6 +17583,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "star-hopper-glitch-jump",
+    "title": "Star Hopper Glitch Jump",
+    "pitch": "Star Hopper: Glitch Jump — a js13kGames 2016 game by @Lukenickerson",
+    "description": "Star Hopper: Glitch Jump — a js13kGames 2016 game by @Lukenickerson. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Platformer",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/star-hopper-glitch-jump",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/star-hopper-glitch-jump",
+    "embed": false,
+    "thumbnail": "shots/star-hopper-glitch-jump.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "star-race",
     "title": "Star Race",
     "pitch": "Race through space in a small HTML5 game.",
@@ -14506,6 +17666,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "starred",
+    "title": "starred",
+    "pitch": "Play starred in your browser, straight from its open-source repository.",
+    "description": "Play starred in your browser, straight from its open-source repository.. Open source under CC0-1.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/drewbitt/starred",
+    "licence": "CC0-1.0",
+    "playUrl": "https://phhofm.github.io/upscale",
+    "embed": true,
+    "thumbnail": "shots/starred.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "stars-exhumed",
+    "title": "stars exhumed",
+    "pitch": "Game for Godot Wild Jam #57",
+    "description": "Game for Godot Wild Jam #57. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/ian-h-chamberlain/stars-exhumed",
+    "licence": "MIT",
+    "playUrl": "https://ian-h-chamberlain.itch.io/stars-exhumed",
+    "embed": false,
+    "thumbnail": "shots/stars-exhumed.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "starship-toggle",
     "title": "Starship Toggle",
     "pitch": "Starship Toggle — a js13kGames 2018 game by @GregorySDTaylor & @MichaelTaylor96.",
@@ -14545,6 +17745,26 @@
     "thumbnail": "shots/staticchess.webp",
     "year": 2025,
     "players": "both",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "stay-safe",
+    "title": "Stay Safe",
+    "pitch": "A js13kGames entry, Stay Safe",
+    "description": "A js13kGames entry, Stay Safe. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/stay-safe",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/stay-safe",
+    "embed": false,
+    "thumbnail": "shots/stay-safe.webp",
+    "year": 2026,
+    "players": "single",
     "added": "2026-12-12"
   },
   {
@@ -15261,6 +18481,26 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "tennis",
+    "title": "tennis",
+    "pitch": "Brick breaker like game",
+    "description": "Brick breaker like game. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/stevenwithaph/tennis",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://stevenwithaph.github.io/tennis",
+    "embed": true,
+    "thumbnail": "shots/tennis.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "terraform",
     "title": "Terraform",
     "pitch": "Shape a small planet from dust and rock.",
@@ -15428,6 +18668,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "the-empire-str13ks-back",
+    "title": "The Empire Str13ks Back",
+    "pitch": "A js13kGames entry, The Empire Str13ks Back",
+    "description": "A js13kGames entry, The Empire Str13ks Back. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/the-empire-str13ks-back",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/the-empire-str13ks-back",
+    "embed": false,
+    "thumbnail": "shots/the-empire-str13ks-back.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "the-hallway",
     "title": "The Hallway",
     "pitch": "Mow the lawn, sell the clippings and buy a better mower.",
@@ -15444,6 +18704,26 @@
     "playUrl": "https://the-silly-team.github.io/the-hallway",
     "embed": true,
     "thumbnail": "shots/the-hallway.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "the-hidden-death",
+    "title": "The Hidden Death",
+    "pitch": "A js13kGames entry, The Hidden Death",
+    "description": "A js13kGames entry, The Hidden Death. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/the-hidden-death",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/the-hidden-death",
+    "embed": false,
+    "thumbnail": "shots/the-hidden-death.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -15512,6 +18792,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "the-lost-panda-miner",
+    "title": "The Lost Panda Miner",
+    "pitch": "The Lost Panda Miner — a js13kGames 2017 game by @Ayuu",
+    "description": "The Lost Panda Miner — a js13kGames 2017 game by @Ayuu. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/the-lost-panda-miner",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/the-lost-panda-miner",
+    "embed": false,
+    "thumbnail": "shots/the-lost-panda-miner.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "the-lost-storm",
     "title": "The Lost Storm",
     "pitch": "Fight through a three-act action RPG campaign with up to four players.",
@@ -15552,6 +18852,26 @@
     "year": 2018,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "the-neatness",
+    "title": "The Neatness",
+    "pitch": "A js13kGames entry, The Neatness",
+    "description": "A js13kGames entry, The Neatness. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/the-neatness",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/the-neatness",
+    "embed": false,
+    "thumbnail": "shots/the-neatness.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "the-qubit-factory",
@@ -15679,6 +18999,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "the-wandering-wraith",
+    "title": "The Wandering Wraith",
+    "pitch": "A js13kGames entry, The Wandering Wraith",
+    "description": "A js13kGames entry, The Wandering Wraith. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/the-wandering-wraith",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/the-wandering-wraith",
+    "embed": false,
+    "thumbnail": "shots/the-wandering-wraith.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "the-zen-of-hangman",
     "title": "The Zen of Hangman",
     "pitch": "Guess a hidden word on a quieter, minimalist hangman board.",
@@ -15742,6 +19082,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "theharness",
+    "title": "theharness",
+    "pitch": "Play theharness in your browser, straight from its open-source repository.",
+    "description": "Play theharness in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/thenanox/theharness",
+    "licence": "MIT",
+    "playUrl": "https://thenanox.github.io/theharness",
+    "embed": true,
+    "thumbnail": "shots/theharness.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "thehumanbox",
     "title": "The Human Box",
     "pitch": "A civilisation in a box, inventing itself.",
@@ -15780,6 +19140,26 @@
     "embed": true,
     "thumbnail": "shots/theos-escape.webp",
     "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "they-follow",
+    "title": "They Follow",
+    "pitch": "A js13kGames entry, They Follow",
+    "description": "A js13kGames entry, They Follow. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/they-follow",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/they-follow",
+    "embed": false,
+    "thumbnail": "shots/they-follow.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -15931,6 +19311,46 @@
     "embed": false
   },
   {
+    "slug": "tilescollector",
+    "title": "tilesCollector",
+    "pitch": "A minimalist puzzle game for Ludum Dare 58 (theme: *Collector*)",
+    "description": "A minimalist puzzle game for Ludum Dare 58 (theme: *Collector*). Open source under MIT, with a browser build from its own repository.",
+    "genre": "Puzzle",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/dhmmasson/tilesCollector",
+    "licence": "MIT",
+    "playUrl": "https://dhmmasson.github.io/tilesCollector/#game",
+    "embed": true,
+    "thumbnail": "shots/tilescollector.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "tim-e-scape",
+    "title": "Tim E Scape",
+    "pitch": "Submission for gamedevjs jam 2023",
+    "description": "Submission for gamedevjs jam 2023. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/BitBrigade/Tim-E-Scape",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://tim-e-scape.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/tim-e-scape.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "tiny-rogue",
     "title": "Tiny Rogue",
     "pitch": "Explore a small generated dungeon made for the web.",
@@ -15969,6 +19389,46 @@
     "embed": true,
     "thumbnail": "shots/tir.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "to-the-lake",
+    "title": "to the lake",
+    "pitch": "Game for Godot Wild Jam #70",
+    "description": "Game for Godot Wild Jam #70. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/code807/to-the-lake",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://managore.itch.io/m5x7",
+    "embed": false,
+    "thumbnail": "shots/to-the-lake.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "tow-escape",
+    "title": "tow escape",
+    "pitch": "Little Godot game made overnight for the GMTK Game Jam 2021",
+    "description": "Little Godot game made overnight for the GMTK Game Jam 2021. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/diguifi/tow_escape",
+    "licence": "MIT",
+    "playUrl": "https://diguifi.github.io/tow_escape",
+    "embed": true,
+    "thumbnail": "shots/tow-escape.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -16267,6 +19727,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "tube-masters",
+    "title": "Tube Masters",
+    "pitch": "A js13kGames entry, Tube Masters",
+    "description": "A js13kGames entry, Tube Masters. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/tube-masters",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/tube-masters",
+    "embed": false,
+    "thumbnail": "shots/tube-masters.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "turnometry",
     "title": "Turnometry",
     "pitch": "Turnometry — a js13kGames 2015 game by @AmaanC & @mikedidthis",
@@ -16518,6 +19998,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "unseen",
+    "title": "Unseen",
+    "pitch": "A js13kGames entry, Unseen",
+    "description": "A js13kGames entry, Unseen. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/unseen",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/unseen",
+    "embed": false,
+    "thumbnail": "shots/unseen.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "vackrooms",
     "title": "Vackrooms",
     "pitch": "Walk an endless backrooms corridor recorded on a damaged tape.",
@@ -16600,6 +20100,26 @@
     "year": 2025,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "vibe-coded-games",
+    "title": "Vibe Coded Games",
+    "pitch": "Vibe-Coded-Games: A curated showcase of playable games built with AI coding agents",
+    "description": "Vibe-Coded-Games: A curated showcase of playable games built with AI coding agents. Open source under CC0-1.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/delightc123/Vibe-Coded-Games",
+    "licence": "CC0-1.0",
+    "playUrl": "https://bomberman-bice.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/vibe-coded-games.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "vier-wizard-wars",
@@ -16810,6 +20330,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "wamvg-lastminslimesesh",
+    "title": "WaMVG LastMinSlimeSesh",
+    "pitch": "A Godot game made in 48 hours for the 2023 GMTK Game Jam",
+    "description": "A Godot game made in 48 hours for the 2023 GMTK Game Jam. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/BOBtheman2000/WaMVG-LastMinSlimeSesh",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://wamvg.itch.io/last-minute-slime-session",
+    "embed": false,
+    "thumbnail": "shots/wamvg-lastminslimesesh.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "wander",
     "title": "Wander",
     "pitch": "Explore floating islands with a small figure on the rock.",
@@ -16870,6 +20410,26 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "warp-station-13k",
+    "title": "Warp Station 13k",
+    "pitch": "A js13kGames entry, Warp Station 13k",
+    "description": "A js13kGames entry, Warp Station 13k. Open source under CC0-1.0, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/warp-station-13k",
+    "licence": "CC0-1.0",
+    "playUrl": "https://play.js13kgames.com/warp-station-13k",
+    "embed": false,
+    "thumbnail": "shots/warp-station-13k.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "warriorjs",
@@ -17078,6 +20638,26 @@
     "embed": true,
     "thumbnail": "shots/whistleblower.webp",
     "year": 2014,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "who-would-you-choose",
+    "title": "Who Would You Choose",
+    "pitch": "Who would you choose ?",
+    "description": "Who would you choose ?. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/who-would-you-choose",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/who-would-you-choose",
+    "embed": false,
+    "thumbnail": "shots/who-would-you-choose.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -17460,6 +21040,26 @@
     "embed": false
   },
   {
+    "slug": "yet-another-doom-clone",
+    "title": "Yet Another Doom Clone",
+    "pitch": "A js13kGames entry, Yet Another Doom Clone",
+    "description": "A js13kGames entry, Yet Another Doom Clone. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/yet-another-doom-clone",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://play.js13kgames.com/yet-another-doom-clone",
+    "embed": false,
+    "thumbnail": "shots/yet-another-doom-clone.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "yet-another-idle-rpg",
     "title": "Yet Another Idle RPG",
     "pitch": "Send a party out to fight while the numbers climb.",
@@ -17544,6 +21144,26 @@
     "embed": true
   },
   {
+    "slug": "youve-bot-mail",
+    "title": "Youve Bot Mail",
+    "pitch": "A js13kGames entry, Youve Bot Mail",
+    "description": "A js13kGames entry, Youve Bot Mail. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/youve-bot-mail",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/youve-bot-mail",
+    "embed": false,
+    "thumbnail": "shots/youve-bot-mail.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "yoyo-haku-pool",
     "title": "YoYo Haku Pool",
     "pitch": "Bounce around a walled pool and keep the ball in play.",
@@ -17584,6 +21204,46 @@
     "year": 1997,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "zero-distraction",
+    "title": "Zero Distraction",
+    "pitch": "A js13kGames entry, Zero Distraction",
+    "description": "A js13kGames entry, Zero Distraction. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/zero-distraction",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/zero-distraction",
+    "embed": false,
+    "thumbnail": "shots/zero-distraction.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "zigclimb-reborn",
+    "title": "Zigclimb Reborn",
+    "pitch": "A js13kGames entry, Zigclimb Reborn",
+    "description": "A js13kGames entry, Zigclimb Reborn. Open source under MIT, with a browser build from its own repository.",
+    "genre": "Action",
+    "tags": [
+      "jam",
+      "open source",
+      "browser"
+    ],
+    "repo": "https://github.com/js13kGames/zigclimb-reborn",
+    "licence": "MIT",
+    "playUrl": "https://play.js13kgames.com/zigclimb-reborn",
+    "embed": false,
+    "thumbnail": "shots/zigclimb-reborn.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "znax",

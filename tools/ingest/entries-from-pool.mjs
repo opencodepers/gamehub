@@ -11,6 +11,26 @@ const poolFile = process.argv[2] ?? 'pool.json';
 const pool = JSON.parse(fs.readFileSync(path.join(OUT, poolFile), 'utf8'));
 const done = JSON.parse(fs.readFileSync(path.join(OUT, 'capture3-done.json'), 'utf8'));
 
+// Repo descriptions that describe a tech demo, or are not in English, get a
+// plain title and one-line pitch written by hand.
+const OVERRIDES = {
+  'pixi-game-match3': {
+    title: 'Pixi Match Three',
+    pitch: 'Swap tiles on a small board to line up three of a kind',
+    description: 'A match-three puzzle on a compact grid: swap two tiles and clear every line of three or more.',
+  },
+  'little-last-light-web': {
+    title: 'Little Last Light',
+    pitch: 'Hold one small light against the dark for as long as you can',
+    description: 'A tiny idle defence game: keep your last light burning while waves of enemies close in.',
+  },
+  'dragon-city': {
+    title: 'Dragon Isle',
+    pitch: 'Breed and raise dragons on a small floating island',
+    description: 'An idle dragon-breeding game on an isometric island, with elemental battles once your dragons grow.',
+  },
+};
+
 const SKIP = new Set(['javaskript', 'continuum', 'decho', 'lelion', 'flip-a-coin', 'tinynedo']);
 
 const GENRE_RULES = [
@@ -53,12 +73,13 @@ for (const item of pool) {
   if (status !== 'recaptured' && status !== 'static menu') continue;
   const playUrl = (item.playUrl ?? item.homepage ?? '').replace(/\/+$/, '');
   if (!/^https:\/\//.test(playUrl)) continue;
-  const title = cleanTitle(item);
+  const fix = OVERRIDES[item.slug];
+  const title = fix?.title ?? cleanTitle(item);
   entries.push({
     slug: item.slug,
     title,
-    pitch: pitchOf(item, title),
-    description: `${pitchOf(item, title)}. Open source under ${item.licence}, with a browser build from its own repository.`,
+    pitch: fix?.pitch ?? pitchOf(item, title),
+    description: `${fix?.description ?? pitchOf(item, title)}. Open source under ${item.licence}, with a browser build from its own repository.`,
     genre: genreOf(item),
     tags: [item.keyword ?? 'jam', 'open source', 'browser'].filter(Boolean),
     repo: item.repo,
