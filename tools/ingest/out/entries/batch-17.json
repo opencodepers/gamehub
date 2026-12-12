@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "phaser3-simple-rpg",
+    "title": "Simple RPG",
+    "pitch": "Walk a tiled dungeon as a knight and talk to the villagers you meet.",
+    "description": "A small Phaser 3 role-playing demo with a Tiled map, a playable character and NPC dialogue.",
+    "genre": "RPG",
+    "tags": [
+      "phaser",
+      "rpg",
+      "tilemap",
+      "typescript",
+      "knight"
+    ],
+    "repo": "https://github.com/pierpo/phaser3-simple-rpg",
+    "licence": "MIT",
+    "playUrl": "https://pierpo.github.io/phaser3-simple-rpg",
+    "embed": true,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "super-mario-phaser",
+    "title": "Super Mario Phaser",
+    "pitch": "Run and jump a randomly built Mario level to the flag.",
+    "description": "A remake of the classic side-scroller in Phaser with randomly generated levels.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "phaser",
+      "mario",
+      "procedural",
+      "retro"
+    ],
+    "repo": "https://github.com/pablogozalvez/Super-Mario-Phaser",
+    "licence": "MIT",
+    "playUrl": "https://pablogozalvez.github.io/Super-Mario-Phaser",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  }
+]

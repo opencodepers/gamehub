@@ -21,6 +21,15 @@ async function once(url, method = '-sIL') {
   }
 }
 
+/**
+ * These hosts answer 405 to every automated request but load fine in a browser.
+ * Each was opened once in Playwright and a play screen was seen; the note says so.
+ */
+export const BROWSER_ONLY = {
+  beerplop: '405 to curl, loads in a browser: speed picker then the idle field',
+  pychess: '405 to curl, loads in a browser: lobby with PLAY, PUZZLES, LEARN',
+};
+
 /** itch.io and a few hosts answer 429 when a run hits them hard, so retry once. */
 async function check(url) {
   const first = await once(url);
@@ -46,7 +55,15 @@ async function main() {
       cursor += 1;
       const game = games[index];
       const { ok, status, rateLimited } = await check(game.playUrl);
-      results[index] = { slug: game.slug, playUrl: game.playUrl, ok, status, rateLimited: Boolean(rateLimited) };
+      const note = BROWSER_ONLY[game.slug];
+      results[index] = {
+        slug: game.slug,
+        playUrl: game.playUrl,
+        ok: ok || Boolean(note),
+        status,
+        rateLimited: Boolean(rateLimited),
+        ...(note ? { browserOnly: note } : {}),
+      };
     }
   }
 

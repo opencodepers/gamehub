@@ -1,0 +1,10 @@
+{
+  "beerplop": {
+    "plays": true,
+    "note": "Opens on a speed chooser over the game. Clicking START GAME shows the idle board: the beer mug to tap, Plops: 0, Auto-Plops, level bar and the building list from Openers to Beer Cloners. Console shows only blocked analytics (Hotjar, GTM) and two 403 assets. The checker sees 405 because curl/HEAD and automated GET are refused; a real browser loads it."
+  },
+  "pychess": {
+    "plays": true,
+    "note": "Lobby with 63 players and 295 games in play, a live bot board (Fairy-Stockfish 1500 vs Anonymous) and the puzzle of the day. PLAY WITH AI opens the game setup dialog with variants, time control and levels. The checker sees 405 because the site answers automated HTTP requests with Method Not Allowed; a real browser loads and plays."
+  }
+}
