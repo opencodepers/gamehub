@@ -19,7 +19,6 @@ Screenshots in `public/shots/` were taken from the running web builds and belong
 | A Dark Room | MPL-2.0 | [doublespeakgames/adarkroom](https://github.com/doublespeakgames/adarkroom) |
 | A Trivia Game | MIT | [glauberm/a_trivia_game](https://github.com/glauberm/a_trivia_game) |
 | A0A | MIT | [js13kGames/a0a](https://github.com/js13kGames/a0a) |
-| Abyssal Infinite | MIT | [alexz006/abyssal-infinite](https://github.com/alexz006/abyssal-infinite) |
 | Aces Up Solitaire | GPL-3.0-only | [milsaware/Javascript-Aces-Up-Solitaire](https://github.com/milsaware/Javascript-Aces-Up-Solitaire) |
 | Action Hero Academy | MIT | [js13kGames/action-hero-academy-shooting-range](https://github.com/js13kGames/action-hero-academy-shooting-range) |
 | Action Hero Academy Shooting Range | MIT | [js13kGames/action-hero-academy-shooting-range](https://github.com/js13kGames/action-hero-academy-shooting-range) |

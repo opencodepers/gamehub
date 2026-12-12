@@ -10,16 +10,29 @@ import { promisify } from 'node:util';
 const run = promisify(execFile);
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
 
-async function check(url) {
+async function once(url, method = '-sIL') {
   try {
-    const { stdout } = await run('curl', ['-sIL', '--max-time', '20', '-A', UA, url], { maxBuffer: 1024 * 1024 });
+    const { stdout } = await run('curl', [method, '--max-time', '20', '-A', UA, url], { maxBuffer: 1024 * 1024 });
     const codes = [...stdout.matchAll(/^HTTP\/[\d.]+ (\d{3})/gm)].map((m) => Number(m[1]));
     const status = codes.find((c) => c >= 200 && c < 400) ?? codes[codes.length - 1] ?? 0;
-    const ok = codes.some((c) => c >= 200 && c < 400);
-    return { ok, status };
+    return { ok: codes.some((c) => c >= 200 && c < 400), status };
   } catch (error) {
     return { ok: false, status: 0, error: String(error.message ?? error).slice(0, 80) };
   }
+}
+
+/** itch.io and a few hosts answer 429 when a run hits them hard, so retry once. */
+async function check(url) {
+  const first = await once(url);
+  // Some hosts refuse HEAD. Ask again with a GET before calling a link dead.
+  if (first.status === 403 || first.status === 405) {
+    const get = await once(url, '-sL');
+    if (get.ok) return get;
+  }
+  if (first.ok || (first.status !== 429 && first.status !== 0)) return first;
+  await new Promise((r) => setTimeout(r, 3000));
+  const second = await once(url);
+  return second.ok ? second : { ...second, rateLimited: first.status === 429 && second.status === 429 };
 }
 
 async function main() {
@@ -32,14 +45,15 @@ async function main() {
       const index = cursor;
       cursor += 1;
       const game = games[index];
-      const { ok, status } = await check(game.playUrl);
-      results[index] = { slug: game.slug, playUrl: game.playUrl, ok, status };
+      const { ok, status, rateLimited } = await check(game.playUrl);
+      results[index] = { slug: game.slug, playUrl: game.playUrl, ok, status, rateLimited: Boolean(rateLimited) };
     }
   }
 
   await Promise.all(Array.from({ length: 10 }, worker));
 
-  const dead = results.filter((r) => !r.ok);
+  const dead = results.filter((r) => !r.ok && !r.rateLimited);
+  const limited = results.filter((r) => r.rateLimited);
   const checkedAt = new Date().toISOString();
   fs.mkdirSync('tools/check/out', { recursive: true });
   fs.writeFileSync('tools/check/out/links-report.json', `${JSON.stringify({ checkedAt, total: games.length, dead, results }, null, 1)}\n`);
@@ -48,7 +62,7 @@ async function main() {
     `${JSON.stringify({ checkedAt, total: games.length, live: games.length - dead.length, dead: dead.map((d) => d.slug) }, null, 2)}\n`,
   );
 
-  console.log(`checked ${games.length}, live ${games.length - dead.length}, dead ${dead.length}`);
+  console.log(`checked ${games.length}, live ${games.length - dead.length}, dead ${dead.length}, rate limited ${limited.length}`);
   for (const item of dead.slice(0, 20)) console.log(`  dead: ${item.slug} (${item.status}) ${item.playUrl}`);
   if (dead.length > 20) console.log(`  ... and ${dead.length - 20} more in tools/check/out/links-report.json`);
 }

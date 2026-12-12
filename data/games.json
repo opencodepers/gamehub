@@ -168,27 +168,6 @@
     "embed": false
   },
   {
-    "slug": "abyssal-infinite",
-    "title": "Abyssal Infinite",
-    "pitch": "Swim an endless sea as one of ten creatures.",
-    "description": "An endless underwater world for several players at once. Pick a creature from crab to whale and swim a sea drawn entirely in code with WebGPU.",
-    "genre": "Simulation",
-    "tags": [
-      "underwater",
-      "multiplayer",
-      "webgpu",
-      "endless"
-    ],
-    "repo": "https://github.com/alexz006/abyssal-infinite",
-    "licence": "MIT",
-    "playUrl": "https://abyssal-infinite.wasd.fly",
-    "embed": true,
-    "thumbnail": "shots/abyssal-infinite.webp",
-    "year": 2026,
-    "players": "multi",
-    "added": "2026-12-11"
-  },
-  {
     "slug": "acombatgame",
     "title": "Combat Game",
     "pitch": "Fight in a small 3D arena built with WebGL.",
