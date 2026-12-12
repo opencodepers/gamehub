@@ -41,6 +41,7 @@ const LICENCES = new Set([
   'GPL-2.0-only',
   'GPL-3.0-only',
   'LGPL-2.1-only',
+  'LGPL-3.0-only',
   'AGPL-3.0-only',
 ]);
 

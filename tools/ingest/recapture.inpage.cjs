@@ -1,12 +1,14 @@
-// Re-capture screenshots after clicking the start control, for pages whose
-// first frame is a menu. Runs inside preview_playwright, where `context` and
-// Node are available:
+// Re-capture screenshots after clicking the start control. Runs inside
+// preview_playwright, where `context` and Node are available:
 //
 //   const rc = require('<repo>/tools/ingest/recapture.inpage.cjs');
-//   await rc({ context, slugs, concurrency: 4 });
+//   await rc({ context, slugs, pairs, concurrency: 3 });
 //
-// Progress lands in tools/ingest/out/recapture-done.json, so the next call
-// continues where the last one stopped. Shots are written as PNG and
+// Rules this file keeps:
+// - never more than 3 pages open at once (the cloud browser wedges above that),
+// - every page is closed in a `finally` block, even when it froze,
+// - the pass stops on its own budget and reports how many slugs are left.
+// Progress lands in tools/ingest/out/recapture-done.json. Shots are PNG;
 // `node tools/ingest/capture.mjs --convert` turns them into WebP.
 
 const fs = require('fs');
@@ -16,18 +18,21 @@ const REPO = path.resolve(__dirname, '../..');
 const OUT = path.join(REPO, 'tools/ingest/out');
 const SHOTS = path.join(REPO, 'public/shots');
 const DONE = path.join(OUT, 'recapture-done.json');
+const MAX_PAGES = 3;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+let doneFile = DONE;
 
 function loadDone() {
   try {
-    return new Set(JSON.parse(fs.readFileSync(DONE, 'utf8')));
+    return new Set(JSON.parse(fs.readFileSync(doneFile, 'utf8')));
   } catch {
     return new Set();
   }
 }
 
 function saveDone(set) {
-  fs.writeFileSync(DONE, `${JSON.stringify([...set].sort(), null, 1)}\n`);
+  fs.writeFileSync(doneFile, `${JSON.stringify([...set].sort(), null, 1)}\n`);
 }
 
 /** Click the biggest control that carries a word, up to three times. */
@@ -49,7 +54,7 @@ async function pressStart(tab) {
         if (!wordy(el) && el.tagName !== 'BUTTON') continue;
         if (size > area) {
           area = size;
-          best = { x: box.x + box.width / 2, y: box.y + box.height / 2, tag: el.tagName };
+          best = { x: box.x + box.width / 2, y: box.y + box.height / 2 };
         }
       }
       if (!best) {
@@ -57,12 +62,12 @@ async function pressStart(tab) {
         if (canvas) {
           const box = canvas.getBoundingClientRect();
           if (box.width > 100 && box.height > 100) {
-            return { x: box.x + box.width / 2, y: box.y + box.height / 2, tag: 'CANVAS' };
+            return { x: box.x + box.width / 2, y: box.y + box.height / 2 };
           }
         }
       }
       return best;
-    });
+    }).catch(() => null);
     if (!spot) return false;
     await tab.mouse.click(spot.x, spot.y).catch(() => {});
     await tab.keyboard.press('Enter').catch(() => {});
@@ -71,72 +76,63 @@ async function pressStart(tab) {
   return true;
 }
 
-async function shoot(tab, slug) {
-  const file = path.join(SHOTS, `${slug}.png`);
-  try {
-    await tab.screenshot({ path: file, timeout: 6000 });
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-module.exports = async function recapture({ context, slugs, pairs, concurrency = 4, budgetMs = 85000 }) {
+module.exports = async function recapture({
+  context,
+  slugs,
+  pairs,
+  concurrency = MAX_PAGES,
+  budgetMs = 85000,
+  doneFile: file,
+}) {
+  if (file) doneFile = path.join(OUT, file);
   const games = JSON.parse(fs.readFileSync(path.join(REPO, 'data/games.json'), 'utf8'));
   const byslug = new Map(games.map((g) => [g.slug, g]));
   // `pairs` covers candidates that are not in the catalogue yet.
   for (const p of pairs ?? []) byslug.set(p.slug, { slug: p.slug, playUrl: p.url });
+
   const done = loadDone();
   const queue = slugs.filter((s) => !done.has(s) && byslug.has(s));
   const started = Date.now();
   const report = [];
   let cursor = 0;
+  const workers = Math.max(1, Math.min(concurrency, MAX_PAGES, queue.length));
 
   async function worker() {
-    let tab = null;
     while (cursor < queue.length && Date.now() - started < budgetMs) {
       const slug = queue[cursor];
       cursor += 1;
       const game = byslug.get(slug);
+      let tab = null;
       try {
-        // Reuse one tab per worker: opening a new page per game leaves tabs
-        // behind when a frozen page ignores close(), and that floods the browser.
-        if (!tab) {
-          tab = await context.newPage();
-          // Jam games pop alert() on load; an unhandled dialog kills the run.
-          tab.on('dialog', (d) => d.dismiss().catch(() => {}));
-        }
+        tab = await context.newPage();
+        tab.on('dialog', (d) => d.dismiss().catch(() => {}));
         await tab.goto(game.playUrl, { waitUntil: 'domcontentloaded', timeout: 9000 });
         await sleep(1500);
         await pressStart(tab);
         await sleep(4000);
-        const ok = await shoot(tab, slug);
-        report.push({ slug, ok });
+        await tab.screenshot({ path: path.join(SHOTS, `${slug}.png`), timeout: 6000 });
+        report.push({ slug, ok: true });
       } catch (error) {
-        // A frozen page wedges the reused tab, so start a clean one next time.
         report.push({ slug, ok: false, error: String(error.message || error).slice(0, 80) });
-        if (tab) tab.close().catch(() => {});
-        tab = null;
+      } finally {
+        // Always close: a page left open is what wedged the browser before.
+        if (tab) {
+          await Promise.race([tab.close().catch(() => {}), sleep(3000)]);
+        }
       }
       done.add(slug);
-      if (context.pages().length > 6) {
-        if (tab) tab.close().catch(() => {});
-        tab = null;
-      }
       if (report.length % 10 === 0) saveDone(done);
     }
   }
 
-  const workers = Array.from({ length: Math.min(concurrency, queue.length) }, worker);
-  await Promise.all(workers);
+  await Promise.all(Array.from({ length: workers }, worker));
   saveDone(done);
-  await sleep(300);
-
   return {
     requested: slugs.length,
     left: queue.length - report.length,
     ok: report.filter((r) => r.ok).length,
     failed: report.filter((r) => !r.ok).length,
     done: done.size,
+    openPages: context.pages().length,
   };
 };

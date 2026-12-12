@@ -1,0 +1,204 @@
+[
+ {
+  "slug": "the-elemental-quest",
+  "title": "The Elemental Quest",
+  "pitch": "Explore a dark dungeon and recover the four stolen elements.",
+  "description": "A first-person dungeon crawl made for js13kGames 2014. Find the four elements in the Shadow Realm before your torch dies.",
+  "genre": "Action",
+  "tags": [
+   "dungeon",
+   "first-person",
+   "elements",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/the-elemental-quest",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/the-elemental-quest",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "elemental-vanguard",
+  "title": "Elemental Vanguard",
+  "pitch": "Hold the line against waves of enemy ships with laser and elements.",
+  "description": "A space shooter made for js13kGames 2014. Stop ten enemy vessels from reaching your planet.",
+  "genre": "Action",
+  "tags": [
+   "space",
+   "shooter",
+   "waves",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/elemental-vanguard",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/elemental-vanguard",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "particularism",
+  "title": "Particularism",
+  "pitch": "A minimal puzzle about one particular interest.",
+  "description": "A small abstract game made for js13kGames 2014.",
+  "genre": "Puzzle",
+  "tags": [
+   "minimal",
+   "abstract",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/particularism",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/particularism",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "genesis",
+  "title": "Genesis",
+  "pitch": "Guide a triangle through a short arcade run.",
+  "description": "A tiny arcade game made for js13kGames 2014 by @floriaen.",
+  "genre": "Action",
+  "tags": [
+   "arcade",
+   "arrow-keys",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/genesis",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/genesis",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "click-the-four-element",
+  "title": "Click the Four Elements",
+  "pitch": "Remember the order of the elements and click them back.",
+  "description": "A memory game made for js13kGames 2014. Thirty-three seconds per round.",
+  "genre": "Puzzle",
+  "tags": [
+   "memory",
+   "clicker",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/click-the-four-element",
+  "licence": "LGPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/click-the-four-element",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "crasis",
+  "title": "CRASIS",
+  "pitch": "Flick pieces together to combine them on a triangle board.",
+  "description": "A flick-and-combine puzzle made for js13kGames 2014.",
+  "genre": "Puzzle",
+  "tags": [
+   "flick",
+   "combine",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/crasis",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/crasis",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "terraform",
+  "title": "Terraform",
+  "pitch": "Shape a small planet from dust and rock.",
+  "description": "A planet-building toy made for js13kGames 2014.",
+  "genre": "Simulation",
+  "tags": [
+   "planet",
+   "idle",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/terraform",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/terraform",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "elematter",
+  "title": "Elematter",
+  "pitch": "Send waves of matter through a maze to hold the line.",
+  "description": "A maze defence game made for js13kGames 2014 by Jack Rugile.",
+  "genre": "Strategy",
+  "tags": [
+   "maze",
+   "waves",
+   "tower",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/elematter",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/elematter",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "quintessential",
+  "title": "Quintessential",
+  "pitch": "Forge the fifth element from the other four.",
+  "description": "An alchemy puzzle made for js13kGames 2014.",
+  "genre": "Puzzle",
+  "tags": [
+   "alchemy",
+   "elements",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/quintessential",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/quintessential",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "clash-of-elements",
+  "title": "Clash of Elements",
+  "pitch": "Shoot down enemy buildings with water and fire.",
+  "description": "A two-corner shooter made for js13kGames 2014. Five bullets at a time.",
+  "genre": "Action",
+  "tags": [
+   "shooter",
+   "elements",
+   "versus",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/clash-of-elements",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://play.js13kgames.com/clash-of-elements",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "gravity-golf",
+  "title": "Gravity Golf",
+  "pitch": "Putt a ball around gravity wells into the hole.",
+  "description": "A gravity puzzle made for js13kGames 2015 by dhmstark.",
+  "genre": "Puzzle",
+  "tags": [
+   "golf",
+   "gravity",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/gravity-golf",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/gravity-golf",
+  "embed": true,
+  "year": 2015,
+  "players": "single"
+ }
+]

@@ -1,6 +1,6 @@
 {
- "checkedAt": "2026-12-12T04:31:26.623Z",
- "total": 652,
+ "checkedAt": "2026-12-12T05:15:25.742Z",
+ "total": 800,
  "dead": [],
  "results": [
   {
@@ -60,6 +60,13 @@
    "rateLimited": false
   },
   {
+   "slug": "3dc5s",
+   "playUrl": "https://play.js13kgames.com/3dc5s",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "404-f1-race-monochrome",
    "playUrl": "https://play.js13kgames.com/404-f1-race-monochrome",
    "ok": true,
@@ -95,6 +102,13 @@
    "rateLimited": false
   },
   {
+   "slug": "404-repetitions",
+   "playUrl": "https://play.js13kgames.com/404-repetitions",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "404-search-for-the-missing-pages",
    "playUrl": "https://js13kgames.com/2020/games/404-search-for-the-missing-pages",
    "ok": true,
@@ -106,6 +120,13 @@
    "playUrl": "https://play.js13kgames.com/404-soccer/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "404kph",
+   "playUrl": "https://play.js13kgames.com/404kph",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -228,10 +249,24 @@
    "rateLimited": false
   },
   {
+   "slug": "adventures-of-red",
+   "playUrl": "https://rededge.is-a.dev/adventures-of-red",
+   "ok": true,
+   "status": 301,
+   "rateLimited": false
+  },
+  {
    "slug": "aerofoil",
    "playUrl": "https://galeforcegames.itch.io/aerofoil",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "afterlife",
+   "playUrl": "https://play.js13kgames.com/afterlife",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -256,6 +291,20 @@
    "rateLimited": false
   },
   {
+   "slug": "airspace-alpha-zulu",
+   "playUrl": "https://play.js13kgames.com/airspace-alpha-zulu",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "alien-war-begins",
+   "playUrl": "https://play.js13kgames.com/alien-war-begins",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "almojarife-game",
    "playUrl": "https://halcondeoro.github.io/almojarife-game",
    "ok": true,
@@ -265,6 +314,13 @@
   {
    "slug": "alter",
    "playUrl": "https://play.js13kgames.com/alter",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "and-then-it-was-gone",
+   "playUrl": "https://play.js13kgames.com/and-then-it-was-gone",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -319,6 +375,27 @@
    "rateLimited": false
   },
   {
+   "slug": "area-404-signal-not-found",
+   "playUrl": "https://play.js13kgames.com/area-404-signal-not-found",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "arithmetic-hunt",
+   "playUrl": "https://play.js13kgames.com/arithmetic-hunt",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "asdf",
+   "playUrl": "https://play.js13kgames.com/asdf",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "astray",
    "playUrl": "https://wwwtyro.github.io/Astray/",
    "ok": true,
@@ -361,6 +438,13 @@
    "rateLimited": false
   },
   {
+   "slug": "back-in-black",
+   "playUrl": "https://play.js13kgames.com/back-in-black",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "back-in-dino",
    "playUrl": "https://play.js13kgames.com/back-in-dino",
    "ok": true,
@@ -389,8 +473,36 @@
    "rateLimited": false
   },
   {
+   "slug": "back-to-the-stars",
+   "playUrl": "https://play.js13kgames.com/back-to-the-stars",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "backbeat",
    "playUrl": "https://play.js13kgames.com/backbeat",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "backout",
+   "playUrl": "https://play.js13kgames.com/backout",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "backshooter",
+   "playUrl": "https://play.js13kgames.com/backshooter",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "backspace-return-to-planet-figadore",
+   "playUrl": "https://play.js13kgames.com/backspace-return-to-planet-figadore",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -488,6 +600,13 @@
    "rateLimited": false
   },
   {
+   "slug": "bio-server",
+   "playUrl": "https://play.js13kgames.com/bio-server",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "biomes-game",
    "playUrl": "https://www.biomes.gg",
    "ok": true,
@@ -530,11 +649,18 @@
    "rateLimited": false
   },
   {
+   "slug": "blast-13-kilobytes",
+   "playUrl": "https://play.js13kgames.com/blast-13-kilobytes",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "blastoff",
    "playUrl": "https://ranger-nf.itch.io/blastoff",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "blitz-tactics",
@@ -586,6 +712,13 @@
    "rateLimited": false
   },
   {
+   "slug": "bouncing-button",
+   "playUrl": "https://play.js13kgames.com/bouncing-button",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "brain-training-app",
    "playUrl": "https://brain-training-app.pages.dev",
    "ok": true,
@@ -614,6 +747,13 @@
    "rateLimited": false
   },
   {
+   "slug": "bring-the-number-back",
+   "playUrl": "https://play.js13kgames.com/bring-the-number-back",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "brogue",
    "playUrl": "https://brogue.roguelikelike.com/",
    "ok": true,
@@ -625,6 +765,13 @@
    "playUrl": "https://costava.github.io/broken-bounty/dist",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "bubble-jumper",
+   "playUrl": "https://play.js13kgames.com/bubble-jumper",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -670,10 +817,24 @@
    "rateLimited": false
   },
   {
+   "slug": "bye-roll",
+   "playUrl": "https://play.js13kgames.com/bye-roll",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "byte-armada",
    "playUrl": "https://js13kgames.com/2025/games/byte-armada",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "byte-rider",
+   "playUrl": "https://play.js13kgames.com/byte-rider",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -707,6 +868,13 @@
   {
    "slug": "captain-katamov",
    "playUrl": "https://play.js13kgames.com/captain-katamov",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "captains-log",
+   "playUrl": "https://play.js13kgames.com/captains-log",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -749,6 +917,13 @@
   {
    "slug": "cat-goric-escape-from-the-warp-chamber",
    "playUrl": "https://play.js13kgames.com/cat-goric-escape-from-the-warp-chamber",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "cat-out",
+   "playUrl": "https://play.js13kgames.com/cat-out",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -803,6 +978,13 @@
    "rateLimited": false
   },
   {
+   "slug": "chicken-on-a-line",
+   "playUrl": "https://play.js13kgames.com/chicken-on-a-line",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "chime-valley",
    "playUrl": "https://chime-valley.pages.dev/",
    "ok": true,
@@ -845,6 +1027,13 @@
    "rateLimited": false
   },
   {
+   "slug": "clash-of-elements",
+   "playUrl": "https://play.js13kgames.com/clash-of-elements",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "clash-of-space",
    "playUrl": "https://clashofspace.netlify.app/",
    "ok": true,
@@ -880,6 +1069,13 @@
    "rateLimited": false
   },
   {
+   "slug": "click-the-four-element",
+   "playUrl": "https://play.js13kgames.com/click-the-four-element",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "clickerultimategithubio",
    "playUrl": "https://clickerultimate.github.io",
    "ok": true,
@@ -894,10 +1090,45 @@
    "rateLimited": false
   },
   {
+   "slug": "coding-golf-broken-links",
+   "playUrl": "https://play.js13kgames.com/coding-golf-broken-links",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "comeback",
+   "playUrl": "https://play.js13kgames.com/comeback",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "complicit",
+   "playUrl": "https://play.js13kgames.com/complicit",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "condor-andes",
    "playUrl": "https://condor-andes.pages.dev",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "convo-irl",
+   "playUrl": "https://play.js13kgames.com/convo-irl",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "cooking-for-skully",
+   "playUrl": "https://play.js13kgames.com/cooking-for-skully",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -919,6 +1150,27 @@
    "playUrl": "https://sagnikghoshcr7.github.io/Covid-Fighters/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "crasis",
+   "playUrl": "https://play.js13kgames.com/crasis",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "crater-space",
+   "playUrl": "https://play.js13kgames.com/crater-space",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "cryonics-inc",
+   "playUrl": "https://play.js13kgames.com/cryonics-inc",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -964,6 +1216,13 @@
    "rateLimited": false
   },
   {
+   "slug": "dante",
+   "playUrl": "https://play.js13kgames.com/dante",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "dark-light",
    "playUrl": "https://play.js13kgames.com/dark-light/",
    "ok": true,
@@ -992,8 +1251,22 @@
    "rateLimited": false
   },
   {
+   "slug": "dead-again",
+   "playUrl": "https://play.js13kgames.com/dead-again",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "deadly-affection",
    "playUrl": "https://play.js13kgames.com/deadly-affection",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "death-and-taxes",
+   "playUrl": "https://play.js13kgames.com/death-and-taxes",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -1013,6 +1286,20 @@
    "rateLimited": false
   },
   {
+   "slug": "deathclick",
+   "playUrl": "https://play.js13kgames.com/deathclick",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "deathkeeper",
+   "playUrl": "https://play.js13kgames.com/deathkeeper",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "deaths-apprentice",
    "playUrl": "https://play.js13kgames.com/deaths-apprentice",
    "ok": true,
@@ -1024,6 +1311,13 @@
    "playUrl": "https://dp.eray.top",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "deserter",
+   "playUrl": "https://play.js13kgames.com/deserter",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1050,6 +1344,13 @@
   {
    "slug": "digger",
    "playUrl": "https://play.js13kgames.com/digger",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "dive-and-pick",
+   "playUrl": "https://play.js13kgames.com/dive-and-pick",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -1085,6 +1386,13 @@
   {
    "slug": "domination",
    "playUrl": "https://play.js13kgames.com/domination",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "dont-die-to-ghosts",
+   "playUrl": "https://play.js13kgames.com/dont-die-to-ghosts",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -1132,6 +1440,13 @@
    "rateLimited": false
   },
   {
+   "slug": "dreaming-of-fire",
+   "playUrl": "https://play.js13kgames.com/dreaming-of-fire",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "drive-mad",
    "playUrl": "https://drive-mad-car-game-71486c.netlify.app/",
    "ok": true,
@@ -1174,8 +1489,29 @@
    "rateLimited": false
   },
   {
+   "slug": "dutch-dredge",
+   "playUrl": "https://play.js13kgames.com/dutch-dredge",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "eaaito",
    "playUrl": "https://play.js13kgames.com/eaaito",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "electro",
+   "playUrl": "https://play.js13kgames.com/electro",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "elematter",
+   "playUrl": "https://play.js13kgames.com/elematter",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -1185,6 +1521,20 @@
    "playUrl": "https://seanmcn.github.io/Elemental-RTS",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "elemental-stone",
+   "playUrl": "https://play.js13kgames.com/elemental-stone",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "elemental-vanguard",
+   "playUrl": "https://play.js13kgames.com/elemental-vanguard",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1230,10 +1580,24 @@
    "rateLimited": false
   },
   {
+   "slug": "escape-2021",
+   "playUrl": "https://play.js13kgames.com/escape-2021",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "escape-from-death-hole",
    "playUrl": "https://js13kgames.com/2022/games/escape-from-death-hole",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "escape-or-die",
+   "playUrl": "https://play.js13kgames.com/escape-or-die",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1262,6 +1626,13 @@
    "playUrl": "https://pmotschmann.github.io/Evolve/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "exo",
+   "playUrl": "https://play.js13kgames.com/exo",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1295,6 +1666,13 @@
   {
    "slug": "falling-down",
    "playUrl": "https://play.js13kgames.com/falling-down",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "fantastic-monster-chronicles",
+   "playUrl": "https://play.js13kgames.com/fantastic-monster-chronicles",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -1356,6 +1734,13 @@
    "rateLimited": false
   },
   {
+   "slug": "fight-back",
+   "playUrl": "https://play.js13kgames.com/fight-back",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "fill-in-4",
    "playUrl": "https://play.js13kgames.com/fill-in-4",
    "ok": true,
@@ -1374,6 +1759,41 @@
    "playUrl": "https://ronikaufman.github.io/fillabyrinth",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "find-all-pages",
+   "playUrl": "https://play.js13kgames.com/find-all-pages",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "find-the-changed-back",
+   "playUrl": "https://play.js13kgames.com/find-the-changed-back",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "find-the-papers",
+   "playUrl": "https://play.js13kgames.com/find-the-papers",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "first-contact",
+   "playUrl": "https://play.js13kgames.com/first-contact",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "fknight",
+   "playUrl": "https://play.js13kgames.com/fknight",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1426,6 +1846,13 @@
    "rateLimited": false
   },
   {
+   "slug": "floor-thirteen",
+   "playUrl": "https://play.js13kgames.com/floor-thirteen",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "flour-oh-flour",
    "playUrl": "https://platane.github.io/flour-oh-flour",
    "ok": true,
@@ -1465,6 +1892,13 @@
    "playUrl": "https://b.remarkabl.org/fortify",
    "ok": true,
    "status": 302,
+   "rateLimited": false
+  },
+  {
+   "slug": "fourfold",
+   "playUrl": "https://play.js13kgames.com/fourfold",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1510,10 +1944,38 @@
    "rateLimited": false
   },
   {
+   "slug": "fx404seconds",
+   "playUrl": "https://play.js13kgames.com/fx404seconds",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "fyranollfyra",
+   "playUrl": "https://play.js13kgames.com/fyranollfyra",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "gaia-maker",
    "playUrl": "https://garkimasera.itch.io/gaia-maker",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "game-of-life-fight-to-the-death",
+   "playUrl": "https://play.js13kgames.com/game-of-life-fight-to-the-death",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "genesis",
+   "playUrl": "https://play.js13kgames.com/genesis",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1531,8 +1993,22 @@
    "rateLimited": false
   },
   {
+   "slug": "gib",
+   "playUrl": "https://play.js13kgames.com/gib",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "gip-desrever",
    "playUrl": "https://play.js13kgames.com/gip-desrever",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "gl1tchexe",
+   "playUrl": "https://play.js13kgames.com/gl1tchexe",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -1594,6 +2070,13 @@
    "rateLimited": false
   },
   {
+   "slug": "goblin-tower-13k",
+   "playUrl": "https://play.js13kgames.com/goblin-tower-13k",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "godot-2d-platformer-demo",
    "playUrl": "https://slayhorizon.itch.io/godot-2d-platformer-demo",
    "ok": true,
@@ -1612,6 +2095,20 @@
    "playUrl": "https://karthiknedunchezhiyan.com/google-chrome-dino/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "gravity",
+   "playUrl": "https://play.js13kgames.com/gravity",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "gravity-golf",
+   "playUrl": "https://play.js13kgames.com/gravity-golf",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1685,6 +2182,13 @@
    "rateLimited": false
   },
   {
+   "slug": "hayan-mara",
+   "playUrl": "https://vylod.itch.io/hm",
+   "ok": true,
+   "status": 302,
+   "rateLimited": false
+  },
+  {
    "slug": "heal-the-world",
    "playUrl": "https://play.js13kgames.com/heal-the-world",
    "ok": true,
@@ -1729,6 +2233,13 @@
   {
    "slug": "highway-404",
    "playUrl": "https://play.js13kgames.com/highway-404",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "horizontal-timing",
+   "playUrl": "https://play.js13kgames.com/horizontal-timing",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -1804,6 +2315,13 @@
    "rateLimited": false
   },
   {
+   "slug": "hyperspace",
+   "playUrl": "https://play.js13kgames.com/hyperspace",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "hypersurf",
    "playUrl": "https://hec-ovi.github.io/hypersurf",
    "ok": true,
@@ -1832,6 +2350,13 @@
    "rateLimited": false
   },
   {
+   "slug": "invertagon",
+   "playUrl": "https://play.js13kgames.com/invertagon",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "invoke-the-code",
    "playUrl": "https://play.js13kgames.com/invoke-the-code",
    "ok": true,
@@ -1857,6 +2382,13 @@
    "playUrl": "https://victorribeiro.com/isocity",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "its-a-lovely-day-for-a-drive",
+   "playUrl": "https://play.js13kgames.com/its-a-lovely-day-for-a-drive",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -1902,6 +2434,13 @@
    "rateLimited": false
   },
   {
+   "slug": "javascript-roulette",
+   "playUrl": "https://milsaware.github.io/javascript-roulette",
+   "ok": true,
+   "status": 301,
+   "rateLimited": false
+  },
+  {
    "slug": "javascript-solitaire",
    "playUrl": "https://milsaware.github.io/Javascript-Solitaire",
    "ok": true,
@@ -1934,6 +2473,13 @@
    "playUrl": "https://erickpetru.github.io/js13k-jewelsback",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "johnny-smiter-episode-zero",
+   "playUrl": "https://play.js13kgames.com/johnny-smiter-episode-zero",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -2098,6 +2644,13 @@
    "rateLimited": false
   },
   {
+   "slug": "just-go-straight",
+   "playUrl": "https://play.js13kgames.com/just-go-straight",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "k1n3kt-archery",
    "playUrl": "https://play.js13kgames.com/k1n3kt-archery",
    "ok": true,
@@ -2119,11 +2672,18 @@
    "rateLimited": false
   },
   {
+   "slug": "keepem-404",
+   "playUrl": "https://play.js13kgames.com/keepem-404",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "keepyoursheep",
    "playUrl": "https://vmikhav.itch.io/keep-your-sheep",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "kharos",
@@ -2203,6 +2763,13 @@
    "rateLimited": false
   },
   {
+   "slug": "lazer-car",
+   "playUrl": "https://play.js13kgames.com/lazer-car",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "ld42-game",
    "playUrl": "https://glitchman.itch.io/ld42-game",
    "ok": true,
@@ -2238,6 +2805,13 @@
    "rateLimited": false
   },
   {
+   "slug": "lido-space",
+   "playUrl": "https://play.js13kgames.com/lido-space",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "light-shadow",
    "playUrl": "https://propuke.itch.io/light-shadow",
    "ok": true,
@@ -2268,15 +2842,22 @@
   {
    "slug": "little-spy",
    "playUrl": "https://wimpress.itch.io/little-spy",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "littlejsworld",
    "playUrl": "https://diguifi.github.io/littlejsworld/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "llama-adventure",
+   "playUrl": "https://play.js13kgames.com/llama-adventure",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -2308,6 +2889,13 @@
    "rateLimited": false
   },
   {
+   "slug": "lost-in-cyberspace",
+   "playUrl": "https://play.js13kgames.com/lost-in-cyberspace",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "lost-in-metaverse",
    "playUrl": "https://play.js13kgames.com/lost-in-metaverse/",
    "ok": true,
@@ -2329,8 +2917,22 @@
    "rateLimited": false
   },
   {
+   "slug": "lost-luggage",
+   "playUrl": "https://play.js13kgames.com/lost-luggage",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "lost-robot",
    "playUrl": "https://play.js13kgames.com/lost-robot",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "lost-time",
+   "playUrl": "https://play.js13kgames.com/lost-time",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -2354,6 +2956,13 @@
    "playUrl": "https://xnt.github.io/luna-adventures",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "magik-404",
+   "playUrl": "https://play.js13kgames.com/magik-404",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -2464,9 +3073,9 @@
   {
    "slug": "mi-game",
    "playUrl": "https://hamschter-hsb.itch.io/pizzadelivery",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "miami-mice",
@@ -2518,6 +3127,13 @@
    "rateLimited": false
   },
   {
+   "slug": "mitternacht",
+   "playUrl": "https://play.js13kgames.com/mitternacht",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "mk48",
    "playUrl": "https://mk48.io",
    "ok": true,
@@ -2548,9 +3164,9 @@
   {
    "slug": "moloch",
    "playUrl": "https://sadblockgames.itch.io/moloch",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "mongol-march",
@@ -2562,9 +3178,9 @@
   {
    "slug": "monkeywarp",
    "playUrl": "https://cstoquer.itch.io/monkey-warp",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 302,
+   "rateLimited": false
   },
   {
    "slug": "monsterio",
@@ -2602,6 +3218,13 @@
    "rateLimited": false
   },
   {
+   "slug": "necrotic-commander",
+   "playUrl": "https://play.js13kgames.com/necrotic-commander",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "need-for-js",
    "playUrl": "https://tinawebdev.github.io/need-for-js/",
    "ok": true,
@@ -2634,6 +3257,13 @@
    "playUrl": "https://nfshp2.fyi",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "nilo",
+   "playUrl": "https://play.js13kgames.com/nilo",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -2679,10 +3309,31 @@
    "rateLimited": false
   },
   {
+   "slug": "off-line",
+   "playUrl": "https://play.js13kgames.com/off-line",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "office-404",
+   "playUrl": "https://play.js13kgames.com/office-404",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "oh-my-blob",
    "playUrl": "https://iaoth.itch.io/ohmyblob",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "one-guard",
+   "playUrl": "https://play.js13kgames.com/one-guard",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -2777,6 +3428,20 @@
    "rateLimited": false
   },
   {
+   "slug": "origin",
+   "playUrl": "https://play.js13kgames.com/origin",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "os13k",
+   "playUrl": "https://play.js13kgames.com/os13k",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "osm-15-puzzle",
    "playUrl": "https://seav.github.io/osm-15-puzzle",
    "ok": true,
@@ -2791,10 +3456,24 @@
    "rateLimited": false
   },
   {
+   "slug": "packabunchas",
+   "playUrl": "https://play.js13kgames.com/packabunchas",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "paratrooper",
    "playUrl": "https://begoon.github.io/paratrooper",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "particularism",
+   "playUrl": "https://play.js13kgames.com/particularism",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3071,6 +3750,13 @@
    "rateLimited": false
   },
   {
+   "slug": "putt-till-you-die",
+   "playUrl": "https://play.js13kgames.com/putt-till-you-die",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "puztile",
    "playUrl": "https://puztile.netlify.app",
    "ok": true,
@@ -3142,6 +3828,27 @@
    "rateLimited": false
   },
   {
+   "slug": "quick-dungeon-crawler-rpg-od",
+   "playUrl": "https://dungeon.werkstattl.com",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "quintessential",
+   "playUrl": "https://play.js13kgames.com/quintessential",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "raccoon-transport-404",
+   "playUrl": "https://play.js13kgames.com/raccoon-transport-404",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "racing-game",
    "playUrl": "https://bhanu2006-24.github.io/racing-game",
    "ok": true,
@@ -3181,6 +3888,13 @@
    "playUrl": "https://rainline.openwebarcade.com/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "ranger-down",
+   "playUrl": "https://play.js13kgames.com/ranger-down",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3254,8 +3968,29 @@
    "rateLimited": false
   },
   {
+   "slug": "return-to-the-moon",
+   "playUrl": "https://play.js13kgames.com/return-to-the-moon",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "reverse-gravity-ninja",
+   "playUrl": "https://play.js13kgames.com/reverse-gravity-ninja",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "reversed-the-game",
    "playUrl": "https://play.js13kgames.com/reversed-the-game",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "ribbit-smash",
+   "playUrl": "https://play.js13kgames.com/ribbit-smash",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -3275,6 +4010,13 @@
    "rateLimited": false
   },
   {
+   "slug": "risky-nav",
+   "playUrl": "https://play.js13kgames.com/risky-nav",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "river-morning",
    "playUrl": "https://starknightt.github.io/river-morning/",
    "ok": true,
@@ -3282,10 +4024,24 @@
    "rateLimited": false
   },
   {
+   "slug": "river-of-woe",
+   "playUrl": "https://play.js13kgames.com/river-of-woe",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "river-raid-2k",
    "playUrl": "https://joaoneto.github.io/river-raid-2k/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "roar",
+   "playUrl": "https://play.js13kgames.com/roar",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3326,6 +4082,13 @@
   {
    "slug": "roulette",
    "playUrl": "https://play.js13kgames.com/roulette",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "round-robin",
+   "playUrl": "https://play.js13kgames.com/round-robin",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -3380,6 +4143,13 @@
    "rateLimited": false
   },
   {
+   "slug": "safe-space",
+   "playUrl": "https://play.js13kgames.com/safe-space",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "sandboxels",
    "playUrl": "https://sandboxels.r74n.com/",
    "ok": true,
@@ -3403,15 +4173,29 @@
   {
    "slug": "satirogue",
    "playUrl": "https://tetrismckenna.itch.io/satirogue",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "sauerbraten",
    "playUrl": "https://sauerbraten.pages.dev/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "save-the-forest",
+   "playUrl": "https://play.js13kgames.com/save-the-forest",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "save-the-lost-friend",
+   "playUrl": "https://play.js13kgames.com/save-the-lost-friend",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3436,6 +4220,13 @@
    "rateLimited": false
   },
   {
+   "slug": "search-of-sounds",
+   "playUrl": "https://play.js13kgames.com/search-of-sounds",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "searchx",
    "playUrl": "https://searchx.zhangjikai.com/",
    "ok": true,
@@ -3447,6 +4238,13 @@
    "playUrl": "https://nenuadrian.github.io/secret-republic-browser-based-cyber-security-rpg-v3",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "senshi",
+   "playUrl": "https://play.js13kgames.com/senshi",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3471,6 +4269,13 @@
    "rateLimited": false
   },
   {
+   "slug": "service-provider",
+   "playUrl": "https://play.js13kgames.com/service-provider",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "settlement",
    "playUrl": "https://gmartigny.github.io/settlement",
    "ok": true,
@@ -3492,6 +4297,13 @@
    "rateLimited": false
   },
   {
+   "slug": "shield-maiden",
+   "playUrl": "https://play.js13kgames.com/shield-maiden",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "shifted-dimensions",
    "playUrl": "https://play.js13kgames.com/shifted-dimensions",
    "ok": true,
@@ -3508,6 +4320,13 @@
   {
    "slug": "silly-goose-and-moose",
    "playUrl": "https://play.js13kgames.com/silly-goose-and-moose",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "sir-coadalot-and-the-holy-grail",
+   "playUrl": "https://play.js13kgames.com/sir-coadalot-and-the-holy-grail",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -3604,10 +4423,24 @@
    "rateLimited": false
   },
   {
+   "slug": "soldier-run",
+   "playUrl": "https://play.js13kgames.com/soldier-run",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "solitairelib",
    "playUrl": "https://zzymyn.github.io/SolitaireLib",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "sos",
+   "playUrl": "https://play.js13kgames.com/sos",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3639,6 +4472,13 @@
    "rateLimited": false
   },
   {
+   "slug": "space-invaders-reimagined",
+   "playUrl": "https://play.js13kgames.com/space-invaders-reimagined",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "space-runner",
    "playUrl": "https://bavix.github.io/space-runner",
    "ok": true,
@@ -3664,6 +4504,13 @@
    "playUrl": "https://sparticle999.github.io/SpaceCompany/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "spaceducts",
+   "playUrl": "https://play.js13kgames.com/spaceducts",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3695,6 +4542,13 @@
    "rateLimited": false
   },
   {
+   "slug": "spare-me",
+   "playUrl": "https://play.js13kgames.com/spare-me",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "spatial-poker",
    "playUrl": "https://play.js13kgames.com/spatial-poker",
    "ok": true,
@@ -3713,6 +4567,13 @@
    "playUrl": "https://stackshub.github.io/stacks/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "stand-by-me",
+   "playUrl": "https://play.js13kgames.com/stand-by-me",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3751,6 +4612,13 @@
    "rateLimited": false
   },
   {
+   "slug": "starship-toggle",
+   "playUrl": "https://play.js13kgames.com/starship-toggle",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "staticchess",
    "playUrl": "https://tmhsdigital.github.io/Static_Chess",
    "ok": true,
@@ -3769,6 +4637,13 @@
    "playUrl": "https://chiaogu.github.io/stolen-sword",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "storage-space-13",
+   "playUrl": "https://play.js13kgames.com/storage-space-13",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3814,6 +4689,13 @@
    "rateLimited": false
   },
   {
+   "slug": "sunset-stars",
+   "playUrl": "https://play.js13kgames.com/sunset-stars",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "super-backpacking",
    "playUrl": "https://play.js13kgames.com/super-backpacking-adventure/",
    "ok": true,
@@ -3842,6 +4724,13 @@
    "rateLimited": false
   },
   {
+   "slug": "super-section",
+   "playUrl": "https://play.js13kgames.com/super-section",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "super2023",
    "playUrl": "https://reirei.neocities.org",
    "ok": true,
@@ -3865,15 +4754,22 @@
   {
    "slug": "supertux-classic",
    "playUrl": "https://alzter-s.itch.io/supertux-classic",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "supertuxkart",
    "playUrl": "https://supertuxkart.pages.dev/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "surviving-the-elements",
+   "playUrl": "https://play.js13kgames.com/surviving-the-elements",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3895,6 +4791,13 @@
    "playUrl": "https://synergism.cc/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "system-crawler",
+   "playUrl": "https://play.js13kgames.com/system-crawler",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3933,10 +4836,24 @@
    "rateLimited": false
   },
   {
+   "slug": "teapot-not-found-poker",
+   "playUrl": "https://play.js13kgames.com/teapot-not-found-poker",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "teeworlds",
    "playUrl": "https://teeworlds.leaningtech.com/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "terraform",
+   "playUrl": "https://play.js13kgames.com/terraform",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -3965,6 +4882,27 @@
    "playUrl": "https://th08-web.pages.dev",
    "ok": true,
    "status": 302,
+   "rateLimited": false
+  },
+  {
+   "slug": "the-back-up-of-you",
+   "playUrl": "https://play.js13kgames.com/the-back-up-of-you",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "the-cat-jumper",
+   "playUrl": "https://play.js13kgames.com/the-cat-jumper",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "the-elemental-quest",
+   "playUrl": "https://play.js13kgames.com/the-elemental-quest",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -4017,6 +4955,13 @@
    "rateLimited": false
   },
   {
+   "slug": "the-unavoidable",
+   "playUrl": "https://play.js13kgames.com/the-unavoidable",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "the-unlucky-king",
    "playUrl": "https://play.js13kgames.com/the-unlucky-king",
    "ok": true,
@@ -4026,6 +4971,13 @@
   {
    "slug": "the-waffle",
    "playUrl": "https://play.js13kgames.com/the-waffle",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "the-walls-are-lasers",
+   "playUrl": "https://play.js13kgames.com/the-walls-are-lasers",
    "ok": true,
    "status": 307,
    "rateLimited": false
@@ -4042,6 +4994,13 @@
    "playUrl": "https://the-arrow-game-1bbc9552076c.herokuapp.com",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "thecoders-game",
+   "playUrl": "https://play.js13kgames.com/thecoders-game",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -4152,9 +5111,16 @@
   {
    "slug": "traveler-of-the-light",
    "playUrl": "https://pamisu.itch.io/traveler-of-the-light",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "trench-fisher",
+   "playUrl": "https://play.js13kgames.com/trench-fisher",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
   },
   {
    "slug": "tretas-navais",
@@ -4173,9 +5139,9 @@
   {
    "slug": "trifle-psychotic",
    "playUrl": "https://janorzechowski.itch.io/trifle-psychotic",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "trimps",
@@ -4271,9 +5237,16 @@
   {
    "slug": "unity-joined-together",
    "playUrl": "https://julzerinos.itch.io/get-together",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 302,
+   "rateLimited": false
+  },
+  {
+   "slug": "universe-not-found",
+   "playUrl": "https://play.js13kgames.com/universe-not-found",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
   },
   {
    "slug": "unscramble",
@@ -4311,6 +5284,13 @@
    "rateLimited": false
   },
   {
+   "slug": "vier-wizard-wars",
+   "playUrl": "https://play.js13kgames.com/vier-wizard-wars",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "void-runner",
    "playUrl": "https://void-runner-seven.vercel.app",
    "ok": true,
@@ -4329,6 +5309,20 @@
    "playUrl": "https://voidstrike-five.vercel.app",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "volcano-drop",
+   "playUrl": "https://play.js13kgames.com/volcano-drop",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "vote-by-mail-funding-not-found",
+   "playUrl": "https://play.js13kgames.com/vote-by-mail-funding-not-found",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -4381,6 +5375,13 @@
    "rateLimited": false
   },
   {
+   "slug": "watashi-no-shashin",
+   "playUrl": "https://play.js13kgames.com/watashi-no-shashin",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
    "slug": "watchmyback",
    "playUrl": "https://play.js13kgames.com/watchmyback/",
    "ok": true,
@@ -4406,6 +5407,20 @@
    "playUrl": "https://rosebud.ai/play/battle-for-wesnoth",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "where-were-going-we-do-need-roads",
+   "playUrl": "https://play.js13kgames.com/where-were-going-we-do-need-roads",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "whistleblower",
+   "playUrl": "https://play.js13kgames.com/whistleblower",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -4462,6 +5477,20 @@
    "playUrl": "https://wolfenstein.netlify.app/",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "wonder-wanderer-3",
+   "playUrl": "https://play.js13kgames.com/wonder-wanderer-3",
+   "ok": true,
+   "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "woom",
+   "playUrl": "https://play.js13kgames.com/woom",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {
@@ -4532,6 +5561,13 @@
    "playUrl": "https://youkaicountry.itch.io/yknytt",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "you-have-to-get-off-line",
+   "playUrl": "https://play.js13kgames.com/you-have-to-get-off-line",
+   "ok": true,
+   "status": 307,
    "rateLimited": false
   },
   {

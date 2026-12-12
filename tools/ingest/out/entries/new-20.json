@@ -1,0 +1,78 @@
+[
+ {
+  "slug": "adventures-of-red",
+  "title": "Adventures of Red",
+  "pitch": "Run and jump a small red hero across a bright platform level.",
+  "description": "A side-scrolling platformer with coins to collect and simple jump physics, built with GDevelop.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "gdevelop",
+   "coins",
+   "single-screen"
+  ],
+  "repo": "https://github.com/RedEdge967/adventures-of-red",
+  "licence": "MIT",
+  "playUrl": "https://rededge.is-a.dev/adventures-of-red",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "javascript-roulette",
+  "title": "JavaScript Roulette",
+  "pitch": "Place even, red, black or odd bets and spin the wheel.",
+  "description": "A browser roulette table with a starting balance, bet buttons and a spin result.",
+  "genre": "Board & Cards",
+  "tags": [
+   "roulette",
+   "casino",
+   "betting",
+   "chance"
+  ],
+  "repo": "https://github.com/milsaware/javascript-roulette",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://milsaware.github.io/javascript-roulette",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "hayan-mara",
+  "title": "Hayan Mara",
+  "pitch": "Fight through a dark corridor with a gun and a health bar.",
+  "description": "A short browser action game with weapons, a health counter and a support page on itch.io.",
+  "genre": "Action",
+  "tags": [
+   "shooter",
+   "itch",
+   "horror",
+   "short"
+  ],
+  "repo": "https://github.com/srvylod/hayan-mara",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://vylod.itch.io/hm",
+  "embed": false,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "quick-dungeon-crawler-rpg-od",
+  "title": "Quick Dungeon Crawler on Demand",
+  "pitch": "Crawl a small dungeon in short runs, on demand.",
+  "description": "A compact dungeon crawler with a title card and short runs, made for a game jam.",
+  "genre": "RPG",
+  "tags": [
+   "dungeon",
+   "crawler",
+   "jam",
+   "short"
+  ],
+  "repo": "https://github.com/Werkstattl/quick-dungeon-crawler-rpg-od",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://dungeon.werkstattl.com",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ }
+]
