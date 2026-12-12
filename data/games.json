@@ -84,6 +84,27 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "404-search-for-the-missing-pages",
+    "title": "404: Search for the Missing Pages",
+    "pitch": "Search a small world for the pages that went missing.",
+    "description": "A js13kGames 2020 entry: find the missing pages in a game packed into 13 kB.",
+    "genre": "Puzzle",
+    "tags": [
+      "js13k",
+      "jam",
+      "search",
+      "small"
+    ],
+    "repo": "https://github.com/js13kGames/404-search-for-the-missing-pages",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://js13kgames.com/2020/games/404-search-for-the-missing-pages",
+    "embed": true,
+    "thumbnail": "shots/404-search-for-the-missing-pages.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "404-soccer",
     "title": "404 Soccer",
     "pitch": "Play a tiny game of football where the pitch keeps breaking.",
@@ -103,6 +124,48 @@
     "year": 2020,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "42-cup",
+    "title": "42 Cup",
+    "pitch": "Race classmates on a Wordle-style daily word puzzle.",
+    "description": "A Wordle-style competition app made for 42 school students: six guesses at a hidden word, with the usual colour feedback and a shared leaderboard.",
+    "genre": "Puzzle",
+    "tags": [
+      "word",
+      "wordle",
+      "competition",
+      "school"
+    ],
+    "repo": "https://github.com/aphonogelia/42-cup",
+    "licence": "MIT",
+    "playUrl": "https://wd42.xyz",
+    "embed": true,
+    "thumbnail": "shots/42-cup.webp",
+    "year": 2026,
+    "players": "multi",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "8puzzle",
+    "title": "8 Puzzle",
+    "pitch": "Slide eight numbered tiles back into order in the smallest grid.",
+    "description": "A browser sliding-tile puzzle with a movable tile board and move counter.",
+    "genre": "Puzzle",
+    "tags": [
+      "sliding",
+      "tiles",
+      "browser",
+      "classic"
+    ],
+    "repo": "https://github.com/MurhafSousli/8puzzle",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://murhafsousli.github.io/8puzzle",
+    "embed": true,
+    "thumbnail": "shots/8puzzle.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "99points",
@@ -525,6 +588,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "axiom",
+    "title": "Axiom",
+    "pitch": "Find the hidden rule by testing short strings.",
+    "description": "A deduction game in one HTML page: probe short strings, study the counterexamples and name the hidden rule.",
+    "genre": "Puzzle",
+    "tags": [
+      "deduction",
+      "logic",
+      "strings",
+      "puzzle"
+    ],
+    "repo": "https://github.com/TheRealAlexxx/axiom",
+    "licence": "MIT",
+    "playUrl": "https://therealalexxx.github.io/axiom",
+    "embed": true,
+    "thumbnail": "shots/axiom.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "babybouncingballgame",
     "title": "Baby Bouncing Ball",
     "pitch": "Bounce a ball and keep it in play.",
@@ -778,6 +862,27 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "big2small",
+    "title": "Big 2 Small",
+    "pitch": "Shrink and grow through a Game Boy puzzle adventure.",
+    "description": "A Game Boy puzzle game with a top-down adventure map, played in the browser through an emulator.",
+    "genre": "Puzzle",
+    "tags": [
+      "gameboy",
+      "retro",
+      "adventure",
+      "emulator"
+    ],
+    "repo": "https://github.com/mdsteele/big2small",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://mdsteele.games/big2small",
+    "embed": true,
+    "thumbnail": "shots/big2small.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "bike",
     "title": "Bike",
     "pitch": "Ride a bike through a tiny js13k world.",
@@ -967,6 +1072,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "blockquest-remake",
+    "title": "Blockquest Remake",
+    "pitch": "Explore a pixel dungeon room by room in this C++ remake of blockquest.net.",
+    "description": "A C++ remake of the blockquest.net dungeon crawler, rebuilt as a small pixel adventure you play in the browser.",
+    "genre": "Puzzle",
+    "tags": [
+      "pixel-art",
+      "dungeon",
+      "remake",
+      "c-plus-plus"
+    ],
+    "repo": "https://github.com/sarahkittyy/blockquest-remake",
+    "licence": "MIT",
+    "playUrl": "https://sarahkittyy.itch.io/blockquest-remake",
+    "embed": false,
+    "thumbnail": "shots/blockquest-remake.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "boingkat",
     "title": "Boing Kat",
     "pitch": "Bounce a cat through a 2025 jam game.",
@@ -1005,6 +1131,27 @@
     "embed": true,
     "thumbnail": "shots/bomberman-js.webp",
     "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "brain-training-app",
+    "title": "Brain Training",
+    "pitch": "Run quick memory and number drills to warm up your brain.",
+    "description": "A brain training game built with React and Vite and published on Cloudflare Pages.",
+    "genre": "Puzzle",
+    "tags": [
+      "brain",
+      "memory",
+      "quiz",
+      "drills"
+    ],
+    "repo": "https://github.com/souta-lab/brain-training-app",
+    "licence": "MIT",
+    "playUrl": "https://brain-training-app.pages.dev",
+    "embed": true,
+    "thumbnail": "shots/brain-training-app.webp",
+    "year": 2025,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -1282,6 +1429,49 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "cadenza",
+    "title": "Cadenza",
+    "pitch": "Name the composer from a short classical music clip.",
+    "description": "A Wordle-style listening game: hear a clip, guess the composer, then try a daily round or a setlist.",
+    "genre": "Puzzle",
+    "tags": [
+      "music",
+      "wordle",
+      "daily",
+      "guess"
+    ],
+    "repo": "https://github.com/SamCao920/cadenza",
+    "licence": "MIT",
+    "playUrl": "https://cadenza-9ml.pages.dev",
+    "embed": true,
+    "thumbnail": "shots/cadenza.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "calculuser",
+    "title": "Calculuser",
+    "pitch": "Build booleans, numerals and recursion to satisfy 82 orders.",
+    "description": "A deduction puzzle about untyped and gradual-typing lambda calculus with SKI combinators. Work through 82 orders of logic construction.",
+    "genre": "Puzzle",
+    "tags": [
+      "logic",
+      "lambda-calculus",
+      "deduction",
+      "education",
+      "code"
+    ],
+    "repo": "https://github.com/biyuehu/calculuser",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://calculuser.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/calculuser.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "cant-get-back",
     "title": "Can't Get Back",
     "pitch": "You can only go forward, and the way is closing.",
@@ -1469,6 +1659,27 @@
     "year": 2013,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "chess-royale",
+    "title": "Chess Royale",
+    "pitch": "Play chess against an alpha-beta engine with a move coach.",
+    "description": "Browser chess with an alpha-beta engine, an opening book, a board heat map and mate-in-one puzzles.",
+    "genre": "Board & Cards",
+    "tags": [
+      "chess",
+      "engine",
+      "puzzles",
+      "strategy"
+    ],
+    "repo": "https://github.com/Nikhil-creat/chess-royale",
+    "licence": "MIT",
+    "playUrl": "https://chess-royale-sf4.pages.dev",
+    "embed": false,
+    "thumbnail": "shots/chess-royale.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "chime-valley",
@@ -1744,6 +1955,48 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "condor-andes",
+    "title": "Cóndor de los Andes",
+    "pitch": "Flap an Andean condor through gates to collect five coins.",
+    "description": "A pixel-art Flappy game made for Hack the Andes: five coins unlock an ultra mode. Runs on Cloudflare Pages.",
+    "genre": "Action",
+    "tags": [
+      "flappy",
+      "pixel",
+      "arcade",
+      "one-button"
+    ],
+    "repo": "https://github.com/Robertzu43/condor-andes",
+    "licence": "MIT",
+    "playUrl": "https://condor-andes.pages.dev",
+    "embed": false,
+    "thumbnail": "shots/condor-andes.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "cosmic-dash-jam-2025",
+    "title": "Cosmic Dash",
+    "pitch": "Fly a small ship through a jam-sized gauntlet of hazards.",
+    "description": "A Defold game jam entry built on a tiny entity-component-system library.",
+    "genre": "Action",
+    "tags": [
+      "defold",
+      "jam",
+      "arcade",
+      "shooter"
+    ],
+    "repo": "https://github.com/Insality/cosmic-dash-jam-2025",
+    "licence": "MIT",
+    "playUrl": "https://insality.itch.io/cosmic-dash",
+    "embed": false,
+    "thumbnail": "shots/cosmic-dash-jam-2025.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "cotfly",
     "title": "CoTFly",
     "pitch": "Fly a fruit fly in a tank helmet through a tiny war.",
@@ -1826,6 +2079,48 @@
     "year": 2015,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "cubit",
+    "title": "Cubit",
+    "pitch": "Slide arrow tiles until the pink cube is free of the board.",
+    "description": "A hard little arrow puzzle: each tile moves in its own direction and only the pink one must escape.",
+    "genre": "Puzzle",
+    "tags": [
+      "arrows",
+      "grid",
+      "logic",
+      "hard"
+    ],
+    "repo": "https://github.com/taynotfound/cubit",
+    "licence": "MIT",
+    "playUrl": "https://taynotfound.github.io/cubit",
+    "embed": true,
+    "thumbnail": "shots/cubit.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "cuboidaldrift",
+    "title": "Cuboidal Drift",
+    "pitch": "Drift a cube through narrow 3D tracks without touching the walls.",
+    "description": "A casual 3D game made with Unity where you steer a cube along floating courses.",
+    "genre": "Action",
+    "tags": [
+      "unity",
+      "3d",
+      "drifting",
+      "casual"
+    ],
+    "repo": "https://github.com/virejdasani/CuboidalDrift",
+    "licence": "MIT",
+    "playUrl": "https://virejdasani.github.io/CuboidalDrift",
+    "embed": true,
+    "thumbnail": "shots/cuboidaldrift.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "cut-the-string",
@@ -1996,6 +2291,48 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "doctor-strange",
+    "title": "Doctor Strange",
+    "pitch": "Play a tiny Doctor Strange figure and fight monsters across levels.",
+    "description": "A small platformer starring a Doctor Strange mini figure, made with Liluo and playable in the browser.",
+    "genre": "Platformer",
+    "tags": [
+      "liluo",
+      "mini",
+      "fighting",
+      "browser"
+    ],
+    "repo": "https://github.com/RedEdge967/Doctor-Strange",
+    "licence": "MIT",
+    "playUrl": "https://liluo.io/games/adb2847c-fad2-4889-a763-0c66b442b9a6",
+    "embed": true,
+    "thumbnail": "shots/doctor-strange.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "dodging-fish",
+    "title": "Dodging Fish",
+    "pitch": "Tap to keep the fish swimming and dodge the spikes.",
+    "description": "A Phaser arcade game: tap to swim and stay clear of the spikes for as long as you can.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "one-button",
+      "phaser",
+      "fish"
+    ],
+    "repo": "https://github.com/yudinikita/dodging-fish",
+    "licence": "MIT",
+    "playUrl": "https://dodging-fish.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/dodging-fish.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "doodle-jump",
     "title": "Doodle Jump",
     "pitch": "Bounce up a column of platforms and never stop climbing.",
@@ -2036,6 +2373,27 @@
     "year": 1993,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "doom2d-forever",
+    "title": "Doom 2D Forever",
+    "pitch": "Fight demons in a side-view Doom remake with online multiplayer.",
+    "description": "A remake of the 1996 game Doom 2D by Prikol Software, adding online matches to the 2D shooter.",
+    "genre": "Action",
+    "tags": [
+      "doom",
+      "2d",
+      "shooter",
+      "multiplayer"
+    ],
+    "repo": "https://github.com/Doom2D/Doom2D-Forever",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://doom2d.org",
+    "embed": true,
+    "thumbnail": "shots/doom2d-forever.webp",
+    "year": 2012,
+    "players": "both",
+    "added": "2026-12-12"
   },
   {
     "slug": "doom3",
@@ -2162,6 +2520,27 @@
     "thumbnail": "shots/dungeon-something.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "dungeonsanddirectories",
+    "title": "Dungeons and Directories",
+    "pitch": "Play a text adventure that lives inside your file browser.",
+    "description": "A text adventure laid out as folders and files: you read each room as a directory and choose your next step from what is inside it.",
+    "genre": "RPG",
+    "tags": [
+      "text-adventure",
+      "filesystem",
+      "experimental",
+      "click-to-play"
+    ],
+    "repo": "https://github.com/wheybags/DungeonsAndDirectories",
+    "licence": "MIT",
+    "playUrl": "https://wheybags.com/dungeons_and_directories",
+    "embed": true,
+    "thumbnail": "shots/dungeonsanddirectories.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "dust-baron",
@@ -2563,6 +2942,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "flamesimpleplatformer",
+    "title": "Square Boy",
+    "pitch": "Guide a square hero across side-scrolling platform stages.",
+    "description": "A small 2D platformer made with the Flame engine for Flutter, shipped as a playable demo.",
+    "genre": "Platformer",
+    "tags": [
+      "flame",
+      "flutter",
+      "2d",
+      "demo"
+    ],
+    "repo": "https://github.com/ufrshubham/flame_simple_platformer",
+    "licence": "MIT",
+    "playUrl": "https://ufrshubham.itch.io/square-boy",
+    "embed": false,
+    "thumbnail": "shots/flamesimpleplatformer.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "flappy-bird",
     "title": "Flappy Bird",
     "pitch": "Tap to keep the bird in the air and pass the pipes.",
@@ -2708,6 +3108,27 @@
     "thumbnail": "shots/forgotten-island.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "fortify",
+    "title": "Fortify",
+    "pitch": "Place walls and blocks to keep Teddy safe from incoming hazards.",
+    "description": "A small browser puzzle where you build defences around a teddy bear before each wave.",
+    "genre": "Puzzle",
+    "tags": [
+      "browser",
+      "teddy",
+      "blocks",
+      "jam"
+    ],
+    "repo": "https://github.com/remarkablegames/fortify",
+    "licence": "MIT",
+    "playUrl": "https://b.remarkabl.org/fortify",
+    "embed": false,
+    "thumbnail": "shots/fortify.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "fps2",
@@ -2857,6 +3278,27 @@
     "embed": true
   },
   {
+    "slug": "geoguessr-clone",
+    "title": "GeoGuessr Clone",
+    "pitch": "Look at a street view and pin the spot on the world map.",
+    "description": "A geography guessing game built as a clone of GeoGuessr, running in the browser.",
+    "genre": "Puzzle",
+    "tags": [
+      "geography",
+      "map",
+      "guessing",
+      "browser"
+    ],
+    "repo": "https://github.com/anonymouspenguin000/geoguessr-clone",
+    "licence": "MIT",
+    "playUrl": "https://geoguessr-clone.github.io",
+    "embed": true,
+    "thumbnail": "shots/geoguessr-clone.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "glob2",
     "title": "Globulation 2",
     "pitch": "An RTS where you set goals, not orders.",
@@ -2876,6 +3318,27 @@
     "year": 2005,
     "players": "both",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "godot-2d-platformer-demo",
+    "title": "Godot 2D Platformer Demo",
+    "pitch": "Run and jump a small character through a teaching platformer level.",
+    "description": "An open-source 2D platformer built in Godot 4.4 as educational material, playable in the browser.",
+    "genre": "Platformer",
+    "tags": [
+      "godot",
+      "2d",
+      "demo",
+      "learning"
+    ],
+    "repo": "https://github.com/SlayHorizon/godot-2d-platformer-demo",
+    "licence": "MIT",
+    "playUrl": "https://slayhorizon.itch.io/godot-2d-platformer-demo",
+    "embed": false,
+    "thumbnail": "shots/godot-2d-platformer-demo.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "godot-roguelike-example",
@@ -2962,6 +3425,48 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "guess",
+    "title": "Andernator",
+    "pitch": "Let the machine read your mind and show its reasoning.",
+    "description": "An Akinator-style guessing game that shows the Bayesian reasoning behind each question it asks.",
+    "genre": "Puzzle",
+    "tags": [
+      "guessing",
+      "bayes",
+      "questions",
+      "quiz"
+    ],
+    "repo": "https://github.com/and3rn3t/guess",
+    "licence": "MIT",
+    "playUrl": "https://andernator.com",
+    "embed": false,
+    "thumbnail": "shots/guess.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "guessergame",
+    "title": "Guesser",
+    "pitch": "Guess the five-letter word in six tries, with your streak kept in the browser.",
+    "description": "A Wordle-style letter-guessing game where each guess colours in the letters you placed correctly. Scores are saved in localStorage.",
+    "genre": "Puzzle",
+    "tags": [
+      "word-game",
+      "wordle-like",
+      "daily",
+      "localstorage"
+    ],
+    "repo": "https://github.com/LucasVieiraS/GuesserGame",
+    "licence": "MIT",
+    "playUrl": "https://lucasvieiras.github.io/GuesserGame",
+    "embed": true,
+    "thumbnail": "shots/guessergame.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "guitar-bro",
     "title": "Guitar Bro",
     "pitch": "Learn the notes on a guitar fretboard.",
@@ -3000,6 +3505,27 @@
     "embed": true,
     "thumbnail": "shots/hall-humanite.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "hangman",
+    "title": "Hangman",
+    "pitch": "Guess the hidden word letter by letter before the gallows fill.",
+    "description": "A Hangman word game built in React. Pick letters from the on-screen keyboard, reveal the phrase, and lose after six wrong guesses.",
+    "genre": "Puzzle",
+    "tags": [
+      "word",
+      "hangman",
+      "guessing",
+      "react"
+    ],
+    "repo": "https://github.com/bensondavis/hangman",
+    "licence": "MIT",
+    "playUrl": "https://bensondavis.github.io/hangman",
+    "embed": true,
+    "thumbnail": "shots/hangman.webp",
+    "year": 2022,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -3255,6 +3781,48 @@
     "embed": false
   },
   {
+    "slug": "hyperbullet",
+    "title": "HyperBullet",
+    "pitch": "Survive wave after wave in a top-down bullet arena.",
+    "description": "A top-down action game built with Bitty Engine. Push through approaching enemies and hold the line as long as you can.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "top-down",
+      "bullet-hell",
+      "arcade"
+    ],
+    "repo": "https://github.com/paladin-t/HyperBullet",
+    "licence": "MIT",
+    "playUrl": "https://paladin-t.github.io/games/hb",
+    "embed": true,
+    "thumbnail": "shots/hyperbullet.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "hypercolor-asteroids",
+    "title": "Hypercolor Asteroids",
+    "pitch": "Blast neon asteroids in a one-page vector arcade shooter.",
+    "description": "A neon vector arcade game in one HTML file: no build step, no dependencies, and a slow multiplayer mode.",
+    "genre": "Action",
+    "tags": [
+      "asteroids",
+      "arcade",
+      "vector",
+      "neon"
+    ],
+    "repo": "https://github.com/durchnull/hypercolor-asteroids",
+    "licence": "MIT",
+    "playUrl": "https://durchnull.github.io/hypercolor-asteroids",
+    "embed": true,
+    "thumbnail": "shots/hypercolor-asteroids.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "hypersomnia",
     "title": "Hypersomnia",
     "pitch": "Fight in a fast top-down multiplayer shooter with a competitive ruleset.",
@@ -3276,6 +3844,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "hypersurf",
+    "title": "Hypersurf",
+    "pitch": "Ride a neon wave that follows the beat of your own music.",
+    "description": "A music surfing game in the spirit of Audiosurf: paste a YouTube link or drop an audio file and surf the track.",
+    "genre": "Action",
+    "tags": [
+      "music",
+      "rhythm",
+      "surfing",
+      "audio"
+    ],
+    "repo": "https://github.com/hec-ovi/hypersurf",
+    "licence": "MIT",
+    "playUrl": "https://hec-ovi.github.io/hypersurf",
+    "embed": true,
+    "thumbnail": "shots/hypersurf.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "infinite-pokemon",
     "title": "Infinite Pokemon",
     "pitch": "Explore a Pokémon-style world that keeps generating new maps and non-player characters.",
@@ -3294,6 +3883,27 @@
     "thumbnail": "shots/infinite-pokemon.webp",
     "year": 2026,
     "players": "both",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "interlocking-puzzle",
+    "title": "Interlocking Puzzle",
+    "pitch": "Take apart and rebuild a 3D interlocking cube puzzle.",
+    "description": "A 3D interlocking puzzle in the browser. Rotate the piece and work out how its parts lock together.",
+    "genre": "Puzzle",
+    "tags": [
+      "3d",
+      "cube",
+      "interlocking",
+      "brain-teaser"
+    ],
+    "repo": "https://github.com/anig1scur/interlocking-puzzle",
+    "licence": "MIT",
+    "playUrl": "https://aeriszhu.com/interlocking-puzzle",
+    "embed": true,
+    "thumbnail": "shots/interlocking-puzzle.webp",
+    "year": 2026,
+    "players": "single",
     "added": "2026-12-12"
   },
   {
@@ -4138,6 +4748,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "kings-valley-2",
+    "title": "King's Valley 2",
+    "pitch": "Dig through 60 MSX-style stages to collect treasure and find the exit.",
+    "description": "An open-source remake of King's Valley II with native MSX graphics, a level editor and an edit contest.",
+    "genre": "Puzzle",
+    "tags": [
+      "msx",
+      "remake",
+      "retro",
+      "level-editor"
+    ],
+    "repo": "https://github.com/wagenheimer/kings-valley-2",
+    "licence": "MIT",
+    "playUrl": "https://msx.wagenheimer.com/kings-valley-2",
+    "embed": true,
+    "thumbnail": "shots/kings-valley-2.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "kiomet",
     "title": "Kiomet",
     "pitch": "Take territory in fast real-time strategy matches against other players.",
@@ -4427,6 +5058,27 @@
     "embed": true,
     "thumbnail": "shots/linkup.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "little-spy",
+    "title": "Little Spy",
+    "pitch": "Airdrop into a stronghold, grab the stolen tech and fight your way out.",
+    "description": "A top-down stealth action game: infiltrate an enemy base, recover intelligence and escape.",
+    "genre": "Action",
+    "tags": [
+      "stealth",
+      "top-down",
+      "shooter",
+      "jam"
+    ],
+    "repo": "https://github.com/wimpysworld/little-spy",
+    "licence": "MIT",
+    "playUrl": "https://wimpress.itch.io/little-spy",
+    "embed": false,
+    "thumbnail": "shots/little-spy.webp",
+    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -4851,6 +5503,48 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "memory-game-bsi",
+    "title": "Jogo da Memória",
+    "pitch": "Turn over cards and pair the matching pictures.",
+    "description": "A memory game in plain JavaScript with a Portuguese interface and a demo on GitHub Pages.",
+    "genre": "Board & Cards",
+    "tags": [
+      "memory",
+      "cards",
+      "matching",
+      "portuguese"
+    ],
+    "repo": "https://github.com/victormalvao/Memory-game-BSI",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://victormalvao.github.io/Memory-game-BSI",
+    "embed": true,
+    "thumbnail": "shots/memory-game-bsi.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "memory-ldk",
+    "title": "Memory for Kids",
+    "pitch": "Flip cards two at a time and match every pair.",
+    "description": "A memory card game for children in plain JavaScript with no dependencies, on GitHub Pages.",
+    "genre": "Board & Cards",
+    "tags": [
+      "memory",
+      "cards",
+      "kids",
+      "matching"
+    ],
+    "repo": "https://github.com/cvera08/memory-ldk",
+    "licence": "MIT",
+    "playUrl": "https://cvera08.github.io/memory-ldk",
+    "embed": true,
+    "thumbnail": "shots/memory-ldk.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "meow-meow-fuzzyface",
     "title": "Meow Meow Fuzzyface",
     "pitch": "Survive growing waves of enemies with a cat that shoots.",
@@ -4933,6 +5627,27 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "mimstris",
+    "title": "Mimstris",
+    "pitch": "Drop and rotate falling blocks to clear lines and keep the stack low.",
+    "description": "A falling-block puzzle built with React and Redux, plus MIT-licensed source for each rule set.",
+    "genre": "Puzzle",
+    "tags": [
+      "tetris",
+      "react",
+      "falling-blocks",
+      "browser"
+    ],
+    "repo": "https://github.com/mimshwright/mimstris",
+    "licence": "MIT",
+    "playUrl": "https://mimstris.onrender.com",
+    "embed": true,
+    "thumbnail": "shots/mimstris.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "mindustry",
@@ -5078,6 +5793,27 @@
     "embed": false,
     "thumbnail": "shots/moloch.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "monkeywarp",
+    "title": "Monkey Warp",
+    "pitch": "Warp a monkey between screens to reach the end of each stage.",
+    "description": "A Game Boy-styled platformer made in ten days for the Gameboy Jam, built on Haxe and HaxeFlixel.",
+    "genre": "Platformer",
+    "tags": [
+      "gameboy",
+      "haxe",
+      "jam",
+      "pixel-art"
+    ],
+    "repo": "https://github.com/cstoquer/MonkeyWarp",
+    "licence": "MIT",
+    "playUrl": "https://cstoquer.itch.io/monkey-warp",
+    "embed": false,
+    "thumbnail": "shots/monkeywarp.webp",
+    "year": 2016,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -5712,6 +6448,27 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "penguin-platformer",
+    "title": "Penguin Platform",
+    "pitch": "Hop a low-poly penguin across PS1-styled 3D platform stages.",
+    "description": "A short 3D platformer with PlayStation-era visuals, built in Godot and hosted on itch.io.",
+    "genre": "Platformer",
+    "tags": [
+      "godot",
+      "3d",
+      "low-poly",
+      "retro"
+    ],
+    "repo": "https://github.com/wojciech-graj/penguin-platformer",
+    "licence": "MIT",
+    "playUrl": "https://wojciech-graj.itch.io/penguin-platform",
+    "embed": false,
+    "thumbnail": "shots/penguin-platformer.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "pew-pew",
     "title": "Pew-Pew",
     "pitch": "Shoot in eight directions in a game under thirteen kilobytes.",
@@ -5815,6 +6572,27 @@
     "year": 2019,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "piball",
+    "title": "Piball",
+    "pitch": "Knock the ball into the goal in this hand-free arcade match.",
+    "description": "A 2D arcade football game built for the Pinect hand-free console. One ball, two goals, quick volleys.",
+    "genre": "Action",
+    "tags": [
+      "football",
+      "arcade",
+      "2d",
+      "sport"
+    ],
+    "repo": "https://github.com/ser-mk/piball",
+    "licence": "MIT",
+    "playUrl": "https://ser-mk.github.io/pinect/androidgame",
+    "embed": true,
+    "thumbnail": "shots/piball.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "pig-game",
@@ -5943,6 +6721,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "pixel-quest",
+    "title": "Pixel Quest",
+    "pitch": "Explore a top-down pixel world and win turn-based fights.",
+    "description": "A 2D top-down turn-based RPG in plain JavaScript and canvas, hosted on GitHub Pages.",
+    "genre": "RPG",
+    "tags": [
+      "rpg",
+      "pixel",
+      "turn-based",
+      "canvas"
+    ],
+    "repo": "https://github.com/jyp90/pixel-quest",
+    "licence": "MIT",
+    "playUrl": "https://jyp90.github.io/pixel-quest",
+    "embed": true,
+    "thumbnail": "shots/pixel-quest.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "pk2",
     "title": "Pekka Kana 2",
     "pitch": "A chicken platformer with a level editor.",
@@ -6001,6 +6800,27 @@
     "embed": true,
     "thumbnail": "shots/plank-puzzle-game.webp",
     "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "platformer-game",
+    "title": "Dino Spanion",
+    "pitch": "Leap a dinosaur runner across an endless 2D platform track.",
+    "description": "A browser platformer with procedurally arranged obstacles and an AI-generated level layout.",
+    "genre": "Platformer",
+    "tags": [
+      "2d",
+      "runner",
+      "dinosaur",
+      "browser"
+    ],
+    "repo": "https://github.com/AKAspanion/platformer-game",
+    "licence": "MIT",
+    "playUrl": "https://dino.spanion.in",
+    "embed": false,
+    "thumbnail": "shots/platformer-game.webp",
+    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -6086,6 +6906,27 @@
     "embed": true,
     "thumbnail": "shots/pokesky.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "porydrive-20",
+    "title": "PoryDrive 2.0",
+    "pitch": "Drive a night track with a Porygon riding shotgun.",
+    "description": "A third-person car game with Porygon along for the ride. Steer the car around a dark 3D course.",
+    "genre": "Action",
+    "tags": [
+      "driving",
+      "car",
+      "3d",
+      "arcade"
+    ],
+    "repo": "https://github.com/mrbid/PoryDrive-2.0",
+    "licence": "MIT",
+    "playUrl": "https://mrbid.github.io/porydrive",
+    "embed": true,
+    "thumbnail": "shots/porydrive-20.webp",
+    "year": 2023,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -6257,6 +7098,27 @@
     "year": 2010,
     "players": "multi",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "pygame-2048",
+    "title": "2048 in Pygame",
+    "pitch": "Slide numbered tiles and merge them up to 2048.",
+    "description": "The 2048 puzzle written in Python with Pygame, playable in the browser through a GitHub Pages build.",
+    "genre": "Puzzle",
+    "tags": [
+      "2048",
+      "numbers",
+      "python",
+      "tiles"
+    ],
+    "repo": "https://github.com/danielsolo707/pygame-2048",
+    "licence": "MIT",
+    "playUrl": "https://danielsolo707.github.io/pygame-2048",
+    "embed": true,
+    "thumbnail": "shots/pygame-2048.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "pyxyzzy",
@@ -6553,6 +7415,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "react-snake-game",
+    "title": "Snake in React",
+    "pitch": "Steer a growing snake to eat apples without biting yourself.",
+    "description": "Classic Snake built in React with keyboard and touch controls, a saved high score and a GitHub Pages build.",
+    "genre": "Action",
+    "tags": [
+      "snake",
+      "arcade",
+      "react",
+      "keyboard"
+    ],
+    "repo": "https://github.com/itkrivoshei/react-snake-game",
+    "licence": "MIT",
+    "playUrl": "https://itkrivoshei.github.io/react-snake-game",
+    "embed": true,
+    "thumbnail": "shots/react-snake-game.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "react-tenzi-game",
     "title": "Tenzi Dice",
     "pitch": "Roll ten dice and race to a matching set before your turn ends.",
@@ -6612,6 +7495,48 @@
     "embed": true,
     "thumbnail": "shots/red-billion.webp",
     "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "redocted",
+    "title": "Redocted",
+    "pitch": "Guess the hidden words that unlock a redacted documentation page.",
+    "description": "A daily guessing game: a page from the AWS or Kubernetes documentation is redacted, and correct words bring the text back.",
+    "genre": "Puzzle",
+    "tags": [
+      "word",
+      "daily",
+      "guessing",
+      "docs"
+    ],
+    "repo": "https://github.com/jhermesn/redocted",
+    "licence": "MIT",
+    "playUrl": "https://jhermesn.dev/redocted",
+    "embed": true,
+    "thumbnail": "shots/redocted.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "redrunner",
+    "title": "Red Runner",
+    "pitch": "Sprint, jump and slide through a hand-drawn ninja platformer.",
+    "description": "A side-scrolling platformer built in Unity where a red ninja runs through obstacle courses.",
+    "genre": "Platformer",
+    "tags": [
+      "unity",
+      "ninja",
+      "endless",
+      "jumping"
+    ],
+    "repo": "https://github.com/BayatGames/RedRunner",
+    "licence": "MIT",
+    "playUrl": "https://bayat.itch.io/red-runner",
+    "embed": false,
+    "thumbnail": "shots/redrunner.webp",
+    "year": 2017,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -6761,6 +7686,27 @@
     "thumbnail": "shots/roboden.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "rock-paper-scissors",
+    "title": "Rock Paper Scissors",
+    "pitch": "Pick your weapon and take the machine on at roshambo.",
+    "description": "Classic rock-paper-scissors with a weapon chooser, a running score and round-by-round play in the browser.",
+    "genre": "Board & Cards",
+    "tags": [
+      "classic",
+      "luck",
+      "quick",
+      "score"
+    ],
+    "repo": "https://github.com/Amey-Thakur/ROCK-PAPER-SCISSORS",
+    "licence": "MIT",
+    "playUrl": "https://amey-thakur.github.io/ROCK-PAPER-SCISSORS",
+    "embed": true,
+    "thumbnail": "shots/rock-paper-scissors.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "roguelike",
@@ -7540,6 +8486,27 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "spaceminer",
+    "title": "SpaceMiner",
+    "pitch": "Drift through an asteroid field and work the ore.",
+    "description": "A 3D space mining game set among drifting asteroids. Move your miner, break rock and keep the hold full.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "mining",
+      "3d",
+      "asteroids"
+    ],
+    "repo": "https://github.com/mrbid/SpaceMiner",
+    "licence": "MIT",
+    "playUrl": "https://mrbid.github.io/spaceminer",
+    "embed": true,
+    "thumbnail": "shots/spaceminer.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "spinhook",
     "title": "SpinHook",
     "pitch": "Swing a hook round a circle and stay in orbit.",
@@ -7771,6 +8738,27 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "sudoku",
+    "title": "Sudoku",
+    "pitch": "Fill a 9x9 grid so every row, column and box holds 1 to 9.",
+    "description": "A dependency-free Sudoku game with a Spanish interface, instant checking and a GitHub Pages build.",
+    "genre": "Puzzle",
+    "tags": [
+      "sudoku",
+      "numbers",
+      "logic",
+      "grid"
+    ],
+    "repo": "https://github.com/diegovalenzuelaiturra/sudoku",
+    "licence": "MIT",
+    "playUrl": "https://diegovalenzuelaiturra.github.io/sudoku",
+    "embed": true,
+    "thumbnail": "shots/sudoku.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "sunniesnow",
     "title": "Sunniesnow",
     "pitch": "A rhythm game with a level editor.",
@@ -7981,6 +8969,48 @@
     "embed": true
   },
   {
+    "slug": "syzygy",
+    "title": "Syzygy",
+    "pitch": "Solve interlocking word and logic puzzles to unlock the next layer.",
+    "description": "A narrative meta-puzzle game where each solved grid reveals more of the story.",
+    "genre": "Puzzle",
+    "tags": [
+      "meta",
+      "wordplay",
+      "narrative",
+      "browser"
+    ],
+    "repo": "https://github.com/mdsteele/syzygy",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://mdsteele.games/syzygy",
+    "embed": true,
+    "thumbnail": "shots/syzygy.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "taileater",
+    "title": "Tail Eater",
+    "pitch": "Eat your own tail in the right order to clear each puzzle board.",
+    "description": "A grid puzzle where the goal is to consume your tail without trapping yourself.",
+    "genre": "Puzzle",
+    "tags": [
+      "grid",
+      "snake",
+      "logic",
+      "jam"
+    ],
+    "repo": "https://github.com/szunami/taileater",
+    "licence": "Apache-2.0",
+    "playUrl": "https://szunami.itch.io/taileater",
+    "embed": false,
+    "thumbnail": "shots/taileater.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "tang-soo-do",
     "title": "Tang-Soo Do",
     "pitch": "Trade blows in a one-on-one fighter demo.",
@@ -8149,6 +9179,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "the-hallway",
+    "title": "The Hallway",
+    "pitch": "Mow the lawn, sell the clippings and buy a better mower.",
+    "description": "A small Godot game about mowing grass forever: sell clippings, upgrade the mower and repeat.",
+    "genre": "Simulation",
+    "tags": [
+      "idle",
+      "mowing",
+      "upgrades",
+      "godot"
+    ],
+    "repo": "https://github.com/the-silly-team/the-hallway",
+    "licence": "MIT",
+    "playUrl": "https://the-silly-team.github.io/the-hallway",
+    "embed": true,
+    "thumbnail": "shots/the-hallway.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "the-lost-storm",
     "title": "The Lost Storm",
     "pitch": "Fight through a three-act action RPG campaign with up to four players.",
@@ -8189,6 +9240,48 @@
     "year": 2018,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "the-qubit-factory",
+    "title": "The Qubit Factory",
+    "pitch": "Wire up gates and route qubits to build working quantum circuits.",
+    "description": "A puzzle and construction game that teaches quantum computing by making you assemble circuits.",
+    "genre": "Puzzle",
+    "tags": [
+      "quantum",
+      "circuits",
+      "educational",
+      "builder"
+    ],
+    "repo": "https://github.com/awslabs/the-qubit-factory",
+    "licence": "Apache-2.0",
+    "playUrl": "https://www.qubitfactory.io",
+    "embed": true,
+    "thumbnail": "shots/the-qubit-factory.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "the-zen-of-hangman",
+    "title": "The Zen of Hangman",
+    "pitch": "Guess a hidden word on a quieter, minimalist hangman board.",
+    "description": "A calm take on hangman: empty letter slots and a soft keyboard, with none of the gallows drama while you work out the phrase.",
+    "genre": "Puzzle",
+    "tags": [
+      "hangman",
+      "word",
+      "minimal",
+      "calm"
+    ],
+    "repo": "https://github.com/michaelkolesidis/the-zen-of-hangman",
+    "licence": "MIT",
+    "playUrl": "https://thumbfeed.com/the-zen-of-hangman",
+    "embed": true,
+    "thumbnail": "shots/the-zen-of-hangman.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "thearrowgame",
@@ -8292,6 +9385,27 @@
     "embed": true,
     "thumbnail": "shots/threecraft.webp",
     "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "threes-ai",
+    "title": "Threes! AI",
+    "pitch": "Merge numbered tiles in a sliding puzzle, with an AI to spar against.",
+    "description": "A playable Threes clone that also ships deck-aware expectimax and AlphaZero style solvers.",
+    "genre": "Puzzle",
+    "tags": [
+      "numbers",
+      "sliding",
+      "ai",
+      "browser"
+    ],
+    "repo": "https://github.com/halfrost/threes-ai",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://threes.halfrost.com",
+    "embed": false,
+    "thumbnail": "shots/threes-ai.webp",
+    "year": 2017,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -8401,6 +9515,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "trace",
+    "title": "Trace",
+    "pitch": "Hit the target digit with operators, words or Chinese idioms.",
+    "description": "An offline puzzle solver for web and Android: work out arithmetic expressions, English words or four-character idioms that match the day's target.",
+    "genre": "Puzzle",
+    "tags": [
+      "arithmetic",
+      "idioms",
+      "language",
+      "solver"
+    ],
+    "repo": "https://github.com/2002WYT/Trace",
+    "licence": "MIT",
+    "playUrl": "https://2002wyt.github.io/Trace",
+    "embed": true,
+    "thumbnail": "shots/trace.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "trapped",
     "title": "Trapped",
     "pitch": "One room, one way out, a lot of tries.",
@@ -8420,6 +9555,27 @@
     "thumbnail": "shots/trapped.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "traveler-of-the-light",
+    "title": "Traveler of the Light",
+    "pitch": "Carry a lantern through dark ruins and keep the light alive.",
+    "description": "A short demo of an atmospheric adventure game, released with its source code.",
+    "genre": "Platformer",
+    "tags": [
+      "demo",
+      "atmospheric",
+      "lantern",
+      "adventure"
+    ],
+    "repo": "https://github.com/pamisu-m/traveler-of-the-light",
+    "licence": "MIT",
+    "playUrl": "https://pamisu.itch.io/traveler-of-the-light",
+    "embed": false,
+    "thumbnail": "shots/traveler-of-the-light.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "tretas-navais",
@@ -8695,6 +9851,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "unscramble",
+    "title": "Unscramble",
+    "pitch": "Work out the hidden word from its shuffled letters before the clock runs out.",
+    "description": "A React word game: each round shows a scrambled word and you type the original to score.",
+    "genre": "Puzzle",
+    "tags": [
+      "word-game",
+      "anagram",
+      "react",
+      "timed"
+    ],
+    "repo": "https://github.com/rahul-kabra/unscramble",
+    "licence": "MIT",
+    "playUrl": "https://rahul-kabra.github.io/unscramble",
+    "embed": true,
+    "thumbnail": "shots/unscramble.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "vackrooms",
     "title": "Vackrooms",
     "pitch": "Walk an endless backrooms corridor recorded on a damaged tape.",
@@ -8712,6 +9889,27 @@
     "embed": true,
     "thumbnail": "shots/vackrooms.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "vegananagame",
+    "title": "Veganana",
+    "pitch": "Eat falling fruit as a vegan banana and chase the high score.",
+    "description": "A simple arcade game where a banana-shaped character collects fruit to climb the leaderboard.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "fruit",
+      "score",
+      "jam"
+    ],
+    "repo": "https://github.com/elifyener/VegananaGame",
+    "licence": "MIT",
+    "playUrl": "https://elifyener.itch.io/veganana",
+    "embed": false,
+    "thumbnail": "shots/vegananagame.webp",
+    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9094,6 +10292,48 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "word-salad",
+    "title": "Word Salad",
+    "pitch": "Find every word hiding in seven letters, one of them required.",
+    "description": "A hand-made word puzzle in the style of Spelling Bee, archived at archive.org. Each puzzle lists how many words it holds and scores you by word length.",
+    "genre": "Puzzle",
+    "tags": [
+      "word",
+      "spelling",
+      "daily",
+      "puzzle"
+    ],
+    "repo": "https://github.com/traceypooh/word-salad",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://word-salad.archive.org",
+    "embed": true,
+    "thumbnail": "shots/word-salad.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "word-target",
+    "title": "Word Target",
+    "pitch": "Spell a word whose letters score exactly the target number.",
+    "description": "A React word game that sets a target score each round: drag letter tiles into the word bar until their point values add up to it, then submit.",
+    "genre": "Puzzle",
+    "tags": [
+      "word",
+      "spelling",
+      "maths",
+      "drag"
+    ],
+    "repo": "https://github.com/NARUDESIGNS/word-target",
+    "licence": "MIT",
+    "playUrl": "https://word-target.netlify.app",
+    "embed": true,
+    "thumbnail": "shots/word-target.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "wordle-craft",
     "title": "Wordle Craft",
     "pitch": "Plan a Wordle pattern and get the words to type.",
@@ -9281,6 +10521,27 @@
     "year": 1997,
     "players": "single",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "znax",
+    "title": "Znax",
+    "pitch": "Clear matching blocks before the board closes in.",
+    "description": "Znax is a puzzle arcade game built on SDL2 and ported to the browser. Match blocks on the grid to clear them.",
+    "genre": "Puzzle",
+    "tags": [
+      "match",
+      "blocks",
+      "arcade",
+      "sdl"
+    ],
+    "repo": "https://github.com/joyrider3774/Znax",
+    "licence": "MIT",
+    "playUrl": "https://joyrider3774.github.io/Znax",
+    "embed": true,
+    "thumbnail": "shots/znax.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-12"
   },
   {
     "slug": "zubspace",

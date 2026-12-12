@@ -1,0 +1,325 @@
+[
+ {
+  "slug": "react-snake-game",
+  "title": "Snake in React",
+  "pitch": "Steer a growing snake to eat apples without biting yourself.",
+  "description": "Classic Snake built in React with keyboard and touch controls, a saved high score and a GitHub Pages build.",
+  "genre": "Action",
+  "tags": [
+   "snake",
+   "arcade",
+   "react",
+   "keyboard"
+  ],
+  "repo": "https://github.com/itkrivoshei/react-snake-game",
+  "licence": "MIT",
+  "playUrl": "https://itkrivoshei.github.io/react-snake-game",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "hypercolor-asteroids",
+  "title": "Hypercolor Asteroids",
+  "pitch": "Blast neon asteroids in a one-page vector arcade shooter.",
+  "description": "A neon vector arcade game in one HTML file: no build step, no dependencies, and a slow multiplayer mode.",
+  "genre": "Action",
+  "tags": [
+   "asteroids",
+   "arcade",
+   "vector",
+   "neon"
+  ],
+  "repo": "https://github.com/durchnull/hypercolor-asteroids",
+  "licence": "MIT",
+  "playUrl": "https://durchnull.github.io/hypercolor-asteroids",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "condor-andes",
+  "title": "Cóndor de los Andes",
+  "pitch": "Flap an Andean condor through gates to collect five coins.",
+  "description": "A pixel-art Flappy game made for Hack the Andes: five coins unlock an ultra mode. Runs on Cloudflare Pages.",
+  "genre": "Action",
+  "tags": [
+   "flappy",
+   "pixel",
+   "arcade",
+   "one-button"
+  ],
+  "repo": "https://github.com/Robertzu43/condor-andes",
+  "licence": "MIT",
+  "playUrl": "https://condor-andes.pages.dev",
+  "embed": false,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "redocted",
+  "title": "Redocted",
+  "pitch": "Guess the hidden words that unlock a redacted documentation page.",
+  "description": "A daily guessing game: a page from the AWS or Kubernetes documentation is redacted, and correct words bring the text back.",
+  "genre": "Puzzle",
+  "tags": [
+   "word",
+   "daily",
+   "guessing",
+   "docs"
+  ],
+  "repo": "https://github.com/jhermesn/redocted",
+  "licence": "MIT",
+  "playUrl": "https://jhermesn.dev/redocted",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "sudoku",
+  "title": "Sudoku",
+  "pitch": "Fill a 9x9 grid so every row, column and box holds 1 to 9.",
+  "description": "A dependency-free Sudoku game with a Spanish interface, instant checking and a GitHub Pages build.",
+  "genre": "Puzzle",
+  "tags": [
+   "sudoku",
+   "numbers",
+   "logic",
+   "grid"
+  ],
+  "repo": "https://github.com/diegovalenzuelaiturra/sudoku",
+  "licence": "MIT",
+  "playUrl": "https://diegovalenzuelaiturra.github.io/sudoku",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "chess-royale",
+  "title": "Chess Royale",
+  "pitch": "Play chess against an alpha-beta engine with a move coach.",
+  "description": "Browser chess with an alpha-beta engine, an opening book, a board heat map and mate-in-one puzzles.",
+  "genre": "Board & Cards",
+  "tags": [
+   "chess",
+   "engine",
+   "puzzles",
+   "strategy"
+  ],
+  "repo": "https://github.com/Nikhil-creat/chess-royale",
+  "licence": "MIT",
+  "playUrl": "https://chess-royale-sf4.pages.dev",
+  "embed": false,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "the-hallway",
+  "title": "The Hallway",
+  "pitch": "Mow the lawn, sell the clippings and buy a better mower.",
+  "description": "A small Godot game about mowing grass forever: sell clippings, upgrade the mower and repeat.",
+  "genre": "Simulation",
+  "tags": [
+   "idle",
+   "mowing",
+   "upgrades",
+   "godot"
+  ],
+  "repo": "https://github.com/the-silly-team/the-hallway",
+  "licence": "MIT",
+  "playUrl": "https://the-silly-team.github.io/the-hallway",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "cadenza",
+  "title": "Cadenza",
+  "pitch": "Name the composer from a short classical music clip.",
+  "description": "A Wordle-style listening game: hear a clip, guess the composer, then try a daily round or a setlist.",
+  "genre": "Puzzle",
+  "tags": [
+   "music",
+   "wordle",
+   "daily",
+   "guess"
+  ],
+  "repo": "https://github.com/SamCao920/cadenza",
+  "licence": "MIT",
+  "playUrl": "https://cadenza-9ml.pages.dev",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "hypersurf",
+  "title": "Hypersurf",
+  "pitch": "Ride a neon wave that follows the beat of your own music.",
+  "description": "A music surfing game in the spirit of Audiosurf: paste a YouTube link or drop an audio file and surf the track.",
+  "genre": "Action",
+  "tags": [
+   "music",
+   "rhythm",
+   "surfing",
+   "audio"
+  ],
+  "repo": "https://github.com/hec-ovi/hypersurf",
+  "licence": "MIT",
+  "playUrl": "https://hec-ovi.github.io/hypersurf",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "guess",
+  "title": "Andernator",
+  "pitch": "Let the machine read your mind and show its reasoning.",
+  "description": "An Akinator-style guessing game that shows the Bayesian reasoning behind each question it asks.",
+  "genre": "Puzzle",
+  "tags": [
+   "guessing",
+   "bayes",
+   "questions",
+   "quiz"
+  ],
+  "repo": "https://github.com/and3rn3t/guess",
+  "licence": "MIT",
+  "playUrl": "https://andernator.com",
+  "embed": false,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "pixel-quest",
+  "title": "Pixel Quest",
+  "pitch": "Explore a top-down pixel world and win turn-based fights.",
+  "description": "A 2D top-down turn-based RPG in plain JavaScript and canvas, hosted on GitHub Pages.",
+  "genre": "RPG",
+  "tags": [
+   "rpg",
+   "pixel",
+   "turn-based",
+   "canvas"
+  ],
+  "repo": "https://github.com/jyp90/pixel-quest",
+  "licence": "MIT",
+  "playUrl": "https://jyp90.github.io/pixel-quest",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "404-search-for-the-missing-pages",
+  "title": "404: Search for the Missing Pages",
+  "pitch": "Search a small world for the pages that went missing.",
+  "description": "A js13kGames 2020 entry: find the missing pages in a game packed into 13 kB.",
+  "genre": "Puzzle",
+  "tags": [
+   "js13k",
+   "jam",
+   "search",
+   "small"
+  ],
+  "repo": "https://github.com/js13kGames/404-search-for-the-missing-pages",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://js13kgames.com/2020/games/404-search-for-the-missing-pages",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "brain-training-app",
+  "title": "Brain Training",
+  "pitch": "Run quick memory and number drills to warm up your brain.",
+  "description": "A brain training game built with React and Vite and published on Cloudflare Pages.",
+  "genre": "Puzzle",
+  "tags": [
+   "brain",
+   "memory",
+   "quiz",
+   "drills"
+  ],
+  "repo": "https://github.com/souta-lab/brain-training-app",
+  "licence": "MIT",
+  "playUrl": "https://brain-training-app.pages.dev",
+  "embed": true,
+  "year": 2025,
+  "players": "single"
+ },
+ {
+  "slug": "memory-ldk",
+  "title": "Memory for Kids",
+  "pitch": "Flip cards two at a time and match every pair.",
+  "description": "A memory card game for children in plain JavaScript with no dependencies, on GitHub Pages.",
+  "genre": "Board & Cards",
+  "tags": [
+   "memory",
+   "cards",
+   "kids",
+   "matching"
+  ],
+  "repo": "https://github.com/cvera08/memory-ldk",
+  "licence": "MIT",
+  "playUrl": "https://cvera08.github.io/memory-ldk",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "memory-game-bsi",
+  "title": "Jogo da Memória",
+  "pitch": "Turn over cards and pair the matching pictures.",
+  "description": "A memory game in plain JavaScript with a Portuguese interface and a demo on GitHub Pages.",
+  "genre": "Board & Cards",
+  "tags": [
+   "memory",
+   "cards",
+   "matching",
+   "portuguese"
+  ],
+  "repo": "https://github.com/victormalvao/Memory-game-BSI",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://victormalvao.github.io/Memory-game-BSI",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "pygame-2048",
+  "title": "2048 in Pygame",
+  "pitch": "Slide numbered tiles and merge them up to 2048.",
+  "description": "The 2048 puzzle written in Python with Pygame, playable in the browser through a GitHub Pages build.",
+  "genre": "Puzzle",
+  "tags": [
+   "2048",
+   "numbers",
+   "python",
+   "tiles"
+  ],
+  "repo": "https://github.com/danielsolo707/pygame-2048",
+  "licence": "MIT",
+  "playUrl": "https://danielsolo707.github.io/pygame-2048",
+  "embed": true,
+  "year": 2024,
+  "players": "single"
+ },
+ {
+  "slug": "axiom",
+  "title": "Axiom",
+  "pitch": "Find the hidden rule by testing short strings.",
+  "description": "A deduction game in one HTML page: probe short strings, study the counterexamples and name the hidden rule.",
+  "genre": "Puzzle",
+  "tags": [
+   "deduction",
+   "logic",
+   "strings",
+   "puzzle"
+  ],
+  "repo": "https://github.com/TheRealAlexxx/axiom",
+  "licence": "MIT",
+  "playUrl": "https://therealalexxx.github.io/axiom",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ }
+]

@@ -43,8 +43,8 @@ export function normaliseLicence(id) {
   return map[id] ?? id;
 }
 
-/** Source list, in the order we look for games. */
-const QUERIES = [
+/** Source list, in the order we look for games. INGEST_QUERIES overrides it. */
+export const QUERIES = [
   'topic:browser-game',
   'topic:html5-game',
   'topic:javascript-game',
@@ -59,7 +59,11 @@ const QUERIES = [
   'topic:game in:name,description pages',
 ];
 
-const PAGES = 3; // up to 300 hits per query
+const SOURCES = process.env.INGEST_QUERIES
+  ? process.env.INGEST_QUERIES.split(',').map((q) => q.trim()).filter(Boolean)
+  : QUERIES;
+const SUFFIX = process.env.INGEST_SUFFIX ?? '';
+const PAGES = Number(process.env.INGEST_PAGES ?? 3); // up to 300 hits per query
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function search(query, page) {
@@ -89,7 +93,7 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   const found = new Map();
 
-  for (const query of QUERIES) {
+  for (const query of SOURCES) {
     for (let page = 1; page <= PAGES; page += 1) {
       let items = [];
       try {
@@ -121,7 +125,7 @@ async function main() {
   }
 
   const all = [...found.values()];
-  fs.writeFileSync(path.join(OUT, 'candidates.json'), `${JSON.stringify(all, null, 1)}\n`);
+  fs.writeFileSync(path.join(OUT, `candidates${SUFFIX}.json`), `${JSON.stringify(all, null, 1)}\n`);
   console.log(`candidates: ${all.length}`);
   console.log(`with a licence: ${all.filter((c) => LICENCES.has(c.licence)).length}`);
   console.log(`with a homepage: ${all.filter((c) => c.homepage).length}`);

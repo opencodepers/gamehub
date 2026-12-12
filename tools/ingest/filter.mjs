@@ -13,6 +13,8 @@ const OUT = 'tools/ingest/out';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
 const REPO_HOSTS = /^(https?:\/\/)?(www\.)?(github\.com|gitlab\.com|bitbucket\.org|sourceforge\.net|codeberg\.org|npmjs\.com)\//;
 
+const suffixArg = process.argv.indexOf('--suffix');
+const suffix = suffixArg > -1 ? process.argv[suffixArg + 1] : '';
 const limitArg = process.argv.indexOf('--limit');
 const limit = limitArg > -1 ? Number(process.argv[limitArg + 1]) : Infinity;
 
@@ -38,7 +40,7 @@ async function head(url) {
 }
 
 async function main() {
-  const candidates = JSON.parse(fs.readFileSync(path.join(OUT, 'candidates.json'), 'utf8'));
+  const candidates = JSON.parse(fs.readFileSync(path.join(OUT, `candidates${suffix}.json`), 'utf8'));
   const rejects = [];
   const shortlist = [];
 
@@ -85,8 +87,8 @@ async function main() {
 
   await Promise.all(Array.from({ length: 12 }, worker));
 
-  fs.writeFileSync(path.join(OUT, 'verified.json'), `${JSON.stringify(verified, null, 1)}\n`);
-  fs.writeFileSync(path.join(OUT, 'rejects.json'), `${JSON.stringify(rejects, null, 1)}\n`);
+  fs.writeFileSync(path.join(OUT, `verified${suffix}.json`), `${JSON.stringify(verified, null, 1)}\n`);
+  fs.writeFileSync(path.join(OUT, `rejects${suffix}.json`), `${JSON.stringify(rejects, null, 1)}\n`);
   console.log(`verified: ${verified.length}`);
   console.log(`rejected: ${rejects.length}`);
 }

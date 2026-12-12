@@ -1,0 +1,458 @@
+[
+ {
+  "slug": "redrunner",
+  "title": "Red Runner",
+  "pitch": "Sprint, jump and slide through a hand-drawn ninja platformer.",
+  "description": "A side-scrolling platformer built in Unity where a red ninja runs through obstacle courses.",
+  "genre": "Platformer",
+  "tags": [
+   "unity",
+   "ninja",
+   "endless",
+   "jumping"
+  ],
+  "repo": "https://github.com/BayatGames/RedRunner",
+  "licence": "MIT",
+  "playUrl": "https://bayat.itch.io/red-runner",
+  "embed": false,
+  "year": 2017,
+  "players": "single"
+ },
+ {
+  "slug": "cuboidaldrift",
+  "title": "Cuboidal Drift",
+  "pitch": "Drift a cube through narrow 3D tracks without touching the walls.",
+  "description": "A casual 3D game made with Unity where you steer a cube along floating courses.",
+  "genre": "Action",
+  "tags": [
+   "unity",
+   "3d",
+   "drifting",
+   "casual"
+  ],
+  "repo": "https://github.com/virejdasani/CuboidalDrift",
+  "licence": "MIT",
+  "playUrl": "https://virejdasani.github.io/CuboidalDrift",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "little-spy",
+  "title": "Little Spy",
+  "pitch": "Airdrop into a stronghold, grab the stolen tech and fight your way out.",
+  "description": "A top-down stealth action game: infiltrate an enemy base, recover intelligence and escape.",
+  "genre": "Action",
+  "tags": [
+   "stealth",
+   "top-down",
+   "shooter",
+   "jam"
+  ],
+  "repo": "https://github.com/wimpysworld/little-spy",
+  "licence": "MIT",
+  "playUrl": "https://wimpress.itch.io/little-spy",
+  "embed": false,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "flamesimpleplatformer",
+  "title": "Square Boy",
+  "pitch": "Guide a square hero across side-scrolling platform stages.",
+  "description": "A small 2D platformer made with the Flame engine for Flutter, shipped as a playable demo.",
+  "genre": "Platformer",
+  "tags": [
+   "flame",
+   "flutter",
+   "2d",
+   "demo"
+  ],
+  "repo": "https://github.com/ufrshubham/flame_simple_platformer",
+  "licence": "MIT",
+  "playUrl": "https://ufrshubham.itch.io/square-boy",
+  "embed": false,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "godot-2d-platformer-demo",
+  "title": "Godot 2D Platformer Demo",
+  "pitch": "Run and jump a small character through a teaching platformer level.",
+  "description": "An open-source 2D platformer built in Godot 4.4 as educational material, playable in the browser.",
+  "genre": "Platformer",
+  "tags": [
+   "godot",
+   "2d",
+   "demo",
+   "learning"
+  ],
+  "repo": "https://github.com/SlayHorizon/godot-2d-platformer-demo",
+  "licence": "MIT",
+  "playUrl": "https://slayhorizon.itch.io/godot-2d-platformer-demo",
+  "embed": false,
+  "year": 2025,
+  "players": "single"
+ },
+ {
+  "slug": "platformer-game",
+  "title": "Dino Spanion",
+  "pitch": "Leap a dinosaur runner across an endless 2D platform track.",
+  "description": "A browser platformer with procedurally arranged obstacles and an AI-generated level layout.",
+  "genre": "Platformer",
+  "tags": [
+   "2d",
+   "runner",
+   "dinosaur",
+   "browser"
+  ],
+  "repo": "https://github.com/AKAspanion/platformer-game",
+  "licence": "MIT",
+  "playUrl": "https://dino.spanion.in",
+  "embed": false,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "doom2d-forever",
+  "title": "Doom 2D Forever",
+  "pitch": "Fight demons in a side-view Doom remake with online multiplayer.",
+  "description": "A remake of the 1996 game Doom 2D by Prikol Software, adding online matches to the 2D shooter.",
+  "genre": "Action",
+  "tags": [
+   "doom",
+   "2d",
+   "shooter",
+   "multiplayer"
+  ],
+  "repo": "https://github.com/Doom2D/Doom2D-Forever",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://doom2d.org",
+  "embed": true,
+  "year": 2012,
+  "players": "both"
+ },
+ {
+  "slug": "monkeywarp",
+  "title": "Monkey Warp",
+  "pitch": "Warp a monkey between screens to reach the end of each stage.",
+  "description": "A Game Boy-styled platformer made in ten days for the Gameboy Jam, built on Haxe and HaxeFlixel.",
+  "genre": "Platformer",
+  "tags": [
+   "gameboy",
+   "haxe",
+   "jam",
+   "pixel-art"
+  ],
+  "repo": "https://github.com/cstoquer/MonkeyWarp",
+  "licence": "MIT",
+  "playUrl": "https://cstoquer.itch.io/monkey-warp",
+  "embed": false,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "doctor-strange",
+  "title": "Doctor Strange",
+  "pitch": "Play a tiny Doctor Strange figure and fight monsters across levels.",
+  "description": "A small platformer starring a Doctor Strange mini figure, made with Liluo and playable in the browser.",
+  "genre": "Platformer",
+  "tags": [
+   "liluo",
+   "mini",
+   "fighting",
+   "browser"
+  ],
+  "repo": "https://github.com/RedEdge967/Doctor-Strange",
+  "licence": "MIT",
+  "playUrl": "https://liluo.io/games/adb2847c-fad2-4889-a763-0c66b442b9a6",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "vegananagame",
+  "title": "Veganana",
+  "pitch": "Eat falling fruit as a vegan banana and chase the high score.",
+  "description": "A simple arcade game where a banana-shaped character collects fruit to climb the leaderboard.",
+  "genre": "Action",
+  "tags": [
+   "arcade",
+   "fruit",
+   "score",
+   "jam"
+  ],
+  "repo": "https://github.com/elifyener/VegananaGame",
+  "licence": "MIT",
+  "playUrl": "https://elifyener.itch.io/veganana",
+  "embed": false,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "kings-valley-2",
+  "title": "King's Valley 2",
+  "pitch": "Dig through 60 MSX-style stages to collect treasure and find the exit.",
+  "description": "An open-source remake of King's Valley II with native MSX graphics, a level editor and an edit contest.",
+  "genre": "Puzzle",
+  "tags": [
+   "msx",
+   "remake",
+   "retro",
+   "level-editor"
+  ],
+  "repo": "https://github.com/wagenheimer/kings-valley-2",
+  "licence": "MIT",
+  "playUrl": "https://msx.wagenheimer.com/kings-valley-2",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "fortify",
+  "title": "Fortify",
+  "pitch": "Place walls and blocks to keep Teddy safe from incoming hazards.",
+  "description": "A small browser puzzle where you build defences around a teddy bear before each wave.",
+  "genre": "Puzzle",
+  "tags": [
+   "browser",
+   "teddy",
+   "blocks",
+   "jam"
+  ],
+  "repo": "https://github.com/remarkablegames/fortify",
+  "licence": "MIT",
+  "playUrl": "https://b.remarkabl.org/fortify",
+  "embed": false,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "penguin-platformer",
+  "title": "Penguin Platform",
+  "pitch": "Hop a low-poly penguin across PS1-styled 3D platform stages.",
+  "description": "A short 3D platformer with PlayStation-era visuals, built in Godot and hosted on itch.io.",
+  "genre": "Platformer",
+  "tags": [
+   "godot",
+   "3d",
+   "low-poly",
+   "retro"
+  ],
+  "repo": "https://github.com/wojciech-graj/penguin-platformer",
+  "licence": "MIT",
+  "playUrl": "https://wojciech-graj.itch.io/penguin-platform",
+  "embed": false,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "mimstris",
+  "title": "Mimstris",
+  "pitch": "Drop and rotate falling blocks to clear lines and keep the stack low.",
+  "description": "A falling-block puzzle built with React and Redux, plus MIT-licensed source for each rule set.",
+  "genre": "Puzzle",
+  "tags": [
+   "tetris",
+   "react",
+   "falling-blocks",
+   "browser"
+  ],
+  "repo": "https://github.com/mimshwright/mimstris",
+  "licence": "MIT",
+  "playUrl": "https://mimstris.onrender.com",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "syzygy",
+  "title": "Syzygy",
+  "pitch": "Solve interlocking word and logic puzzles to unlock the next layer.",
+  "description": "A narrative meta-puzzle game where each solved grid reveals more of the story.",
+  "genre": "Puzzle",
+  "tags": [
+   "meta",
+   "wordplay",
+   "narrative",
+   "browser"
+  ],
+  "repo": "https://github.com/mdsteele/syzygy",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://mdsteele.games/syzygy",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "8puzzle",
+  "title": "8 Puzzle",
+  "pitch": "Slide eight numbered tiles back into order in the smallest grid.",
+  "description": "A browser sliding-tile puzzle with a movable tile board and move counter.",
+  "genre": "Puzzle",
+  "tags": [
+   "sliding",
+   "tiles",
+   "browser",
+   "classic"
+  ],
+  "repo": "https://github.com/MurhafSousli/8puzzle",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://murhafsousli.github.io/8puzzle",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "cosmic-dash-jam-2025",
+  "title": "Cosmic Dash",
+  "pitch": "Fly a small ship through a jam-sized gauntlet of hazards.",
+  "description": "A Defold game jam entry built on a tiny entity-component-system library.",
+  "genre": "Action",
+  "tags": [
+   "defold",
+   "jam",
+   "arcade",
+   "shooter"
+  ],
+  "repo": "https://github.com/Insality/cosmic-dash-jam-2025",
+  "licence": "MIT",
+  "playUrl": "https://insality.itch.io/cosmic-dash",
+  "embed": false,
+  "year": 2025,
+  "players": "single"
+ },
+ {
+  "slug": "the-qubit-factory",
+  "title": "The Qubit Factory",
+  "pitch": "Wire up gates and route qubits to build working quantum circuits.",
+  "description": "A puzzle and construction game that teaches quantum computing by making you assemble circuits.",
+  "genre": "Puzzle",
+  "tags": [
+   "quantum",
+   "circuits",
+   "educational",
+   "builder"
+  ],
+  "repo": "https://github.com/awslabs/the-qubit-factory",
+  "licence": "Apache-2.0",
+  "playUrl": "https://www.qubitfactory.io",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "taileater",
+  "title": "Tail Eater",
+  "pitch": "Eat your own tail in the right order to clear each puzzle board.",
+  "description": "A grid puzzle where the goal is to consume your tail without trapping yourself.",
+  "genre": "Puzzle",
+  "tags": [
+   "grid",
+   "snake",
+   "logic",
+   "jam"
+  ],
+  "repo": "https://github.com/szunami/taileater",
+  "licence": "Apache-2.0",
+  "playUrl": "https://szunami.itch.io/taileater",
+  "embed": false,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "traveler-of-the-light",
+  "title": "Traveler of the Light",
+  "pitch": "Carry a lantern through dark ruins and keep the light alive.",
+  "description": "A short demo of an atmospheric adventure game, released with its source code.",
+  "genre": "Platformer",
+  "tags": [
+   "demo",
+   "atmospheric",
+   "lantern",
+   "adventure"
+  ],
+  "repo": "https://github.com/pamisu-m/traveler-of-the-light",
+  "licence": "MIT",
+  "playUrl": "https://pamisu.itch.io/traveler-of-the-light",
+  "embed": false,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "cubit",
+  "title": "Cubit",
+  "pitch": "Slide arrow tiles until the pink cube is free of the board.",
+  "description": "A hard little arrow puzzle: each tile moves in its own direction and only the pink one must escape.",
+  "genre": "Puzzle",
+  "tags": [
+   "arrows",
+   "grid",
+   "logic",
+   "hard"
+  ],
+  "repo": "https://github.com/taynotfound/cubit",
+  "licence": "MIT",
+  "playUrl": "https://taynotfound.github.io/cubit",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "big2small",
+  "title": "Big 2 Small",
+  "pitch": "Shrink and grow through a Game Boy puzzle adventure.",
+  "description": "A Game Boy puzzle game with a top-down adventure map, played in the browser through an emulator.",
+  "genre": "Puzzle",
+  "tags": [
+   "gameboy",
+   "retro",
+   "adventure",
+   "emulator"
+  ],
+  "repo": "https://github.com/mdsteele/big2small",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://mdsteele.games/big2small",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "threes-ai",
+  "title": "Threes! AI",
+  "pitch": "Merge numbered tiles in a sliding puzzle, with an AI to spar against.",
+  "description": "A playable Threes clone that also ships deck-aware expectimax and AlphaZero style solvers.",
+  "genre": "Puzzle",
+  "tags": [
+   "numbers",
+   "sliding",
+   "ai",
+   "browser"
+  ],
+  "repo": "https://github.com/halfrost/threes-ai",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://threes.halfrost.com",
+  "embed": false,
+  "year": 2017,
+  "players": "single"
+ },
+ {
+  "slug": "geoguessr-clone",
+  "title": "GeoGuessr Clone",
+  "pitch": "Look at a street view and pin the spot on the world map.",
+  "description": "A geography guessing game built as a clone of GeoGuessr, running in the browser.",
+  "genre": "Puzzle",
+  "tags": [
+   "geography",
+   "map",
+   "guessing",
+   "browser"
+  ],
+  "repo": "https://github.com/anonymouspenguin000/geoguessr-clone",
+  "licence": "MIT",
+  "playUrl": "https://geoguessr-clone.github.io",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ }
+]

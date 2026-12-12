@@ -40,7 +40,16 @@ async function shoot(tab, url, slug) {
   await tab.screenshot({ path: path.join(SHOTS, `${slug}.png`), timeout: 5000 });
 }
 
+async function tidy(context) {
+  const pages = context.pages();
+  for (const tab of pages.slice(1)) {
+    tab.close().catch(() => {});
+  }
+  return pages[0];
+}
+
 module.exports = async function capture({ context, start = 0, size = 10 }) {
+  const keeper = await tidy(context);
   const queue = JSON.parse(fs.readFileSync(QUEUE, 'utf8'));
   const slice = queue.slice(start, start + size);
   const done = new Set(fs.readdirSync(SHOTS).map((f) => f.replace(/\.\w+$/, '')));
@@ -83,6 +92,9 @@ module.exports = async function capture({ context, start = 0, size = 10 }) {
   const failFile = path.join(ROOT, 'tools/ingest/out', 'capture-fails.json');
   const prev = fs.existsSync(failFile) ? JSON.parse(fs.readFileSync(failFile, 'utf8')) : [];
   fs.writeFileSync(failFile, JSON.stringify([...new Set([...prev, ...failsSeen])], null, 1));
+
+  await tidy(context);
+  if (keeper) await keeper.bringToFront().catch(() => {});
 
   return { start, took: result.length, result };
 };

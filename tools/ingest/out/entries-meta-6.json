@@ -1,0 +1,312 @@
+[
+ {
+  "slug": "quilly-s-adventure",
+  "name": "Quilly-s-Adventure",
+  "repo": "https://github.com/Quillraven/Quilly-s-Adventure",
+  "licence": "MIT",
+  "playUrl": "https://quillraven.github.io/Quilly-s-Adventure",
+  "embed": true,
+  "desc": "A little adventure game written in Kotlin using LibGDX,LibKTX,Box2D and Ashley",
+  "year": "2019"
+ },
+ {
+  "slug": "bread-adventure",
+  "name": "bread-adventure",
+  "repo": "https://github.com/wheafun/bread-adventure",
+  "licence": "Apache-2.0",
+  "playUrl": "https://store.steampowered.com/app/3835290/Bread_Adventure",
+  "embed": false,
+  "desc": "Metroidvania game made by Godot 4.5",
+  "year": "2025"
+ },
+ {
+  "slug": "project-carrot",
+  "name": "project-carrot",
+  "repo": "https://github.com/soulweaver91/project-carrot",
+  "licence": "MIT",
+  "playUrl": "https://carrot.soulweaver.fi",
+  "embed": false,
+  "desc": "Project Carrot, an open source spiritual clone of the Jazz Jackrabbit 2 game engine",
+  "year": "2014"
+ },
+ {
+  "slug": "thecolorfulcreature",
+  "name": "TheColorfulCreature",
+  "repo": "https://github.com/Infiland/TheColorfulCreature",
+  "licence": "Apache-2.0",
+  "playUrl": "https://store.steampowered.com/app/1651680/The_Colorful_Creature",
+  "embed": false,
+  "desc": "Official repository for Infiland's game The Colorful Creature on Steam",
+  "year": "2023"
+ },
+ {
+  "slug": "paper-world",
+  "name": "paper-world",
+  "repo": "https://github.com/snej55/paper-world",
+  "licence": "MIT",
+  "playUrl": "https://snej55.itch.io/defblade",
+  "embed": false,
+  "desc": "Defblade - a game made with SDL2 and C++",
+  "year": "2024"
+ },
+ {
+  "slug": "amelitegamecom",
+  "name": "amelitegame.com",
+  "repo": "https://github.com/MarcusOtter/amelitegame.com",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://amelitegame.com",
+  "embed": true,
+  "desc": "Website for Amelite, a 2D platformer game by Sealhorse Studios. Out on steam now!",
+  "year": "2022"
+ },
+ {
+  "slug": "blockquest-remake",
+  "name": "blockquest-remake",
+  "repo": "https://github.com/sarahkittyy/blockquest-remake",
+  "licence": "MIT",
+  "playUrl": "https://sarahkittyy.itch.io/blockquest-remake",
+  "embed": false,
+  "desc": "blockquest.net remake in C++",
+  "year": "2022"
+ },
+ {
+  "slug": "sunnyland",
+  "name": "SunnyLand",
+  "repo": "https://github.com/WispSnow/SunnyLand",
+  "licence": "CC0-1.0",
+  "playUrl": "https://cppgamedev.top",
+  "embed": false,
+  "desc": "A platformer game developed in C++ with SDL3, glm, nlohmann-json and Tiled.",
+  "year": "2025"
+ },
+ {
+  "slug": "quiet-grid",
+  "name": "quiet-grid",
+  "repo": "https://github.com/lendl/quiet-grid",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.quietgrid.app",
+  "embed": false,
+  "desc": "Privacy focus logic puzzle app for Android, Iphone and Ipad. No ads, no account, fully offline.",
+  "year": "2026"
+ },
+ {
+  "slug": "gauguin",
+  "name": "gauguin",
+  "repo": "https://github.com/meikpiep/gauguin",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://gauguin.app",
+  "embed": true,
+  "desc": "Gauguin is a Sudoku-like game for Android where you solve grids via calculation and logic.",
+  "year": "2021"
+ },
+ {
+  "slug": "bunnymuralhelper",
+  "name": "bunnymuralhelper",
+  "repo": "https://github.com/philippgitpush/bunnymuralhelper",
+  "licence": "MIT",
+  "playUrl": "https://philippgitpush.github.io/bunnymuralhelper",
+  "embed": true,
+  "desc": "The Bunny Mural Puzzle Helper is a little tool for solving the Bunny Mural puzzle in the game Animal Well made by Billy Basso.",
+  "year": "2024"
+ },
+ {
+  "slug": "diceframe",
+  "name": "diceframe",
+  "repo": "https://github.com/diceframe/diceframe",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://diceframe.com",
+  "embed": false,
+  "desc": "A self-hostable AI tabletop RPG platform with multiple rule systems (COC/DND/free tavern etc.), supporting WebUI, multiplayer, lorebook, dice checks, state tracking, and chat bot. |一个可自部署的 AI跑团引擎（TRPG），多种游戏规则 COC/DND/自由酒馆等，支持 WebUI、多人游戏、世界书、骰子检定、状态追踪和群聊 Bot。",
+  "year": "2026"
+ },
+ {
+  "slug": "covel",
+  "name": "covel",
+  "repo": "https://github.com/ackness/covel",
+  "licence": "MIT",
+  "playUrl": "https://covel.cc",
+  "embed": true,
+  "desc": "Open-source agentic AI role-playing framework for interactive stories, worlds and plugins. Supports multiple AI providers. Early access; public trial: https://demo.covel.cc (bring your own API key).",
+  "year": "2026"
+ },
+ {
+  "slug": "fractalattackonlinelite",
+  "name": "FractalAttackOnlineLite",
+  "repo": "https://github.com/mrbid/FractalAttackOnlineLite",
+  "licence": "MIT",
+  "playUrl": "https://snapcraft.io/fractalattackonline",
+  "embed": false,
+  "desc": "An online version of Fractal Attack using HTTP/TCP.",
+  "year": "2022"
+ },
+ {
+  "slug": "hakawati",
+  "name": "hakawati",
+  "repo": "https://github.com/rakanssh/hakawati",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://hakawati.dev",
+  "embed": true,
+  "desc": "Free OSS AI text adventures for PC and Mobile. Bring your own AI (ChatGPT sub, API keys, local models). Cross-device E2EE sync!",
+  "year": "2025"
+ },
+ {
+  "slug": "dungeonsanddirectories",
+  "name": "DungeonsAndDirectories",
+  "repo": "https://github.com/wheybags/DungeonsAndDirectories",
+  "licence": "MIT",
+  "playUrl": "https://wheybags.com/dungeons_and_directories",
+  "embed": true,
+  "desc": "A text adventure that you play in your file browser",
+  "year": "2020"
+ },
+ {
+  "slug": "megamoo",
+  "name": "megamoo",
+  "repo": "https://github.com/MalifaxLax/megamoo",
+  "licence": "MIT",
+  "playUrl": "https://malifaxlax.github.io/megamoo",
+  "embed": true,
+  "desc": "A text-based virtual world engine: a modern reimplementation of the MOO model in Python 3 with zero dependencies. Build and program a multiplayer world from inside it, while it runs.",
+  "year": "2026"
+ },
+ {
+  "slug": "ishml",
+  "name": "ishml",
+  "repo": "https://github.com/bikibird/ishml",
+  "licence": "ISC",
+  "playUrl": "https://bikibird.github.io/ishml",
+  "embed": true,
+  "desc": "Interactive Story grapH Management Library",
+  "year": "2019"
+ },
+ {
+  "slug": "maimen-life-simulator",
+  "name": "maimen-life-simulator",
+  "repo": "https://github.com/zhouzixuan2333/maimen-life-simulator",
+  "licence": "MIT",
+  "playUrl": "https://zhouzixuan2333.github.io/maimen-life-simulator",
+  "embed": true,
+  "desc": "🍟 只想吃顿饭，怎么人生变了？9 条荒诞路线 · 身份与道具决定选项 · 45 种结局 · 可回溯文字冒险",
+  "year": "2026"
+ },
+ {
+  "slug": "aisandboxgame",
+  "name": "aisandboxgame",
+  "repo": "https://github.com/hayowei/aisandboxgame",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://aisandboxgame.com",
+  "embed": false,
+  "desc": "AI Sandbox Game: A highly customizable, local-first text RPG driven by LLMs. Create world cards, configure multi-step AI agents, and play with zero backend.",
+  "year": "2026"
+ },
+ {
+  "slug": "tekst-avontuur",
+  "name": "tekst-avontuur",
+  "repo": "https://github.com/matthijsgroen/tekst-avontuur",
+  "licence": "MIT",
+  "playUrl": "https://tekstavontuur.nl",
+  "embed": true,
+  "desc": "📖 Nederlands tekst avontuur",
+  "year": "2019"
+ },
+ {
+  "slug": "jinseihaishaku",
+  "name": "JinseiHaishaku",
+  "repo": "https://github.com/uzuchan/JinseiHaishaku",
+  "licence": "MIT",
+  "playUrl": "https://uzuchan.github.io/JinseiHaishaku",
+  "embed": true,
+  "desc": "選択型ノベル 人生拝借 — a life borrowed。八つの人生から一つを借り、選択で物語を分かつ（約5分）",
+  "year": "2026"
+ },
+ {
+  "slug": "chooseyourownadventurereactmaker",
+  "name": "choose_your_own_adventure_react_maker",
+  "repo": "https://github.com/Zeyu-Li/choose_your_own_adventure_react_maker",
+  "licence": "MIT",
+  "playUrl": "https://zeyu-li.github.io/choose_your_own_adventure_react_maker/event_generator/index.html",
+  "embed": true,
+  "desc": "A Text Adventure Game Creator - Starting creating your adventure :crossed_swords: now by reading the readme then go here:",
+  "year": "2020"
+ },
+ {
+  "slug": "wyrdsekai",
+  "name": "wyrdsekai",
+  "repo": "https://github.com/Wyrdsekai/wyrdsekai",
+  "licence": "Apache-2.0",
+  "playUrl": "https://wyrdsekai.org",
+  "embed": true,
+  "desc": "A distributed text-native OS where AI agents and humans coexist in a shared programmable world",
+  "year": "2026"
+ },
+ {
+  "slug": "favella1",
+  "name": "FAVELLA1",
+  "repo": "https://github.com/Pitz72/FAVELLA1",
+  "licence": "MIT",
+  "playUrl": "https://www.favella.eu",
+  "embed": true,
+  "desc": "FAVELLA 1: il linguaggio in cui l'italiano è il codice. Scrivi avventure testuali e storie interattive con frasi in italiano. Versione definitiva 1.4.4, con Favella Studio, l'ambiente di scrittura visuale per Windows e Linux.",
+  "year": "2025"
+ },
+ {
+  "slug": "linked-words",
+  "name": "Linked-Words",
+  "repo": "https://github.com/AwaisKing/Linked-Words",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.google.com/store/apps/details?id=awais.backworddictionary",
+  "embed": false,
+  "desc": "A dictionary to search for related words. | A dictionary to reverse search words.",
+  "year": "2017"
+ },
+ {
+  "slug": "hangman-word-game",
+  "name": "HANGMAN-WORD-GAME",
+  "repo": "https://github.com/Amey-Thakur/HANGMAN-WORD-GAME",
+  "licence": "MIT",
+  "playUrl": "https://amey-thakur.github.io/HANGMAN-WORD-GAME",
+  "embed": true,
+  "desc": "A classic graphical Hangman game implemented using Java Applets and AWT/Swing components.",
+  "year": "2021"
+ },
+ {
+  "slug": "noi-tu",
+  "name": "noi-tu",
+  "repo": "https://github.com/NNBnh/noi-tu",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://NNBnh.github.io/noi-tu",
+  "embed": true,
+  "desc": "🔤 Vietnamese words connect game",
+  "year": "2022"
+ },
+ {
+  "slug": "hangman-game-in-django-python",
+  "name": "HANGMAN-GAME-IN-DJANGO-PYTHON",
+  "repo": "https://github.com/Amey-Thakur/HANGMAN-GAME-IN-DJANGO-PYTHON",
+  "licence": "MIT",
+  "playUrl": "https://amey-thakur.github.io/PYTHON-CRASH-COURSE",
+  "embed": true,
+  "desc": "A Hangman game web application developed using Django.",
+  "year": "2022"
+ },
+ {
+  "slug": "unscramble",
+  "name": "unscramble",
+  "repo": "https://github.com/rahul-kabra/unscramble",
+  "licence": "MIT",
+  "playUrl": "https://rahul-kabra.github.io/unscramble",
+  "embed": true,
+  "desc": "A React based game where you need to figure out the actual word from its scrambled form. 🎓🧩",
+  "year": "2020"
+ },
+ {
+  "slug": "guessergame",
+  "name": "GuesserGame",
+  "repo": "https://github.com/LucasVieiraS/GuesserGame",
+  "licence": "MIT",
+  "playUrl": "https://lucasvieiras.github.io/GuesserGame",
+  "embed": true,
+  "desc": "Guess the 5 letters word, score is saved in localStorage.",
+  "year": "2022"
+ }
+]

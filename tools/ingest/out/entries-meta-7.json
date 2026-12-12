@@ -1,0 +1,122 @@
+[
+ {
+  "slug": "chat-game-bot",
+  "name": "Chat-Game-Bot",
+  "repo": "https://github.com/Bes-js/Chat-Game-Bot",
+  "licence": "Apache-2.0",
+  "playUrl": "https://discord.gg/luppux",
+  "embed": false,
+  "desc": "A Multi-Language Supported Bot that Includes Word Games, Boom Games and Counting Games via Chat Made for the Discord Platform.",
+  "year": "2024"
+ },
+ {
+  "slug": "hangman",
+  "name": "hangman",
+  "repo": "https://github.com/bensondavis/hangman",
+  "licence": "MIT",
+  "playUrl": "https://bensondavis.github.io/hangman",
+  "embed": true,
+  "desc": "Hangman word game using ReactJS",
+  "year": "2022"
+ },
+ {
+  "slug": "xwordle",
+  "name": "xwordle",
+  "repo": "https://github.com/The0xArchitect/xwordle",
+  "licence": "MIT",
+  "playUrl": "https://t.me/xwordlebot",
+  "embed": false,
+  "desc": "The Wordle game for Telegram. Inspired by the original Wordle game by NY Times.",
+  "year": "2023"
+ },
+ {
+  "slug": "animal-guess-game",
+  "name": "Animal-Guess-Game",
+  "repo": "https://github.com/shabir-mp/Animal-Guess-Game",
+  "licence": "MIT",
+  "playUrl": "https://shabir-mp.github.io/Animal-Guess-Game",
+  "embed": true,
+  "desc": "A simple word guessing game using animals as the word list. In this game, you will try to guess an animal word by guessing letters. If a letter in your guess matches a letter in the secret word, the letter will be revealed. You have a maximum of 6 incorrect guesses before you lose the game.",
+  "year": "2024"
+ },
+ {
+  "slug": "volumes",
+  "name": "volumes",
+  "repo": "https://github.com/hs7t/volumes",
+  "licence": "MIT",
+  "playUrl": "https://volumes.hvii.cc",
+  "embed": true,
+  "desc": "what's left unsaid...",
+  "year": "2025"
+ },
+ {
+  "slug": "wordus",
+  "name": "wordus",
+  "repo": "https://github.com/hokanosekai/wordus",
+  "licence": "MIT",
+  "playUrl": "https://wordus.xyz",
+  "embed": false,
+  "desc": "Multiplayer typing duel: create a game, share the code, race words with friends to top the board.",
+  "year": "2021"
+ },
+ {
+  "slug": "word-salad",
+  "name": "word-salad",
+  "repo": "https://github.com/traceypooh/word-salad",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://word-salad.archive.org",
+  "embed": true,
+  "desc": "https://word-salad.archive.org/ word puzzle game very similar to NY Times Spelling Bee 🐝 https://www.nytimes.com/puzzles/spelling-bee but all hand-made...",
+  "year": "2024"
+ },
+ {
+  "slug": "42-cup",
+  "name": "42-cup",
+  "repo": "https://github.com/aphonogelia/42-cup",
+  "licence": "MIT",
+  "playUrl": "https://wd42.xyz",
+  "embed": true,
+  "desc": "A Wordle-style competition web app built for the 42 students.",
+  "year": "2026"
+ },
+ {
+  "slug": "trace",
+  "name": "Trace",
+  "repo": "https://github.com/2002WYT/Trace",
+  "licence": "MIT",
+  "playUrl": "https://2002wyt.github.io/Trace",
+  "embed": true,
+  "desc": "Offline Chinese idiom, English word and arithmetic-expression puzzle solver for Web and Android.",
+  "year": "2026"
+ },
+ {
+  "slug": "reviewer2",
+  "name": "reviewer2",
+  "repo": "https://github.com/jxxsteven7/reviewer2",
+  "licence": "MIT",
+  "playUrl": "https://playreviewer2.com",
+  "embed": false,
+  "desc": "Let's play Reviewer 2 game with friends!",
+  "year": "2026"
+ },
+ {
+  "slug": "word-target",
+  "name": "word-target",
+  "repo": "https://github.com/NARUDESIGNS/word-target",
+  "licence": "MIT",
+  "playUrl": "https://word-target.netlify.app",
+  "embed": true,
+  "desc": "A simple word game which gives you a target score and expect you to spell a word whose letters' points add up to give the specified target. This project was built using React.js",
+  "year": "2022"
+ },
+ {
+  "slug": "the-zen-of-hangman",
+  "name": "the-zen-of-hangman",
+  "repo": "https://github.com/michaelkolesidis/the-zen-of-hangman",
+  "licence": "MIT",
+  "playUrl": "https://thumbfeed.com/the-zen-of-hangman",
+  "embed": true,
+  "desc": "The Zen of Hangman: A calm, minimalist take on hangman【ツ】",
+  "year": "2024"
+ }
+]

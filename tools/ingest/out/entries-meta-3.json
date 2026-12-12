@@ -1,0 +1,992 @@
+[
+ {
+  "slug": "solar-system-simulation",
+  "name": "Solar-System-Simulation",
+  "repo": "https://github.com/Abdullah-Sheikh/Solar-System-Simulation",
+  "licence": "MIT",
+  "playUrl": "https://abdullah-sheikh.github.io/Solar-System-Simulation",
+  "embed": true,
+  "desc": "",
+  "year": "2020"
+ },
+ {
+  "slug": "navlead",
+  "name": "navlead",
+  "repo": "https://github.com/FrederickRoman/navlead",
+  "licence": "MIT",
+  "playUrl": "https://navlead.vercel.app",
+  "embed": true,
+  "desc": "The client-side of Navlead. Navlead is an deep-learning assistant chatbot for navigation in 3D enviroments.",
+  "year": "2022"
+ },
+ {
+  "slug": "highmixed",
+  "name": "HighMixed",
+  "repo": "https://github.com/YSherbo/HighMixed",
+  "licence": "Apache-2.0",
+  "playUrl": "https://ysherbo.github.io/HighMixed",
+  "embed": true,
+  "desc": "Vision Pro On Your Phone!",
+  "year": "2024"
+ },
+ {
+  "slug": "zircon",
+  "name": "zircon",
+  "repo": "https://github.com/Hexworks/zircon",
+  "licence": "Apache-2.0",
+  "playUrl": "https://hexworks.org/projects/zircon",
+  "embed": true,
+  "desc": "Zircon is an extensible and user-friendly, multiplatform tile engine.",
+  "year": "2017"
+ },
+ {
+  "slug": "burningknight",
+  "name": "BurningKnight",
+  "repo": "https://github.com/egordorichev/BurningKnight",
+  "licence": "MIT",
+  "playUrl": "https://store.steampowered.com/app/851150/Burning_Knight",
+  "embed": false,
+  "desc": "Top-down roguelike about goblins, lamps and magic",
+  "year": "2018"
+ },
+ {
+  "slug": "mini-browser-games",
+  "name": "mini-browser-games",
+  "repo": "https://github.com/wangzifan396-wzf/mini-browser-games",
+  "licence": "MIT",
+  "playUrl": "https://wangzifan396-wzf.github.io/mini-browser-games",
+  "embed": true,
+  "desc": "开源网页与 Windows 游戏合集：106 款活跃单文件 HTML5 游戏、18 款历史归档，质量与特色优先；星团大作战 1.0.0 支持单人、LAN 与自部署互联网好友联机，另有回声禁区测试版。Open-source browser games.",
+  "year": "2026"
+ },
+ {
+  "slug": "wglt",
+  "name": "wglt",
+  "repo": "https://github.com/codyebberson/wglt",
+  "licence": "MIT",
+  "playUrl": "https://wglt.js.org",
+  "embed": true,
+  "desc": "WebGL Terminal",
+  "year": "2018"
+ },
+ {
+  "slug": "mapgenrs",
+  "name": "mapgen.rs",
+  "repo": "https://github.com/klangner/mapgen.rs",
+  "licence": "Apache-2.0",
+  "playUrl": "https://klangner.github.io/mapgen.rs",
+  "embed": true,
+  "desc": "Map generator for games.",
+  "year": "2020"
+ },
+ {
+  "slug": "spirescope",
+  "name": "spirescope",
+  "repo": "https://github.com/thequantumfalcon/spirescope",
+  "licence": "MIT",
+  "playUrl": "https://thequantumfalcon.github.io/spirescope",
+  "embed": true,
+  "desc": "Local-first STS2 companion — card/relic/enemy browser, live run tracker, deck analyzer, run analytics, overlay mode. No cloud, no accounts. Open source.",
+  "year": "2026"
+ },
+ {
+  "slug": "breakhack",
+  "name": "breakhack",
+  "repo": "https://github.com/Oliveshark/breakhack",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://store.steampowered.com/app/931040/BreakHack",
+  "embed": false,
+  "desc": "A casual coffee-break roguelike",
+  "year": "2017"
+ },
+ {
+  "slug": "magirogue",
+  "name": "MagiRogue",
+  "repo": "https://github.com/Sofistico/MagiRogue",
+  "licence": "MIT",
+  "playUrl": "https://discord.gg/NMzsfMnx2S",
+  "embed": false,
+  "desc": "MagiRogue is a 2D grid-based roguelike game with a deep magic system, complex combat mechanics, and an aura system with eldritch fauna. Players can build and customize their own magic tower and interact with NPCs through a coven of wizards. Players can progress from an apprentice to an archmage or choose to abandon magic and live as a common person",
+  "year": "2020"
+ },
+ {
+  "slug": "qud-wiki",
+  "name": "qud-wiki",
+  "repo": "https://github.com/TrashMonks/qud-wiki",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://wiki.cavesofqud.com",
+  "embed": true,
+  "desc": "Desktop app for creating and updating the official Caves of Qud wiki",
+  "year": "2019"
+ },
+ {
+  "slug": "craters",
+  "name": "craters",
+  "repo": "https://github.com/john-swana/craters",
+  "licence": "MIT",
+  "playUrl": "https://craters.io",
+  "embed": true,
+  "desc": "Craters is a modular JavaScript framework reimplemented in TypeScript for rapid HTML5 game development",
+  "year": "2019"
+ },
+ {
+  "slug": "os13k",
+  "name": "OS13k",
+  "repo": "https://github.com/KilledByAPixel/OS13k",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://killedbyapixel.github.io/OS13k",
+  "embed": true,
+  "desc": "A Tiny OS and Mini Game Engine",
+  "year": "2020"
+ },
+ {
+  "slug": "godot",
+  "name": "godot",
+  "repo": "https://github.com/godotengine/godot",
+  "licence": "MIT",
+  "playUrl": "https://godotengine.org",
+  "embed": false,
+  "desc": "Godot Engine – Multi-platform 2D and 3D game engine",
+  "year": "2014"
+ },
+ {
+  "slug": "aframe",
+  "name": "aframe",
+  "repo": "https://github.com/aframevr/aframe",
+  "licence": "MIT",
+  "playUrl": "https://aframe.io",
+  "embed": true,
+  "desc": ":a: Web framework for building virtual reality experiences.",
+  "year": "2015"
+ },
+ {
+  "slug": "nakama",
+  "name": "nakama",
+  "repo": "https://github.com/heroiclabs/nakama",
+  "licence": "Apache-2.0",
+  "playUrl": "https://heroiclabs.com",
+  "embed": true,
+  "desc": "Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.",
+  "year": "2017"
+ },
+ {
+  "slug": "pumpkin",
+  "name": "Pumpkin",
+  "repo": "https://github.com/Pumpkin-MC/Pumpkin",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://pumpkinmc.org",
+  "embed": true,
+  "desc": "Empowering everyone to host fast and efficient Minecraft servers",
+  "year": "2024"
+ },
+ {
+  "slug": "flame",
+  "name": "flame",
+  "repo": "https://github.com/flame-engine/flame",
+  "licence": "MIT",
+  "playUrl": "https://flame-engine.org",
+  "embed": true,
+  "desc": "A Flutter based game engine.",
+  "year": "2017"
+ },
+ {
+  "slug": "melonjs",
+  "name": "melonJS",
+  "repo": "https://github.com/melonjs/melonJS",
+  "licence": "MIT",
+  "playUrl": "https://melonjs.org",
+  "embed": true,
+  "desc": "A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.",
+  "year": "2011"
+ },
+ {
+  "slug": "ohmygame",
+  "name": "ohmygame",
+  "repo": "https://github.com/WhiteTowerAI/ohmygame",
+  "licence": "Apache-2.0",
+  "playUrl": "https://ohmygame.ai",
+  "embed": true,
+  "desc": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
+  "year": "2026"
+ },
+ {
+  "slug": "gdnative",
+  "name": "gdnative",
+  "repo": "https://github.com/godot-rust/gdnative",
+  "licence": "MIT",
+  "playUrl": "https://godot-rust.github.io",
+  "embed": true,
+  "desc": "Rust bindings for Godot 3",
+  "year": "2017"
+ },
+ {
+  "slug": "ogre",
+  "name": "ogre",
+  "repo": "https://github.com/OGRECave/ogre",
+  "licence": "MIT",
+  "playUrl": "https://ogrecave.github.io/ogre",
+  "embed": true,
+  "desc": "high-performance rendering backend (C++, Python, C#, Java)",
+  "year": "2015"
+ },
+ {
+  "slug": "rx",
+  "name": "rx",
+  "repo": "https://github.com/cloudhead/rx",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://discord.gg/xHggPjfsS9",
+  "embed": false,
+  "desc": "👾 Modern and minimalist pixel editor",
+  "year": "2019"
+ },
+ {
+  "slug": "yarnspinner",
+  "name": "YarnSpinner",
+  "repo": "https://github.com/YarnSpinnerTool/YarnSpinner",
+  "licence": "MIT",
+  "playUrl": "https://yarnspinner.dev",
+  "embed": true,
+  "desc": "The core compiler and engine-agnostic components for Yarn Spinner, the friendly dialogue tool.",
+  "year": "2015"
+ },
+ {
+  "slug": "murder",
+  "name": "murder",
+  "repo": "https://github.com/isadorasophia/murder",
+  "licence": "MIT",
+  "playUrl": "https://isadorasophia.com/murder",
+  "embed": true,
+  "desc": "Murder is a pixel art ECS game engine.",
+  "year": "2022"
+ },
+ {
+  "slug": "lovr",
+  "name": "lovr",
+  "repo": "https://github.com/bjornbytes/lovr",
+  "licence": "MIT",
+  "playUrl": "https://lovr.org",
+  "embed": true,
+  "desc": "Lua Virtual Reality Framework",
+  "year": "2016"
+ },
+ {
+  "slug": "overload",
+  "name": "Overload",
+  "repo": "https://github.com/Overload-Technologies/Overload",
+  "licence": "MIT",
+  "playUrl": "https://overloadengine.org",
+  "embed": true,
+  "desc": "3D game engine with lua scripting",
+  "year": "2019"
+ },
+ {
+  "slug": "claw3d",
+  "name": "Claw3D",
+  "repo": "https://github.com/iamlukethedev/Claw3D",
+  "licence": "MIT",
+  "playUrl": "https://claw3d.ai",
+  "embed": true,
+  "desc": "Claw3D is an open source 3D engine built on OpenClaw for creating games, simulations, and high-performance 3D applications.",
+  "year": "2026"
+ },
+ {
+  "slug": "excalibur",
+  "name": "Excalibur",
+  "repo": "https://github.com/excaliburjs/Excalibur",
+  "licence": "BSD-2-Clause",
+  "playUrl": "https://excaliburjs.com",
+  "embed": true,
+  "desc": "🎮 Your friendly TypeScript 2D game engine for the web 🗡️",
+  "year": "2013"
+ },
+ {
+  "slug": "kaboom",
+  "name": "kaboom",
+  "repo": "https://github.com/replit/kaboom",
+  "licence": "MIT",
+  "playUrl": "https://kaboomjs.com",
+  "embed": true,
+  "desc": "💥 JavaScript game library",
+  "year": "2020"
+ },
+ {
+  "slug": "openfl",
+  "name": "openfl",
+  "repo": "https://github.com/openfl/openfl",
+  "licence": "MIT",
+  "playUrl": "https://www.openfl.org",
+  "embed": true,
+  "desc": "An open source library for creative expression on the web, desktop, mobile and consoles. Inspired by the classic Flash and AIR APIs.",
+  "year": "2013"
+ },
+ {
+  "slug": "lance",
+  "name": "lance",
+  "repo": "https://github.com/lance-gg/lance",
+  "licence": "Apache-2.0",
+  "playUrl": "https://lance-gg.github.io",
+  "embed": true,
+  "desc": "Multiplayer game server based on Node.JS",
+  "year": "2016"
+ },
+ {
+  "slug": "orx",
+  "name": "orx",
+  "repo": "https://github.com/orx/orx",
+  "licence": "Zlib",
+  "playUrl": "https://orx-project.org",
+  "embed": true,
+  "desc": "ORX: Data-Driven Game Engine",
+  "year": "2015"
+ },
+ {
+  "slug": "wasm4",
+  "name": "wasm4",
+  "repo": "https://github.com/aduros/wasm4",
+  "licence": "ISC",
+  "playUrl": "https://wasm4.org",
+  "embed": true,
+  "desc": "Build retro games using WebAssembly for a fantasy console.",
+  "year": "2021"
+ },
+ {
+  "slug": "nipplejs",
+  "name": "nipplejs",
+  "repo": "https://github.com/yoannmoinet/nipplejs",
+  "licence": "MIT",
+  "playUrl": "https://yoannmoi.net/nipplejs",
+  "embed": true,
+  "desc": ":video_game: A virtual joystick for touch capable interfaces.",
+  "year": "2015"
+ },
+ {
+  "slug": "bitecs",
+  "name": "bitECS",
+  "repo": "https://github.com/NateTheGreatt/bitECS",
+  "licence": "MPL-2.0",
+  "playUrl": "https://bitecs.dev",
+  "embed": true,
+  "desc": "Flexible, minimal, data-oriented ECS library for Typescript",
+  "year": "2020"
+ },
+ {
+  "slug": "kohi",
+  "name": "kohi",
+  "repo": "https://github.com/travisvroman/kohi",
+  "licence": "Apache-2.0",
+  "playUrl": "https://kohiengine.com",
+  "embed": true,
+  "desc": "A game engine made as part of the Kohi Game Engine series on YouTube (and Twitch!), where we make a game engine from the ground up using C and Vulkan.",
+  "year": "2021"
+ },
+ {
+  "slug": "sprite-dicing",
+  "name": "sprite-dicing",
+  "repo": "https://github.com/elringus/sprite-dicing",
+  "licence": "MIT",
+  "playUrl": "https://dicing.elringus.com",
+  "embed": true,
+  "desc": "Cross-engine tool for lossless compression of sprites with identical regions",
+  "year": "2017"
+ },
+ {
+  "slug": "bonfire",
+  "name": "bonfire",
+  "repo": "https://github.com/RafaelBarbosatec/bonfire",
+  "licence": "MIT",
+  "playUrl": "https://bonfire-engine.github.io",
+  "embed": true,
+  "desc": "(RPG maker) Create RPG-style or similar games more simply with Flame.",
+  "year": "2020"
+ },
+ {
+  "slug": "librg",
+  "name": "librg",
+  "repo": "https://github.com/zpl-c/librg",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://zpl-c.github.io/librg",
+  "embed": true,
+  "desc": "🚀 Making multi-player gamedev simpler since 2017",
+  "year": "2017"
+ },
+ {
+  "slug": "ct-js-old",
+  "name": "ct-js-old",
+  "repo": "https://github.com/ct-js/ct-js-old",
+  "licence": "MIT",
+  "playUrl": "https://ctjs.rocks",
+  "embed": true,
+  "desc": "⚠️ Old repository of ct.js app. New repository here: https://github.com/ct-js/ct-js",
+  "year": "2019"
+ },
+ {
+  "slug": "pankuconsole",
+  "name": "PankuConsole",
+  "repo": "https://github.com/Ark2000/PankuConsole",
+  "licence": "MIT",
+  "playUrl": "https://ark2000.github.io/PankuConsole",
+  "embed": true,
+  "desc": "Feature-packed real-time debugging toolkit for Godot Engine.",
+  "year": "2022"
+ },
+ {
+  "slug": "novel-to-game",
+  "name": "novel-to-game",
+  "repo": "https://github.com/zenstory-ai/novel-to-game",
+  "licence": "MIT",
+  "playUrl": "https://zenstory.ai/zh/novel-to-game",
+  "embed": true,
+  "desc": "小说改游戏 Agent 技能包：通读拆书、玩法与美术策划、代码构建与盲玩验收，支持网页、互动影游与微信/抖音/TapTap 小游戏 ｜ Agent skills for adapting novels into playable games",
+  "year": "2026"
+ },
+ {
+  "slug": "ncine",
+  "name": "nCine",
+  "repo": "https://github.com/nCine/nCine",
+  "licence": "MIT",
+  "playUrl": "https://ncine.github.io",
+  "embed": true,
+  "desc": "A cross-platform 2D game engine",
+  "year": "2019"
+ },
+ {
+  "slug": "riptide",
+  "name": "Riptide",
+  "repo": "https://github.com/RiptideNetworking/Riptide",
+  "licence": "MIT",
+  "playUrl": "https://riptide.tomweiland.net",
+  "embed": true,
+  "desc": "Lightweight C# networking solution for multiplayer games.",
+  "year": "2021"
+ },
+ {
+  "slug": "fizzy",
+  "name": "fizzy",
+  "repo": "https://github.com/fizzyedit/fizzy",
+  "licence": "MIT",
+  "playUrl": "https://fizzyed.it",
+  "embed": true,
+  "desc": "Application and plugin framework written in Zig",
+  "year": "2021"
+ },
+ {
+  "slug": "image-to-3dlab",
+  "name": "image-to-3dlab",
+  "repo": "https://github.com/Bingeljell/image-to-3dlab",
+  "licence": "Apache-2.0",
+  "playUrl": "https://assetfurnace.com",
+  "embed": false,
+  "desc": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Hunyuan3D, SF3D, auto-rig and 21 moves. For indie game devs and 3D artists. Free, Apache-2.0.",
+  "year": "2026"
+ },
+ {
+  "slug": "laigter",
+  "name": "laigter",
+  "repo": "https://github.com/azagaya/laigter",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://azagaya.itch.io/laigter",
+  "embed": false,
+  "desc": "Laigter: automatic normal map generator for sprites!",
+  "year": "2019"
+ },
+ {
+  "slug": "opensiv3d",
+  "name": "OpenSiv3D",
+  "repo": "https://github.com/Siv3D/OpenSiv3D",
+  "licence": "MIT",
+  "playUrl": "https://siv3d.github.io",
+  "embed": true,
+  "desc": "C++20 framework for creative coding 🎮🎨🎹 / Cross-platform support (Windows, macOS, Linux, and the Web)",
+  "year": "2016"
+ },
+ {
+  "slug": "vulkan-renderer",
+  "name": "vulkan-renderer",
+  "repo": "https://github.com/inexorgame/vulkan-renderer",
+  "licence": "MIT",
+  "playUrl": "https://inexor.org",
+  "embed": true,
+  "desc": "A new, render-graph based 3D game engine for Linux and Windows using C++20 and Vulkan API 1.3 (in early development)",
+  "year": "2019"
+ },
+ {
+  "slug": "terraforge3d",
+  "name": "TerraForge3D",
+  "repo": "https://github.com/Jaysmito101/TerraForge3D",
+  "licence": "MIT",
+  "playUrl": "https://Jaysmito101.github.io/TerraForge3D",
+  "embed": false,
+  "desc": "Cross Platform Professional Procedural Terrain Generation & Texturing Tool",
+  "year": "2021"
+ },
+ {
+  "slug": "glas",
+  "name": "glas",
+  "repo": "https://github.com/lume/glas",
+  "licence": "MIT",
+  "playUrl": "https://lume.io",
+  "embed": false,
+  "desc": "WebGL in WebAssembly with AssemblyScript",
+  "year": "2019"
+ },
+ {
+  "slug": "rend3",
+  "name": "rend3",
+  "repo": "https://github.com/BVE-Reborn/rend3",
+  "licence": "Apache-2.0",
+  "playUrl": "https://rend3.rs",
+  "embed": true,
+  "desc": "MAINTENCE MODE ---- Easy to use, customizable, efficient 3D renderer library built on wgpu.",
+  "year": "2020"
+ },
+ {
+  "slug": "oh-story-dsh",
+  "name": "oh-story-dsh",
+  "repo": "https://github.com/zenstory-ai/oh-story-dsh",
+  "licence": "MIT",
+  "playUrl": "https://zenstory.ai/zh/dsh",
+  "embed": true,
+  "desc": "DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps",
+  "year": "2026"
+ },
+ {
+  "slug": "lime",
+  "name": "lime",
+  "repo": "https://github.com/openfl/lime",
+  "licence": "MIT",
+  "playUrl": "https://lime.openfl.org",
+  "embed": true,
+  "desc": "A foundational Haxe framework for cross-platform development",
+  "year": "2013"
+ },
+ {
+  "slug": "aseprite-ai-artist",
+  "name": "aseprite-ai-artist",
+  "repo": "https://github.com/with-pebbly/aseprite-ai-artist",
+  "licence": "MIT",
+  "playUrl": "https://pixeli.pebbly.space",
+  "embed": true,
+  "desc": "Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space",
+  "year": "2026"
+ },
+ {
+  "slug": "genex-desktop",
+  "name": "genex-desktop",
+  "repo": "https://github.com/genex-games/genex-desktop",
+  "licence": "MIT",
+  "playUrl": "https://genex.games/desktop",
+  "embed": false,
+  "desc": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.",
+  "year": "2026"
+ },
+ {
+  "slug": "vibeue",
+  "name": "VibeUE",
+  "repo": "https://github.com/kevinpbuckley/VibeUE",
+  "licence": "MIT",
+  "playUrl": "https://www.vibeue.com",
+  "embed": false,
+  "desc": "Unreal Engine Vibe Coding tool",
+  "year": "2025"
+ },
+ {
+  "slug": "eldiron",
+  "name": "Eldiron",
+  "repo": "https://github.com/markusmoenig/Eldiron",
+  "licence": "MIT",
+  "playUrl": "https://www.eldiron.com",
+  "embed": true,
+  "desc": "Create cross-platform classic RPGs in 2D and 3D with powerful built-in world editing tools.",
+  "year": "2022"
+ },
+ {
+  "slug": "stratusgfx",
+  "name": "StratusGFX",
+  "repo": "https://github.com/KTStephano/StratusGFX",
+  "licence": "MPL-2.0",
+  "playUrl": "https://ktstephano.github.io/portfolio",
+  "embed": true,
+  "desc": "Realtime 3D rendering engine",
+  "year": "2019"
+ },
+ {
+  "slug": "thedeck",
+  "name": "thedeck",
+  "repo": "https://github.com/xajik/thedeck",
+  "licence": "MIT",
+  "playUrl": "https://getthedeck.com",
+  "embed": true,
+  "desc": "The Deck: An Open-Source, Cross-Platform, Mobile, Turn by Turn Card Game Engine in Flutter",
+  "year": "2025"
+ },
+ {
+  "slug": "godot-go",
+  "name": "godot-go",
+  "repo": "https://github.com/godot-go/godot-go",
+  "licence": "MIT",
+  "playUrl": "https://godot-go.github.io/godot-go",
+  "embed": true,
+  "desc": "Go bindings for Godot 4.7 GDExtension API",
+  "year": "2020"
+ },
+ {
+  "slug": "airshipper",
+  "name": "airshipper",
+  "repo": "https://github.com/veloren/airshipper",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://veloren.net/download",
+  "embed": true,
+  "desc": "[mirror of https://gitlab.com/veloren/airshipper] The official Veloren launcher! This repository is a mirror. Please submit all PRs and issues on our GitLab page",
+  "year": "2020"
+ },
+ {
+  "slug": "zero-k",
+  "name": "Zero-K",
+  "repo": "https://github.com/ZeroK-RTS/Zero-K",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://zero-k.info",
+  "embed": true,
+  "desc": "Open source RTS game running on the Spring/Recoil engine",
+  "year": "2013"
+ },
+ {
+  "slug": "karl2d",
+  "name": "karl2d",
+  "repo": "https://github.com/karl-zylinski/karl2d",
+  "licence": "Zlib",
+  "playUrl": "https://karl2d.com",
+  "embed": true,
+  "desc": "Odin 2D game library. Beginner friendly and easy to modify.",
+  "year": "2025"
+ },
+ {
+  "slug": "airypages",
+  "name": "AIry_pages",
+  "repo": "https://github.com/starlightknown/AIry_pages",
+  "licence": "MIT",
+  "playUrl": "https://starlightknown.github.io/AIry_pages",
+  "embed": true,
+  "desc": "hackOn 2.0 Hack for mental health and awareness and voice hack category",
+  "year": "2021"
+ },
+ {
+  "slug": "veloren",
+  "name": "veloren",
+  "repo": "https://github.com/veloren/veloren",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://veloren.net",
+  "embed": true,
+  "desc": "[mirror of https://gitlab.com/veloren/veloren] An open world, open source voxel RPG inspired by Dwarf Fortress and Cube World. This repository is a mirror. Please submit all PRs and issues on our GitLab page.",
+  "year": "2018"
+ },
+ {
+  "slug": "phantanizer",
+  "name": "Phantanizer",
+  "repo": "https://github.com/Phantasm-Studios/Phantanizer",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://phantasm-studios.github.io/Phantanizer",
+  "embed": true,
+  "desc": "based on https://nunustudio.org , phantanizer is an open source 3D VR game engine for the web it allows designers and web developers to easily develop 3D experiences that can run directly in a web page or be exported as Desktop applications.It has a fully featured visual editor, supports a wide range of file formats, the tools are open source and completely free to use for both personal and commercial usage, it is powered by open web APIs like WebGL, WebXR and Web Audio.The project build on top of open source libraries with good community support like nwjs.io, three.js, cannon.js, opentype, jscolor.com, codemirror.net, leapjs, jshint.com, yuidoc",
+  "year": "2021"
+ },
+ {
+  "slug": "github-leaderboard",
+  "name": "github-leaderboard",
+  "repo": "https://github.com/wbp318/github-leaderboard",
+  "licence": "MIT",
+  "playUrl": "https://wbp318.github.io/github-leaderboard",
+  "embed": true,
+  "desc": "A spinning tornado of a year of GitHub contributions across the US: every state, division and region, every one of the 3,141 counties on a zoomable map, leaderboards in 8 categories, a rank card and README badge for you, and Ice Storm, arcade hockey with the old WPHL's teams. Refreshed daily by GitHub Actions; one page, no dependencies.",
+  "year": "2026"
+ },
+ {
+  "slug": "neon-pulse",
+  "name": "neon-pulse",
+  "repo": "https://github.com/Nikhil-creat/neon-pulse",
+  "licence": "MIT",
+  "playUrl": "https://nikhil-creat.github.io/neon-pulse",
+  "embed": true,
+  "desc": "AI-native clicker game platform with agentic AI (LangGraph), hybrid RAG, CNN gesture control, HMAC-signed scores, Redis live leaderboards and a Groq/Gemini chatbot. FastAPI microservices + Docker, with a static site on GitHub Pages.",
+  "year": "2026"
+ },
+ {
+  "slug": "captainbland",
+  "name": "captainbland",
+  "repo": "https://github.com/shohan4556/captainbland",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://shohan4556.github.io/captainbland",
+  "embed": true,
+  "desc": "my game landing page",
+  "year": "2016"
+ },
+ {
+  "slug": "rammerhq",
+  "name": "Rammerhq",
+  "repo": "https://github.com/Rammerhqalt/Rammerhq",
+  "licence": "Unlicense",
+  "playUrl": "https://rammerhqalt.github.io/Rammerhq",
+  "embed": true,
+  "desc": "Awesome Game Website Hosted by Github Pages Created By Golden",
+  "year": "2023"
+ },
+ {
+  "slug": "react-snake-game",
+  "name": "react-snake-game",
+  "repo": "https://github.com/itkrivoshei/react-snake-game",
+  "licence": "MIT",
+  "playUrl": "https://itkrivoshei.github.io/react-snake-game",
+  "embed": true,
+  "desc": "Classic React Snake game with keyboard/mobile controls, persistent high score, and GitHub Pages deployment.",
+  "year": "2020"
+ },
+ {
+  "slug": "hypercolor-asteroids",
+  "name": "hypercolor-asteroids",
+  "repo": "https://github.com/durchnull/hypercolor-asteroids",
+  "licence": "MIT",
+  "playUrl": "https://durchnull.github.io/hypercolor-asteroids",
+  "embed": true,
+  "desc": "A neon vector arcade game in one page. No build step, no dependencies, no network — and a slow multiplayer game between the developers who share it.",
+  "year": "2026"
+ },
+ {
+  "slug": "orkitecgithubio",
+  "name": "orkitec.github.io",
+  "repo": "https://github.com/orkitec/orkitec.github.io",
+  "licence": "Unlicense",
+  "playUrl": "https://orkitec.com",
+  "embed": true,
+  "desc": "Repository for https://orkitec.com a indie game development and portfolio website. Built with jekyll and hosted on github pages.",
+  "year": "2020"
+ },
+ {
+  "slug": "condor-andes",
+  "name": "condor-andes",
+  "repo": "https://github.com/Robertzu43/condor-andes",
+  "licence": "MIT",
+  "playUrl": "https://condor-andes.pages.dev",
+  "embed": false,
+  "desc": "🦅 Cóndor de los Andes — pixel Flappy game for Hack the Andes (Lima). 5 coins → ULTRA ANDES. Zero deps, Cloudflare Pages + KV leaderboard.",
+  "year": "2026"
+ },
+ {
+  "slug": "redocted",
+  "name": "redocted",
+  "repo": "https://github.com/jhermesn/redocted",
+  "licence": "MIT",
+  "playUrl": "https://jhermesn.dev/redocted",
+  "embed": true,
+  "desc": "Daily guessing game: reveal a redacted page from the AWS or Kubernetes documentation by guessing words. Inspired by Redactle.",
+  "year": "2026"
+ },
+ {
+  "slug": "pointer",
+  "name": "Pointer",
+  "repo": "https://github.com/NelsonBarrios/Pointer",
+  "licence": "Apache-2.0",
+  "playUrl": "https://NelsonBarrios.github.io/Pointer",
+  "embed": true,
+  "desc": "Loading Page: Game Pointer.",
+  "year": "2021"
+ },
+ {
+  "slug": "sudoku",
+  "name": "sudoku",
+  "repo": "https://github.com/diegovalenzuelaiturra/sudoku",
+  "licence": "MIT",
+  "playUrl": "https://diegovalenzuelaiturra.github.io/sudoku",
+  "embed": true,
+  "desc": "A dependency free Sudoku game in Spanish, playable in the browser and deployed to GitHub Pages.",
+  "year": "2026"
+ },
+ {
+  "slug": "chess-royale",
+  "name": "chess-royale",
+  "repo": "https://github.com/Nikhil-creat/chess-royale",
+  "licence": "MIT",
+  "playUrl": "https://chess-royale-sf4.pages.dev",
+  "embed": false,
+  "desc": "Free browser chess with an alpha-beta engine, agentic AI coach, opening RAG, convolution heatmap, mate-in-1 puzzles and an offline multiplayer arena. Installable PWA on Cloudflare Pages.",
+  "year": "2026"
+ },
+ {
+  "slug": "the-hallway",
+  "name": "the-hallway",
+  "repo": "https://github.com/the-silly-team/the-hallway",
+  "licence": "MIT",
+  "playUrl": "https://the-silly-team.github.io/the-hallway",
+  "embed": true,
+  "desc": "MOW THE LAWN - mow grass, sell clippings, upgrade the mower, repeat forever. godot 4.7.2, original SILLYSOFT binary formats, headless CLI tooling. free on github pages.",
+  "year": "2026"
+ },
+ {
+  "slug": "jaog1v1-bloomgardenultimate",
+  "name": "JAOG1V1-BloomGardenUltimate",
+  "repo": "https://github.com/JAOG1V1/JAOG1V1-BloomGardenUltimate",
+  "licence": "MIT",
+  "playUrl": "https://JAOG1V1.github.io/JAOG1V1-BloomGardenUltimate",
+  "embed": true,
+  "desc": "🌸 Jogo/jardim mágico 3D para navegador com céu animado, partículas e flores interativas. Construído com Three.js + Vite, arquitetura modular em JavaScript ESM e deploy automático via GitHub Pages.",
+  "year": "2026"
+ },
+ {
+  "slug": "sorting-algorithms-visualizer",
+  "name": "Sorting-Algorithms-Visualizer",
+  "repo": "https://github.com/emirtuglu/Sorting-Algorithms-Visualizer",
+  "licence": "MIT",
+  "playUrl": "https://emirtuglu.github.io/Sorting-Algorithms-Visualizer",
+  "embed": true,
+  "desc": "A web page that visualizes sorting algorithms and allows users to manually sort the array",
+  "year": "2023"
+ },
+ {
+  "slug": "cadenza",
+  "name": "cadenza",
+  "repo": "https://github.com/SamCao920/cadenza",
+  "licence": "MIT",
+  "playUrl": "https://cadenza-9ml.pages.dev",
+  "embed": true,
+  "desc": "A Wordle-style classical music listening and composer deduction game. Solo, Daily, and Setlist run in the browser. Friend challenges use Cloudflare Pages Functions.",
+  "year": "2026"
+ },
+ {
+  "slug": "hypersurf",
+  "name": "hypersurf",
+  "repo": "https://github.com/hec-ovi/hypersurf",
+  "licence": "MIT",
+  "playUrl": "https://hec-ovi.github.io/hypersurf",
+  "embed": true,
+  "desc": "A browser music surfing game inspired by Audiosurf 2: paste a YouTube link or drop an audio file and ride a neon track built from the song's beats and intensity. three.js WebGPU, runs on GitHub Pages.",
+  "year": "2026"
+ },
+ {
+  "slug": "guess",
+  "name": "guess",
+  "repo": "https://github.com/and3rn3t/guess",
+  "licence": "MIT",
+  "playUrl": "https://andernator.com",
+  "embed": false,
+  "desc": "Andernator: an Akinator-style guessing game that shows its Bayesian reasoning. React + Cloudflare Pages/D1, 53K+ characters, Expo mobile app.",
+  "year": "2026"
+ },
+ {
+  "slug": "reviewificator",
+  "name": "reviewificator",
+  "repo": "https://github.com/sprechblase/reviewificator",
+  "licence": "MIT",
+  "playUrl": "https://reviewificator.skre.dev",
+  "embed": true,
+  "desc": "A simple checklist template that creates easily readable reviews to post on any video game review page",
+  "year": "2022"
+ },
+ {
+  "slug": "fnfvs5uaty-sourcecode",
+  "name": "FNFVS5UATY-SOURCECODE",
+  "repo": "https://github.com/5uatyYT/FNFVS5UATY-SOURCECODE",
+  "licence": "Apache-2.0",
+  "playUrl": "https://fnfvs5uaty.wordpress.com",
+  "embed": true,
+  "desc": "this page is old the new one is https://github.com/5uatyYT/VS5UATYSOURCE-CODE",
+  "year": "2021"
+ },
+ {
+  "slug": "dashgl-pages",
+  "name": "DashGL-Pages",
+  "repo": "https://github.com/kion-dgl/DashGL-Pages",
+  "licence": "MIT",
+  "playUrl": "https://kion-dgl.github.io/DashGL-Pages",
+  "embed": true,
+  "desc": "Github hosted pages for the DashGL Project",
+  "year": "2021"
+ },
+ {
+  "slug": "pixel-quest",
+  "name": "pixel-quest",
+  "repo": "https://github.com/jyp90/pixel-quest",
+  "licence": "MIT",
+  "playUrl": "https://jyp90.github.io/pixel-quest",
+  "embed": true,
+  "desc": "브라우저 2D 탑다운 턴제 RPG — Vanilla JS + Canvas, GitHub Pages",
+  "year": "2026"
+ },
+ {
+  "slug": "404-search-for-the-missing-pages",
+  "name": "404-search-for-the-missing-pages",
+  "repo": "https://github.com/js13kGames/404-search-for-the-missing-pages",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://js13kgames.com/2020/games/404-search-for-the-missing-pages",
+  "embed": true,
+  "desc": "404: Search For The Missing Pages — a js13kGames 2020 game by Rzed786.",
+  "year": "2020"
+ },
+ {
+  "slug": "brain-training-app",
+  "name": "brain-training-app",
+  "repo": "https://github.com/souta-lab/brain-training-app",
+  "licence": "MIT",
+  "playUrl": "https://brain-training-app.pages.dev",
+  "embed": true,
+  "desc": "Brain training game (React + Vite) — live on Cloudflare Pages",
+  "year": "2025"
+ },
+ {
+  "slug": "memory-ldk",
+  "name": "memory-ldk",
+  "repo": "https://github.com/cvera08/memory-ldk",
+  "licence": "MIT",
+  "playUrl": "https://cvera08.github.io/memory-ldk",
+  "embed": true,
+  "desc": "A friendly memory / concentration card game for kids. Vanilla JS, zero dependencies, GitHub Pages.",
+  "year": "2026"
+ },
+ {
+  "slug": "memory-game-bsi",
+  "name": "Memory-game-BSI",
+  "repo": "https://github.com/victormalvao/Memory-game-BSI",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://victormalvao.github.io/Memory-game-BSI",
+  "embed": true,
+  "desc": "Jogo da memoria em JavaScript puro com interface web e demo publicada no GitHub Pages.",
+  "year": "2023"
+ },
+ {
+  "slug": "lia-amakiir",
+  "name": "lia-amakiir",
+  "repo": "https://github.com/sarahRosannaBusch/lia-amakiir",
+  "licence": "MIT",
+  "playUrl": "https://sarahrosannabusch.github.io/lia-amakiir",
+  "embed": true,
+  "desc": "D&D 3.5e Druid Wild Shaper - An exercise in React and GitHub Pages.",
+  "year": "2021"
+ },
+ {
+  "slug": "workbench",
+  "name": "workbench",
+  "repo": "https://github.com/gamespice-platform/workbench",
+  "licence": "MIT",
+  "playUrl": "https://gamespice.net",
+  "embed": false,
+  "desc": "Godot 4 addon for live-editing profiles on a running game: a JSON API over the profile runtime, an in-game window and an off-by-default loopback web page. Tune values while playing, then export only what changed. Part of the GameSpice addon family.",
+  "year": "2026"
+ },
+ {
+  "slug": "pygame-2048",
+  "name": "pygame-2048",
+  "repo": "https://github.com/danielsolo707/pygame-2048",
+  "licence": "MIT",
+  "playUrl": "https://danielsolo707.github.io/pygame-2048",
+  "embed": true,
+  "desc": "Classic 2048 game built with Python and Pygame, with tests and a playable GitHub Pages demo.",
+  "year": "2024"
+ },
+ {
+  "slug": "axiom",
+  "name": "axiom",
+  "repo": "https://github.com/TheRealAlexxx/axiom",
+  "licence": "MIT",
+  "playUrl": "https://therealalexxx.github.io/axiom",
+  "embed": true,
+  "desc": "A deduction game in one HTML page: uncover a hidden rule over short strings by probing and counterexamples. Exact-enumeration engine, deterministic seeds.",
+  "year": "2026"
+ }
+]

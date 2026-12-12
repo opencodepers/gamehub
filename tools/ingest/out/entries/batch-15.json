@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "blockquest-remake",
+    "title": "Blockquest Remake",
+    "pitch": "Explore a pixel dungeon room by room in this C++ remake of blockquest.net.",
+    "description": "A C++ remake of the blockquest.net dungeon crawler, rebuilt as a small pixel adventure you play in the browser.",
+    "genre": "Puzzle",
+    "tags": [
+      "pixel-art",
+      "dungeon",
+      "remake",
+      "c-plus-plus"
+    ],
+    "repo": "https://github.com/sarahkittyy/blockquest-remake",
+    "licence": "MIT",
+    "playUrl": "https://sarahkittyy.itch.io/blockquest-remake",
+    "embed": false,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "dungeonsanddirectories",
+    "title": "Dungeons and Directories",
+    "pitch": "Play a text adventure that lives inside your file browser.",
+    "description": "A text adventure laid out as folders and files: you read each room as a directory and choose your next step from what is inside it.",
+    "genre": "RPG",
+    "tags": [
+      "text-adventure",
+      "filesystem",
+      "experimental",
+      "click-to-play"
+    ],
+    "repo": "https://github.com/wheybags/DungeonsAndDirectories",
+    "licence": "MIT",
+    "playUrl": "https://wheybags.com/dungeons_and_directories",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "unscramble",
+    "title": "Unscramble",
+    "pitch": "Work out the hidden word from its shuffled letters before the clock runs out.",
+    "description": "A React word game: each round shows a scrambled word and you type the original to score.",
+    "genre": "Puzzle",
+    "tags": [
+      "word-game",
+      "anagram",
+      "react",
+      "timed"
+    ],
+    "repo": "https://github.com/rahul-kabra/unscramble",
+    "licence": "MIT",
+    "playUrl": "https://rahul-kabra.github.io/unscramble",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "guessergame",
+    "title": "Guesser",
+    "pitch": "Guess the five-letter word in six tries, with your streak kept in the browser.",
+    "description": "A Wordle-style letter-guessing game where each guess colours in the letters you placed correctly. Scores are saved in localStorage.",
+    "genre": "Puzzle",
+    "tags": [
+      "word-game",
+      "wordle-like",
+      "daily",
+      "localstorage"
+    ],
+    "repo": "https://github.com/LucasVieiraS/GuesserGame",
+    "licence": "MIT",
+    "playUrl": "https://lucasvieiras.github.io/GuesserGame",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  }
+]

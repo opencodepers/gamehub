@@ -1,0 +1,174 @@
+[
+ {
+  "slug": "calculuser",
+  "title": "Calculuser",
+  "pitch": "Build booleans, numerals and recursion to satisfy 82 orders.",
+  "description": "A deduction puzzle about untyped and gradual-typing lambda calculus with SKI combinators. Work through 82 orders of logic construction.",
+  "genre": "Puzzle",
+  "tags": [
+   "logic",
+   "lambda-calculus",
+   "deduction",
+   "education",
+   "code"
+  ],
+  "repo": "https://github.com/biyuehu/calculuser",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://calculuser.vercel.app",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "interlocking-puzzle",
+  "title": "Interlocking Puzzle",
+  "pitch": "Take apart and rebuild a 3D interlocking cube puzzle.",
+  "description": "A 3D interlocking puzzle in the browser. Rotate the piece and work out how its parts lock together.",
+  "genre": "Puzzle",
+  "tags": [
+   "3d",
+   "cube",
+   "interlocking",
+   "brain-teaser"
+  ],
+  "repo": "https://github.com/anig1scur/interlocking-puzzle",
+  "licence": "MIT",
+  "playUrl": "https://aeriszhu.com/interlocking-puzzle",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "spaceminer",
+  "title": "SpaceMiner",
+  "pitch": "Drift through an asteroid field and work the ore.",
+  "description": "A 3D space mining game set among drifting asteroids. Move your miner, break rock and keep the hold full.",
+  "genre": "Action",
+  "tags": [
+   "space",
+   "mining",
+   "3d",
+   "asteroids"
+  ],
+  "repo": "https://github.com/mrbid/SpaceMiner",
+  "licence": "MIT",
+  "playUrl": "https://mrbid.github.io/spaceminer",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "porydrive-20",
+  "title": "PoryDrive 2.0",
+  "pitch": "Drive a night track with a Porygon riding shotgun.",
+  "description": "A third-person car game with Porygon along for the ride. Steer the car around a dark 3D course.",
+  "genre": "Action",
+  "tags": [
+   "driving",
+   "car",
+   "3d",
+   "arcade"
+  ],
+  "repo": "https://github.com/mrbid/PoryDrive-2.0",
+  "licence": "MIT",
+  "playUrl": "https://mrbid.github.io/porydrive",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "piball",
+  "title": "Piball",
+  "pitch": "Knock the ball into the goal in this hand-free arcade match.",
+  "description": "A 2D arcade football game built for the Pinect hand-free console. One ball, two goals, quick volleys.",
+  "genre": "Action",
+  "tags": [
+   "football",
+   "arcade",
+   "2d",
+   "sport"
+  ],
+  "repo": "https://github.com/ser-mk/piball",
+  "licence": "MIT",
+  "playUrl": "https://ser-mk.github.io/pinect/androidgame",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "dodging-fish",
+  "title": "Dodging Fish",
+  "pitch": "Tap to keep the fish swimming and dodge the spikes.",
+  "description": "A Phaser arcade game: tap to swim and stay clear of the spikes for as long as you can.",
+  "genre": "Action",
+  "tags": [
+   "arcade",
+   "one-button",
+   "phaser",
+   "fish"
+  ],
+  "repo": "https://github.com/yudinikita/dodging-fish",
+  "licence": "MIT",
+  "playUrl": "https://dodging-fish.vercel.app",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "rock-paper-scissors",
+  "title": "Rock Paper Scissors",
+  "pitch": "Pick your weapon and take the machine on at roshambo.",
+  "description": "Classic rock-paper-scissors with a weapon chooser, a running score and round-by-round play in the browser.",
+  "genre": "Board & Cards",
+  "tags": [
+   "classic",
+   "luck",
+   "quick",
+   "score"
+  ],
+  "repo": "https://github.com/Amey-Thakur/ROCK-PAPER-SCISSORS",
+  "licence": "MIT",
+  "playUrl": "https://amey-thakur.github.io/ROCK-PAPER-SCISSORS",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "hyperbullet",
+  "title": "HyperBullet",
+  "pitch": "Survive wave after wave in a top-down bullet arena.",
+  "description": "A top-down action game built with Bitty Engine. Push through approaching enemies and hold the line as long as you can.",
+  "genre": "Action",
+  "tags": [
+   "shooter",
+   "top-down",
+   "bullet-hell",
+   "arcade"
+  ],
+  "repo": "https://github.com/paladin-t/HyperBullet",
+  "licence": "MIT",
+  "playUrl": "https://paladin-t.github.io/games/hb",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "znax",
+  "title": "Znax",
+  "pitch": "Clear matching blocks before the board closes in.",
+  "description": "Znax is a puzzle arcade game built on SDL2 and ported to the browser. Match blocks on the grid to clear them.",
+  "genre": "Puzzle",
+  "tags": [
+   "match",
+   "blocks",
+   "arcade",
+   "sdl"
+  ],
+  "repo": "https://github.com/joyrider3774/Znax",
+  "licence": "MIT",
+  "playUrl": "https://joyrider3774.github.io/Znax",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ }
+]
