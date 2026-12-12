@@ -4,7 +4,7 @@ GameHub is a catalogue. Every game here was made by other people and stays under
 The table lists each game with the licence recorded in `data/games.json` and the source repository.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 1023.
+Games: 1000.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -72,7 +72,6 @@ Games: 1023.
 | AlmostHeroic | MIT | [RMEx/AlmostHeroic](https://github.com/RMEx/AlmostHeroic) |
 | Alter | MIT | [js13kGames/alter](https://github.com/js13kGames/alter) |
 | Amsterdoom Web | MIT | [Game3DEE/adoom](https://github.com/Game3DEE/adoom) |
-| an Http Story | MIT | [js13kGames/an-http-story](https://github.com/js13kGames/an-http-story) |
 | an Offline Life | GPL-3.0-only | [js13kGames/an-offline-life](https://github.com/js13kGames/an-offline-life) |
 | and-then-it-was-gone | MIT | [js13kGames/and-then-it-was-gone](https://github.com/js13kGames/and-then-it-was-gone) |
 | Andernator | MIT | [and3rn3t/guess](https://github.com/and3rn3t/guess) |
@@ -97,12 +96,6 @@ Games: 1023.
 | Atom Clicker | GPL-3.0-only | [Ayfri/Atom-Clicker](https://github.com/Ayfri/Atom-Clicker) |
 | Atom's Game | GPL-3.0-only | [allexlima/AtomsGame](https://github.com/allexlima/AtomsGame) |
 | Audio Dash | MIT | [js13kGames/audio-dash](https://github.com/js13kGames/audio-dash) |
-| awesome decomp games | CC0-1.0 | [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games) |
-| awesome GameDev tool | CC0-1.0 | [GameDev-Toolkit/awesome-GameDev-tool](https://github.com/GameDev-Toolkit/awesome-GameDev-tool) |
-| awesome grokbot templates | CC0-1.0 | [cs68614-hash/awesome-grokbot-templates](https://github.com/cs68614-hash/awesome-grokbot-templates) |
-| Awesome Learning Resource | GPL-3.0-only | [EdisonLeeeee/Awesome-Learning-Resource](https://github.com/EdisonLeeeee/Awesome-Learning-Resource) |
-| awesome open source games | CC0-1.0 | [michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) |
-| awesome rea | MIT | [kaixinbaba/awesome-rea](https://github.com/kaixinbaba/awesome-rea) |
 | Axiom | MIT | [TheRealAlexxx/axiom](https://github.com/TheRealAlexxx/axiom) |
 | Azetz | Apache-2.0 | [js13kGames/azetz](https://github.com/js13kGames/azetz) |
 | Baby Bouncing Ball | GPL-3.0-only | [woutervanwijk/babybouncingballgame](https://github.com/woutervanwijk/babybouncingballgame) |
@@ -182,7 +175,6 @@ Games: 1023.
 | Cadenza | MIT | [SamCao920/cadenza](https://github.com/SamCao920/cadenza) |
 | Calculuser | GPL-3.0-only | [biyuehu/calculuser](https://github.com/biyuehu/calculuser) |
 | Can't Get Back | MIT | [js13kGames/cant-get-back](https://github.com/js13kGames/cant-get-back) |
-| Cant Find The Page | MIT | [js13kGames/cant-find-the-page](https://github.com/js13kGames/cant-find-the-page) |
 | Captain Katamov | MIT | [js13kGames/captain-katamov](https://github.com/js13kGames/captain-katamov) |
 | captains-log | GPL-3.0-only | [js13kGames/captains-log](https://github.com/js13kGames/captains-log) |
 | Capybara Game | Apache-2.0 | [luizbizzio/capybara](https://github.com/luizbizzio/capybara) |
@@ -388,11 +380,7 @@ Games: 1023.
 | Galactic Backfire | MIT | [js13kGames/galactic-backfire](https://github.com/js13kGames/galactic-backfire) |
 | Galactic Communications Inc | MIT | [js13kGames/galactic-communications-inc](https://github.com/js13kGames/galactic-communications-inc) |
 | Galaxies | MIT | [js13kGames/galaxies](https://github.com/js13kGames/galaxies) |
-| game jam js 2026 | MIT | [jeywithhoody/game-jam-js-2026](https://github.com/jeywithhoody/game-jam-js-2026) |
-| Game Jam Tools Resources | CC0-1.0 | [kobitoko/Game-Jam-Tools-Resources](https://github.com/kobitoko/Game-Jam-Tools-Resources) |
 | Game Of Life Fight To The Death | MIT | [js13kGames/game-of-life-fight-to-the-death](https://github.com/js13kGames/game-of-life-fight-to-the-death) |
-| game starter | Unlicense | [Melchizedek6809/game-starter](https://github.com/Melchizedek6809/game-starter) |
-| gamedevjs 2026 machines | MIT | [romualdk/gamedevjs-2026-machines](https://github.com/romualdk/gamedevjs-2026-machines) |
 | Gear of War | MIT | [js13kGames/gear-of-war](https://github.com/js13kGames/gear-of-war) |
 | Genesis | MIT | [js13kGames/genesis](https://github.com/js13kGames/genesis) |
 | GeoGuessr Clone | MIT | [anonymouspenguin000/geoguessr-clone](https://github.com/anonymouspenguin000/geoguessr-clone) |
@@ -409,18 +397,13 @@ Games: 1023.
 | Glitchicken | MIT | [js13kGames/glitchicken](https://github.com/js13kGames/glitchicken) |
 | Globulation 2 | GPL-3.0-only | [Globulation2/glob2](https://github.com/Globulation2/glob2) |
 | Glyph-O-Tron | MIT | [js13kGames/glyph-o-tron](https://github.com/js13kGames/glyph-o-tron) |
-| gmtk game jam 2026 | MIT | [moellh/gmtk-game-jam-2026](https://github.com/moellh/gmtk-game-jam-2026) |
-| GMTK2024 | MIT | [farkon00/GMTK2024](https://github.com/farkon00/GMTK2024) |
 | Go Back (And Do It Again) | MIT | [js13kGames/go-back-and-do-it-again](https://github.com/js13kGames/go-back-and-do-it-again) |
 | Go Forth and Conquer | MIT | [js13kGames/go-forth-and-conquer](https://github.com/js13kGames/go-forth-and-conquer) |
 | Go Go Programming Dystopia | MIT | [js13kGames/go-go-programming-dystopia](https://github.com/js13kGames/go-go-programming-dystopia) |
 | Gobang | MIT | [surmon-china/javascript-gobang](https://github.com/surmon-china/javascript-gobang) |
 | Goblin Tower 13k | MIT | [js13kGames/goblin-tower-13k](https://github.com/js13kGames/goblin-tower-13k) |
 | Godot 2D Platformer Demo | MIT | [SlayHorizon/godot-2d-platformer-demo](https://github.com/SlayHorizon/godot-2d-platformer-demo) |
-| Godot Game Template | MIT | [Maaack/Godot-Game-Template](https://github.com/Maaack/Godot-Game-Template) |
 | Godot Roguelike | MIT | [statico/godot-roguelike-example](https://github.com/statico/godot-roguelike-example) |
-| godot wild jam 18 | Apache-2.0 | [dsaltares/godot-wild-jam-18](https://github.com/dsaltares/godot-wild-jam-18) |
-| godot wild jam 29 | MIT | [Mateus-Carmo31/godot-wild-jam-29](https://github.com/Mateus-Carmo31/godot-wild-jam-29) |
 | Golf Solitaire | GPL-2.0-only | [milsaware/Javascript-Golf-Solitaire](https://github.com/milsaware/Javascript-Golf-Solitaire) |
 | Gravity | AGPL-3.0-only | [js13kGames/gravity](https://github.com/js13kGames/gravity) |
 | Gravity Golf | MIT | [js13kGames/gravity-golf](https://github.com/js13kGames/gravity-golf) |
@@ -476,7 +459,6 @@ Games: 1023.
 | Island Not Found | MIT | [SalvatorePreviti/js13k-2020](https://github.com/SalvatorePreviti/js13k-2020) |
 | Isocity | MIT | [victorqribeiro/isocity](https://github.com/victorqribeiro/isocity) |
 | Its A Lovely Day For A Drive | MIT | [js13kGames/its-a-lovely-day-for-a-drive](https://github.com/js13kGames/its-a-lovely-day-for-a-drive) |
-| jam base code | MIT | [Quinten/jam-base-code](https://github.com/Quinten/jam-base-code) |
 | JamBrain | MIT | [JamBrain/JamBrain](https://github.com/JamBrain/JamBrain) |
 | JavaScript Roulette | GPL-3.0-only | [milsaware/javascript-roulette](https://github.com/milsaware/javascript-roulette) |
 | JavaScript Snake | MIT | [patorjk/JavaScript-Snake](https://github.com/patorjk/JavaScript-Snake) |
@@ -539,7 +521,6 @@ Games: 1023.
 | Lost Compass | MIT | [js13kGames/lost-compass](https://github.com/js13kGames/lost-compass) |
 | Lost in a Space Odyssey | MIT | [js13kGames/lost-in-a-space-odyssey](https://github.com/js13kGames/lost-in-a-space-odyssey) |
 | Lost In Cyberspace | MIT | [js13kGames/lost-in-cyberspace](https://github.com/js13kGames/lost-in-cyberspace) |
-| Lost in Font | MIT | [js13kGames/lost-in-font](https://github.com/js13kGames/lost-in-font) |
 | Lost in Metaverse | MIT | [js13kGames/lost-in-metaverse](https://github.com/js13kGames/lost-in-metaverse) |
 | Lost in Obstacles | MIT | [js13kGames/lost-in-obstacles](https://github.com/js13kGames/lost-in-obstacles) |
 | Lost in the Maze | MIT | [js13kGames/lost-in-the-maze](https://github.com/js13kGames/lost-in-the-maze) |
@@ -667,7 +648,6 @@ Games: 1023.
 | Pew-Pew | GPL-3.0-only | [FR0ST1N/Pew-Pew](https://github.com/FR0ST1N/Pew-Pew) |
 | Phantomicus | MIT | [js13kGames/phantomicus](https://github.com/js13kGames/phantomicus) |
 | Phaser Cat | MIT | [DaxChen/phaser-cat](https://github.com/DaxChen/phaser-cat) |
-| phaser game | MIT | [jacklehamster/phaser-game](https://github.com/jacklehamster/phaser-game) |
 | Phaser Platform Game | MIT | [ncpleslie/PlatformGame](https://github.com/ncpleslie/PlatformGame) |
 | Piano Flow | MIT | [SuneBear/Piano-Flow](https://github.com/SuneBear/Piano-Flow) |
 | Piball | MIT | [ser-mk/piball](https://github.com/ser-mk/piball) |
@@ -849,7 +829,6 @@ Games: 1023.
 | Star-Crasher | MIT | [js13kGames/star-crasher](https://github.com/js13kGames/star-crasher) |
 | Stardust Tycoon | MIT | [Noah-Simons/Stardust-Tycoon](https://github.com/Noah-Simons/Stardust-Tycoon) |
 | Starlink | GPL-3.0-only | [js13kGames/starlink-13kb-game](https://github.com/js13kGames/starlink-13kb-game) |
-| starred | CC0-1.0 | [drewbitt/starred](https://github.com/drewbitt/starred) |
 | stars exhumed | MIT | [ian-h-chamberlain/stars-exhumed](https://github.com/ian-h-chamberlain/stars-exhumed) |
 | Starship Toggle | MIT | [js13kGames/starship-toggle](https://github.com/js13kGames/starship-toggle) |
 | Static Chess | Apache-2.0 | [TMHSDigital/Static_Chess](https://github.com/TMHSDigital/Static_Chess) |
@@ -941,7 +920,6 @@ Games: 1023.
 | Tim E Scape | GPL-3.0-only | [BitBrigade/Tim-E-Scape](https://github.com/BitBrigade/Tim-E-Scape) |
 | Tiny Rogue | MIT | [NagaChiang/tiny-rogue](https://github.com/NagaChiang/tiny-rogue) |
 | Tir | MIT | [js13kGames/tir](https://github.com/js13kGames/tir) |
-| to the lake | GPL-3.0-only | [code807/to-the-lake](https://github.com/code807/to-the-lake) |
 | Touhou 8 in the Browser | MIT | [N0zoM1z0/th08-web](https://github.com/N0zoM1z0/th08-web) |
 | tow escape | MIT | [diguifi/tow_escape](https://github.com/diguifi/tow_escape) |
 | Tower Game | MIT | [iamkun/tower_game](https://github.com/iamkun/tower_game) |
@@ -973,7 +951,6 @@ Games: 1023.
 | Veganana | MIT | [elifyener/VegananaGame](https://github.com/elifyener/VegananaGame) |
 | Vendredi | GPL-3.0-only | [js13kGames/vendredi](https://github.com/js13kGames/vendredi) |
 | Very Simple Tetris | MIT | [NickScherbakov/very-simple-tetris-created-by-Copilot](https://github.com/NickScherbakov/very-simple-tetris-created-by-Copilot) |
-| Vibe Coded Games | CC0-1.0 | [delightc123/Vibe-Coded-Games](https://github.com/delightc123/Vibe-Coded-Games) |
 | Vier Wizard Wars | MIT | [js13kGames/vier-wizard-wars](https://github.com/js13kGames/vier-wizard-wars) |
 | Void Runner | MIT | [kamalesh404/void-runner](https://github.com/kamalesh404/void-runner) |
 | VOIDCALL | MIT | [phoboslab/voidcall](https://github.com/phoboslab/voidcall) |

@@ -4230,11 +4230,6 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "coler",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "galactic-backfire",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -4376,11 +4371,6 @@
   },
   {
     "slug": "dont-risk-your-life",
-    "status": "menu",
-    "reason": "stays on a menu"
-  },
-  {
-    "slug": "lost-in-font",
     "status": "menu",
     "reason": "stays on a menu"
   },
@@ -4575,11 +4565,6 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "an-http-story",
-    "status": "menu",
-    "reason": "stays on a menu"
-  },
-  {
     "slug": "galactic-communications-inc",
     "status": "menu",
     "reason": "stays on a menu"
@@ -4623,11 +4608,6 @@
     "slug": "ace-cadet",
     "status": "recaptured",
     "reason": "play field after the start pass"
-  },
-  {
-    "slug": "cant-find-the-page",
-    "status": "menu",
-    "reason": "stays on a menu"
   },
   {
     "slug": "nestling-fears",
@@ -4785,22 +4765,12 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "jam-base-code",
-    "status": "menu",
-    "reason": "stays on a menu"
-  },
-  {
     "slug": "mastermind",
     "status": "menu",
     "reason": "stays on a menu"
   },
   {
     "slug": "theharness",
-    "status": "menu",
-    "reason": "stays on a menu"
-  },
-  {
-    "slug": "gamedevjs-2026-machines",
     "status": "menu",
     "reason": "stays on a menu"
   },
@@ -4813,11 +4783,6 @@
     "slug": "society-sim",
     "status": "menu",
     "reason": "stays on a menu"
-  },
-  {
-    "slug": "phaser-game",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
   },
   {
     "slug": "scrap-arena",
@@ -4840,34 +4805,9 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "awesome-decomp-games",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "godot-game-template",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "constellation-wars",
     "status": "menu",
     "reason": "stays on a menu"
-  },
-  {
-    "slug": "awesome-learning-resource",
-    "status": "menu",
-    "reason": "stays on a menu"
-  },
-  {
-    "slug": "game-jam-tools-resources",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "awesome-rea",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
   },
   {
     "slug": "spacepi",
@@ -4875,42 +4815,7 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "starred",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "awesome-grokbot-templates",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "godot-wild-jam-29",
-    "status": "menu",
-    "reason": "stays on a menu"
-  },
-  {
-    "slug": "to-the-lake",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "vibe-coded-games",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "stars-exhumed",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "awesome-gamedev-tool",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "game-jam-js-2026",
     "status": "recaptured",
     "reason": "play field after the start pass"
   },
@@ -4925,27 +4830,12 @@
     "reason": "play field after the start pass"
   },
   {
-    "slug": "gmtk-game-jam-2026",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "splitsecond",
     "status": "recaptured",
     "reason": "play field after the start pass"
   },
   {
     "slug": "coloroid",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "gmtk2024",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "awesome-open-source-games",
     "status": "recaptured",
     "reason": "play field after the start pass"
   },
@@ -4971,11 +4861,6 @@
   },
   {
     "slug": "dicethulhu",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "godot-wild-jam-18",
     "status": "recaptured",
     "reason": "play field after the start pass"
   },
@@ -5090,11 +4975,6 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "game-starter",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "crab-escape",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -5113,5 +4993,10 @@
     "slug": "ludum-dare-44",
     "status": "menu",
     "reason": "stays on a menu"
+  },
+  {
+    "slug": "coler",
+    "status": "recaptured",
+    "reason": "play field after the start pass"
   }
 ]

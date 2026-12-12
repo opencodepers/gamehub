@@ -1196,26 +1196,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "an-http-story",
-    "title": "an Http Story",
-    "pitch": "A js13kGames entry, an Http Story",
-    "description": "A js13kGames entry, an Http Story. Open source under MIT, with a browser build from its own repository.",
-    "genre": "RPG",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/js13kGames/an-http-story",
-    "licence": "MIT",
-    "playUrl": "https://play.js13kgames.com/an-http-story",
-    "embed": false,
-    "thumbnail": "shots/an-http-story.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "an-offline-life",
     "title": "an Offline Life",
     "pitch": "An Offline Life — a js13kGames 2018 game by @Ryuno-Ki",
@@ -1667,126 +1647,6 @@
     "playUrl": "https://play.js13kgames.com/audio-dash",
     "embed": false,
     "thumbnail": "shots/audio-dash.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-decomp-games",
-    "title": "awesome decomp games",
-    "pitch": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports…",
-    "description": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports…. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/SubmitGame/awesome-decomp-games",
-    "licence": "CC0-1.0",
-    "playUrl": "https://submitgame.github.io/awesome-decomp-games",
-    "embed": true,
-    "thumbnail": "shots/awesome-decomp-games.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-gamedev-tool",
-    "title": "awesome GameDev tool",
-    "pitch": "🎮 Curated directory of 1,000+ game development tools across 24 categories: game engines, frameworks, 2D/3D & pixel ar…",
-    "description": "🎮 Curated directory of 1,000+ game development tools across 24 categories: game engines, frameworks, 2D/3D & pixel ar…. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/GameDev-Toolkit/awesome-GameDev-tool",
-    "licence": "CC0-1.0",
-    "playUrl": "https://libresprite.github.io",
-    "embed": true,
-    "thumbnail": "shots/awesome-gamedev-tool.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-grokbot-templates",
-    "title": "awesome grokbot templates",
-    "pitch": "A curated list of community Grok Bot templates with official x.ai share links",
-    "description": "A curated list of community Grok Bot templates with official x.ai share links. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/cs68614-hash/awesome-grokbot-templates",
-    "licence": "CC0-1.0",
-    "playUrl": "https://grokbot-templates.com",
-    "embed": true,
-    "thumbnail": "shots/awesome-grokbot-templates.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-learning-resource",
-    "title": "Awesome Learning Resource",
-    "pitch": "A curated list of all kinds of learning resources, blogs, books, videos and so on",
-    "description": "A curated list of all kinds of learning resources, blogs, books, videos and so on. Open source under GPL-3.0-only, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/EdisonLeeeee/Awesome-Learning-Resource",
-    "licence": "GPL-3.0-only",
-    "playUrl": "https://chvin.github.io/react-tetris/?lan=cn",
-    "embed": true,
-    "thumbnail": "shots/awesome-learning-resource.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-open-source-games",
-    "title": "awesome open source games",
-    "pitch": "Collection of Games that have the source code available on GitHub",
-    "description": "Collection of Games that have the source code available on GitHub. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/michelpereira/awesome-open-source-games",
-    "licence": "CC0-1.0",
-    "playUrl": "https://mindustrygame.github.io",
-    "embed": true,
-    "thumbnail": "shots/awesome-open-source-games.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-rea",
-    "title": "awesome rea",
-    "pitch": "Open-source reverse-engineering projects, reimplementations and compatible alternatives",
-    "description": "Open-source reverse-engineering projects, reimplementations and compatible alternatives. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/kaixinbaba/awesome-rea",
-    "licence": "MIT",
-    "playUrl": "https://awesomerea.com",
-    "embed": false,
-    "thumbnail": "shots/awesome-rea.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -3357,26 +3217,6 @@
     "playUrl": "https://calculuser.vercel.app",
     "embed": true,
     "thumbnail": "shots/calculuser.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "cant-find-the-page",
-    "title": "Cant Find The Page",
-    "pitch": "A js13kGames entry, Cant Find The Page",
-    "description": "A js13kGames entry, Cant Find The Page. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/js13kGames/cant-find-the-page",
-    "licence": "MIT",
-    "playUrl": "https://play.js13kgames.com/cant-find-the-page",
-    "embed": false,
-    "thumbnail": "shots/cant-find-the-page.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -7499,46 +7339,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "game-jam-js-2026",
-    "title": "game jam js 2026",
-    "pitch": "Play game jam js 2026 in your browser, straight from its open-source repository.",
-    "description": "Play game jam js 2026 in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/jeywithhoody/game-jam-js-2026",
-    "licence": "MIT",
-    "playUrl": "https://demomaker.itch.io/automata",
-    "embed": false,
-    "thumbnail": "shots/game-jam-js-2026.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "game-jam-tools-resources",
-    "title": "Game Jam Tools Resources",
-    "pitch": "A list of many game dev/jam tools & resources",
-    "description": "A list of many game dev/jam tools & resources. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/kobitoko/Game-Jam-Tools-Resources",
-    "licence": "CC0-1.0",
-    "playUrl": "https://johanpeitz.itch.io/picocad",
-    "embed": false,
-    "thumbnail": "shots/game-jam-tools-resources.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "game-of-life-fight-to-the-death",
     "title": "Game Of Life Fight To The Death",
     "pitch": "Game of Life: Fight To The Death — a js13kGames 2014 game by @serglider.",
@@ -7556,46 +7356,6 @@
     "embed": true,
     "thumbnail": "shots/game-of-life-fight-to-the-death.webp",
     "year": 2014,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "game-starter",
-    "title": "game starter",
-    "pitch": "Simple starter template for PhaserJS + TypeScript based games / animations",
-    "description": "Simple starter template for PhaserJS + TypeScript based games / animations. Open source under Unlicense, with a browser build from its own repository.",
-    "genre": "Simulation",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/Melchizedek6809/game-starter",
-    "licence": "Unlicense",
-    "playUrl": "https://melchizedek6809.github.io/game-starter",
-    "embed": true,
-    "thumbnail": "shots/game-starter.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "gamedevjs-2026-machines",
-    "title": "gamedevjs 2026 machines",
-    "pitch": "Entry for Gamedev.js Jam 2026 Machines",
-    "description": "Entry for Gamedev.js Jam 2026 Machines. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/romualdk/gamedevjs-2026-machines",
-    "licence": "MIT",
-    "playUrl": "https://alkakrab.itch.io/free-shooter-synthwave-music-pack",
-    "embed": false,
-    "thumbnail": "shots/gamedevjs-2026-machines.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -7890,46 +7650,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "gmtk-game-jam-2026",
-    "title": "gmtk game jam 2026",
-    "pitch": "Play gmtk game jam 2026 in your browser, straight from its open-source repository.",
-    "description": "Play gmtk game jam 2026 in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/moellh/gmtk-game-jam-2026",
-    "licence": "MIT",
-    "playUrl": "https://sfbgames.itch.io/chiptone",
-    "embed": false,
-    "thumbnail": "shots/gmtk-game-jam-2026.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "gmtk2024",
-    "title": "GMTK2024",
-    "pitch": "Play GMTK2024 in your browser, straight from its open-source repository.",
-    "description": "Play GMTK2024 in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/farkon00/GMTK2024",
-    "licence": "MIT",
-    "playUrl": "https://rostcraft.itch.io/space-scaler",
-    "embed": false,
-    "thumbnail": "shots/gmtk2024.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "go-back-and-do-it-again",
     "title": "Go Back (And Do It Again)",
     "pitch": "Walk a first-person corridor and go back to try the path again.",
@@ -8035,26 +7755,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "godot-game-template",
-    "title": "Godot Game Template",
-    "pitch": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene",
-    "description": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/Maaack/Godot-Game-Template",
-    "licence": "MIT",
-    "playUrl": "https://maaack.itch.io/godot-game-template",
-    "embed": false,
-    "thumbnail": "shots/godot-game-template.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "godot-roguelike-example",
     "title": "Godot Roguelike",
     "pitch": "Explore a Godot dungeon with vision, inventory and behaviour trees.",
@@ -8072,46 +7772,6 @@
     "embed": true,
     "thumbnail": "shots/godot-roguelike-example.webp",
     "year": 2025,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "godot-wild-jam-18",
-    "title": "godot wild jam 18",
-    "pitch": "Entry for the Godot Wild Jam #18",
-    "description": "Entry for the Godot Wild Jam #18. Open source under Apache-2.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/dsaltares/godot-wild-jam-18",
-    "licence": "Apache-2.0",
-    "playUrl": "https://david-saltares.itch.io/plague",
-    "embed": true,
-    "thumbnail": "shots/godot-wild-jam-18.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "godot-wild-jam-29",
-    "title": "godot wild jam 29",
-    "pitch": "Game for the Godot Wild Jame 29",
-    "description": "Game for the Godot Wild Jame 29. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/Mateus-Carmo31/godot-wild-jam-29",
-    "licence": "MIT",
-    "playUrl": "https://carmonosadame.itch.io/nomadyk",
-    "embed": false,
-    "thumbnail": "shots/godot-wild-jam-29.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9274,26 +8934,6 @@
     "embed": true,
     "thumbnail": "shots/ive-lost-my-parents.webp",
     "year": 2017,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "jam-base-code",
-    "title": "jam base code",
-    "pitch": "Play jam base code in your browser, straight from its open-source repository.",
-    "description": "Play jam base code in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/Quinten/jam-base-code",
-    "licence": "MIT",
-    "playUrl": "https://supernapie.itch.io/stasis-doodle",
-    "embed": false,
-    "thumbnail": "shots/jam-base-code.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -11045,26 +10685,6 @@
     "embed": true,
     "thumbnail": "shots/lost-in-cyberspace.webp",
     "year": 2017,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "lost-in-font",
-    "title": "Lost in Font",
-    "pitch": "Lost in Font — a js13kGames 2017 game by @jamesmeister14",
-    "description": "Lost in Font — a js13kGames 2017 game by @jamesmeister14. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/js13kGames/lost-in-font",
-    "licence": "MIT",
-    "playUrl": "https://play.js13kgames.com/lost-in-font",
-    "embed": false,
-    "thumbnail": "shots/lost-in-font.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -13698,26 +13318,6 @@
     "year": 2019,
     "players": "single",
     "added": "2026-12-11"
-  },
-  {
-    "slug": "phaser-game",
-    "title": "phaser game",
-    "pitch": "This is the repo for \"The super-natural power troll\", a game built with phaser",
-    "description": "This is the repo for \"The super-natural power troll\", a game built with phaser. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/jacklehamster/phaser-game",
-    "licence": "MIT",
-    "playUrl": "https://jacklehamster.github.io/phaser-game",
-    "embed": true,
-    "thumbnail": "shots/phaser-game.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
   },
   {
     "slug": "phaser3-simple-rpg",
@@ -17666,26 +17266,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "starred",
-    "title": "starred",
-    "pitch": "Play starred in your browser, straight from its open-source repository.",
-    "description": "Play starred in your browser, straight from its open-source repository.. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/drewbitt/starred",
-    "licence": "CC0-1.0",
-    "playUrl": "https://phhofm.github.io/upscale",
-    "embed": true,
-    "thumbnail": "shots/starred.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "stars-exhumed",
     "title": "stars exhumed",
     "pitch": "Game for Godot Wild Jam #57",
@@ -19393,26 +18973,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "to-the-lake",
-    "title": "to the lake",
-    "pitch": "Game for Godot Wild Jam #70",
-    "description": "Game for Godot Wild Jam #70. Open source under GPL-3.0-only, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/code807/to-the-lake",
-    "licence": "GPL-3.0-only",
-    "playUrl": "https://managore.itch.io/m5x7",
-    "embed": false,
-    "thumbnail": "shots/to-the-lake.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "tow-escape",
     "title": "tow escape",
     "pitch": "Little Godot game made overnight for the GMTK Game Jam 2021",
@@ -20100,26 +19660,6 @@
     "year": 2025,
     "players": "single",
     "added": "2026-12-11"
-  },
-  {
-    "slug": "vibe-coded-games",
-    "title": "Vibe Coded Games",
-    "pitch": "Vibe-Coded-Games: A curated showcase of playable games built with AI coding agents",
-    "description": "Vibe-Coded-Games: A curated showcase of playable games built with AI coding agents. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/delightc123/Vibe-Coded-Games",
-    "licence": "CC0-1.0",
-    "playUrl": "https://bomberman-bice.vercel.app",
-    "embed": true,
-    "thumbnail": "shots/vibe-coded-games.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
   },
   {
     "slug": "vier-wizard-wars",
