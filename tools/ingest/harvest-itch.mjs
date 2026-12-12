@@ -1,268 +1,227 @@
-// Harvest free HTML5 games from itch.io that state an open licence or link a repo.
-// Usage: node tools/ingest/harvest-itch.mjs [--dry] [--pages N] [--max N]
+// Harvest free HTML5 games from itch.io.
+// Usage:
+//   node tools/ingest/harvest-itch.mjs --dry
+//   node tools/ingest/harvest-itch.mjs --max=500 --minutes=9
 //
-// itch.io pages are server rendered, so a plain fetch gives the description,
-// the licence text and the embed marker. A game is kept only when the page
-// names a licence we accept or links a source repository, and the page has an
-// HTML5 play frame (`game_drop`).
+// Walk: the free HTML5 tag, then the jam list newest first and each jam's
+// HTML5 submissions. Keep a game only when its page links a source repository
+// and that repository states an OSI licence. The catalogue promises open
+// source, so a page with no repo link, or a repo with no licence, is skipped.
 //
-// Politeness: one request per second, at most 60 game pages per run.
-
+// itch.io answers 429 to a fast walker. Every request waits between calls and
+// a 429 backs off; if it keeps refusing, the run stops and says so.
+//
+// 2026-12-12: itch.io rate-limited this walker. Game pages and jam entry pages
+// returned 429 Too Many Requests (openresty) at 6.5 s spacing, and a game page
+// still returned 429 after 40 s and again after another 40 s. At 25 s spacing a
+// tag page and one game page answered 200 while a jam entry page stayed 429.
+// The walk needs about two requests per game, so at that pace 500 candidates is
+// hours of work. The walk stopped there and no page was fetched by other means.
 import fs from 'node:fs';
 import path from 'node:path';
+import { ALLOWED, get, licenceFromId, repoLicence } from './licence.mjs';
 
 const OUT = 'tools/ingest/out';
-const UA =
-  'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
-const LISTINGS = [
-  'https://itch.io/games/free/tag-html5',
-  'https://itch.io/games/tag-open-source',
-  'https://itch.io/games/free/tag-sourcecode',
-];
 const DRY = process.argv.includes('--dry');
-const pagesArg = process.argv.indexOf('--pages');
-const LIST_PAGES = pagesArg > -1 ? Number(process.argv[pagesArg + 1]) : 3;
-const maxArg = process.argv.indexOf('--max');
-const MAX_GAMES = maxArg > -1 ? Number(process.argv[maxArg + 1]) : 60;
-const skipArg = process.argv.indexOf('--skip');
-// Fan remakes of commercial games: never add these.
-const BLOCKED = new Set(['baldis-fun-new-school-remastered', 'plants-vs-zombies-ds', 'plants-vs-zombies-ds-port']);
-const REMAKES = /baldi|plants\s*(vs\.?|versus)\s*zombies|pvz/i;
-
-const SKIP = skipArg > -1 ? Number(process.argv[skipArg + 1]) : 0;
+const MAX = Number((process.argv.find((a) => a.startsWith('--max=')) ?? '--max=500').split('=')[1]);
+const MINUTES = Number((process.argv.find((a) => a.startsWith('--minutes=')) ?? '--minutes=9').split('=')[1]);
+const STOP_AT = Date.now() + MINUTES * 60000;
+const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36';
+const GAP = 6500;
+const PROGRESS = path.join(OUT, 'itch-progress.json');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const norm = (value) => String(value ?? '').trim().replace(/\/+$/, '').toLowerCase();
+let lastCall = 0;
+const stats = { pages: 0, games: 0, noRepo: 0, noLicence: 0, duplicate: 0, blocked: 0, dead: 0, kept: 0 };
 
-const LICENCES = [
-  [/MIT/i, 'MIT'],
-  [/Apache[- ]?2/i, 'Apache-2.0'],
-  [/GPL[- ]?v?3/i, 'GPL-3.0-only'],
-  [/GPL[- ]?v?2/i, 'GPL-2.0-only'],
-  [/LGPL/i, 'LGPL-3.0-only'],
-  [/MPL[- ]?2/i, 'MPL-2.0'],
-  [/CC0/i, 'CC0-1.0'],
-  [/BSD[- ]?3/i, 'BSD-3-Clause'],
-  [/BSD[- ]?2/i, 'BSD-2-Clause'],
-  [/zlib/i, 'Zlib'],
-  [/Unlicense/i, 'Unlicense'],
-];
+const progress = fs.existsSync(PROGRESS) ? JSON.parse(fs.readFileSync(PROGRESS, 'utf8')) : { licences: {} };
+const save = () => {
+  if (DRY) return;
+  fs.mkdirSync(OUT, { recursive: true });
+  fs.writeFileSync(PROGRESS, `${JSON.stringify(progress, null, 1)}\n`);
+};
 
-async function get(url) {
-  // itch.io answers 429 when we knock too fast: back off and try again.
-  for (let attempt = 0; attempt < 4; attempt += 1) {
-    const res = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'en' } });
-    if (res.status === 429) {
-      await sleep(5000 * (attempt + 1));
+/** One polite request: a fixed gap, and a long pause when itch says 429. */
+async function fetchPage(url) {
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    const wait = Math.max(0, lastCall + GAP - Date.now());
+    if (wait) await sleep(wait);
+    lastCall = Date.now();
+    let res;
+    try {
+      res = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'en' }, signal: AbortSignal.timeout(30000) });
+    } catch {
+      await sleep(4000);
       continue;
     }
-    if (!res.ok) return { status: res.status, html: '' };
-    return { status: res.status, html: await res.text() };
+    stats.pages += 1;
+    if (res.status === 429) {
+      console.error(`429 from itch.io on ${url}: waiting 40 s`);
+      await sleep(40000);
+      continue;
+    }
+    if (!res.ok) {
+      console.error(`itch.io ${res.status} on ${url}`);
+      return '';
+    }
+    return res.text();
   }
-  return { status: 429, html: '' };
-}
-
-function unescapeHtml(text) {
-  return text
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&#x27;/g, "'")
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCharCode(parseInt(code, 16)));
-}
-
-function stripTags(html) {
-  return unescapeHtml(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
-}
-
-function gameLinkFromListing(html) {
-  const links = new Set();
-  for (const match of html.matchAll(/href="(https:\/\/[a-z0-9-]+\.itch\.io\/[a-z0-9-]+)"/g)) {
-    const url = match[1];
-    // Skip the site chrome and the creator pages.
-    if (/\.itch\.io\/(games|devlog|posts|community|comments)$/.test(url)) continue;
-    links.add(url);
-  }
-  return [...links];
-}
-
-function licenceFrom(text) {
-  for (const [re, id] of LICENCES) if (re.test(text)) return id;
+  stats.blocked += 1;
   return '';
 }
 
-function repoFrom(html) {
-  const match = html.match(/https:\/\/github\.com\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+/);
-  return match ? match[0].replace(/[.)",]+$/, '') : '';
+const games = JSON.parse(fs.readFileSync('data/games.json', 'utf8'));
+const poolFile = path.join(OUT, 'pool.json');
+const pool = fs.existsSync(poolFile) ? JSON.parse(fs.readFileSync(poolFile, 'utf8')) : [];
+const knownUrls = new Set([...games, ...pool].map((g) => norm(g.playUrl ?? g.homepage)));
+const knownTitles = new Set([...games, ...pool].map((g) => String(g.title).toLowerCase().replace(/[^a-z0-9]/g, '')));
+const knownAuthors = new Set([...games, ...pool].map((g) => String(g.author ?? '').toLowerCase()));
+const seenPages = new Set(pool.filter((g) => g.source === 'itch' && g.itchPage).map((g) => g.itchPage));
+const kept = [];
+
+const unescape = (text) =>
+  text
+    .replace(/&amp;/g, '&')
+    .replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ');
+
+function slugOf(url, title) {
+  const fromUrl = url.replace(/^https?:\/\//, '').split('.itch.io/')[1] ?? '';
+  return (fromUrl || title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 }
 
-function titleFrom(html, url) {
-  const h1 = html.match(/<h1[^>]*class="[^"]*game_title[^"]*"[^>]*>([\s\S]*?)<\/h1>/);
-  if (h1) return stripTags(h1[1]);
-  const meta = html.match(/<meta property="og:title" content="([^"]+)"/);
-  if (meta) return unescapeHtml(meta[1]).replace(/\s*by\s+.+$/i, '').trim();
-  return url.split('/').filter(Boolean).pop().replace(/-/g, ' ');
-}
-
-function descriptionFrom(html) {
-  const block = html.match(
-    /<div[^>]*class="[^"]*formatted_description[^"]*"[^>]*>([\s\S]*?)<\/div>\s*<div[^>]*class="[^"]*(?:game_info_panel|more_information)/,
-  );
-  const raw = block ? block[1] : '';
-  const text = stripTags(raw);
-  if (text.length > 40) return text;
-  const meta = html.match(/<meta name="description" content="([^"]*)"/);
-  return meta ? unescapeHtml(meta[1]).trim() : '';
-}
-
-async function repoLicence(repoUrl) {
-  const match = repoUrl.match(/github\.com\/([^/]+)\/([^/]+)/);
-  if (!match) return '';
-  const api = `https://api.github.com/repos/${match[1]}/${match[2]}/license`;
-  try {
-    const res = await fetch(api, { headers: { accept: 'application/vnd.github+json', 'user-agent': UA } });
-    if (!res.ok) return '';
-    const body = await res.json();
-    const id = body.license?.spdx_id ?? '';
-    if (!id || id === 'NOASSERTION') return '';
-    // The catalogue wants the "-only" form for the GPL family.
-    return id.replace(/^(A?GPL|LGPL)-([23])\.0$/, '$1-$2.0-only');
-  } catch {
-    return '';
+/** Game pages the walker found: author.itch.io/slug */
+function gameLinks(html) {
+  const found = new Set();
+  for (const m of html.matchAll(/href="(https:\/\/([a-z0-9-]+)\.itch\.io\/([a-z0-9-]+))"/g)) {
+    if (m[2] === 'www' || m[2] === 'static' || m[2] === 'itch') continue;
+    found.add(m[1]);
   }
+  return [...found];
 }
 
-function slugFrom(url) {
-  const parts = url.split('/').filter(Boolean);
-  return parts[parts.length - 1].toLowerCase().replace(/[^a-z0-9]+/g, '-');
+function jamLinks(html) {
+  const found = new Set();
+  for (const m of html.matchAll(/href="(\/jam\/([a-z0-9-]+))"/g)) found.add(m[1]);
+  return [...found];
 }
 
-function plainDescription(text, title) {
-  const clean = text
-    .replace(/\[[^\]]*\]/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-  const first = clean.split(/(?<=[.!?])\s/)[0] ?? '';
-  if (first.length >= 20) return first.length > 140 ? `${first.slice(0, 138).trim()}…` : first;
-  return `A free browser game called ${title}, playable on its itch.io page.`;
-}
+async function considerGame(pageUrl) {
+  if (kept.length >= MAX || Date.now() > STOP_AT) return;
+  if (seenPages.has(pageUrl)) return;
+  seenPages.add(pageUrl);
+  const html = await fetchPage(pageUrl);
+  if (!html) return;
+  stats.games += 1;
 
-function loadExisting() {
-  const games = JSON.parse(fs.readFileSync('data/games.json', 'utf8'));
-  const pool = fs.existsSync(path.join(OUT, 'pool.json'))
-    ? JSON.parse(fs.readFileSync(path.join(OUT, 'pool.json'), 'utf8'))
-    : [];
-  // Keep earlier runs: a second run adds to the file instead of replacing it.
-  const earlier = fs.existsSync(path.join(OUT, 'candidates-itch.json'))
-    ? JSON.parse(fs.readFileSync(path.join(OUT, 'candidates-itch.json'), 'utf8'))
-    : [];
-  const known = { repos: new Set(), urls: new Set(), slugs: new Set() };
-  for (const item of [...games, ...pool, ...earlier]) {
-    if (item.repo) known.repos.add(item.repo.replace(/\/+$/, '').toLowerCase());
-    const url = item.playUrl ?? item.homepage;
-    if (url) known.urls.add(url.replace(/\/+$/, '').toLowerCase());
-    if (item.slug) known.slugs.add(item.slug);
+  const titleRaw = html.match(/<h1[^>]*class="game_title"[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '';
+  const title = unescape(titleRaw.replace(/<[^>]+>/g, '').replace(/\s+by\s+.*$/i, '').trim());
+  const byLine = unescape((html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '').replace(/<[^>]+>/g, '').match(/\sby\s+(.+)$/i)?.[1] ?? '');
+  const author = (byLine || pageUrl.split('//')[1].split('.itch.io')[0]).trim();
+  // The play frame lives in a JSON string, where the slash is escaped.
+  const upload = html.match(/embed-upload\\?\/(\d+)/)?.[1] ?? '';
+  if (!title || !upload) {
+    stats.dead += 1;
+    return;
   }
-  known.earlier = earlier;
-  return known;
-}
-
-async function main() {
-  const known = loadExisting();
-
-  // 1. Collect game page URLs from the listing pages.
-  const pages = new Set();
-  for (const base of LISTINGS) {
-    for (let page = 1; page <= LIST_PAGES; page += 1) {
-      const url = page === 1 ? base : `${base}?page=${page}`;
-      const { status, html } = await get(url);
-      if (status !== 200) {
-        console.error(`listing ${url} -> ${status}`);
-        continue;
-      }
-      for (const link of gameLinkFromListing(html)) pages.add(link);
-      await sleep(1500);
-    }
-  }
-  console.error(`listing pages gave ${pages.size} game URLs`);
-
-  const queue = [...pages].slice(SKIP, SKIP + MAX_GAMES);
-  const candidates = [];
-  const rejects = { noLicence: 0, noEmbed: 0, duplicate: 0, unreadable: 0 };
-
-  for (const [index, url] of queue.entries()) {
-    // --skip lets a second run walk further down the same listing.
-    const { status, html } = await get(url);
-    await sleep(1500);
-    if (status !== 200 || html.length < 500) {
-      rejects.unreadable += 1;
-      continue;
-    }
-    if (!/game_drop/.test(html)) {
-      rejects.noEmbed += 1;
-      continue;
-    }
-    const text = stripTags(html);
-    let licence = licenceFrom(text);
-    const repo = repoFrom(html);
-    // No licence in the page text: ask GitHub for the repo's licence file.
-    if (!licence && repo) {
-      licence = await repoLicence(repo);
-    }
-    if (!licence && !repo) {
-      rejects.noLicence += 1;
-      continue;
-    }
-    const playUrl = url.replace(/\/+$/, '');
-    const slug = slugFrom(playUrl);
-    // Fan remakes of commercial games: a licence on the page does not make them free.
-    if (BLOCKED.has(slug) || REMAKES.test(titleFrom(html, playUrl))) {
-      rejects.blocked = (rejects.blocked || 0) + 1;
-      continue;
-    }
-    if (known.urls.has(playUrl.toLowerCase()) || known.slugs.has(slug)) {
-      rejects.duplicate += 1;
-      continue;
-    }
-    if (repo && known.repos.has(repo.toLowerCase())) {
-      rejects.duplicate += 1;
-      continue;
-    }
-    const title = titleFrom(html, playUrl);
-    candidates.push({
-      slug,
-      title,
-      repo,
-      licence: licence || 'see page',
-      homepage: playUrl,
-      playUrl,
-      description: plainDescription(descriptionFrom(html), title),
-      source: 'itch',
-    });
-    known.urls.add(playUrl.toLowerCase());
-    known.slugs.add(slug);
-    if (repo) known.repos.add(repo.toLowerCase());
-    if ((index + 1) % 10 === 0) console.error(`read ${index + 1}/${queue.length}, kept ${candidates.length}`);
-  }
-
-  console.error(
-    `queue ${queue.length}: kept ${candidates.length}, duplicate ${rejects.duplicate}, no licence/repo ${rejects.noLicence}, no HTML5 embed ${rejects.noEmbed}, unreadable ${rejects.unreadable}`,
-  );
-
-  if (DRY) {
-    console.error('--dry: nothing written');
-    for (const item of candidates.slice(0, 10)) {
-      console.log(`${item.slug} | ${item.licence} | ${item.playUrl} | ${item.title}`);
-    }
+  const playUrl = `https://itch.io/embed-upload/${upload}?color=333333`;
+  const titleKey = title.toLowerCase().replace(/[^a-z0-9]/g, '');
+  if (knownUrls.has(norm(playUrl)) || knownTitles.has(titleKey)) {
+    stats.duplicate += 1;
     return;
   }
 
-  const merged = [...known.earlier, ...candidates];
-  fs.writeFileSync(path.join(OUT, 'candidates-itch.json'), `${JSON.stringify(merged, null, 1)}\n`);
-  console.log(`candidates-itch.json: ${merged.length} (this run ${candidates.length})`);
+  const repoMatch = html.match(/href="(https:\/\/(?:github\.com|gitlab\.com|codeberg\.org)\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)(?:\/|\?|#|")/);
+  if (!repoMatch) {
+    stats.noRepo += 1;
+    return;
+  }
+  const repo = repoMatch[1].replace(/\.git$/, '');
+  const fullName = repo.replace(/^https:\/\/[^/]+\//, '');
+  if (!(fullName in progress.licences)) progress.licences[fullName] = await repoLicence(fullName);
+  const licence = licenceFromId(progress.licences[fullName]) ?? progress.licences[fullName];
+  if (!licence || !ALLOWED.has(licence)) {
+    stats.noLicence += 1;
+    return;
+  }
+
+  const description = unescape(
+    (html.match(/<div[^>]*class="[^"]*formatted_description[^"]*"[^>]*>([\s\S]*?)<\/div>/)?.[1] ?? '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim(),
+  ).slice(0, 280);
+
+  kept.push({
+    slug: slugOf(pageUrl, title),
+    title,
+    author,
+    repo,
+    licence,
+    itchPage: pageUrl,
+    homepage: playUrl,
+    playUrl,
+    description: description || `${title}, a free browser game on itch.io, by ${author}.`,
+    source: 'itch',
+  });
+  knownUrls.add(norm(playUrl));
+  knownTitles.add(titleKey);
+  knownAuthors.add(author.toLowerCase());
+  stats.kept += 1;
+  console.error(`kept ${kept.length}: ${title} by ${author} (${licence})`);
 }
 
-main();
+async function main() {
+  // 1. The free HTML5 tag, newest first.
+  for (let page = 1; page <= 8 && kept.length < MAX && Date.now() < STOP_AT; page += 1) {
+    const html = await fetchPage(`https://itch.io/games/free/tag-html5?page=${page}`);
+    if (!html) break;
+    const links = gameLinks(html);
+    console.error(`tag page ${page}: ${links.length} games, kept ${kept.length}`);
+    if (!links.length) break;
+    for (const link of links) {
+      if (kept.length >= MAX || Date.now() > STOP_AT) break;
+      await considerGame(link);
+    }
+  }
+
+  // 2. Jams, newest first, then each jam's HTML5 submissions.
+  if (kept.length < MAX && Date.now() < STOP_AT) {
+    const list = await fetchPage('https://itch.io/jams');
+    const jams = jamLinks(list).slice(0, 12);
+    console.error(`jams: ${jams.length}`);
+    for (const jam of jams) {
+      if (kept.length >= MAX || Date.now() > STOP_AT) break;
+      for (let page = 1; page <= 4 && kept.length < MAX && Date.now() < STOP_AT; page += 1) {
+        const html = await fetchPage(`https://itch.io${jam}/entries?tag=html5&page=${page}`);
+        if (!html) break;
+        const links = gameLinks(html);
+        console.error(`${jam} page ${page}: ${links.length} games, kept ${kept.length}`);
+        if (!links.length) break;
+        for (const link of links) {
+          if (kept.length >= MAX || Date.now() > STOP_AT) break;
+          await considerGame(link);
+        }
+      }
+    }
+  }
+  save();
+
+  console.log('requests', stats.pages, stats);
+  if (DRY) {
+    for (const c of kept.slice(0, 20)) console.log(`${c.slug} | ${c.licence} | ${c.playUrl}`);
+    console.log(`dry: would write ${kept.length}, wrote nothing`);
+    return;
+  }
+  fs.writeFileSync(path.join(OUT, 'candidates-itch.json'), `${JSON.stringify(kept, null, 1)}\n`);
+  console.log(`wrote ${path.join(OUT, 'candidates-itch.json')} with ${kept.length}`);
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exit(1);
+});
