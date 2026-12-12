@@ -1386,5 +1386,277 @@
  {
   "slug": "zombie-hunter",
   "reason": "blank frame (mean 0, spread 0)"
+ },
+ {
+  "slug": "aframe-physics-system",
+  "reason": "blank frame (mean 251, spread 1)"
+ },
+ {
+  "slug": "avg-core",
+  "reason": "blank frame (mean 218, spread 0)"
+ },
+ {
+  "slug": "babylon-mmd-viewer",
+  "reason": "blank frame (mean 152, spread 0)"
+ },
+ {
+  "slug": "babylonjsviewer",
+  "reason": "blank frame (mean 247, spread 3)"
+ },
+ {
+  "slug": "bgfx",
+  "reason": "blank frame (mean 178, spread 1)"
+ },
+ {
+  "slug": "bitbybit",
+  "reason": "blank frame (mean 41, spread 2)"
+ },
+ {
+  "slug": "cad-3d-viewer",
+  "reason": "blank frame (mean 243, spread 0)"
+ },
+ {
+  "slug": "cgajs",
+  "reason": "blank frame (mean 247, spread 2)"
+ },
+ {
+  "slug": "cientos",
+  "reason": "blank frame (mean 243, spread 0)"
+ },
+ {
+  "slug": "claude-shorts-skills",
+  "reason": "blank frame (mean 251, spread 0)"
+ },
+ {
+  "slug": "dark-strands",
+  "reason": "blank frame (mean 8, spread 1)"
+ },
+ {
+  "slug": "delixia",
+  "reason": "blank frame (mean 248, spread 1)"
+ },
+ {
+  "slug": "evajs",
+  "reason": "blank frame (mean 248, spread 0)"
+ },
+ {
+  "slug": "filament",
+  "reason": "blank frame (mean 232, spread 0)"
+ },
+ {
+  "slug": "flock",
+  "reason": "blank frame (mean 253, spread 0)"
+ },
+ {
+  "slug": "flux",
+  "reason": "blank frame (mean 0, spread 0)"
+ },
+ {
+  "slug": "hdri-to-cubemap",
+  "reason": "blank frame (mean 239, spread 0)"
+ },
+ {
+  "slug": "hedgehog-lab",
+  "reason": "blank frame (mean 255, spread 0)"
+ },
+ {
+  "slug": "holistic",
+  "reason": "blank frame (mean 43, spread 2)"
+ },
+ {
+  "slug": "img-auto-parallax",
+  "reason": "blank frame (mean 29, spread 2)"
+ },
+ {
+  "slug": "infinite-canvas-tutorial",
+  "reason": "blank frame (mean 222, spread 2)"
+ },
+ {
+  "slug": "instanced-mesh",
+  "reason": "blank frame (mean 5, spread 6)"
+ },
+ {
+  "slug": "jax-js",
+  "reason": "blank frame (mean 249, spread 2)"
+ },
+ {
+  "slug": "js-game-rendering-benchmark",
+  "reason": "blank frame (mean 70, spread 0)"
+ },
+ {
+  "slug": "k3d-jupyter",
+  "reason": "blank frame (mean 218, spread 1)"
+ },
+ {
+  "slug": "keras-js",
+  "reason": "blank frame (mean 243, spread 1)"
+ },
+ {
+  "slug": "kokomijs",
+  "reason": "blank frame (mean 251, spread 2)"
+ },
+ {
+  "slug": "l7",
+  "reason": "blank frame (mean 25, spread 2)"
+ },
+ {
+  "slug": "liquid-glass",
+  "reason": "blank frame (mean 241, spread 1)"
+ },
+ {
+  "slug": "lonboard",
+  "reason": "blank frame (mean 237, spread 1)"
+ },
+ {
+  "slug": "molstar",
+  "reason": "blank frame (mean 239, spread 2)"
+ },
+ {
+  "slug": "openglobus",
+  "reason": "blank frame (mean 11, spread 0)"
+ },
+ {
+  "slug": "openvgal",
+  "reason": "blank frame (mean 142, spread 1)"
+ },
+ {
+  "slug": "orionx",
+  "reason": "blank frame (mean 14, spread 2)"
+ },
+ {
+  "slug": "phy",
+  "reason": "blank frame (mean 0, spread 0)"
+ },
+ {
+  "slug": "pipes",
+  "reason": "blank frame (mean 1, spread 1)"
+ },
+ {
+  "slug": "plotlyjs",
+  "reason": "blank frame (mean 165, spread 3)"
+ },
+ {
+  "slug": "procedural-gl-js",
+  "reason": "blank frame (mean 243, spread 2)"
+ },
+ {
+  "slug": "proceduralterrains",
+  "reason": "blank frame (mean 6, spread 0)"
+ },
+ {
+  "slug": "react-particles-webgl",
+  "reason": "blank frame (mean 46, spread 2)"
+ },
+ {
+  "slug": "react-vertex",
+  "reason": "blank frame (mean 61, spread 1)"
+ },
+ {
+  "slug": "regl",
+  "reason": "blank frame (mean 19, spread 0)"
+ },
+ {
+  "slug": "screen-space-reflections",
+  "reason": "blank frame (mean 36, spread 0)"
+ },
+ {
+  "slug": "semantleumap",
+  "reason": "blank frame (mean 243, spread 1)"
+ },
+ {
+  "slug": "shader-skills",
+  "reason": "blank frame (mean 9, spread 0)"
+ },
+ {
+  "slug": "spawndevblazorjsbabylonjs6",
+  "reason": "blank frame (mean 255, spread 0)"
+ },
+ {
+  "slug": "supersplat",
+  "reason": "blank frame (mean 40, spread 0)"
+ },
+ {
+  "slug": "t5c",
+  "reason": "blank frame (mean 20, spread 0)"
+ },
+ {
+  "slug": "taro",
+  "reason": "blank frame (mean 254, spread 0)"
+ },
+ {
+  "slug": "tfjs-core",
+  "reason": "blank frame (mean 247, spread 2)"
+ },
+ {
+  "slug": "tfjs",
+  "reason": "blank frame (mean 247, spread 2)"
+ },
+ {
+  "slug": "thorvg",
+  "reason": "blank frame (mean 254, spread 0)"
+ },
+ {
+  "slug": "three-edge-projection",
+  "reason": "blank frame (mean 212, spread 0)"
+ },
+ {
+  "slug": "three-projected-material",
+  "reason": "blank frame (mean 167, spread 2)"
+ },
+ {
+  "slug": "three-spritetext",
+  "reason": "blank frame (mean 6, spread 3)"
+ },
+ {
+  "slug": "three-vue-tres",
+  "reason": "blank frame (mean 31, spread 1)"
+ },
+ {
+  "slug": "threeez",
+  "reason": "blank frame (mean 39, spread 3)"
+ },
+ {
+  "slug": "threeik",
+  "reason": "blank frame (mean 0, spread 0)"
+ },
+ {
+  "slug": "twigl",
+  "reason": "blank frame (mean 16, spread 0)"
+ },
+ {
+  "slug": "viber3d",
+  "reason": "blank frame (mean 250, spread 2)"
+ },
+ {
+  "slug": "visionary",
+  "reason": "blank frame (mean 6, spread 0)"
+ },
+ {
+  "slug": "vue-gl",
+  "reason": "blank frame (mean 252, spread 0)"
+ },
+ {
+  "slug": "walkinwallet",
+  "reason": "blank frame (mean 255, spread 0)"
+ },
+ {
+  "slug": "webgl-wind",
+  "reason": "blank frame (mean 8, spread 1)"
+ },
+ {
+  "slug": "webxr-measuring-tape",
+  "reason": "blank frame (mean 255, spread 0)"
+ },
+ {
+  "slug": "whatsmyagentdoing",
+  "reason": "blank frame (mean 34, spread 0)"
+ },
+ {
+  "slug": "xtermjs",
+  "reason": "blank frame (mean 111, spread 2)"
+ },
+ {
+  "slug": "yuka-babylonjs-examples",
+  "reason": "blank frame (mean 250, spread 1)"
  }
 ]

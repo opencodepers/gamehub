@@ -39,4 +39,17 @@ describe('screenshot decisions', () => {
       expect(row.reason.length).toBeGreaterThan(3);
     }
   });
+
+  it('has one row per slug and prints the totals', () => {
+    const seen = new Set<string>();
+    for (const row of rows) {
+      expect(seen.has(row.slug)).toBe(false);
+      seen.add(row.slug);
+    }
+    const count = (status: string) => rows.filter((row) => row.status === status).length;
+    console.log(
+      `screens: ok ${count('ok')}, recaptured ${count('recaptured')}, dropped ${count('dropped')}`,
+    );
+    expect(count('ok') + count('recaptured')).toBe(games.length);
+  });
 });
