@@ -79,11 +79,15 @@ export function useRoute(): Route {
     // is kept up to date while the reader scrolls, not read at the last moment.
     let frame = 0;
     let restoring = false;
+    // A page can take a moment to reach its full height, because the grid is
+    // windowed. Ignore the scrolls it makes while it settles, or the stored
+    // mark becomes that short height instead of where the reader was.
+    const settleUntil = performance.now() + 1600;
     const onScroll = () => {
       if (restoring || frame) return;
       frame = window.requestAnimationFrame(() => {
         frame = 0;
-        if (!restoring) rememberScroll(path.current, window.scrollY);
+        if (!restoring && performance.now() > settleUntil) rememberScroll(path.current, window.scrollY);
       });
     };
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -100,7 +104,7 @@ export function useRoute(): Route {
       const step = () => {
         window.scrollTo({ top: mark, left: 0, behavior: 'instant' as ScrollBehavior });
         tries += 1;
-        if (tries < 10 && Math.abs(window.scrollY - mark) > 2) {
+        if (tries < 30 && Math.abs(window.scrollY - mark) > 2) {
           id = window.requestAnimationFrame(step);
         } else {
           restoring = false;
