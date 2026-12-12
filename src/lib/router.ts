@@ -65,7 +65,7 @@ export function navigate(path: string): void {
 
 export function useRoute(): Route {
   const [route, setRoute] = useState<Route>(() => parsePath(window.location.hash));
-  const last = useRef<Route>(route);
+  const path = useRef(route.path);
 
   useEffect(() => {
     const onHashChange = () => setRoute(parsePath(window.location.hash));
@@ -74,29 +74,49 @@ export function useRoute(): Route {
   }, []);
 
   useEffect(() => {
-    const previous = last.current;
-    if (previous.path !== route.path) {
-      rememberScroll(previous.path, window.scrollY);
-      last.current = route;
-    }
+    path.current = route.path;
+    // The browser can move the page before this effect runs, so the position
+    // is kept up to date while the reader scrolls, not read at the last moment.
+    let frame = 0;
+    let restoring = false;
+    const onScroll = () => {
+      if (restoring || frame) return;
+      frame = window.requestAnimationFrame(() => {
+        frame = 0;
+        if (!restoring) rememberScroll(path.current, window.scrollY);
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
 
     const mark = savedScroll(route.path);
-    if (mark === null) {
+    if (mark === null || mark < 120) {
       window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
-      return;
+    } else {
+      // The grid is windowed, so the page grows as rows come back. Try a few
+      // frames until the browser can actually reach the stored position.
+      restoring = true;
+      let tries = 0;
+      let id = 0;
+      const step = () => {
+        window.scrollTo({ top: mark, left: 0, behavior: 'instant' as ScrollBehavior });
+        tries += 1;
+        if (tries < 10 && Math.abs(window.scrollY - mark) > 2) {
+          id = window.requestAnimationFrame(step);
+        } else {
+          restoring = false;
+        }
+      };
+      id = window.requestAnimationFrame(step);
+      return () => {
+        window.cancelAnimationFrame(id);
+        window.removeEventListener('scroll', onScroll);
+      };
     }
 
-    // The grid is windowed, so the page grows as rows come back. Try a few
-    // frames until the browser can actually reach the stored position.
-    let frame = 0;
-    let tries = 0;
-    const step = () => {
-      window.scrollTo({ top: mark, left: 0, behavior: 'instant' as ScrollBehavior });
-      tries += 1;
-      if (tries < 8 && Math.abs(window.scrollY - mark) > 2) frame = window.requestAnimationFrame(step);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      if (frame) window.cancelAnimationFrame(frame);
     };
-    frame = window.requestAnimationFrame(step);
-    return () => window.cancelAnimationFrame(frame);
   }, [route.path]);
 
   return route;

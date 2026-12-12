@@ -673,6 +673,7 @@ body {
   background: var(--surface);
   overflow: hidden;
   aspect-ratio: 16 / 9;
+  max-height: 54vh;
 }
 
 .game-stage img,
