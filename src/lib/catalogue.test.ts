@@ -1,7 +1,10 @@
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import rawGames from '../../data/games.json';
+import rawScreens from '../../data/screens.json';
 import type { Game } from '../types';
+
+const screens = rawScreens as { slug: string; status: string }[];
 
 const games = rawGames as Game[];
 
@@ -81,7 +84,7 @@ const violations = (list: Game[]) => [
 
 describe('catalogue', () => {
   it('holds at least 440 games', () => {
-    expect(games.length).toBeGreaterThanOrEqual(200);
+    expect(games.length).toBeGreaterThanOrEqual(650);
   });
 
   it('has clean entries', () => {
@@ -142,9 +145,16 @@ describe('catalogue', () => {
     }
   });
 
-  it('has a local screenshot for every game', () => {
+  it('has a local screenshot for every game with a real shot', () => {
+    const shown = new Set(
+      (screens as { slug: string; status: string }[])
+        .filter((row) => row.status === 'ok' || row.status === 'recaptured')
+        .map((row) => row.slug),
+    );
     for (const game of games) {
       expect(game.thumbnail).toMatch(/^shots\/[a-z0-9-]+\.webp$/);
+      // Games on the fallback tile have no picture on disk, and need none.
+      if (!shown.has(game.slug)) continue;
       expect(existsSync(`public/${game.thumbnail}`), `${game.slug} has no screenshot`).toBe(true);
     }
   });

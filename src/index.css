@@ -8,6 +8,7 @@
 @import './styles/controls.css';
 @import './styles/filters.css';
 @import './styles/cards.css';
+@import './styles/fallback.css';
 @import './styles/play.css';
 @import './styles/details.css';
 @import './styles/credits.css';

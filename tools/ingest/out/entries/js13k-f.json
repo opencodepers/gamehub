@@ -1,0 +1,211 @@
+[
+ {
+  "slug": "castlefire",
+  "title": "Castle Fire",
+  "pitch": "Light the candles on a Christmas tree before the timer runs out.",
+  "description": "A holiday puzzle where you pick ornaments and place them on a tree grid for points.",
+  "genre": "Puzzle",
+  "tags": [
+   "christmas",
+   "grid",
+   "timer",
+   "browser"
+  ],
+  "repo": "https://github.com/js13kGames/castlefire",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/castlefire",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "deadly-affection",
+  "title": "Deadly Affection",
+  "pitch": "Fly a small heart through a starfield and dodge what comes at you.",
+  "description": "A tiny arcade shooter set in space, played with one screen and one sprite.",
+  "genre": "Action",
+  "tags": [
+   "space",
+   "arcade",
+   "shooter",
+   "minimal"
+  ],
+  "repo": "https://github.com/js13kGames/deadly-affection",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/deadly-affection",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "death-game",
+  "title": "Death Game",
+  "pitch": "Pilot a ship in a small arena and shoot the waves that spawn around you.",
+  "description": "Twin-stick style arena shooting with an ammo meter and stage counter.",
+  "genre": "Action",
+  "tags": [
+   "arena",
+   "shooter",
+   "arcade",
+   "waves"
+  ],
+  "repo": "https://github.com/js13kGames/death-game",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/death-game",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "death-tournament",
+  "title": "Death Tournament",
+  "pitch": "Move squads of tiny units across a dark map and take the field.",
+  "description": "A small real-time strategy game played on a dark grid with unit squares.",
+  "genre": "Strategy",
+  "tags": [
+   "units",
+   "map",
+   "rts",
+   "dark"
+  ],
+  "repo": "https://github.com/js13kGames/death-tournament",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/death-tournament",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "domination",
+  "title": "Domination",
+  "pitch": "Paint more of the board than your rival before the match ends.",
+  "description": "A two-player territory game on a colour grid, scored as a percentage for each side.",
+  "genre": "Strategy",
+  "tags": [
+   "territory",
+   "two-player",
+   "board",
+   "score"
+  ],
+  "repo": "https://github.com/js13kGames/domination",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/domination",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "dodos-escaping-from-extinction",
+  "title": "Dodos Escaping from Extinction",
+  "pitch": "Guide dodos to safety before the timer ends.",
+  "description": "A timed rescue game on a green field with platforms and a saved-and-retry counter.",
+  "genre": "Puzzle",
+  "tags": [
+   "timed",
+   "rescue",
+   "platform",
+   "animals"
+  ],
+  "repo": "https://github.com/js13kGames/dodos-escaping-from-extinction",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/dodos-escaping-from-extinction",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "energy-drink",
+  "title": "Energy Drink",
+  "pitch": "Steer through a pipe maze and collect the letters that float in it.",
+  "description": "A dot-maze game with insects and letter pickups on a pipe-grid level.",
+  "genre": "Action",
+  "tags": [
+   "maze",
+   "collect",
+   "insects",
+   "arcade"
+  ],
+  "repo": "https://github.com/js13kGames/energy-drink",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/energy-drink",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "faraday-cage-rampage",
+  "title": "Faraday Cage Rampage",
+  "pitch": "Bounce around a handheld gadget and hit the targets before the clock runs out.",
+  "description": "An arcade game drawn like a grey hand-held, with a timer and on-screen controls.",
+  "genre": "Action",
+  "tags": [
+   "handheld",
+   "timer",
+   "arcade",
+   "retro"
+  ],
+  "repo": "https://github.com/js13kGames/faraday-cage-rampage",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/faraday-cage-rampage",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "fat-kids-on-trampoline",
+  "title": "Fat Kids on Trampoline",
+  "pitch": "Bounce a kid between trampolines and climb the level.",
+  "description": "A side-view bounce platformer with a magenta-and-cyan level and a lives counter.",
+  "genre": "Platformer",
+  "tags": [
+   "bounce",
+   "platformer",
+   "retro",
+   "jumping"
+  ],
+  "repo": "https://github.com/js13kGames/fat-kids-on-trampoline",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/fat-kids-on-trampoline",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "flip-flop",
+  "title": "Flip Flop",
+  "pitch": "Flip the field to match the dots and keep the character moving.",
+  "description": "A small grid game with a character on a green field and scattered dots.",
+  "genre": "Puzzle",
+  "tags": [
+   "grid",
+   "dots",
+   "minimal",
+   "puzzle"
+  ],
+  "repo": "https://github.com/js13kGames/flip-flop",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/flip-flop",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "force-of-elementals",
+  "title": "Force of Elementals",
+  "pitch": "Cast elemental attacks from the control pad against the wall of foes.",
+  "description": "An action game with a brick backdrop and four coloured elemental buttons.",
+  "genre": "Action",
+  "tags": [
+   "elements",
+   "action",
+   "controls",
+   "retro"
+  ],
+  "repo": "https://github.com/js13kGames/force-of-elementals",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/force-of-elementals",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ }
+]

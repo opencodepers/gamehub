@@ -1,0 +1,59 @@
+[
+ {
+  "slug": "kristal-quest",
+  "title": "Kristal Quest",
+  "pitch": "Jump across floating platforms above a lake of lava.",
+  "description": "A small pixel platformer: hop green ledges, dodge the drop and avoid the lava below.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "pixel",
+   "lava",
+   "side-scroller"
+  ],
+  "repo": "https://github.com/samme/kristal-quest",
+  "licence": "MIT",
+  "playUrl": "https://samme.github.io/kristal-quest",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "rubiks-cube",
+  "title": "Rubik Cube",
+  "pitch": "Turn a 3D Rubik cube face by face until each side is one colour.",
+  "description": "A three-dimensional Rubik cube you drag and turn in the browser, with every face in full colour.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "cube",
+   "3d",
+   "mouse"
+  ],
+  "repo": "https://github.com/pengfeiw/rubiks-cube",
+  "licence": "MIT",
+  "playUrl": "https://pengfeiw.github.io/rubiks-cube",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "space-truckers",
+  "title": "Space Truckers",
+  "pitch": "Drive a cargo hauler along a space track and keep the load.",
+  "description": "A three.js driving scene where you steer a big cargo rig over a looping track with a speedometer and map in view.",
+  "genre": "Simulation",
+  "tags": [
+   "driving",
+   "cargo",
+   "3d",
+   "truck"
+  ],
+  "repo": "https://github.com/jelster/space-truckers",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://space-truckers.com",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ }
+]

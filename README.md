@@ -10,7 +10,7 @@ in the tab or in a new one.
 
 ## What you get
 
-- **202 games**, each with a genre, tags, an SPDX licence, a source link and a real screenshot.
+- **652 games**, each with a genre, tags, an SPDX licence, a source link and a real screenshot.
 - **Eight genres with shareable URLs**, for example `#/genre/strategy` or `#/genre/board-cards`.
 - **Search** with `Ctrl K`, plus a Library and a Wishlist kept in `localStorage`.
 - **"Works in this tab"** filter for the games that allow framing; the rest open in a new tab.

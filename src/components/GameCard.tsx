@@ -2,6 +2,7 @@ import { useCollection } from '../collection';
 import { shotUrl } from '../lib/catalogue';
 import { genreSlug } from '../lib/filters';
 import { href } from '../lib/router';
+import { screenStatus } from '../lib/screens';
 import type { Game } from '../types';
 import { HeartButton } from './HeartButton';
 
@@ -10,19 +11,32 @@ export function GameCard({ game }: { game: Game }) {
   const { isPlayed, playCount } = useCollection();
   const played = isPlayed(game.slug);
   const times = playCount(game.slug);
+  const status = screenStatus(game.slug);
+  const fallback = status === 'menu';
 
   return (
     <article className="card">
-      <div className="thumb">
+      <div className={fallback ? 'thumb thumb-fallback' : 'thumb'}>
         <a className="card-link" href={to} aria-label={`Open ${game.title}`}>
-          <img
-            src={shotUrl(game)}
-            alt={`Screenshot of ${game.title}`}
-            loading="lazy"
-            decoding="async"
-            width={880}
-            height={495}
-          />
+          {fallback ? (
+            <span className="fallback-tile">
+              <span className="fallback-genre">{game.genre}</span>
+              <span className="fallback-title">{game.title}</span>
+              <span className="fallback-note">
+                <span className="fallback-dot" aria-hidden="true" />
+                starts with a menu
+              </span>
+            </span>
+          ) : (
+            <img
+              src={shotUrl(game)}
+              alt={`Screenshot of ${game.title}`}
+              loading="lazy"
+              decoding="async"
+              width={880}
+              height={495}
+            />
+          )}
         </a>
         {played && (
           <span className="played-badge" title={times > 1 ? `Opened ${times} times` : 'Opened before'}>
