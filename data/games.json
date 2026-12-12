@@ -14149,6 +14149,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "laserwyrm",
+    "title": "LaserWyrm",
+    "pitch": "A take on Snake, made for Ludum Dare",
+    "description": "A take on Snake, made for Ludum Dare. Open source under AGPL-3.0-or-later by sheaksadi, with the code in its own repository.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "short",
+      "arcade"
+    ],
+    "repo": "https://github.com/sheaksadi/laserwyrm",
+    "licence": "AGPL-3.0-or-later",
+    "playUrl": "https://laserwyrm.sadi.dev",
+    "embed": true,
+    "thumbnail": "shots/laserwyrm.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-12"
+  },
+  {
     "slug": "last-stand",
     "title": "Last Stand",
     "pitch": "Survive the waves, then bank or risk your loot.",

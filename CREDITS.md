@@ -4,7 +4,7 @@ GameHub is a catalogue. Every game here was made by other people and stays under
 The table lists each game with the licence recorded in `data/games.json` and the source repository.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 1433.
+Games: 1434.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -696,6 +696,7 @@ Games: 1433.
 | Lambdahack.github.io | BSD-3-Clause | [LambdaHack/lambdahack.github.io](https://github.com/LambdaHack/lambdahack.github.io) |
 | Laser Pointer Cat | MIT | [js13kGames/laser-pointer-cat](https://github.com/js13kGames/laser-pointer-cat) |
 | Lasergrid | MIT | [js13kGames/lasergrid](https://github.com/js13kGames/lasergrid) |
+| LaserWyrm | AGPL-3.0-or-later | [sheaksadi/laserwyrm](https://github.com/sheaksadi/laserwyrm) |
 | Last Stand | MIT | [VictorZakharov/last-stand](https://github.com/VictorZakharov/last-stand) |
 | Last Unicorn | MIT | [js13kGames/last-unicorn](https://github.com/js13kGames/last-unicorn) |
 | Last Viking | MIT | [sacerdev/last-viking](https://github.com/sacerdev/last-viking) |

@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "slug": "laserwyrm",
+  "title": "LaserWyrm",
+  "pitch": "You’ve probably played “Snake” or some version of it as a kid (if you didn't well you are kinda in the correct",
+  "description": "You’ve probably played “Snake” or some version of it as a kid (if you didn't well you are kinda in the correct place). So this is just my take on snake. A Ludum Dare entry by sheaksadi, open source under AGPL-3.0-or-later.",
+  "genre": "Action",
+  "tags": [
+   "action",
+   "short",
+   "arcade"
+  ],
+  "repo": "https://github.com/sheaksadi/laserwyrm",
+  "licence": "AGPL-3.0-or-later",
+  "author": "sheaksadi",
+  "playUrl": "https://laserwyrm.sadi.dev",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ }
+]

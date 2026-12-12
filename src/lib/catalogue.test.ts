@@ -43,6 +43,13 @@ const LICENCES = new Set([
   'LGPL-2.1-only',
   'LGPL-3.0-only',
   'AGPL-3.0-only',
+  // "or later" is a different SPDX id, not a looser one: the code bases that
+  // state it are open source under the same family of licences.
+  'GPL-2.0-or-later',
+  'GPL-3.0-or-later',
+  'LGPL-2.1-or-later',
+  'LGPL-3.0-or-later',
+  'AGPL-3.0-or-later',
 ]);
 
 const GENRES = new Set([

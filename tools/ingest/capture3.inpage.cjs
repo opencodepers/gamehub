@@ -125,7 +125,7 @@ async function reasonFor(page, sawCanvas) {
   return 'static menu';
 }
 
-module.exports = async function capture3({ context, games, concurrency = MAX_PAGES, budgetMs = 80000, patient = false, force = false, fastReject = false, cleanup = false, batch = Infinity, note = '' }) {
+module.exports = async function capture3({ context, games, concurrency = MAX_PAGES, budgetMs = 80000, patient = false, force = false, fastReject = false, cleanup = false, batch = Infinity, gapMs = 0, note = '' }) {
   // A page whose close() hangs leaves a tab behind, and enough of them wedge
   // the whole browser connection. Sweep them before and after every run.
   async function sweep() {
@@ -177,7 +177,12 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
       // whole run, because an overrun kills the browser and leaks the tabs.
       const one = (async () => {
         try {
-          await page.goto(game.playUrl, { waitUntil: patient ? 'load' : 'domcontentloaded', timeout: patient ? 20000 : force ? 6000 : 9000 });
+          // A gap between tab loads keeps a slow host (itch.io) from answering
+          // 429 to every page in the batch.
+          if (gapMs) await sleep(gapMs);
+          // patient: the page may keep loading trackers for ever, so stop at DOM
+          // ready and give the game area 20 s to draw instead.
+          await page.goto(game.playUrl, { waitUntil: 'domcontentloaded', timeout: patient ? 20000 : force ? 6000 : 9000 });
           // Fast reject: 8 s to show a game area or a start control, else stop
           // here. The noisy sources are full of docs pages and portfolios, and
           // a full capture on those wastes the whole batch.
@@ -205,7 +210,7 @@ module.exports = async function capture3({ context, games, concurrency = MAX_PAG
             }
           }
           // Wait for a canvas or a game frame to paint, not for a fixed timer.
-          for (let i = 0; i < (patient ? 10 : force ? 3 : 5); i += 1) {
+          for (let i = 0; i < (patient ? 40 : force ? 3 : 5); i += 1) {
             sawCanvas = await page.evaluate(() => {
               const own = [...document.querySelectorAll('canvas')].some((c) => c.width > 60 && c.height > 40);
               const framed = [...document.querySelectorAll('iframe')].length > 0;
