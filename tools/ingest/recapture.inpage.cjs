@@ -81,9 +81,11 @@ async function shoot(tab, slug) {
   }
 }
 
-module.exports = async function recapture({ context, slugs, concurrency = 4, budgetMs = 85000 }) {
+module.exports = async function recapture({ context, slugs, pairs, concurrency = 4, budgetMs = 85000 }) {
   const games = JSON.parse(fs.readFileSync(path.join(REPO, 'data/games.json'), 'utf8'));
   const byslug = new Map(games.map((g) => [g.slug, g]));
+  // `pairs` covers candidates that are not in the catalogue yet.
+  for (const p of pairs ?? []) byslug.set(p.slug, { slug: p.slug, playUrl: p.url });
   const done = loadDone();
   const queue = slugs.filter((s) => !done.has(s) && byslug.has(s));
   const started = Date.now();
@@ -99,7 +101,11 @@ module.exports = async function recapture({ context, slugs, concurrency = 4, bud
       try {
         // Reuse one tab per worker: opening a new page per game leaves tabs
         // behind when a frozen page ignores close(), and that floods the browser.
-        if (!tab) tab = await context.newPage();
+        if (!tab) {
+          tab = await context.newPage();
+          // Jam games pop alert() on load; an unhandled dialog kills the run.
+          tab.on('dialog', (d) => d.dismiss().catch(() => {}));
+        }
         await tab.goto(game.playUrl, { waitUntil: 'domcontentloaded', timeout: 9000 });
         await sleep(1500);
         await pressStart(tab);

@@ -1,0 +1,382 @@
+[
+ {
+  "slug": "scroll-run",
+  "title": "Scroll Run",
+  "pitch": "Run and scroll through a red track, banking points at each checkpoint.",
+  "description": "A js13kGames 2019 runner by @bartaz. Keep moving and collect score as the track scrolls past.",
+  "genre": "Action",
+  "tags": [
+   "runner",
+   "js13k",
+   "score",
+   "one-button"
+  ],
+  "repo": "https://github.com/js13kGames/scroll-run",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/scroll-run",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "server-rider-vr",
+  "title": "Server Rider VR",
+  "pitch": "Ride through a server room in first person and keep the data flowing.",
+  "description": "A js13kGames 2020 entry by @vaneenige, played in a first-person view inside a machine.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "first-person",
+   "vr",
+   "arcade"
+  ],
+  "repo": "https://github.com/js13kGames/server-rider-vr",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/server-rider-vr",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "silly-goose-and-moose",
+  "title": "Silly Goose and Moose",
+  "pitch": "Guide a goose and a moose across a green field.",
+  "description": "A js13kGames 2014 entry by @christoffee with simple movement and a field to cross.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "arcade",
+   "animals",
+   "retro"
+  ],
+  "repo": "https://github.com/js13kGames/silly-goose-and-moose",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/silly-goose-and-moose",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "skull-ocean",
+  "title": "Skull Ocean",
+  "pitch": "Sail an ocean of skulls and stay afloat.",
+  "description": "A js13kGames 2022 entry by @Platane with a rendered field of skulls to cross.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "ocean",
+   "arcade",
+   "survival"
+  ],
+  "repo": "https://github.com/js13kGames/skull-ocean",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/skull-ocean",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "soul-not-found",
+  "title": "Soul Not Found",
+  "pitch": "Fight through stages and keep your hearts.",
+  "description": "A js13kGames 2020 entry by @MartinTale with staged rooms and a health bar.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "stage",
+   "health",
+   "arcade"
+  ],
+  "repo": "https://github.com/js13kGames/soul-not-found",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/soul-not-found",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "soyuz-404",
+  "title": "Soyuz 404",
+  "pitch": "Pilot a satellite over a map and complete the mission.",
+  "description": "A js13kGames 2020 entry by @markusfisch about a lost spacecraft.",
+  "genre": "Simulation",
+  "tags": [
+   "js13k",
+   "space",
+   "satellite",
+   "map"
+  ],
+  "repo": "https://github.com/js13kGames/soyuz-404",
+  "licence": "Unlicense",
+  "playUrl": "https://play.js13kgames.com/soyuz-404",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "spacewrecked",
+  "title": "Spacewrecked",
+  "pitch": "Explore a voxel space wreck and find your way out.",
+  "description": "A js13kGames 2017 entry by @sorskoot built from blocks in a small 3D world.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "voxel",
+   "space",
+   "explore"
+  ],
+  "repo": "https://github.com/js13kGames/spacewrecked",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/spacewrecked",
+  "embed": true,
+  "year": 2017,
+  "players": "single"
+ },
+ {
+  "slug": "spacing-guild",
+  "title": "Spacing Guild",
+  "pitch": "Aim at the target ring and hold the line.",
+  "description": "A js13kGames 2021 entry by @robertocapuano with a single target to hit.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "aim",
+   "target",
+   "minimal"
+  ],
+  "repo": "https://github.com/js13kGames/spacing-guild",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/spacing-guild",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "star-crasher",
+  "title": "Star-Crasher",
+  "pitch": "Fly a ship through a dark field and dodge what comes.",
+  "description": "A js13kGames 2018 entry by @Lukenickerson set in open space.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "space",
+   "ship",
+   "dodge"
+  ],
+  "repo": "https://github.com/js13kGames/star-crasher",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/star-crasher",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "swimming-with-sharks",
+  "title": "Swimming With Sharks",
+  "pitch": "Swim through blue water and keep away from the sharks.",
+  "description": "A js13kGames 2022 entry by @markusfisch with a swimmer in open water.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "water",
+   "sharks",
+   "survival"
+  ],
+  "repo": "https://github.com/js13kGames/swimming-with-sharks",
+  "licence": "Unlicense",
+  "playUrl": "https://play.js13kgames.com/swimming-with-sharks",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "the-high-cost-of-life",
+  "title": "The High Cost Of Life",
+  "pitch": "Climb a chain and keep your balance as the level shifts.",
+  "description": "A js13kGames 2022 entry by @robertocapuano with a vertical field to climb.",
+  "genre": "Platformer",
+  "tags": [
+   "js13k",
+   "climb",
+   "chain",
+   "balance"
+  ],
+  "repo": "https://github.com/js13kGames/the-high-cost-of-life",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/the-high-cost-of-life",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "the-line",
+  "title": "The Line",
+  "pitch": "Move a purple cube through a white room to the exit.",
+  "description": "A js13kGames 2018 entry by @Juankz built as a small first-person puzzle room.",
+  "genre": "Puzzle",
+  "tags": [
+   "js13k",
+   "cube",
+   "room",
+   "first-person"
+  ],
+  "repo": "https://github.com/js13kGames/the-line",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/the-line",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "the-unlucky-king",
+  "title": "The Unlucky King",
+  "pitch": "Guide a small king across a brick level to the flag.",
+  "description": "A js13kGames entry by @Iftahh with a side-view level and a goal to reach.",
+  "genre": "Platformer",
+  "tags": [
+   "js13k",
+   "king",
+   "level",
+   "side-view"
+  ],
+  "repo": "https://github.com/js13kGames/the-unlucky-king",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/the-unlucky-king",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "theos-escape",
+  "title": "Theo's Escape",
+  "pitch": "Find the open door and get out of the room.",
+  "description": "A js13kGames 2016 entry by @tricsi set in a small room with a way out.",
+  "genre": "Puzzle",
+  "tags": [
+   "js13k",
+   "escape",
+   "room",
+   "puzzle"
+  ],
+  "repo": "https://github.com/js13kGames/theos-escape",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/theos-escape",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "tir",
+  "title": "Tir",
+  "pitch": "Cross a night sky with a moon in view.",
+  "description": "A js13kGames 2021 entry by @vivianeasley with a dark field and a single light.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "night",
+   "space",
+   "minimal"
+  ],
+  "repo": "https://github.com/js13kGames/tir",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/tir",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "wifihunt",
+  "title": "WiFiHunt",
+  "pitch": "Drive a road from above and hunt for open networks.",
+  "description": "A js13kGames 2018 entry by @shreyasminocha with a top-down road and bushes.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "top-down",
+   "driving",
+   "wifi"
+  ],
+  "repo": "https://github.com/js13kGames/wifihunt",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/wifihunt",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "wind-rider",
+  "title": "Wind Rider",
+  "pitch": "Ride a bike down a road and stay off both edges.",
+  "description": "A js13kGames 2014 entry by @kevadsett with wind and a narrow road.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "bike",
+   "road",
+   "wind"
+  ],
+  "repo": "https://github.com/js13kGames/wind-rider",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/wind-rider",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "winwin",
+  "title": "WinWin",
+  "pitch": "Match the diamonds on a dark board.",
+  "description": "A js13kGames 2020 entry by @foumart with a board of blue and red tiles.",
+  "genre": "Puzzle",
+  "tags": [
+   "js13k",
+   "board",
+   "match",
+   "tiles"
+  ],
+  "repo": "https://github.com/js13kGames/winwin",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/winwin",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "witchcup1276",
+  "title": "WitchCup1276",
+  "pitch": "Move across a green field and take the cup.",
+  "description": "A js13kGames 2023 entry by @DerBenniBanni with a field and characters in view.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "field",
+   "characters",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/witchcup1276",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/witchcup1276",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "yoyo-haku-pool",
+  "title": "YoYo Haku Pool",
+  "pitch": "Bounce around a walled pool and keep the ball in play.",
+  "description": "A js13kGames 2022 entry by @felladrin with a green pool and red walls.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "pool",
+   "ball",
+   "walls"
+  ],
+  "repo": "https://github.com/js13kGames/yoyo-haku-pool",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/yoyo-haku-pool",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ }
+]

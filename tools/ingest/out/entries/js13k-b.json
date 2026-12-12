@@ -1,0 +1,439 @@
+[
+ {
+  "slug": "cybergrid-13",
+  "title": "Cybergrid 13",
+  "pitch": "Hack a glowing city grid by rewriting the code blocks that hold it.",
+  "description": "A js13kGames 2016 entry by @invadium. You move through a neon grid of code and city blocks.",
+  "genre": "Puzzle",
+  "tags": [
+   "hacking",
+   "neon",
+   "grid",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/cybergrid-13",
+  "licence": "Apache-2.0",
+  "playUrl": "https://play.js13kgames.com/cybergrid-13",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "deaths-apprentice",
+  "title": "Death's Apprentice",
+  "pitch": "Sneak through a dark dungeon as Death's apprentice.",
+  "description": "A js13kGames 2022 entry by @DerBenniBanni. A dark first-person dungeon with a small figure and a hint line.",
+  "genre": "Action",
+  "tags": [
+   "dungeon",
+   "dark",
+   "first-person",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/deaths-apprentice",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/deaths-apprentice",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "desrever1",
+  "title": "Desrever",
+  "pitch": "Slide a green block across a pale grid to reach the goal.",
+  "description": "A js13kGames 2015 entry by @ishg. A small grid puzzle with a single moving block.",
+  "genre": "Puzzle",
+  "tags": [
+   "grid",
+   "puzzle",
+   "minimal",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/desrever1",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/desrever1",
+  "embed": true,
+  "year": 2015,
+  "players": "single"
+ },
+ {
+  "slug": "dewdrop-farm",
+  "title": "Dewdrop Farm",
+  "pitch": "Plant, buy and sell crops on a small green farm.",
+  "description": "A js13kGames 2020 entry by @onefrankguy. Farm plots with buy, sell and info buttons.",
+  "genre": "Simulation",
+  "tags": [
+   "farming",
+   "economy",
+   "pixel",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/dewdrop-farm",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/dewdrop-farm",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "digger",
+  "title": "Digger",
+  "pitch": "Dig through a tile map to find the way out.",
+  "description": "A js13kGames 2015 entry by @Floriaen. A small tile map with a character and diggable ground.",
+  "genre": "Puzzle",
+  "tags": [
+   "tiles",
+   "digging",
+   "retro",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/digger",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/digger",
+  "embed": true,
+  "year": 2015,
+  "players": "single"
+ },
+ {
+  "slug": "do-not-look-back",
+  "title": "Do Not Look Back!",
+  "pitch": "Outdraw bandits in a western shoot-out against the clock.",
+  "description": "A js13kGames 2019 entry by @herebefrogs. Time and shot counters sit over a western scene.",
+  "genre": "Action",
+  "tags": [
+   "western",
+   "shooter",
+   "timer",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/do-not-look-back",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/do-not-look-back",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "eaaito",
+  "title": "EAAITO",
+  "pitch": "Move a purple dot across a checkered board.",
+  "description": "A js13kGames 2018 entry by @inlbe. A checkered field with a single purple token.",
+  "genre": "Puzzle",
+  "tags": [
+   "grid",
+   "minimal",
+   "abstract",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/eaaito",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/eaaito",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "escape-the-pit",
+  "title": "Escape the Pit",
+  "pitch": "Guide an arrow through a grid of coloured cells to the exit.",
+  "description": "A js13kGames 2014 entry by @mvasilkov. A grid board with an arrow and coloured goal cells.",
+  "genre": "Puzzle",
+  "tags": [
+   "grid",
+   "maze",
+   "minimal",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/escape-the-pit",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/escape-the-pit",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "explorer-camp",
+  "title": "Explorer Camp",
+  "pitch": "Walk a maze of green hedges to find the camp.",
+  "description": "A js13kGames 2017 entry by @acamara. A top-down hedge maze with a character and a camp marker.",
+  "genre": "Puzzle",
+  "tags": [
+   "maze",
+   "top-down",
+   "exploration",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/explorer-camp",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/explorer-camp",
+  "embed": true,
+  "year": 2017,
+  "players": "single"
+ },
+ {
+  "slug": "fall-down",
+  "title": "Fall Down",
+  "pitch": "Keep the meter up as the score climbs.",
+  "description": "A js13kGames 2022 entry by @WMAR-9. Bars, a score counter and a meter fill the screen.",
+  "genre": "Action",
+  "tags": [
+   "arcade",
+   "score",
+   "fast",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/fall-down",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/fall-down",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "falling-down",
+  "title": "Falling Down",
+  "pitch": "Dodge falling bars and white orbs on an orange field.",
+  "description": "A js13kGames 2015 entry by @oatbeer. A bright orange arena with red bars and drifting orbs.",
+  "genre": "Action",
+  "tags": [
+   "dodge",
+   "arcade",
+   "orange",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/falling-down",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/falling-down",
+  "embed": true,
+  "year": 2015,
+  "players": "single"
+ },
+ {
+  "slug": "far-from-ground-control",
+  "title": "Far From Ground Control",
+  "pitch": "Keep the red sphere in play and beat the high score.",
+  "description": "A js13kGames 2021 entry by @fizba. A red polygonal sphere on black with a high-score counter.",
+  "genre": "Action",
+  "tags": [
+   "arcade",
+   "sphere",
+   "score",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/far-from-ground-control",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/far-from-ground-control",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "felicity-and-the-fifth-element-love",
+  "title": "Felicity and the Fifth Element: Love",
+  "pitch": "Jump platforms as Felicity and collect the LOVE sign.",
+  "description": "A js13kGames 2014 entry by @madmarcel. A side-scrolling platform level with a LOVE sign.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "love",
+   "retro",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/felicity-and-the-fifth-element-love",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://play.js13kgames.com/felicity-and-the-fifth-element-love",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "fill-in-4",
+  "title": "Fill in 4",
+  "pitch": "Fill the grid with coloured blocks and press Validate.",
+  "description": "A js13kGames entry by @ringanta. A white board with yellow and blue blocks and validate and clear buttons.",
+  "genre": "Puzzle",
+  "tags": [
+   "blocks",
+   "grid",
+   "logic",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/fill-in-4",
+  "licence": "Apache-2.0",
+  "playUrl": "https://play.js13kgames.com/fill-in-4",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "flow-of-four",
+  "title": "Flow of Four",
+  "pitch": "Guide a purple figure through a night scene.",
+  "description": "A js13kGames 2020 entry by @SubZtep. A dark scene with a purple character and a small HUD.",
+  "genre": "Action",
+  "tags": [
+   "night",
+   "character",
+   "moody",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/flow-of-four",
+  "licence": "Unlicense",
+  "playUrl": "https://play.js13kgames.com/flow-of-four",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "fly-south",
+  "title": "Fly South",
+  "pitch": "Fly down a bright corridor and follow the on-screen prompts.",
+  "description": "A js13kGames 2017 entry by @jaller94. A first-person corridor with large text prompts.",
+  "genre": "Action",
+  "tags": [
+   "first-person",
+   "corridor",
+   "flight",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/fly-south",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/fly-south",
+  "embed": true,
+  "year": 2017,
+  "players": "single"
+ },
+ {
+  "slug": "gip-desrever",
+  "title": "Gip Desrever",
+  "pitch": "Spin the numbered wheel and land on a winning slot.",
+  "description": "A js13kGames 2015 entry by @serglider. A brown roulette wheel with numbered segments.",
+  "genre": "Board & Cards",
+  "tags": [
+   "wheel",
+   "chance",
+   "numbers",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/gip-desrever",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/gip-desrever",
+  "embed": true,
+  "year": 2015,
+  "players": "single"
+ },
+ {
+  "slug": "glitch-cube",
+  "title": "Glitch Cube",
+  "pitch": "Turn a giant coloured cube until every face matches.",
+  "description": "A js13kGames 2016 entry by @andyps. A large multi-coloured cube puzzle on a white field.",
+  "genre": "Puzzle",
+  "tags": [
+   "cube",
+   "colours",
+   "3d",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/glitch-cube",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/glitch-cube",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "glitchcon",
+  "title": "Glitchcon",
+  "pitch": "Collect numbered orbs in a dark arena.",
+  "description": "A js13kGames 2016 entry by @pachacamac. Numbered circles float on a black field.",
+  "genre": "Action",
+  "tags": [
+   "orbs",
+   "dark",
+   "arcade",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/glitchcon",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/glitchcon",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "glitched-15",
+  "title": "Glitched 15",
+  "pitch": "Slide the numbered tiles back into order.",
+  "description": "A js13kGames 2016 entry by @serglider. A four by four sliding tile puzzle.",
+  "genre": "Puzzle",
+  "tags": [
+   "sliding",
+   "numbers",
+   "classic",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/glitched-15",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/glitched-15",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "go-forth-and-conquer",
+  "title": "Go Forth and Conquer",
+  "pitch": "Run and jump across a green platform level.",
+  "description": "A js13kGames 2023 entry by @Hambo3. A side-view platform level with grass and a character.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "pixel",
+   "jump",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/go-forth-and-conquer",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/go-forth-and-conquer",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "hels-trial",
+  "title": "Hel's Trial",
+  "pitch": "Fight through a dungeon as a small hero.",
+  "description": "A js13kGames 2022 entry by @sebadorn. A dungeon room with a character, enemies and a HUD.",
+  "genre": "Action",
+  "tags": [
+   "dungeon",
+   "roguelike",
+   "pixel",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/hels-trial",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/hels-trial",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "highway-404",
+  "title": "Highway 404",
+  "pitch": "Steer a car down a highway and collect teapots.",
+  "description": "A js13kGames 2020 entry by @herebefrogs. A road with a car, teapots and steering prompts.",
+  "genre": "Action",
+  "tags": [
+   "driving",
+   "arcade",
+   "road",
+   "js13k"
+  ],
+  "repo": "https://github.com/js13kGames/highway-404",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/highway-404",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ }
+]

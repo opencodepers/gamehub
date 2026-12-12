@@ -1,0 +1,268 @@
+[
+ {
+  "slug": "humwin-darbold",
+  "title": "Humwin & Darbold",
+  "pitch": "Walk two small characters through a purple world of palm trees.",
+  "description": "A js13kGames 2021 entry by Markus Fisch. You move a little figure across a purple landscape and meet the other character.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "walking",
+   "pixel",
+   "explore"
+  ],
+  "repo": "https://github.com/js13kGames/humwin-darbold",
+  "licence": "Unlicense",
+  "playUrl": "https://play.js13kgames.com/humwin-darbold",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "invoke-the-code",
+  "title": "Invoke the Code",
+  "pitch": "Line up glowing orbs in a dark arena.",
+  "description": "A js13kGames 2018 entry by Candelibas. Small coloured orbs move across a dark field while you steer your own.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "arcade",
+   "orbs",
+   "reflex"
+  ],
+  "repo": "https://github.com/js13kGames/invoke-the-code",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/invoke-the-code",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "keep-them-off-the-line",
+  "title": "Keep Them Off the Line",
+  "pitch": "Hold a green line against waves of incoming shapes.",
+  "description": "A js13kGames 2018 entry by Gabboraron. You defend a line on a green field from shapes that push toward it.",
+  "genre": "Strategy",
+  "tags": [
+   "js13k",
+   "defence",
+   "waves",
+   "minimal"
+  ],
+  "repo": "https://github.com/js13kGames/keep-them-off-the-line",
+  "licence": "MPL-2.0",
+  "playUrl": "https://play.js13kgames.com/keep-them-off-the-line",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "lost-in-the-maze",
+  "title": "Lost in the Maze",
+  "pitch": "Find your way out of a red grid maze.",
+  "description": "A js13kGames 2017 entry by Joao B. Pereira. A first-person grid maze in red and black that you walk through.",
+  "genre": "Puzzle",
+  "tags": [
+   "js13k",
+   "maze",
+   "first-person",
+   "grid"
+  ],
+  "repo": "https://github.com/js13kGames/lost-in-the-maze",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/lost-in-the-maze",
+  "embed": true,
+  "year": 2017,
+  "players": "single"
+ },
+ {
+  "slug": "marco",
+  "title": "Marco...?",
+  "pitch": "Explore a low-poly castle world from above.",
+  "description": "A js13kGames 2023 entry by Lynchbyte. A small 3D castle with towers, flags and a bridge to cross.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "3d",
+   "explore",
+   "castle"
+  ],
+  "repo": "https://github.com/js13kGames/marco",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/marco",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "milehigh",
+  "title": "MileHigh",
+  "pitch": "Climb a tiled tower and keep your score rising.",
+  "description": "A js13kGames entry by Brian Gershon and others. A side-scrolling tile level with a score counter in the corner.",
+  "genre": "Platformer",
+  "tags": [
+   "js13k",
+   "platformer",
+   "tiles",
+   "score"
+  ],
+  "repo": "https://github.com/js13kGames/milehigh",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/milehigh",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "mongol-march",
+  "title": "Mongol March",
+  "pitch": "March an army across a side-view battlefield.",
+  "description": "A js13kGames 2023 entry by Leo Kuo. Units advance across a wide field while a small panel tracks your force.",
+  "genre": "Strategy",
+  "tags": [
+   "js13k",
+   "army",
+   "battle",
+   "side-view"
+  ],
+  "repo": "https://github.com/js13kGames/mongol-march",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/mongol-march",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "necromancers-dungeon",
+  "title": "Necromancer's Dungeon",
+  "pitch": "Move a party through a tiled dungeon full of foes.",
+  "description": "A js13kGames 2022 entry by Svntax. A grid dungeon with characters, monsters and treasure on each screen.",
+  "genre": "RPG",
+  "tags": [
+   "js13k",
+   "dungeon",
+   "tiles",
+   "turn-based"
+  ],
+  "repo": "https://github.com/js13kGames/necromancers-dungeon",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/necromancers-dungeon",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "one-punch-1000-demons",
+  "title": "One Punch 1000 Demons",
+  "pitch": "Punch your way through a thousand demons.",
+  "description": "A js13kGames 2021 entry by Smiley405. A side-view arena where you fight demons and watch a kill counter climb.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "fighting",
+   "arena",
+   "counter"
+  ],
+  "repo": "https://github.com/js13kGames/one-punch-1000-demons",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/one-punch-1000-demons",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "pirates-of-the-glitchy-sea",
+  "title": "Pirates of the Glitchy Sea",
+  "pitch": "Sail an isometric sea and dodge the glitches.",
+  "description": "A js13kGames 2016 entry by Veu. An isometric green board where your ship moves between tiles.",
+  "genre": "Strategy",
+  "tags": [
+   "js13k",
+   "isometric",
+   "ships",
+   "sea"
+  ],
+  "repo": "https://github.com/js13kGames/pirates-of-the-glitchy-sea",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/pirates-of-the-glitchy-sea",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "projection",
+  "title": "Projection",
+  "pitch": "Turn a 3D block puzzle until the shape fits.",
+  "description": "A js13kGames 2019 entry by Rojul. A cube of coloured tiles that you rotate to match a target.",
+  "genre": "Puzzle",
+  "tags": [
+   "js13k",
+   "3d",
+   "blocks",
+   "rotate"
+  ],
+  "repo": "https://github.com/js13kGames/projection",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/projection",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "protect-the-base",
+  "title": "Protect The Base",
+  "pitch": "Guard a brick base from incoming shots.",
+  "description": "A js13kGames entry by Zhc1289. A white field with a brick wall and a projectile you must keep away.",
+  "genre": "Action",
+  "tags": [
+   "js13k",
+   "defence",
+   "minimal",
+   "arcade"
+  ],
+  "repo": "https://github.com/js13kGames/protect-the-base",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/protect-the-base",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "reversed-the-game",
+  "title": "Reversed: The Game",
+  "pitch": "Run a tiled level as a grumpy ASCII character.",
+  "description": "A js13kGames 2015 entry by M. Vasilkov. A side-scrolling tile level with platforms, spikes and a character to steer.",
+  "genre": "Platformer",
+  "tags": [
+   "js13k",
+   "platformer",
+   "tiles",
+   "retro"
+  ],
+  "repo": "https://github.com/js13kGames/reversed-the-game",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/reversed-the-game",
+  "embed": true,
+  "year": 2015,
+  "players": "single"
+ },
+ {
+  "slug": "run-run-run",
+  "title": "Run, Run... RUN!",
+  "pitch": "Run a small green figure across a blank level.",
+  "description": "A js13kGames entry by Sgq995. A side-view level with a green character and platforms to cross.",
+  "genre": "Platformer",
+  "tags": [
+   "js13k",
+   "runner",
+   "minimal",
+   "platformer"
+  ],
+  "repo": "https://github.com/js13kGames/run-run-run",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/run-run-run",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ }
+]

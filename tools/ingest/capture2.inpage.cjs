@@ -37,7 +37,11 @@ module.exports = async function grab({ context, pairs, concurrency = 3, budgetMs
       const item = queue[cursor];
       cursor += 1;
       try {
-        if (!tab) tab = await context.newPage();
+        if (!tab) {
+          tab = await context.newPage();
+          // Jam games pop alert() on load; an unhandled dialog kills the run.
+          tab.on('dialog', (d) => d.dismiss().catch(() => {}));
+        }
         await tab.goto(item.url, { waitUntil: 'domcontentloaded', timeout: 12000 });
         await sleep(1500);
         await tab.screenshot({ path: path.join(SHOTS, `${item.slug}.png`), timeout: 7000 });

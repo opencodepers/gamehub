@@ -1,0 +1,268 @@
+[
+ {
+  "slug": "08800-space-organizer",
+  "title": "08800 Space Organizer",
+  "pitch": "Fit every module of a space station into its cramped hull.",
+  "description": "A 3D packing puzzle from js13kGames 2021: drag the station parts into place inside a tight hull.",
+  "genre": "Puzzle",
+  "tags": [
+   "3d",
+   "packing",
+   "space",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/08800-space-organizer",
+  "licence": "Apache-2.0",
+  "playUrl": "https://play.js13kgames.com/08800-space-organizer",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "13-samurai",
+  "title": "13 Samurai",
+  "pitch": "Lead a band of thirteen samurai through a dark battlefield.",
+  "description": "A js13kGames 2023 entry about a small group of samurai on a night field.",
+  "genre": "Action",
+  "tags": [
+   "samurai",
+   "night",
+   "jam",
+   "small"
+  ],
+  "repo": "https://github.com/js13kGames/13-samurai",
+  "licence": "MPL-2.0",
+  "playUrl": "https://play.js13kgames.com/13-samurai",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "13th-century-city-builder",
+  "title": "13th Century City Builder",
+  "pitch": "Raise a medieval town from a patch of grass and a brick wall.",
+  "description": "A js13kGames 2023 city builder: place buildings, gather wood and food, and grow the settlement.",
+  "genre": "Strategy",
+  "tags": [
+   "city-builder",
+   "medieval",
+   "resources",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/13th-century-city-builder",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://play.js13kgames.com/13th-century-city-builder",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "404-f1-race-monochrome",
+  "title": "404 F1 Race Monochrome",
+  "pitch": "Drive a monochrome Formula 1 car around a grey track.",
+  "description": "A js13kGames 2020 racing game drawn in two colours, with the track built from plus-shaped pieces.",
+  "genre": "Action",
+  "tags": [
+   "racing",
+   "monochrome",
+   "driving",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/404-f1-race-monochrome",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/404-f1-race-monochrome",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "404-princess",
+  "title": "404 Princess",
+  "pitch": "Guide a princess through a stone dungeon full of coins.",
+  "description": "A js13kGames 2020 dungeon game: collect coins in brick rooms and find the way out.",
+  "genre": "Platformer",
+  "tags": [
+   "dungeon",
+   "coins",
+   "pixel-art",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/404-princess",
+  "licence": "Apache-2.0",
+  "playUrl": "https://play.js13kgames.com/404-princess",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "a-day-in-the-life",
+  "title": "A Day In The Life",
+  "pitch": "Jump and fly a small blue character across a grey world.",
+  "description": "A js13kGames 2017 platformer with single, double and dash jumps and a flying mode.",
+  "genre": "Platformer",
+  "tags": [
+   "jumping",
+   "flying",
+   "minimal",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/a-day-in-the-life",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/a-day-in-the-life",
+  "embed": true,
+  "year": 2017,
+  "players": "single"
+ },
+ {
+  "slug": "absorbed",
+  "title": "Absorbed",
+  "pitch": "Absorb glowing rings while drifting through deep space.",
+  "description": "A js13kGames 2021 space game: steer a small craft through rings and orbs in a starfield.",
+  "genre": "Action",
+  "tags": [
+   "space",
+   "arcade",
+   "rings",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/absorbed",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/absorbed",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "another-day-at-the-website-factory",
+  "title": "Another Day at the Website Factory",
+  "pitch": "Run and jump through a factory that builds web pages.",
+  "description": "A js13kGames 2020 game set inside a website factory, with HTML crates and robot workers.",
+  "genre": "Platformer",
+  "tags": [
+   "factory",
+   "web",
+   "robots",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/another-day-at-the-website-factory",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/another-day-at-the-website-factory",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "aquatic-beast-force",
+  "title": "Aquatic Beast Force",
+  "pitch": "Swim a diver through a flooded room and stay alive.",
+  "description": "A js13kGames 2014 entry: a small character in an underwater room with a health bar.",
+  "genre": "Action",
+  "tags": [
+   "underwater",
+   "health",
+   "retro",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/aquatic-beast-force",
+  "licence": "Unlicense",
+  "playUrl": "https://play.js13kgames.com/aquatic-beast-force",
+  "embed": true,
+  "year": 2014,
+  "players": "single"
+ },
+ {
+  "slug": "backbeat",
+  "title": "Backbeat",
+  "pitch": "Climb a staircase of purple steps in a dark hall.",
+  "description": "A js13kGames 2019 game built around a tall flight of stairs and a dark room.",
+  "genre": "Platformer",
+  "tags": [
+   "stairs",
+   "dark",
+   "3d",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/backbeat",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/backbeat",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "bounce-back",
+  "title": "Bounce Back",
+  "pitch": "Bounce a small creature around a green arena.",
+  "description": "A js13kGames 2019 game by KilledByAPixel: a round arena, bouncing movement and a pause screen.",
+  "genre": "Action",
+  "tags": [
+   "bouncing",
+   "arena",
+   "arcade",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/bounce-back",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://play.js13kgames.com/bounce-back",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "cat-goric-escape-from-the-warp-chamber",
+  "title": "Cat Goric: Escape from the Warp Chamber",
+  "pitch": "Leap a cat across green platforms to escape the warp chamber.",
+  "description": "A js13kGames 2021 platformer: jump between floating platforms and collect gems.",
+  "genre": "Platformer",
+  "tags": [
+   "cat",
+   "platforms",
+   "gems",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/cat-goric-escape-from-the-warp-chamber",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/cat-goric-escape-from-the-warp-chamber",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "catch-the-signal",
+  "title": "Catch the Signal",
+  "pitch": "Move the cursor over a green field to catch a hidden signal.",
+  "description": "A js13kGames 2018 game about finding a signal by moving the pointer across the world.",
+  "genre": "Puzzle",
+  "tags": [
+   "signal",
+   "pointer",
+   "search",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/catch-the-signal",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/catch-the-signal",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "cathedral-builder",
+  "title": "Cathedral Builder",
+  "pitch": "Lay stone by stone to raise a cathedral.",
+  "description": "A js13kGames 2023 building game: place pieces on a pale field and grow the cathedral.",
+  "genre": "Simulation",
+  "tags": [
+   "building",
+   "cathedral",
+   "medieval",
+   "jam"
+  ],
+  "repo": "https://github.com/js13kGames/cathedral-builder",
+  "licence": "MIT",
+  "playUrl": "https://play.js13kgames.com/cathedral-builder",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ }
+]
