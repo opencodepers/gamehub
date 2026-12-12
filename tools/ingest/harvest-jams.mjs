@@ -1,8 +1,10 @@
-// Harvest jam entries that ship a browser build on GitHub Pages.
-// Usage: node tools/ingest/harvest-jams.mjs [--dry]
-// Writes tools/ingest/out/candidates-jams.json in the same shape as the pool.
-// Sources: GitHub search for jam words in the README, restricted to repos that
-// link a *.github.io play page and carry an accepted licence.
+// Harvest jam entries that ship a browser build.
+// Usage: node tools/ingest/harvest-jams.mjs [--dry] [--families jams|jams2|all]
+// Writes tools/ingest/out/candidates-jams.json (family "jams") and
+// tools/ingest/out/candidates-jams2.json (families "js13k", "gamedevjs",
+// "godot-wild-jam") in the same shape as the pool.
+// Sources: GitHub search restricted to repos that carry an accepted licence and
+// link a play page we can open in a browser without a build step.
 import fs from 'node:fs';
 import path from 'node:path';
 import { LICENCES, normaliseLicence } from './harvest.mjs';
@@ -10,6 +12,11 @@ import { LICENCES, normaliseLicence } from './harvest.mjs';
 const OUT = 'tools/ingest/out';
 const UA = 'gamehub-ingest/1.0 (+https://github.com/opencodepers/gamehub)';
 const DRY = process.argv.includes('--dry');
+const familiesArg = process.argv.indexOf('--families');
+const FAMILIES = familiesArg > -1 ? process.argv[familiesArg + 1] : 'all';
+const RUN_JAMS = FAMILIES === 'all' || FAMILIES === 'jams';
+const RUN_JAMS2 = FAMILIES === 'all' || FAMILIES === 'jams2';
+const PROGRESS = path.join(OUT, 'jams2-progress.json');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Jam phrases we look for in a README, paired with the licences we accept. */
@@ -21,10 +28,50 @@ const PATTERNS = [
 ];
 const LICENCE_TERMS = ['mit', 'apache-2.0', 'gpl-3.0', 'cc0-1.0', 'unlicense'];
 
+/** The three jam families this file adds: js13k by year, Gamedev.js, Godot Wild Jam. */
+const JAM2 = [
+  {
+    family: 'js13k',
+    queries: [
+      'topic:js13k',
+      'topic:js13kgames',
+      'topic:js13k-games',
+      'js13k in:name',
+      'js13kgames in:name',
+      'topic:js13k-2025',
+      'topic:js13k-2024',
+      'js13k2025 in:name',
+      'js13k2024 in:name',
+      'js13k2023 in:name',
+      'js13k2022 in:name',
+    ],
+  },
+  {
+    family: 'gamedevjs',
+    queries: [
+      'topic:gamedevjs',
+      'topic:gamedev-js',
+      'gamedevjs in:name',
+      'gamedevjs in:readme',
+      'gamedev.js jam in:readme',
+    ],
+  },
+  {
+    family: 'godot-wild-jam',
+    queries: [
+      'topic:godot-wild-jam',
+      'topic:godotwildjam',
+      'godotwildjam in:name',
+      'godot wild jam in:readme',
+      '"godot wild jam" export web',
+    ],
+  },
+];
+
 /** A play page we can open in a browser without a build step. */
 const PLAY_HOSTS = /^https?:\/\/([a-z0-9-]+\.)*github\.io\//i;
-const STATIC_HOSTS = /^https?:\/\/([a-z0-9-]+\.)*(netlify\.app|vercel\.app|pages\.dev)\//i;
-const NOT_A_GAME_HOST = /(github\.com|gitlab\.com|itch\.io|npmjs\.com|youtube\.com|discord\.gg|ldjam\.com|js13kgames\.com|godotengine\.org)/i;
+const STATIC_HOSTS = /^https?:\/\/([a-z0-9-]+\.)*(netlify\.app|vercel\.app|pages\.dev|itch\.io|js13kgames\.com|play\.js13kgames\.com)\//i;
+const NOT_A_GAME_HOST = /(github\.com|gitlab\.com|itch\.io\/(?!.*\/(?!.*\/))|npmjs\.com|youtube\.com|discord\.gg|ldjam\.com|godotengine\.org|gamedevjs\.com\/jam|itch\.io\/jam)/i;
 
 function clean(url) {
   return String(url ?? '').trim().replace(/[)'",.]+$/, '').replace(/\/+$/, '');
@@ -75,7 +122,7 @@ async function readme(fullName) {
   return '';
 }
 
-const NOT_A_GAME_NAME = /(awesome|public-apis|public-api-lists|tutorial|course|template|boilerplate|starter|docs?(-|$)|resources?(-|$)|list-of|cheatsheet|interview|roadmap|portfolio|blog$|icons?$|sample|collection|startups?|\bfoss\b|tool-?collection|stuff|teaching|\bvfx\b|\blpp\b|audio-startups|viewports|communities|datastar|^tech$|tinyfont|learn3d|brakeza|magictools|sprite-sheet|engine$|^ld\d+$|^gmtk|^js13k(-|$))/i;
+const NOT_A_GAME_NAME = /(awesome|public-apis|public-api-lists|tutorial|course|template|boilerplate|starter|docs?(-|$)|resources?(-|$)|list-of|cheatsheet|interview|roadmap|portfolio|blog$|icons?$|sample|collection|startups?|\bfoss\b|tool-?collection|stuff|teaching|\bvfx\b|\blpp\b|audio-startups|viewports|communities|datastar|^tech$|tinyfont|learn3d|brakeza|magictools|sprite-sheet|engine$|librar|framework|toolkit|micro-?lib|\bsdk\b|^ld\d+$|^gmtk|^js13k(-|$)|^godot-wild-jam$|^gamedevjs$)/i;
 
 /** The repo's own Pages site is owner.github.io/repo. Anything else is another
  * project's page that the README happens to link, and it is almost never the
@@ -113,30 +160,68 @@ async function isPlayablePage(url) {
     const type = res.headers.get('content-type') ?? '';
     if (!/html/i.test(type)) return false;
     const body = (await res.text()).slice(0, 200000).toLowerCase();
-    // A build paints a canvas or ships an engine; a docs site usually does not.
-    const engine = /(phaser|pixi|kaboom|melonjs|littlejs|excalibur|unity|godot|three\.min|js13k|webgl|game\.js|game-controller)/.test(body);
-    return /<canvas/.test(body) || (engine && /<script/.test(body));
+    // An itch game page carries its build in an embedded player, not a canvas.
+    if (/^([a-z0-9-]+\.)?itch\.io$/.test(new URL(url).hostname.toLowerCase())) {
+      return /id="game_drop"|game_frame|html-classic\.itch\.zone/.test(body);
+    }
+    // Everywhere else the build must paint a canvas. A listing or a docs page
+    // only mentions an engine, so an engine name alone is not enough.
+    return /<canvas/.test(body);
   } catch {
     return false;
   }
 }
 
+/** URLs a jam family almost always publishes to, tried before the README links. */
+function seedUrls(repo, family) {
+  const name = repo.name;
+  const owner = repo.owner.login.toLowerCase();
+  if (family === 'js13k') {
+    // play.js13kgames.com is the page that paints the game; the entry pages on
+    // js13kgames.com are a client-rendered listing with no canvas.
+    return [`https://play.js13kgames.com/${name}`];
+  }
+  if (family === 'gamedevjs' || family === 'godot-wild-jam') {
+    return [`https://${owner}.itch.io/${name.toLowerCase()}`, `https://${owner}.itch.io/${name.toLowerCase().replace(/[-_]+/g, '-')}`];
+  }
+  return [];
+}
+
 /** Pick the first play URL that answers and shows a build. */
-async function playUrlOf(repo, readmeText) {
+async function playUrlOf(repo, readmeText, family = '') {
   if (NOT_A_GAME_NAME.test(`${repo.name} ${repo.description ?? ''}`)) return '';
-  const hosted = /^https?:\/\/([a-z0-9-]+\.)?(itch\.io|js13kgames\.com)\//i;
+  const hosted = /^https?:\/\/([a-z0-9-]+\.)?(itch\.io|js13kgames\.com|play\.js13kgames\.com)\//i;
   const home = clean(repo.homepage);
   const links = [...readmeText.matchAll(/https?:\/\/[^\s<>()"'\]]+/g)].map((m) => clean(m[0]));
-  const tries = [];
+  const tries = [...seedUrls(repo, family)];
   if (home && isOwnPages(home, repo)) tries.push(home);
   if (home && (STATIC_HOSTS.test(home) || hosted.test(home)) && !NOT_A_GAME_HOST.test(home)) tries.push(home);
   for (const link of links) if (isOwnPages(link, repo)) tries.push(link);
   tries.push(predictedPagesUrl(repo));
   for (const link of links) if ((STATIC_HOSTS.test(link) || hosted.test(link)) && !NOT_A_GAME_HOST.test(link)) tries.push(link);
-  for (const url of [...new Set(tries)]) {
+  for (const raw of [...new Set(tries)]) {
+    if (isListingPage(raw)) continue;
+    const url = raw.replace(/^http:\/\/(js13kgames\.com|play\.js13kgames\.com)/i, 'https://$1');
     if (await isPlayablePage(url)) return url;
   }
   return '';
+}
+
+/** Index pages and docs, not a game: /entries, /entries/2020, /docs, /jam, /games. */
+function isListingPage(url) {
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.toLowerCase();
+    if (host === 'itch.io' || host === 'www.itch.io') return true;
+    const pathSegments = parsed.pathname.split('/').filter(Boolean);
+    const last = (pathSegments[pathSegments.length - 1] ?? '').toLowerCase();
+    if (['entries', 'games', 'jam', 'jams', 'docs', 'butler'].includes(last)) return true;
+    if (/^(19|20)\d{2}$/.test(last)) return true;
+    if (pathSegments.some((s) => /^(docs|documentation|butler|wiki)$/i.test(s))) return true;
+    return false;
+  } catch {
+    return true;
+  }
 }
 
 /** Run a task over a list with a fixed number of parallel workers. */
@@ -163,6 +248,15 @@ function yearOf(repo) {
   return Number.isFinite(y) && y > 2000 ? y : undefined;
 }
 
+/** The js13kGames entries carry the jam year in the name, the description or a topic. */
+function js13kYear(repo) {
+  const text = `${repo.name ?? ''} ${repo.description ?? ''} ${(repo.topics ?? []).join(' ')}`;
+  const matches = [...text.matchAll(/\b20(1[2-9]|2[0-6])\b/g)].map((m) => Number(m[0]));
+  if (matches.length) return Math.max(...matches);
+  if (!/js13k/i.test(`${repo.name} ${repo.description ?? ''}`)) return undefined;
+  return yearOf(repo);
+}
+
 async function main() {
   const games = JSON.parse(fs.readFileSync('data/games.json', 'utf8'));
   let pool = [];
@@ -181,11 +275,101 @@ async function main() {
   let rejectedLicence = 0;
   let rejectedNoBuild = 0;
 
-  for (const pattern of PATTERNS) {
-    counts[pattern] = 0;
-    for (const licence of LICENCE_TERMS) {
-      const query = `${pattern} license:${licence}`;
-      const items = (await search(query)).slice(0, 60);
+  if (RUN_JAMS) {
+    for (const pattern of PATTERNS) {
+      counts[pattern] = 0;
+      for (const licence of LICENCE_TERMS) {
+        const query = `${pattern} license:${licence}`;
+        const items = (await search(query)).slice(0, 60);
+        console.error(`${query}: ${items.length}`);
+        const checked = await mapLimit(items, 8, async (repo) => {
+          const fullName = repo.full_name;
+          if (seen.has(fullName)) return null;
+          seen.add(fullName);
+          const licenceId = normaliseLicence(repo.license?.spdx_id ?? '');
+          if (!LICENCES.has(licenceId)) {
+            rejectedLicence += 1;
+            return null;
+          }
+          const text = await readme(fullName);
+          const playUrl = await playUrlOf(repo, text);
+          if (!playUrl) {
+            rejectedNoBuild += 1;
+            return null;
+          }
+          return { repo, licenceId, playUrl };
+        });
+        for (const hit of checked) {
+          if (!hit) continue;
+          const { repo, licenceId, playUrl } = hit;
+          if (knownRepos.has(clean(repo.html_url).toLowerCase()) || knownUrls.has(playUrl.toLowerCase())) {
+            duplicates += 1;
+            continue;
+          }
+          knownUrls.add(playUrl.toLowerCase());
+          counts[pattern] += 1;
+          candidates.push({
+            slug: slugOf(repo.full_name),
+            title: titleOf(repo.name),
+            repo: clean(repo.html_url),
+            licence: licenceId,
+            homepage: playUrl,
+            playUrl,
+            description: (repo.description ?? '').replace(/\s+/g, ' ').trim(),
+            year: yearOf(repo),
+            stars: repo.stargazers_count ?? 0,
+            source: 'jams',
+          });
+        }
+        await sleep(6500);
+      }
+    }
+
+    // Same slug twice under different repos is fine, but the pool keys on slug.
+    const bySlug = new Map();
+    for (const candidate of candidates) {
+      if (!bySlug.has(candidate.slug)) bySlug.set(candidate.slug, candidate);
+    }
+    const final = [...bySlug.values()];
+
+    console.log(`patterns: ${JSON.stringify(counts)}`);
+    console.log(`licence rejected: ${rejectedLicence}, no browser build: ${rejectedNoBuild}, duplicates: ${duplicates}`);
+    console.log(`candidates: ${final.length}`);
+
+    if (DRY) {
+      for (const c of final.slice(0, 10)) console.log(`  ${c.slug} | ${c.licence} | ${c.playUrl}`);
+      console.log('dry run: nothing written');
+    } else {
+      const file = path.join(OUT, 'candidates-jams.json');
+      fs.writeFileSync(file, `${JSON.stringify(final, null, 1)}\n`);
+      console.log(`wrote ${file}`);
+    }
+  }
+
+  if (RUN_JAMS2) await main2({ knownRepos, knownUrls });
+}
+
+/** The three newer jam families: js13k by year, Gamedev.js, Godot Wild Jam. */
+async function main2({ knownRepos, knownUrls }) {
+  let progress = { done: {}, candidates: [] };
+  try {
+    progress = JSON.parse(fs.readFileSync(PROGRESS, 'utf8'));
+  } catch {
+    progress = { done: {}, candidates: [] };
+  }
+  const seen = new Set(progress.candidates.map((c) => c.repo.toLowerCase()));
+  const localUrls = new Set(progress.candidates.map((c) => c.playUrl.toLowerCase()));
+  const byFamily = {};
+  const drops = { licence: 0, noBuild: 0, duplicates: 0, noYear: 0, notAGame: 0 };
+
+  for (const { family, queries } of JAM2) {
+    byFamily[family] = progress.byFamily?.[family] ?? 0;
+    for (const query of queries) {
+      if (Object.prototype.hasOwnProperty.call(progress.done, query)) {
+        console.error(`skip (done) ${query}`);
+        continue;
+      }
+      const items = (await search(query)).slice(0, 100);
       console.error(`${query}: ${items.length}`);
       const checked = await mapLimit(items, 8, async (repo) => {
         const fullName = repo.full_name;
@@ -193,27 +377,40 @@ async function main() {
         seen.add(fullName);
         const licenceId = normaliseLicence(repo.license?.spdx_id ?? '');
         if (!LICENCES.has(licenceId)) {
-          rejectedLicence += 1;
+          drops.licence += 1;
+          return null;
+        }
+        if (NOT_A_GAME_NAME.test(`${repo.name} ${repo.description ?? ''}`)) {
+          drops.notAGame += 1;
+          return null;
+        }
+        const year = family === 'js13k' ? js13kYear(repo) : yearOf(repo);
+        if (family === 'js13k' && !year) {
+          drops.noYear += 1;
           return null;
         }
         const text = await readme(fullName);
-        const playUrl = await playUrlOf(repo, text);
+        const playUrl = await playUrlOf(repo, text, family);
         if (!playUrl) {
-          rejectedNoBuild += 1;
+          drops.noBuild += 1;
           return null;
         }
-        return { repo, licenceId, playUrl };
+        return { repo, licenceId, playUrl, year };
       });
+      let kept = 0;
       for (const hit of checked) {
         if (!hit) continue;
-        const { repo, licenceId, playUrl } = hit;
-        if (knownRepos.has(clean(repo.html_url).toLowerCase()) || knownUrls.has(playUrl.toLowerCase())) {
-          duplicates += 1;
+        const { repo, licenceId, playUrl, year } = hit;
+        const repoUrl = clean(repo.html_url).toLowerCase();
+        if (knownRepos.has(repoUrl) || knownUrls.has(playUrl.toLowerCase()) || localUrls.has(playUrl.toLowerCase())) {
+          drops.duplicates += 1;
           continue;
         }
         knownUrls.add(playUrl.toLowerCase());
-        counts[pattern] += 1;
-        candidates.push({
+        knownRepos.add(repoUrl);
+        localUrls.add(playUrl.toLowerCase());
+        kept += 1;
+        progress.candidates.push({
           slug: slugOf(repo.full_name),
           title: titleOf(repo.name),
           repo: clean(repo.html_url),
@@ -221,33 +418,38 @@ async function main() {
           homepage: playUrl,
           playUrl,
           description: (repo.description ?? '').replace(/\s+/g, ' ').trim(),
-          year: yearOf(repo),
+          year,
           stars: repo.stargazers_count ?? 0,
-          source: 'jams',
+          family,
+          source: 'jams2',
         });
       }
+      byFamily[family] += kept;
+      progress.done[query] = kept;
+      progress.byFamily = byFamily;
+      if (!DRY) fs.writeFileSync(PROGRESS, `${JSON.stringify(progress, null, 1)}\n`);
       await sleep(6500);
     }
   }
 
-  // Same slug twice under different repos is fine, but the pool keys on slug.
+  // One row per slug: the pool keys on it.
   const bySlug = new Map();
-  for (const candidate of candidates) {
+  for (const candidate of progress.candidates) {
     if (!bySlug.has(candidate.slug)) bySlug.set(candidate.slug, candidate);
   }
   const final = [...bySlug.values()];
 
-  console.log(`patterns: ${JSON.stringify(counts)}`);
-  console.log(`licence rejected: ${rejectedLicence}, no browser build: ${rejectedNoBuild}, duplicates: ${duplicates}`);
-  console.log(`candidates: ${final.length}`);
+  console.log(`jams2 by family: ${JSON.stringify(byFamily)}`);
+  console.log(`drops: ${JSON.stringify(drops)}`);
+  console.log(`candidates: ${final.length} (slug duplicates dropped: ${progress.candidates.length - final.length})`);
 
   if (DRY) {
-    for (const c of final.slice(0, 10)) console.log(`  ${c.slug} | ${c.licence} | ${c.playUrl}`);
+    for (const c of final.slice(0, 12)) console.log(`  ${c.slug} | ${c.family} | ${c.licence} | ${c.playUrl}`);
     console.log('dry run: nothing written');
     return;
   }
 
-  const file = path.join(OUT, 'candidates-jams.json');
+  const file = path.join(OUT, 'candidates-jams2.json');
   fs.writeFileSync(file, `${JSON.stringify(final, null, 1)}\n`);
   console.log(`wrote ${file}`);
 }

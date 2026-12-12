@@ -22,6 +22,26 @@ const SEARCH = 'https://api.github.com/search/repositories';
 const PAUSE = 6500;
 
 const TOPICS = ['html5-game', 'browser-game', 'phaser', 'babylonjs', 'threejs', 'godot'];
+
+// Second wave: game genres and jam words rather than engines. These topics are
+// sorted by stars and paged, because a licence-filtered query only reaches the
+// first page of the big ones.
+const TOPICS2 = [
+  'javascript-game',
+  'canvas-game',
+  'webgl-game',
+  'gamedev',
+  'gamejam',
+  'roguelike',
+  'platformer',
+  'arcade-game',
+  'puzzle-game',
+  'incremental-game',
+  'idle-game',
+  'tower-defense',
+  'space-game',
+  'shooter-game',
+];
 const LICENCE_QUERIES = [
   'mit',
   'apache-2.0',
@@ -101,6 +121,118 @@ function urlFromReadme(text) {
   // Prefer a link that looks like the playable build, then any static host.
   const play = live.find((u) => /(play|demo|game|index\.html|dist|build)/i.test(u));
   return play ?? live[0] ?? '';
+}
+
+/** Wave 2: the genre and jam topics, top of each list by stars. */
+async function mainWave2() {
+  const outFile = path.join(OUT, 'candidates-topics2.json');
+  const progFile = path.join(OUT, 'topics2-progress.json');
+
+  const games = readJson('data/games.json', []);
+  const pool = readJson(path.join(OUT, 'pool.json'), []);
+  const wave1 = readJson(candidatesFile, []);
+  const previous = readJson(outFile, []);
+  const progress = readJson(progFile, { done: [] });
+
+  // A repo already taken by wave 1, by the catalogue or by the pool is a
+  // duplicate here too: one entry per repo and per play URL, across all waves.
+  const knownRepo = new Set();
+  const knownPlay = new Set();
+  for (const g of [...games, ...pool, ...wave1, ...previous]) {
+    if (g.repo) knownRepo.add(cleanUrl(g.repo).toLowerCase());
+    if (g.playUrl) knownPlay.add(cleanUrl(g.playUrl).toLowerCase());
+  }
+
+  const fresh = [];
+  const rejected = { licence: 0, noBuild: 0, skipWord: 0, duplicate: 0 };
+  const perTopic = {};
+  let queries = 0;
+  let rateLimited = 0;
+  const PAGES = numArg('--pages', 2);
+  const PER_PAGE = 50;
+
+  for (const topic of TOPICS2) {
+    perTopic[topic] = perTopic[topic] ?? { seen: 0, kept: 0 };
+    for (let page = 1; page <= PAGES; page += 1) {
+      const key = `${topic}|${page}`;
+      if (progress.done.includes(key)) continue;
+      if (queries >= MAX_QUERIES) break;
+      queries += 1;
+      const url = `${SEARCH}?q=${encodeURIComponent(`topic:${topic}`)}&sort=stars&order=desc&per_page=${PER_PAGE}&page=${page}`;
+      const res = await gh(url);
+      if (res.status === 403 || res.status === 429) {
+        rateLimited += 1;
+        console.log(`rate limited on ${key}, stopping this run`);
+        fs.writeFileSync(progFile, `${JSON.stringify(progress, null, 1)}\n`);
+        queries = MAX_QUERIES;
+        break;
+      }
+      const items = res.body?.items ?? [];
+      perTopic[topic].seen += items.length;
+      for (const repo of items) {
+        const licenceId = normaliseLicence(repo.license?.spdx_id);
+        if (!LICENCES.has(licenceId)) {
+          rejected.licence += 1;
+          continue;
+        }
+        const homepage = cleanUrl(repo.homepage);
+        const text = `${repo.description ?? ''} ${repo.name}`;
+        if (/nuget\.org|readthedocs\.io|\/docs?\//i.test(homepage) || SKIP_WORDS.test(text)) {
+          rejected.skipWord += 1;
+          continue;
+        }
+        if (!homepage || REPO_HOSTS.test(homepage) || !/^https:\/\//.test(homepage) || /store\.steampowered|play\.google|apps\.apple/i.test(homepage)) {
+          rejected.noBuild += 1;
+          continue;
+        }
+        const repoUrl = cleanUrl(repo.html_url).toLowerCase();
+        if (knownRepo.has(repoUrl) || knownPlay.has(homepage.toLowerCase())) {
+          rejected.duplicate += 1;
+          continue;
+        }
+        knownRepo.add(repoUrl);
+        knownPlay.add(homepage.toLowerCase());
+        perTopic[topic].kept += 1;
+        fresh.push({
+          slug: slugOf(repo.name),
+          title: titleOf(repo.name),
+          repo: cleanUrl(repo.html_url),
+          licence: licenceId,
+          homepage,
+          playUrl: homepage,
+          description: (repo.description ?? '').trim(),
+          stars: repo.stargazers_count ?? 0,
+          pushedAt: repo.pushed_at ?? '',
+          source: 'topics2',
+          topic,
+        });
+      }
+      progress.done.push(key);
+      fs.writeFileSync(progFile, `${JSON.stringify(progress, null, 1)}\n`);
+      await sleep(PAUSE);
+    }
+  }
+
+  const all = [...previous, ...fresh];
+  if (DRY) {
+    console.log('--- dry run (wave 2) ---');
+    for (const [topic, counts] of Object.entries(perTopic)) {
+      console.log(`${topic}: seen ${counts.seen}, kept ${counts.kept}`);
+    }
+    console.log('rejected:', rejected);
+    console.log(`would write ${fresh.length} new candidates (total with previous: ${all.length})`);
+    for (const c of fresh.slice(0, 10)) console.log(`  ${c.slug} | ${c.licence} | ${c.playUrl}`);
+    return;
+  }
+
+  fs.mkdirSync(OUT, { recursive: true });
+  fs.writeFileSync(outFile, `${JSON.stringify(all, null, 1)}\n`);
+  console.log('--- wrote candidates-topics2.json ---');
+  for (const [topic, counts] of Object.entries(perTopic)) {
+    console.log(`${topic}: seen ${counts.seen}, kept ${counts.kept}`);
+  }
+  console.log('rejected:', rejected, 'rate limited calls:', rateLimited);
+  console.log(`new candidates this run: ${fresh.length}, total in file: ${all.length}`);
 }
 
 async function main() {
@@ -210,4 +342,5 @@ async function main() {
   console.log(`new candidates this run: ${fresh.length}, total in file: ${all.length}`);
 }
 
-main();
+if (process.argv.includes('--wave2')) mainWave2();
+else main();

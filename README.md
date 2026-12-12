@@ -10,7 +10,7 @@ in the tab or in a new one.
 
 ## What you get
 
-- **1245 games**, each with a genre, tags, an SPDX licence, a source link and a real screenshot.
+- **1304 games**, each with a genre, tags, an SPDX licence, a source link and a real screenshot.
 - **Eight genres with shareable URLs**, for example `#/genre/strategy` or `#/genre/board-cards`.
 - **Search** with `Ctrl K`, plus a Library and a Wishlist kept in `localStorage`.
 - **"Works in this tab"** filter for the games that allow framing; the rest open in a new tab.
@@ -84,6 +84,9 @@ found and writes nothing. Every harvester deduplicates by repository URL and by 
 | GitHub topics and jam entries, `game-jam`, Ludum Dare, GMTK | `harvest-jams.mjs` | Jam repos whose play page is on GitHub Pages |
 | GitHub search by engine named in the README | `deps.mjs` | Repos that name phaser, kaboom, pixi.js, three, excalibur, melonjs or littlejs and publish a build |
 | itch.io free HTML5 games | `harvest-itch.mjs` | Pages that state a free licence or link a repository |
+| Curated open-source game lists: Trilarion `opensourcegames`, `awesome-open-source-games`, `awesome-gamedev` | `harvest-lists.mjs` | Table rows that carry a repo, a play link and a readable licence |
+| 14 more GitHub topics, `javascript-game` to `shooter-game` | `harvest-topics.mjs --wave2` | Top repos by stars with a live build and an allowed licence |
+| Jam archives: js13k by year topic, Gamedev.js, Godot Wild Jam | `harvest-jams.mjs --families jams2` | Jam repos that publish a web build |
 
 After the harvest, `filter.mjs` checks the licence and the play URL, `capture3.inpage.cjs` opens
 each page in a browser to prove it loads, and `append.mjs` writes the entries that pass.

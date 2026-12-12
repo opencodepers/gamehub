@@ -7600,25 +7600,6 @@
   "menu": true
  },
  {
-  "slug": "first-godot-game",
-  "title": "First Godot Game",
-  "pitch": "🎮 My first game made in Godot",
-  "description": "🎮 My first game made in Godot. Open source under GPL-2.0-only, with a browser build from its own repository.",
-  "genre": "Simulation",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "repo": "https://github.com/ghluka/First-Godot-Game",
-  "licence": "GPL-2.0-only",
-  "playUrl": "https://luka.onl/games",
-  "embed": true,
-  "year": 2026,
-  "players": "single",
-  "menu": true
- },
- {
   "slug": "pixel-atlas",
   "title": "Pixel Atlas",
   "pitch": "Pixel-art resources in one place: 1.4M 16×16 sprites on a searchable map, playable retro worlds, a sprite workshop and…",
@@ -7733,25 +7714,6 @@
   "menu": true
  },
  {
-  "slug": "multiplayer-snake",
-  "title": "Multiplayer Snake",
-  "pitch": "Real-time multiplayer Snake in Python/Streamlit",
-  "description": "Real-time multiplayer Snake in Python/Streamlit. Open source under CC0-1.0, with a browser build from its own repository.",
-  "genre": "Action",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "repo": "https://github.com/viktor-shcherb/multiplayer-snake",
-  "licence": "CC0-1.0",
-  "playUrl": "https://multiplayer-snake.streamlit.app",
-  "embed": true,
-  "year": 2025,
-  "players": "single",
-  "menu": true
- },
- {
   "slug": "3d-car",
   "title": "3D Car",
   "pitch": "Browser-based 3D car racing game built with Three.js — single static HTML file, no build step",
@@ -7807,25 +7769,6 @@
   "year": 2026,
   "players": "single",
   "menu": false
- },
- {
-  "slug": "palace",
-  "title": "Palace",
-  "pitch": "An online turn-based strategy card game",
-  "description": "An online turn-based strategy card game. Open source under BSD-3-Clause, with a browser build from its own repository.",
-  "genre": "Strategy",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "repo": "https://github.com/derrick56007/palace",
-  "licence": "BSD-3-Clause",
-  "playUrl": "https://palaceonline.herokuapp.com",
-  "embed": true,
-  "year": 2020,
-  "players": "single",
-  "menu": true
  },
  {
   "slug": "html-game-earthdefense",
@@ -8512,25 +8455,6 @@
   "menu": false
  },
  {
-  "slug": "capylabsbabylonjs",
-  "title": "CapyLabsBabylonJS",
-  "pitch": "CapyLabs for Babylon.js",
-  "description": "CapyLabs for Babylon.js. Open source under Apache-2.0, with a browser build from its own repository.",
-  "genre": "Action",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "repo": "https://github.com/yamayuski/CapyLabsBabylonJS",
-  "licence": "Apache-2.0",
-  "playUrl": "https://cafe-capy.net/CapyLabsBabylonJS",
-  "embed": true,
-  "year": 2023,
-  "players": "single",
-  "menu": true
- },
- {
   "slug": "grainearsopposite",
   "title": "GrainEarsOpposite",
   "pitch": "Play GrainEarsOpposite in your browser, straight from its open-source repository.",
@@ -8816,25 +8740,6 @@
   "menu": true
  },
  {
-  "slug": "packer-app",
-  "title": "Packer App",
-  "pitch": "Demo Reactjs web app for finding packing solutions with a LAFF bin packer",
-  "description": "Demo Reactjs web app for finding packing solutions with a LAFF bin packer. Open source under Unlicense, with a browser build from its own repository.",
-  "genre": "Action",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "repo": "https://github.com/obstrom/packer-app",
-  "licence": "Unlicense",
-  "playUrl": "https://compacked.herokuapp.com",
-  "embed": true,
-  "year": 2022,
-  "players": "single",
-  "menu": true
- },
- {
   "slug": "portfolio-website-v2",
   "title": "Portfolio Website V2",
   "pitch": "My New and Improved Personal Portfolio Website!",
@@ -9023,5 +8928,1164 @@
   "year": 2026,
   "players": "single",
   "menu": false
+ },
+ {
+  "slug": "aaaaxy",
+  "title": "AAAAXY",
+  "pitch": "Nonlinear 2D puzzle platformer taking place in impossible spaces",
+  "description": "Nonlinear 2D puzzle platformer taking place in impossible spaces. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/divVerent/aaaaxy.git",
+  "licence": "Apache-2.0",
+  "playUrl": "https://divverent.github.io/aaaaxy",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "agent-8-ball",
+  "title": "Agent 8-Ball",
+  "pitch": "A free browser game: Agent 8-Ball",
+  "description": "A free browser game: Agent 8-Ball. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/thinkpixellab/agent8ball.git",
+  "licence": "MIT",
+  "playUrl": "https://thinkpixellab.github.io/agent8ball",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "arkai-games",
+  "title": "Arkai games",
+  "pitch": "Play Arkai games in your browser, straight from its open-source repository.",
+  "description": "Play Arkai games in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/646826/arkai-games.git",
+  "licence": "MIT",
+  "playUrl": "https://arkai.win",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "armor-alley",
+  "title": "Armor Alley",
+  "pitch": "Play Armor Alley in your browser, straight from its open-source repository.",
+  "description": "Play Armor Alley in your browser, straight from its open-source repository.. Open source under ISC, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/scottschiller/ArmorAlley.git",
+  "licence": "ISC",
+  "playUrl": "https://play.armor-alley.net",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "harmonist-dayoriah-clan-infiltration",
+  "title": "Harmonist: Dayoriah Clan Infiltration",
+  "pitch": "Stealth coffee-break roguelike game",
+  "description": "Stealth coffee-break roguelike game. Open source under ISC, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://codeberg.org/anaseto/harmonist.git",
+  "licence": "ISC",
+  "playUrl": "https://anaseto.codeberg.page/games/harmonist/play-wasm",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "minilens",
+  "title": "Minilens",
+  "pitch": "Puzzle game where you dispose of waste and collect flowers",
+  "description": "Puzzle game where you dispose of waste and collect flowers. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/KOBUGE-Games/minilens.git",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://kobuge-games.github.io/minilens/ml",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "mk-js",
+  "title": "mk.js",
+  "pitch": "A free browser game: mk.js",
+  "description": "A free browser game: mk.js. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/mgechev/mk.js.git",
+  "licence": "MIT",
+  "playUrl": "https://mk.mgechev.com",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "micropolisjs",
+  "title": "micropolisJS",
+  "pitch": "Port of Micropolis to JS/HTML5",
+  "description": "Port of Micropolis to JS/HTML5. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/graememcc/micropolisJS.git",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://www.graememcc.co.uk/micropolisJS",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "n-gon",
+  "title": "n-gon",
+  "pitch": "Procedural upgrades, weapons, and community-made maps and modifications",
+  "description": "Procedural upgrades, weapons, and community-made maps and modifications. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/landgreen/n-gon.git",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://landgreen.github.io/n-gon",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "puzzlescript",
+  "title": "PuzzleScript",
+  "pitch": "A free browser game: PuzzleScript",
+  "description": "A free browser game: PuzzleScript. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/increpare/PuzzleScript.git",
+  "licence": "MIT",
+  "playUrl": "https://www.puzzlescript.net/editor.html",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "reqbert",
+  "title": "ReQbert",
+  "pitch": "A free browser game: ReQbert",
+  "description": "A free browser game: ReQbert. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/leonicolas/ReQbert.git",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://leonicolas.github.io/ReQbert",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "rock-raiders-remake",
+  "title": "rock-raiders-remake",
+  "pitch": "A free browser game: rock-raiders-remake",
+  "description": "A free browser game: rock-raiders-remake. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/rystills/rock-raiders-remake.git",
+  "licence": "MIT",
+  "playUrl": "https://rystills.github.io/rock-raiders-remake",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "shapez",
+  "title": "shapez",
+  "pitch": "A free browser game: shapez",
+  "description": "A free browser game: shapez. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/tobspr-games/shapez-community-edition.git",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://shapez.io",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "skifree-js",
+  "title": "skifree.js",
+  "pitch": "A free browser game: skifree.js",
+  "description": "A free browser game: skifree.js. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/basicallydan/skifree.js.git",
+  "licence": "MIT",
+  "playUrl": "https://basicallydan.github.io/skifree.js",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "space-shooter-c",
+  "title": "Space Shooter C",
+  "pitch": "A free browser game: Space Shooter C",
+  "description": "A free browser game: Space Shooter C. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/tsherif/space-shooter.c.git",
+  "licence": "MIT",
+  "playUrl": "https://tsherif.github.io/space-shooter.c/site",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "spacecadetpinball",
+  "title": "SpaceCadetPinball",
+  "pitch": "Reverse engineering of 3D Pinball for Windows – Space Cadet",
+  "description": "Reverse engineering of 3D Pinball for Windows – Space Cadet. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/k4zmu2a/SpaceCadetPinball.git",
+  "licence": "MIT",
+  "playUrl": "https://pinball.alula.me",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "taisei-project",
+  "title": "Taisei Project",
+  "pitch": "A free browser game: Taisei Project",
+  "description": "A free browser game: Taisei Project. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/taisei-project/taisei.git",
+  "licence": "MIT",
+  "playUrl": "https://play.taisei-project.org",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "craft",
+  "title": "Craft",
+  "pitch": "Craft - A 3D voxel world game",
+  "description": "Craft - A 3D voxel world game. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/fogleman/Craft",
+  "licence": "MIT",
+  "playUrl": "https://directory.fsf.org/wiki/License:Expat",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "monster-2",
+  "title": "Monster 2",
+  "pitch": "Monster 2 - A JRPG-style game",
+  "description": "Monster 2 - A JRPG-style game. Open source under Zlib, with a browser build from its own repository.",
+  "genre": "RPG",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Nooskewl/monster-rpg-2",
+  "licence": "Zlib",
+  "playUrl": "https://directory.fsf.org/wiki/License:Zlib",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "pop-pop-win",
+  "title": "Pop, Pop, Win!",
+  "pitch": "Play Pop, Pop, Win! in your browser, straight from its open-source repository.",
+  "description": "Play Pop, Pop, Win! in your browser, straight from its open-source repository.. Open source under BSD-3-Clause, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/dart-lang/sample-pop_pop_win",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://directory.fsf.org/wiki/License:BSD_3Clause",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "avabranch",
+  "title": "Avabranch",
+  "pitch": "Avabranch - Get your Ava away from the blocks moving between them",
+  "description": "Avabranch - Get your Ava away from the blocks moving between them. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Zolmeister/avabranch",
+  "licence": "MIT",
+  "playUrl": "https://avabranch.zolmeister.com",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "emberwind",
+  "title": "Emberwind",
+  "pitch": "Emberwind - Fantasy game port of the indie platform game Emberwind",
+  "description": "Emberwind - Fantasy game port of the indie platform game Emberwind. Open source under BSD-3-Clause, with a browser build from its own repository.",
+  "genre": "Platformer",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/operasoftware/Emberwind",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://operasoftware.github.io/Emberwind",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "heal-em-all",
+  "title": "Heal 'em All",
+  "pitch": "Heal 'em All - Explore old, abandoned graveyard, heal as many zombies as you can, and find your way out",
+  "description": "Heal 'em All - Explore old, abandoned graveyard, heal as many zombies as you can, and find your way out. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/krzysu/game-off-2013",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://krzysu.github.io/game-off-2013",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "hyperspace-garbage-collector",
+  "title": "Hyperspace Garbage Collector",
+  "pitch": "Hyperspace Garbage Collector - Guide N4n through the dangerous trash-heap caverns to reach the Primary Systems Core…",
+  "description": "Hyperspace Garbage Collector - Guide N4n through the dangerous trash-heap caverns to reach the Primary Systems Core…. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/razh/game-off-2013",
+  "licence": "MIT",
+  "playUrl": "https://razh.github.io/game-off-2013",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "backdooms",
+  "title": "Backdooms",
+  "pitch": "Backdooms - Game inspired by DOOM 1993 and The Backrooms, small enough to be self contained inside a QR code",
+  "description": "Backdooms - Game inspired by DOOM 1993 and The Backrooms, small enough to be self contained inside a QR code. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Kuberwastaken/backdooms",
+  "licence": "MIT",
+  "playUrl": "https://kuber.studio/backdooms",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "matching-pairs",
+  "title": "Matching Pairs",
+  "pitch": "Matching Pairs - Made in HTML5 using Phaser as the framework, original assets and generated music",
+  "description": "Matching Pairs - Made in HTML5 using Phaser as the framework, original assets and generated music. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Puzzle",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/gamedolphin/matching-pairs",
+  "licence": "MIT",
+  "playUrl": "https://www.sandeepnambiar.com/matching-pairs",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "turkey-cooking-simulator",
+  "title": "Turkey Cooking Simulator",
+  "pitch": "Turkey Cooking Simulator - You have been invited to craft the centerpiece of the American thanksgiving dinner, the…",
+  "description": "Turkey Cooking Simulator - You have been invited to craft the centerpiece of the American thanksgiving dinner, the…. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Simulation",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/fernjager/game-off-2013",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://fernjager.github.io/game-off-2013",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "dungeon-crawler-rpg-od",
+  "title": "Dungeon Crawler Rpg OD",
+  "pitch": "Quick dungeon crawler experience on demand with diablo inspired looting system!",
+  "description": "Quick dungeon crawler experience on demand with diablo inspired looting system!. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "RPG",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/redpangilinan/dungeon-crawler-rpg-od",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://repulzor.itch.io/dungeon-crawler-od",
+  "embed": true,
+  "year": 2024,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "rsc-server",
+  "title": "Rsc Server",
+  "pitch": "🌎 runescape classic private server mmorpg emulator",
+  "description": "🌎 runescape classic private server mmorpg emulator. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "genre": "RPG",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/2003scape/rsc-server",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://2003scape.github.io",
+  "embed": true,
+  "year": 2023,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "egui",
+  "title": "Egui",
+  "pitch": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native",
+  "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/emilk/egui",
+  "licence": "Apache-2.0",
+  "playUrl": "https://www.egui.rs",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "pixelfx",
+  "title": "Pixelfx",
+  "pitch": "244 pixel art effects, every one a small piece of code",
+  "description": "244 pixel art effects, every one a small piece of code. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/patch-gg/pixelfx",
+  "licence": "MIT",
+  "playUrl": "https://patch-gg.github.io/pixelfx",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "ohmygame",
+  "title": "Ohmygame",
+  "pitch": "The open-source studio for making games with AI",
+  "description": "The open-source studio for making games with AI. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/WhiteTowerAI/ohmygame",
+  "licence": "Apache-2.0",
+  "playUrl": "https://ohmygame.ai",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "awesome-gbdev",
+  "title": "Awesome Gbdev",
+  "pitch": "A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs",
+  "description": "A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/gbdev/awesome-gbdev",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://gbdev.io/resources",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "the-order-1886-pc-port",
+  "title": "The Order 1886 PC Port",
+  "pitch": "The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely used by other projects",
+  "description": "The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely used by other projects. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/IgorAugustoHH/The-Order-1886-PC-Port",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://discord.gg/M9xEXsvAJ",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "lifecycler",
+  "title": "Lifecycler",
+  "pitch": "Bevy Game Jam #5 submission",
+  "description": "Bevy Game Jam #5 submission. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Simulation",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/cxreiff/lifecycler",
+  "licence": "MIT",
+  "playUrl": "https://cxreiff.itch.io/lifecycler",
+  "embed": true,
+  "year": 2025,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "extremely-extreme-sports",
+  "title": "Extremely Extreme Sports",
+  "pitch": "MMO downhill racing game",
+  "description": "MMO downhill racing game. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/kuviman/extremely-extreme-sports",
+  "licence": "MIT",
+  "playUrl": "https://kuviman.itch.io/extremely-extreme-sports",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "super-is-hot",
+  "title": "SUPER IS HOT",
+  "pitch": "💥⏯️ a SUPERHOT ❌ Baba is You crossover game, made for ProcJam, 7DFPS and Secret Santa Jam 2020",
+  "description": "💥⏯️ a SUPERHOT ❌ Baba is You crossover game, made for ProcJam, 7DFPS and Secret Santa Jam 2020. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Pyrofoux/SUPER-IS-HOT",
+  "licence": "MIT",
+  "playUrl": "https://pyrofoux.itch.io/super-is-hot",
+  "embed": true,
+  "year": 2021,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "atasteoftheirownmedicine-gameoff2022",
+  "title": "ATasteOfTheirOwnMedicine GameOff2022",
+  "pitch": "Game Off 2022 submission",
+  "description": "Game Off 2022 submission. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/AsciiDataDev/ATasteOfTheirOwnMedicine-GameOff2022",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://loko-606.itch.io/a-taste-of-their-own-medicine",
+  "embed": true,
+  "year": 2022,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "cards-n-castles",
+  "title": "Cards N Castles",
+  "pitch": "Medieval strategy autobattling deckbuilder",
+  "description": "Medieval strategy autobattling deckbuilder. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Strategy",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/samuelbigos/cards_n_castles",
+  "licence": "MIT",
+  "playUrl": "https://sambigos.itch.io/cardsncastles",
+  "embed": true,
+  "year": 2021,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "shippedtoosoon",
+  "title": "ShippedTooSoon",
+  "pitch": "One Player Dungeon Crawler in Unity (speed run 2D game)",
+  "description": "One Player Dungeon Crawler in Unity (speed run 2D game). Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "RPG",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/geekymoose/ShippedTooSoon",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://geekymoose.itch.io/shippedtoosoon",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "beans-of-power",
+  "title": "Beans OF Power",
+  "pitch": "MMO foddian farting simulator",
+  "description": "MMO foddian farting simulator. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Simulation",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/kuviman/beans-of-power",
+  "licence": "MIT",
+  "playUrl": "https://kuviman.itch.io/getting-farted-on",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "gameoff-2021",
+  "title": "GameOff 2021",
+  "pitch": "Source code of my Game Off 2021 Submission",
+  "description": "Source code of my Game Off 2021 Submission. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Huntrt/GameOff-2021",
+  "licence": "MIT",
+  "playUrl": "https://itch.io/jam/game-off-2021/rate/1300856",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "moon-dragoon",
+  "title": "Moon Dragoon",
+  "pitch": "2D sidescrolling shooter",
+  "description": "2D sidescrolling shooter. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/KOBUGE-Games/moon-dragoon",
+  "licence": "MIT",
+  "playUrl": "https://fry.itch.io/moon-dragoon",
+  "embed": true,
+  "year": 2022,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "antsy-alien-attack-pico",
+  "title": "Antsy Alien Attack Pico",
+  "pitch": "The year is 2139. Planet Earth is under attack by aliens, and they're (still) antsy! 👾🛸💥…",
+  "description": "The year is 2139. Planet Earth is under attack by aliens, and they're (still) antsy! 👾🛸💥…. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/wimpysworld/antsy-alien-attack-pico",
+  "licence": "MIT",
+  "playUrl": "https://wimpress.itch.io/antsy-alien-attack-pico",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "baixada-game-jam-game",
+  "title": "Baixada Game Jam Game",
+  "pitch": "Game made for Baixada Game Jam, written in Nelua using Raylib",
+  "description": "Game made for Baixada Game Jam, written in Nelua using Raylib. Open source under MPL-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Andre-LA/baixada-game-jam-game",
+  "licence": "MPL-2.0",
+  "playUrl": "https://andre-la.github.io/baixada-game-jam-game/index.html",
+  "embed": true,
+  "year": 2021,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "bartop-2-players-with-raspberry-pi",
+  "title": "Bartop 2 Players With Raspberry PI",
+  "pitch": "Wooden Bartop Arcade 2 Players with Raspberry Pi: 17\" LCD monitor, Marquee with LED lights and stereo speakers",
+  "description": "Wooden Bartop Arcade 2 Players with Raspberry Pi: 17\" LCD monitor, Marquee with LED lights and stereo speakers. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/SnaKKo/Bartop-2-Players-with-Raspberry-Pi",
+  "licence": "MIT",
+  "playUrl": "https://melodycode.com",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "cubes2",
+  "title": "Cubes2",
+  "pitch": "A simple 3D arcade shooter",
+  "description": "A simple 3D arcade shooter. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/mrbid/Cubes2",
+  "licence": "MIT",
+  "playUrl": "https://mrbid.github.io/cubeshooter",
+  "embed": true,
+  "year": 2024,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "tuxpusher",
+  "title": "TuxPusher",
+  "pitch": "A Tux themed 3D coin pusher game",
+  "description": "A Tux themed 3D coin pusher game. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/mrbid/TuxPusher",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://tuxpusher.github.io",
+  "embed": true,
+  "year": 2025,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "snowboarder",
+  "title": "Snowboarder",
+  "pitch": "A simple 3D snowboarding game",
+  "description": "A simple 3D snowboarding game. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Simulation",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/mrbid/Snowboarder",
+  "licence": "MIT",
+  "playUrl": "https://mrbid.github.io/snowboarder",
+  "embed": true,
+  "year": 2024,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "loderunner-in-a-box",
+  "title": "Loderunner IN A Box",
+  "pitch": "Play MS-DOS Lode Runner on modern browsers or mobile screens",
+  "description": "Play MS-DOS Lode Runner on modern browsers or mobile screens. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Platformer",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/mad4j/loderunner-in-a-box",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://mad4j.github.io/loderunner-in-a-box",
+  "embed": true,
+  "year": 2025,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "diy-arcade-machine",
+  "title": "DIY Arcade Machine",
+  "pitch": "Play classic arcade games on a 64x64 RGB LED Matrix, powered by the Raspberry RP2040",
+  "description": "Play classic arcade games on a 64x64 RGB LED Matrix, powered by the Raspberry RP2040. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/SimonWaldherr/DIY-Arcade-Machine",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://simonwaldherr.github.io/DIY-Arcade-Machine",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "dog-squad",
+  "title": "Dog Squad",
+  "pitch": "A browser-based 3D tower-defense action game — defend your doghouse from the acorn-armed squirrel army!",
+  "description": "A browser-based 3D tower-defense action game — defend your doghouse from the acorn-armed squirrel army!. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Strategy",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/imshota1009/dog-squad",
+  "licence": "MIT",
+  "playUrl": "https://dog-squad-game-app.web.app",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "cosmosjourneyer",
+  "title": "CosmosJourneyer",
+  "pitch": "Cosmos Journeyer is a space exploration game running directly in the browser!",
+  "description": "Cosmos Journeyer is a space exploration game running directly in the browser!. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/BarthPaleologue/CosmosJourneyer",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://cosmosjourneyer.com",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "blocksbeyondthestars",
+  "title": "BlocksBeyondTheStars",
+  "pitch": "A block-based 3D space crafting game: explore procedurally generated planets across many star systems, mine and craft,…",
+  "description": "A block-based 3D space crafting game: explore procedurally generated planets across many star systems, mine and craft,…. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/marceld23/BlocksBeyondTheStars",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://www.blocksbeyondthestars.com",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "aurora-manual",
+  "title": "Aurora Manual",
+  "pitch": "Comprehensive reference manual for Aurora C# 4X space strategy game by Steve Walmsley",
+  "description": "Comprehensive reference manual for Aurora C# 4X space strategy game by Steve Walmsley. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/ErikEvenson/aurora-manual",
+  "licence": "MIT",
+  "playUrl": "https://erikevenson.github.io/aurora-manual",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "generic-space-shooter",
+  "title": "Generic Space Shooter",
+  "pitch": "A HTML5, javascript browser game",
+  "description": "A HTML5, javascript browser game. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Jafnee/Generic-Space-Shooter",
+  "licence": "MIT",
+  "playUrl": "https://jafnee.github.io/Generic-Space-Shooter",
+  "embed": true,
+  "year": 2019,
+  "players": "single",
+  "menu": true
+ },
+ {
+  "slug": "exmachinis",
+  "title": "ExMachinis",
+  "pitch": "Ex Machinis is a multiplayer space game in which players program fleets of remotely-piloted spacecraft to trade and ma…",
+  "description": "Ex Machinis is a multiplayer space game in which players program fleets of remotely-piloted spacecraft to trade and ma…. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/Ludocia/ExMachinis",
+  "licence": "MIT",
+  "playUrl": "https://exmachinis.com",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "tet-craft",
+  "title": "Tet Craft",
+  "pitch": "A 4Sphere 5D Kleinverse Simulator and P2P Gamified Communication Protocol",
+  "description": "A 4Sphere 5D Kleinverse Simulator and P2P Gamified Communication Protocol. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Simulation",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/ceneezer/Tet-craft",
+  "licence": "Apache-2.0",
+  "playUrl": "https://ceneezer.itch.io/tet-craft",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "celestial-beyonds",
+  "title": "Celestial Beyonds",
+  "pitch": "A bee-themed space hub exploration and action platformer created for my MSc dissertation, exploring AI companionship i…",
+  "description": "A bee-themed space hub exploration and action platformer created for my MSc dissertation, exploring AI companionship i…. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/johnshields/celestial-beyonds",
+  "licence": "MIT",
+  "playUrl": "https://gamejolt.com/games/celestial-beyonds/740687",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "nebreck",
+  "title": "NebReck",
+  "pitch": "Nebula Reckoning - a fast arcade space dogfighter built with three.js",
+  "description": "Nebula Reckoning - a fast arcade space dogfighter built with three.js. Open source under MIT, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/VictorZakharov/NebReck",
+  "licence": "MIT",
+  "playUrl": "https://victorzakharov.github.io/NebReck",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": false
+ },
+ {
+  "slug": "zombusters",
+  "title": "Zombusters",
+  "pitch": "🕹️ A retro style zombies shooter with cool isometric pixel art for Windows and MacOS",
+  "description": "🕹️ A retro style zombies shooter with cool isometric pixel art for Windows and MacOS. Open source under Apache-2.0, with a browser build from its own repository.",
+  "genre": "Action",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "repo": "https://github.com/retrowax/Zombusters",
+  "licence": "Apache-2.0",
+  "playUrl": "https://www.zombusters.com",
+  "embed": true,
+  "year": 2026,
+  "players": "single",
+  "menu": true
  }
 ]

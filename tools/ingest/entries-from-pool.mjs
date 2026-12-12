@@ -48,6 +48,10 @@ const SKIP = new Set([
   'multiplayer-snake',
   'packer-app',
   'palace',
+  // Repo is not on github.com, and the catalogue test requires a github repo.
+  'harmonist-dayoriah-clan-infiltration',
+  // Play host does not answer at all.
+  'taisei-project',
 ]);
 
 const GENRE_RULES = [
