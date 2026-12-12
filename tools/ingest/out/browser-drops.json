@@ -4,5 +4,11 @@
   "error": "browserType.connectOverCDP: Timeout 10000ms exceeded",
   "recovered": "closed 3 game tabs, reopened browser",
   "lost": 0
+ },
+ {
+  "at": "2026-12-12T10:32:07.294Z",
+  "error": "browserType.connectOverCDP: Timeout 10000ms exceeded (twice, one hung game tab)",
+  "recovered": "closed the hung Kensai tab, then one fresh tab per batch",
+  "lost": 0
  }
 ]
