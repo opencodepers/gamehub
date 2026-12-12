@@ -1,0 +1,672 @@
+[
+ {
+  "slug": "baghchal",
+  "title": "Baghchal",
+  "pitch": "Move four tigers against twenty goats on a Nepali board.",
+  "description": "A browser version of Baghchal, the Nepali tiger-and-goat board game, with an AI opponent for either side.",
+  "genre": "Board & Cards",
+  "tags": [
+   "board",
+   "tigers",
+   "goats",
+   "ai",
+   "nepal"
+  ],
+  "repo": "https://github.com/sumn2u/baghchal",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://sumn2u.github.io/baghchal",
+  "embed": true,
+  "year": 2019,
+  "players": "both"
+ },
+ {
+  "slug": "kaetram-open",
+  "title": "Kaetram",
+  "pitch": "Explore a 2D online world with quests and other players.",
+  "description": "Kaetram is an open-source 2D HTML5 MMORPG built on BrowserQuest, with quests, skills and a shared world.",
+  "genre": "RPG",
+  "tags": [
+   "mmorpg",
+   "multiplayer",
+   "quests",
+   "2d",
+   "pixel"
+  ],
+  "repo": "https://github.com/Kaetram/Kaetram-Open",
+  "licence": "MPL-2.0",
+  "playUrl": "https://kaetram.com",
+  "embed": false,
+  "year": 2019,
+  "players": "multi"
+ },
+ {
+  "slug": "horse-racing-game-javascript",
+  "title": "Horse Racing",
+  "pitch": "Pick a horse and watch the race unfold on a dirt track.",
+  "description": "A small browser horse-racing game: choose a runner, then follow the field to the finish line.",
+  "genre": "Action",
+  "tags": [
+   "racing",
+   "horses",
+   "arcade",
+   "fast"
+  ],
+  "repo": "https://github.com/fkitsantas/Horse-Racing-Game-JavaScript",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://fkitsantas.github.io/Horse-Racing-Game-JavaScript",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "royalurnet",
+  "title": "Royal Game of Ur",
+  "pitch": "Play the oldest board game we know, online and by the rules.",
+  "description": "The Royal Game of Ur, with the standard rules, a dice roll on each turn and an online opponent or a friend.",
+  "genre": "Board & Cards",
+  "tags": [
+   "board",
+   "ur",
+   "dice",
+   "ancient",
+   "multiplayer"
+  ],
+  "repo": "https://github.com/RoyalUr/RoyalUr.net",
+  "licence": "MIT",
+  "playUrl": "https://royalur.net",
+  "embed": false,
+  "year": 2019,
+  "players": "both"
+ },
+ {
+  "slug": "atriviagame",
+  "title": "Trivia Game",
+  "pitch": "Answer a run of trivia questions and keep your score.",
+  "description": "A small trivia quiz in the browser: questions one at a time, with a score at the end.",
+  "genre": "Puzzle",
+  "tags": [
+   "trivia",
+   "quiz",
+   "questions",
+   "score"
+  ],
+  "repo": "https://github.com/glauberm/a_trivia_game",
+  "licence": "MIT",
+  "playUrl": "https://glauberm.github.io/trivia-game",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "99points",
+  "title": "99 Points",
+  "pitch": "Play the Chinese card game 99 with friends in the browser.",
+  "description": "A multiplayer card game for several players at one table, played with a standard deck and a running score.",
+  "genre": "Board & Cards",
+  "tags": [
+   "cards",
+   "multiplayer",
+   "chinese",
+   "table"
+  ],
+  "repo": "https://github.com/cuixiping/99points",
+  "licence": "LGPL-2.1-only",
+  "playUrl": "https://cuixiping.github.io/99points",
+  "embed": true,
+  "year": 2012,
+  "players": "both"
+ },
+ {
+  "slug": "atomsgame",
+  "title": "Atom's Game",
+  "pitch": "Match atoms and learn the periodic table as you play.",
+  "description": "An educational game about the elements, built to help younger players learn atomic symbols and numbers.",
+  "genre": "Puzzle",
+  "tags": [
+   "education",
+   "chemistry",
+   "atoms",
+   "learning"
+  ],
+  "repo": "https://github.com/allexlima/AtomsGame",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://allexlima.github.io/AtomsGame",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "factorishjs",
+  "title": "Factorish",
+  "pitch": "Dig ore and build a factory that feeds itself.",
+  "description": "A Factorio-style base building game in HTML5: mine, smelt and lay belts until the factory runs on its own.",
+  "genre": "Strategy",
+  "tags": [
+   "factory",
+   "building",
+   "automation",
+   "sandbox"
+  ],
+  "repo": "https://github.com/msakuta/FactorishJS",
+  "licence": "MIT",
+  "playUrl": "https://msakuta.github.io/FactorishJS/FactorishJS.html",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "euphrosine-wants-ten-dots",
+  "title": "Euphrosine Wants Ten Dots",
+  "pitch": "Guide a ladybug through a level to collect ten dots.",
+  "description": "A small platform game about Euphrosine the ladybug, who has to reach the end of each level with ten dots.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "ladybug",
+   "levels",
+   "pixel"
+  ],
+  "repo": "https://github.com/Quinten/euphrosine-wants-ten-dots",
+  "licence": "MIT",
+  "playUrl": "https://quinten.github.io/euphrosine-wants-ten-dots",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "phaser-cat",
+  "title": "Phaser Cat",
+  "pitch": "Shoot your way through a top-down arena with physics.",
+  "description": "A 2D top-down shooter built with Phaser and the Box2D physics plugin, with a small arena and waves of enemies.",
+  "genre": "Action",
+  "tags": [
+   "shooter",
+   "top-down",
+   "physics",
+   "phaser"
+  ],
+  "repo": "https://github.com/DaxChen/phaser-cat",
+  "licence": "MIT",
+  "playUrl": "https://game.daxchen.com",
+  "embed": true,
+  "year": 2017,
+  "players": "single"
+ },
+ {
+  "slug": "ugh-guys",
+  "title": "Ugh Guys",
+  "pitch": "Command three factions in an asymmetric real-time strategy bout.",
+  "description": "A browser RTS in the style of StarCraft, set in a mythic pre-flood world, built with Three.js.",
+  "genre": "Strategy",
+  "tags": [
+   "rts",
+   "3d",
+   "factions",
+   "real-time"
+  ],
+  "repo": "https://github.com/atxgreene/Ugh-Guys-",
+  "licence": "CC0-1.0",
+  "playUrl": "https://atxgreene.github.io/Ugh-Guys-",
+  "embed": true,
+  "year": 2026,
+  "players": "both"
+ },
+ {
+  "slug": "solitairelib",
+  "title": "Solitaire Lib",
+  "pitch": "Play a set of solitaire games with mouse or touch.",
+  "description": "A set of solitaire card games in the browser that works with a mouse or a finger on a phone.",
+  "genre": "Board & Cards",
+  "tags": [
+   "cards",
+   "solitaire",
+   "touch",
+   "classic"
+  ],
+  "repo": "https://github.com/zzymyn/SolitaireLib",
+  "licence": "MIT",
+  "playUrl": "https://zzymyn.github.io/SolitaireLib",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "binding-of-isaac-webgame",
+  "title": "Binding of Isaac Web Game",
+  "pitch": "Descend twelve dungeon floors as a top-down roguelike.",
+  "description": "A roguelike dungeon crawler in the style of The Binding of Isaac: twelve floors, thirteen bosses and fifty-five items, drawn in Canvas.",
+  "genre": "RPG",
+  "tags": [
+   "roguelike",
+   "dungeon",
+   "canvas",
+   "bosses",
+   "items"
+  ],
+  "repo": "https://github.com/liyupi/binding-of-isaac-webgame",
+  "licence": "MIT",
+  "playUrl": "https://yisa.codefather.cn",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "project-ascent",
+  "title": "Project Ascent",
+  "pitch": "Climb forty levels that rebuild themselves every time you die.",
+  "description": "A hard pixel-art platformer with forty levels and eight bosses, where the level layout changes after each death.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "pixel",
+   "bosses",
+   "hard",
+   "roguelite"
+  ],
+  "repo": "https://github.com/p4inz-code/project-ascent",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://p4inz-code.itch.io/project-ascent",
+  "embed": false,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "freiren-the-funeral",
+  "title": "Frieren: The Funeral",
+  "pitch": "Walk a young mage through a short fan-made role-playing story.",
+  "description": "A fan RPG prototype inspired by Frieren: Beyond Journey's End, built in plain HTML, CSS and JavaScript.",
+  "genre": "RPG",
+  "tags": [
+   "rpg",
+   "story",
+   "fan-made",
+   "anime"
+  ],
+  "repo": "https://github.com/imshota1009/Freiren-the-Funeral",
+  "licence": "Apache-2.0",
+  "playUrl": "https://imshota1009.github.io/Freiren-the-Funeral",
+  "embed": true,
+  "year": 2025,
+  "players": "single"
+ },
+ {
+  "slug": "staticchess",
+  "title": "Static Chess",
+  "pitch": "Play a full game of chess with the standard rules.",
+  "description": "A lightweight chess game in vanilla HTML, CSS and JavaScript, with the standard rules and piece movement.",
+  "genre": "Board & Cards",
+  "tags": [
+   "chess",
+   "board",
+   "classic",
+   "vanilla"
+  ],
+  "repo": "https://github.com/TMHSDigital/Static_Chess",
+  "licence": "Apache-2.0",
+  "playUrl": "https://tmhsdigital.github.io/Static_Chess",
+  "embed": true,
+  "year": 2025,
+  "players": "both"
+ },
+ {
+  "slug": "osm-15-puzzle",
+  "title": "Map 15 Puzzle",
+  "pitch": "Slide map tiles back into order on a street map.",
+  "description": "A fifteen puzzle drawn with OpenStreetMap tiles, so each tile is a piece of a real map.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "sliding",
+   "maps",
+   "tiles"
+  ],
+  "repo": "https://github.com/seav/osm-15-puzzle",
+  "licence": "MIT",
+  "playUrl": "https://seav.github.io/osm-15-puzzle",
+  "embed": true,
+  "year": 2024,
+  "players": "single"
+ },
+ {
+  "slug": "dark-sun-dungeon",
+  "title": "Dark Sun Dungeon",
+  "pitch": "Survive and build through a short sci-fi dungeon run.",
+  "description": "A small survival and building game in one HTML file, made for a five to ten minute run.",
+  "genre": "Strategy",
+  "tags": [
+   "survival",
+   "building",
+   "sci-fi",
+   "single-file"
+  ],
+  "repo": "https://github.com/Byrcen/dark-sun-dungeon",
+  "licence": "MIT",
+  "playUrl": "https://dark-sun-dungeon.vercel.app",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "doodle-jump",
+  "title": "Doodle Jump",
+  "pitch": "Bounce up a column of platforms and never stop climbing.",
+  "description": "A clone of Doodle Jump in JavaScript: hop from platform to platform and keep going up.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "climb",
+   "arcade",
+   "endless"
+  ],
+  "repo": "https://github.com/takosenpai2687/doodle-jump",
+  "licence": "MIT",
+  "playUrl": "https://takosenpai2687.github.io/doodle-jump",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "naituan",
+  "title": "Little Red Panda",
+  "pitch": "Look after a small red panda: feed it, pet it, play games.",
+  "description": "A pet-raising game where you feed, pet and play with a white red panda and arrange its little room.",
+  "genre": "Simulation",
+  "tags": [
+   "pet",
+   "cozy",
+   "raising",
+   "casual"
+  ],
+  "repo": "https://github.com/starity777-byte/naituan",
+  "licence": "MIT",
+  "playUrl": "https://starity777-byte.github.io/naituan",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "pixel-leap",
+  "title": "Pixel Leap",
+  "pitch": "Jump a pixel hero from platform to platform in one file.",
+  "description": "A small pixel jumping game with no install, no adverts and no login, shipped as one file.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "pixel",
+   "jumping",
+   "single-file"
+  ],
+  "repo": "https://github.com/chenjunquan798/pixel-leap",
+  "licence": "MIT",
+  "playUrl": "https://chenjunquan798.github.io/pixel-leap",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "plank-puzzle-game",
+  "title": "Plank",
+  "pitch": "Solve plank puzzles with very simple rules and hard boards.",
+  "description": "A puzzle game with a small rule set and boards that get hard quickly.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "logic",
+   "boards",
+   "thinking"
+  ],
+  "repo": "https://github.com/cuixiping/plank-puzzle-game",
+  "licence": "MIT",
+  "playUrl": "https://cuixiping.github.io/plank-puzzle-game",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "rail-runner",
+  "title": "Rail Runner",
+  "pitch": "Run three rails, dodge obstacles, restart in three seconds.",
+  "description": "An endless three-lane runner with fixed level patterns and a fast restart after each death.",
+  "genre": "Action",
+  "tags": [
+   "runner",
+   "endless",
+   "reflex",
+   "web"
+  ],
+  "repo": "https://github.com/Gubao-tian/rail-runner",
+  "licence": "MIT",
+  "playUrl": "https://gubao-tian.github.io/rail-runner",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "stardust-tycoon",
+  "title": "Stardust Tycoon",
+  "pitch": "Mine stardust and watch the numbers go up and stay up.",
+  "description": "A cozy idle game about mining stardust and growing a slow, steady set of numbers.",
+  "genre": "Idle",
+  "tags": [
+   "idle",
+   "clicker",
+   "cozy",
+   "mining"
+  ],
+  "repo": "https://github.com/Noah-Simons/Stardust-Tycoon",
+  "licence": "MIT",
+  "playUrl": "https://noah-simons.github.io/Stardust-Tycoon",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "musical-match-saga",
+  "title": "Musical Match Saga",
+  "pitch": "Swap notes on a match-three board to clear each level.",
+  "description": "A match-three puzzle on a musical theme, made for desktop and mobile browsers.",
+  "genre": "Puzzle",
+  "tags": [
+   "match-three",
+   "puzzle",
+   "music",
+   "levels"
+  ],
+  "repo": "https://github.com/hannahro15/Musical-Match-Saga",
+  "licence": "MIT",
+  "playUrl": "https://hannahro15.github.io/Musical-Match-Saga",
+  "embed": true,
+  "year": 2025,
+  "players": "single"
+ },
+ {
+  "slug": "xor",
+  "title": "XOR",
+  "pitch": "Work through a set of small logic puzzles.",
+  "description": "A collection of short logic puzzles built around simple rules, all played on one page.",
+  "genre": "Puzzle",
+  "tags": [
+   "logic",
+   "puzzles",
+   "short",
+   "browser"
+  ],
+  "repo": "https://github.com/import-this/xor",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://import-this.github.io/xor",
+  "embed": true,
+  "year": 2016,
+  "players": "single"
+ },
+ {
+  "slug": "keepyoursheep",
+  "title": "Keep Your Sheep",
+  "pitch": "Herd a flock of sheep by matching the symbols on them.",
+  "description": "An arcade game about symbol recognition: keep the flock together by reading the marks on each sheep.",
+  "genre": "Puzzle",
+  "tags": [
+   "arcade",
+   "symbols",
+   "sheep",
+   "matching"
+  ],
+  "repo": "https://github.com/vmikhav/keepYourSheep",
+  "licence": "MIT",
+  "playUrl": "https://vmikhav.itch.io/keep-your-sheep",
+  "embed": false,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "almojarife-game",
+  "title": "Almojarife",
+  "pitch": "Trade across the medieval Iberian and Mediterranean coast.",
+  "description": "An open-source sea-trading game set on the Iberian and Mediterranean coast in the fifteenth and sixteenth centuries.",
+  "genre": "Strategy",
+  "tags": [
+   "trading",
+   "sailing",
+   "history",
+   "economy"
+  ],
+  "repo": "https://github.com/HALCONDEORO/almojarife-game",
+  "licence": "MIT",
+  "playUrl": "https://halcondeoro.github.io/almojarife-game",
+  "embed": true,
+  "year": 2026,
+  "players": "single"
+ },
+ {
+  "slug": "matchimalsfun",
+  "title": "matchimals.fun",
+  "pitch": "Match animal cards and clear the board in a turn-based puzzle.",
+  "description": "An animal matching card game built on the boardgame.io turn engine, playable in a browser.",
+  "genre": "Board & Cards",
+  "tags": [
+   "cards",
+   "matching",
+   "animals",
+   "puzzle"
+  ],
+  "repo": "https://github.com/chrisheninger/matchimals.fun",
+  "licence": "MIT",
+  "playUrl": "https://www.matchimals.com",
+  "embed": true,
+  "year": 2017,
+  "players": "both"
+ },
+ {
+  "slug": "1255-burgomaster",
+  "title": "1255 Burgomaster",
+  "pitch": "Grow a small medieval town and keep its people fed.",
+  "description": "A small-town building game with RPG elements, in the style of Travian, still in development.",
+  "genre": "Strategy",
+  "tags": [
+   "town",
+   "building",
+   "medieval",
+   "rpg"
+  ],
+  "repo": "https://github.com/Areso/1255-burgomaster",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://1255.areso.pro",
+  "embed": true,
+  "year": 2016,
+  "players": "both"
+ },
+ {
+  "slug": "threecraft",
+  "title": "ThreeCraft",
+  "pitch": "Walk a blocky world and place blocks, made in Three.js.",
+  "description": "A Minecraft-style voxel world in the browser, built on Three.js, with walking and building.",
+  "genre": "Simulation",
+  "tags": [
+   "voxel",
+   "sandbox",
+   "building",
+   "three.js"
+  ],
+  "repo": "https://github.com/KairuiLiu/ThreeCraft",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://mc.liukairui.me/en",
+  "embed": true,
+  "year": 2022,
+  "players": "single"
+ },
+ {
+  "slug": "flappy-bird-ai",
+  "title": "Flappy Bird AI",
+  "pitch": "Fly a bird through pipes, or watch the AI do it.",
+  "description": "A Flappy Bird clone with an AI player that learns the pipes, so you can watch or take the controls.",
+  "genre": "Action",
+  "tags": [
+   "flappy",
+   "ai",
+   "arcade",
+   "one-button"
+  ],
+  "repo": "https://github.com/imskr/Flappy-Bird-AI",
+  "licence": "MIT",
+  "playUrl": "https://imskr.github.io/Flappy-Bird-AI",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ },
+ {
+  "slug": "javascript-ai-rock-paper-scissors",
+  "title": "AI Rock Paper Scissors",
+  "pitch": "Play rock paper scissors against a foe that learns your habits.",
+  "description": "Rock paper scissors against a computer player that remembers what you played before and uses it.",
+  "genre": "Board & Cards",
+  "tags": [
+   "classic",
+   "ai",
+   "quick",
+   "guessing"
+  ],
+  "repo": "https://github.com/milsaware/Javascript-AI-Rock-Paper-Scissors",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://milsaware.github.io/Javascript-AI-Rock-Paper-Scissors",
+  "embed": true,
+  "year": 2023,
+  "players": "single"
+ },
+ {
+  "slug": "marthasrescueshootergame",
+  "title": "Martha's Rescue",
+  "pitch": "Fly Martha's aircraft and shoot through enemy lines.",
+  "description": "A shooter featuring Martha, a battle aircraft pilot flying to rescue her father.",
+  "genre": "Action",
+  "tags": [
+   "shooter",
+   "aircraft",
+   "arcade",
+   "rescue"
+  ],
+  "repo": "https://github.com/MuriloRoque/marthas_rescue_shooter_game",
+  "licence": "MIT",
+  "playUrl": "https://marthas-rescue.netlify.app",
+  "embed": true,
+  "year": 2020,
+  "players": "single"
+ },
+ {
+  "slug": "blitz-tactics",
+  "title": "Blitz Tactics",
+  "pitch": "Solve fast chess tactics against the clock.",
+  "description": "A chess tactics trainer that gives you positions to solve at speed.",
+  "genre": "Board & Cards",
+  "tags": [
+   "chess",
+   "tactics",
+   "training",
+   "puzzles"
+  ],
+  "repo": "https://github.com/linrock/blitz-tactics",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://blitztactics.com",
+  "embed": false,
+  "year": 2016,
+  "players": "single"
+ }
+]

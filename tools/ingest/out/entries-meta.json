@@ -1,0 +1,3382 @@
+[
+ {
+  "slug": "mk48",
+  "name": "mk48",
+  "repo": "https://github.com/SoftbearStudios/mk48",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://mk48.io",
+  "embed": true,
+  "desc": "Mk48.io ship combat game (repository commits may lag behind game updates)",
+  "year": "2021",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "biomes-game",
+  "name": "biomes-game",
+  "repo": "https://github.com/ill-inc/biomes-game",
+  "licence": "MIT",
+  "playUrl": "https://www.biomes.gg",
+  "embed": true,
+  "desc": "Biomes is an open source sandbox MMORPG built for the web using web technologies such as Next.js, Typescript, React and WebAssembly.",
+  "year": "2023",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "civis",
+  "name": "civis",
+  "repo": "https://github.com/Venerons/civis",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://venerons.github.io/civis",
+  "embed": true,
+  "desc": "JavaScript 4X game",
+  "year": "2013",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "scam-with-your-friends-web",
+  "name": "scam-with-your-friends-web",
+  "repo": "https://github.com/mrzh7/scam-with-your-friends-web",
+  "licence": "MIT",
+  "playUrl": "https://scam.gamefun.world",
+  "embed": true,
+  "desc": "Scam With Your Friends Web: unofficial open-source browser remake. Co-op AI call center game with a 3D office, voice chat and daily quotas. React + Three.js; self-host on Cloudflare. Русский язык: кооперативная браузерная игра про колл-центр с ИИ.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "kiomet",
+  "name": "kiomet",
+  "repo": "https://github.com/SoftbearStudios/kiomet",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://kiomet.com",
+  "embed": true,
+  "desc": "Kiomet.com real-time strategy game (repository commits may lag behind game updates)",
+  "year": "2023",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "guitarbro",
+  "name": "guitar_bro",
+  "repo": "https://github.com/makaroni4/guitar_bro",
+  "licence": "MIT",
+  "playUrl": "https://makaroni4.github.io/guitar_bro",
+  "embed": true,
+  "desc": "Guitar Bro – browser game that helps you learn notes on guitar",
+  "year": "2017",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "infinite-pokemon",
+  "name": "infinite-pokemon",
+  "repo": "https://github.com/Shellishack/infinite-pokemon",
+  "licence": "MIT",
+  "playUrl": "https://infinite-pokemon-blond.vercel.app",
+  "embed": true,
+  "desc": "A Pokémon-style adventure built with Codex, featuring AI-generated maps, NPCs, branching saves, and multiplayer. The adventure never ends.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "hypersomnia",
+  "name": "Hypersomnia",
+  "repo": "https://github.com/TeamHypersomnia/Hypersomnia",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://hypersomnia.io",
+  "embed": false,
+  "desc": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱",
+  "year": "2013",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "empire-at-war-browser-edition",
+  "name": "Empire-At-War-Browser-Edition",
+  "repo": "https://github.com/Glenn332/Empire-At-War-Browser-Edition",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://playeaw.com",
+  "embed": true,
+  "desc": "Star Wars: Empire at War and Forces of Corruption in your browser, on a new engine built for huge battles. Bring your own copy of the game.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "opensro",
+  "name": "opensro",
+  "repo": "https://github.com/opensro-dev/opensro",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://opensro.online",
+  "embed": false,
+  "desc": "🏯 Silkroad Online v1.150 rebuilt end to end: a WebGPU browser client 🎮, a Go game server ⚔️ and the asset pipeline 🧰 that ties them together. Play in your browser.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "kinema",
+  "name": "Kinema",
+  "repo": "https://github.com/2600th/Kinema",
+  "licence": "MIT",
+  "playUrl": "https://kinema-play.vercel.app",
+  "embed": true,
+  "desc": "Browser 3D platformer framework: a tuned third-person controller, creatures, portals, vehicles, game feel and an in-browser level editor. Three.js (WebGPU) + Rapier + TypeScript. Play the demo, then reuse the parts.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "fifteenpuzzlemaker",
+  "name": "Fifteen_puzzle_maker",
+  "repo": "https://github.com/Kirilllive/Fifteen_puzzle_maker",
+  "licence": "MIT",
+  "playUrl": "https://kirilllive.github.io/Fifteen_puzzle_maker",
+  "embed": true,
+  "desc": "This is a classic mini-game Fifteen Sliding Puzzle. This option works in the browser, in it you need to specify a regular picture, the program itself will cut the picture into squares and mix them.",
+  "year": "2021",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "the-unfinished-hand-online",
+  "name": "the-unfinished-hand-online",
+  "repo": "https://github.com/dongnguyenvie/the-unfinished-hand-online",
+  "licence": "MIT",
+  "playUrl": "https://unfinishedhand.birchapps.com/?lang=en",
+  "embed": true,
+  "desc": "The Unfinished Hand: a hand-drawn, pencil-sketch 3D MMO-lite RPG in the browser. Rust sim compiled to WASM, three.js, Rust game server. Vietnamese and English.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "gladiatuscrazyaddon",
+  "name": "GladiatusCrazyAddon",
+  "repo": "https://github.com/DinoDevs/GladiatusCrazyAddon",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://gladiatus.dinodevs.com",
+  "embed": true,
+  "desc": "A browser addon for the Gladiatus browser game.",
+  "year": "2016",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "librehold",
+  "name": "librehold",
+  "repo": "https://github.com/librehold-game/librehold",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://librehold.org",
+  "embed": false,
+  "desc": "A free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an army, raid and conquer.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "beachy-beachy-ball",
+  "name": "beachy-beachy-ball",
+  "repo": "https://github.com/michaelkolesidis/beachy-beachy-ball",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://beachybeachyball.michaelkolesidis.com",
+  "embed": true,
+  "desc": "A beach ball adventure! Can you make it to the end?",
+  "year": "2023",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "llmalchemy",
+  "name": "llm_alchemy",
+  "repo": "https://github.com/sshh12/llm_alchemy",
+  "licence": "MIT",
+  "playUrl": "https://alchemy.sshh.io",
+  "embed": false,
+  "desc": "The original infinite AI alchemy game. Combine elements to discover anything: an LLM invents every new element and an image model paints it. Free in your browser, no account. Inspired by Little Alchemy.",
+  "year": "2023",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "ai-death-game",
+  "name": "ai-death-game",
+  "repo": "https://github.com/yami-inc/ai-death-game",
+  "licence": "MIT",
+  "playUrl": "https://deathgame.ai.yami.net",
+  "embed": true,
+  "desc": "AIデスゲームシミュレーター。AIエージェントが互いに議論し、排除し合う。あなたはゲームマスターとして介入できる。| Browser-based AI death game simulator powered by Gemini — 5 AI agents debate and eliminate each other, you intervene as Game Master",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "clickerultimategithubio",
+  "name": "clickerultimate.github.io",
+  "repo": "https://github.com/clickerultimate/clickerultimate.github.io",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://clickerultimate.github.io",
+  "embed": true,
+  "desc": "The Ultimate Clicker Game",
+  "year": "2021",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "maxpayne-re",
+  "name": "maxpayne-re",
+  "repo": "https://github.com/Caliko06/maxpayne-re",
+  "licence": "MIT",
+  "playUrl": "https://maxpayne.cc",
+  "embed": true,
+  "desc": "Max Payne (PC, 2001) statically recompiled from x86 to WebAssembly. Runs in the browser at maxpayne.cc",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "kharos",
+  "name": "kharos",
+  "repo": "https://github.com/vicimpa/kharos",
+  "licence": "MPL-2.0",
+  "playUrl": "https://vicimpa.github.io/kharos",
+  "embed": true,
+  "desc": "Многопользовательская браузерная RTS: процедурная карта, экономика и логистика, бой. Графика и звук синтезируются кодом, без ассетов.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "vackrooms",
+  "name": "vackrooms",
+  "repo": "https://github.com/pablostanley/vackrooms",
+  "licence": "MIT",
+  "playUrl": "https://vackrooms.vercel.app",
+  "embed": true,
+  "desc": "An endless first-person backrooms game, presented as a damaged VHS recording. Next.js, Three.js, Rapier, WebGPU.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "html5platformer",
+  "name": "HTML5_Platformer",
+  "repo": "https://github.com/ZeroDayArcade/HTML5_Platformer",
+  "licence": "MIT",
+  "playUrl": "https://zerodayarcade.com/demos/platformer",
+  "embed": true,
+  "desc": "Building a 2D side-scrolling platform game in HTML5 from scratch.",
+  "year": "2023",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "mkgame-sudoku",
+  "name": "mkgame-sudoku",
+  "repo": "https://github.com/MkThingsHQ/mkgame-sudoku",
+  "licence": "MIT",
+  "playUrl": "https://sudoku.mksaas.link",
+  "embed": true,
+  "desc": "A cozy cat-placement Sudoku puzzle built with TanStack Start and Cloudflare Workers.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "rpg",
+  "name": "rpg",
+  "repo": "https://github.com/markjivko/rpg",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://markjivko.com/stephino-rpg",
+  "embed": true,
+  "desc": "The first-ever RPG for WordPress",
+  "year": "2021",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "age-of-ai",
+  "name": "age-of-ai",
+  "repo": "https://github.com/alexvilelabah/age-of-ai",
+  "licence": "MIT",
+  "playUrl": "https://playageofai.com",
+  "embed": true,
+  "desc": "Age of AI — a browser-based multiplayer RTS inspired by Age of Empires. Open source, made with AI. Playable in English, Portuguese & Spanish.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "superbashfolds",
+  "name": "Super_Bash_Folds",
+  "repo": "https://github.com/blancmathis/Super_Bash_Folds",
+  "licence": "MIT",
+  "playUrl": "https://super-bash-folds.spry-crumb-3668.chatgpt.site",
+  "embed": true,
+  "desc": "A fast, moddable open-source platform fighter for the browser. Add fighters and stages as self-contained packs.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "trifle-psychotic",
+  "name": "trifle-psychotic",
+  "repo": "https://github.com/jan-orzechowski/trifle-psychotic",
+  "licence": "Zlib",
+  "playUrl": "https://janorzechowski.itch.io/trifle-psychotic",
+  "embed": false,
+  "desc": "A retro sci-fi platformer written in C",
+  "year": "2022",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "rapid-dominance",
+  "name": "rapid-dominance",
+  "repo": "https://github.com/wenta/rapid-dominance",
+  "licence": "Apache-2.0",
+  "playUrl": "https://wenta.github.io/rapid-dominance",
+  "embed": true,
+  "desc": "Turn-based strategy game",
+  "year": "2023",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "socom-legacy",
+  "name": "socom-legacy",
+  "repo": "https://github.com/Scotho/socom-legacy",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://socomlegacy.com",
+  "embed": false,
+  "desc": "SOCOM II: U.S. Navy SEALs rebuilt for the browser using assets from your own 💿",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "capybara",
+  "name": "capybara",
+  "repo": "https://github.com/luizbizzio/capybara",
+  "licence": "Apache-2.0",
+  "playUrl": "https://capybara.luizbizzio.com",
+  "embed": false,
+  "desc": "🕹️ Capybara Game is a small, fast-paced web game where the goal is to catch as many capybaras as possible within a time limit.",
+  "year": "2024",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "the-lost-storm",
+  "name": "the-lost-storm",
+  "repo": "https://github.com/marginsystems/the-lost-storm",
+  "licence": "MIT",
+  "playUrl": "https://theloststorm.com",
+  "embed": true,
+  "desc": "Free browser action RPG with a three-act campaign and four-player co-op. MIT-licensed Three.js and TypeScript client.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "julia-sanfrancisco",
+  "name": "julia-sanfrancisco",
+  "repo": "https://github.com/fmaclen/julia-sanfrancisco",
+  "licence": "Apache-2.0",
+  "playUrl": "https://julia.fernando.is",
+  "embed": true,
+  "desc": "A clone of the game \"Where in the World is Carmen Sandiego?\" largely re-created with generative AI.",
+  "year": "2023",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "ragelayer",
+  "name": "RageLayer",
+  "repo": "https://github.com/ParthJadhav/RageLayer",
+  "licence": "MIT",
+  "playUrl": "https://www.parthjadhav.com/products/ragelayer",
+  "embed": false,
+  "desc": "Turn any web page into a destructible canvas. Smash, burn, cut, and physically demolish any page — framework-neutral, zero runtime dependencies.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "project-browser-game-laravel-filament",
+  "name": "project-browser-game-laravel-filament",
+  "repo": "https://github.com/liberusoftware/project-browser-game-laravel-filament",
+  "licence": "MIT",
+  "playUrl": "https://www.liberusoftware.com",
+  "embed": true,
+  "desc": "Persistent browser based game - PBBG built on the latest technologies, including Laravel 12, PHP 8.5, Filament 5 and Livewire 4",
+  "year": "2024",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "pokesky",
+  "name": "PokeSky",
+  "repo": "https://github.com/IdreesInc/PokeSky",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://pokesky.idreesinc.com",
+  "embed": true,
+  "desc": "Catch Pokémon directly from the live Bluesky firehose!",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "settlement",
+  "name": "settlement",
+  "repo": "https://github.com/GMartigny/settlement",
+  "licence": "MIT",
+  "playUrl": "https://gmartigny.github.io/settlement",
+  "embed": true,
+  "desc": ":tent: Welcome to your new settlement",
+  "year": "2016",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "open-party-lab",
+  "name": "Open-Party-Lab",
+  "repo": "https://github.com/Hartwich/Open-Party-Lab",
+  "licence": "Apache-2.0",
+  "playUrl": "https://hartwich.github.io/Open-Party-Lab",
+  "embed": true,
+  "desc": "Open Party Lab is an open-source browser party game platform with a shared host screen, phone controllers, authoritative server logic, and a reusable minigame SDK for AI-assisted community development.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "dust2-web",
+  "name": "dust2-web",
+  "repo": "https://github.com/ETO-ze/dust2-web",
+  "licence": "MIT",
+  "playUrl": "https://cs2.duskrain.cn",
+  "embed": true,
+  "desc": "GPT-6 参与开发的网页 FPS，提供九图地图池、跨图联机大厅、高画质与高帧率模式、5v5 对战和 216 款可装备外观。",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "debuff",
+  "name": "debuff",
+  "repo": "https://github.com/debuffjp/debuff",
+  "licence": "MIT",
+  "playUrl": "https://debuff.jp",
+  "embed": true,
+  "desc": "Open-source framework for 2D browser games. It handles the boring bits so you can get to the fun part sooner.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "atom-clicker",
+  "name": "Atom-Clicker",
+  "repo": "https://github.com/Ayfri/Atom-Clicker",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://atom-clicker.ayfri.com",
+  "embed": false,
+  "desc": "Free browser incremental game: click atoms, build an atomic empire, prestige through protons, electrons, photons and radiation. SvelteKit + Svelte 5 + PixiJS.",
+  "year": "2024",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "xip",
+  "name": "xip",
+  "repo": "https://github.com/1homsi/xip",
+  "licence": "MIT",
+  "playUrl": "https://cubeforge.dev",
+  "embed": true,
+  "desc": "React-first browser game engine. Write games the same way you write interfaces.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "nfshp2-web",
+  "name": "nfshp2-web",
+  "repo": "https://github.com/vitorinii/nfshp2-web",
+  "licence": "MIT",
+  "playUrl": "https://nfshp2.fyi",
+  "embed": false,
+  "desc": "Need for Speed: Hot Pursuit 2 (PS2) in the browser: recompiled to WebAssembly, drawn with WebGPU",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "th08-web",
+  "name": "th08-web",
+  "repo": "https://github.com/N0zoM1z0/th08-web",
+  "licence": "MIT",
+  "playUrl": "https://th08-web.pages.dev",
+  "embed": true,
+  "desc": "One browser tab. Two legal DAT files. One endless night. Source-built C++ → WebAssembly port of Touhou 8.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "sds",
+  "name": "sds",
+  "repo": "https://github.com/matthew-kissinger/sds",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://sheepdogsim.com",
+  "embed": true,
+  "desc": "Open-source browser sheep herding game. Guide 25, 75 or 200 sheep solo, in co-op or shared-flock competitive for two to four players, with keyboard, gamepad or touch controls. Three.js, React, WebGPU with WebGL2 fallback, and optional solo leaderboards. AGPL-3.0-or-later.",
+  "year": "2025",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "apex-formula-2026",
+  "name": "apex-formula-2026",
+  "repo": "https://github.com/ahacker-1/apex-formula-2026",
+  "licence": "Apache-2.0",
+  "playUrl": "https://apex-formula-2026.vercel.app",
+  "embed": true,
+  "desc": "Play APEX FORMULA 2026 now — an original browser-based open-wheel racing simulator.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "branch-and-conquer",
+  "name": "branch-and-conquer",
+  "repo": "https://github.com/oran-h/branch-and-conquer",
+  "licence": "MIT",
+  "playUrl": "https://branch-and-conquer.vercel.app",
+  "embed": false,
+  "desc": "An open-source real-time strategy game built for the web. Master your economy, command combined-arms forces, control strategic terrain, and outmaneuver your enemies.",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "secret-republic-browser-based-cyber-security-rpg-v3",
+  "name": "secret-republic-browser-based-cyber-security-rpg-v3",
+  "repo": "https://github.com/nenuadrian/secret-republic-browser-based-cyber-security-rpg-v3",
+  "licence": "MIT",
+  "playUrl": "https://nenuadrian.github.io/secret-republic-browser-based-cyber-security-rpg-v3",
+  "embed": true,
+  "desc": "Secret Republic Hacker browser based simulation game - open-source",
+  "year": "2018",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "tiao",
+  "name": "tiao",
+  "repo": "https://github.com/trebeljahr/tiao",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://playtiao.com",
+  "embed": false,
+  "desc": "Two-player strategy board game where one capture can chain into the next. Play free online, against the AI or a friend.",
+  "year": "2025",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "thousand-lives",
+  "name": "thousand-lives",
+  "repo": "https://github.com/rockbenben/thousand-lives",
+  "licence": "MIT",
+  "playUrl": "https://lives.newzone.top",
+  "embed": true,
+  "desc": "一回合一次抉择，走到只属于你的结局——《千世书》是修仙 / 谍战 / 末世等 10 个中文剧本的 AI 文字人生模拟器，不填 API Key 也能整局玩完，纯前端不用装",
+  "year": "2026",
+  "sources": [
+   "topic:browser-game"
+  ]
+ },
+ {
+  "slug": "rea-games",
+  "name": "rea-games",
+  "repo": "https://github.com/erkamyaman/rea-games",
+  "licence": "MIT",
+  "playUrl": "https://erkamyaman.github.io/rea-games",
+  "embed": true,
+  "desc": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "reldens",
+  "name": "reldens",
+  "repo": "https://github.com/damian-pastorini/reldens",
+  "licence": "MIT",
+  "playUrl": "https://demo.reldens.com",
+  "embed": true,
+  "desc": "Reldens - You can make it - Open Source MMORPG Platform",
+  "year": "2018",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "the-matrix-effect",
+  "name": "the-matrix-effect",
+  "repo": "https://github.com/JefersonLucas/the-matrix-effect",
+  "licence": "MIT",
+  "playUrl": "https://jefersonlucas.github.io/the-matrix-effect",
+  "embed": true,
+  "desc": "The incredible effect of rain of letters in the style of the Matrix trilogy.",
+  "year": "2020",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "baghchal",
+  "name": "baghchal",
+  "repo": "https://github.com/sumn2u/baghchal",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://sumn2u.github.io/baghchal",
+  "embed": true,
+  "desc": "Bagchal is a strategic board game featuring AI, where tigers aim to 'hunt' goats while the goats strategically block the tiger's movements.",
+  "year": "2019",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "kaetram-open",
+  "name": "Kaetram-Open",
+  "repo": "https://github.com/Kaetram/Kaetram-Open",
+  "licence": "MPL-2.0",
+  "playUrl": "https://kaetram.com",
+  "embed": false,
+  "desc": "Kaetram is an open-source 2D HTML5 MMORPG. It is an extended version of BrowserQuest (BQ).",
+  "year": "2019",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "horse-racing-game-javascript",
+  "name": "Horse-Racing-Game-JavaScript",
+  "repo": "https://github.com/fkitsantas/Horse-Racing-Game-JavaScript",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://fkitsantas.github.io/Horse-Racing-Game-JavaScript",
+  "embed": true,
+  "desc": "An engaging and interactive Horse Racing Game, created using JavaScript.",
+  "year": "2018",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "royalurnet",
+  "name": "RoyalUr.net",
+  "repo": "https://github.com/RoyalUr/RoyalUr.net",
+  "licence": "MIT",
+  "playUrl": "https://royalur.net",
+  "embed": false,
+  "desc": "Play The Royal Game of Ur online! https://royalur.net",
+  "year": "2019",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "atriviagame",
+  "name": "a_trivia_game",
+  "repo": "https://github.com/glauberm/a_trivia_game",
+  "licence": "MIT",
+  "playUrl": "https://glauberm.github.io/trivia-game",
+  "embed": true,
+  "desc": "A minigame where you answer trivia questions",
+  "year": "2018",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "99points",
+  "name": "99points",
+  "repo": "https://github.com/cuixiping/99points",
+  "licence": "LGPL-2.1-only",
+  "playUrl": "https://cuixiping.github.io/99points",
+  "embed": true,
+  "desc": "99points is a multi-player online card game developed by html5 and javascript. 九十九分，是一个适合多人一起玩的扑克牌游戏，我们做了这个游戏的HTML5版本，可以多人联机玩。",
+  "year": "2012",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "atomsgame",
+  "name": "AtomsGame",
+  "repo": "https://github.com/allexlima/AtomsGame",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://allexlima.github.io/AtomsGame",
+  "embed": true,
+  "desc": ":video_game: Atom's Game is an educational web-based game designed to help children and teenagers learn the elements of the Periodic Table. The game challenges players to identify chemical elements based on their symbols.",
+  "year": "2016",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "mixel-desktop",
+  "name": "mixel-desktop",
+  "repo": "https://github.com/mixel-games/mixel-desktop",
+  "licence": "MIT",
+  "playUrl": "https://mixel.games",
+  "embed": false,
+  "desc": "Open-Source AI Game Studio & 3D Toy Engine (<120MB) — build 2D/3D & multiplayer web games with Claude Code, Codex, Cursor, OpenCode & DeepSeek at 0 credits. 87 craft skills, 3D Designer-Toy Avatars, 3s AI-filled rooms, live tuning, multi-channel export (itch.io, WeChat, TapTap) & 70-80% IAP revshare on mixel.games.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "gz-metro-simulator",
+  "name": "gz-metro-simulator",
+  "repo": "https://github.com/ZZHTool/gz-metro-simulator",
+  "licence": "Apache-2.0",
+  "playUrl": "https://gzmetro.bbroot.com",
+  "embed": true,
+  "desc": "广州地铁报站模拟器，基于纯前端开发，纯网页版免下载，完美适配手机端与电脑端，专为地铁爱好者打造，还原广州地铁列车广播与 LED 显示屏滚动效果！",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "factorishjs",
+  "name": "FactorishJS",
+  "repo": "https://github.com/msakuta/FactorishJS",
+  "licence": "MIT",
+  "playUrl": "https://msakuta.github.io/FactorishJS/FactorishJS.html",
+  "embed": true,
+  "desc": "Factorio-style base building game with HTML5+JavaScript",
+  "year": "2018",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "game-dna",
+  "name": "game-dna",
+  "repo": "https://github.com/lucemia/game-dna",
+  "licence": "MIT",
+  "playUrl": "https://game-dna.pages.dev",
+  "embed": true,
+  "desc": "100+ browser-game elements you hand to your coding agent: a small JS module, a prompt, and a playable demo — each cold-tested on games the agent never saw.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "euphrosine-wants-ten-dots",
+  "name": "euphrosine-wants-ten-dots",
+  "repo": "https://github.com/Quinten/euphrosine-wants-ten-dots",
+  "licence": "MIT",
+  "playUrl": "https://quinten.github.io/euphrosine-wants-ten-dots",
+  "embed": true,
+  "desc": "a platform game featuring a ladybug",
+  "year": "2016",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "phaser-cat",
+  "name": "phaser-cat",
+  "repo": "https://github.com/DaxChen/phaser-cat",
+  "licence": "MIT",
+  "playUrl": "https://game.daxchen.com",
+  "embed": true,
+  "desc": "A 2D top-down shooting game, built with phaser + box2d plugin",
+  "year": "2017",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "dan-overlay",
+  "name": "Dan-Overlay",
+  "repo": "https://github.com/acarranzao1a-png/Dan-Overlay",
+  "licence": "MIT",
+  "playUrl": "https://dan-overlay.pages.dev",
+  "embed": true,
+  "desc": "Real-time Dan rank & Star Rating overlay HUD for osu!mania 4K & 7K. Features live Sunny SR strain analysis, multi-mode Dan estimation (Reform, Celestial, Signicial, Shoegazer, LN), and 8 customizable HTML5 skins.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "egretrebuild",
+  "name": "Egret_rebuild",
+  "repo": "https://github.com/cnedwin/Egret_rebuild",
+  "licence": "Apache-2.0",
+  "playUrl": "https://www.egret.com",
+  "embed": true,
+  "desc": "Egret Engine 7 · Open-source TypeScript engine for 2D and 3D games. WebGPU, WebGL2, Egret Wing, native mobile builds with RSDK and Egret 5 migration. 白鹭引擎社区重建 · 游戏创作、原生打包与老项目迁移。 Play / 试玩 https://cnedwin.github.io/PortedGamesEgret/",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "ugh-guys",
+  "name": "Ugh-Guys-",
+  "repo": "https://github.com/atxgreene/Ugh-Guys-",
+  "licence": "CC0-1.0",
+  "playUrl": "https://atxgreene.github.io/Ugh-Guys-",
+  "embed": true,
+  "desc": "A browser-based, StarCraft-style asymmetric RTS set in a mythic pre-flood world — Three.js + Vite, three factions, fog of war, pathfinding, and an AI opponent. 100% procedural, no external assets.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "solitairelib",
+  "name": "SolitaireLib",
+  "repo": "https://github.com/zzymyn/SolitaireLib",
+  "licence": "MIT",
+  "playUrl": "https://zzymyn.github.io/SolitaireLib",
+  "embed": true,
+  "desc": "Various solitaire games implemented in HTML. Works with touch and mouse.",
+  "year": "2020",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "binding-of-isaac-webgame",
+  "name": "binding-of-isaac-webgame",
+  "repo": "https://github.com/liyupi/binding-of-isaac-webgame",
+  "licence": "MIT",
+  "playUrl": "https://yisa.codefather.cn",
+  "embed": true,
+  "desc": "《以撒的结合》风格的俯视角肉鸽地牢网页游戏：12 层地牢 / 13 个 Boss / 55 件道具，零依赖零构建，全部美术由 Canvas 2D 代码绘制",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "newgroundsio-for-javascript-html5",
+  "name": "newgrounds.io-for-javascript-html5",
+  "repo": "https://github.com/PsychoGoldfishNG/newgrounds.io-for-javascript-html5",
+  "licence": "MIT",
+  "playUrl": "https://www.newgrounds.io",
+  "embed": true,
+  "desc": "This is the official JavaScript library for HTML5 games using Newgrounds.io features.",
+  "year": "2021",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "project-ascent",
+  "name": "project-ascent",
+  "repo": "https://github.com/p4inz-code/project-ascent",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://p4inz-code.itch.io/project-ascent",
+  "embed": false,
+  "desc": "A hard, free pixel-art platformer with 40 levels and 8 bosses, where levels rebuild every time you die. Play it in your browser on itch.io. By P4INZ Interactive Labs (@p4inz).",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "building-project-a-day",
+  "name": "Building-Project-A-Day",
+  "repo": "https://github.com/karthikbilaspur/Building-Project-A-Day",
+  "licence": "MIT",
+  "playUrl": "https://karthikbilaspur.github.io/Building-Project-A-Day",
+  "embed": true,
+  "desc": "A collection of my Html,Css, Js Projects",
+  "year": "2025",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "freiren-the-funeral",
+  "name": "Freiren-the-Funeral",
+  "repo": "https://github.com/imshota1009/Freiren-the-Funeral",
+  "licence": "Apache-2.0",
+  "playUrl": "https://imshota1009.github.io/Freiren-the-Funeral",
+  "embed": true,
+  "desc": "A fan-made browser RPG prototype inspired by Frieren: Beyond Journey’s End, built with HTML, CSS, and JavaScript.",
+  "year": "2025",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "staticchess",
+  "name": "Static_Chess",
+  "repo": "https://github.com/TMHSDigital/Static_Chess",
+  "licence": "Apache-2.0",
+  "playUrl": "https://tmhsdigital.github.io/Static_Chess",
+  "embed": true,
+  "desc": "A lightweight chess game implemented with pure vanilla HTML, CSS, and JavaScript. Features standard chess rules, special moves (castling, en passant, pawn promotion), move validation, check/checkmate detection, and game state persistence using localStorage. No frameworks, no libraries – just clean, efficient code designed for static web hosting.",
+  "year": "2025",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "osm-15-puzzle",
+  "name": "osm-15-puzzle",
+  "repo": "https://github.com/seav/osm-15-puzzle",
+  "licence": "MIT",
+  "playUrl": "https://seav.github.io/osm-15-puzzle",
+  "embed": true,
+  "desc": "Simple 15 puzzle game using OpenStreetMap tiles",
+  "year": "2024",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "dark-sun-dungeon",
+  "name": "dark-sun-dungeon",
+  "repo": "https://github.com/Byrcen/dark-sun-dungeon",
+  "licence": "MIT",
+  "playUrl": "https://dark-sun-dungeon.vercel.app",
+  "embed": true,
+  "desc": "暗日地下城 · Dark Sun Dungeon — 5–10 分钟通关的科幻生存建造单文件 HTML 游戏",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "doodle-jump",
+  "name": "doodle-jump",
+  "repo": "https://github.com/takosenpai2687/doodle-jump",
+  "licence": "MIT",
+  "playUrl": "https://takosenpai2687.github.io/doodle-jump",
+  "embed": true,
+  "desc": "A doodle jump game clone built with Javascript.",
+  "year": "2020",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "web-games",
+  "name": "web-games",
+  "repo": "https://github.com/mashukui/web-games",
+  "licence": "MIT",
+  "playUrl": "https://mashukui.github.io/web-games",
+  "embed": true,
+  "desc": "🎮 Web Games — a collection of free online games. No install, no signup. Every game is a single self-contained HTML5 file. Snake, Minesweeper, Breakout & more.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "naituan",
+  "name": "naituan",
+  "repo": "https://github.com/starity777-byte/naituan",
+  "licence": "MIT",
+  "playUrl": "https://starity777-byte.github.io/naituan",
+  "embed": true,
+  "desc": "🐾 一只住在手机里的白色小熊猫：摸摸、喂小鱼、玩小游戏、布置小窝。打开即玩的网页养成小游戏。",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "pixel-leap",
+  "name": "pixel-leap",
+  "repo": "https://github.com/chenjunquan798/pixel-leap",
+  "licence": "MIT",
+  "playUrl": "https://chenjunquan798.github.io/pixel-leap",
+  "embed": true,
+  "desc": "像素跳跳乐 Pixel Leap：零安装、无广告、无登录的像素跳跃小游戏。单文件 78KB，打开即玩。",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "90s-games",
+  "name": "90s-games",
+  "repo": "https://github.com/prateek121/90s-games",
+  "licence": "MIT",
+  "playUrl": "https://prateek121.github.io/90s-games",
+  "embed": true,
+  "desc": "114 self-contained HTML5 Canvas games. Zero dependencies. Single-file. Plays in any modern browser.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "plank-puzzle-game",
+  "name": "plank-puzzle-game",
+  "repo": "https://github.com/cuixiping/plank-puzzle-game",
+  "licence": "MIT",
+  "playUrl": "https://cuixiping.github.io/plank-puzzle-game",
+  "embed": true,
+  "desc": "Plank is a puzzle game, has very simple rules and are very challenging for your brain.",
+  "year": "2023",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "rail-runner",
+  "name": "rail-runner",
+  "repo": "https://github.com/Gubao-tian/rail-runner",
+  "licence": "MIT",
+  "playUrl": "https://gubao-tian.github.io/rail-runner",
+  "embed": true,
+  "desc": "三轨无限跑酷：确定性关卡、可解释死亡、3 秒重开（纯 Web，零依赖）",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "stardust-tycoon",
+  "name": "Stardust-Tycoon",
+  "repo": "https://github.com/Noah-Simons/Stardust-Tycoon",
+  "licence": "MIT",
+  "playUrl": "https://noah-simons.github.io/Stardust-Tycoon",
+  "embed": true,
+  "desc": "✨ Stardust Tycoon A cozy idle game where the only goal is to make the numbers go up — and stay up. Mine by hand or automate everything: Click the core to mine stardust, then upgrade your per-click power with Stardust Fingers. Buy auto-miners that earn while you do nothing — from Stardust Drones all the way to Black Holes, Quasars, and beyond.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "musical-match-saga",
+  "name": "Musical-Match-Saga",
+  "repo": "https://github.com/hannahro15/Musical-Match-Saga",
+  "licence": "MIT",
+  "playUrl": "https://hannahro15.github.io/Musical-Match-Saga",
+  "embed": true,
+  "desc": "A musical match-3 game for desktop and mobile browsers. Swap notes and symbols to clear the board, complete level objectives and beat the clock.",
+  "year": "2025",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "xor",
+  "name": "xor",
+  "repo": "https://github.com/import-this/xor",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://import-this.github.io/xor",
+  "embed": true,
+  "desc": "A small collection of simple logic puzzle games.",
+  "year": "2016",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "tootsvilleorg",
+  "name": "tootsville.org",
+  "repo": "https://github.com/adventuring/tootsville.org",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://www.tootsville.org/development",
+  "embed": true,
+  "desc": "Tootsville online MMORPG — game software",
+  "year": "2018",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "keepyoursheep",
+  "name": "keepYourSheep",
+  "repo": "https://github.com/vmikhav/keepYourSheep",
+  "licence": "MIT",
+  "playUrl": "https://vmikhav.itch.io/keep-your-sheep",
+  "embed": false,
+  "desc": "Arcadee with symbol recognition",
+  "year": "2019",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "scandeck",
+  "name": "scandeck",
+  "repo": "https://github.com/luizbizzio/scandeck",
+  "licence": "Apache-2.0",
+  "playUrl": "https://scandeck.luizbizzio.com",
+  "embed": false,
+  "desc": "🎮 Scan, create, and play mini-games stored directly inside QR codes and barcodes, without external links.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "almojarife-game",
+  "name": "almojarife-game",
+  "repo": "https://github.com/HALCONDEORO/almojarife-game",
+  "licence": "MIT",
+  "playUrl": "https://halcondeoro.github.io/almojarife-game",
+  "embed": true,
+  "desc": "Open-source sea-trading game on the Iberian and Mediterranean coast, 15th-16th c. Desktop browser game (Windows, Mac, Linux), English and Spanish. Early development, name provisional.",
+  "year": "2026",
+  "sources": [
+   "topic:html5-game"
+  ]
+ },
+ {
+  "slug": "matchimalsfun",
+  "name": "matchimals.fun",
+  "repo": "https://github.com/chrisheninger/matchimals.fun",
+  "licence": "MIT",
+  "playUrl": "https://www.matchimals.com",
+  "embed": true,
+  "desc": "🦁 🃏 📱 An animal matching puzzle card game– built with turn-based game engine boardgame.io and React-Native + React-Native-Web",
+  "year": "2017",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "1255-burgomaster",
+  "name": "1255-burgomaster",
+  "repo": "https://github.com/Areso/1255-burgomaster",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://1255.areso.pro",
+  "embed": true,
+  "desc": ":european_castle: Little town (travian) game w/ RPG mechanics. Playable. WIP",
+  "year": "2016",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "js-pop-quiz",
+  "name": "js-pop-quiz",
+  "repo": "https://github.com/WeiChiaChang/js-pop-quiz",
+  "licence": "MIT",
+  "playUrl": "https://js-pop-quiz.now.sh",
+  "embed": true,
+  "desc": "JavaScript Pop Quizzzzzz.",
+  "year": "2020",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "shapezio",
+  "name": "shapez.io",
+  "repo": "https://github.com/tobspr-games/shapez.io",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://get.shapez.io/gh",
+  "embed": true,
+  "desc": "shapez is an open source base building game on Steam inspired by factorio!",
+  "year": "2020",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "linkup",
+  "name": "linkup",
+  "repo": "https://github.com/gd4Ark/linkup",
+  "licence": "MIT",
+  "playUrl": "https://4ark.me/linkup",
+  "embed": true,
+  "desc": "🎮 JS连连看小游戏",
+  "year": "2018",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "xiangqijs",
+  "name": "xiangqi.js",
+  "repo": "https://github.com/lengyanyu258/xiangqi.js",
+  "licence": "BSD-2-Clause",
+  "playUrl": "https://lengyanyu258.github.io/xiangqiboardjs/examples.html#5002",
+  "embed": true,
+  "desc": "A Javascript Chinese chess/cchess/Xiangqi library for Xiangqi move generation/validation, piece placement/movement, and check/checkmate/draw detection",
+  "year": "2020",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "threecraft",
+  "name": "ThreeCraft",
+  "repo": "https://github.com/KairuiLiu/ThreeCraft",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://mc.liukairui.me/en",
+  "embed": true,
+  "desc": "⛏ MineCraft release based on three.js",
+  "year": "2022",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "flappy-bird-ai",
+  "name": "Flappy-Bird-AI",
+  "repo": "https://github.com/imskr/Flappy-Bird-AI",
+  "licence": "MIT",
+  "playUrl": "https://imskr.github.io/Flappy-Bird-AI",
+  "embed": true,
+  "desc": "Artificial Intelligence based Flappy Bird Game",
+  "year": "2019",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "openworld-js",
+  "name": "openworld-js",
+  "repo": "https://github.com/kohunglee/openworld-js",
+  "licence": "MIT",
+  "playUrl": "https://openworld.zone",
+  "embed": true,
+  "desc": "A 40kb+ webgl library, with concise code and extensive world sandbox! World engine prioritizes first-person view!The world is your viewpoint.",
+  "year": "2025",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "javascript-ai-rock-paper-scissors",
+  "name": "Javascript-AI-Rock-Paper-Scissors",
+  "repo": "https://github.com/milsaware/Javascript-AI-Rock-Paper-Scissors",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://milsaware.github.io/Javascript-AI-Rock-Paper-Scissors",
+  "embed": true,
+  "desc": "A rock, paper, scissors game using artificial intelligence as the computer player. The program will remember patterns and make moves based on your historical moves",
+  "year": "2023",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "marthasrescueshootergame",
+  "name": "marthas_rescue_shooter_game",
+  "repo": "https://github.com/MuriloRoque/marthas_rescue_shooter_game",
+  "licence": "MIT",
+  "playUrl": "https://marthas-rescue.netlify.app",
+  "embed": true,
+  "desc": "This is a shooter game featuring Martha, a battle aircraft pilot who's trying to rescue her father. In this app, you will be able to help her by shooting and destroying the enemy's aircraft. Built with Javascript and Phaser 3.",
+  "year": "2020",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "blitz-tactics",
+  "name": "blitz-tactics",
+  "repo": "https://github.com/linrock/blitz-tactics",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://blitztactics.com",
+  "embed": false,
+  "desc": "Fast-paced chess tactics trainer",
+  "year": "2016",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "blockninja",
+  "name": "BlockNinja",
+  "repo": "https://github.com/ishaanSh06/BlockNinja",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://ishaanSh06.github.io/BlockNinja",
+  "embed": true,
+  "desc": "A clone game of Fruit Ninja",
+  "year": "2023",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "react-tenzi-game",
+  "name": "React-Tenzi-Game",
+  "repo": "https://github.com/CodingWithEnjoy/React-Tenzi-Game",
+  "licence": "MIT",
+  "playUrl": "https://codingwithenjoy.github.io/React-Tenzi-Game",
+  "embed": true,
+  "desc": "Tenzi Game | بازی تاس ها 😊😉",
+  "year": "2023",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "flappy-bird",
+  "name": "Flappy-Bird",
+  "repo": "https://github.com/xflipperkast/Flappy-Bird",
+  "licence": "MIT",
+  "playUrl": "https://xflipperkast.github.io/Flappy-Bird",
+  "embed": true,
+  "desc": "Flappy Bird in javascript. With shop coins and easy to edit",
+  "year": "2023",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "hideandseek",
+  "name": "HideandSeek",
+  "repo": "https://github.com/arpittyagi102/HideandSeek",
+  "licence": "MIT",
+  "playUrl": "https://hideandseekk.vercel.app",
+  "embed": true,
+  "desc": "This website is made using vanilla Javascript with Jquery, You can play a hide and seek game in it with 3 levels and 3 themes",
+  "year": "2022",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "color-quiz-application",
+  "name": "color-quiz-application",
+  "repo": "https://github.com/Mo7ammedd/color-quiz-application",
+  "licence": "MIT",
+  "playUrl": "https://mo7ammedd.github.io/color-quiz-application",
+  "embed": true,
+  "desc": "displays questions related to hexadecimal color codes",
+  "year": "2023",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "react-multiplayer-x-o",
+  "name": "React-Multiplayer-X-O",
+  "repo": "https://github.com/CodingWithEnjoy/React-Multiplayer-X-O",
+  "licence": "MIT",
+  "playUrl": "https://codingwithenjoy.github.io/React-Multiplayer-X-O",
+  "embed": true,
+  "desc": "Preview | نتیجه ی کار 😊😉",
+  "year": "2023",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "javascript-aces-up-solitaire",
+  "name": "Javascript-Aces-Up-Solitaire",
+  "repo": "https://github.com/milsaware/Javascript-Aces-Up-Solitaire",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://milsaware.github.io/Javascript-Aces-Up-Solitaire",
+  "embed": true,
+  "desc": "A complete and fully playable game of Aces Up Solitaire made using Javascript and CSS. Free to play, free to download, free to recycle.",
+  "year": "2022",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "gramotype",
+  "name": "gramoType",
+  "repo": "https://github.com/sensod9/gramoType",
+  "licence": "MIT",
+  "playUrl": "https://sensod9.github.io/gramoType",
+  "embed": true,
+  "desc": "Сайт для практики грамотности написания слов, поделённых на соответствующие заданиям ЕГЭ по русскому языку группы",
+  "year": "2025",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "javascript-golf-solitaire",
+  "name": "Javascript-Golf-Solitaire",
+  "repo": "https://github.com/milsaware/Javascript-Golf-Solitaire",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://milsaware.github.io/Javascript-Golf-Solitaire",
+  "embed": true,
+  "desc": "Complete and Playable Javascript Golf Solitaire. No images, just pure vanilla. Free game to play, free to download, free to recycle.",
+  "year": "2022",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "javascript-clock-patience-solitaire",
+  "name": "Javascript-Clock-Patience-Solitaire",
+  "repo": "https://github.com/milsaware/Javascript-Clock-Patience-Solitaire",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://milsaware.github.io/Javascript-Clock-Patience-Solitaire",
+  "embed": true,
+  "desc": "A fully playable, no images, vanilla Javascript and CSS Clock Patience Solitaire Game. Free to download, free to play, free to recycle.",
+  "year": "2022",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "javascript-solitaire",
+  "name": "Javascript-Solitaire",
+  "repo": "https://github.com/milsaware/Javascript-Solitaire",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://milsaware.github.io/Javascript-Solitaire",
+  "embed": true,
+  "desc": "Solitaire game made using Javascript and CSS. No images, just vanilla",
+  "year": "2022",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "kulon",
+  "name": "kulon",
+  "repo": "https://github.com/devanka761/kulon",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://kulon.devanka.id",
+  "embed": true,
+  "desc": "A 2D pixel-based multiplayer survival puzzle RPG written in TypeScript",
+  "year": "2025",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "bartender-jp",
+  "name": "Bartender-JP",
+  "repo": "https://github.com/imshota1009/Bartender-JP",
+  "licence": "Apache-2.0",
+  "playUrl": "https://bartender-game-jp.web.app",
+  "embed": true,
+  "desc": "個性豊かな客たちにカクテルを作る、ブラウザで遊べるシンプルなバーテンダー・シミュレーションゲーム",
+  "year": "2025",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "eatcat",
+  "name": "eatcat",
+  "repo": "https://github.com/UlyssesZh/eatcat",
+  "licence": "MIT",
+  "playUrl": "https://ulysseszh.github.io/tools/eatcat",
+  "embed": true,
+  "desc": "音游底力练习工具",
+  "year": "2025",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "cube-wars",
+  "name": "cube-wars",
+  "repo": "https://github.com/shaoruu/cube-wars",
+  "licence": "MIT",
+  "playUrl": "https://shaoruu.github.io/cube-wars",
+  "embed": true,
+  "desc": ":octocat: A shooter game like Boxhead2",
+  "year": "2019",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "javascript-tic-tac-toe-project",
+  "name": "JavaScript-Tic-Tac-Toe-Project",
+  "repo": "https://github.com/tanhongit/JavaScript-Tic-Tac-Toe-Project",
+  "licence": "MIT",
+  "playUrl": "https://tanhongit.github.io/JavaScript-Tic-Tac-Toe-Project",
+  "embed": true,
+  "desc": "This tic-tac-toe game applies a minimax algorithm to AI players and no one can beat it. An invincible game!",
+  "year": "2020",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "fillabyrinth",
+  "name": "fillabyrinth",
+  "repo": "https://github.com/ronikaufman/fillabyrinth",
+  "licence": "MIT",
+  "playUrl": "https://ronikaufman.github.io/fillabyrinth",
+  "embed": true,
+  "desc": "A game made with the p5.js library",
+  "year": "2019",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "medievalwar",
+  "name": "MedievalWar",
+  "repo": "https://github.com/tranchikhang/MedievalWar",
+  "licence": "MIT",
+  "playUrl": "https://tranchikhang.github.io/MedievalWar",
+  "embed": true,
+  "desc": "A simple turn-based strategy game using Phaser 3",
+  "year": "2019",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "bartender-en",
+  "name": "Bartender-EN",
+  "repo": "https://github.com/imshota1009/Bartender-EN",
+  "licence": "Apache-2.0",
+  "playUrl": "https://bartender-game-en.web.app",
+  "embed": true,
+  "desc": "A simple, browser-playable bartender simulation game where you make cocktails for a cast of colorful, unique customers",
+  "year": "2026",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "rot-magus",
+  "name": "Rot-Magus",
+  "repo": "https://github.com/kosinaz/Rot-Magus",
+  "licence": "Apache-2.0",
+  "playUrl": "https://gamejolt.com/games/rm/41491",
+  "embed": false,
+  "desc": "An extended, browser-based remake of Ronny Wester's Magus built with rot.js and Phaser.",
+  "year": "2014",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "dude-sidescroll",
+  "name": "Dude-SideScroll",
+  "repo": "https://github.com/diguifi/Dude-SideScroll",
+  "licence": "MIT",
+  "playUrl": "https://diguifi.itch.io/dudes-quest",
+  "embed": false,
+  "desc": "🎮 A side-scrolling adventure game.",
+  "year": "2018",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "bomberman-js",
+  "name": "Bomberman-JS",
+  "repo": "https://github.com/pr0mming/Bomberman-JS",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://bomberman.pr0mming.dev",
+  "embed": true,
+  "desc": "A small simulator popular game Bomberman (NES) developed in JavaScript using Phaser.js",
+  "year": "2016",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "meow-meow-fuzzyface",
+  "name": "meow-meow-fuzzyface",
+  "repo": "https://github.com/choar816/meow-meow-fuzzyface",
+  "licence": "MIT",
+  "playUrl": "https://choar816.github.io/meow-meow-fuzzyface",
+  "embed": true,
+  "desc": "뱀파이어 서바이벌 클론코딩",
+  "year": "2022",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "ts-phaser-game-jumper",
+  "name": "TS-Phaser-Game-Jumper",
+  "repo": "https://github.com/TorresjDev/TS-Phaser-Game-Jumper",
+  "licence": "MIT",
+  "playUrl": "https://torresjdev.github.io/TS-Phaser-Game-Jumper",
+  "embed": true,
+  "desc": "🎮 Platformer game built with Phaser.js 🌟 Collect coins 🪙 avoid bombs 💣 jump through fun levels!",
+  "year": "2024",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "js-15-puzzle",
+  "name": "js-15-puzzle",
+  "repo": "https://github.com/richterich/js-15-puzzle",
+  "licence": "MIT",
+  "playUrl": "https://fifteen-puzzle.richterich.dev",
+  "embed": true,
+  "desc": "Implementation of a classic Fifteen Puzzle 🧩",
+  "year": "2020",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "spinhook",
+  "name": "spinhook",
+  "repo": "https://github.com/sepandhaghighi/spinhook",
+  "licence": "MIT",
+  "playUrl": "https://spinhook.ir",
+  "embed": true,
+  "desc": "🎮 SpinHook: A Hyper-Casual Orbit Arcade Game",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "towerhanoi",
+  "name": "TowerHanoi",
+  "repo": "https://github.com/pr0mming/TowerHanoi",
+  "licence": "MIT",
+  "playUrl": "https://towerhanoi.pr0mming.dev",
+  "embed": true,
+  "desc": "Tower of Hanoi in JavaScript using Phaser.js",
+  "year": "2019",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "angry-aliens-phaser",
+  "name": "angry-aliens-phaser",
+  "repo": "https://github.com/feliperyba/angry-aliens-phaser",
+  "licence": "MIT",
+  "playUrl": "https://feliperyba.github.io/angry-aliens-phaser",
+  "embed": true,
+  "desc": "A physics based casual puzzle game inspired by Angry Birds, done using Phaser 3 and Matter.js",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "freezingmoongithubio",
+  "name": "FreezingMoon.github.io",
+  "repo": "https://github.com/FreezingMoon/FreezingMoon.github.io",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://FreezingMoon.org",
+  "embed": true,
+  "desc": "Open Source Game Development",
+  "year": "2014",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "grafikjs",
+  "name": "grafikjs",
+  "repo": "https://github.com/andraswebcode/grafikjs",
+  "licence": "MIT",
+  "playUrl": "https://grafikjs.andrasweb.com",
+  "embed": true,
+  "desc": "A lightweight JavaScript library for creating interactive SVG on the web.",
+  "year": "2024",
+  "sources": [
+   "topic:javascript-game"
+  ]
+ },
+ {
+  "slug": "superboar",
+  "name": "superboar",
+  "repo": "https://github.com/mattonit/superboar",
+  "licence": "Unlicense",
+  "playUrl": "https://mattonit.github.io/superboar",
+  "embed": true,
+  "desc": "",
+  "year": "2017",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "elemental-rts",
+  "name": "Elemental-RTS",
+  "repo": "https://github.com/seanmcn/Elemental-RTS",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://seanmcn.github.io/Elemental-RTS",
+  "embed": true,
+  "desc": "I'm messing around with PhaserJS trying to make an RTS game. Website is whatever mess I've last commited to master.",
+  "year": "2016",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "snake",
+  "name": "snake",
+  "repo": "https://github.com/addiebart/snake",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://addiebart.net/snake",
+  "embed": true,
+  "desc": "A game of snake",
+  "year": "2021",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "babybouncingballgame",
+  "name": "babybouncingballgame",
+  "repo": "https://github.com/woutervanwijk/babybouncingballgame",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://woutervanwijk.github.io/babybouncingballgame",
+  "embed": true,
+  "desc": "Baby Bouncing Ball Game",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "ld42-game",
+  "name": "ld42-game",
+  "repo": "https://github.com/aglitchman/ld42-game",
+  "licence": "MIT",
+  "playUrl": "https://glitchman.itch.io/ld42-game",
+  "embed": false,
+  "desc": "LD42 HTML5 game, Phaser CE engine. Destroy everything until there's no more space!",
+  "year": "2018",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "slash-out",
+  "name": "slash-out",
+  "repo": "https://github.com/Vulpy-Labs/slash-out",
+  "licence": "MIT",
+  "playUrl": "https://slash-out-topaz.vercel.app",
+  "embed": true,
+  "desc": "",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "luna-adventures",
+  "name": "luna-adventures",
+  "repo": "https://github.com/xnt/luna-adventures",
+  "licence": "MIT",
+  "playUrl": "https://xnt.github.io/luna-adventures",
+  "embed": true,
+  "desc": "A cute pug tries to reach her human in a procedurally generated 2D platformer",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "bye-bye-alien",
+  "name": "bye-bye-alien",
+  "repo": "https://github.com/xnt/bye-bye-alien",
+  "licence": "MIT",
+  "playUrl": "https://xnt.github.io/bye-bye-alien",
+  "embed": true,
+  "desc": "A 2D space-shooter built with Phaser 3, TypeScript, Vite and Vitest.",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "pickaball",
+  "name": "pickaball",
+  "repo": "https://github.com/kerodekroma/pickaball",
+  "licence": "MIT",
+  "playUrl": "https://kerodekroma.github.io/pickaball/index.html",
+  "embed": true,
+  "desc": "A single game developed with phaser and only available to play for mobile devices",
+  "year": "2021",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "cut-the-string",
+  "name": "cut-the-string",
+  "repo": "https://github.com/SciKit-Surgery/cut-the-string",
+  "licence": "BSD-3-Clause",
+  "playUrl": "https://scikit-surgery.github.io/cut-the-string",
+  "embed": true,
+  "desc": "A browser based game looking at the challenges of minimally invasive vasculature surgery",
+  "year": "2022",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "phaser-1942-clone",
+  "name": "phaser-1942-clone",
+  "repo": "https://github.com/CodeWritingCow/phaser-1942-clone",
+  "licence": "MIT",
+  "playUrl": "https://codewritingcow.github.io/phaser-1942-clone",
+  "embed": true,
+  "desc": "A Phaser clone of the \"1942\" shoot'em up game",
+  "year": "2016",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "planet-express",
+  "name": "planet-express",
+  "repo": "https://github.com/gitInLoserWereGoingShopping/planet-express",
+  "licence": "MIT",
+  "playUrl": "https://jobbascript.com",
+  "embed": true,
+  "desc": "\"Good news everyone!\" 2D futurama-infused space shooter as part of Mintbean's hackathon hiring event! Fend off enemies as you traverse space picking up crew members along the way, score as many points as you can!",
+  "year": "2021",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "thearrowgame",
+  "name": "TheArrowGame",
+  "repo": "https://github.com/FullStack-Academy-Gamers/TheArrowGame",
+  "licence": "MIT",
+  "playUrl": "https://the-arrow-game-1bbc9552076c.herokuapp.com",
+  "embed": true,
+  "desc": "The Arrow Game is an exciting 2D multiplayer web game where players compete in fast-paced arrow-shooting action.",
+  "year": "2024",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "lcg-c1-2627-g04",
+  "name": "lcg-c1-2627-g04",
+  "repo": "https://github.com/luca611/lcg-c1-2627-g04",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://luca611.github.io/lcg-c1-2627-g04",
+  "embed": true,
+  "desc": "",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "platformgame",
+  "name": "PlatformGame",
+  "repo": "https://github.com/ncpleslie/PlatformGame",
+  "licence": "MIT",
+  "playUrl": "https://ncpleslie.github.io/PlatformGame",
+  "embed": true,
+  "desc": "Phaser JS 3 Platform Game",
+  "year": "2018",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "mi-game",
+  "name": "mi-game",
+  "repo": "https://github.com/Hamschter-HSB/mi-game",
+  "licence": "MIT",
+  "playUrl": "https://hamschter-hsb.itch.io/pizzadelivery",
+  "embed": false,
+  "desc": "Little Browser Game made with Phaser 3 for MI 2",
+  "year": "2025",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "space-dude-platformer",
+  "name": "Space-Dude-Platformer",
+  "repo": "https://github.com/tariq-k-dev/Space-Dude-Platformer",
+  "licence": "MIT",
+  "playUrl": "https://tariq-k-dev.github.io/Space-Dude-Platformer",
+  "embed": true,
+  "desc": "Simple platformer game built with Phaser 3.",
+  "year": "2025",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "burger-burner-deluxe",
+  "name": "burger-burner-deluxe",
+  "repo": "https://github.com/jstamant/burger-burner-deluxe",
+  "licence": "MIT",
+  "playUrl": "https://jstamant.itch.io/burger-burner",
+  "embed": false,
+  "desc": "Remake of an old game I made",
+  "year": "2022",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "dust-baron",
+  "name": "dust-baron",
+  "repo": "https://github.com/harukats/dust-baron",
+  "licence": "MIT",
+  "playUrl": "https://harukats.github.io/dust-baron",
+  "embed": true,
+  "desc": "Dust Baron — a post-apocalyptic desert idle miner built with Phaser 4, Vite and TypeScript",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "sticks-farcade-game",
+  "name": "sticks-farcade-game",
+  "repo": "https://github.com/mrpapawheelie/sticks-farcade-game",
+  "licence": "MIT",
+  "playUrl": "https://app.farcade.ai?gameId=qLQRPw4PFA3Y",
+  "embed": true,
+  "desc": "Sticks is a fast-paced color-matching arcade game built with Phaser.js and TypeScript for the Farcade platform.",
+  "year": "2025",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "tang-soo-do",
+  "name": "tang-soo-do",
+  "repo": "https://github.com/Spritulus/tang-soo-do",
+  "licence": "CC0-1.0",
+  "playUrl": "https://spritulus.com/games/2",
+  "embed": true,
+  "desc": "Tang-Soo Do - A demo 1v1 figher game created with Spritulus",
+  "year": "2026",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "myquimicalabgithubio",
+  "name": "MyQuimicaLab.github.io",
+  "repo": "https://github.com/MyQuimicaLab/MyQuimicaLab.github.io",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://myquimicalab.github.io",
+  "embed": true,
+  "desc": "Projeto de Iniciação Científica com o foco em ensinar química orgânica através da experiência lúdica e descontraída de um jogo.",
+  "year": "2019",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "slopy-platform",
+  "name": "slopy-platform",
+  "repo": "https://github.com/coderATP/slopy-platform",
+  "licence": "MIT",
+  "playUrl": "https://atp-slopes.netlify.app",
+  "embed": true,
+  "desc": "source code for sliding on a platformer game with sloped tiles using Phaser 3 Arcade and Tiled map editor",
+  "year": "2025",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "space-runner",
+  "name": "space-runner",
+  "repo": "https://github.com/bavix/space-runner",
+  "licence": "MIT",
+  "playUrl": "https://bavix.github.io/space-runner",
+  "embed": true,
+  "desc": "Space runner game built with Phaser 3.",
+  "year": "2025",
+  "sources": [
+   "topic:phaser-game"
+  ]
+ },
+ {
+  "slug": "billiards",
+  "name": "billiards",
+  "repo": "https://github.com/tailuge/billiards",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://billiards.tailuge.workers.dev",
+  "embed": true,
+  "desc": "billiards physics in the browser",
+  "year": "2015",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "darkstone",
+  "name": "darkstone",
+  "repo": "https://github.com/Game3DEE/darkstone",
+  "licence": "MIT",
+  "playUrl": "https://game3dee.github.io/darkstone",
+  "embed": true,
+  "desc": "Online reimplementation of Darkstone using WebGL",
+  "year": "2020",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "fable52-fps-repro",
+  "name": "fable52-fps-repro",
+  "repo": "https://github.com/wquguru/fable52-fps-repro",
+  "licence": "MIT",
+  "playUrl": "https://wquguru.github.io/fable52-fps-repro",
+  "embed": true,
+  "desc": "Fable 5.2 一句话生成 3D FPS 复现：4 个单文件演示、提示词与缓存账单 / One-prompt 3D FPS repro with demos, prompts & cost data",
+  "year": "2026",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "three-freecam",
+  "name": "three-freecam",
+  "repo": "https://github.com/hxtnv/three-freecam",
+  "licence": "MIT",
+  "playUrl": "https://hxtnv.github.io/three-freecam",
+  "embed": true,
+  "desc": "Unity style debug camera controls for three.js. Right-drag to look, WASD to fly, middle-drag to pan, alt-drag to orbit.",
+  "year": "2026",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "acombatgame",
+  "name": "A_combat_game",
+  "repo": "https://github.com/Kevinlaptop/A_combat_game",
+  "licence": "MIT",
+  "playUrl": "https://aesthetic-tapioca-d25232.netlify.app",
+  "embed": true,
+  "desc": "一个有趣的3D WebGL制作的小游戏，无需复杂部署流程，即开即玩。 线上预览项目地址👇",
+  "year": "2026",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "adoom",
+  "name": "adoom",
+  "repo": "https://github.com/Game3DEE/adoom",
+  "licence": "MIT",
+  "playUrl": "https://game3dee.github.io/adoom",
+  "embed": true,
+  "desc": "WebGL remake of Amsterdoom by Davilex Games.",
+  "year": "2020",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "solar-system-simulation",
+  "name": "Solar-System-Simulation",
+  "repo": "https://github.com/Abdullah-Sheikh/Solar-System-Simulation",
+  "licence": "MIT",
+  "playUrl": "https://abdullah-sheikh.github.io/Solar-System-Simulation",
+  "embed": true,
+  "desc": "",
+  "year": "2020",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "navlead",
+  "name": "navlead",
+  "repo": "https://github.com/FrederickRoman/navlead",
+  "licence": "MIT",
+  "playUrl": "https://navlead.vercel.app",
+  "embed": true,
+  "desc": "The client-side of Navlead. Navlead is an deep-learning assistant chatbot for navigation in 3D enviroments.",
+  "year": "2022",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "webtetris",
+  "name": "WebTetris",
+  "repo": "https://github.com/AlexWills37/WebTetris",
+  "licence": "MIT",
+  "playUrl": "https://alexwills37.github.io/WebTetris",
+  "embed": true,
+  "desc": "Tetris clone made with JavaScript and WebGL",
+  "year": "2024",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "pixel",
+  "name": "pixel",
+  "repo": "https://github.com/carlosrafaelgn/pixel",
+  "licence": "MIT",
+  "playUrl": "https://carlosrafaelgn.github.io/pixel",
+  "embed": true,
+  "desc": "Open source maker-like maze game",
+  "year": "2020",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "how-x-are-you",
+  "name": "how-x-are-you",
+  "repo": "https://github.com/kerem-sirin/how-x-are-you",
+  "licence": "MIT",
+  "playUrl": "https://bluebuckgames.itch.io/how-polish-are-you",
+  "embed": false,
+  "desc": "A data-driven, expandable quiz game framework built with Unity UI Toolkit",
+  "year": "2025",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "ld55necrogirl",
+  "name": "LD55_Necrogirl",
+  "repo": "https://github.com/constance012/LD55_Necrogirl",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://constance012.itch.io/necrogirl",
+  "embed": false,
+  "desc": "A top-down strategic action game, was originally an entry for Ludum Dare 55. Currently being further developed and expanded.",
+  "year": "2024",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "desirepath",
+  "name": "desire_path",
+  "repo": "https://github.com/jerrychan7/desire_path",
+  "licence": "MIT",
+  "playUrl": "https://jerrychan7.github.io/desire_path",
+  "embed": true,
+  "desc": "A 3d game. Guide your cube up as far as you can go, stay on the path while avoiding traps and crazy obstacles such as spikes, buzzsaws, lasers, and more!",
+  "year": "2021",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "overrun",
+  "name": "overrun",
+  "repo": "https://github.com/Mahdi-mortazavi/overrun",
+  "licence": "Apache-2.0",
+  "playUrl": "https://overrun.mahdi-mortazavi-135.workers.dev/landing",
+  "embed": false,
+  "desc": "A browser arena shooter that installs like an app, plays offline, and takes eight people online. Co-op waves, 4v4 team deathmatch, 2v2v2v2 squad royale. Zero asset files.",
+  "year": "2026",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "racing-game",
+  "name": "racing-game",
+  "repo": "https://github.com/bhanu2006-24/racing-game",
+  "licence": "MIT",
+  "playUrl": "https://bhanu2006-24.github.io/racing-game",
+  "embed": true,
+  "desc": "A high-speed 3D racing game set in a neon-lit cyberpunk city. Compete against smart AI across procedurally generated tracks, utilizing realistic car physics, nitro boosts, and dynamic visuals—all built with Three.js and JavaScript for instant browser play.",
+  "year": "2025",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "project4d",
+  "name": "project4D",
+  "repo": "https://github.com/erickweil/project4D",
+  "licence": "MIT",
+  "playUrl": "https://erickweil.github.io/project4D",
+  "embed": true,
+  "desc": "Project 4D - Navegue em um mundo com quatro dimensões espaciais",
+  "year": "2023",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "highmixed",
+  "name": "HighMixed",
+  "repo": "https://github.com/YSherbo/HighMixed",
+  "licence": "Apache-2.0",
+  "playUrl": "https://ysherbo.github.io/HighMixed",
+  "embed": true,
+  "desc": "Vision Pro On Your Phone!",
+  "year": "2024",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "lowrezjam2024motionparadox",
+  "name": "LOWREZJAM_2024_Motion_Paradox",
+  "repo": "https://github.com/constance012/LOWREZJAM_2024_Motion_Paradox",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://constance012.itch.io/motion-paradox",
+  "embed": false,
+  "desc": "A steampunk-esque top-down action shooter game, was originally an entry for LOWREZJAM 2024. Currently being further developed and expanded.",
+  "year": "2024",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "fifteen-day-frontline",
+  "name": "fifteen-day-frontline",
+  "repo": "https://github.com/Keng0nion/fifteen-day-frontline",
+  "licence": "MIT",
+  "playUrl": "https://keng0nion.github.io/fifteen-day-frontline",
+  "embed": true,
+  "desc": "Fifteen-Day Frontline — a browser-based Three.js/WebGL 3D battlefield survival shooter prototype: large map with day/night and weather, faction tactical AI, wounds and medical rules. Survive 15 days or finish 5 missions. 纯网页可玩的战场生存射击原型。",
+  "year": "2026",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "hall-humanite",
+  "name": "hall-humanite",
+  "repo": "https://github.com/VELD-Dev/hall-humanite",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://veld-dev.github.io",
+  "embed": true,
+  "desc": "Projet Unity pour la Nuit de l'Info 2026 (Peut subir des mises-à-jour à postériori, juste à des fins personnelles)",
+  "year": "2026",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "meh-mory",
+  "name": "Meh-mory",
+  "repo": "https://github.com/JohanForngren/Meh-mory",
+  "licence": "CC0-1.0",
+  "playUrl": "https://johanforngren.github.io/Meh-mory/WebGL",
+  "embed": true,
+  "desc": "Unity memory match two PoC",
+  "year": "2022",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "meldingmadness",
+  "name": "MeldingMadness",
+  "repo": "https://github.com/Gevrai/MeldingMadness",
+  "licence": "MIT",
+  "playUrl": "https://gevrai.github.io/MeldingMadness",
+  "embed": true,
+  "desc": "First multiplayer game made with Unity",
+  "year": "2021",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "unity-joined-together",
+  "name": "unity-joined-together",
+  "repo": "https://github.com/julzerinos/unity-joined-together",
+  "licence": "MIT",
+  "playUrl": "https://julzerinos.itch.io/get-together",
+  "embed": false,
+  "desc": "Source code and Unity project repository for the #gmtkjam2021 game jam submission \"Get Together\".",
+  "year": "2024",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "tretas-navais",
+  "name": "tretas-navais",
+  "repo": "https://github.com/SouVitorGabriel/tretas-navais",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://souvitorgabriel.github.io/tretas-navais",
+  "embed": true,
+  "desc": "Projeto de jogo para Web feito em Unity.",
+  "year": "2023",
+  "sources": [
+   "topic:webgl-game"
+  ]
+ },
+ {
+  "slug": "zircon",
+  "name": "zircon",
+  "repo": "https://github.com/Hexworks/zircon",
+  "licence": "Apache-2.0",
+  "playUrl": "https://hexworks.org/projects/zircon",
+  "embed": true,
+  "desc": "Zircon is an extensible and user-friendly, multiplatform tile engine.",
+  "year": "2017",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "spacehuggers",
+  "name": "SpaceHuggers",
+  "repo": "https://github.com/KilledByAPixel/SpaceHuggers",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://killedbyapixel.github.io/SpaceHuggers",
+  "embed": true,
+  "desc": "A roguelike platformer with destructible environments in 13KB of JavaScript",
+  "year": "2021",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "slaytheweb",
+  "name": "slaytheweb",
+  "repo": "https://github.com/oskarrough/slaytheweb",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://www.slaytheweb.cards",
+  "embed": true,
+  "desc": "Slay the Web is a singleplayer, deck builder, roguelike card crawl game for the web based on Slay the Spire",
+  "year": "2019",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "burningknight",
+  "name": "BurningKnight",
+  "repo": "https://github.com/egordorichev/BurningKnight",
+  "licence": "MIT",
+  "playUrl": "https://store.steampowered.com/app/851150/Burning_Knight",
+  "embed": false,
+  "desc": "Top-down roguelike about goblins, lamps and magic",
+  "year": "2018",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "wasmbots",
+  "name": "wasmbots",
+  "repo": "https://github.com/sjml/wasmbots",
+  "licence": "MIT",
+  "playUrl": "https://shaneliesegang.com/projects/wasmbots",
+  "embed": true,
+  "desc": "wasm. bots. 🤖🧙‍♂️🧚🧙‍♀️⚔️🏰🤖",
+  "year": "2024",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "roguelike",
+  "name": "roguelike",
+  "repo": "https://github.com/kiedtl/roguelike",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://oath.illuvatar.org",
+  "embed": true,
+  "desc": "A stealth roguelike in development phase.",
+  "year": "2021",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "mini-browser-games",
+  "name": "mini-browser-games",
+  "repo": "https://github.com/wangzifan396-wzf/mini-browser-games",
+  "licence": "MIT",
+  "playUrl": "https://wangzifan396-wzf.github.io/mini-browser-games",
+  "embed": true,
+  "desc": "开源网页与 Windows 游戏合集：106 款活跃单文件 HTML5 游戏、18 款历史归档，质量与特色优先；星团大作战 1.0.0 支持单人、LAN 与自部署互联网好友联机，另有回声禁区测试版。Open-source browser games.",
+  "year": "2026",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "wglt",
+  "name": "wglt",
+  "repo": "https://github.com/codyebberson/wglt",
+  "licence": "MIT",
+  "playUrl": "https://wglt.js.org",
+  "embed": true,
+  "desc": "WebGL Terminal",
+  "year": "2018",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "ruggrogue",
+  "name": "ruggrogue",
+  "repo": "https://github.com/tung/ruggrogue",
+  "licence": "MIT",
+  "playUrl": "https://tungtn.itch.io/ruggrogue",
+  "embed": false,
+  "desc": "A simple web-playable roguelike made with Rust and SDL, with Emscripten for the browser port",
+  "year": "2021",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "unangband",
+  "name": "Unangband",
+  "repo": "https://github.com/DGoldDragon28/Unangband",
+  "licence": "GPL-2.0-only",
+  "playUrl": "https://dgolddragon28.github.io/Unangband",
+  "embed": true,
+  "desc": "A roguelike originally created (and developed until version 0.6.4c) by Andrew Doull.",
+  "year": "2016",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "godot-roguelike-example",
+  "name": "godot-roguelike-example",
+  "repo": "https://github.com/statico/godot-roguelike-example",
+  "licence": "MIT",
+  "playUrl": "https://roguelike.statico.io",
+  "embed": true,
+  "desc": "🧙‍♂️👾 Roguelike game made with Godot 4 with vision, inventory, BSP dungeon generation, behavior trees, and more (unfinished)",
+  "year": "2025",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "mega-man-battle-network-cyberworld-endless",
+  "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+  "repo": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
+  "licence": "MIT",
+  "playUrl": "https://saschb2b.github.io/Mega-Man-Battle-Network-Cyberworld-Endless",
+  "embed": true,
+  "desc": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+  "year": "2026",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "mapgenrs",
+  "name": "mapgen.rs",
+  "repo": "https://github.com/klangner/mapgen.rs",
+  "licence": "Apache-2.0",
+  "playUrl": "https://klangner.github.io/mapgen.rs",
+  "embed": true,
+  "desc": "Map generator for games.",
+  "year": "2020",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "spirescope",
+  "name": "spirescope",
+  "repo": "https://github.com/thequantumfalcon/spirescope",
+  "licence": "MIT",
+  "playUrl": "https://thequantumfalcon.github.io/spirescope",
+  "embed": true,
+  "desc": "Local-first STS2 companion — card/relic/enemy browser, live run tracker, deck analyzer, run analytics, overlay mode. No cloud, no accounts. Open source.",
+  "year": "2026",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "breakhack",
+  "name": "breakhack",
+  "repo": "https://github.com/Oliveshark/breakhack",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://store.steampowered.com/app/931040/BreakHack",
+  "embed": false,
+  "desc": "A casual coffee-break roguelike",
+  "year": "2017",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "react-roguelike",
+  "name": "react-roguelike",
+  "repo": "https://github.com/TimAstier/react-roguelike",
+  "licence": "MIT",
+  "playUrl": "https://react-roguelike-demo.netlify.app",
+  "embed": true,
+  "desc": "A roguelike game built with React and TypeScript.",
+  "year": "2019",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "lidar-dungeon",
+  "name": "LiDAR-Dungeon",
+  "repo": "https://github.com/wojciech-graj/LiDAR-Dungeon",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://wojciech-graj.itch.io/lidar-dungeon",
+  "embed": false,
+  "desc": "A Bullet-Hell Roguelike made in 7 days using the TIC-80.",
+  "year": "2023",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "satirogue",
+  "name": "SatiRogue",
+  "repo": "https://github.com/lewiji/SatiRogue",
+  "licence": "MIT",
+  "playUrl": "https://tetrismckenna.itch.io/satirogue",
+  "embed": false,
+  "desc": "A turn-based dungeon-crawler roguelike RPG, made with Godot 3.x C# + RelEcs",
+  "year": "2022",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "ruins",
+  "name": "ruins",
+  "repo": "https://github.com/kijimad/ruins",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://kijimad.github.io/ruins",
+  "embed": true,
+  "desc": "just a roguelike",
+  "year": "2023",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "moloch",
+  "name": "Moloch",
+  "repo": "https://github.com/Lilith-In-Starlight/Moloch",
+  "licence": "MIT",
+  "playUrl": "https://sadblockgames.itch.io/moloch",
+  "embed": false,
+  "desc": "A wandcrafting roguelike where health is not health points",
+  "year": "2021",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "magirogue",
+  "name": "MagiRogue",
+  "repo": "https://github.com/Sofistico/MagiRogue",
+  "licence": "MIT",
+  "playUrl": "https://discord.gg/NMzsfMnx2S",
+  "embed": false,
+  "desc": "MagiRogue is a 2D grid-based roguelike game with a deep magic system, complex combat mechanics, and an aura system with eldritch fauna. Players can build and customize their own magic tower and interact with NPCs through a coven of wizards. Players can progress from an apprentice to an archmage or choose to abandon magic and live as a common person",
+  "year": "2020",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "qud-wiki",
+  "name": "qud-wiki",
+  "repo": "https://github.com/TrashMonks/qud-wiki",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://wiki.cavesofqud.com",
+  "embed": true,
+  "desc": "Desktop app for creating and updating the official Caves of Qud wiki",
+  "year": "2019",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "rick-survival",
+  "name": "rick-survival",
+  "repo": "https://github.com/yudinikita/rick-survival",
+  "licence": "MIT",
+  "playUrl": "https://rick-survival.vercel.app",
+  "embed": true,
+  "desc": "Rick Survival is an Action-Rogulike survival game with RPG elements. Built with Phaser3, Typescript and Electron. Wubba Lubba Dub-Dub!",
+  "year": "2022",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "softly-roguelike",
+  "name": "Softly-Roguelike",
+  "repo": "https://github.com/eyeCube/Softly-Roguelike",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://eyecube.github.io/index.html",
+  "embed": true,
+  "desc": "Softly Into the Night: sci-fi survival/dystopian Rogue-like, built using Python 3, tcod, and esper. ASCII UI, versatile Entity Component System, turn-based, procedurally-generated. In development by Jane Wharton.",
+  "year": "2019",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "tiny-rogue",
+  "name": "tiny-rogue",
+  "repo": "https://github.com/NagaChiang/tiny-rogue",
+  "licence": "MIT",
+  "playUrl": "https://nagachiang.github.io/tiny-rogue",
+  "embed": true,
+  "desc": "Tiny Rogue is a roguelike gameplay prototype made with Unity Project Tiny for mobile and web. The dungeon is procedurally generated with binary space partitioning (BSP).",
+  "year": "2020",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "mcd-rogue",
+  "name": "mcd-rogue",
+  "repo": "https://github.com/langlangagowith/mcd-rogue",
+  "licence": "MIT",
+  "playUrl": "https://langlangagowith.github.io/mcd-rogue",
+  "embed": true,
+  "desc": "麦门开饭 McRogue —— 基于麦当劳中国 MCP 的一日三餐肉鸽（麦当劳程序员创意开发大赛参赛作品）",
+  "year": "2026",
+  "sources": [
+   "topic:roguelike"
+  ]
+ },
+ {
+  "slug": "stolen-sword",
+  "name": "stolen-sword",
+  "repo": "https://github.com/chiaogu/stolen-sword",
+  "licence": "MIT",
+  "playUrl": "https://chiaogu.github.io/stolen-sword",
+  "embed": true,
+  "desc": "A one finger action platform game for js13k 2020.",
+  "year": "2020",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-2020",
+  "name": "js13k-2020",
+  "repo": "https://github.com/SalvatorePreviti/js13k-2020",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/entries/island-not-found",
+  "embed": true,
+  "desc": "Island Not Found - a game for js13k 2020",
+  "year": "2020",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-callisto",
+  "name": "js13k-callisto",
+  "repo": "https://github.com/codyebberson/js13k-callisto",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2021/games/the-adventures-of-captain-callisto",
+  "embed": true,
+  "desc": "JS13k 2021 - The Adventures of Captain Callisto",
+  "year": "2021",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "craters",
+  "name": "craters",
+  "repo": "https://github.com/john-swana/craters",
+  "licence": "MIT",
+  "playUrl": "https://craters.io",
+  "embed": true,
+  "desc": "Craters is a modular JavaScript framework reimplemented in TypeScript for rapid HTML5 game development",
+  "year": "2019",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "jurassic-nursery",
+  "name": "jurassic-nursery",
+  "repo": "https://github.com/Platane/jurassic-nursery",
+  "licence": "MIT",
+  "playUrl": "https://platane.github.io/jurassic-nursery",
+  "embed": true,
+  "desc": "🥬🦎 Pet and feed adorable triceratops",
+  "year": "2023",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "super2023",
+  "name": "super2023",
+  "repo": "https://github.com/mvasilkov/super2023",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://reirei.neocities.org",
+  "embed": true,
+  "desc": "Super Castle Game. The fortress of the mind will rise",
+  "year": "2023",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-phantomicus",
+  "name": "js13k-phantomicus",
+  "repo": "https://github.com/codyebberson/js13k-phantomicus",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2024/games/phantomicus",
+  "embed": true,
+  "desc": "",
+  "year": "2024",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-jewelsback",
+  "name": "js13k-jewelsback",
+  "repo": "https://github.com/ErickPetru/js13k-jewelsback",
+  "licence": "MIT",
+  "playUrl": "https://erickpetru.github.io/js13k-jewelsback",
+  "embed": true,
+  "desc": "A match-3 inspired game created for the js13kGames competition",
+  "year": "2019",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "tanky-mc-tankface",
+  "name": "tanky-mc-tankface",
+  "repo": "https://github.com/FrederikP/tanky-mc-tankface",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/entries/tanky-mctankface",
+  "embed": true,
+  "desc": "js13k 2019 game built with typescript (Placed 60/217)",
+  "year": "2019",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "flour-oh-flour",
+  "name": "flour-oh-flour",
+  "repo": "https://github.com/Platane/flour-oh-flour",
+  "licence": "MIT",
+  "playUrl": "https://platane.github.io/flour-oh-flour",
+  "embed": true,
+  "desc": "🌾 Reap wheat, Gather flour, Enjoy the farm life in this game made for the 2020 js13kGames.com competition.",
+  "year": "2020",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "pew-pew",
+  "name": "Pew-Pew",
+  "repo": "https://github.com/FR0ST1N/Pew-Pew",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://fr0st1n.github.io/Pew-Pew",
+  "embed": true,
+  "desc": "2D Shooter Game Under 13 Kilobytes.",
+  "year": "2019",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "only-one-js13k",
+  "name": "only-one-js13k",
+  "repo": "https://github.com/cemalgnlts/only-one-js13k",
+  "licence": "MIT",
+  "playUrl": "https://cemalgnlts.itch.io/only-one",
+  "embed": false,
+  "desc": "JS13KGames 2023 Competition Submission.",
+  "year": "2023",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "wifihunt",
+  "name": "WiFiHunt",
+  "repo": "https://github.com/shreyasminocha/WiFiHunt",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://js13kgames.com/entries/wifihunt",
+  "embed": true,
+  "desc": "My entry for js13kgames 2018",
+  "year": "2018",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "pronto",
+  "name": "Pronto",
+  "repo": "https://github.com/markusfisch/Pronto",
+  "licence": "Unlicense",
+  "playUrl": "https://pronto.markusfisch.de",
+  "embed": true,
+  "desc": "Simple reaction game for js13kGames 2018",
+  "year": "2018",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-2022-death",
+  "name": "js13k-2022-death",
+  "repo": "https://github.com/sebadorn/js13k-2022-death",
+  "licence": "MIT",
+  "playUrl": "https://sebadorn.github.io/js13k-2022-death",
+  "embed": true,
+  "desc": "Entry for the js13kGames competition of 2022. Theme: DEATH. Placed 38/151.",
+  "year": "2022",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "broken-bounty",
+  "name": "broken-bounty",
+  "repo": "https://github.com/Costava/broken-bounty",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://costava.github.io/broken-bounty/dist",
+  "embed": true,
+  "desc": "Robot bounty hunting",
+  "year": "2016",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-2020-404",
+  "name": "js13k-2020-404",
+  "repo": "https://github.com/sebadorn/js13k-2020-404",
+  "licence": "MIT",
+  "playUrl": "https://sebadorn.github.io/js13k-2020-404",
+  "embed": true,
+  "desc": "Entry for the js13kGames competition of 2020. Theme: 404. Placed 30/212.",
+  "year": "2020",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "humwinanddarbold",
+  "name": "HumwinAndDarbold",
+  "repo": "https://github.com/markusfisch/HumwinAndDarbold",
+  "licence": "Unlicense",
+  "playUrl": "https://hhsw.de/sites/humwin",
+  "embed": true,
+  "desc": "Action adventure in 13kb for js13kGames 2021",
+  "year": "2021",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "bittrip-js13kgame",
+  "name": "bittrip-js13kgame",
+  "repo": "https://github.com/kkjdaniel/bittrip-js13kgame",
+  "licence": "MIT",
+  "playUrl": "https://2018.js13kgames.com/entries/bittrip",
+  "embed": true,
+  "desc": "BitTrip is a tiny 'endless runner' style game written in JavaScript for the 2018 Js13kGame Competition 🎮",
+  "year": "2018",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "laundry-in-debt",
+  "name": "laundry-in-debt",
+  "repo": "https://github.com/kucingkode/laundry-in-debt",
+  "licence": "MIT",
+  "playUrl": "https://dev.js13kgames.com/2024/games/laundry-in-debt",
+  "embed": true,
+  "desc": "A decentralized game created for js13kgames 2024 submission.",
+  "year": "2024",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-2024",
+  "name": "js13k-2024",
+  "repo": "https://github.com/Jorger/js13k-2024",
+  "licence": "MIT",
+  "playUrl": "https://js13k-2024-two.vercel.app",
+  "embed": true,
+  "desc": "🕐 13 Hours - game developed for the JS13K",
+  "year": "2024",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "red-billion",
+  "name": "red-billion",
+  "repo": "https://github.com/Costava/red-billion",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://costava.github.io/red-billion",
+  "embed": true,
+  "desc": "Game for js13k 2020",
+  "year": "2020",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-13th-century",
+  "name": "js13k-13th-century",
+  "repo": "https://github.com/lcapps-luke/js13k-13th-century",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2023/games/meandering-medieval-merchant",
+  "embed": true,
+  "desc": "JS13K 2023 - 13th Century",
+  "year": "2023",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "escape-from-death-hole",
+  "name": "escape-from-death-hole",
+  "repo": "https://github.com/js13kGames/escape-from-death-hole",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2022/games/escape-from-death-hole",
+  "embed": true,
+  "desc": "Escape from Death Hole — a js13kGames 2022 game by @santiHerranz.",
+  "year": "2022",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-space",
+  "name": "js13k-space",
+  "repo": "https://github.com/lcapps-luke/js13k-space",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2021/games/solar-defence",
+  "embed": true,
+  "desc": "JS13K 2021 Space",
+  "year": "2021",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "rainbow-drift",
+  "name": "rainbow-drift",
+  "repo": "https://github.com/AndreaGriffiths11/rainbow-drift",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://andreagriffiths11.github.io/rainbow-drift/game",
+  "embed": true,
+  "desc": "A tiny clay-inspired unicorn kart drifting game built for js13kGames 2026.",
+  "year": "2026",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k2023",
+  "name": "js13k2023",
+  "repo": "https://github.com/reece-bennett/js13k2023",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/entries/the-mongol-horde",
+  "embed": true,
+  "desc": "The Mongol Horde, a game for js13kGames 2023.",
+  "year": "2023",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13kgames2018stormofchaos",
+  "name": "JS.13kGames.2018_StormOfChaos",
+  "repo": "https://github.com/foumart/JS.13kGames.2018_StormOfChaos",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://www.foumartgames.com/games/StormOfChaos",
+  "embed": true,
+  "desc": "Turn based RPG based on Courts of Chaos by Roger Zelazny",
+  "year": "2018",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "space-saver",
+  "name": "space-saver",
+  "repo": "https://github.com/js13kGames/space-saver",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2021/games/space-saver",
+  "embed": true,
+  "desc": "SPACE Saver — a js13kGames 2021 game by @ripter.",
+  "year": "2022",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-2021",
+  "name": "js13k-2021",
+  "repo": "https://github.com/Platane/js13k-2021",
+  "licence": "MIT",
+  "playUrl": "https://platane.github.io/js13k-2021/index.html",
+  "embed": true,
+  "desc": "🐡⚔️🛡 A pretty blob simulation with zero gameplay",
+  "year": "2021",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "robo-galactic-shooter",
+  "name": "robo-galactic-shooter",
+  "repo": "https://github.com/AshBardhan/robo-galactic-shooter",
+  "licence": "MIT",
+  "playUrl": "https://robo-galactic-shooter.netlify.app",
+  "embed": true,
+  "desc": "Retro Video Game developed in TypeScript, HTML5 Canvas, Kontra and sfxr game libraries",
+  "year": "2018",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "reapers",
+  "name": "reapers",
+  "repo": "https://github.com/karjona/reapers",
+  "licence": "Apache-2.0",
+  "playUrl": "https://karjona.github.io/reapers",
+  "embed": true,
+  "desc": "The Reapers: Tournament of Destiny is a JS fighting game for the js13kGames 2022 competition",
+  "year": "2022",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13kgames2020winwin",
+  "name": "JS.13kGames.2020_WinWin",
+  "repo": "https://github.com/foumart/JS.13kGames.2020_WinWin",
+  "licence": "MIT",
+  "playUrl": "https://www.foumartgames.com/games/WinWin",
+  "embed": true,
+  "desc": "WinWin - submission in JS13k Games 2020",
+  "year": "2020",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "js13k-2023-13th-century",
+  "name": "js13k-2023-13th-century",
+  "repo": "https://github.com/sebadorn/js13k-2023-13th-century",
+  "licence": "MIT",
+  "playUrl": "https://sebadorn.github.io/js13k-2023-13th-century",
+  "embed": true,
+  "desc": "Entry for the js13kGames competition of 2023. Theme: 13th Century. Placed 56/146.",
+  "year": "2023",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "starlink-13kb-game",
+  "name": "starlink-13kb-game",
+  "repo": "https://github.com/js13kGames/starlink-13kb-game",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://js13kgames.com/2021/games/starlink-13kb-game",
+  "embed": true,
+  "desc": "Starlink 13kb Game — a js13kGames 2021 game by @willgittens.",
+  "year": "2021",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "tide-of-the-templars",
+  "name": "tide-of-the-templars",
+  "repo": "https://github.com/js13kGames/tide-of-the-templars",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2023/games/tide-of-the-templars",
+  "embed": true,
+  "desc": "Tide of the templars — a js13kGames 2023 game by @veronika324 & @albertoac.",
+  "year": "2023",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "hornbound",
+  "name": "hornbound",
+  "repo": "https://github.com/goldenratio/hornbound",
+  "licence": "Zlib",
+  "playUrl": "https://labrat.mobi/games/hornbound",
+  "embed": false,
+  "desc": "A js13k game jam entry 2026",
+  "year": "2026",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "os13k",
+  "name": "OS13k",
+  "repo": "https://github.com/KilledByAPixel/OS13k",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://killedbyapixel.github.io/OS13k",
+  "embed": true,
+  "desc": "A Tiny OS and Mini Game Engine",
+  "year": "2020",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "boingkat",
+  "name": "BoingKat",
+  "repo": "https://github.com/makeclassicgames/BoingKat",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2025/games/boing-kat",
+  "embed": true,
+  "desc": "JS13K 2025 Game",
+  "year": "2025",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "norman-the-necromancer",
+  "name": "norman-the-necromancer",
+  "repo": "https://github.com/danprince/norman-the-necromancer",
+  "licence": "Unlicense",
+  "playUrl": "https://norman-the-necromancer.netlify.app",
+  "embed": true,
+  "desc": "💀 Entry for JS13k 2022",
+  "year": "2022",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "js13k-death",
+  "name": "js13k-death",
+  "repo": "https://github.com/lcapps-luke/js13k-death",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/entries/death-game",
+  "embed": true,
+  "desc": "JS13K 2022 - Death",
+  "year": "2022",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "cat-shooter",
+  "name": "cat-shooter",
+  "repo": "https://github.com/dkozhukhar/cat-shooter",
+  "licence": "MIT",
+  "playUrl": "https://cat-shooter.vercel.app",
+  "embed": true,
+  "desc": "Cat Shooter Ritual Catacombs – Director’s Cut. A tiny 3D horror shooter made for JS13K 2025, expanded with new content and refinements.",
+  "year": "2025",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "js13k-glitch",
+  "name": "js13k-glitch",
+  "repo": "https://github.com/lcapps-luke/js13k-glitch",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2016/games/glitchformer",
+  "embed": true,
+  "desc": "JS13K 2016 - Glitch",
+  "year": "2016",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "action-hero-academy-shooting-range",
+  "name": "action-hero-academy-shooting-range",
+  "repo": "https://github.com/js13kGames/action-hero-academy-shooting-range",
+  "licence": "MIT",
+  "playUrl": "https://js13kgames.com/2019/games/action-hero-academy-shooting-range",
+  "embed": true,
+  "desc": "Action Hero Academy Shooting Range — a js13kGames 2019 game by @crhallberg.",
+  "year": "2022",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "byte-armada",
+  "name": "byte-armada",
+  "repo": "https://github.com/js13kGames/byte-armada",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://js13kgames.com/2025/games/byte-armada",
+  "embed": true,
+  "desc": "Byte Armada — a js13kGames 2025 game by @bacionejs.",
+  "year": "2025",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "js13k-2025-black-cat",
+  "name": "js13k-2025-black-cat",
+  "repo": "https://github.com/sebadorn/js13k-2025-black-cat",
+  "licence": "MIT",
+  "playUrl": "https://sebadorn.github.io/js13k-2025-black-cat",
+  "embed": true,
+  "desc": "Entry for the js13kGames competition of 2025. Theme: Black Cat. Placed 32/176.",
+  "year": "2025",
+  "sources": [
+   "topic:js13k"
+  ]
+ },
+ {
+  "slug": "js13kgames2021inascent",
+  "name": "JS.13kGames.2021_inAscent",
+  "repo": "https://github.com/foumart/JS.13kGames.2021_inAscent",
+  "licence": "MIT",
+  "playUrl": "https://www.foumartgames.com/games/inAscent",
+  "embed": true,
+  "desc": "in ASCENT is a space exploration simulation game. Compo entry for JS13k games 2021 with theme SPACE",
+  "year": "2021",
+  "sources": [
+   "topic:js13kgames"
+  ]
+ },
+ {
+  "slug": "godot",
+  "name": "godot",
+  "repo": "https://github.com/godotengine/godot",
+  "licence": "MIT",
+  "playUrl": "https://godotengine.org",
+  "embed": false,
+  "desc": "Godot Engine – Multi-platform 2D and 3D game engine",
+  "year": "2014",
+  "sources": [
+   "topic:gamedev"
+  ]
+ },
+ {
+  "slug": "aframe",
+  "name": "aframe",
+  "repo": "https://github.com/aframevr/aframe",
+  "licence": "MIT",
+  "playUrl": "https://aframe.io",
+  "embed": true,
+  "desc": ":a: Web framework for building virtual reality experiences.",
+  "year": "2015",
+  "sources": [
+   "topic:gamedev"
+  ]
+ },
+ {
+  "slug": "nakama",
+  "name": "nakama",
+  "repo": "https://github.com/heroiclabs/nakama",
+  "licence": "Apache-2.0",
+  "playUrl": "https://heroiclabs.com",
+  "embed": true,
+  "desc": "Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.",
+  "year": "2017",
+  "sources": [
+   "topic:gamedev"
+  ]
+ },
+ {
+  "slug": "pumpkin",
+  "name": "Pumpkin",
+  "repo": "https://github.com/Pumpkin-MC/Pumpkin",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://pumpkinmc.org",
+  "embed": true,
+  "desc": "Empowering everyone to host fast and efficient Minecraft servers",
+  "year": "2024",
+  "sources": [
+   "topic:gamedev"
+  ]
+ },
+ {
+  "slug": "flame",
+  "name": "flame",
+  "repo": "https://github.com/flame-engine/flame",
+  "licence": "MIT",
+  "playUrl": "https://flame-engine.org",
+  "embed": true,
+  "desc": "A Flutter based game engine.",
+  "year": "2017",
+  "sources": [
+   "topic:gamedev"
+  ]
+ }
+]

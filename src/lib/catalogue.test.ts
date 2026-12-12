@@ -80,8 +80,8 @@ const violations = (list: Game[]) => [
 ];
 
 describe('catalogue', () => {
-  it('holds at least 250 games', () => {
-    expect(games.length).toBeGreaterThanOrEqual(250);
+  it('holds at least 440 games', () => {
+    expect(games.length).toBeGreaterThanOrEqual(440);
   });
 
   it('has clean entries', () => {

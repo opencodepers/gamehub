@@ -193,3 +193,20 @@
   font-size: var(--type-size-14);
   line-height: var(--type-height-20);
 }
+
+/* Windowed grid: cards outside the window are not in the DOM */
+.grid-window {
+  display: flex;
+  flex-direction: column;
+  gap: var(--core-4);
+}
+
+.grid-window .grid {
+  gap: var(--core-4);
+}
+
+.card-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

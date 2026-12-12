@@ -1,0 +1,56 @@
+[
+ {
+  "slug": "linkup",
+  "title": "Linkup",
+  "pitch": "Match pairs of tiles on a Chinese link-up board.",
+  "description": "🎮 JS连连看小游戏",
+  "genre": "Puzzle",
+  "tags": [
+   "browser",
+   "open source",
+   "arcade"
+  ],
+  "repo": "https://github.com/gd4Ark/linkup",
+  "licence": "MIT",
+  "playUrl": "https://4ark.me/linkup",
+  "embed": true,
+  "year": 2018,
+  "players": "single"
+ },
+ {
+  "slug": "planet-express",
+  "title": "Planet Express",
+  "pitch": "Fly a Futurama-themed ship through waves of enemies.",
+  "description": "\"Good news everyone!\" 2D futurama-infused space shooter as part of Mintbean's hackathon hiring event! Fend off enemies as you traverse space picking up crew members along the way, score as many points",
+  "genre": "Action",
+  "tags": [
+   "browser",
+   "open source",
+   "arcade"
+  ],
+  "repo": "https://github.com/gitInLoserWereGoingShopping/planet-express",
+  "licence": "MIT",
+  "playUrl": "https://jobbascript.com",
+  "embed": true,
+  "year": 2021,
+  "players": "single"
+ },
+ {
+  "slug": "harmonist",
+  "title": "Harmonist",
+  "pitch": "Sneak through dungeons in a stealth roguelike.",
+  "description": "Harmonist: Dayoriah Clan Infiltration is a stealth roguelike game.",
+  "genre": "RPG",
+  "tags": [
+   "browser",
+   "open source",
+   "arcade"
+  ],
+  "repo": "https://github.com/anaseto/harmonist",
+  "licence": "ISC",
+  "playUrl": "https://harmonist.tuxfamily.org",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "slug": "harmonist",
+  "title": "Harmonist",
+  "pitch": "Sneak through a hostile fortress as a lone infiltrator.",
+  "description": "A stealth roguelike about infiltrating the Dayoriah Clan. Each run is a single dangerous mission where noise and the wrong move end it.",
+  "genre": "RPG",
+  "tags": ["roguelike", "stealth", "turn-based", "dungeon", "permadeath"],
+  "repo": "https://github.com/anaseto/harmonist",
+  "licence": "ISC",
+  "playUrl": "https://harmonist.tuxfamily.org",
+  "embed": true,
+  "year": 2019,
+  "players": "single"
+ }
+]

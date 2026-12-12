@@ -1,0 +1,819 @@
+[
+  {
+    "slug": "blockninja",
+    "title": "Block Ninja",
+    "pitch": "Slice flying blocks like Fruit Ninja, without touching a bomb.",
+    "description": "A browser clone of Fruit Ninja: swipe through launched blocks to score points and keep clear of the bombs.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "slicing",
+      "reflex",
+      "fruit-ninja"
+    ],
+    "repo": "https://github.com/ishaanSh06/BlockNinja",
+    "licence": "BSD-3-Clause",
+    "playUrl": "https://ishaanSh06.github.io/BlockNinja",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "react-tenzi-game",
+    "title": "Tenzi Dice",
+    "pitch": "Roll ten dice and race to a matching set before your turn ends.",
+    "description": "A Tenzi dice game in React: roll ten dice, keep the numbers you want and try to make all ten match.",
+    "genre": "Board & Cards",
+    "tags": [
+      "dice",
+      "board",
+      "luck",
+      "react"
+    ],
+    "repo": "https://github.com/CodingWithEnjoy/React-Tenzi-Game",
+    "licence": "MIT",
+    "playUrl": "https://codingwithenjoy.github.io/React-Tenzi-Game",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "flappy-bird",
+    "title": "Flappy Bird",
+    "pitch": "Tap to keep the bird in the air and pass the pipes.",
+    "description": "A JavaScript Flappy Bird with coins and a shop, and code that is easy to change.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "one-button",
+      "endless",
+      "bird"
+    ],
+    "repo": "https://github.com/xflipperkast/Flappy-Bird",
+    "licence": "MIT",
+    "playUrl": "https://xflipperkast.github.io/Flappy-Bird",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "hideandseek",
+    "title": "Hide and Seek",
+    "pitch": "Find what is hidden in the scene across three levels and themes.",
+    "description": "A browser hide-and-seek game written in plain JavaScript and jQuery, with three levels and three themes.",
+    "genre": "Puzzle",
+    "tags": [
+      "hidden-object",
+      "levels",
+      "browser",
+      "casual"
+    ],
+    "repo": "https://github.com/arpittyagi102/HideandSeek",
+    "licence": "MIT",
+    "playUrl": "https://hideandseekk.vercel.app",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "react-multiplayer-x-o",
+    "title": "Multiplayer X O",
+    "pitch": "Play noughts and crosses against another player in the same browser.",
+    "description": "A React noughts and crosses board built for two players sharing one screen.",
+    "genre": "Board & Cards",
+    "tags": [
+      "board",
+      "two-players",
+      "noughts",
+      "react"
+    ],
+    "repo": "https://github.com/CodingWithEnjoy/React-Multiplayer-X-O",
+    "licence": "MIT",
+    "playUrl": "https://codingwithenjoy.github.io/React-Multiplayer-X-O",
+    "embed": true,
+    "year": 2023,
+    "players": "multi"
+  },
+  {
+    "slug": "javascript-aces-up-solitaire",
+    "title": "Aces Up Solitaire",
+    "pitch": "Clear the four suits down to the aces in this patience variant.",
+    "description": "A full game of Aces Up Solitaire in JavaScript and CSS, with no images at all.",
+    "genre": "Board & Cards",
+    "tags": [
+      "cards",
+      "solitaire",
+      "patience",
+      "vanilla"
+    ],
+    "repo": "https://github.com/milsaware/Javascript-Aces-Up-Solitaire",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://milsaware.github.io/Javascript-Aces-Up-Solitaire",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "javascript-golf-solitaire",
+    "title": "Golf Solitaire",
+    "pitch": "Clear the table by playing cards one rank above or below.",
+    "description": "Golf Solitaire written in plain JavaScript and CSS, with no images.",
+    "genre": "Board & Cards",
+    "tags": [
+      "cards",
+      "solitaire",
+      "golf",
+      "vanilla"
+    ],
+    "repo": "https://github.com/milsaware/Javascript-Golf-Solitaire",
+    "licence": "GPL-2.0-only",
+    "playUrl": "https://milsaware.github.io/Javascript-Golf-Solitaire",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "javascript-clock-patience-solitaire",
+    "title": "Clock Patience",
+    "pitch": "Lay cards round the clock face and hope the last one is a king.",
+    "description": "Clock Patience solitaire built with vanilla JavaScript and CSS, with no images.",
+    "genre": "Board & Cards",
+    "tags": [
+      "cards",
+      "solitaire",
+      "patience",
+      "clock"
+    ],
+    "repo": "https://github.com/milsaware/Javascript-Clock-Patience-Solitaire",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://milsaware.github.io/Javascript-Clock-Patience-Solitaire",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "javascript-solitaire",
+    "title": "Solitaire",
+    "pitch": "The classic single-player card game, built to play in the tab.",
+    "description": "A solitaire game in JavaScript and CSS with drawn cards and no image files.",
+    "genre": "Board & Cards",
+    "tags": [
+      "cards",
+      "solitaire",
+      "classic",
+      "vanilla"
+    ],
+    "repo": "https://github.com/milsaware/Javascript-Solitaire",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://milsaware.github.io/Javascript-Solitaire",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "kulon",
+    "title": "Kulon",
+    "pitch": "Survive a pixel world built from puzzle rooms and other players.",
+    "description": "A 2D pixel survival puzzle RPG written in TypeScript, played with others in the browser.",
+    "genre": "RPG",
+    "tags": [
+      "pixel",
+      "survival",
+      "puzzle",
+      "multiplayer"
+    ],
+    "repo": "https://github.com/devanka761/kulon",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://kulon.devanka.id",
+    "embed": true,
+    "year": 2025,
+    "players": "multi"
+  },
+  {
+    "slug": "bartender-jp",
+    "title": "Bartender JP",
+    "pitch": "Mix cocktails for a queue of customers with strong opinions.",
+    "description": "A small bartender simulation in the browser. Make the drink each customer asks for, in Japanese.",
+    "genre": "Simulation",
+    "tags": [
+      "bartender",
+      "cocktails",
+      "japanese",
+      "customers"
+    ],
+    "repo": "https://github.com/imshota1009/Bartender-JP",
+    "licence": "Apache-2.0",
+    "playUrl": "https://bartender-game-jp.web.app",
+    "embed": true,
+    "year": 2025,
+    "players": "single"
+  },
+  {
+    "slug": "cube-wars",
+    "title": "Cube Wars",
+    "pitch": "Fight waves of cube enemies with a twin-stick shooter.",
+    "description": "An arena shooter in the style of Boxhead: move, aim and clear each wave of cube enemies.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "waves",
+      "arena",
+      "twin-stick"
+    ],
+    "repo": "https://github.com/shaoruu/cube-wars",
+    "licence": "MIT",
+    "playUrl": "https://shaoruu.github.io/cube-wars",
+    "embed": true,
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "javascript-tic-tac-toe-project",
+    "title": "Invincible Tic-Tac-Toe",
+    "pitch": "Play noughts and crosses against a minimax opponent.",
+    "description": "Tic-tac-toe with a minimax computer player that cannot be beaten. The best you can do is draw.",
+    "genre": "Board & Cards",
+    "tags": [
+      "board",
+      "minimax",
+      "ai",
+      "classic"
+    ],
+    "repo": "https://github.com/tanhongit/JavaScript-Tic-Tac-Toe-Project",
+    "licence": "MIT",
+    "playUrl": "https://tanhongit.github.io/JavaScript-Tic-Tac-Toe-Project",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "fillabyrinth",
+    "title": "Fillabyrinth",
+    "pitch": "Colour the grid until every cell is filled.",
+    "description": "A small puzzle built with the p5.js drawing library, played in the browser.",
+    "genre": "Puzzle",
+    "tags": [
+      "grid",
+      "p5js",
+      "colour",
+      "casual"
+    ],
+    "repo": "https://github.com/ronikaufman/fillabyrinth",
+    "licence": "MIT",
+    "playUrl": "https://ronikaufman.github.io/fillabyrinth",
+    "embed": true,
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "medievalwar",
+    "title": "Medieval War",
+    "pitch": "Move medieval units on a grid and beat the other army.",
+    "description": "A turn-based strategy game made with Phaser 3, played on a small grid battlefield.",
+    "genre": "Strategy",
+    "tags": [
+      "turn-based",
+      "medieval",
+      "grid",
+      "phaser"
+    ],
+    "repo": "https://github.com/tranchikhang/MedievalWar",
+    "licence": "MIT",
+    "playUrl": "https://tranchikhang.github.io/MedievalWar",
+    "embed": true,
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "bartender-en",
+    "title": "Bartender",
+    "pitch": "Serve cocktails to a cast of odd customers.",
+    "description": "A browser bartender simulation: read the order, mix the drink and keep the customers happy.",
+    "genre": "Simulation",
+    "tags": [
+      "bartender",
+      "cocktails",
+      "customers",
+      "casual"
+    ],
+    "repo": "https://github.com/imshota1009/Bartender-EN",
+    "licence": "Apache-2.0",
+    "playUrl": "https://bartender-game-en.web.app",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "rot-magus",
+    "title": "Rot Magus",
+    "pitch": "Climb a dungeon as a wizard and survive what finds you.",
+    "description": "An extended browser remake of Ronny Wester's Magus, built with rot.js and Phaser.",
+    "genre": "RPG",
+    "tags": [
+      "roguelike",
+      "dungeon",
+      "wizard",
+      "remake"
+    ],
+    "repo": "https://github.com/kosinaz/Rot-Magus",
+    "licence": "Apache-2.0",
+    "playUrl": "https://gamejolt.com/games/rm/41491",
+    "embed": false,
+    "year": 2014,
+    "players": "single"
+  },
+  {
+    "slug": "dude-sidescroll",
+    "title": "Dude's Quest",
+    "pitch": "Run, jump and fight through a side-scrolling adventure.",
+    "description": "A side-scrolling action adventure about a dude on a quest.",
+    "genre": "Platformer",
+    "tags": [
+      "side-scroller",
+      "adventure",
+      "action",
+      "itch"
+    ],
+    "repo": "https://github.com/diguifi/Dude-SideScroll",
+    "licence": "MIT",
+    "playUrl": "https://diguifi.itch.io/dudes-quest",
+    "embed": false,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "bomberman-js",
+    "title": "Bomberman JS",
+    "pitch": "Place bombs, clear blocks and avoid your own blast.",
+    "description": "A browser remake of the NES Bomberman made with Phaser.",
+    "genre": "Action",
+    "tags": [
+      "bomberman",
+      "arcade",
+      "remake",
+      "phaser"
+    ],
+    "repo": "https://github.com/pr0mming/Bomberman-JS",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://bomberman.pr0mming.dev",
+    "embed": true,
+    "year": 2016,
+    "players": "single"
+  },
+  {
+    "slug": "meow-meow-fuzzyface",
+    "title": "Meow Meow Fuzzyface",
+    "pitch": "Survive growing waves of enemies with a cat that shoots.",
+    "description": "A Vampire Survivors style auto-shooter starring a cat, made with Phaser.",
+    "genre": "Action",
+    "tags": [
+      "survivors",
+      "waves",
+      "cats",
+      "auto-shooter"
+    ],
+    "repo": "https://github.com/choar816/meow-meow-fuzzyface",
+    "licence": "MIT",
+    "playUrl": "https://choar816.github.io/meow-meow-fuzzyface",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "ts-phaser-game-jumper",
+    "title": "Jumper",
+    "pitch": "Collect the coins, dodge the bombs and reach the end of each level.",
+    "description": "A Phaser platformer in TypeScript: jump through levels, take the coins and keep away from the bombs.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "coins",
+      "levels",
+      "phaser"
+    ],
+    "repo": "https://github.com/TorresjDev/TS-Phaser-Game-Jumper",
+    "licence": "MIT",
+    "playUrl": "https://torresjdev.github.io/TS-Phaser-Game-Jumper",
+    "embed": true,
+    "year": 2024,
+    "players": "single"
+  },
+  {
+    "slug": "js-15-puzzle",
+    "title": "Fifteen Puzzle",
+    "pitch": "Slide the numbered tiles back into order.",
+    "description": "The classic fifteen puzzle with sliding tiles, written in JavaScript.",
+    "genre": "Puzzle",
+    "tags": [
+      "sliding",
+      "puzzle",
+      "classic",
+      "numbers"
+    ],
+    "repo": "https://github.com/richterich/js-15-puzzle",
+    "licence": "MIT",
+    "playUrl": "https://fifteen-puzzle.richterich.dev",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "spinhook",
+    "title": "SpinHook",
+    "pitch": "Swing a hook round a circle and stay in orbit.",
+    "description": "A hyper-casual arcade game about orbiting a spinning hook, made with Phaser.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "one-button",
+      "orbit",
+      "casual"
+    ],
+    "repo": "https://github.com/sepandhaghighi/spinhook",
+    "licence": "MIT",
+    "playUrl": "https://spinhook.ir",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "towerhanoi",
+    "title": "Tower of Hanoi",
+    "pitch": "Move the stack of discs to the last peg, one disc at a time.",
+    "description": "The Tower of Hanoi puzzle in JavaScript with Phaser, where a bigger disc may never sit on a smaller one.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "logic",
+      "classic",
+      "phaser"
+    ],
+    "repo": "https://github.com/pr0mming/TowerHanoi",
+    "licence": "MIT",
+    "playUrl": "https://towerhanoi.pr0mming.dev",
+    "embed": true,
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "angry-aliens-phaser",
+    "title": "Angry Aliens",
+    "pitch": "Pull back a shot and knock the aliens off their towers.",
+    "description": "A physics puzzle in the style of Angry Birds, built with Phaser 3 and Matter.js.",
+    "genre": "Puzzle",
+    "tags": [
+      "physics",
+      "slingshot",
+      "puzzle",
+      "phaser"
+    ],
+    "repo": "https://github.com/feliperyba/angry-aliens-phaser",
+    "licence": "MIT",
+    "playUrl": "https://feliperyba.github.io/angry-aliens-phaser",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "superboar",
+    "title": "Super Boar",
+    "pitch": "Guide a boar through a small arcade challenge.",
+    "description": "A small arcade game about a boar, published to GitHub Pages.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "animal",
+      "browser",
+      "small"
+    ],
+    "repo": "https://github.com/mattonit/superboar",
+    "licence": "Unlicense",
+    "playUrl": "https://mattonit.github.io/superboar",
+    "embed": true,
+    "year": 2017,
+    "players": "single"
+  },
+  {
+    "slug": "elemental-rts",
+    "title": "Elemental RTS",
+    "pitch": "Build and command elemental units on a real-time battlefield.",
+    "description": "A real-time strategy experiment in PhaserJS, played on a single map with elemental units.",
+    "genre": "Strategy",
+    "tags": [
+      "rts",
+      "units",
+      "phaser",
+      "experiment"
+    ],
+    "repo": "https://github.com/seanmcn/Elemental-RTS",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://seanmcn.github.io/Elemental-RTS",
+    "embed": true,
+    "year": 2016,
+    "players": "single"
+  },
+  {
+    "slug": "snake",
+    "title": "Snake",
+    "pitch": "Eat, grow longer and do not bite your own tail.",
+    "description": "The classic snake game on a grid, written for the browser.",
+    "genre": "Action",
+    "tags": [
+      "snake",
+      "arcade",
+      "classic",
+      "grid"
+    ],
+    "repo": "https://github.com/addiebart/snake",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://addiebart.net/snake",
+    "embed": true,
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "babybouncingballgame",
+    "title": "Baby Bouncing Ball",
+    "pitch": "Bounce a ball and keep it in play.",
+    "description": "A small bouncing ball game made for young children, played with one control.",
+    "genre": "Action",
+    "tags": [
+      "ball",
+      "kids",
+      "one-button",
+      "casual"
+    ],
+    "repo": "https://github.com/woutervanwijk/babybouncingballgame",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://woutervanwijk.github.io/babybouncingballgame",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "ld42-game",
+    "title": "No More Space",
+    "pitch": "Destroy everything before the screen runs out of room.",
+    "description": "A Ludum Dare 42 entry built on Phaser CE. The theme was running out of space, so keep clearing the field.",
+    "genre": "Action",
+    "tags": [
+      "game-jam",
+      "shooter",
+      "ld42",
+      "phaser"
+    ],
+    "repo": "https://github.com/aglitchman/ld42-game",
+    "licence": "MIT",
+    "playUrl": "https://glitchman.itch.io/ld42-game",
+    "embed": false,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "slash-out",
+    "title": "Slash Out",
+    "pitch": "Cut through whatever comes at you and keep going.",
+    "description": "A small arcade slashing game published to Vercel.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "slashing",
+      "browser",
+      "small"
+    ],
+    "repo": "https://github.com/Vulpy-Labs/slash-out",
+    "licence": "MIT",
+    "playUrl": "https://slash-out-topaz.vercel.app",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "luna-adventures",
+    "title": "Luna Adventures",
+    "pitch": "Guide a pug through procedurally built platform levels.",
+    "description": "A cute 2D platformer about a pug trying to reach her human, with levels generated as you go.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "procedural",
+      "dog",
+      "cute"
+    ],
+    "repo": "https://github.com/xnt/luna-adventures",
+    "licence": "MIT",
+    "playUrl": "https://xnt.github.io/luna-adventures",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "bye-bye-alien",
+    "title": "Bye Bye Alien",
+    "pitch": "Shoot the invading aliens before they reach you.",
+    "description": "A 2D space shooter built with Phaser 3 and TypeScript.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "space",
+      "aliens",
+      "phaser"
+    ],
+    "repo": "https://github.com/xnt/bye-bye-alien",
+    "licence": "MIT",
+    "playUrl": "https://xnt.github.io/bye-bye-alien",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "cut-the-string",
+    "title": "Cut the String",
+    "pitch": "Thread a catheter through vessels without touching the wall.",
+    "description": "A browser game about minimally invasive vascular surgery: steer the tool through a narrow vessel.",
+    "genre": "Simulation",
+    "tags": [
+      "surgery",
+      "medical",
+      "skill",
+      "serious-game"
+    ],
+    "repo": "https://github.com/SciKit-Surgery/cut-the-string",
+    "licence": "BSD-3-Clause",
+    "playUrl": "https://scikit-surgery.github.io/cut-the-string",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "phaser-1942-clone",
+    "title": "1942 Clone",
+    "pitch": "Fly a WWII plane through waves of enemy aircraft.",
+    "description": "A Phaser remake of the arcade shoot-em-up 1942, with vertical scrolling and enemy waves.",
+    "genre": "Action",
+    "tags": [
+      "shoot-em-up",
+      "arcade",
+      "planes",
+      "remake"
+    ],
+    "repo": "https://github.com/CodeWritingCow/phaser-1942-clone",
+    "licence": "MIT",
+    "playUrl": "https://codewritingcow.github.io/phaser-1942-clone",
+    "embed": true,
+    "year": 2016,
+    "players": "single"
+  },
+  {
+    "slug": "thearrowgame",
+    "title": "The Arrow Game",
+    "pitch": "Out-shoot the other players in a fast arrow duel.",
+    "description": "A 2D multiplayer web game where players shoot arrows at each other in short, fast rounds.",
+    "genre": "Action",
+    "tags": [
+      "multiplayer",
+      "arrows",
+      "arena",
+      "pvp"
+    ],
+    "repo": "https://github.com/FullStack-Academy-Gamers/TheArrowGame",
+    "licence": "MIT",
+    "playUrl": "https://the-arrow-game-1bbc9552076c.herokuapp.com",
+    "embed": true,
+    "year": 2024,
+    "players": "multi"
+  },
+  {
+    "slug": "platformgame",
+    "title": "Phaser Platform Game",
+    "pitch": "Run and jump across a Phaser platform level.",
+    "description": "A small platform game made with Phaser 3, with a scrolling level to cross.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "phaser",
+      "jumping",
+      "levels"
+    ],
+    "repo": "https://github.com/ncpleslie/PlatformGame",
+    "licence": "MIT",
+    "playUrl": "https://ncpleslie.github.io/PlatformGame",
+    "embed": true,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "mi-game",
+    "title": "Pizza Delivery",
+    "pitch": "Deliver pizzas before the clock runs out.",
+    "description": "A little browser game made with Phaser 3 for a game jam, about delivering pizzas.",
+    "genre": "Action",
+    "tags": [
+      "game-jam",
+      "pizza",
+      "phaser",
+      "small"
+    ],
+    "repo": "https://github.com/Hamschter-HSB/mi-game",
+    "licence": "MIT",
+    "playUrl": "https://hamschter-hsb.itch.io/pizzadelivery",
+    "embed": false,
+    "year": 2025,
+    "players": "single"
+  },
+  {
+    "slug": "space-dude-platformer",
+    "title": "Space Dude",
+    "pitch": "Jump a small spaceman through a platform course.",
+    "description": "A simple platformer built with Phaser 3.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "space",
+      "phaser",
+      "small"
+    ],
+    "repo": "https://github.com/tariq-k-dev/Space-Dude-Platformer",
+    "licence": "MIT",
+    "playUrl": "https://tariq-k-dev.github.io/Space-Dude-Platformer",
+    "embed": true,
+    "year": 2025,
+    "players": "single"
+  },
+  {
+    "slug": "burger-burner-deluxe",
+    "title": "Burger Burner Deluxe",
+    "pitch": "Cook burgers without burning the order.",
+    "description": "A remake of an older burger cooking game, published on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "cooking",
+      "arcade",
+      "remake",
+      "itch"
+    ],
+    "repo": "https://github.com/jstamant/burger-burner-deluxe",
+    "licence": "MIT",
+    "playUrl": "https://jstamant.itch.io/burger-burner",
+    "embed": false,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "dust-baron",
+    "title": "Dust Baron",
+    "pitch": "Mine a post-apocalyptic desert and watch the numbers grow.",
+    "description": "An idle miner set in a post-apocalyptic desert, built with Phaser 4, Vite and TypeScript.",
+    "genre": "Idle",
+    "tags": [
+      "idle",
+      "mining",
+      "desert",
+      "incremental"
+    ],
+    "repo": "https://github.com/harukats/dust-baron",
+    "licence": "MIT",
+    "playUrl": "https://harukats.github.io/dust-baron",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "sticks-farcade-game",
+    "title": "Sticks",
+    "pitch": "Match the colours fast in this arcade reflex game.",
+    "description": "A fast colour-matching arcade game built with Phaser and TypeScript, hosted on Farcade.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "colour",
+      "reflex",
+      "phaser"
+    ],
+    "repo": "https://github.com/mrpapawheelie/sticks-farcade-game",
+    "licence": "MIT",
+    "playUrl": "https://app.farcade.ai?gameId=qLQRPw4PFA3Y",
+    "embed": true,
+    "year": 2025,
+    "players": "single"
+  },
+  {
+    "slug": "tang-soo-do",
+    "title": "Tang-Soo Do",
+    "pitch": "Trade blows in a one-on-one fighter demo.",
+    "description": "A demo 1v1 fighting game made with Spritulus.",
+    "genre": "Action",
+    "tags": [
+      "fighting",
+      "1v1",
+      "demo",
+      "sprites"
+    ],
+    "repo": "https://github.com/Spritulus/tang-soo-do",
+    "licence": "CC0-1.0",
+    "playUrl": "https://spritulus.com/games/2",
+    "embed": true,
+    "year": 2026,
+    "players": "multi"
+  }
+]

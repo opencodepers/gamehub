@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import links from '../../data/links.json';
 import { games } from '../lib/catalogue';
 import { href } from '../lib/router';
 
@@ -40,6 +41,10 @@ export function AboutPage() {
             GameHub lists free games that are open source and run in a browser. Each entry links to the
             project&apos;s own web build and to its source repository. Nothing here is hosted by GameHub: the
             games load from the sites their makers publish.
+          </p>
+          <p>
+            Links last checked on {new Date(links.checkedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
+            : {links.live} of {links.total} play pages answered. The check runs from <code>tools/check/links.mjs</code>.
           </p>
           <p>
             The catalogue code is MIT licensed. The games are not: each one keeps its own licence, shown

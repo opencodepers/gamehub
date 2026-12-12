@@ -1,15 +1,18 @@
 import type { Game } from '../types';
-import { useInfiniteList } from '../hooks/useInfiniteList';
+import { useVirtualGrid } from '../hooks/useVirtualGrid';
 import { GameCard } from './GameCard';
 
 interface Props {
   games: Game[];
-  pageSize?: number;
   emptyText?: string;
 }
 
-export function GameGrid({ games, pageSize, emptyText = 'No games match those filters.' }: Props) {
-  const { visible, hasMore, loading, sentinelRef } = useInfiniteList(games, pageSize);
+/**
+ * Windowed grid. Only the cards near the viewport are mounted, so 500 games
+ * cost about the same DOM as 20.
+ */
+export function GameGrid({ games, emptyText = 'No games match those filters.' }: Props) {
+  const { visible, containerRef, padTop, padBottom, first, shown, total } = useVirtualGrid(games);
 
   if (games.length === 0) {
     return (
@@ -22,30 +25,19 @@ export function GameGrid({ games, pageSize, emptyText = 'No games match those fi
 
   return (
     <>
-      <div className="grid">
-        {visible.map((game) => (
-          <GameCard key={game.slug} game={game} />
-        ))}
+      <div className="grid-window" ref={containerRef}>
+        <div className="grid-pad" style={{ height: padTop }} aria-hidden="true" />
+        <div className="grid">
+          {visible.map((game) => (
+            <GameCard key={game.slug} game={game} />
+          ))}
+        </div>
+        <div className="grid-pad" style={{ height: padBottom }} aria-hidden="true" />
       </div>
-
-      {hasMore && (
-        <>
-          <div ref={sentinelRef} className="sentinel" aria-hidden="true" />
-          <div className="loading-row" aria-hidden="true">
-            <div className="skeleton" />
-            <div className="skeleton" />
-            <div className="skeleton" />
-            <div className="skeleton" />
-          </div>
-          <p className="end-note" aria-live="polite">
-            {loading ? 'Loading more games…' : `${games.length - visible.length} more games below`}
-          </p>
-        </>
-      )}
-
-      {!hasMore && (
-        <p className="end-note">That is all {games.length} games for now. More arrive every week.</p>
-      )}
+      <p className="end-note" aria-live="polite">
+        {total} games · showing {first}–{Math.min(first + shown - 1, total)}
+        {padBottom > 0 ? ' · scroll for more' : ' · that is all of them'}
+      </p>
     </>
   );
 }

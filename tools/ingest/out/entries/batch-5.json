@@ -1,0 +1,857 @@
+[
+  {
+    "slug": "stolen-sword",
+    "title": "Stolen Sword",
+    "pitch": "Take the sword back with one finger and a lot of jumping.",
+    "description": "A one-finger action platformer made for js13kGames 2020: tap to run and jump through short levels to recover a stolen sword.",
+    "genre": "Platformer",
+    "tags": [
+      "one button",
+      "platformer",
+      "js13k",
+      "pixel"
+    ],
+    "repo": "https://github.com/chiaogu/stolen-sword",
+    "licence": "MIT",
+    "playUrl": "https://chiaogu.github.io/stolen-sword",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-2020",
+    "title": "Island Not Found",
+    "pitch": "Walk a small island that keeps giving you a 404.",
+    "description": "A js13kGames 2020 entry about a missing island, built to the 13 kilobyte limit and playable in one page.",
+    "genre": "Puzzle",
+    "tags": [
+      "js13k",
+      "exploration",
+      "minimal",
+      "browser"
+    ],
+    "repo": "https://github.com/SalvatorePreviti/js13k-2020",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/entries/island-not-found",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-callisto",
+    "title": "The Adventures of Captain Callisto",
+    "pitch": "Fly a small captain through a thirteen kilobyte space trip.",
+    "description": "A js13kGames 2021 entry about Captain Callisto, written to the competition size limit for the browser.",
+    "genre": "Action",
+    "tags": [
+      "js13k",
+      "space",
+      "arcade",
+      "small"
+    ],
+    "repo": "https://github.com/codyebberson/js13k-callisto",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2021/games/the-adventures-of-captain-callisto",
+    "embed": true,
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "jurassic-nursery",
+    "title": "Jurassic Nursery",
+    "pitch": "Pet and feed a small triceratops.",
+    "description": "A gentle js13kGames entry about keeping a baby triceratops happy: pet it, feed it lettuce and watch it grow.",
+    "genre": "Simulation",
+    "tags": [
+      "pet",
+      "dinosaur",
+      "js13k",
+      "cozy"
+    ],
+    "repo": "https://github.com/Platane/jurassic-nursery",
+    "licence": "MIT",
+    "playUrl": "https://platane.github.io/jurassic-nursery",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "super2023",
+    "title": "Super Castle Game",
+    "pitch": "Raise the fortress of the mind, one room at a time.",
+    "description": "A small castle game made as a 2023 jam entry, with the fortress of the mind as its setting.",
+    "genre": "Strategy",
+    "tags": [
+      "castle",
+      "jam",
+      "small",
+      "pixel"
+    ],
+    "repo": "https://github.com/mvasilkov/super2023",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://reirei.neocities.org",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-phantomicus",
+    "title": "Phantomicus",
+    "pitch": "A thirteen kilobyte ghost story you play.",
+    "description": "A js13kGames 2024 entry, built for the competition's 13 kilobyte limit and played in the browser.",
+    "genre": "Action",
+    "tags": [
+      "js13k",
+      "ghost",
+      "arcade",
+      "small"
+    ],
+    "repo": "https://github.com/codyebberson/js13k-phantomicus",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2024/games/phantomicus",
+    "embed": true,
+    "year": 2024,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-jewelsback",
+    "title": "Jewels Back",
+    "pitch": "Match three jewels and take the board back.",
+    "description": "A match-three puzzle made for js13kGames 2019, with the whole game inside thirteen kilobytes.",
+    "genre": "Puzzle",
+    "tags": [
+      "match 3",
+      "js13k",
+      "puzzle",
+      "casual"
+    ],
+    "repo": "https://github.com/ErickPetru/js13k-jewelsback",
+    "licence": "MIT",
+    "playUrl": "https://erickpetru.github.io/js13k-jewelsback",
+    "embed": true,
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "tanky-mc-tankface",
+    "title": "Tanky McTankface",
+    "pitch": "Drive a tank and clear the arena before it clears you.",
+    "description": "A js13kGames 2019 tank game written in TypeScript, placed sixtieth of 217 entries.",
+    "genre": "Action",
+    "tags": [
+      "tank",
+      "arena",
+      "js13k",
+      "arcade"
+    ],
+    "repo": "https://github.com/FrederikP/tanky-mc-tankface",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/entries/tanky-mctankface",
+    "embed": true,
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "flour-oh-flour",
+    "title": "Flour Oh Flour",
+    "pitch": "Reap wheat, mill flour and live the farm life.",
+    "description": "A small farm game made for the 2020 js13kGames competition: harvest wheat, gather flour and keep the farm running.",
+    "genre": "Simulation",
+    "tags": [
+      "farming",
+      "js13k",
+      "cozy",
+      "wheat"
+    ],
+    "repo": "https://github.com/Platane/flour-oh-flour",
+    "licence": "MIT",
+    "playUrl": "https://platane.github.io/flour-oh-flour",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "pew-pew",
+    "title": "Pew-Pew",
+    "pitch": "Shoot in eight directions in a game under thirteen kilobytes.",
+    "description": "A two-dimensional shooter squeezed under the 13 kilobyte js13kGames limit, played in the browser.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "js13k",
+      "arcade",
+      "retro"
+    ],
+    "repo": "https://github.com/FR0ST1N/Pew-Pew",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://fr0st1n.github.io/Pew-Pew",
+    "embed": true,
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "only-one-js13k",
+    "title": "Only One",
+    "pitch": "A 2023 jam game about having one of something.",
+    "description": "A js13kGames 2023 competition entry, hosted on itch.io and built to the 13 kilobyte limit.",
+    "genre": "Puzzle",
+    "tags": [
+      "js13k",
+      "jam",
+      "small",
+      "itch"
+    ],
+    "repo": "https://github.com/cemalgnlts/only-one-js13k",
+    "licence": "MIT",
+    "playUrl": "https://cemalgnlts.itch.io/only-one",
+    "embed": false,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "wifihunt",
+    "title": "WiFiHunt",
+    "pitch": "Hunt for signal in a 2018 jam entry.",
+    "description": "A js13kGames 2018 entry with the game held inside thirteen kilobytes of JavaScript.",
+    "genre": "Action",
+    "tags": [
+      "js13k",
+      "jam",
+      "arcade",
+      "small"
+    ],
+    "repo": "https://github.com/shreyasminocha/WiFiHunt",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://js13kgames.com/entries/wifihunt",
+    "embed": true,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "pronto",
+    "title": "Pronto",
+    "pitch": "React as fast as you can when the light changes.",
+    "description": "A reaction game made for js13kGames 2018: the score is how quickly you answer the signal.",
+    "genre": "Action",
+    "tags": [
+      "reaction",
+      "js13k",
+      "speed",
+      "minimal"
+    ],
+    "repo": "https://github.com/markusfisch/Pronto",
+    "licence": "Unlicense",
+    "playUrl": "https://pronto.markusfisch.de",
+    "embed": true,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-2022-death",
+    "title": "JS13K 2022: Death",
+    "pitch": "A tiny game on the 2022 theme, death.",
+    "description": "A js13kGames 2022 competition entry built to the thirteen kilobyte limit, placed thirty-eighth of 151.",
+    "genre": "Action",
+    "tags": [
+      "js13k",
+      "jam",
+      "small",
+      "arcade"
+    ],
+    "repo": "https://github.com/sebadorn/js13k-2022-death",
+    "licence": "MIT",
+    "playUrl": "https://sebadorn.github.io/js13k-2022-death",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "broken-bounty",
+    "title": "Broken Bounty",
+    "pitch": "Hunt robots for the bounty on their heads.",
+    "description": "A robot bounty hunting game for the browser, published as a static build you can play in the tab.",
+    "genre": "Action",
+    "tags": [
+      "robots",
+      "bounty",
+      "arcade",
+      "indie"
+    ],
+    "repo": "https://github.com/Costava/broken-bounty",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://costava.github.io/broken-bounty/dist",
+    "embed": true,
+    "year": 2016,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-2020-404",
+    "title": "JS13K 2020: 404",
+    "pitch": "A tiny game built on the 2020 theme, a missing page.",
+    "description": "A js13kGames 2020 entry that takes the 404 theme and fits the whole game into thirteen kilobytes.",
+    "genre": "Puzzle",
+    "tags": [
+      "js13k",
+      "jam",
+      "small",
+      "minimal"
+    ],
+    "repo": "https://github.com/sebadorn/js13k-2020-404",
+    "licence": "MIT",
+    "playUrl": "https://sebadorn.github.io/js13k-2020-404",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "humwinanddarbold",
+    "title": "Humwin and Darbold",
+    "pitch": "An action adventure in thirteen kilobytes.",
+    "description": "A two-character action adventure made for js13kGames 2021 and played in the browser.",
+    "genre": "Action",
+    "tags": [
+      "adventure",
+      "js13k",
+      "pixel",
+      "small"
+    ],
+    "repo": "https://github.com/markusfisch/HumwinAndDarbold",
+    "licence": "Unlicense",
+    "playUrl": "https://hhsw.de/sites/humwin",
+    "embed": true,
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "bittrip-js13kgame",
+    "title": "BitTrip",
+    "pitch": "Run the endless track and jump the holes.",
+    "description": "A tiny endless runner written for the 2018 js13kGames competition: stay on the track for as long as you can.",
+    "genre": "Action",
+    "tags": [
+      "endless runner",
+      "js13k",
+      "arcade",
+      "one button"
+    ],
+    "repo": "https://github.com/kkjdaniel/bittrip-js13kgame",
+    "licence": "MIT",
+    "playUrl": "https://2018.js13kgames.com/entries/bittrip",
+    "embed": true,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "laundry-in-debt",
+    "title": "Laundry in Debt",
+    "pitch": "Run a laundry that owes more than it earns.",
+    "description": "A js13kGames 2024 submission about keeping a laundry afloat while the debt grows.",
+    "genre": "Simulation",
+    "tags": [
+      "management",
+      "js13k",
+      "money",
+      "small"
+    ],
+    "repo": "https://github.com/kucingkode/laundry-in-debt",
+    "licence": "MIT",
+    "playUrl": "https://dev.js13kgames.com/2024/games/laundry-in-debt",
+    "embed": true,
+    "year": 2024,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-2024",
+    "title": "13 Hours",
+    "pitch": "Thirteen hours to finish a thirteen kilobyte game.",
+    "description": "A js13kGames 2024 entry, built for the competition and published as a web build that runs in one tab.",
+    "genre": "Puzzle",
+    "tags": [
+      "js13k",
+      "time",
+      "jam",
+      "small"
+    ],
+    "repo": "https://github.com/Jorger/js13k-2024",
+    "licence": "MIT",
+    "playUrl": "https://js13k-2024-two.vercel.app",
+    "embed": true,
+    "year": 2024,
+    "players": "single"
+  },
+  {
+    "slug": "red-billion",
+    "title": "Red Billion",
+    "pitch": "A small red world, a billion things to do in it.",
+    "description": "A js13kGames 2020 game with the whole world inside thirteen kilobytes of code.",
+    "genre": "Action",
+    "tags": [
+      "js13k",
+      "jam",
+      "small",
+      "arcade"
+    ],
+    "repo": "https://github.com/Costava/red-billion",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://costava.github.io/red-billion",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-13th-century",
+    "title": "Meandering Medieval Merchant",
+    "pitch": "Trade your way across a thirteenth century map.",
+    "description": "A js13kGames 2023 entry on the 13th century theme: a merchant travels and trades in a game under thirteen kilobytes.",
+    "genre": "Strategy",
+    "tags": [
+      "trading",
+      "medieval",
+      "js13k",
+      "small"
+    ],
+    "repo": "https://github.com/lcapps-luke/js13k-13th-century",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2023/games/meandering-medieval-merchant",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "escape-from-death-hole",
+    "title": "Escape from Death Hole",
+    "pitch": "Get out of a hole that wants to keep you.",
+    "description": "A js13kGames 2022 entry by Santi Herranz, played in the browser and fitted into thirteen kilobytes.",
+    "genre": "Action",
+    "tags": [
+      "escape",
+      "js13k",
+      "arcade",
+      "pixel"
+    ],
+    "repo": "https://github.com/js13kGames/escape-from-death-hole",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2022/games/escape-from-death-hole",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-space",
+    "title": "Solar Defence",
+    "pitch": "Hold the line against what comes out of the dark.",
+    "description": "A js13kGames 2021 space entry, built to the thirteen kilobyte limit and played in the browser.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "defence",
+      "js13k",
+      "arcade"
+    ],
+    "repo": "https://github.com/lcapps-luke/js13k-space",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2021/games/solar-defence",
+    "embed": true,
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "rainbow-drift",
+    "title": "Rainbow Drift",
+    "pitch": "Drift a clay unicorn kart around the track.",
+    "description": "A tiny clay-styled kart game made for js13kGames 2026, with drifting as the whole idea.",
+    "genre": "Action",
+    "tags": [
+      "racing",
+      "drifting",
+      "js13k",
+      "clay"
+    ],
+    "repo": "https://github.com/AndreaGriffiths11/rainbow-drift",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://andreagriffiths11.github.io/rainbow-drift/game",
+    "embed": true,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "js13k2023",
+    "title": "The Mongol Horde",
+    "pitch": "Command a horde in a thirteen kilobyte game.",
+    "description": "A js13kGames 2023 entry about the Mongol Horde, played in the browser.",
+    "genre": "Strategy",
+    "tags": [
+      "history",
+      "js13k",
+      "strategy",
+      "small"
+    ],
+    "repo": "https://github.com/reece-bennett/js13k2023",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/entries/the-mongol-horde",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "js13kgames2018stormofchaos",
+    "title": "Storm of Chaos",
+    "pitch": "Fight turn by turn through a chaos court.",
+    "description": "A turn-based role-playing game for js13kGames 2018, based on the Courts of Chaos from Roger Zelazny's books.",
+    "genre": "RPG",
+    "tags": [
+      "turn based",
+      "fantasy",
+      "js13k",
+      "story"
+    ],
+    "repo": "https://github.com/foumart/JS.13kGames.2018_StormOfChaos",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://www.foumartgames.com/games/StormOfChaos",
+    "embed": true,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "space-saver",
+    "title": "Space Saver",
+    "pitch": "Save what you can in a small patch of space.",
+    "description": "A js13kGames 2021 entry by Ripter, built to the competition size limit and played in the browser.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "js13k",
+      "arcade",
+      "small"
+    ],
+    "repo": "https://github.com/js13kGames/space-saver",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2021/games/space-saver",
+    "embed": true,
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-2021",
+    "title": "Blob",
+    "pitch": "Watch a pretty blob simulation drift about.",
+    "description": "A js13kGames 2021 entry that is more simulation than game: a soft blob world drawn in the browser.",
+    "genre": "Simulation",
+    "tags": [
+      "simulation",
+      "blob",
+      "js13k",
+      "toy"
+    ],
+    "repo": "https://github.com/Platane/js13k-2021",
+    "licence": "MIT",
+    "playUrl": "https://platane.github.io/js13k-2021/index.html",
+    "embed": true,
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "robo-galactic-shooter",
+    "title": "Robo Galactic Shooter",
+    "pitch": "Fly a robot ship and shoot through the galaxy.",
+    "description": "A retro shooter written in TypeScript on HTML5 canvas, with sprite art and sound effects in a small build.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "retro",
+      "space",
+      "canvas"
+    ],
+    "repo": "https://github.com/AshBardhan/robo-galactic-shooter",
+    "licence": "MIT",
+    "playUrl": "https://robo-galactic-shooter.netlify.app",
+    "embed": true,
+    "year": 2018,
+    "players": "single"
+  },
+  {
+    "slug": "reapers",
+    "title": "The Reapers: Tournament of Destiny",
+    "pitch": "Fight your way through a tournament of destiny.",
+    "description": "A browser fighting game made for the js13kGames 2022 competition, with rounds of one-on-one combat.",
+    "genre": "Action",
+    "tags": [
+      "fighting",
+      "js13k",
+      "tournament",
+      "arcade"
+    ],
+    "repo": "https://github.com/karjona/reapers",
+    "licence": "Apache-2.0",
+    "playUrl": "https://karjona.github.io/reapers",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "js13kgames2020winwin",
+    "title": "WinWin",
+    "pitch": "A 2020 jam game where everybody can win.",
+    "description": "A js13kGames 2020 submission built to the thirteen kilobyte limit and played in the browser.",
+    "genre": "Puzzle",
+    "tags": [
+      "js13k",
+      "jam",
+      "small",
+      "minimal"
+    ],
+    "repo": "https://github.com/foumart/JS.13kGames.2020_WinWin",
+    "licence": "MIT",
+    "playUrl": "https://www.foumartgames.com/games/WinWin",
+    "embed": true,
+    "year": 2020,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-2023-13th-century",
+    "title": "JS13K 2023: 13th Century",
+    "pitch": "A small game set in the thirteenth century.",
+    "description": "A js13kGames 2023 competition entry on the 13th century theme, placed fifty-sixth of 146.",
+    "genre": "Strategy",
+    "tags": [
+      "js13k",
+      "medieval",
+      "jam",
+      "small"
+    ],
+    "repo": "https://github.com/sebadorn/js13k-2023-13th-century",
+    "licence": "MIT",
+    "playUrl": "https://sebadorn.github.io/js13k-2023-13th-century",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "starlink-13kb-game",
+    "title": "Starlink",
+    "pitch": "Link the stars in a thirteen kilobyte game.",
+    "description": "A js13kGames 2021 entry by Will Gittens, built for the competition's size limit.",
+    "genre": "Puzzle",
+    "tags": [
+      "space",
+      "js13k",
+      "puzzle",
+      "small"
+    ],
+    "repo": "https://github.com/js13kGames/starlink-13kb-game",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://js13kgames.com/2021/games/starlink-13kb-game",
+    "embed": true,
+    "year": 2021,
+    "players": "single"
+  },
+  {
+    "slug": "tide-of-the-templars",
+    "title": "Tide of the Templars",
+    "pitch": "Hold back the tide with a band of templars.",
+    "description": "A js13kGames 2023 entry by Veronika and Alberto, with knights facing a incoming tide.",
+    "genre": "Strategy",
+    "tags": [
+      "knights",
+      "js13k",
+      "defence",
+      "pixel"
+    ],
+    "repo": "https://github.com/js13kGames/tide-of-the-templars",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2023/games/tide-of-the-templars",
+    "embed": true,
+    "year": 2023,
+    "players": "single"
+  },
+  {
+    "slug": "hornbound",
+    "title": "Hornbound",
+    "pitch": "A small horned adventure from the 2026 jam.",
+    "description": "A js13kGames 2026 jam entry, played in the browser in a single page.",
+    "genre": "Platformer",
+    "tags": [
+      "js13k",
+      "jam",
+      "adventure",
+      "small"
+    ],
+    "repo": "https://github.com/goldenratio/hornbound",
+    "licence": "Zlib",
+    "playUrl": "https://labrat.mobi/games/hornbound",
+    "embed": false,
+    "year": 2026,
+    "players": "single"
+  },
+  {
+    "slug": "boingkat",
+    "title": "Boing Kat",
+    "pitch": "Bounce a cat through a 2025 jam game.",
+    "description": "A js13kGames 2025 entry about a bouncing cat, played in the browser.",
+    "genre": "Platformer",
+    "tags": [
+      "cat",
+      "bounce",
+      "js13k",
+      "arcade"
+    ],
+    "repo": "https://github.com/makeclassicgames/BoingKat",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2025/games/boing-kat",
+    "embed": true,
+    "year": 2025,
+    "players": "single"
+  },
+  {
+    "slug": "norman-the-necromancer",
+    "title": "Norman the Necromancer",
+    "pitch": "Raise the dead as a small, tired necromancer.",
+    "description": "A js13kGames 2022 entry about Norman, a necromancer working through the theme of death.",
+    "genre": "Action",
+    "tags": [
+      "necromancer",
+      "js13k",
+      "pixel",
+      "humour"
+    ],
+    "repo": "https://github.com/danprince/norman-the-necromancer",
+    "licence": "Unlicense",
+    "playUrl": "https://norman-the-necromancer.netlify.app",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-death",
+    "title": "Death Game",
+    "pitch": "A thirteen kilobyte game about dying.",
+    "description": "A js13kGames 2022 entry on the theme of death, built to the competition size limit.",
+    "genre": "Action",
+    "tags": [
+      "js13k",
+      "death",
+      "arcade",
+      "small"
+    ],
+    "repo": "https://github.com/lcapps-luke/js13k-death",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/entries/death-game",
+    "embed": true,
+    "year": 2022,
+    "players": "single"
+  },
+  {
+    "slug": "cat-shooter",
+    "title": "Cat Shooter",
+    "pitch": "Shoot your way through catacombs as a cat.",
+    "description": "A tiny 3D horror shooter made for js13kGames 2025, with a director's cut that adds levels and weapons.",
+    "genre": "Action",
+    "tags": [
+      "horror",
+      "3d",
+      "shooter",
+      "js13k"
+    ],
+    "repo": "https://github.com/dkozhukhar/cat-shooter",
+    "licence": "MIT",
+    "playUrl": "https://cat-shooter.vercel.app",
+    "embed": true,
+    "year": 2025,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-glitch",
+    "title": "Glitchformer",
+    "pitch": "A 2016 jam game that glitches as you play.",
+    "description": "A js13kGames 2016 entry built to the thirteen kilobyte limit, played in the browser.",
+    "genre": "Puzzle",
+    "tags": [
+      "js13k",
+      "glitch",
+      "jam",
+      "small"
+    ],
+    "repo": "https://github.com/lcapps-luke/js13k-glitch",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2016/games/glitchformer",
+    "embed": true,
+    "year": 2016,
+    "players": "single"
+  },
+  {
+    "slug": "action-hero-academy-shooting-range",
+    "title": "Action Hero Academy Shooting Range",
+    "pitch": "Practise your aim at the hero academy range.",
+    "description": "A js13kGames 2019 shooting range game by Chris Hallberg, built to the thirteen kilobyte limit.",
+    "genre": "Action",
+    "tags": [
+      "shooting",
+      "js13k",
+      "target",
+      "arcade"
+    ],
+    "repo": "https://github.com/js13kGames/action-hero-academy-shooting-range",
+    "licence": "MIT",
+    "playUrl": "https://js13kgames.com/2019/games/action-hero-academy-shooting-range",
+    "embed": true,
+    "year": 2019,
+    "players": "single"
+  },
+  {
+    "slug": "byte-armada",
+    "title": "Byte Armada",
+    "pitch": "Command a small fleet in a 2025 jam game.",
+    "description": "A js13kGames 2025 entry by Bacione, built for the competition and played in the browser.",
+    "genre": "Strategy",
+    "tags": [
+      "fleet",
+      "js13k",
+      "jam",
+      "small"
+    ],
+    "repo": "https://github.com/js13kGames/byte-armada",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://js13kgames.com/2025/games/byte-armada",
+    "embed": true,
+    "year": 2025,
+    "players": "single"
+  },
+  {
+    "slug": "js13k-2025-black-cat",
+    "title": "Black Cat",
+    "pitch": "Cross the road as a black cat, if you dare.",
+    "description": "A js13kGames 2025 entry on the black cat theme, placed thirty-second of 176 and built in thirteen kilobytes.",
+    "genre": "Action",
+    "tags": [
+      "cat",
+      "js13k",
+      "arcade",
+      "small"
+    ],
+    "repo": "https://github.com/sebadorn/js13k-2025-black-cat",
+    "licence": "MIT",
+    "playUrl": "https://sebadorn.github.io/js13k-2025-black-cat",
+    "embed": true,
+    "year": 2025,
+    "players": "single"
+  },
+  {
+    "slug": "js13kgames2021inascent",
+    "title": "in ASCENT",
+    "pitch": "Explore space in a turn on the 2021 theme.",
+    "description": "A space exploration simulation made for js13kGames 2021, with the whole game in thirteen kilobytes.",
+    "genre": "Simulation",
+    "tags": [
+      "space",
+      "exploration",
+      "js13k",
+      "simulation"
+    ],
+    "repo": "https://github.com/foumart/JS.13kGames.2021_inAscent",
+    "licence": "MIT",
+    "playUrl": "https://www.foumartgames.com/games/inAscent",
+    "embed": true,
+    "year": 2021,
+    "players": "single"
+  }
+]
