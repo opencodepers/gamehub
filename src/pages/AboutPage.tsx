@@ -12,6 +12,7 @@ const BUCKET_LABEL: Record<string, string> = {
   'blocked by a consent wall': 'sit behind a consent wall',
   'no canvas': 'show no game canvas',
   'only a link out': 'only link out to the game',
+  'no usable frame': 'show a drawn card, not a screenshot',
 };
 
 export function AboutPage() {

@@ -1,6 +1,8 @@
 import screens from '../../data/screens.json';
 
-export type ScreenStatus = 'ok' | 'recaptured' | 'menu';
+export type ScreenStatus = 'ok' | 'recaptured' | 'placeholder' | 'menu';
+
+const SHOWN = new Set<ScreenStatus>(['ok', 'recaptured', 'placeholder']);
 
 type Row = { slug: string; status: string; reason: string };
 
@@ -8,13 +10,14 @@ const bySlug = new Map((screens as Row[]).map((row) => [row.slug, row]));
 
 /**
  * How the card for this game should look. `ok` and `recaptured` have a shot
- * that shows the play field. `menu` means the best shot is still a menu, so
- * the card shows the designed fallback tile instead of a misleading picture.
+ * that shows the play field, and `placeholder` has a drawn card with the game's
+ * initials. `menu` means the best shot is still a menu, so the card shows the
+ * designed fallback tile instead of a misleading picture.
  */
 export function screenStatus(slug: string): ScreenStatus {
   const row = bySlug.get(slug);
   if (!row) return 'menu';
-  return row.status === 'ok' || row.status === 'recaptured' ? row.status : 'menu';
+  return SHOWN.has(row.status as ScreenStatus) ? (row.status as ScreenStatus) : 'menu';
 }
 
 export function screenReason(slug: string): string {
@@ -32,6 +35,7 @@ export const MENU_BUCKETS = [
   'blocked by a consent wall',
   'no canvas',
   'only a link out',
+  'no usable frame',
 ] as const;
 
 export type MenuBucket = (typeof MENU_BUCKETS)[number];
@@ -42,6 +46,7 @@ const SHORT: MenuBucket[] = [
   'blocked by a consent wall',
   'no canvas',
   'only a link out',
+  'no usable frame',
 ];
 
 /** Fold any reviewed reason, short or hand-written, into one bucket. */
@@ -52,6 +57,7 @@ export function menuBucket(reason: string): MenuBucket {
     return 'loads forever';
   }
   if (/(consent|cookie|gdpr|sign-?up|age gate)/.test(text)) return 'blocked by a consent wall';
+  if (/(no usable frame|placeholder|no frame)/.test(text)) return 'no usable frame';
   if (/(no canvas|empty canvas|no board|nothing painted)/.test(text)) return 'no canvas';
   if (/(link out|store page|repository|itch\.io listing|download page)/.test(text)) return 'only a link out';
   return 'stays on a menu';

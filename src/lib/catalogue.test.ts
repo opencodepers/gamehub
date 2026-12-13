@@ -160,7 +160,7 @@ describe('catalogue', () => {
   it('has a local screenshot for every game with a real shot', () => {
     const shown = new Set(
       (screens as { slug: string; status: string }[])
-        .filter((row) => row.status === 'ok' || row.status === 'recaptured')
+        .filter((row) => row.status === 'ok' || row.status === 'recaptured' || row.status === 'placeholder')
         .map((row) => row.slug),
     );
     for (const game of games) {

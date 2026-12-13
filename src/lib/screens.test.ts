@@ -6,8 +6,9 @@ import { MENU_BUCKETS, menuBucket, screenStats } from './screens';
 /**
  * Every card must have a reviewed screenshot. `data/screens.json` records the
  * decision for each game: `ok` for a shot that shows the play field,
- * `recaptured` when a second shot after a start-button click did, and `menu`
- * when the best shot is still a menu, so the card shows the fallback tile.
+ * `recaptured` when a second shot after a start-button click did, `placeholder`
+ * for a drawn card where no usable frame or page image exists, and `menu` when
+ * the best shot is still a menu, so the card shows the fallback tile.
  *
  * A game is never removed because of its picture. The test fails only when a
  * live game has no row at all.
@@ -16,7 +17,7 @@ type Entry = { slug: string; status: string; reason: string };
 
 const rows = screens as Entry[];
 const byslug = new Map(rows.map((row) => [row.slug, row]));
-const LIVE = new Set(['ok', 'recaptured', 'menu']);
+const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {
@@ -66,8 +67,8 @@ describe('screenshot decisions', () => {
     }
     const count = (status: string) => rows.filter((row) => row.status === status).length;
     console.log(
-      `screens: ok ${count('ok')}, recaptured ${count('recaptured')}, menu ${count('menu')}`,
+      `screens: ok ${count('ok')}, recaptured ${count('recaptured')}, placeholder ${count('placeholder')}, menu ${count('menu')}`,
     );
-    expect(count('ok') + count('recaptured') + count('menu')).toBe(games.length);
+    expect(count('ok') + count('recaptured') + count('placeholder') + count('menu')).toBe(games.length);
   });
 });
