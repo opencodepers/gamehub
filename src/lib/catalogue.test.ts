@@ -1,4 +1,5 @@
 import { existsSync } from 'node:fs';
+import sharp from 'sharp';
 import { describe, expect, it } from 'vitest';
 import rawGames from '../../data/games.json';
 import rawScreens from '../../data/screens.json';
@@ -202,6 +203,17 @@ describe('catalogue', () => {
       // Games on the fallback tile have no picture on disk, and need none.
       if (!shown.has(game.slug)) continue;
       expect(existsSync(`public/${game.thumbnail}`), `${game.slug} has no screenshot`).toBe(true);
+    }
+  });
+
+  it('keeps every card picture wide enough to read', async () => {
+    const shown = (screens as { slug: string; status: string }[]).filter(
+      (row) => row.status === 'ok' || row.status === 'recaptured',
+    );
+    for (const row of shown) {
+      const meta = await sharp(`public/shots/${row.slug}.webp`).metadata();
+      expect(meta.format, row.slug).toBe('webp');
+      expect(meta.width ?? 0, `${row.slug} is narrower than 300 px`).toBeGreaterThanOrEqual(300);
     }
   });
 

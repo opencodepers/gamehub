@@ -12,11 +12,16 @@ import sharp from 'sharp';
 
 const LIMIT = Number((process.argv.find((a) => a.startsWith('--limit=')) ?? '--limit=120').split('=')[1]);
 const DRY = process.argv.includes('--dry');
+const SLUG_FILE = (process.argv.find((a) => a.startsWith('--slugs=')) ?? '').split('=')[1];
+const REPORT = 'tools/ingest/out/og-shots-report.json';
 const PROGRESS = 'tools/ingest/out/og-shots-progress.json';
 const SHOTS = 'public/shots';
-const MIN_WIDTH = 400;
-const MIN_BYTES = 50 * 1024;
-const BAD_NAME = /(logo|icon|favicon|avatar|sprite|badge|apple-touch|placeholder|banner|header|wordmark)/i;
+const MIN_WIDTH = 300;
+const MIN_BYTES = 20 * 1024;
+const BAD_NAME = /(logo|icon|favicon|avatar|sprite|badge|apple-touch|placeholder|banner|header|wordmark|social|card|cover|key-?art|promo|poster|screenshot-?placeholder)/i;
+// A host that only ever serves a made-up card: GitHub's own social image is the
+// repository name on a coloured field, and an avatar is a person, not a game.
+const BAD_HOST = /(opengraph\.githubassets\.com|avatars\.githubusercontent\.com|identicons\.github\.com|shields\.io|badgen\.net|img\.shields\.io|travis-ci\.org|codecov\.io|badge\.fury\.io)/i;
 
 const games = JSON.parse(fs.readFileSync('data/games.json', 'utf8'));
 const screens = JSON.parse(fs.readFileSync('data/screens.json', 'utf8'));
@@ -24,8 +29,12 @@ const progress = fs.existsSync(PROGRESS) ? JSON.parse(fs.readFileSync(PROGRESS, 
 const save = () => fs.writeFileSync(PROGRESS, `${JSON.stringify(progress, null, 1)}\n`);
 
 const rowBy = new Map(screens.map((row) => [row.slug, row]));
+const only = SLUG_FILE && fs.existsSync(SLUG_FILE)
+  ? new Set(JSON.parse(fs.readFileSync(SLUG_FILE, 'utf8')).map((row) => row.slug))
+  : null;
 const queue = games
   .filter((game) => rowBy.get(game.slug)?.status === 'menu' && !progress[game.slug])
+  .filter((game) => !only || only.has(game.slug))
   .slice(0, LIMIT);
 
 async function get(url, timeout = 12000) {
@@ -96,14 +105,22 @@ for (const game of queue) {
   let done = false;
   for (const url of candidates) {
     const fileName = url.split('/').pop()?.split('?')[0] ?? '';
+    if (BAD_HOST.test(url)) {
+      report.rejected.push({ slug: game.slug, why: 'social card or avatar', url });
+      continue;
+    }
     if (BAD_NAME.test(fileName)) {
-      report.rejected.push({ slug: game.slug, why: 'name', url });
+      report.rejected.push({ slug: game.slug, why: 'logo, badge or banner by name', url });
       continue;
     }
     const image = await get(url, 15000);
     if (!image) continue;
     if (image.body.length < MIN_BYTES) {
       report.tooSmall.push({ slug: game.slug, bytes: image.body.length });
+      continue;
+    }
+    if (!/^image\//i.test(image.type) || /svg/i.test(image.type)) {
+      report.rejected.push({ slug: game.slug, why: 'not a bitmap picture', url });
       continue;
     }
     const meta = await sharp(image.body, { pages: 1 })
@@ -121,7 +138,7 @@ for (const game of queue) {
     }
     if (!DRY) {
       fs.mkdirSync(SHOTS, { recursive: true });
-      await sharp(image.body, { pages: 1 }).resize(1280, 800, { fit: 'cover' }).webp({ quality: 82 }).toFile(`${SHOTS}/${game.slug}.webp`);
+      await sharp(image.body, { pages: 1 }).resize(1280, null, { withoutEnlargement: false }).webp({ quality: 82 }).toFile(`${SHOTS}/${game.slug}.webp`);
     }
     const row = rowBy.get(game.slug);
     row.status = 'recaptured';
@@ -142,6 +159,7 @@ for (const game of queue) {
 if (!DRY) {
   fs.writeFileSync('data/screens.json', `${JSON.stringify(screens, null, 2)}\n`);
 }
+if (!DRY) fs.writeFileSync(REPORT, `${JSON.stringify(report, null, 1)}\n`);
 const left = games.filter((game) => rowBy.get(game.slug)?.status === 'menu').length;
 console.log('pages tried', queue.length, 'fixed', report.fixed.length, 'no image', report.noImage.length);
 console.log('skipped small', report.tooSmall.length, 'skipped shape/name', report.rejected.length);

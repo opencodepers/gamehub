@@ -38,7 +38,18 @@ const candidates = fs.existsSync(CANDIDATES) ? JSON.parse(fs.readFileSync(CANDID
 const save = () => fs.writeFileSync(STATE, `${JSON.stringify(state, null, 1)}\n`);
 const saveCandidates = () => fs.writeFileSync(CANDIDATES, `${JSON.stringify(candidates, null, 1)}\n`);
 
-const drawn = games.filter((g) => rowBySlug.get(g.slug)?.status === 'placeholder' && !state[g.slug] && /^https:\/\/github\.com\//.test(g.repo));
+const WANT = (process.argv.find((a) => a.startsWith('--status=')) ?? '--status=placeholder').split('=')[1];
+const SLUG_FILE = (process.argv.find((a) => a.startsWith('--slugs=')) ?? '').split('=')[1];
+const only = SLUG_FILE && fs.existsSync(SLUG_FILE)
+  ? new Set(JSON.parse(fs.readFileSync(SLUG_FILE, 'utf8')).map((row) => row.slug))
+  : null;
+const drawn = games.filter(
+  (g) =>
+    rowBySlug.get(g.slug)?.status === WANT &&
+    !state[g.slug] &&
+    /^https:\/\/github\.com\//.test(g.repo) &&
+    (!only || only.has(g.slug)),
+);
 const queue = LIMIT ? drawn.slice(0, LIMIT) : drawn;
 
 async function get(url) {
@@ -118,7 +129,7 @@ async function evaluate(href) {
   if (!meta || !meta.width || !meta.height) return null;
   const aspect = meta.width / meta.height;
   if (meta.width < 480 || aspect < 1.2 || aspect > 2.4) return null;
-  const card = await sharp(got.body, { pages: 1 }).resize(880, 495, { fit: 'cover' }).webp({ quality: 84 }).toBuffer();
+  const card = await sharp(got.body, { pages: 1 }).resize(1280, null).webp({ quality: 82 }).toBuffer();
   return { card, width: meta.width, height: meta.height, gif: /gif/i.test(got.type) || /\.gif($|\?)/i.test(href), aspect };
 }
 
