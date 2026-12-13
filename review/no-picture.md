@@ -378,3 +378,155 @@ the eye check or had no canvas.
 | `you-have-to-get-off-line` | title, menu, name entry, instructions or near-solid frame |
 | `youve-bot-mail` | no canvas |
 | `zero-distraction` | title, menu, name entry, instructions or near-solid frame |
+
+## Turn 5: 150-game pass with keyboard starts
+
+Captured on 2026-12-13. Before a still frame was refused, the runner pressed
+Space, then Enter, then clicked the canvas centre, then pressed ArrowDown and
+Enter, waiting about a second after each. These games still showed no play
+field, had no canvas or timed out.
+
+| Game | Why it has no picture |
+| --- | --- |
+| `1-13-am` | title, menu, instruction, story or near-solid frame |
+| `13-steps-to-escape` | menu, no key started it |
+| `13th-century-siege` | menu, no key started it |
+| `aargh-triskaideka-attacks` | title, menu, instruction, story or near-solid frame |
+| `adarkroom` | no canvas |
+| `age-of-ai` | no canvas |
+| `almojarife-game` | no canvas |
+| `an-http-story` | no canvas |
+| `assault-on-city-13` | menu, no key started it |
+| `aud13nd` | title, menu, instruction, story or near-solid frame |
+| `axiom` | no canvas |
+| `baghchal` | menu, no key started it |
+| `battle-city` | no canvas |
+| `belly-flop` | title, menu, instruction, story or near-solid frame |
+| `beltz` | title, menu, instruction, story or near-solid frame |
+| `blockninja` | title, menu, instruction, story or near-solid frame |
+| `boingkat` | no canvas |
+| `bomberman-js` | menu, no key started it |
+| `cadenza` | title, menu, instruction, story or near-solid frame |
+| `cant-find-the-page` | title, menu, instruction, story or near-solid frame |
+| `cathar` | title, menu, instruction, story or near-solid frame |
+| `chime-valley` | title, menu, instruction, story or near-solid frame |
+| `civis` | no canvas |
+| `cla-go` | timed out after 30 s |
+| `clash-of-space` | menu, no key started it |
+| `classic-pool-game` | menu, no key started it |
+| `clawz` | title, menu, instruction, story or near-solid frame |
+| `clickerultimategithubio` | no canvas |
+| `cod-black-cat` | menu, no key started it |
+| `covid-fighters` | title, menu, instruction, story or near-solid frame |
+| `cursed-elevator` | title, menu, instruction, story or near-solid frame |
+| `darkline-paws` | no canvas |
+| `deep-space` | title, menu, instruction, story or near-solid frame |
+| `doom2d-forever` | no canvas |
+| `dragon-palm` | title, menu, instruction, story or near-solid frame |
+| `dust-baron` | menu, no key started it |
+| `dust2-web` | no canvas |
+| `exilium-the-fall-of-dominus` | menu, no key started it |
+| `feast-night` | menu, no key started it |
+| `filenotfound` | title, menu, instruction, story or near-solid frame |
+| `geoguessr-clone` | no canvas |
+| `glob2` | title, menu, instruction, story or near-solid frame |
+| `hall-humanite` | no canvas |
+| `hideandseek` | no canvas |
+| `html5platformer` | title, menu, instruction, story or near-solid frame |
+| `infernal-adolescence` | menu, no key started it |
+| `inside-cat` | title, menu, instruction, story or near-solid frame |
+| `javascript-tic-tac-toe-project` | no canvas |
+| `jewelsback` | no canvas |
+| `js13k-2020` | no canvas |
+| `js13k-2023-13th-century` | title, menu, instruction, story or near-solid frame |
+| `js13k-2024` | no canvas |
+| `js13k-glitch` | no canvas |
+| `keep-calm` | menu, no key started it |
+| `kings-valley-2` | title, menu, instruction, story or near-solid frame |
+| `kulon` | title, menu, instruction, story or near-solid frame |
+| `kuro-neko-market` | menu, no key started it |
+| `laser-pointer-cat` | menu, no key started it |
+| `ld38` | menu, no key started it |
+| `ld44` | menu, no key started it |
+| `ld45-sabotage` | menu, no key started it |
+| `littlejsworld` | menu, no key started it |
+| `logicbot` | title, menu, instruction, story or near-solid frame |
+| `ludum-dare-44` | no canvas |
+| `ludumdare45` | title, menu, instruction, story or near-solid frame |
+| `ludumdare51` | title, menu, instruction, story or near-solid frame |
+| `mario-browser-game` | menu, no key started it |
+| `marthasrescueshootergame` | menu, no key started it |
+| `mcd-rogue` | title, menu, instruction, story or near-solid frame |
+| `mecha-mayhem` | menu, no key started it |
+| `meow-meow-fuzzyface` | menu, no key started it |
+| `michi-neko-the-cat-philosophers-path` | title, menu, instruction, story or near-solid frame |
+| `mkgame-sudoku` | no canvas |
+| `mochi-and-the-midnight-escape` | title, menu, instruction, story or near-solid frame |
+| `mr13lackie` | menu, no key started it |
+| `naituan` | no canvas |
+| `need-for-js` | no canvas |
+| `noxious-nebula` | menu, no key started it |
+| `nuedeck` | no canvas |
+| `open-party-lab` | no canvas |
+| `opendominion` | no canvas |
+| `openjazz` | title, menu, instruction, story or near-solid frame |
+| `openrct2` | title, menu, instruction, story or near-solid frame |
+| `openxcom` | no canvas |
+| `ordinary-puzzles-app` | no canvas |
+| `overrun` | title, menu, instruction, story or near-solid frame |
+| `pacific-black-cats` | title, menu, instruction, story or near-solid frame |
+| `pawfect-stack-oracle-of-chaos` | no canvas |
+| `pawfect-stack-oracle-of-order` | no canvas |
+| `piball` | no canvas |
+| `pixel` | menu, no key started it |
+| `predecessors` | title, menu, instruction, story or near-solid frame |
+| `project4d` | title, menu, instruction, story or near-solid frame |
+| `puzzle-black-cat-combat` | menu, no key started it |
+| `pyxyzzy` | no canvas |
+| `qualitycampusthegame` | menu, no key started it |
+| `react-snake-game` | no canvas |
+| `reapers` | title, menu, instruction, story or near-solid frame |
+| `republic-of-rome-online` | no canvas |
+| `rin-the-cat-sorceresses` | title, menu, instruction, story or near-solid frame |
+| `river-morning` | title, menu, instruction, story or near-solid frame |
+| `roguelike` | no canvas |
+| `salvadoran-reclamation-ms-13` | menu, no key started it |
+| `sandspiel` | menu, no key started it |
+| `scam-friends` | menu, no key started it |
+| `scrap-arena` | menu, no key started it |
+| `sds` | title, menu, instruction, story or near-solid frame |
+| `searchx` | menu, no key started it |
+| `secret-republic-browser-based-cyber-security-rpg-v3` | no canvas |
+| `server-survival` | title, menu, instruction, story or near-solid frame |
+| `six-and-seven` | menu, no key started it |
+| `small-mahjong` | menu, no key started it |
+| `snake` | menu, no key started it |
+| `snake-with-kaboom` | title, menu, instruction, story or near-solid frame |
+| `socom-legacy` | title, menu, instruction, story or near-solid frame |
+| `space-runner` | menu, no key started it |
+| `space-saver` | no canvas |
+| `star-battle` | title, menu, instruction, story or near-solid frame |
+| `starlink-13kb-game` | no canvas |
+| `steamshot-13` | timed out after 30 s |
+| `sunniesnow` | title, menu, instruction, story or near-solid frame |
+| `sup3rfr1ght-vr` | title, menu, instruction, story or near-solid frame |
+| `templars-final-stand` | title, menu, instruction, story or near-solid frame |
+| `tennis` | menu, no key started it |
+| `the-emerald-serpent` | no canvas |
+| `the-horde-the-horde-the-horde` | menu, no key started it |
+| `the-treasure-of-the-nibelungs` | title, menu, instruction, story or near-solid frame |
+| `the-tridecomino-coral-reef` | menu, no key started it |
+| `theharness` | menu, no key started it |
+| `timer-madness` | title, menu, instruction, story or near-solid frame |
+| `trado-polo-explores` | no canvas |
+| `triskatopia` | menu, no key started it |
+| `typing-test` | menu, no key started it |
+| `voxel-musou` | timed out after 30 s |
+| `wanderers-inevitable` | solid colour |
+| `warbird` | timed out after 30 s |
+| `warzone` | no canvas |
+| `wash-the-cat` | title, menu, instruction, story or near-solid frame |
+| `whiskers-witch-adventure` | timed out after 30 s |
+| `wild-catch` | timed out after 30 s |
+| `xiicur-surviivors` | title, menu, instruction, story or near-solid frame |
+| `zubspace` | title, menu, instruction, story or near-solid frame |
