@@ -81,8 +81,9 @@ describe('collections', () => {
   });
 
   it('writes the rule as a sentence', () => {
-    expect(describeRule({ yearBefore: 2015 })).toBe('released before 2015');
-    expect(describeRule({ genres: ['Board & Cards'] })).toBe('in the Board & Cards genre');
-    expect(describeRule({ anyTags: ['space'] })).toBe('tagged space');
+    expect(describeRule({ yearBefore: 2015 })).toBe('Year is before 2015');
+    expect(describeRule({ genres: ['Board & Cards'] })).toBe('Genre is Board & Cards');
+    expect(describeRule({ anyTags: ['space'] })).toBe('Tag is space');
+    expect(describeRule({ anyTags: ['tower-defence', 'towers'] })).toBe('Tag is tower-defence or towers');
   });
 });

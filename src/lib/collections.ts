@@ -67,12 +67,17 @@ export function collectionsForGame(game: Game): Collection[] {
   return collections.filter((collection) => matchesCollection(game, collection.rule));
 }
 
+function listOr(values: string[]): string {
+  if (values.length <= 1) return values.join('');
+  return `${values.slice(0, -1).join(', ')} or ${values[values.length - 1]}`;
+}
+
 /** A plain sentence of the rule, printed on the collection page. */
 export function describeRule(rule: CollectionRule): string {
   const parts: string[] = [];
-  if (rule.anyTags) parts.push(`tagged ${rule.anyTags.join(', ')}`);
-  if (rule.alsoAnyTags) parts.push(`and tagged ${rule.alsoAnyTags.join(', ')}`);
-  if (rule.genres) parts.push(`in the ${rule.genres.join(' or ')} genre`);
-  if (typeof rule.yearBefore === 'number') parts.push(`released before ${rule.yearBefore}`);
-  return parts.length > 0 ? parts.join(', ') : 'every game in the catalogue';
+  if (rule.anyTags) parts.push(`Tag is ${listOr(rule.anyTags)}`);
+  if (rule.alsoAnyTags) parts.push(`it also carries ${listOr(rule.alsoAnyTags)}`);
+  if (rule.genres) parts.push(`Genre is ${listOr(rule.genres)}`);
+  if (typeof rule.yearBefore === 'number') parts.push(`Year is before ${rule.yearBefore}`);
+  return parts.length > 0 ? parts.join(' and ') : 'Every game in the catalogue';
 }
