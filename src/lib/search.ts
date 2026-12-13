@@ -88,8 +88,16 @@ export function scoreToken(field: Field, token: string): number {
     }
   }
   if (best > 0) return best;
+  // A phrase that runs over two words, such as "transport empire".
   if (token.length >= 4 && joined.includes(token)) return 0.6;
-  if (token.length >= 3 && isSubsequence(token, joined)) return 0.4;
+  // A loose last chance, but only inside one word of about the same length.
+  // Matching across a whole pitch made short queries return most of the list.
+  if (token.length >= 3) {
+    for (const word of field.words) {
+      if (word.length > token.length + 2) continue;
+      if (isSubsequence(token, word)) return 0.4;
+    }
+  }
   return 0;
 }
 
@@ -108,6 +116,15 @@ export function scoreGame(game: Game, query: string): number {
   if (!normalised) return 0;
   const tokens = normalised.split(' ');
   const parts = fields(game);
+  // Two or more words can be one phrase in a title, a tag or a pitch.
+  if (tokens.length > 1) {
+    let phrase = 0;
+    for (const part of parts) {
+      const joinedPhrase = part.words.join(' ');
+      if (joinedPhrase.includes(normalised)) phrase = Math.max(phrase, 0.95 * part.weight);
+    }
+    if (phrase > 0) return phrase;
+  }
   let total = 0;
   for (const token of tokens) {
     let best = 0;

@@ -42,7 +42,7 @@ describe('searchGames', () => {
   it('searches genre, tags and pitch as well as the title', () => {
     expect(searchGames(games, 'roguelike').length).toBeGreaterThan(3);
     expect(searchGames(games, 'tower defense').length).toBeGreaterThan(0);
-    expect(searchGames(games, 'transport empire').length).toBeGreaterThan(0);
+    expect(searchGames(games, 'dark days ahead').length).toBeGreaterThan(0);
   });
 
   it('returns nothing for an empty query or a clear miss', () => {
