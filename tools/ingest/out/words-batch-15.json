@@ -1,0 +1,460 @@
+[
+ {
+  "slug": "emergency-mode",
+  "title": "Emergency Mode",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A small project for a game jam in which you need to guide a broken car to its destination",
+  "description": "A small project for a game jam in which you need to guide a broken car to its destination. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Emergency Mode by RichTeaMan",
+  "metaDesc": "Professional crashing",
+  "readme": "Emergency Mode • A 2D game to test reactions, patience, and not-crashing abilities. Download from Actions or from itch.io. • Made for the BigMode Game Jam 2023. • Game built with Godot 4.2. Sprites made using Pixelorama. PXO files should be editted with this tool. Spritesheets should use 8 columns with 64 pixel square cells. • Attributions •  Font is Fira Mono.  Music is Sunset Alleyway from Hypercasual Music Pack4. • Everything else made by me."
+ },
+ {
+  "slug": "final-lift",
+  "title": "Final Lift",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "You’ve awoken in a strange elevator that doesn’t seem to indicate what floor it is on",
+  "description": "You’ve awoken in a strange elevator that doesn’t seem to indicate what floor it is on. js13kGames 2024, by Daniel Whiffing. Open source under MIT.",
+  "pageTitle": "Final Lift - js13kGames 2024",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "frantic-run",
+  "title": "Frantic Run",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2024,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Fast-paced endless runner browser game",
+  "description": "Fast-paced endless runner browser game. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "Document",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "fri3",
+  "title": "Fri3",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "FRI3 — a js13kGames 2024 game by @eliasku & Alexandra Alhovik",
+  "description": "FRI3 — a js13kGames 2024 game by @eliasku & Alexandra Alhovik. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "FRI3 - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "FRI3 🪓  • A game for JS13k 2024 by Ilya Kuzmichev and Alexandra Alhovik • The goal of the game is to have fun through a series of bloody murders of happy students. Play and remember why you're afraid of Friday the 13th .  • A katana , an axe and shelters will help you in the murder, but beware of the police . You can level up by killing students and collecting xp points. • Have a juicy game and watch out for the police! • Controls • - Keyboard: WASD or Arrows to move. - Or use virtual stick on your device touchscreen. • Technology • - ziglang - zzfx - ported to zig and slightly modified"
+ },
+ {
+  "slug": "gaia-maker",
+  "title": "Gaia Maker",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "planet",
+   "terraform",
+   "simulation",
+   "relaxing"
+  ],
+  "pitch": "Terraform a planet from molten rock to green.",
+  "description": "A browser toy about planet-scale climate. Raise the seas, cool the crust and watch the biosphere change as you go.",
+  "pageTitle": "Gaia Maker by garkimasera",
+  "metaDesc": "Planet and terraforming simulation game",
+  "readme": "Planet and terraforming simulation game written in Rust • Available on Steam • Features •  Simulation of the entire planet based on real physics and geology.  Detailed simulation of temperature, biomass, carbon cycle, insolation, and atmospheric composition.  Dynamic gameplay where player actions impact the entire planet.  Resource acquisition via fusion reactors, Dyson swarms, and more.  Various facilities and methods for terraforming (e.g., oxygen generators, aerosol injection).  Animal breeding and habitat expansion.  Simulation of civilizations' evolution and their planetary impact.  Various dynamic events affecting civilizations, such as plagues and wars.  Multiple distinct planet types to terraform. • Downloads • Pre-built packages and wasm version is available at garkimasera.itch.io/gaia-maker • Github Releases • Screenshots •       • License • GPL v3 • Files under assets are lice"
+ },
+ {
+  "slug": "gecko-blaster",
+  "title": "Gecko Blaster",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Mile 13 in the Desert of Doom is feared by all Geckos",
+  "description": "Mile 13 in the Desert of Doom is feared by all Geckos. js13kGames 2024, by Eoin McGrath. Open source under ISC.",
+  "pageTitle": "Gecko Blaster - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Gecko Blaster • Entry for JS13kGames 2024 jam. Mobile friendly 8 bit shmup. By @eoinmcg •         • How To Play •  Mile 13 in the Desert of Doom is feared by all Geckos.   After all, they know that evil things lurk there   ...but, Mile 13 is also home to the best donuts.  • Can you brave your fear of Mile 13 to munch on sweet treats? • Drag your finger on the screen to move our little gecko friend. You can also use the mouse. • - Collect power-ups to increase firepower. - Eat all the donuts. - Defeat the evil dude at the end of the desert. - Oh, and try to stay alive. • Good luck you'll need it! • Where To Play • Js13kGames entry • Latest version • Post-mortem • Credits • - Music by Snabisch"
+ },
+ {
+  "slug": "laundry-in-debt",
+  "title": "Laundry in Debt",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "management",
+   "js13k",
+   "money",
+   "small"
+  ],
+  "pitch": "Run a laundry that owes more than it earns.",
+  "description": "A js13kGames 2024 submission about keeping a laundry afloat while the debt grows.",
+  "pageTitle": "Laundry In Debt | js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Laundry In Debt •  Story  • You are a laundromat owner in a place where every 13:00 , an absurd amount of bills will be given to your laundromat account. Installing more machines in your laundromat will increase your income and daily bills. You also will be accompanied by a mysterious and calculative Wallow who will gladly trade some of his washing machines with you. •  Rules  1. When the clock reaches 13:00 , some coins will be deducted from your laundromat account based on the amount of machines you have installed. 2. When someone sells a machine to Wallow, he will pay less amount of coin for the next player that sells that same machine to him. 3. When someone buys a machine from Wallow, he will pay more coins for the next player who sells that same machine to him. •  How To Play  • 1. Double-click the tile to install or uninstall machines at your Laundromat. 2. Click the store icon to"
+ },
+ {
+  "slug": "liminal-gap-runner",
+  "title": "Liminal Gap Runner",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2024,
+  "licence": "ISC",
+  "tags": [
+   "platformer",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Welcome to the World of Liminal Gap",
+  "description": "Welcome to the World of Liminal Gap. js13kGames 2024, by Igor Khotin. Open source under ISC.",
+  "pageTitle": "Liminal Gap Runner - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Liminal - JS13K Compo Entry •  Always Climbing, Never Sliding Down.  • How to Build • Run script to prepare and build the package:   • The included files and the final package stat is available in the output. • How to Develop • Make sure you run ./reindex script to index and include all .js scripts. •  is the base index file for the game. •  includes the debug console used in development. • Source Structure • The source is contained in the folder. • It has the following structure: •   •  Marks folders not included in the final pacakge.  • How to Test in Sandboxes • Each sandbox declares a custom stage initializer on the core zap object , e.g: •   • The sandbox staging function is executed instead of the default stage when anchor is available in the URL. It MUST match the box function name, e.g.: •   • Will call staging function instead of the  •"
+ },
+ {
+  "slug": "monster-steps",
+  "title": "Monster Steps",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Monster Steps — a js13kGames 2024 game by @gtanczyk",
+  "description": "Monster Steps — a js13kGames 2024 game by @gtanczyk. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Monster Steps - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Monster Steps • Monster Steps is a strategic puzzle game created for the js13k 2024 competition. In this game, players navigate through a grid-based world, avoiding monsters that appear every 13 steps while trying to reach their goal. • Game Features • - Grid-based gameplay with increasing difficulty - Various power-ups and obstacles - Strategic planning required to avoid monsters - 13 unique levels to challenge players • Development • This game was developed using TypeScript and Preact, adhering to the 13KB size limit of the js13k competition. The development process was partially assisted by the genaicode tool, which helped generate some of the game's code and structure. • How to Play • Navigate through each level using arrow keys or on-screen controls. Collect power-ups, avoid monsters, and reach the goal to progress. Be careful - a new monster spawns every 13 steps! • Credits • Creat"
+ },
+ {
+  "slug": "no-flight-zone-13",
+  "title": "NO Flight Zone 13",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "No Flight Zone 13 — a js13kGames 2024 game by @santiHerranz",
+  "description": "No Flight Zone 13 — a js13kGames 2024 game by @santiHerranz. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "No Flight Zone 13 - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "NFZ13 - No Flight Zone 13 • Repository for my submit in js13kgames 2024 competition themed \"Triskaidekaphobia\" • The game • ▶ PLAY  • Airplane Shooting Game with some Math Handicap • Enjoy an arcade game of air combat while avoiding the number 13 in your coin collections. • How to play • Use arrow keys, mouse, or tap on mobile devices. • Eliminate all enemies to advance to the next level.  • When you destroy an enemy, they may drop a numbered coin. • As you collect coins, the value will accumulate in your wallet. • If the cumulative total exceeds the value 13, all collected coins will be added to your scoreboard. • However, if the cumulative total is exactly 13, the coins will become an activated bomb. • --- • El juego • Juego de disparos de aviones con hándicap matemático • Disfruta de un juego arcade de combate aéreo mientras evitas el número 13 en tus colecciones de monedas. • Cómo ju"
+ },
+ {
+  "slug": "osm-15-puzzle",
+  "title": "Map 15 Puzzle",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "sliding",
+   "maps",
+   "tiles"
+  ],
+  "pitch": "Slide map tiles back into order on a street map.",
+  "description": "A fifteen puzzle drawn with OpenStreetMap tiles, so each tile is a piece of a real map.",
+  "pageTitle": "OSM 15 Puzzle",
+  "metaDesc": "",
+  "readme": "OSM 15 Puzzle • This is a very simple web app that implements the classic 15 puzzle sliding pieces game but using standard OpenStreetMap tiles as the sliding pieces. Users can choose from among 20 map locations ranging from the whole world down to St. Peter’s Basilica in the Vatican City."
+ },
+ {
+  "slug": "phantomicus",
+  "title": "Phantomicus",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "horror",
+   "ghost",
+   "atmosphere",
+   "js13k"
+  ],
+  "pitch": "A small ghost story you can finish in one sitting.",
+  "description": "A js13k 2024 entry about a haunted place and the thing living in it. Explore, trigger the scares and find the way out.",
+  "pageTitle": "Phantomicus - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Phantomicus •  \"In ghost hunting, one man's noise is another man's data.\" - Dr. H. Spookworth • Welcome to Dr. Zaphod Beeblebrox's spirit-infested lab! Armed with your Spook Siphon and a PhD in Paranormal Pest Control, ascend 13 floors to defeat the spectral infestation. • Overview • Navigate challenging levels: • - Collect Spectral Sparks (gold cubes) to power your Spook Siphon - Use your powered-up Siphon to capture ghosts and interact with objects - Find keys to progress through locked doors • User Interface • Watch your UI for crucial info: • - 🏨 Current floor - ❤️ Health (resets each floor) - ⚡ Vacuum power (increases with gold cubes) - 💰 Score - ⏱️ Time (go fast for bonus points!) • Controls • - ← ↑ ↓ → : Navigate - SPACE : Activate Spook Siphon - R : Restart level - M : Toggle music • Remember, fear nothing but fear itself... and that slime-dripping ghost behind you. Happy hunti"
+ },
+ {
+  "slug": "ping-pong-game",
+  "title": "Ping Pong",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "pong",
+   "arcade",
+   "one player",
+   "classic"
+  ],
+  "pitch": "Keep the ball in play against the computer.",
+  "description": "A ping pong game in HTML, CSS and JavaScript: move your paddle with the mouse and keep the ball past the computer.",
+  "pageTitle": "Ping Pong Game",
+  "metaDesc": "",
+  "readme": "🏓 Ping Pong Game • Welcome to the Ping Pong Game repository! This project is a simple yet fun ping pong game where you can control a paddle to hit the ball against a computer-controlled paddle. The game is built using HTML, CSS, and JavaScript. • 🔗 Live Demo : Ping Pong Game • 📋 Table of Contents - Overview - Features - Technologies Used - Installation - Usage - Contributing - License - Contact • 🌟 Overview This Ping Pong Game is a browser-based game where you control a paddle to keep the ball in play against the computer. It's a great way to have some quick fun and practice your reflexes! • ✨ Features - 🎮 Interactive Gameplay : Control the paddle using your mouse. - 🤖 Computer Opponent : The computer paddle automatically moves to challenge you. - 🏆 Score Tracking : Keep track of your score and compete against the computer. - 📱 Responsive Design : Enjoy the game on any device, be"
+ },
+ {
+  "slug": "pixi-game-match3",
+  "title": "Pixi Game Match3",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "pitch": "基于pixi.js及其相关技术栈开发的Web小游戏《消消乐》",
+  "description": "基于pixi.js及其相关技术栈开发的Web小游戏《消消乐》. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "消消乐",
+  "metaDesc": "",
+  "readme": "基于pixi.js及其相关技术栈开发的小游戏《消消乐》    •           • 掘金技术细节分享 • - 探索Pixi.js的潜力：打造专业级网页游戏《消消乐》(上) • - 探索Pixi.js的潜力：打造专业级网页游戏《消消乐》(中) • - 探索Pixi.js的潜力：打造专业级网页游戏《消消乐》(下) • 在线体验 • https://match3.zhuwenjin.top/ (完整版本) • https://xiaozhu188.github.io/pixi-game-match3/ (当前版本) • 开发 • 首先打包静态资源   启动开发环境   • 部分界面预览 •   •   • License • MIT License © 2023-PRESENT xiaozhu188"
+ },
+ {
+  "slug": "portfolio-website-v2",
+  "title": "Portfolio Website V2",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "My New and Improved Personal Portfolio Website!",
+  "description": "My New and Improved Personal Portfolio Website!. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Mohamed Farid Patel",
+  "metaDesc": "Computer Science graduate from The University of Manchester. Python, TypeScript, C++ and Swift, across RAG pipelines, computer vision, full-stack web and native iOS.",
+  "readme": "Portfolio Website V2 • Here is my second attempt at a portfolio website, which uses React, Vite, TailwindCSS, ThreeJS, Framer Motion, React Three Fiber, & EmailJS. • Table of Contents • - Sample Images  - Home Page  - About Section  - Experience Section  - Skills Section  - Projects Section  - Certifications  - Contact Page - Features - Project Structure - Steps to Run the Code/Website - Learn More - Acknowledgement and Thank You • Sample Images • Home Page   • Home Page without 3D Model:   • About Section   • Experience Section   • Skills Section   • Projects Section   • Certifications   • Contact Page   • Features • - 3D Hero Section :3D desktop model (CURRENTLY REMOVED).   - Experience and Work Sections : Animations powered by Framer Motion. • - Skills Section : Shows skills Using 3D geometries with Three.js and React Three Fiber. • - Projects and Certifications : Animated sections fo"
+ },
+ {
+  "slug": "pygame-2048",
+  "title": "2048 in Pygame",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "2048",
+   "numbers",
+   "python",
+   "tiles"
+  ],
+  "pitch": "Slide numbered tiles and merge them up to 2048.",
+  "description": "The 2048 puzzle written in Python with Pygame, playable in the browser through a GitHub Pages build.",
+  "pageTitle": "2048 — Python / Pygame by Daniel Soleimany",
+  "metaDesc": "Classic 2048 puzzle — desktop Python + Pygame edition, with a playable web demo.",
+  "readme": "2048 — Python / Pygame • Classic 2048 puzzle game built in Python with Pygame. • This project started as a single script and is now a small Python package with pure board logic (unit-tested), a desktop UI, and a playable web demo on GitHub Pages. •       • --- • Play •  Where How   -------- -----   Browser danielsolo707.github.io/pygame-2048   Desktop Run locally with Pygame (below)  • Controls •  Key Action   ----- --------   Arrow keys / WASD Move tiles   R Restart   Enter / Space Continue after you reach 2048   Esc / Q Quit (desktop)  • --- • Run locally •   • Requires Python 3.9+ . • --- • Project layout •   •  Design idea: keep rules in logic.py so they can be tested without opening a window. The UI only draws state and sends moves. • --- • Features • - Classic 4×4 rules (slide, merge once per tile per move, spawn 2/4) - Score + best score saved locally (desktop) - Win banner at 204"
+ },
+ {
+  "slug": "react-three-next",
+  "title": "React Three Next",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "React Three Fiber, Threejs, Nextjs starter",
+  "description": "React Three Fiber, Threejs, Nextjs starter. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Next.js + Three.js",
+  "metaDesc": "A minimal starter for Nextjs + React-three-fiber and Threejs.",
+  "readme": "• :japanese castle: React-Three-Next starter • A minimalist starter for NextJS, @react-three/fiber and Threejs. •   • - TTL ~ 100ms - First load JS ~ 79kb - Lighthouse score of 100 (Performance, Accessibility, Best Practices, SEO) • This starter allows you to navigate seamlessly between pages with dynamic dom and/or canvas content without reloading or creating a new canvas every time. 3D components are usable anywhere in the dom. The events, dom, viewport, everything is synchronized! • ⚫ Demo : •   • How to use • Installation •  Tailwind is the default style. styled-components (styled) are also available.  •   • :passport control: Typescript • For typescript add the parameter -ts or --typescript : •   • :mount fuji: Features • - [x] GLSL imports - [x] Canvas is not getting unmounted while navigating between pages - [x] Canvas components usable in any div of the page - [x] Based on the Ap"
+ },
+ {
+  "slug": "rollermaze",
+  "title": "Rollermaze",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "rollermaze — a js13kGames 2024 game by @picosonic",
+  "description": "rollermaze — a js13kGames 2024 game by @picosonic. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "rollermaze - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "js13k-2024 JS13KGames entry for 2024, theme is \" Triskaidekaphobia \". • Rollermaze •   • You play as a cuboctahedron on the run. You have only 13 seconds to get from the drop point to the safety of the woods before you're caught. • Some paths are blocked and will need to be opened up using the nearest button . • For longer distances you'll need to find a safe spot which will reset the timer. • Be careful of the grey sentinel cubes , if you touch them they become active and will send you back to your drop point, then chase you. • Controls are : •  Keyboard - Movement ... Cursors / WASD (or equivalently positioned keys, ZQSD etc) / ZX;.   Mouse - Movement ... Click then drag in a cardinal direction to roll that way.  Touchscreen - Movement ... Touch then drag to roll that way. • 13th edition of JS13k To celebrate the 13th edition of js13k games competition I decided to try to use as many a"
+ },
+ {
+  "slug": "sector-13",
+  "title": "Sector 13",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "SECTOR 13 — a js13kGames 2024 game by @BenjaminWFox",
+  "description": "SECTOR 13 — a js13kGames 2024 game by @BenjaminWFox. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "SECTOR 13 - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "SECTOR 13 • 2024 js13kgames competition entry. • Built on this starter package. • Install • After cloning, install: •   Then run: •   • And create a final production build: •   • After building, you can preview the production build with Vite's built-in server: •   • Acknowledgements • Frank Force for ZzFX • Keith Clark and Frank Force for ZzFXM • Kang Seonghoon for Roadroller • Rob Louie for Roadroller configuration recommendations • Salvatore Previti for Terser configuration recommendations • Kenney for Pixel Platformer graphics • Andrzej Mazur for organizing js13k"
+ },
+ {
+  "slug": "sharks-and-trains",
+  "title": "Sharks and Trains",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Sharks or Trains, your choice",
+  "description": "Sharks or Trains, your choice. js13kGames 2024, by bitwhirlpool. Open source under MIT.",
+  "pageTitle": "Sharks and Trains - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Sharks or Trains, your choice. • You are the leader. Your followers follow you and each other until they are split apart by the Evil rotating 13 that drops pinball bumper 13s on the screen. • You have the power to erase the 13s and try to get your followers back together. • Want to WIN? Press Bounce Followers button. Check the follower count in the top left screen. When your total followers reaches the total number of followers , then You WIN! Yea! But the struggle continues. You get your followers back by touching them. • Buttons: Bounce followers - makes your followers non followers and sends them to random locations. Turn them back into followers by touching them • Clear Trails - Clears the screen of 13s that were laid down by the Big 13  • Audio button - toggles the sound effects on and off.  • Train button - toggles between Trains and Sharks • Sliders: Follower Speed - the speed tha"
+ },
+ {
+  "slug": "snowboarder",
+  "title": "Snowboarder",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A simple 3D snowboarding game",
+  "description": "A simple 3D snowboarding game. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Snowboarder",
+  "metaDesc": "",
+  "readme": "⚠️ This has been superceeded by the latest version here. • Snowboarder A simple 3D snowboarding game. •   • How to play • Use the keyboard arrow keys to move from left to right. • The game never ends, score is tallied in the program title bar and console window if available. • You can press R to pick fresh random seed any time during gameplay. • --- • Video https://youtu.be/qV6TNY7SgIU • --- • Web https://mrbid.github.io/snowboarder/   (controls are left and right click)  • --- • Snapcraft / Software Center https://snapcraft.io/snowboarder • --- • AppImage https://github.com/mrbid/Snowboarder/raw/main/Snowboarder-x86 64.AppImage • --- • [x86 64] Linux Binary (Ubuntu 21.10) https://github.com/mrbid/Snowboarder/raw/main/snowboarder • --- • [ARM64] Linux Binary (Raspbian 10) https://github.com/mrbid/Snowboarder/raw/main/snowboarder arm • --- • Windows Binary https://github.com/mrbid/Snowboa"
+ },
+ {
+  "slug": "sub13",
+  "title": "SUB13",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "SUB13 is a lane-racer where you need to keep a high speed by picking up speed boost power-ups",
+  "description": "SUB13 is a lane-racer where you need to keep a high speed by picking up speed boost power-ups. js13kGames 2024, by Feenposhleen. Open source under ISC.",
+  "pageTitle": "SUB13 - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "SUB13  •  Description  • A psychedelic lane-racer where you need to pick up speed boosts but avoid hitting the 13th speed level. Inspired by antigrav race games. •  Developing  • 1. npm install to install dependencies 2. npm run dev to run a watching dev server at port 1234 3. ??? 4. npm run build to minify and zip"
+ },
+ {
+  "slug": "the-city-without-that-number",
+  "title": "The City Without That Number",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The City Without That Number — a js13kGames 2024 game by @4onen",
+  "description": "The City Without That Number — a js13kGames 2024 game by @4onen. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "The City Without That Number - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "The City Without That Number •   • A WebGL2 city-building puzzler in 9,965 bytes.  • This is the city without THAT NUMBER. Breaking the city into tiles, you may never have THAT NUMBER of anything (or any multiple of THAT NUMBER.) 12 buildings built? You may only place a new double or quad. 11 stories across three towers? Sorry, that new double tower will have to wait until you place one more single or a quad. Also counts these statistics separately between the two kinds of buildings -- residential versus commercial. • Controls:  W A S D or Arrow keys or Click&Drag: Pan around the map  Shift : Accelerate movement, accelerate demo mode  Number keys: Select tool  Click: Select a target tile  E : Confirm placement  Q : Rotate double buildings (You can also rotate by clicking on the tool again.)  ; : Toggle an automatic random placement of buildings \"demo mode.\"  Escape : Open/close the level"
+ },
+ {
+  "slug": "the-zen-of-hangman",
+  "title": "The Zen of Hangman",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "hangman",
+   "word",
+   "minimal",
+   "calm"
+  ],
+  "pitch": "Guess a hidden word on a quieter, minimalist hangman board.",
+  "description": "A calm take on hangman: empty letter slots and a soft keyboard, with none of the gallows drama while you work out the phrase.",
+  "pageTitle": "The Zen of Hangman: A calm, minimalist take on hangman",
+  "metaDesc": "Play The Zen of Hangman, a calm, minimalist take on hangman. Guess the word. Breathe. Repeat.",
+  "readme": "• Minimal Hangman made with JavaScript. Optimised for mobile. • License • MIT License • Copyright (c) 2017 Michael Kolesidis"
+ },
+ {
+  "slug": "thearrowgame",
+  "title": "The Arrow Game",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "multiplayer",
+   "arrows",
+   "arena",
+   "pvp"
+  ],
+  "pitch": "Out-shoot the other players in a fast arrow duel.",
+  "description": "A 2D multiplayer web game where players shoot arrows at each other in short, fast rounds.",
+  "pageTitle": "TheArrowGame",
+  "metaDesc": "",
+  "readme": "The Arrow Game 🎯 • Table of Contents 1. Introduction 2. Authentication, Game Room Selection, & Ready Up 3. Gameplay 4. Game Over 5. Project Structure 6. Phaser Parcel Template 7. Development 8. Additional Instructions 9. Writing Code 10. Template Project Structure 11. Handling Assets 12. Deploying to Production 13. Customizing the Template 14. Cache Issues 15. Join the Phaser Community 16. Resources 17. Developed By • Introduction  The Arrow Game! is an exciting 2D multiplayer web game where players compete in fast-paced arrow-shooting action. Built with JavaScript, Phaser 3, and Parcel 2, the game features dynamic maps created with Tiled and a robust backend using Socket.io, Node.js, and Express. The scalable server architecture allows for unlimited game room instances, offering a seamless multiplayer experience. • Authentication, Game Room Selection, & Ready Up • 1. Authentication:   "
+ }
+]

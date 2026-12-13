@@ -1,0 +1,470 @@
+[
+ {
+  "slug": "triskai-deka-phobia-card-game",
+  "title": "Triskai Deka Phobia Card Game",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Triskai-deka-phobia card game — a js13kGames 2024 game by @romualdk",
+  "description": "Triskai-deka-phobia card game — a js13kGames 2024 game by @romualdk. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Triskai-deka-phobia card game - js13kGames 2024",
+  "metaDesc": "Card game with deadly 13th card.",
+  "readme": "js13k-2024 Game for js13k 2024 Triskaidekaphobia • https://js13kgames.com/ • https://medium.com/js13kgames/js13kgames-2024-start-and-theme-announcement-5d734f77da68 • Description • Use cards to attack enemy and defense yourself. • Pick a card to collect attack or defense points. If you will collect 13 or more points in hand you lose your cards. • There are point cards from 1 to 11. 13th card is a Death card. 12th card is a Shamrock card. It will protect you from Death card. • You are granted one Shamrock card at start. • Good luck and win with as many green bombs as you can. •   • To do # •  DONE Change icons (swords, shield, shamrock, death, app icon to SVG)  DONE App icon as SVG  DONE Hands icon as SVG  DONE // Game context (screen) adjustments for mobile with correct aspect ratio  DON'T BOTHER // If possible set the default context to 100% height and centered  DONE // Add webmanifest "
+ },
+ {
+  "slug": "ts-phaser-game-jumper",
+  "title": "Jumper",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "coins",
+   "levels",
+   "phaser"
+  ],
+  "pitch": "Collect the coins, dodge the bombs and reach the end of each level.",
+  "description": "A Phaser platformer in TypeScript: jump through levels, take the coins and keep away from the bombs.",
+  "pageTitle": "Phaser - Jumper",
+  "metaDesc": "",
+  "readme": "Jumper: TypeScript Phaser Sandbox •         • A clone-and-go Phaser 3 + TypeScript game starter built around a real playable platformer. • Play the live game on GitHub Pages: Jumper Live •   • Why this repo exists • This project is both: • - a polished platformer you can play right away - an open-source sandbox for developers to quickly build and ship Phaser games with TypeScript • The architecture is intentionally straightforward so contributors can jump in fast. • Quick start (60 seconds) •   • The dev server starts on http://localhost:8081 . • Scripts • - npm start : run the dev server on port 8081  - npm run dev : run the default webpack dev server config - npm run build : create production build in dist/  - npm run typecheck : run TypeScript checks with no emit - npm run lint : lint TypeScript files - npm run lint:fix : lint and auto-fix where possible - npm run format : check forma"
+ },
+ {
+  "slug": "unloved-13",
+  "title": "Unloved 13",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Unloved 13 — a js13kGames 2024 game by @HomerDilpleu",
+  "description": "Unloved 13 — a js13kGames 2024 game by @HomerDilpleu. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Unloved 13 - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Unloved13 Game created for the 2024 JS13K game challenge"
+ },
+ {
+  "slug": "wasmbots",
+  "title": "wasmbots",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "wasm",
+   "bots",
+   "turn-based",
+   "programming"
+  ],
+  "pitch": "Write bots in WebAssembly and watch them fight it out.",
+  "description": "A browser battleground where bots compiled to WebAssembly meet in turn-based combat.",
+  "pageTitle": "WasmBots",
+  "metaDesc": "An open-source system where WebAssembly modules compete and explore in a roguelike dungeon crawler. Created by Shane Liesegang, SJ.",
+  "readme": "WasmBots • (NB: this repo is active, but progress may be a little slow. see this video for more specifics.) • A multi-wizard arena where all the competitors are bots! (Always a latest build at GitHub Pages, but that site is the canonical deployment.) •   • The programming interface is described here, and there are pre-made libraries in a bunch of languages to get you started. You can also peruse the code for the example bots.  • The documentation can also be useful, or maybe just the development history.,  • Development • It's a big ole monorepo. Sorry about that; it's what happens when a proof-of-concept just grows organically. I presumptively registered a wasmbots org on GitHub just in case this becomes A Thing™ in which case I'll split things out more productively.  • Devbox You can always build and run with devbox. (Installation instructions are here.)  • Run devbox shell to be in a "
+ },
+ {
+  "slug": "angry-temujin",
+  "title": "Angry Temujin",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Angry Temujin — a js13kGames 2023 game by @federicojacobi",
+  "description": "Angry Temujin — a js13kGames 2023 game by @federicojacobi. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Angry Temujin - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "angrytemujin js13k gamejam entry"
+ },
+ {
+  "slug": "beachy-beachy-ball",
+  "title": "Beachy Beachy Ball",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "3d",
+   "beach",
+   "physics",
+   "short"
+  ],
+  "pitch": "Roll a beach ball along the sand to the end of the course.",
+  "description": "A small 3D beach adventure where you push a ball across the sand and see how far it goes.",
+  "pageTitle": "Beachy Beachy Ball",
+  "metaDesc": "",
+  "readme": "•   • This software is free (as in freedom). If you use any part of this code, you must make your entire project's source code publicly available under the same license. This applies whether you modify the code or use it as it is in your own project. This ensures that all modifications and derivative works remain free software, so that everyone can benefit. If you are not willing to comply with these terms, you must refrain from using any part of this code. • For full license terms and conditions, you can read the AGPL-3.0 at: gnu.org/licenses/agpl-3.0.html. • Technologies • The core technologies used are JavaScript and WebGL . The following libraries and tools are used: •  Name License Description   ----------------- :-----: --------------------------------------------   React MIT Component-based, front-end interface library   Three.js MIT 3D graphics API for the web, based on WebGL   R"
+ },
+ {
+  "slug": "biomes-game",
+  "title": "Biomes",
+  "genre": "RPG",
+  "players": "multi",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "sandbox",
+   "mmorpg",
+   "crafting",
+   "multiplayer"
+  ],
+  "pitch": "Build, farm and trade with other players in a sandbox world that runs in the browser.",
+  "description": "An open-source sandbox MMORPG for the web, written with Next.js, TypeScript, React and WebAssembly.",
+  "pageTitle": "Biomes — Join the community shaping a new world",
+  "metaDesc": "Biomes is an open source sandbox MMORPG built for the web using web technologies.",
+  "readme": "Biomes •     • Overview • Biomes is an open source sandbox MMORPG built for the web using web technologies such as Next.js, Typescript, and WebAssembly. It uses React and reactive paradigms for gameplay. •   • Watch the trailer here! • Contributing • - Biomes uses a distributed architecture but can run locally. Get things started by running the server locally. • - If you want to contribute, consider joining our welcoming developer community on Discord. • More • - Visit https://www.biomes.gg or checkout our official documentation for more details."
+ },
+ {
+  "slug": "blastoff",
+  "title": "Blast Off",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "physics",
+   "rocket",
+   "experiment",
+   "indie"
+  ],
+  "pitch": "Launch a rocket with not much fuel.",
+  "description": "A small physics game about building a rocket and getting it off the ground. Tune the parts, light the fuse and see how far it goes.",
+  "pageTitle": "BlastOff by Ranger",
+  "metaDesc": "Casual endless runner game featuring vector graphics",
+  "readme": "•    🌤 Casual infinite runner 🌃   Available for Android, Linux and Web.      •                         •                 • --- • 🚀 BlastOff is a casual endless runner with an emphasize on vector graphics. Available for web and android. • How to play? • 🎰 Gameplay overview • - Avoid all obstacles - Survive and get high scores - Customize your skin to you liking!! • 👨‍💻 Controls • - Touch/Mouse controls:  - Touch/Press on the right side to move to right  - Touch/Press on the left side to move to left  - Double tap to activate/deactivate PowerUp • - Keyboard controls:  - Press a to move to right  - Press d to move to left  - Press space to activate/deactivate PowerUp • 🔎 Overview • - Infinitely scrolling ♾ - Two types of obstacle: Bird & Satellite 🚏 - PowerUps: Shield & Boost ⚡ - Collectables: Star 🌟 - Customization: Paints & Sticker 🎨 • 📸 Ingame Screenshots •               • ✨ C"
+ },
+ {
+  "slug": "bounce-tales",
+  "title": "Bounce Tales",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "melonjs",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Bounce Tales Nokia game Clone in JavaScript",
+  "description": "Bounce Tales Nokia game Clone in JavaScript. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Bounce Tales",
+  "metaDesc": "",
+  "readme": "Bounce Tales Clone in JavaScript •   • Introduction • I am a big fan of old Nokia games, and Bounce Tales is one of my all-time favorites. I decided to create this clone in JavaScript to relive some of my childhood nostalgia. • to play the game : https://abdellatifahammad.github.io/bounce tales/  • Features • This clone will include most of the features of the original Bounce Tales game, such as: • - A variety of different levels - Different types of obstacles - Power-ups - Bosses - Multiple difficulty levels • In addition to these features, you can play the game on different screen sizes, including desktop and mobile devices. • Screenshots • Desktop •       • Mobile •       • Implemented Levels • - ✅ Misty Morning (Easy,introduction) - Unfriendly Friends - Seeking Answers - Bumpy Cracks - Secret Stalkway - Into the Mines - A Gloomy Path - Rumbling Sounds - Trapped in Machine - Tunnel of"
+ },
+ {
+  "slug": "break2zero",
+  "title": "BREAK ZERO",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "Apache-2.0",
+  "tags": [
+   "breakout",
+   "arcade",
+   "neon",
+   "retro"
+  ],
+  "pitch": "Break every brick, get back to zero.",
+  "description": "A brick breaker with a score you want to drive down to zero rather than up. Neon look, chunky sound and a twist on the classic paddle.",
+  "pageTitle": "Break2Zero by 7thsoftware",
+  "metaDesc": "A retro inspired brick-breaker you can play in your browser, on desktop or phone",
+  "readme": "Break2Zero • A modern take on the classic brick-breaker, played in the browser on a desktop or a phone. Clear every breakable brick while keeping the blue “hero” ball in play, across eleven levels and three difficulties, with bonus balls, extra bats, lasers, inversion, safety nets and more to keep things lively. •  Play it at break2zero.7thsoftware.co.uk : nothing to install, and no adverts, cookies or trackers. •   • Break2Zero is free software, under the Apache License 2.0 (apart from the music, the typeface and one photograph, which are other people's: see Licence). It began as a desktop game in Python and Pygame, which is still here (see The Python original); the browser version in the web folder grew out of it and is now the main game. • Features • - Eleven levels, some with rows of bricks that sway from side to side, at three difficulties - Thirteen kinds of brick, met a few at a t"
+ },
+ {
+  "slug": "castle-wars",
+  "title": "Castle Wars",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Castle wars — a js13kGames 2023 game by @mefist0fel",
+  "description": "Castle wars — a js13kGames 2023 game by @mefist0fel. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Castle wars - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Castle Wars JS • Minimalistic web strategy game. Player have to capture all enemy castles. • Vanila JS. • Controls: - in menu:  - left mouse button click to select options  - esc to return to upper menu - in game:  - left mouse button click to select your castles (usually blue)  - right click on different castle - send troops from selected casle  - right click on selected castle - upgrade your castle (if you have enough troops) • Mefistofel Mfstfl@gmail.com 14.08.2023"
+ },
+ {
+  "slug": "castledefense",
+  "title": "Castle Defense",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "tower defense",
+   "castle",
+   "waves",
+   "indie"
+  ],
+  "pitch": "Hold a castle against waves of attackers.",
+  "description": "Place towers, spend gold and keep the gate closed. A compact tower defence game with a hand-drawn look.",
+  "pageTitle": "Castle Defense",
+  "metaDesc": "",
+  "readme": "Castle Defense • Castle Defense is a browser tower-defense game built with Three.js. Defend the gate through 15 waves, build and upgrade towers, and choose between three battlefields and three difficulty settings. •  Play Castle Defense in your browser — no installation required. • Publish to GitHub Pages • Pull requests targeting master run the build, scheduler, siege, and tower checks and build the game from source. They do not upload a Pages artifact or deploy. Each pull request has its own concurrency group, separate from publication. • Every push to master runs the same checks and build, then publishes the game to GitHub Pages. A failed check or build prevents deployment, so the previous version stays online. • The deployment workflow publishes only the generated game as index.html . To republish manually, run Deploy game to GitHub Pages from the repository's Actions tab with master"
+ },
+ {
+  "slug": "castlefire",
+  "title": "Castle Fire",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "christmas",
+   "grid",
+   "timer",
+   "browser"
+  ],
+  "pitch": "Light the candles on a Christmas tree before the timer runs out.",
+  "description": "A holiday puzzle where you pick ornaments and place them on a tree grid for points.",
+  "pageTitle": "CastleFire - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13k2023  //making with PaLM's participating  //EDIT: now making solo  //sounds from xem's library //fire animation from opengameart by Spring • Brave knight is fighting with The Dragon!  Let's help the knight to turn off the fire.  • logic of game:  https://en.wikipedia.org/wiki/Lights Out (game)  inspirational picture:  https://stock.adobe.com/ru/search/images?k=knight+fighting+dragon&asset id=573611237  inspirational sound:  https://www.youtube.com/watch?v=mbj1RFaoyLk  inspriational style:  https://addictedgamewise.com/might-and-magic-book-one-14-eastward-to-dusk/  https://en.wikipedia.org/wiki/Minesweeper %28video game%29  • Demo scene:  Image:  1)\"13th century\" - show scene of castle (very dark age)  2)\"The dragon is a powerful and dangerous creature...\" - show dragon(dark and fire)  3)\"While the knight is a brave and courageous hero.\" - show hero in front of dragon(just light)  4)"
+ },
+ {
+  "slug": "cathedral-builder",
+  "title": "Cathedral Builder",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "building",
+   "cathedral",
+   "medieval",
+   "jam"
+  ],
+  "pitch": "Lay stone by stone to raise a cathedral.",
+  "description": "A js13kGames 2023 building game: place pieces on a pale field and grow the cathedral.",
+  "pageTitle": "Cathedral builder - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "CathedralBuilder 13th century, golden age of cathedrals... Will you be able to build a cathedral in less than 100 years? Dig up rocks... cut stones... and build... to see your cathedral growing progressively. • js13KGames This game has been created for the 2023 js13KGames jam which theme was \"13th Century\". js13kGames is a JavaScript coding competition for Web Game Developers running yearly since 2012. The fun part of the compo is the file size limit set to 13 kilobytes. https://js13kgames.com/ • MGE (Mini Game Engine) Cathedral builder is baseed on MGE (Mini Game Engine) which is a minimalist and easy to use engine for simple 2D games. https://github.com/HomerDilpleu/MiniGameEngineJS • Contact homer.dilpleu@yahoo.com"
+ },
+ {
+  "slug": "duelo",
+  "title": "Duelo",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Duelo — a js13kGames 2023 game by @thiagorb",
+  "description": "Duelo — a js13kGames 2023 game by @thiagorb. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Duelo - js13kGames 2023",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "entitled",
+  "title": "Entitled",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Entitled — a js13kGames 2023 game by @viljami",
+  "description": "Entitled — a js13kGames 2023 game by @viljami. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Entitled - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "JS13k 2023 • Theme: 13th century • Tower defence: defend a castle. from people the lords have been ripping off. Luckily they are peasants and we have a castle. • (Peasant = anybody earning less than 1M a year) • Implemented •  Perlin noise - repository  Comanche helicopter game map - voxel space article • Todo • STOP FIDDLING AROUND and start the game logic. It is fun to dabble the algorithms but this is not algorithm jam - its a game jam. •  Camera  How grunt is in the field of vision of camera?  Project the point of grunt to the vision plane of camera  1. Line from point to camera  2. See of it intersects with the plane  3. What is the visible area on the plane  The size of the 2d box is camera.distance (+ 90 degrees - 45 degrees left and right)  Units on ground  No need to ground collision detection - If no cliffs  Move logic  No overlapping units  Size  How to control ? (Dark Omen, O"
+ },
+ {
+  "slug": "flappy-bird",
+  "title": "Flappy Bird",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "one-button",
+   "endless",
+   "bird"
+  ],
+  "pitch": "Tap to keep the bird in the air and pass the pipes.",
+  "description": "A JavaScript Flappy Bird with coins and a shop, and code that is easy to change.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Go to:  Birds  Keybinds  Medals  Shop  Cookies  Credits • Flappy-Bird Flappy Bird completely made in html, css and javascript • Game: Fly between the opstacles to get a high score. Collect the coins and try to get far.  Spend the coins on new skins in the shop to play with. • Birds  Bird Look of the bird   ------ :----:   Red   Blue   Yellow   Rainbow   Green   Pink   Orange   Purple   Lime   Floppy   Bubble   Grellow (don't ask)   Ukraine   Kirby   ParasolKirby   FloatKirby   And more! :smiley:  • How to add more birds •  To add more birds add a 31x26 .png image in frontend/images/birds .  Go to frontend/js/birdColors.js .  And add the file name along with the price in the list with the other birds ONLY THE NAME not .png behind it.  •  For example:     Yes it is possible to animate .png images and those animations will then play in the game (or just use static images)   Don't ask how, w"
+ },
+ {
+  "slug": "fusegrid",
+  "title": "FUSE/GRID",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "neon",
+   "grid",
+   "survival",
+   "fast"
+  ],
+  "pitch": "A neon arcade grid you have to survive.",
+  "description": "Move, dodge and collect on a grid that keeps changing. Fast rounds, bright colours and a loud soundtrack.",
+  "pageTitle": "FUSE/GRID — play the bomb-grid arcade in the browser",
+  "metaDesc": "Play Fusegrid free in the browser: a single-player bomb-grid arcade in CLASSIC 2D, PIXEL or REAL 3D. Eight levels, three difficulties, keyboard, touch or controller.",
+  "readme": "FUSE/GRID •  INSERT COIN. Light the fuse, clear the level, don't stand in the blast. •  Fusegrid is a single-player bomb-grid arcade you play right in your browser. Flip REAL 3D ⇄ CLASSIC 2D (or hand-pixelled PIXEL ) whenever you like, set the DIFFICULTY to NORMAL, HARD or EXPERT, and blow your way through eight levels of bricks, foes and chiptune. •       •   • ▶ PRESS START: hmarzban.github.io/fusegrid/ • No install needed, no account, no server. Just press start. •  Sharing the link? Keep the trailing slash :  https://hmarzban.github.io/fusegrid/ . The no-slash redirect drops the  Open Graph tags, so chat apps show no preview card ( og.png , 1200×630). • --- • 🕹️ How to play •  The one rule: clear every enemy in the level to advance. • - Gold WALL never breaks. Green BRICK breaks, and stops a normal blast. - Every world has its own floor tile: BOOSTER, ICE PATCH, CONVEYOR, STREAM, TR"
+ },
+ {
+  "slug": "go-forth-and-conquer",
+  "title": "Go Forth and Conquer",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "pixel",
+   "jump",
+   "js13k"
+  ],
+  "pitch": "Run and jump across a green platform level.",
+  "description": "A js13kGames 2023 entry by @Hambo3. A side-view platform level with grass and a character.",
+  "pageTitle": "Go Forth and Conquer - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Go Forth and Conquer • A game for js13k 2023  Take charge of Puppy who must find help for his owner who has become trapped. Find help and guide them back to Tony, your owner. Look out for big mean dogs who prowl the woods. • Gameplay WAD Arrows Gamepad to move SPACE to throw rock • General Fight your way across the levels to defeat the ruler of each kingdom. Collect their crown to conquer the kingdom and rank up your nobility.  Game ends when you achieve King of all you survey. • Gameplay variations. • Go Forth Fight your way as far as you can to get the furthest distance. You still canquer kingdoms and defeat bosses but will get a distance of land conquered score. On game over you restart. • Conquer Conquer kingdoms and rank up your nobility to become King. On death you will restart on that kingdom. Escape to quit to menu. • Development  Visual studio code using my own game library modu"
+ },
+ {
+  "slug": "hunt-shadow",
+  "title": "Hunt for the Shadow Rider",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "chase",
+   "pixel",
+   "platformer",
+   "short"
+  ],
+  "pitch": "Chase a rider across a dusty plain.",
+  "description": "A short platformer about a chase that keeps getting away. Jump, dodge and close the gap before the trail goes cold.",
+  "pageTitle": "Hunt for the Shadow Rider by bluestreak0",
+  "metaDesc": "Action platformer set in a cyberpunk future",
+  "readme": "Credits Art - Sprites, tiles and icon by Ansimuz, license: CC-0  - https://opengameart.org/content/warped-city  - https://opengameart.org/content/warped-character-pro - Simple Pixel GUI by domsson, license: CC-0  - https://opengameart.org/content/simple-pixel-gui-programmer-art - Hearts by TokyoGeisha, license: CC-0  - https://opengameart.org/content/pixel-hearts Music - Neon Runner, Quirky Runner, Electric Rain and Mayhem by Eric Matyas, license: CC-BY 4.0  - https://opengameart.org/content/neon-runner  - www.soundimage.org Fonts - Terminal Grotesque by Raphaël Bastide, license: OFL  - https://fontlibrary.org/en/font/terminal-grotesque - Pixel Operator 8 by Jayvee Enaguas (HarvettFox96), license: CC-0  - https://fontlibrary.org/en/font/pixel-operator Tools - Godot Engine - Sfxr - LMMS - Audacity - GIMP - Ubuntu"
+ },
+ {
+  "slug": "javascript-ai-rock-paper-scissors",
+  "title": "AI Rock Paper Scissors",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "classic",
+   "ai",
+   "quick",
+   "guessing"
+  ],
+  "pitch": "Play rock paper scissors against a foe that learns your habits.",
+  "description": "Rock paper scissors against a computer player that remembers what you played before and uses it.",
+  "pageTitle": "Javascript AI Rock Paper Scissors",
+  "metaDesc": "Javascript AI Rock, Paper, Scissors",
+  "readme": "Javascript AI Rock Paper Scissors • Demo • The game can be played on GitHub by clicking here • Installation •  No installation  • Just open the index file in your browser to play. • Controls • Click on your choice and wait for the computer to take its turn. I've slowed the time between player and computer choice to draw out the game a bit, but by modifying the timeout in the app.js script, you can control the length of time between plays. • The AI will remember patterns and make moves based on your historical moves. • Created using brain.js for the AI. • Screenshots •"
+ },
+ {
+  "slug": "js13k-13th-century",
+  "title": "Meandering Medieval Merchant",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "trading",
+   "medieval",
+   "js13k",
+   "small"
+  ],
+  "pitch": "Trade your way across a thirteenth century map.",
+  "description": "A js13kGames 2023 entry on the 13th century theme: a merchant travels and trades in a game under thirteen kilobytes.",
+  "pageTitle": "Meandering Medieval Merchant | js13kGames 2023",
+  "metaDesc": "",
+  "readme": "JS13K 2023 - Meandering Medieval Merchant Explore 13th century england as a merchant earning as much coin as you can. Hire guards to help protect you on your travels. • In combat, click and drag to move and aim respectively. If you are not aiming at an enemy you will guard instead. • Building requirements: - Haxe - 7-zip - npm  - svgo  - uglifyjs  - roadroller  - html-minifier"
+ },
+ {
+  "slug": "js13k2023",
+  "title": "The Mongol Horde",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "history",
+   "js13k",
+   "strategy",
+   "small"
+  ],
+  "pitch": "Command a horde in a thirteen kilobyte game.",
+  "description": "A js13kGames 2023 entry about the Mongol Horde, played in the browser.",
+  "pageTitle": "The Mongol Horde | js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13k2023 •  npm start to run whilst watching. •  npm run build to create the production build. •  npm run preview to serve the production build."
+ },
+ {
+  "slug": "julia-sanfrancisco",
+  "title": "Where in the World is Julia?",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "Apache-2.0",
+  "tags": [
+   "detective",
+   "geography",
+   "clues",
+   "education"
+  ],
+  "pitch": "Chase a suspect across the globe by following clues.",
+  "description": "A browser remake of the Carmen Sandiego detective game, where clues send you from city to city.",
+  "pageTitle": "Julia Sanfrancisco",
+  "metaDesc": "Chase Julia and her accomplices across different countries, unraveling clues, solving puzzles, and expanding your geography knowledge in this exciting detective game.",
+  "readme": "Julia Sanfrancisco • Chase Julia and her accomplices across different countries, unraveling clues, solving puzzles, and expanding your geography knowledge in this exciting detective game. • 🕹️ Play it now — 💻 Devlog on Discord & Twitter  •   • --- • About the project •  Julia Sanfrancisco is a clone of the 80s MS-DOS game Where in the World is Carmen Sandiego?. This project is meant as a proof-of-concept for leveraging generative AI to create the game and it's assets. • Short-term roadmap • - Implement the game mechanics from the original game - Generate updated clues for the cities featured in the original game - Generate new artwork for the cities featured in the original game - Implement a new mobile-based UI with improved UX • Follow the current progress here. • --- • Development • Current stack • - Written in Typescript using SvelteKit . - There is no backend, the game runs entire"
+ },
+ {
+  "slug": "jurassic-nursery",
+  "title": "Jurassic Nursery",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "pet",
+   "dinosaur",
+   "js13k",
+   "cozy"
+  ],
+  "pitch": "Pet and feed a small triceratops.",
+  "description": "A gentle js13kGames entry about keeping a baby triceratops happy: pet it, feed it lettuce and watch it grow.",
+  "pageTitle": "🥬🦎 Jurassic Nursery",
+  "metaDesc": "Pet and feed adorable triceratops.",
+  "readme": "•   • Pet and feed adorable triceratops. • If you feed them well they might reproduce. Would you be able to breed a golden one ? • - 🦎 play - 🏆 or go to the js13k entry page - 📓 read the postmortem • Screenshots •       •  Adorable, I know  • Usage •   • TODO • - [x] color pattern - [x] triceratops ray collision - [x] walk to a point - [x] restrict playground, allows to have a spot for  - secure food  - drop triceratops - [x] collision avoidance - [x] restrict camera movement (pan only ? two finger on mobile and pan on mouse hover edge on desktop ) - [x] trees - [x] bones on trees • - [ ] react to mouse movement, fruit pick up ect .. - [ ] ui select triceratops"
+ }
+]

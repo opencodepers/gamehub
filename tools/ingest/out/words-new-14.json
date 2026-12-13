@@ -1,0 +1,230 @@
+[
+ {
+  "slug": "racing-game",
+  "pitch": "Race three AI cars through a neon cyberpunk city over a three lap championship. The towers, fog and track are generated, and nitro is there for the straights.",
+  "tags": [
+   "racing",
+   "3d",
+   "cyberpunk",
+   "championship",
+   "nitro"
+  ]
+ },
+ {
+  "slug": "slopy-platform",
+  "pitch": "Run and slide over sloped tiles in a small platformer built on Phaser Arcade physics. The author calls it a clip of a larger project still in progress.",
+  "tags": [
+   "platformer",
+   "slopes",
+   "phaser",
+   "tiles"
+  ]
+ },
+ {
+  "slug": "space-dude-platformer",
+  "pitch": "Guide a spaceman across short platform levels, collect points and keep away from the baddies. A score counter and a game over screen follow each run.",
+  "tags": [
+   "platformer",
+   "space",
+   "score",
+   "collecting"
+  ]
+ },
+ {
+  "slug": "staticchess",
+  "pitch": "Play chess against a friend on one screen or against the computer, with four opening moves it can choose and a hint when you want one. It runs offline.",
+  "tags": [
+   "chess",
+   "board",
+   "two-player",
+   "offline"
+  ]
+ },
+ {
+  "slug": "super-benji",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "sussy-bird",
+  "pitch": "Flap a bird through gaps between pipes that never stop coming, and beat your own high score. A Flappy Bird clone built on Kaboom.js.",
+  "tags": [
+   "flappy-bird",
+   "arcade",
+   "pipes",
+   "high-score"
+  ]
+ },
+ {
+  "slug": "the-black-cats-escape",
+  "pitch": "Place items on the board so the cat can reach the flag. Each piece you set changes the path the cat takes, so the order matters.",
+  "tags": [
+   "puzzle",
+   "cat",
+   "pathfinding",
+   "grid",
+   "open source"
+  ]
+ },
+ {
+  "slug": "the-black-cross-cat",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "third-person-mc",
+  "pitch": "Walk a procedural Minecraft-style world in third person, through grass, forest, desert and frozen sea biomes. The demo also has lock-on melee combat.",
+  "tags": [
+   "voxel",
+   "third-person",
+   "procedural",
+   "exploration"
+  ]
+ },
+ {
+  "slug": "tiao",
+  "pitch": "Place a stone or jump over an enemy stone to capture it, and keep jumping while the chain lasts. Ten captures wins, with no luck and no hidden information.",
+  "tags": [
+   "abstract",
+   "board",
+   "two-player",
+   "captures"
+  ]
+ },
+ {
+  "slug": "tuxpusher",
+  "pitch": "Drop coins onto a 3D table and hope the pile pushes them into a slot. A gold coin in a silver slot pays double, and a Tux pays six times over.",
+  "tags": [
+   "coin-pusher",
+   "3d",
+   "arcade",
+   "tux"
+  ]
+ },
+ {
+  "slug": "very-simple-tetris-created-by-copilot",
+  "pitch": "Stack falling blocks and clear lines in a classic Tetris, or watch two computer players take each other on. It works offline and installs to the home screen.",
+  "tags": [
+   "tetris",
+   "falling-blocks",
+   "ai",
+   "pwa"
+  ]
+ },
+ {
+  "slug": "voidstrike",
+  "pitch": "Command a sci-fi army in a real-time strategy match inside a browser tab. Gather resources, order 3D battles and hold your ground against the other side.",
+  "tags": [
+   "rts",
+   "sci-fi",
+   "3d",
+   "strategy"
+  ]
+ },
+ {
+  "slug": "wall-go",
+  "pitch": "Take turns placing walls and moving your piece on a 7x7 board, then close the other player in. Two to four people can play, against the computer too.",
+  "tags": [
+   "board",
+   "territory",
+   "walls",
+   "multiplayer"
+  ]
+ },
+ {
+  "slug": "witchcat",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "atom-clicker",
+  "pitch": "Click one atom until you can afford generators, then let them earn while you are away. Prestige resets the run for permanent bonuses.",
+  "tags": [
+   "idle",
+   "clicker",
+   "prestige",
+   "science"
+  ]
+ },
+ {
+  "slug": "aurora-snap",
+  "pitch": "Go out into the night wilderness with a camera and photograph the aurora borealis. A small js13kGames entry about waiting for the right sky.",
+  "tags": [
+   "photography",
+   "night",
+   "aurora",
+   "exploration"
+  ]
+ },
+ {
+  "slug": "brewing-disaster",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "capybara",
+  "pitch": "Click the moving capybara as many times as you can before the 45 second timer runs out. Every click adds one point and there is nothing else to learn.",
+  "tags": [
+   "clicker",
+   "timed",
+   "capybara",
+   "arcade"
+  ]
+ },
+ {
+  "slug": "centrix",
+  "pitch": "You are stuck on a desolate planet with a toxic atmosphere and have to keep yourself alive. Each action you choose protects your life or costs it.",
+  "tags": [
+   "survival",
+   "sci-fi",
+   "choices",
+   "planet",
+   "open source"
+  ]
+ },
+ {
+  "slug": "cooler",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "coup-ahoo",
+  "pitch": "Take over after one failure too many from your own fleet. A short action game built on that one idea for js13kGames 2024.",
+  "tags": [
+   "action",
+   "fleet",
+   "space",
+   "comedy"
+  ]
+ },
+ {
+  "slug": "cubes2",
+  "pitch": "Shoot cubes in a simple 3D arena where your health follows your score. Drop into negative points and your own cube turns red until you climb back.",
+  "tags": [
+   "shooter",
+   "3d",
+   "arena",
+   "arcade"
+  ]
+ },
+ {
+  "slug": "dodgeball",
+  "pitch": "A very small game written in 200 lines of Pixi.JS code while learning the library. The author calls it a first try and says it is not good.",
+  "tags": [
+   "pixi.js",
+   "arcade",
+   "learning",
+   "experimental"
+  ]
+ },
+ {
+  "slug": "dungeon-crawler-rpg-od",
+  "pitch": "Climb a randomly generated dungeon, pick one of three upgrades each level and carry your gear into the next run. Dying resets progress but not equipment.",
+  "tags": [
+   "roguelite",
+   "dungeon",
+   "loot",
+   "upgrades"
+  ]
+ }
+]

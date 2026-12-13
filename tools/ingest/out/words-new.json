@@ -1,127 +1,130 @@
 [
  {
-  "slug": "biralo",
+  "slug": "shikken",
+  "pitch": "Run a zen-like settlement as the shikken of 13th century Japan. Place buildings, gather resources and keep the town going while the Mongols press.",
+  "tags": ["rts", "city-builder", "japan", "medieval", "open source"],
+  "description": "Run a zen-like settlement as the shikken, the supreme leader of 13th century Japan. Place buildings, gather resources and keep the town going while the Mongols demand that Japan submits."
+ },
+ {
+  "slug": "super-mario-phaser",
+  "pitch": "Run and jump a Super Mario Bros level that is built fresh each time you start. The remake keeps the classic blocks and enemies but randomises the layout.",
+  "tags": ["platformer", "mario", "procedural", "retro"]
+ },
+ {
+  "slug": "super2023",
+  "pitch": "Start with one block and raise a castle from it, room by room. A small strategy game set in the 13th century where the fortress is your own design.",
+  "tags": ["castle", "building", "medieval", "pixel"]
+ },
+ {
+  "slug": "supertux-classic",
+  "pitch": "Play the first SuperTux milestone rebuilt in Godot, with Tux running and jumping through ice levels. It also ships a level editor and custom enemies.",
+  "tags": ["platformer", "penguin", "pixel", "fan-game", "godot"]
+ },
+ {
+  "slug": "tessel",
+  "pitch": "Place tiles with matching colours to make shapes and fill the board. You can play nine tilings, from squares to Cairo patterns, with no timer.",
+  "tags": ["tiles", "logic", "relaxing", "tilings"]
+ },
+ {
+  "slug": "the-qubit-factory",
+  "pitch": "Wire gates and route qubits to build circuits that solve each challenge. The puzzles teach quantum computing inside a story about robots in a factory.",
+  "tags": ["quantum", "circuits", "puzzle", "educational"]
+ },
+ {
+  "slug": "tide-templars",
+  "pitch": "Steer a Templar ship home through rocks, keeping the hull whole and the crew fed. Fish along the way keep the men ready for the next stretch.",
+  "tags": ["sailing", "medieval", "rocks", "voyage"]
+ },
+ {
+  "slug": "witchcup1276",
+  "pitch": "Race a broomstick around four courses at the 1276 Witch World Cup. Steer with the arrows, dodge the low-flying brooms and jinxes, and finish first.",
+  "tags": ["racing", "witch", "broom", "arcade"]
+ },
+ {
+  "slug": "adventures-of-red",
+  "pitch": "Kill one enemy and collect twenty coins to finish this small platformer. It was made in four hours in GDevelop and runs in a browser.",
+  "tags": ["platformer", "coins", "jumping", "gdevelop"]
+ },
+ {
+  "slug": "afterlife",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "black-cat-detective-agency",
+  "slug": "asdf",
+  "pitch": "Repeat the growing sequence of four keys, like the Simon toy from 1978. The whole game is played on the keyboard, with no clicking needed.",
+  "tags": ["memory", "simon", "keyboard", "sequence"]
+ },
+ {
+  "slug": "atasteoftheirownmedicine-gameoff2022",
+  "pitch": "Fight back against enemies while you carry no weapon of your own. A Unity entry for Game Off 2022, played from its itch page.",
+  "tags": ["shooter", "defence", "unarmed", "unity"],
+  "description": "Fight back against enemies while you carry no weapon of your own. The game was made in Unity for Game Off 2022 and runs from its itch page."
+ },
+ {
+  "slug": "bee-kind",
+  "pitch": "Guard the hives as BeeKeeper Bunny, collecting pollen and shooting honey at the blue ZomBees. When a hive fills with honey, a new bee is born.",
+  "tags": ["bee", "defence", "honey", "garden"]
+ },
+ {
+  "slug": "bird-commander-2",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "black-cat-on-a-hot-tin-roof",
-  "pitch": "Run across a hot roof with one minute to save Kitty. Tap or press space to jump, hold for a bigger jump and press again to double jump.",
-  "tags": ["platformer", "cat", "chase", "jumping", "open source"]
+  "slug": "bit-butcher",
+  "pitch": "Wander a strange world of animals as the only one who knows how to use tools, and butcher your way through. Finishing every achievement wins.",
+  "tags": ["top-down", "survival", "animals", "achievements"]
  },
  {
-  "slug": "black-cat-potions",
-  "pitch": "Brew potions to fill the orders at the Black Cat Potions store. Get the recipes right to unlock new ingredients, and too many mistakes closes the shop.",
-  "tags": ["potions", "shop", "recipe", "point-and-click"]
+  "slug": "blockquest-remake",
+  "pitch": "Play a C++ remake of the BlockQuest flash game, with its art taken straight from the original SWF. Builds run in the browser.",
+  "tags": ["dungeon", "remake", "c-plus-plus", "pixel"]
  },
  {
-  "slug": "black-cat-survivor",
-  "pitch": "Collect gems from stray cats while a boss hands out random weapons. Catnip draws the cats to you, and every scratch costs you.",
-  "tags": ["survival", "top-down", "cat", "gems", "weapons", "open source"]
+  "slug": "breakout-game",
+  "pitch": "Clear a wall of numbered blocks by bouncing the ball into them, one hit off each time. The paddle follows your mouse and each game gives three lives.",
+  "tags": ["breakout", "arcade", "bricks", "mouse"]
  },
  {
-  "slug": "blackcathacker",
-  "pitch": "Guide Script, a cat who wants to be a hacker, onto her owner's desk and computer. Spam the letter keys to ship code before the owner comes back.",
-  "tags": ["stealth", "platformer", "cat", "typing", "open source"]
+  "slug": "burger-burner-deluxe",
+  "pitch": "Avoid the fires spreading across a top-down kitchen for as long as you can. A remake of an older game by the same author, with a best score to beat.",
+  "tags": ["dodging", "fire", "kitchen", "arcade"]
  },
  {
-  "slug": "brain-training-app",
-  "pitch": "Match the shape or the sound you met N steps back in a dual n-back drill. Visual and audio cues, with stats and history to show your progress.",
-  "tags": ["memory", "n-back", "brain", "drills"]
+  "slug": "caviardeul",
+  "pitch": "Guess the words of a hidden French Wikipedia article, one word at a time. Every guess reveals its matches, and a new article arrives each day.",
+  "tags": ["words", "guessing", "french", "daily"]
  },
  {
-  "slug": "byte-armada",
-  "pitch": "Send ships across the field by clicking two of five zones: the first sets the lane and speed, the second sets range. Faster ships carry less health.",
-  "tags": ["tactics", "fleet", "space", "multiplayer"]
- },
- {
-  "slug": "cat-apult",
-  "pitch": "Aim a catapult and launch a cat at the target. A short physics game made for js13kGames 2025 on the black cat theme.",
-  "tags": ["catapult", "physics", "aiming", "cat", "open source"]
- },
- {
-  "slug": "cat-astrophe",
-  "pitch": "Guide your hero to the sweets, but cross the black cat and it triggers a run of random bad luck. A small game of skill, luck and sugar.",
-  "tags": ["luck", "events", "cat", "sweets", "skill"]
- },
- {
-  "slug": "cat-mouse-hunt",
+  "slug": "cooking-for-skully",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "cat-rooftop-adventure",
-  "pitch": "Help a cat climb as high as it can across the rooftops. A small climbing game that had to fit in thirteen kilobytes for js13kGames 2025.",
-  "tags": ["climbing", "rooftop", "cat", "jumping", "open source"]
+  "slug": "cut-the-string",
+  "pitch": "Steer a catheter through a narrow blood vessel without touching the wall. A serious game built to show the difficulties of minimally invasive surgery.",
+  "tags": ["surgery", "medical", "simulation", "skill"]
  },
  {
-  "slug": "cat-shooter",
-  "pitch": "Shoot through cursed catacombs, collecting glowing shards to open runic doors before the ritual ends. Black cats, wraiths and stone idols hunt you.",
-  "tags": ["horror", "first-person", "shooter", "catacombs"]
- },
- {
-  "slug": "cat-shooter-ritual-catacombs",
-  "pitch": "Collect glowing shards in cursed catacombs to unseal the ritual doors and live through nine lives. Enemies charge when their eyes flare red.",
-  "tags": ["horror", "first-person", "shooter", "ritual", "open source"]
- },
- {
-  "slug": "catapoolt",
-  "pitch": "Jump, eat and grow, until something goes wrong. A short arcade game built for js13kGames 2025 around one simple rule.",
-  "tags": ["jumping", "eating", "growth", "cat", "open source"]
- },
- {
-  "slug": "catculus",
-  "pitch": "Put your maths and memory to the test in a short cat-themed round. A js13kGames 2025 entry built by Antti Haavikko.",
-  "tags": ["maths", "memory", "quiz", "cat"]
- },
- {
-  "slug": "civic-nightmare",
-  "pitch": "Play a debt-burdened citizen trying to renew a passport in a satirical top-down world. Districts, caricatures and red tape stand in your way.",
-  "tags": ["satirical", "top-down", "story", "bureaucracy"]
- },
- {
-  "slug": "clawdia",
+  "slug": "dante",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "cosmic-dash-jam-2025",
-  "pitch": "Slide a small ship through the cosmos and keep the flow going. A calm arcade game made for the MadeWithDefold jam in 2025.",
-  "tags": ["arcade", "space", "flow", "relaxing"]
+  "slug": "dead-again",
+  "pitch": "Hold off waves of zombies, vampires and ghosts with a mouse-aimed weapon. Enemies get stronger the longer you live, and touch controls are there too.",
+  "tags": ["survival", "zombies", "shooter", "waves"],
+  "description": "Hold off waves of zombies, vampires and ghosts with a mouse-aimed weapon. The enemies get stronger the longer you last, and the game also runs on a phone with two thumb sticks."
  },
  {
-  "slug": "dinner-for-two",
-  "pitch": "No description from the author yet.",
-  "tags": []
+  "slug": "deadly-affection",
+  "pitch": "Rotate pipes and tiles to aim a death beam from the Necromancer to the Fairy. Hearts along the route add a bonus, and NEAR unlocks extra levels.",
+  "tags": ["puzzle", "pipes", "necromancer", "blockchain"]
  },
  {
-  "slug": "drive-mad",
-  "pitch": "Race a car around an arcade track in short bursts. Keyboard, gamepad and touch all work, and the whole game runs from one page.",
-  "tags": ["racing", "arcade", "cars", "touch"]
- },
- {
-  "slug": "fate",
-  "pitch": "Fight mythical monsters in the first person with a small set of weapons. Each level brings tougher enemies, and the 3D engine is plain JavaScript.",
-  "tags": ["fps", "monsters", "fantasy", "3d"]
- },
- {
-  "slug": "feline-fury",
-  "pitch": "Dodge through a house as a black cat and bounce cucumbers back at your enemies. Melee has a long cooldown, so the flippers and the robot vacuum matter.",
-  "tags": ["top-down", "cat", "dodging", "melee", "open source"]
- },
- {
-  "slug": "freiren-the-funeral",
-  "pitch": "Travel as an elf mage through forest, snow and desert, fighting monsters in turn-based battles. Towns, shops, chests and a boss fight line the way.",
-  "tags": ["rpg", "turn-based", "exploration", "fantasy"]
- },
- {
-  "slug": "furball",
-  "pitch": "Tap left or right to make a cat jump between floating platforms and climb as high as you can. Where you tap decides the jump, and a fall costs points.",
-  "tags": ["arcade", "jumping", "procedural", "cat", "endless"]
+  "slug": "death-tournament",
+  "pitch": "Command squads of small units across a dark grid and take the field. A compact real-time strategy game fought square by square.",
+  "tags": ["rts", "units", "grid", "tactics"]
  }
 ]

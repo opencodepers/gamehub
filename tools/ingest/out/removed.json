@@ -142,5 +142,69 @@
   "repo": "https://github.com/Steffen-src/stud-and-stack",
   "reason": "not a game: page shows a tool, manual, store, community or add-on",
   "removed": "2026-12-13"
+ },
+ {
+  "slug": "motion-skills",
+  "title": "Motion Skills",
+  "playUrl": "https://www.iart.ai/skills",
+  "repo": "https://github.com/iart-ai/motion-skills",
+  "reason": "not a game: page shows a tool, engine, studio or skills for agents",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ohmygame",
+  "title": "Ohmygame",
+  "playUrl": "https://ohmygame.ai",
+  "repo": "https://github.com/WhiteTowerAI/ohmygame",
+  "reason": "not a game: page shows a tool, engine, studio or skills for agents",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "playload",
+  "title": "playload",
+  "playUrl": "https://kitao.dev/playload/",
+  "repo": "https://github.com/kitao/playload",
+  "reason": "not a game: page shows a tool, engine, studio or skills for agents",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "tet-craft",
+  "title": "Tet Craft",
+  "playUrl": "https://ceneezer.itch.io/tet-craft",
+  "repo": "https://github.com/ceneezer/Tet-craft",
+  "reason": "not a game: page shows a tool, engine, studio or skills for agents",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "underglass",
+  "title": "Underglass",
+  "playUrl": "https://underglass.dev",
+  "repo": "https://github.com/RaananW/underglass",
+  "reason": "not a game: page shows a tool, engine, studio or skills for agents",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "cat-shooter-ritual-catacombs",
+  "title": "Cat Shooter Ritual Catacombs",
+  "playUrl": "https://play.js13kgames.com/cat-shooter-ritual-catacombs",
+  "repo": "https://github.com/js13kGames/cat-shooter-ritual-catacombs",
+  "reason": "duplicate of cat-shooter",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "portfolio-website-v2",
+  "title": "Portfolio Website V2",
+  "playUrl": "https://www.mohfarid.com",
+  "repo": "https://github.com/08mfp/portfolio-website-V2",
+  "reason": "not a game: page is a portfolio site or a starter kit",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "react-three-next",
+  "title": "React Three Next",
+  "playUrl": "https://react-three-next.vercel.app",
+  "repo": "https://github.com/pmndrs/react-three-next",
+  "reason": "not a game: page is a portfolio site or a starter kit",
+  "removed": "2026-12-13"
  }
 ]

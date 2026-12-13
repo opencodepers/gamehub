@@ -1,0 +1,131 @@
+[
+ {
+  "slug": "k1n3kt-archery",
+  "pitch": "Shoot at targets in an archery range that reads the angle of your webcam view. The camera finds the lane line and turns your aim into a shot.",
+  "tags": ["archery", "webcam", "aiming", "13th-century"]
+ },
+ {
+  "slug": "kiomet",
+  "pitch": "Start with a small country and push your border into unclaimed land against other players. Alliances are allowed, but your king has to survive.",
+  "tags": ["rts", "multiplayer", "territory", "real-time"]
+ },
+ {
+  "slug": "knight",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "knights-of-acre",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "last-viking",
+  "pitch": "Iceland, 1262. The island is coming under Norwegian rule and the old gods are being pushed out. A short game set at that turn.",
+  "tags": ["viking", "iceland", "history", "13th-century"]
+ },
+ {
+  "slug": "lidar-dungeon",
+  "pitch": "Fight through a procedural spaceship where only your LiDAR sweep shows the walls. Collect upgrades and push deeper, with a mouse and keyboard.",
+  "tags": ["bullet-hell", "roguelike", "lidar", "procedural"]
+ },
+ {
+  "slug": "light-shadow",
+  "pitch": "Move through a two-colour world where light on one side changes the play space on the other. A 48 hour jam puzzle about symmetry.",
+  "tags": ["shadow", "light", "symmetry", "puzzle"]
+ },
+ {
+  "slug": "llm-alchemy",
+  "pitch": "Drag two elements together and a model invents what they make, then paints it. Start from earth, water, air, fire and time, and keep combining.",
+  "tags": ["alchemy", "crafting", "ai-generated", "discovery"]
+ },
+ {
+  "slug": "magna-carta",
+  "pitch": "Fit all the given words into the space you are handed. A short word puzzle made for js13kGames 2023 by Antti Haavikko.",
+  "tags": ["words", "fitting", "puzzle"],
+  "description": "Fit all the given words into the space you are handed. The board gives you little room and every letter has to land somewhere."
+ },
+ {
+  "slug": "marco",
+  "pitch": "Search a low-poly castle for Marco Polo and follow the audio clues to each room. It is built for a VR headset with stereo sound.",
+  "tags": ["vr", "exploration", "audio", "castle"]
+ },
+ {
+  "slug": "mazegame",
+  "pitch": "Walk through a 3D maze built with Three.js and find the way out. A small browser maze the author made for fun.",
+  "tags": ["maze", "3d", "three.js", "open source"],
+  "description": "Walk through a 3D maze built with Three.js and find the way out. It is a small browser game the author made for fun, with nothing to install."
+ },
+ {
+  "slug": "memory-game-bsi",
+  "pitch": "Turn over cards and match the pairs in as few tries as you can. A Portuguese memory game built with plain HTML, CSS and JavaScript.",
+  "tags": ["memory", "cards", "matching", "portuguese"]
+ },
+ {
+  "slug": "moai-alley",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "mongol-march",
+  "pitch": "Send an army across a wide side-view field and keep your force moving. A strategy entry for js13kGames 2023.",
+  "tags": ["army", "strategy", "side-view", "mongols"]
+ },
+ {
+  "slug": "piano-flow",
+  "pitch": "Follow the notes and play along to piano pieces with your keyboard. The rhythm mode takes its cue from Touch Pianist and runs on MIDI files.",
+  "tags": ["music", "piano", "rhythm", "midi", "open source"],
+  "description": "Follow the notes and play along to piano pieces with your keyboard. The rhythm mode takes its cue from Touch Pianist, and the pieces run on MIDI files."
+ },
+ {
+  "slug": "plank-puzzle-game",
+  "pitch": "Solve 19 boards under a handful of rules that are easy to learn and hard to finish. A level editor lets you draw, test and share your own.",
+  "tags": ["puzzle", "logic", "level-editor", "boards"]
+ },
+ {
+  "slug": "plunder-survivors",
+  "pitch": "Hold out against waves of enemies on a top-down island and take what they drop. A survivors-style action game made for js13kGames 2023.",
+  "tags": ["survivors", "top-down", "waves", "pirates"]
+ },
+ {
+  "slug": "porydrive-20",
+  "pitch": "Drive a car with WASD, brake with space and boost with shift while the camera zooms in and out. The car physics can be tuned in a config file.",
+  "tags": ["driving", "car", "3d", "arcade"]
+ },
+ {
+  "slug": "princess-of-corinium",
+  "pitch": "Click where the princess should walk and cure villagers with potions that match their blood. Rats chase the villagers and spread the plague.",
+  "tags": ["click-to-move", "plague", "potions", "villagers", "open source"],
+  "description": "Click where the princess should walk and she finds the route herself. Rats infect the villagers of Corinium, and only a potion of the right colour cures them."
+ },
+ {
+  "slug": "quick-dungeon-crawler-rpg-od",
+  "pitch": "Crawl endless randomised dungeon floors, pick a route at each split and fight in turn. Play a Paladin who heals or a Scout who dodges.",
+  "tags": ["dungeon", "roguelike", "endless", "companions"]
+ },
+ {
+  "slug": "rapid-dominance",
+  "pitch": "Take turns moving units on a grid and fight to control the map, alone against the computer or over the network. The match saves every turn.",
+  "tags": ["turn-based", "tactics", "grid", "network"]
+ },
+ {
+  "slug": "react-multiplayer-x-o",
+  "pitch": "Play noughts and crosses against a second player on the same screen. A small React board with nothing else on it.",
+  "tags": ["noughts-and-crosses", "two-players", "board", "react"]
+ },
+ {
+  "slug": "react-tenzi-game",
+  "pitch": "Roll ten dice, keep the results you want and try to make all ten match. A browser version of the Tenzi dice game, built in React.",
+  "tags": ["dice", "tenzi", "luck", "react"]
+ },
+ {
+  "slug": "robin-of-thirteensley",
+  "pitch": "Play the demo cartridge of an overhyped 1970s adventure inside a toy shop. A tiny vintage adventure written for js13kGames 2023.",
+  "tags": ["adventure", "vintage", "toyshop", "retro"]
+ },
+ {
+  "slug": "ruins",
+  "pitch": "Your ship crashed on a frozen planet and only a cargo cube survived. Carry it north, scavenge ruins for warmth and food, and repair the escape core.",
+  "tags": ["roguelike", "survival", "cold", "scavenging", "turn-based"]
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "slug": "triskai-deka-phobia-card-game",
+  "pitch": "Pick cards for attack or defence, but keep your hand under 13 points or you lose it. The 12 card is a Shamrock, and it is your only shield against the 13.",
+  "tags": [
+   "cards",
+   "push-your-luck",
+   "numbers",
+   "solo",
+   "open source"
+  ],
+  "description": "Pick cards for attack or defence and try to keep your hand under 13 points, because a hand that reaches 13 is lost. Cards run from 1 to 11, and the 12 card is a Shamrock that protects you from the 13 card."
+ },
+ {
+  "slug": "ts-phaser-game-jumper",
+  "pitch": "Jump through each level, take the coins and keep clear of the bombs. The repository is also a Phaser 3 and TypeScript sandbox with the whole game inside it.",
+  "tags": [
+   "platformer",
+   "coins",
+   "levels",
+   "phaser",
+   "sandbox"
+  ]
+ },
+ {
+  "slug": "unloved-13",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "wasmbots",
+  "pitch": "Write a bot as a WebAssembly module and watch it fight in a multi-wizard arena. Libraries in several languages help you start, and example bots show the way.",
+  "tags": [
+   "wasm",
+   "bots",
+   "programming",
+   "arena",
+   "roguelike"
+  ]
+ },
+ {
+  "slug": "angry-temujin",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "beachy-beachy-ball",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "biomes-game",
+  "pitch": "Build, farm and trade with other players in a sandbox world that runs in the browser. It is a browser-first MMORPG written with Next.js and WebAssembly.",
+  "tags": [
+   "sandbox",
+   "mmorpg",
+   "multiplayer",
+   "farming",
+   "webassembly"
+  ]
+ },
+ {
+  "slug": "blastoff",
+  "pitch": "Move left and right past birds and satellites in an endless run, and fire a shield or a boost when you need one. Stars buy paints and stickers for your craft.",
+  "tags": [
+   "endless-runner",
+   "vector",
+   "arcade",
+   "powerups"
+  ]
+ },
+ {
+  "slug": "bounce-tales",
+  "pitch": "Roll through a tribute to the Nokia Bounce Tales, past obstacles and bosses. Several levels and difficulty settings, on a desktop or a phone.",
+  "tags": [
+   "platformer",
+   "nokia",
+   "nostalgia",
+   "mobile",
+   "open source"
+  ]
+ },
+ {
+  "slug": "break2zero",
+  "pitch": "Keep the blue ball in play and clear eleven levels of bricks, some of which sway from side to side. Three difficulties, bonus balls, lasers and safety nets.",
+  "tags": [
+   "breakout",
+   "arcade",
+   "bricks",
+   "retro"
+  ]
+ },
+ {
+  "slug": "castle-wars",
+  "pitch": "Click one of your castles and right click an enemy to send troops at it, or your own to upgrade it. Win by taking every enemy castle on the map.",
+  "tags": [
+   "strategy",
+   "castles",
+   "real-time",
+   "tactics",
+   "open source"
+  ]
+ },
+ {
+  "slug": "castledefense",
+  "pitch": "Hold the gate through fifteen waves, building and upgrading towers as the gold comes in. Three battlefields and three difficulty settings change the fight.",
+  "tags": [
+   "tower-defence",
+   "castle",
+   "waves",
+   "three.js"
+  ]
+ },
+ {
+  "slug": "castlefire",
+  "pitch": "Help a knight put out a dragon's fire by turning tiles on and off, in the manner of Lights Out. Each move changes the tiles around it.",
+  "tags": [
+   "puzzle",
+   "lights-out",
+   "knight",
+   "dragon"
+  ]
+ },
+ {
+  "slug": "cathedral-builder",
+  "pitch": "Dig up rock, cut the stones and raise a cathedral in under a hundred years. The building grows a piece at a time as the work goes on.",
+  "tags": [
+   "building",
+   "cathedral",
+   "medieval",
+   "management"
+  ]
+ },
+ {
+  "slug": "duelo",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "entitled",
+  "pitch": "Defend a castle from the peasants that the local lords have been cheating. A tower defence game on the 13th century theme from js13kGames 2023.",
+  "tags": [
+   "tower-defence",
+   "castle",
+   "peasants",
+   "history",
+   "open source"
+  ],
+  "description": "Defend a castle from the peasants that the local lords have been cheating out of their money. The game was built for the 13th century theme of js13kGames 2023 and sets out to be a tower defence game."
+ },
+ {
+  "slug": "flappy-bird",
+  "pitch": "Fly the bird between the pipes, collect coins and spend them on new skins in the shop. Dozens of bird looks wait there, from plain colours to Kirby.",
+  "tags": [
+   "flappy",
+   "one-button",
+   "endless",
+   "shop"
+  ]
+ },
+ {
+  "slug": "fusegrid",
+  "pitch": "Clear every enemy in the level before the blast catches you, and switch between 2D, pixel and 3D views whenever you like. Eight levels and three difficulties.",
+  "tags": [
+   "bomberman",
+   "arcade",
+   "grid",
+   "chiptune",
+   "3d"
+  ]
+ },
+ {
+  "slug": "go-forth-and-conquer",
+  "pitch": "Play Puppy, who must find help for a trapped owner and fight past the big dogs in the woods. Take each kingdom's crown to become king of all you survey.",
+  "tags": [
+   "platformer",
+   "dog",
+   "adventure",
+   "boss-fights"
+  ]
+ },
+ {
+  "slug": "hunt-shadow",
+  "pitch": "Hunt the Shadow Rider through a cyberpunk future in a short action platformer. Jump and dodge your way along the chase before the trail goes cold.",
+  "tags": [
+   "platformer",
+   "cyberpunk",
+   "chase",
+   "action"
+  ]
+ },
+ {
+  "slug": "javascript-ai-rock-paper-scissors",
+  "pitch": "Play rock paper scissors against a computer that remembers your past moves and plays the odds. The opponent is a small neural network trained in the browser.",
+  "tags": [
+   "rock-paper-scissors",
+   "ai",
+   "guessing",
+   "quick"
+  ]
+ },
+ {
+  "slug": "js13k-13th-century",
+  "pitch": "Travel 13th century England as a merchant and earn as much coin as you can. Hire guards to protect the goods you carry on the road.",
+  "tags": [
+   "trading",
+   "medieval",
+   "merchant",
+   "exploration"
+  ]
+ },
+ {
+  "slug": "js13k2023",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "julia-sanfrancisco",
+  "pitch": "Chase Julia and her accomplices from country to country by reading clues and solving puzzles. It is a browser remake of Where in the World is Carmen Sandiego?",
+  "tags": [
+   "detective",
+   "geography",
+   "clues",
+   "education"
+  ]
+ },
+ {
+  "slug": "jurassic-nursery",
+  "pitch": "Pet and feed a small triceratops, and keep it happy enough to breed. Feed them well and a golden one may turn up in the herd.",
+  "tags": [
+   "pet",
+   "dinosaur",
+   "breeding",
+   "cozy"
+  ]
+ }
+]

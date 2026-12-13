@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "emergency-mode",
+  "pitch": "Guide a damaged car to its destination without crashing it. A short 2D driving test built for the BigMode Game Jam, where patience matters as much as speed.",
+  "tags": ["driving", "reflexes", "arcade", "open source"]
+ },
+ {
+  "slug": "final-lift",
+  "pitch": "Wake inside an elevator that will not show which floor it is on. A short horror piece from js13kGames 2024, set between floors that should not exist.",
+  "tags": ["horror", "elevator", "escape"]
+ },
+ {
+  "slug": "frantic-run",
+  "pitch": "Sprint through an endless course while the pace keeps climbing. The author's own line calls it a fast paced browser endless runner.",
+  "tags": ["endless-runner", "platformer", "speed", "open source"]
+ },
+ {
+  "slug": "fri3",
+  "pitch": "Chop through happy students as the killer of Friday the 13th, with a katana and an axe. Kills earn experience, and the police come for you.",
+  "tags": ["horror", "slasher", "levelling", "open source"]
+ },
+ {
+  "slug": "gaia-maker",
+  "pitch": "Terraform a whole planet by raising seas, cooling the crust and changing its air. The simulation tracks temperature, biomass and carbon while you work.",
+  "tags": ["terraform", "planet", "simulation", "climate"]
+ },
+ {
+  "slug": "gecko-blaster",
+  "pitch": "Drag a gecko across the desert and shoot, grabbing power-ups and donuts on the way. A mobile friendly 8 bit shooter with a boss at the end of Mile 13.",
+  "tags": ["shmup", "pixel", "mobile", "boss-fight"]
+ },
+ {
+  "slug": "laundry-in-debt",
+  "pitch": "Run a laundromat where the bills land at 13:00 and grow with every machine you install. A trader called Wallow will swap machines with you.",
+  "tags": ["management", "money", "laundromat"]
+ },
+ {
+  "slug": "liminal-gap-runner",
+  "pitch": "Climb through a gap in the world and never slide back down. A small js13kGames 2024 platformer built around one upward climb.",
+  "tags": ["platformer", "climbing", "liminal"]
+ },
+ {
+  "slug": "monster-steps",
+  "pitch": "Cross a grid where a monster appears every 13 steps you take. Each of the 13 levels asks you to plan the whole route before you move.",
+  "tags": ["puzzle", "grid", "monsters", "planning", "open source"]
+ },
+ {
+  "slug": "no-flight-zone-13",
+  "pitch": "Shoot down enemy planes and collect numbered coins, but keep your total under 13. Go over and the wallet empties as a penalty.",
+  "tags": ["shooter", "planes", "numbers", "open source"]
+ },
+ {
+  "slug": "osm-15-puzzle",
+  "pitch": "Slide fifteen puzzle pieces that are pieces of a real street map. You can play it on twenty places, from the whole world down to the Vatican.",
+  "tags": ["sliding", "puzzle", "maps", "openstreetmap"]
+ },
+ {
+  "slug": "phantomicus",
+  "pitch": "Climb 13 floors of a haunted lab with a Spook Siphon, collect sparks to power it and trap the ghosts. Keys open the doors to the next floor.",
+  "tags": ["horror", "ghosts", "levels", "keys"]
+ },
+ {
+  "slug": "ping-pong-game",
+  "pitch": "Move your paddle with the mouse and keep the ball past the computer. A plain browser ping pong built in HTML, CSS and JavaScript.",
+  "tags": ["pong", "arcade", "reflexes"]
+ },
+ {
+  "slug": "pixi-game-match3",
+  "pitch": "Swap neighbouring pieces to line up three or more and clear them from the board. A match three game built with pixi.js, with a longer version linked separately.",
+  "tags": ["match-3", "pixi.js", "puzzle", "open source"]
+ },
+ {
+  "slug": "portfolio-website-v2",
+  "pitch": "A personal portfolio website for Mohamed Farid Patel, built with React, Three.js and Framer Motion. There is no game on the page.",
+  "tags": ["portfolio", "website", "react", "three.js", "open source"]
+ },
+ {
+  "slug": "pygame-2048",
+  "pitch": "Merge sliding number tiles until one of them reaches 2048. The classic puzzle written in Python with Pygame, with a browser demo and a restart key.",
+  "tags": ["2048", "sliding", "numbers", "python"]
+ },
+ {
+  "slug": "react-three-next",
+  "pitch": "A starter kit for Next.js and React Three Fiber that moves between pages without losing the 3D scene. There is no game here.",
+  "tags": ["starter", "next.js", "three.js", "open source"]
+ },
+ {
+  "slug": "rollermaze",
+  "pitch": "Roll a cuboctahedron from its drop point to the woods in thirteen seconds. Buttons open blocked paths, and grey sentinels chase you if you touch them.",
+  "tags": ["maze", "rolling", "timer", "chase", "open source"]
+ },
+ {
+  "slug": "sector-13",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "sharks-and-trains",
+  "pitch": "Lead a line of followers and keep them together while a spinning 13 scatters pinball bumpers. Touch followers to reclaim them and reach the full count to win.",
+  "tags": ["arcade", "followers", "avoidance", "open source"]
+ },
+ {
+  "slug": "snowboarder",
+  "pitch": "Ride a 3D slope with the arrow keys and keep going, because the run never ends. The score sits in the window title, and R gives a fresh random slope.",
+  "tags": ["snowboarding", "3d", "endless", "open source"]
+ },
+ {
+  "slug": "sub13",
+  "pitch": "Pick up speed boosts in a psychedelic lane racer, but never let the speed reach the thirteenth level. A fast run inspired by antigravity racing games.",
+  "tags": ["racing", "speed", "psychedelic", "lane-racer"]
+ },
+ {
+  "slug": "the-city-without-that-number",
+  "pitch": "Build a city where no kind of building may number 13, or any multiple of it. A WebGL2 city-building puzzler that counts housing and shops apart.",
+  "tags": ["city-building", "puzzle", "webgl", "numbers", "open source"]
+ },
+ {
+  "slug": "the-zen-of-hangman",
+  "pitch": "Guess a hidden word one letter at a time on a quiet, empty board. A minimal hangman made for phones, with none of the gallows drawings.",
+  "tags": ["hangman", "word", "calm", "mobile"]
+ },
+ {
+  "slug": "thearrowgame",
+  "pitch": "Join a room, ready up and fire arrows at the other players in short rounds. A 2D multiplayer duel built with Phaser and played over the web.",
+  "tags": ["multiplayer", "arrows", "arena", "pvp"]
+ }
+]

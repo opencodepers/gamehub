@@ -1,0 +1,463 @@
+[
+ {
+  "slug": "racing-game",
+  "title": "Neon Racing",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "racing",
+   "3d",
+   "threejs",
+   "nitro"
+  ],
+  "pitch": "Race AI cars through a neon city with nitro boosts.",
+  "description": "A 3D racing game in a cyberpunk city, with procedurally generated tracks, car physics and boost, drawn with Three.js.",
+  "pageTitle": "Poly City Racer: Turbo",
+  "metaDesc": "",
+  "readme": "• 🏎️ Poly City Racer: Turbo •  High-Octane 3D Racing in a Neon Cyberpunk City  •         •  🚀 PLAY NOW →  •   • --- • 🎬 Game Preview •   • 🏁 Race Menu   •  Dynamic menu with neon cyberpunk aesthetics  • --- • ⏱️ Countdown Intensity   •  Ready... Set... GO!  • --- • 🏆 Victory Celebration   •  Cross the finish line first and claim your victory!  •   • --- • ✨ Features at a Glance •       • 🌃 Immersive 3D World  - 350+ procedurally generated buildings - Neon-lit cyberpunk skyscrapers - Dynamic fog & professional lighting - Smooth curved racing track •     • 🏁 Competitive Racing  - 3 AI opponents with unique strategies - 3-lap championship race - Real-time position tracking - Smart collision avoidance •         • 🚗 Advanced Physics  - Realistic car dynamics - Nitrous boost system - Drift mechanics - Building collision detection •     • 🎨 Premium Visuals  - Real-time minimap - Partic"
+ },
+ {
+  "slug": "slopy-platform",
+  "title": "Sloped Platformer",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "phaser",
+   "tiles",
+   "physics"
+  ],
+  "pitch": "Run and slide across sloped tiles in a small Phaser platformer.",
+  "description": "A playable platformer demo built with Phaser 3 Arcade physics and a Tiled map, made to show how sloped tiles work.",
+  "pageTitle": "slopy platformer",
+  "metaDesc": "",
+  "readme": "slopy-platform source code for sliding on a platformer game with sloped tiles using Phaser 3 Arcade and Tiled map editor a clip of my yet uncompleted platformer game project"
+ },
+ {
+  "slug": "space-dude-platformer",
+  "title": "Space Dude",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "space",
+   "phaser",
+   "small"
+  ],
+  "pitch": "Jump a small spaceman through a platform course.",
+  "description": "A small Phaser 3 platformer: run, jump and reach the end of each short level.",
+  "pageTitle": "Space Dude Platformer",
+  "metaDesc": "",
+  "readme": "Space Dude Platformer • A simple platformer game built with Phaser 3.  Guide your space dude, collect points, and avoid the baddies! • Play Online •  Play the game live on GitHub Pages!  • Features • - Classic platformer gameplay - Score tracking and Game Over screen - Restart button with interactive UI - Responsive design for desktop browsers • Getting Started • Prerequisites • - Node.js (optional, for local server) - Phaser 3 (included via CDN or local file) • Running Locally • 1. Clone the repository:  •   • 2. Open index.html in your browser   Or, for best results, use a local server: •   •  or •   • 3. Play the game!  • Folder Structure •   • Deployment • You can deploy this game as a static site, for example using GitHub Pages : • 1. Build or copy your files to the dist/ folder. 2. Push to your GitHub repository. 3. In your repo settings, enable GitHub Pages and set the source to /"
+ },
+ {
+  "slug": "staticchess",
+  "title": "Static Chess",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2025,
+  "licence": "Apache-2.0",
+  "tags": [
+   "chess",
+   "board",
+   "classic",
+   "vanilla"
+  ],
+  "pitch": "Play a full game of chess with the standard rules.",
+  "description": "A lightweight chess game in vanilla HTML, CSS and JavaScript, with the standard rules and piece movement.",
+  "pageTitle": "Static Chess",
+  "metaDesc": "Chess in the browser for two players or against the computer. Works offline.",
+  "readme": "•       •  Chess in the browser, for two players or against the computer. No frameworks, no runtime dependencies, no build step.  •         •                 •    Play ·  Features ·  Quick start ·  Keyboard ·  How it works ·  Contributing ·  Sponsor    •   • --- •        Playing the computer: four opening moves, a hint, then a look back through the game.    • Why Static Chess •    :---------------------------------------------------------------------------------------------------------------------------------------- :------------------------------------------------------------------------------------------------------------------------- :-------------------------------------------------------------------------------------------------------------------------------   The full rules. Castling, en passant, promotion, check, mate, stalemate, and every draw rule, checked against published perf"
+ },
+ {
+  "slug": "super-benji",
+  "title": "Super Benji",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Super Benji — a js13kGames 2025 game by @hseager",
+  "description": "Super Benji — a js13kGames 2025 game by @hseager. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Super Benji - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Super Benji • Playable Demo • https://hseager.github.io/super-benji/ • About • My entry for the JS13K 2025 competition. • Credits • - js13k-typescript-starter - TinyMusic"
+ },
+ {
+  "slug": "sussy-bird",
+  "title": "Sussy Bird",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "kaboom",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Sussy Bird, A browser-based game built with Kaboom.js",
+  "description": "Sussy Bird, A browser-based game built with Kaboom.js. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Sussy Bird",
+  "metaDesc": "",
+  "readme": "• 🦅 Sussy Bird • A simple Flappy Bird clone built with Kaboom.js.  Features: • - Player-controlled bird with jump mechanics - Procedurally generated pipes - Score tracking and high score - Collision detection with pipes and ground - Simple sound effects • --- • 🛠️ Installation • 1. Clone the repository: •   • 2. Install dependencies: •   • 1. Run the development server: •"
+ },
+ {
+  "slug": "the-black-cats-escape",
+  "title": "The Black Cats Escape",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Black Cat's Escape — a js13kGames 2025 game by @Zang0l0tino",
+  "description": "The Black Cat's Escape — a js13kGames 2025 game by @Zang0l0tino. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Black Cat&#39;s Escape - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "The-black-cat-s-escape Place items on the board to guide the cat to the flag."
+ },
+ {
+  "slug": "the-black-cross-cat",
+  "title": "The Black Cross-Cat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "A project for the 2025 JS13K Game Jam for fun!",
+  "description": "A project for the 2025 JS13K Game Jam for fun!. js13kGames 2025, by nclbiagio. Open source under MIT.",
+  "pageTitle": "The Black Cross-Cat - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "The black crosscat JS13K Game  • A project for the 2025 JS13K Game Jam, the theme is \"Black Cat\". • 🚀 Quick setup • 1. Install dependencies:    • 2. Start the development server:    • 📦 Script • - npm run dev - Start development server - npm run build - Production build - npm run preview - Build preview - npm run zip - Create Zip file for submission"
+ },
+ {
+  "slug": "third-person-mc",
+  "title": "Third Person MC",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "voxel",
+   "sandbox",
+   "3d",
+   "building"
+  ],
+  "pitch": "A Minecraft-style world with an over-the-shoulder camera.",
+  "description": "A Three.js voxel sandbox you explore in third person. Walk the terrain, place blocks and look at the world from behind your character.",
+  "pageTitle": "Vite ThreeJS — Template",
+  "metaDesc": "Boilerplate template designed to quickly bootstrapping a 3D Web App, SPA, website or landing page with Three.JS, GLSL, Vite, TailwindCSS, ESLint, Husky and much more in just 30 seconds.",
+  "readme": "Third-Person-MC（网页第三人称 MC / Web3D Demo） • 中文 English •  用 Three.js + Vue 3 搭建的网页 3D 演示：展示 MC 风格多世界传送门 与 魂类锁定战斗 的预热体验。  目标：把 Web3D 做成“可跑、可玩、可继续迭代”的项目，而不只是一个截图 Demo。 • - 在线预览： https://third-person-mc.vercel.app/  - Debug 面板： https://third-person-mc.vercel.app/#debug  - 产品需求（PRD，早期版本，可能与实现有偏差）： docs/PRD.md  • 目录 • - 视觉预览 - 玩法与按键操作 - 生态地形与地形生成 - 相机自适应与 HUD - 项目技术栈 - 项目结构 - 素材出处 - 未完成内容 (TODO) - 快速开始 - License • 视觉预览 • 开始界面展示   •  攻击效果预览 地形：多生态拼图   :--- :---   攻击效果预览 地形：多生态拼图  • 核心亮点（来自项目与实现现实） • - 运动系统 ：第三人称角色移动与姿态切换（走/跑/跳），强调操作反馈与动画衔接 - 生态地形 ：基于随机数与噪声的程序化地形（项目内有多生态概念：平原/森林/沙漠/冻洋等） - 第三人称相机 ：针对地形起伏做避障/防穿模的相机跟随思路，提升可玩性与稳定观感 •  备注：仓库里还集成了 HUD/菜单 UI、资源加载、Shader 管线等基础设施，详见下方“项目结构”和 PRD。 • 玩法与按键操作 •  以“读者打开页面 30 秒内就能上手”为标准。 •  操作 按键 说明   --- --- ---   移动 W / A / S / D 八向位移，包含姿态切换   普通攻击 Z 支持连击 Combo   重攻击 X 强力打击反馈   锁定目标 鼠标中键 (开发中) 魂类锁定逻辑   格挡 C 防御动作   互动 E / F (开发中) 采集或开启传送门   关闭弹窗/菜单 ESC 退出或暂停 "
+ },
+ {
+  "slug": "tiao",
+  "title": "Tiao",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2025,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "board",
+   "abstract",
+   "two-player",
+   "captures"
+  ],
+  "pitch": "Chain captures to take the board from the other player.",
+  "description": "A two-player strategy board game where one capture can set off the next, playable online against a friend or the computer.",
+  "pageTitle": "Tiao — Checkers meets Go. Play free online.",
+  "metaDesc": "Tiao is a two-player strategy game. Think Checkers meets Go. Easy to learn, hard to master. Play free online with friends or against AI.",
+  "readme": "Tiao •  Tiao (跳, \"jump\") is a two-player strategy board game where one capture can chain into the next. Play it free in your browser at playtiao.com . • Each turn you do one thing: place a stone on an empty point, or jump one of your stones over an enemy stone to capture it. If the stone can jump again from where it lands, it keeps going, so one move can capture several stones. The first player to capture 10 stones wins. There is no luck and no hidden information. Andreas Edmeier designed the game. • Play against the computer on three levels, with a friend on one screen, or online against people near your rating. You need no account to start, and you can sign up later to keep your rating, game history, friends and achievements. This repository holds all of it: the web game, the game server, the shared rules engine, and the desktop and mobile apps. •   • How to play •   • Jumps go in any "
+ },
+ {
+  "slug": "tuxpusher",
+  "title": "TuxPusher",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A Tux themed 3D coin pusher game",
+  "description": "A Tux themed 3D coin pusher game. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "TuxPusher.com",
+  "metaDesc": "3D coin pusher game, featuring Tux and Friends!",
+  "readme": "TuxPusher A Tux themed 3D coin pusher game. •   • Mechanics / Rules - Getting a gold coin in a silver slot rewards you 2x silver coins. - Getting a gold coin in a gold slot rewards you 2x gold coins. - Getting a tux in a slot when you already have the tux gives you 6x gold coins and 6x silver coins. • Controls  Just move around your mouse and click to release a coin.  - Left Click = Release coin. - Right Click = Show/Hide cursor. - C = Orthographic/Perspective. - F = FPS to console. • Play Options - WebGL: https://TuxPusher.com / https://tuxpusher.github.io - Snapcraft: https://snapcraft.io/tuxpusher - Flathub: https://flathub.org/en-GB/apps/com.tuxpusher.TuxPusher - Other Builds: https://github.com/mrbid/TuxPusher/releases/tag/1.3.3 • --- Build Instructions --- Simple (generates all builds)    Manual Linux SDL   Manual Linux GLFW   • --- • Typography - Fontasy Penguin by FontasyLand - P"
+ },
+ {
+  "slug": "very-simple-tetris-created-by-copilot",
+  "title": "Very Simple Tetris",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "tetris",
+   "blocks",
+   "ai",
+   "pwa"
+  ],
+  "pitch": "Stack blocks, or watch two AIs stack them for you.",
+  "description": "A dependency-free Tetris with an AI versus AI mode, 8-bit sound, a theme shop and replay sharing. Installs as a PWA.",
+  "pageTitle": "Tetris PWA - TetriCoins Edition",
+  "metaDesc": "Классическая игра Tetris с виртуальной валютой и системой ставок",
+  "readme": "Classic Tetris https://ai-tetris-battle--nickscherbakov.github.app/ in AI vs AI in AI realisation •   • A classic Tetris game implemented using HTML, CSS, JavaScript ... and little AI-trainer-mentor • Screenshot •   • 📱 Play on Mobile • 📲 For phones with a screen up to 5 inches • Scan the QR code to open the game optimised for small screens (≤ 5 inches): •   •  ⚠️ This QR code is intended for smartphones with a screen up to 5 inches diagonal. On a larger device it will show a compatibility message and redirect you to the full version. • 🖥️ Full version (all devices) •   •  💡 Tip: Add the game to your home screen for a native app experience! The game works offline as a PWA. • Description • This implementation of the classic Tetris game includes all the main elements of the original—plus several modern enhancements: - Seven standard tetrominos (I, J, L, O, S, T, Z) - Increasing difficu"
+ },
+ {
+  "slug": "voidstrike",
+  "title": "Voidstrike",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "shooter",
+   "arcade",
+   "neon"
+  ],
+  "pitch": "A space shooter with a score to chase.",
+  "description": "Fly, shoot and dodge through waves of enemies in a neon void. Quick runs and a leaderboard at the end.",
+  "pageTitle": "VOIDSTRIKE - Browser-Based RTS",
+  "metaDesc": "A competitive real-time strategy game built for the browser. Command your forces, gather resources, and dominate the battlefield.",
+  "readme": "•   •  The browser RTS that makes people ask how this is running in a tab.  •         • Quick Start · Technical Achievements •   •       • VOIDSTRIKE is a browser-native sci-fi RTS built to feel bigger than the browser it runs in. It is chasing the feeling of a full desktop strategy game: heavy atmosphere, big 3D battles, strong visual identity, and real systems depth instead of a stripped-down web prototype. •   •   • Quick Start • - git clone https://github.com/braedonsaunders/voidstrike.git  - cd voidstrike  - Launch locally with launch/launch-voidstrike.command on macOS, launch/launch-voidstrike.bat on Windows, or launch/launch-voidstrike.desktop on Linux. - For development, run npm install and then npm run dev . - The launcher is the easiest local path; it installs dependencies if needed, builds the game, starts the production server, and opens the browser. •   • Technical Achieveme"
+ },
+ {
+  "slug": "wall-go",
+  "title": "Wall Go",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "board",
+   "strategy",
+   "two player",
+   "remake"
+  ],
+  "pitch": "Build walls on a 7x7 board and trap your opponent.",
+  "description": "A browser remake of the wall-building duel from The Devil's Plan 2. Place walls, move your piece and close the other player in.",
+  "pageTitle": "Wall Go | Online Strategy Board Game | Devil's Plan Inspired",
+  "metaDesc": "Wall Go – Free online strategy board game inspired by Devil’s Plan. Play solo or with friends, territory scoring, undo/redo, and a modern UI. No signup needed, just play!",
+  "readme": "Wall‑Go 🧱♟️ •   •  Wall Go (牆壁圍棋) – Free, open-source online strategy board game inspired by Devil’s Plan 2. Supports 2–4 players, solo (AI) or with friends, territory scoring, undo/redo, and a modern UI. [Wall Go, Devil's Plan, React, TypeScript, GitHub, board game, browser game] • Features • - 7×7 board, move and wall mechanics faithfully implemented - 2–4 player support: solo (AI), two-player, three-player, or four-player - Multi-language UI: English, 繁體中文, 简体中文, 日本語, 한국어, Español - Modern, responsive UI (Tailwind CSS v4), mobile-friendly - Robust undo/redo (Zustand snapshot time travel) - All static text fully internationalized (i18next) - SEO meta tags and social sharing optimized (react-helmet-async) - All core logic covered by unit tests (Vitest) - Static build, deployable to GitHub Pages or any static host • --- • Game Overview • - Supports 2–4 players (AI or human) - Placing ph"
+ },
+ {
+  "slug": "witchcat",
+  "title": "Witchcat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Witchcat — a js13kGames 2025 game by @jonathan-vallet & Lylouf",
+  "description": "Witchcat — a js13kGames 2025 game by @jonathan-vallet & Lylouf. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Witchcat - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "JS13K 2025 • This repository allow you to quick start your JS13K project to develop, compile, minify and zip you JS13K project. • Uses gulp to concat JS, minify assets... • Installing • node: v20+ • Run npm install in the project directory to install all needed packages. • Coding fr JS13K • Create/update files in src folder. • - use functions instead of objects, for a better minification of JS and take less place (so more place for more content). - use global variable (there is a closure to keep in game environment) • In src/js, files a prefixed with numbers to set the loading order of your files. • Gulp commands •  npx gulp serve will host the game on a local web server • Generate you final game •  npx gulp zip creates the zip file for competition and concatenates css/js in a single html file to add more optimisation • Once done, go to https://lifthrasiir.github.io/roadroller/ and paste"
+ },
+ {
+  "slug": "atom-clicker",
+  "title": "Atom Clicker",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "idle",
+   "clicker",
+   "prestige",
+   "science"
+  ],
+  "pitch": "Click atoms, build an atomic empire and prestige for more.",
+  "description": "A browser incremental game with atoms, upgrades and prestige layers through protons, electrons and radiation.",
+  "pageTitle": "Atom Clicker",
+  "metaDesc": "Atom Clicker is a free incremental game. Click atoms, buy upgrades and generators, prestige through protons, electrons and photons, and climb the leaderboard.",
+  "readme": "⚛️ Atom Clicker • Atom Clicker is an incremental game where you start by clicking a single atom and end up running an empire that spans several realms. It runs in your browser, saves your progress, works on phones and installs like a regular app. •       • 🎮 Play Now 💬 Discord •       • 🎮 How to Play • 1. Click the Atom: Tap the central atom to earn your first atoms. 2. Buy Generators: Spend atoms on generators that produce more atoms for you, even while you are away. 3. Buy Upgrades: Boost your clicks, your generators and everything in between. 4. Grow the Skill Tree: Skills unlock new mechanics and automation, and they stay through every prestige. 5. Prestige: When progress slows down, reset for Protons, Electrons and more, and come back stronger. 6. Open new realms: Each prestige step reveals a new place to play, with its own currency and its own way of boosting the others. 7. Keep"
+ },
+ {
+  "slug": "aurora-snap",
+  "title": "Aurora Snap",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "You’ve been sent out into the wilderness to photograph the aurora borealis",
+  "description": "You’ve been sent out into the wilderness to photograph the aurora borealis. js13kGames 2024, by Jared York. Open source under ISC.",
+  "pageTitle": "Aurora Snap - js13kGames 2024",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "brewing-disaster",
+  "title": "Brewing Disaster",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Brewing Disaster — a js13kGames 2024 game by @adrien-gueret",
+  "description": "Brewing Disaster — a js13kGames 2024 game by @adrien-gueret. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Brewing Disaster - js13kGames 2024",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "capybara",
+  "title": "Capybara Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "Apache-2.0",
+  "tags": [
+   "arcade",
+   "timed",
+   "cute",
+   "short"
+  ],
+  "pitch": "Catch as many capybaras as you can before the timer ends.",
+  "description": "A small fast-paced browser game about collecting capybaras inside a time limit.",
+  "pageTitle": "Capybara Click | Free Capybara Game Online",
+  "metaDesc": "Play Capybara Click, a free online capybara game. Catch the moving capybara and score as many clicks as you can in 45 seconds. No download needed.",
+  "readme": "Capybara Game 🕹️  •  Capybara Game is a small, casual web game where the goal is simple:  click the capybara as many times as possible before the time runs out. •   • Each click increases your score by +1.  There are no complex rules, no progression system, and no competition.  It was made purely for fun. •   •       •   • Play online • The game is available online and can be played directly in the browser: • 👉 https://capybara.luizbizzio.com/ • No installation or setup is required. • About • This project was created as a small experiment and a playful side project.  It does not aim to be a full game or a long-term product. • The focus is simplicity, quick interaction, and fun. • There are no plans for active development or new features. • Scope • - Browser-only game  - No backend  - No leaderboard  - No updates planned  - Made for fun and experimentation • License 📄 • This project is"
+ },
+ {
+  "slug": "centrix",
+  "title": "Centrix",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "You are stuck in a desolate planet",
+  "description": "You are stuck in a desolate planet. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Centrix by eseyem, Karma_001, jazz_z",
+  "metaDesc": "You are stuck in a desolate planet with a toxic atmosphere. Preserve your life by doing the right actions.",
+  "readme": ""
+ },
+ {
+  "slug": "cooler",
+  "title": "Cooler",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Cooler — a js13kGames 2024 game by @eguneys",
+  "description": "Cooler — a js13kGames 2024 game by @eguneys. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Cooler - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "COOLER  A JS13k entry •"
+ },
+ {
+  "slug": "coup-ahoo",
+  "title": "Coup Ahoo",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "You’re finally fed up with your fleet and their incompetence",
+  "description": "You’re finally fed up with your fleet and their incompetence. js13kGames 2024, by Antti Haavikko. Open source under MIT.",
+  "pageTitle": "Coup Ahoo - js13kGames 2024",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "cubes2",
+  "title": "Cubes2",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A simple 3D arcade shooter",
+  "description": "A simple 3D arcade shooter. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "CubeShooter",
+  "metaDesc": "",
+  "readme": "⚠️ This has been superceeded by the latest version here. • cubes2 A simple 3D arcade shooter. •   • Downloads • Web https://mrbid.github.io/cubeshooter/ • Snapcraft https://snapcraft.io/cubes2 • Release https://github.com/mrbid/Cubes2/releases/tag/1.1 • [ARM64] Linux Binary (Raspbian 10) (OLD 1.0) https://github.com/mrbid/cubes2/raw/main/cubes2 arm • Controls • Uses mouse by default, right click to toggle Keyboard/Mouse control. • KEYBOARD: arrow keys to move and spacebar to shoot, R for new random seed, F for FPS to console. • Your health is your score delta, if you go into minus score your cube turns red, and in positive score it turns back to yellow. • Info • WIP, not what I intended it to be. It seems to run pretty well on the RPI 4B+ though which is pretty cool but the cubes2 arm binary in the source repo is out of date. • The game that inspired this: https://www.pouet.net/prod.php?"
+ },
+ {
+  "slug": "dodgeball",
+  "title": "Dodgeball",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2024,
+  "licence": "Unlicense",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A small \"game\" written with Pixi.JS",
+  "description": "A small \"game\" written with Pixi.JS. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "KKK Escape",
+  "metaDesc": "",
+  "readme": "Dodgeball A small little \"game\" that comes in at just 200 lines of code. I wrote this game in order to learn the Pixi.JS library. I dont have any prior experience with game dev and this is my first time trying to make anything resembling a game. Its pretty bad. • Running Install the dependencies:   And run the app:"
+ },
+ {
+  "slug": "dungeon-crawler-rpg-od",
+  "title": "Dungeon Crawler Rpg OD",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Quick dungeon crawler experience on demand with diablo inspired looting system!",
+  "description": "Quick dungeon crawler experience on demand with diablo inspired looting system!. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Dungeon Crawler on Demand! by redpangilinan",
+  "metaDesc": "Randomly generated dungeon filled with monsters and diablo inspired equipment looting system!",
+  "readme": "Dungeon Crawler On Demand! • Quickly and easily access a thrilling dungeon-crawling experience at any time. With a simple click of a button, players can enter a fully-realized, randomly generated dungeon filled with monsters and diablo inspired equipment looting system!     • Gameplay Mechanics • - Roguelite gameplay where the progress is reset when the player dies, but equipment is carried over. - Players navigate through the dungeon by climbing the floors that features randomized events. - Players can upgrade their stats upon level up, choosing 3 possible upgrades and 2 reroll chances per level. - Players has 6 slots of equipment that they can equip. - There are 6 equipment rarities which are Common, Uncommon, Rare, Epic, Legendary, and Heirloom. • In-game Stats • - HP (Hit Points) - The amount of damage a unit can take before dying. - ATK (Attack) - The amount of damage dealt when a u"
+ }
+]

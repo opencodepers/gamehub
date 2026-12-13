@@ -1,0 +1,478 @@
+[
+ {
+  "slug": "shikken",
+  "title": "Shikken",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Shikken — a js13kGames 2023 game by @Lukenickerson",
+  "description": "Shikken — a js13kGames 2023 game by @Lukenickerson. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Shikken - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Shikken 13k  Zen-like, minimalist, RTS city-builder resource management game made for The 2023 13k games competition  •   • - Competition: https://js13kgames.com/entries/2023 - Theme: 13th Century - Time frame: 1 month (but only spent a few weeks on it) - Final zip size: 11.1 KB = 11,451 bytes • Play •  Latest main branch: https://deathraygames.github.io/shikken-13k/ • Introduction • History • Shikken was the title of the supreme leader of Japan during the 13th century. When the Mongols demanded that Japan bend the knee, the shikken of the ruling Hōjō clan commanded the forces that prepared for the invasion, and were ultimately successful in keeping Japan free. • How to play • Take control of the shikken's defenders in this minimalist-styled, Zen-like, city-builder resource management game. Expand your network of buildings, upgrade them to produce resources, and manage the growing workfo"
+ },
+ {
+  "slug": "super-mario-phaser",
+  "title": "Super Mario Phaser",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "phaser",
+   "mario",
+   "procedural",
+   "retro"
+  ],
+  "pitch": "Run and jump a randomly built Mario level to the flag.",
+  "description": "A remake of the classic side-scroller in Phaser with randomly generated levels.",
+  "pageTitle": "Super Mario Phaser",
+  "metaDesc": "",
+  "readme": "Super Mario Phaser  • Super Mario Phaser is a recreation of the classic Super Mario Bros game using the Phaser framework. This project aims to bring the nostalgic experience of playing the iconic platformer to modern web browsers. One exciting feature of this game is the random level generation, which ensures that each playthrough offers a unique and challenging experience. •  Table of Contents  • - Demo - Controls - Contributing - License • Demo • A live demo of the game can be accessed at https://decapapi.github.io/Super-Mario-Phaser/. • Some screenshots of the game: •   •   •   •   • Controls • Controls are fully customizable, however default controls are: •  Jump: SPACE •  Move Left: A •  Move Right: D •  Crouch: S •  Fire: Q • Contributing • Contributions are welcome! If you find any issues or have suggestions for improvements, please open an issue or submit a pull request. Make sur"
+ },
+ {
+  "slug": "super2023",
+  "title": "Super Castle Game",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "castle",
+   "jam",
+   "small",
+   "pixel"
+  ],
+  "pitch": "Raise the fortress of the mind, one room at a time.",
+  "description": "A small castle game made as a 2023 jam entry, with the fortress of the mind as its setting.",
+  "pageTitle": "King Thirteen",
+  "metaDesc": "",
+  "readme": "Super Castle Game •  An open mind is like a fortress with its gates unbarred and unguarded. • [Play Super Castle Game][play] ・ [Community Levels][lvl] •  Super Castle Game uses [natlib][nat], a highly composable library for small games. • Written by [Mark Vasilkov][rei] for js13kGames in 2023. • Released under the [GNU General Public License version 3][gpl]. • --- • This is a game about building a castle. Magnificent and sempiternal, the fortress of the mind will rise — and it begins with a single block. • Set in the 13th century, Super Castle Game immerses you in a captivating medieval fantasy world of some description. • How to play • - Arrow keys or WASD (and R to restart the level) - Tap on the screen - Gamepad left analog stick (and B to restart the level) • The icons are: toggle audio, restart the level, and level select. • For best experience on Android, use the 'Add to Home scree"
+ },
+ {
+  "slug": "supertux-classic",
+  "title": "SuperTux Classic",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "penguin",
+   "platformer",
+   "pixel",
+   "fan game"
+  ],
+  "pitch": "SuperTux, rebuilt as a pixel platformer.",
+  "description": "A fan remake that takes SuperTux back to its pixel roots. Run, jump and stomp through ice levels with Tux.",
+  "pageTitle": "SuperTux Classic by Alzter",
+  "metaDesc": "A classic 2D platformer where you play as a penguin!",
+  "readme": "SuperTux Classic   • A remake of SuperTux Milestone 1 (versions 0.1.0 - 0.1.4) created from the ground up in Godot v3.5.2 ! • Downloads Stable releases of SuperTux Classic for major platforms can be found at: https://github.com/Alzter/SuperTux-Classic/releases • Alternatively, you can find releases of the game on itch.io: https://alzter-s.itch.io/supertux-classic • Creating your own content Would you like to create your own levels for SuperTux Classic? What about replacing the game's textures or sounds, or even creating custom enemy types or powerups? • If you would like to modify the game in any way, you'll need to open SuperTux Classic in the Godot Editor. • To do this, you'll first need to download SuperTux Classic's source code by cloning this repository with Git. • Next, you'll need to download Godot v3.5.2-stable from here. This is the specific version of Godot the game was made in"
+ },
+ {
+  "slug": "tessel",
+  "title": "Tessel",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "tiles",
+   "logic",
+   "minimal",
+   "relaxing"
+  ],
+  "pitch": "Rotate tiles to complete the pattern.",
+  "description": "A gentle puzzle game about fitting shapes into a grid. Short levels, no timer and a very calm look.",
+  "pageTitle": "Tessel – A tile game",
+  "metaDesc": "A free online tile game. Place tiles with matching colors to make shapes and fill the board.",
+  "readme": "•         •  A game by Gijs van Tulder  •  [Play online!] • [Tilings] • [Settings] • [Custom game] • [Translations] • [Development]             • Place tiles with matching colors to make shapes and fill the board. •   • Tilings • Play one of the nine tiling patterns: •  Square Triangle Rhombus   ---------------------------------------------------------------------- -------------------------------------------------------------------------- ------------------------------------------------------------------------     Wikipedia Wikipedia Wikipedia  •  Cairo pentagonal Hexagonal Deltoidal-trihexagonal   ---------------------------------------------------------------------------------- -------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------     Wikipedia Wikipedia Wikipedia  • "
+ },
+ {
+  "slug": "the-qubit-factory",
+  "title": "The Qubit Factory",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "Apache-2.0",
+  "tags": [
+   "quantum",
+   "circuits",
+   "educational",
+   "builder"
+  ],
+  "pitch": "Wire up gates and route qubits to build working quantum circuits.",
+  "description": "A puzzle and construction game that teaches quantum computing by making you assemble circuits.",
+  "pageTitle": "QubitFactory",
+  "metaDesc": "",
+  "readme": "• A puzzle/construction game about manipulating qubits (quantum bits) to solve challenges involving quantum technology and computation.  •  Play in your browser: www.qubitfactory.io  Learn more on the wiki: github.com/awslabs/the-qubit-factory/wiki  Youtube channel: www.youtube.com/@TheQubitFactory • Disclaimer:   The Qubit Factory is set within a fictional reality about robots doing robotty things in a robot factory. The character dialog contained within, written wholly by developer Glen Evenbly, is intended to be humorous and satirical. The opinions, views and practices of characters from within The Qubit Factory do not reflect those of the developers or the developers' employer.  • License:  The Qubit Factory is licensed under Apache 2.0."
+ },
+ {
+  "slug": "tide-templars",
+  "title": "Tide of the Templars",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "waves",
+   "defence",
+   "pixel",
+   "js13k"
+  ],
+  "pitch": "Hold the beach against the tide.",
+  "description": "A js13k 2023 entry about a last stand by the water. Place your defences, time your moves and survive the waves.",
+  "pageTitle": "Tide of the templars - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Tide of the templars • An entry for the 2023 js13 game competition built with kontra.js • Embark on a perilous voyage in the 13th-century world of \"Tide of the Templars.\" As a valiant Templar knight returning home after the last crusade, your mission is to steer the ship through treacherous waters. Utilize the W and S keys to navigate the ship, as you strive to keep the vessel afloat and the crew motivated. • Test your skills with precise controls, avoiding rocks. Collect fish to replenish energy and keep your crew ready for the challenges ahead. Can you guide the Templar knight safely home on this treacherous journey? Prepare to embark on an unforgettable seafaring experience in \"Tide of the Templars.\" • Requirements • The commands assume Yarn is installed. • Commands •  yarn install  • Installs dependencies. •  yarn start  • Starts webpack-dev-server at http://0.0.0.0:8080 . You should"
+ },
+ {
+  "slug": "witchcup1276",
+  "title": "WitchCup1276",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "field",
+   "characters",
+   "jam"
+  ],
+  "pitch": "Move across a green field and take the cup.",
+  "description": "A js13kGames 2023 entry by @DerBenniBanni with a field and characters in view.",
+  "pageTitle": "WitchCup1276 - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13kgames 2023: Witch Cup •   • Thats my entry for the 2023 js13kgames Jam • to build the (below) 13kb-zipfile use \"npm run build\" • Game Description: • Welcome spectators! The renowned Witch World Cup of the year 1276 is about to start! The contestants will race each other on four different courses, one harder than the other! Beware of low flying brooms and jinxes! • How to play: • You play the witch dressed in classic black. • Use [Arrow]-Keys or [WASD] to steer your witch (up = accelerate, down = break, left and right turn the broom) • Use [Space] to cast a jinx wich will stun your opponent (if you can hit her) • Use [Escape] during the race to pause and display some options (restart, abort, continue) • The Jinx-Cooldowntime and the brooms speed/turnrate may be updated using your earned witchcraftpoints. • The music during the race is a cover version of \"Furatum Alci Provinciam\" by C"
+ },
+ {
+  "slug": "adventures-of-red",
+  "title": "Adventures of Red",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "gdevelop",
+   "coins",
+   "single-screen"
+  ],
+  "pitch": "Run and jump a small red hero across a bright platform level.",
+  "description": "A side-scrolling platformer with coins to collect and simple jump physics, built with GDevelop.",
+  "pageTitle": "Adventures of Red - A Platformer game",
+  "metaDesc": "",
+  "readme": "Adventures of Red        • - Adventures of Red is a little platformer game I made within just 4 hours. - In this you just have to kill one enemy and collect 20 coins. - You can edit this game with GDevelop. - You need a pc or a laptop with a keyboard to play this game. • Features 🌟 - Can run in the browser - Can run it with installing it - Can edit with GDevelop - Can edit with a code editor • Running 💻 - This game is only made with html5 and javascript, so you can run this game in your browser - go to https://rededge.is-a.dev/adventures-of-red/ • Released Setups 📦 - [x] Windows exe file - [x] Mac archieved file - [ ] Linux AppImage  • Installing and Running 📥 - download adventures of redx64 windows.exe to install this game on windows (you need a 64 bit pc to run this game)  - After downloading, double click on the setup to install and run • - download adventures of red macos.zip to "
+ },
+ {
+  "slug": "afterlife",
+  "title": "afterlife",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2022,
+  "licence": "ISC",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "afterlife is a 13 kB js13kGames 2022 entry by @michalbe and @stasm.",
+  "description": "A 13 kB js13kGames 2022 entry by @michalbe and @stasm. It opens on a menu; press the start control to play.",
+  "pageTitle": "Afterlife - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "New Project • This project is based on Goodluck, a hackable template for creating small and fast browser games. • Running Locally • To run locally, install the dependencies and start the local dev server: •  npm install  npm start • Then, open http://localhost:1234 in the browser. • In VS Code, Ctrl+Shift+B will show the available build tasks, including npm start , and F5 will open the browser. • Building • To produce the optimized build, use the Makefile in play/ . •  make -C play • The default target will create a single HTML file, play/index.html , will all resources inlined. • If you have the 7-Zip command line utility installed ( p7zip-full on Ubuntu), you can build the ZIP file by running: •  make -C play index.zip •"
+ },
+ {
+  "slug": "asdf",
+  "title": "asdf",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "asdf is a 13 kB js13kGames 2022 entry by @TimPietrusky.",
+  "description": "A 13 kB js13kGames 2022 entry by @TimPietrusky. It opens on a menu; press the start control to play.",
+  "pageTitle": "asdf - js13kGames 2012",
+  "metaDesc": "",
+  "readme": "asdf       A remake of the 1978 launched Simon electronic game! Why? 2012 - 1978 = 34 mod 13 = 8 / 2 = 4! So? 4 buttons!    •       •   •  Why?     I created asdf because of the JavaScript coding competition for HTML5 game developers js13kGames 2012    •    You can play the game here timpietrusky.github.com/asdf !   •  KOG     This is a K eyboard- O nly- G ame (KOG).   •    So please use your keyboard. There will maybe a clickable version later.    •  Browser support     Best played with the latest WebKit-browsers ( Chrome or Safari )  because WebKit has much better performance, css filter and css repeating-radial-gradient support.    •    Playable with Firefox 15 .     •  Powered by     riffwave.js by Pedro Ladaria   A library that encodes audio data to a format that can be used to play synthesized sounds with the HTML5 audio element.   •   •    pubsub.js by Peter Higgins   Ambiguous co"
+ },
+ {
+  "slug": "atasteoftheirownmedicine-gameoff2022",
+  "title": "ATasteOfTheirOwnMedicine GameOff2022",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Game Off 2022 submission",
+  "description": "Game Off 2022 submission. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "A Taste Of Their Own Medicine by AsciiData",
+  "metaDesc": "Shoot back while you have no weapons.",
+  "readme": "A game made in Unity for the Game Off 2022 game jam. Its latest build can be downloaded here. •"
+ },
+ {
+  "slug": "bee-kind",
+  "title": "Bee Kind",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "bee",
+   "casual",
+   "flying",
+   "js13k"
+  ],
+  "pitch": "Help a bee find its way home.",
+  "description": "A gentle js13k 2022 game about a bee crossing a garden. Collect pollen, avoid the hazards and keep flying.",
+  "pageTitle": "Bee Kind - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "js13k-2022 JS13KGames entry for 2022, theme is \" DEATH \". • Bee Kind You play as BeeKeeper Bunny trying to save the bees. • The bees take pollen from the flowers to their hives, but the blue ZomBees try to steal pollen and break the hives. • Watch out for the grubs which turn into evil blue ZomBees when they eat enough toadstools. • You can collect a gun which shoots super-strength 2000 MGO honey and neutralises the enemies. Once the bees have made enough honey in a hive, new baby bees are born. There is also a JS13K logo which gives temporary invulnerability. • To progress to the next level you need to defeat all the enemies and help the bees grow their colony. The further you progress, the more bees you'll need to safeguard to move onwards. • Clear away toadstools to prevent grubs turning into ZomBees and make space for flowers to grow. • If the bees die out, we all die , so this is a "
+ },
+ {
+  "slug": "bird-commander-2",
+  "title": "Bird Commander 2",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "birds",
+   "top-down",
+   "js13k",
+   "2022",
+   "solo"
+  ],
+  "pitch": "Command the flock over a busy street and clear the road below.",
+  "description": "A js13kGames 2022 entry by @mtmckenna. A top-down street with cars, people and your birds in the air.",
+  "pageTitle": "Bird Commander 2 - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Purpose • The purpose of this project is to help make building JS13k projects easier for folks who are familiar with the JavaScript ecosystem but don't want to go through the hassle of setting up a JS13k-specific build environment. The bulk of this project is a Webpack config that does the following:  • - Transpiles TypeScript (if any) - Minifies the resulting JavaScript - Inlines the JavaScript into an index.html file (in production) - Zips the index.html file - Checks that the zip file is under 13k - Runs webpack-bundle-analyzer  • Requirements • The commands assume Yarn is installed. • Commands •  yarn install  • Installs dependencies. •  yarn start  • Starts webpack-dev-server at http://0.0.0.0:8080 . You should be able to access the server on your mobile device from your home network by going to your computer's IP address (e.g. http://192.168.0.2:8080 ). •  yarn build  • Builds, min"
+ },
+ {
+  "slug": "bit-butcher",
+  "title": "Bit Butcher",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "top-down",
+   "arena",
+   "js13k",
+   "2022",
+   "solo"
+  ],
+  "pitch": "Work the green map, find the targets and cut them down one by one.",
+  "description": "A js13kGames 2022 entry by @Lukenickerson. A top-down field of small sprites with a character you move yourself.",
+  "pageTitle": "Bit Butcher - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Bit Butcher  A small game for JS13k games 2022 competition  • Made with LittleJS v1.3.8, a micro framework by the innovative Frank Force. • Synopsis • You're a hungry mortal in a strange world filled with other animals. But you alone know how to wield tools and know the art of butchery, so time to get butcherin'! Complete all the achievements to win the game. • Run Locally • 1. Clone the code 2. Run npm install  3. Run npm run serve  4. Open up http://192.168.1.162:8080/ in your browser • Dev Process • 5. Modify code 6. Run npm run build  7. Script should give the file size of the built game.zip - make sure it's below the js13k requirement 9. Test http://192.168.1.162:8080/build/index.html in browser •"
+ },
+ {
+  "slug": "blockquest-remake",
+  "title": "Blockquest Remake",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "pixel-art",
+   "dungeon",
+   "remake",
+   "c-plus-plus"
+  ],
+  "pitch": "Explore a pixel dungeon room by room in this C++ remake of blockquest.net.",
+  "description": "A C++ remake of the blockquest.net dungeon crawler, rebuilt as a small pixel adventure you play in the browser.",
+  "pageTitle": "BlockQuest Remake by sarahkittyy",
+  "metaDesc": "Classic pixel-art platformer! Create your own levels, share with friends, and play dozens of user-created levels.",
+  "readme": "bq-r  • Download the latest release here :) • Roadmap • This is a remake of BlockQuest. •           • All assets in assets/ are ripped straight from the original BlockQuest SWF available for download on the blockquest site. Daigo don't sue me :p • Dependencies • - C++20 - OpenSSL - socket.io-client-cpp • Building •   • Running • The assets/ folder must be in the current directory. •   • HTTPS Development • Run ./selfsigned.sh to generate selfsigned.crt and selfsigned.key . Set the corresponding variables in .env : •"
+ },
+ {
+  "slug": "breakout-game",
+  "title": "Breakout",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "breakout",
+   "arcade",
+   "classic",
+   "browser"
+  ],
+  "pitch": "Bounce the ball and clear every brick.",
+  "description": "A small brick breaker written in plain JavaScript. Move the paddle, keep the ball in play and clear the wall.",
+  "pageTitle": "Breakout Game — Hacktoberfest Edition",
+  "metaDesc": "",
+  "readme": "BreakOut Game  • Techonologies used • The following technologies are used to create the game • - HTML  - CSS - JAVASCRIPT • Images •       • Rules of the game • 1. The goal of the game is to break all the numbered blocks on the top of the screen using the ball. 2. The number on the each block is reduced by one when the ball hits it. 3. The block disappears / breaks when the number on the block reduces to zero . 4. Game has a rectangular board on the bottom of screen that can be moved horizontally but not vertically using mouse. 5. Each new game has three lives . when the ball hits the ground the lives count is decreased by one. 6. Player has to make sure that ball lands on the rectangular board instead of ground . 7. Game finishes when the ball hits the ground for the third time. • Features • - Interactive Gameplay: Engage in an exciting gaming experience by breaking numbered blocks usin"
+ },
+ {
+  "slug": "burger-burner-deluxe",
+  "title": "Burger Burner Deluxe",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "cooking",
+   "arcade",
+   "remake",
+   "itch"
+  ],
+  "pitch": "Cook burgers without burning the order.",
+  "description": "A remake of an older burger cooking game, published on itch.io.",
+  "pageTitle": "Burger Burner! Deluxe by jstamant",
+  "metaDesc": "Fast-paced mouse avoiding game!",
+  "readme": "Burger Burner! Deluxe • Try your skills in this top-down mouse-avoiding action game! • Try Burger Burner Deluxe on itch.io! •   • Burger Burner is a remake of an old game I made when I was young. The goal of the game is to avoid the fires for as long as possible. • In the original game, you could extinguish the constantly-amassing fires by shooting fireballs or squirting water. Every 30 seconds of play, a boss would also appear, complicating your fire-extinguishing efforts! • So far, my best-score is 3764! Can you beat that? •   •   •   • Design goals • The goal of this project was to learn how to make HTML5 games. After some research, I decided on using the Phaser framework to produce a browser-ready game. Although there is still much more to add to Burger Burner, I can definitely say that I achieved this goal! • Additional features that I would like to add: - Weapons (fireballs, water "
+ },
+ {
+  "slug": "caviardeul",
+  "title": "Caviardeul",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "words",
+   "guessing",
+   "french",
+   "daily"
+  ],
+  "pitch": "Guess the hidden words in a redacted French article.",
+  "description": "A French take on Redactle: an article is shown with most words blacked out and you guess them one by one. Each guess reveals every match.",
+  "pageTitle": "Caviardeul - Devinez l&#x27;article Wikipédia caché",
+  "metaDesc": "Chaque jour, jouez et essayez de retrouver le titre de l&#x27;article Wikipédia masqué",
+  "readme": "Caviardeul • Redactle, but in French Redactle, mais en français •   •  FR  • Caviardeul est un jeu reprenant le concept de Redactle, mais en français. Le but est de retrouver quotidiennement l'article Wikipédia caché derrière les mots caviardés. •  EN  • Caviardeul is a game based on Redactle, but in French. The goal is to find the Wikipedia article hidden behind the obfuscated words."
+ },
+ {
+  "slug": "cooking-for-skully",
+  "title": "cooking-for-skully",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "cooking-for-skully is a 13 kB js13kGames 2022 entry by @gheja.",
+  "description": "A 13 kB js13kGames 2022 entry by @gheja. It opens on a menu; press the start control to play.",
+  "pageTitle": "Cooking for Skully - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "• Cooking for Skully • An entry for the js13kgames 2022 gamejam. • Entry: https://js13kgames.com/entries/cooking-for-skully"
+ },
+ {
+  "slug": "cut-the-string",
+  "title": "Cut the String",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2022,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "surgery",
+   "medical",
+   "skill",
+   "serious-game"
+  ],
+  "pitch": "Thread a catheter through vessels without touching the wall.",
+  "description": "A browser game about minimally invasive vascular surgery: steer the tool through a narrow vessel.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Cut the String ============== • .. image:: https://img.shields.io/badge/code style-standard-brightgreen.svg  :target: https://standardjs.com • .. image:: https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg  :target: CODE OF CONDUCT.md • .. image:: https://img.shields.io/twitter/follow/scikit surgery?style=social  :target: https://twitter.com/scikit surgery?ref src=twsrc%5Etfw  :alt: Follow scikit surgery on twitter • Author: Stephen Thompson • cut-the-string is a browser based game developed to examine some of the challenges encountered in minimally invasive surgery. The game is developed using Bill Reed's Phaser and webpack tutorial  • As of now the game is an incomplete prototype, tested on Google Chrome. You may try it out here . • cut-the-string is developed with the support of the Wellcome EPSRC Centre for Interventional and Surgical Sciences as part of the SciKit-Sur"
+ },
+ {
+  "slug": "dante",
+  "title": "dante",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "dante is a 13 kB js13kGames 2022 entry by @SalvatorePreviti.",
+  "description": "A 13 kB js13kGames 2022 entry by @SalvatorePreviti. It opens on a menu; press the start control to play.",
+  "pageTitle": "Dante - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "\"Dante\", an Entry for js13k 2022."
+ },
+ {
+  "slug": "dead-again",
+  "title": "dead-again",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "Move through a dark pixel world and stay alive.",
+  "description": "A 13 kB js13kGames 2022 entry by @sanojian and @repsej. It runs in the browser from the jam play page.",
+  "pageTitle": "DEAD AGAIN - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "DEAD AGAIN ===== • by sanojian and repsej • Death was not enough to keep these evil spirits down.  • Defend yourself against the onslaught of zombies, vampires, ghosts ... and more.  • The longer you play, the stronger they get.  • Survive for as long as you can, but it is only a matter of time before you are ... DEAD AGAIN • ---------------------------------- • Desktop controls: •  - WASD or arrow keys to move. Mouse to aim.  - R or SPACE to reload you weapon • Mobile controls: •  - Left stick to move (release to reload)  - Right stick to aim (release to shoot) • ---------------------------------- • Game tips: •  - Boarded up doors can be shot to pieces.  - Be careful around corners.  - Preserve your ammo.   - Extra ammo is hidden around the maps.  - A shotgun can kill multiple enemies with one shot. • ---------------------------------- • Tools: •  - LittleJS  - ZzFX  - ZzFXM •  - grunt"
+ },
+ {
+  "slug": "deadly-affection",
+  "title": "Deadly Affection",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "arcade",
+   "shooter",
+   "minimal"
+  ],
+  "pitch": "Fly a small heart through a starfield and dodge what comes at you.",
+  "description": "A tiny arcade shooter set in space, played with one screen and one sprite.",
+  "pageTitle": "Deadly Affection - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Deadly Affection is a puzzle game where you (Necromancer) long for eternal love with Fairy but only Death is eternal so you bring her to your realm. • How to Play • Rotate tiles and pipes using left/right click to target death beam from Necromancer to Fairy. Collect hearts along the way for bonus challenge. • NEAR • You can log in with NEAR to  - see and access your previous purchases; - unlock/buy 3 extra levels; - leave a tip; - and see your transaction history stored on the blockchain. • Arcadia • You can log in to  - see and use your Arcadians; - or pick one of the randomly selected Arcadians; - picking Arcadian changes the theme/colors of the game and UI and uses selected Arcadian as the main character. • OP Games • - Interoperable - the game uses NFTs that can be used as main characters, in addition to completely changing the theme/atmosphere of the game - Open Source - the game is"
+ },
+ {
+  "slug": "death-tournament",
+  "title": "Death Tournament",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "units",
+   "map",
+   "rts",
+   "dark"
+  ],
+  "pitch": "Move squads of tiny units across a dark map and take the field.",
+  "description": "A small real-time strategy game played on a dark grid with unit squares.",
+  "pageTitle": "Death Tournament - js13kGames 2022",
+  "metaDesc": "",
+  "readme": ""
+ }
+]

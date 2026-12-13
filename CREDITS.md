@@ -258,7 +258,6 @@ Games: 1434.
 | Cat Out | MIT | [js13kGames/cat-out](https://github.com/js13kGames/cat-out) |
 | Cat Rooftop Adventure | MIT | [js13kGames/cat-rooftop-adventure](https://github.com/js13kGames/cat-rooftop-adventure) |
 | Cat Shooter | MIT | [dkozhukhar/cat-shooter](https://github.com/dkozhukhar/cat-shooter) |
-| Cat Shooter Ritual Catacombs | MIT | [js13kGames/cat-shooter-ritual-catacombs](https://github.com/js13kGames/cat-shooter-ritual-catacombs) |
 | Cat-apult | Zlib | [js13kGames/cat-apult](https://github.com/js13kGames/cat-apult) |
 | Cat-astrophe | ISC | [ingSlonik/cat-astrophe](https://github.com/ingSlonik/cat-astrophe) |
 | Cataclysm: Dark Days Ahead | CC-BY-SA-3.0 | [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA) |
@@ -814,7 +813,6 @@ Games: 1434.
 | Moonsbox | GPL-3.0-only | [KlasterK/moonsbox](https://github.com/KlasterK/moonsbox) |
 | Mor Chess 2 | MIT | [js13kGames/mor-chess-2](https://github.com/js13kGames/mor-chess-2) |
 | Motion Paradox | GPL-3.0-only | [constance012/LOWREZJAM_2024_Motion_Paradox](https://github.com/constance012/LOWREZJAM_2024_Motion_Paradox) |
-| Motion Skills | MIT | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) |
 | Mr13lackie | MIT | [js13kGames/mr13lackie](https://github.com/js13kGames/mr13lackie) |
 | Multiplayer X O | MIT | [CodingWithEnjoy/React-Multiplayer-X-O](https://github.com/CodingWithEnjoy/React-Multiplayer-X-O) |
 | Musical Match Saga | MIT | [hannahro15/Musical-Match-Saga](https://github.com/hannahro15/Musical-Match-Saga) |
@@ -864,7 +862,6 @@ Games: 1434.
 | Oh My Blob | MIT | [iaoth/ohmyblob](https://github.com/iaoth/ohmyblob) |
 | oh no All The Textures Are 404 | ISC | [js13kGames/oh-no-all-the-textures-are-404](https://github.com/js13kGames/oh-no-all-the-textures-are-404) |
 | OH NO MY Rainbow | MIT | [js13kGames/oh-no-my-rainbow](https://github.com/js13kGames/oh-no-my-rainbow) |
-| Ohmygame | Apache-2.0 | [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) |
 | Omega Glitch | MIT | [js13kGames/omega-glitch](https://github.com/js13kGames/omega-glitch) |
 | One Punch 1000 Demons | MIT | [js13kGames/one-punch-1000-demons](https://github.com/js13kGames/one-punch-1000-demons) |
 | one-guard | Unlicense | [js13kGames/one-guard](https://github.com/js13kGames/one-guard) |
@@ -928,7 +925,6 @@ Games: 1434.
 | Planet Express | MIT | [gitInLoserWereGoingShopping/planet-express](https://github.com/gitInLoserWereGoingShopping/planet-express) |
 | Plank | MIT | [cuixiping/plank-puzzle-game](https://github.com/cuixiping/plank-puzzle-game) |
 | Play Back | ISC | [madmaw/playback](https://github.com/madmaw/playback) |
-| playload | MIT | [kitao/playload](https://github.com/kitao/playload) |
 | PlayStrategy | AGPL-3.0-only | [Mind-Sports-Games/lila](https://github.com/Mind-Sports-Games/lila) |
 | Please Play Again | GPL-2.0-only | [js13kGames/please-play-again](https://github.com/js13kGames/please-play-again) |
 | Plunder Survivors | MIT | [js13kGames/plunder-survivors](https://github.com/js13kGames/plunder-survivors) |
@@ -940,7 +936,6 @@ Games: 1434.
 | Pop, Pop, Win! | BSD-3-Clause | [dart-lang/sample-pop_pop_win](https://github.com/dart-lang/sample-pop_pop_win) |
 | Popnoid | GPL-3.0-only | [js13kGames/popnoid](https://github.com/js13kGames/popnoid) |
 | Population 404 | MIT | [js13kGames/population-404](https://github.com/js13kGames/population-404) |
-| Portfolio Website V2 | Unlicense | [08mfp/portfolio-website-V2](https://github.com/08mfp/portfolio-website-V2) |
 | PoryDrive 2.0 | MIT | [mrbid/PoryDrive-2.0](https://github.com/mrbid/PoryDrive-2.0) |
 | Predecessors | MIT | [js13kGames/predecessors](https://github.com/js13kGames/predecessors) |
 | Pretend You're Xyzzy | BSD-2-Clause | [ajanata/PretendYoureXyzzy](https://github.com/ajanata/PretendYoureXyzzy) |
@@ -991,7 +986,6 @@ Games: 1434.
 | Rapid Dominance | Apache-2.0 | [wenta/rapid-dominance](https://github.com/wenta/rapid-dominance) |
 | Raptor | GPL-2.0-only | [entorb/raptor](https://github.com/entorb/raptor) |
 | React Roguelike | MIT | [TimAstier/react-roguelike](https://github.com/TimAstier/react-roguelike) |
-| React Three Next | MIT | [pmndrs/react-three-next](https://github.com/pmndrs/react-three-next) |
 | Rebound | ISC | [coderitual/rebound](https://github.com/coderitual/rebound) |
 | Red Billion | GPL-3.0-only | [Costava/red-billion](https://github.com/Costava/red-billion) |
 | Red Runner | MIT | [BayatGames/RedRunner](https://github.com/BayatGames/RedRunner) |
@@ -1221,7 +1215,6 @@ Games: 1434.
 | Tenzi Dice | MIT | [CodingWithEnjoy/React-Tenzi-Game](https://github.com/CodingWithEnjoy/React-Tenzi-Game) |
 | Terraform | MIT | [js13kGames/terraform](https://github.com/js13kGames/terraform) |
 | Tessel | GPL-3.0-only | [gvtulder/tessel](https://github.com/gvtulder/tessel) |
-| Tet Craft | Apache-2.0 | [ceneezer/Tet-craft](https://github.com/ceneezer/Tet-craft) |
 | tether! | MIT | [rayhanadev/tether](https://github.com/rayhanadev/tether) |
 | Texas Hold'em | MIT | [aaronrs2002/texas-holdem](https://github.com/aaronrs2002/texas-holdem) |
 | The Adventures of Captain Callisto | MIT | [codyebberson/js13k-callisto](https://github.com/codyebberson/js13k-callisto) |
@@ -1331,7 +1324,6 @@ Games: 1434.
 | Ultimate Warfare | MIT | [FrankProjects/UltimateWarfare](https://github.com/FrankProjects/UltimateWarfare) |
 | Unangband | GPL-2.0-only | [DGoldDragon28/Unangband](https://github.com/DGoldDragon28/Unangband) |
 | Under the Crypt | GPL-3.0-only | [js13kGames/under-the-crypt](https://github.com/js13kGames/under-the-crypt) |
-| Underglass | Apache-2.0 | [RaananW/underglass](https://github.com/RaananW/underglass) |
 | Unicorn Castle Defense | MIT | [js13kGames/unicorn-castle-defense](https://github.com/js13kGames/unicorn-castle-defense) |
 | Unicorn Escape | MIT | [js13kGames/unicorn-escape](https://github.com/js13kGames/unicorn-escape) |
 | Unicorn Kingdoms | MIT | [js13kGames/unicorn-kingdoms](https://github.com/js13kGames/unicorn-kingdoms) |

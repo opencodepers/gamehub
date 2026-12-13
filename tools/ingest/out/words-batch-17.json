@@ -1,0 +1,470 @@
+[
+ {
+  "slug": "k1n3kt-archery",
+  "title": "K1n3kt Archery",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "archery",
+   "aiming",
+   "top-down",
+   "jam"
+  ],
+  "pitch": "Aim down the archery lane and hit the targets before they move.",
+  "description": "A js13kGames 2023 entry by arturaugusto: a top-down archery range with a marked shooting lane.",
+  "pageTitle": "K1n3kt Archery - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "K1n3kt Archery •   • K1n3kt Archery is a < 13kb JavaScript game for the js13k 2023 competition. • The game is an archery simulator, following the theme \"13th century\". • This year I was venturesome and built a camera controlled game using computer vision techniques. • The game works by detecting the angle to the main straight line in the image, using the Hough Transform that I implemented from scratch in JavaScript. • The biggest challenge is dealing with image noise and lighting. I hope players have patience! • Play the game!: https://arturaugusto.github.io/k1n3kt-archery/"
+ },
+ {
+  "slug": "kiomet",
+  "title": "Kiomet",
+  "genre": "Strategy",
+  "players": "multi",
+  "year": 2023,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "rts",
+   "multiplayer",
+   "territory",
+   "real-time"
+  ],
+  "pitch": "Take territory in fast real-time strategy matches against other players.",
+  "description": "A real-time strategy game for the browser where you capture land and push your border outward.",
+  "pageTitle": "Kiomet - Free Multiplayer Real-Time Strategy Game",
+  "metaDesc": "Kiomet is a multiplayer real-time strategy game. It is free to play online in a web browser with no install required. Start with a small country and expand into unclaimed areas. Make strategic alliances and join forces to defeat rivals. Protect the king at all times.",
+  "readme": ""
+ },
+ {
+  "slug": "knight",
+  "title": "Knight",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Knight — a js13kGames 2023 game by @WMAR-9 & Mandy",
+  "description": "Knight — a js13kGames 2023 game by @WMAR-9 & Mandy. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Knight - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "2023-JS13K"
+ },
+ {
+  "slug": "knights-of-acre",
+  "title": "Knights of Acre",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "knights",
+   "strategy",
+   "map",
+   "jam"
+  ],
+  "pitch": "March your knights across the sand and take the far shore.",
+  "description": "A js13kGames 2023 entry by jagenjo: a strategy map with ranks of knights on a coastal plain.",
+  "pageTitle": "Knights of Acre - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "xiii A 13Kb javascript game for the JS13K compo of 2023 • minify using: npm -g install minify •   • Test it here: DEMO"
+ },
+ {
+  "slug": "last-viking",
+  "title": "Last Viking",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "The year is 1262",
+  "description": "The year is 1262. Iceland should be brought under Norwegian rule. For peace, they say. To replace the Gods by the Christian one, O. js13kGames 2023, by Sacer. Open source under MIT.",
+  "pageTitle": "Last Viking - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "last-viking"
+ },
+ {
+  "slug": "lidar-dungeon",
+  "title": "LiDAR Dungeon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "bullet-hell",
+   "tic-80",
+   "roguelike",
+   "jam"
+  ],
+  "pitch": "Dodge bullet patterns in a cave you can only see by scan.",
+  "description": "A bullet-hell roguelike made in seven days with TIC-80, where the map is revealed like a LiDAR scan.",
+  "pageTitle": "LiDAR Dungeon by wojciech-graj",
+  "metaDesc": "A Bullet-Hell Roguelike made for 7DRL2023",
+  "readme": "LiDAR Dungeon   • Fight enemies and collect upgrades as you traverse the depths of a procedurally-generated spaceship, seeing only that which your LiDAR reveals. • It can be played online here, although dowloading the game will provide a better gaming experience. Executable downloads can be found here. • Made in 7 days using the TIC-80 for the 7DRL2023 GameJam. • Requires Mouse/Touchpad + Keyboard to play. Controls can be remapped by pressing ESC, then navigating to options. Press Z to toggle music. • Screenshots       • Credits - Development: Wojciech Graj - Testing: Jan Czajka - Testing: Yahor Dauksha • Technical Curiosities • Map Generation • Top-down 2D videogames typically either have a camera that follows the player in a smooth motion, or is fixed and shows a single \"screen\" at a time. With a following camera, movement is typically conveyed by having the map scroll while the player"
+ },
+ {
+  "slug": "light-shadow",
+  "title": "Light & Shadow",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "ISC",
+  "tags": [
+   "shadow",
+   "puzzle",
+   "minimal",
+   "jam"
+  ],
+  "pitch": "A shadow is the only place you can stand.",
+  "description": "A small puzzle game about moving between light and shade. Change the world to open the path, then change it back.",
+  "pageTitle": "Light &amp; Shadow by ProPuke",
+  "metaDesc": "2020 LuxJam Entry / Winner",
+  "readme": "luxjam-lightandshadow A 48 hour gamejam entry for luxjam. Theme was \"Light and shadow\" • Music and sound effects by ᏒαyϺαrch • --- • Development diary • Friday 02:15 •  \\ welp, I have chosen my \"engine\".. • I don't have an engine or lib to use for the jam, so I figure I'll do something super simple that runs in a browser.  It'll be low res (running on a simple 2d canvas), only use 2 colours, and probably be some kind of symetrical puzzle game - light being the empty space on one side and dark on the other, so that changing one side changes the play space of the other. I figure maybe it'll be some weird tetris thing, but I'm not sure.  Anyway, the first file I write is html. Huzzah! •   • Friday 03:23 •  \\ I have developed a state of the art renderer! • I hook up TypeScript compiling, and write a render class ( How does canvas work again? ).  Some googling later and this is what I have.  "
+ },
+ {
+  "slug": "llm-alchemy",
+  "title": "LLM Alchemy",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "alchemy",
+   "ai",
+   "crafting",
+   "experiment"
+  ],
+  "pitch": "Combine elements and let a model invent the rest.",
+  "description": "An alchemy game where a language model invents every new element you discover and an image model paints it. Free in the browser, no account.",
+  "pageTitle": "Infinite Alchemy: the original AI element-combining game",
+  "metaDesc": "The original AI alchemy game. Combine elements into anything: AI invents and paints every result. Free online, no account. Inspired by Little Alchemy.",
+  "readme": "Infinite Alchemy •  The original infinite AI alchemy game. Drag two or more elements together and an AI decides what you made, then paints it. Start with Earth, Water, Air, Fire and Time, and see where it goes. •  Play at alchemy.sshh.io. Free, no account, works on phones. • How to play · Recipes · Today's challenge · For teachers •   • Infinite Alchemy launched in May 2023 as one of the first AI-powered alchemy games to invent brand-new elements on demand (originally named by GPT-4 and drawn by DALL·E). It was inspired by Little Alchemy by Jakub Koziol. The 2023 story is on the blog. In 2026 it was rebuilt from scratch (v2), and everyone's progress carried over. • How to play • - Combine: drag an element onto another on the workbench, or tap one and then another.  Hold over a second element for a moment to gather it, then drop onto a third to mix up to four. - Discover: every combinatio"
+ },
+ {
+  "slug": "magna-carta",
+  "title": "Magna Carta",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Try to fit all the given words on the provided space",
+  "description": "Try to fit all the given words on the provided space. js13kGames 2023, by Antti Haavikko. Open source under MIT.",
+  "pageTitle": "Magna Carta - js13kGames 2023",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "marco",
+  "title": "Marco...?",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "3d",
+   "explore",
+   "castle"
+  ],
+  "pitch": "Explore a low-poly castle world from above.",
+  "description": "A js13kGames 2023 entry by Lynchbyte. A small 3D castle with towers, flags and a bridge to cross.",
+  "pageTitle": "Marco...? - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13k Marco • Marco Polo has stopped by for lunch. Unfortunately he is lost inside your massive castle. Your job is to find him. • Select the X on the floor to move around. Select in the UI for audio clues. Select the green doors to reveal where Marco Polo is.  • Turn up the volume and listen carefully. And don't enter the dungeon...... • VR headset with stereo sound required. VR controller required or optional handtracking. Standing pose or sitting, with 360 degree rotation required. Not suited for mobile devices. • Made with; • three js https://threejs.org/ sound example https://threejs.org/examples/?q=audio#webaudio sandbox • shader course - simon dev https://simondev.teachable.com/ • text to speech https://www.media.io/editor • audio converter https://convertio.co/ • Audio; ZzFX - Zuper Zmall Zound Zynth - Micro Edition MIT License - Copyright 2019 Frank Force https://github.com/Kill"
+ },
+ {
+  "slug": "mazegame",
+  "title": "Mazegame",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "Unlicense",
+  "tags": [
+   "three",
+   "open source",
+   "browser"
+  ],
+  "pitch": "threejs 3D maze game!",
+  "description": "threejs 3D maze game!. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Maze",
+  "metaDesc": "",
+  "readme": "This is a javascript Three.js maze game made for fun. :snake: • Inspiration came from akersten's mazegame. • Demo: http://joppiesaus.github.io/mazegame"
+ },
+ {
+  "slug": "memory-game-bsi",
+  "title": "Jogo da Memória",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "memory",
+   "cards",
+   "matching",
+   "portuguese"
+  ],
+  "pitch": "Turn over cards and pair the matching pictures.",
+  "description": "A memory game in plain JavaScript with a Portuguese interface and a demo on GitHub Pages.",
+  "pageTitle": "Jogo da memória",
+  "metaDesc": "",
+  "readme": "Jogo da Memória • Jogo da memória desenvolvido com JavaScript puro, HTML e CSS. O jogador deve encontrar os pares de cartas com o menor número de tentativas possível. • Abra a demonstração ao vivo • O que o projeto demonstra • - Manipulação do DOM sem framework. - Criação das cartas a partir de um array de imagens. - Controle do estado das cartas viradas. - Verificação de pares e bloqueio temporário durante a jogada. - Publicação de uma aplicação estática no GitHub Pages. • Como executar localmente • O projeto não possui etapa de build nem dependências externas. Pode ser aberto por um servidor HTTP local: •   • Depois, acesse http://localhost:8000 . • Estrutura •   • Status • Projeto acadêmico de estudo de fundamentos do desenvolvimento web. A versão publicada é uma demonstração simples, sem backend e sem sistema de pontuação persistente."
+ },
+ {
+  "slug": "moai-alley",
+  "title": "Moai Alley",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Moai Alley — a js13kGames 2023 game by @foumart",
+  "description": "Moai Alley — a js13kGames 2023 game by @foumart. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Moai Alley - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Moai Alley - game made for JS13kGames 2023 • Installation Run npm install to install build dependencies. • Tasks  npm build builds the game, reports archive size and serves locally with browser sync live reload enabled. •  npm start quickly syncs changes and reloads the game, or starts the server if not currently running. •  npm debug builds the game without any minifying for easier debugging. Includes detailed console logs. • Build task parameters  --pwa instructs to build a Progressive Web App - will add 864 bytes when zipped. •  --mobile adds some html tags regarding mobile and iOS icons - increases the zip filesize with 45 bytes. •  --social adds some html tags for SEO and social media (twitter) - will add around 100 bytes, depending on description length. •"
+ },
+ {
+  "slug": "mongol-march",
+  "title": "Mongol March",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "army",
+   "battle",
+   "side-view"
+  ],
+  "pitch": "March an army across a side-view battlefield.",
+  "description": "A js13kGames 2023 entry by Leo Kuo. Units advance across a wide field while a small panel tracks your force.",
+  "pageTitle": "Mongol March - js13kGames 2023",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "piano-flow",
+  "title": "Piano Flow",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A music game follows the piano flows",
+  "description": "A music game follows the piano flows. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Piano Flow · Loading",
+  "metaDesc": "",
+  "readme": "Piano Flow A music game follows the piano flows. Its rhythm mode inspired by Touch Pianist, thanks to Batuhan Bozkurt. The main purpose I made it was to achieve a dream of my youth and to help me practice the fundamentals of MUG. • I need to be honest with you, the game has a bad playability which can't make you feel completely immersed with simple interaction. Maybe it will improve your gameplay through a virtual reality headset, but I think the best experience is on a real piano nowadays. • Run on Local   • Source File Structure   The structure is a experimental combination of SPA based on Vue 2 and MUG based on Pixi.js, MIDI.js, etc. They are basically independent, but using the shared assets and services. • Browser Compatibility The game was developed in Chrome 54 (Mac OS X) without cross-browser testing. I am sure it works on webkit-based browsers such as Chrome, Safari. Hold on, th"
+ },
+ {
+  "slug": "plank-puzzle-game",
+  "title": "Plank",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "logic",
+   "boards",
+   "thinking"
+  ],
+  "pitch": "Solve plank puzzles with very simple rules and hard boards.",
+  "description": "A puzzle game with a small rule set and boards that get hard quickly.",
+  "pageTitle": "plank-puzzle-game | Plank is a puzzle game, has very simple rules and are very challenging for your brain.",
+  "metaDesc": "Plank is a puzzle game, has very simple rules and are very challenging for your brain.",
+  "readme": "plank-puzzle-game Plank is a html5 puzzle game, has very simple rules and are very challenging for your brain. •   • There are 19 puzzles you can challenge. • Play it online • The online solver can find the best solution for each plank puzzle. • Level editor • Click Edit to draw your own puzzles on the canvas: place nodes, set the start/end points, draw sticks, then Test play them, Save them in your browser (localStorage), or Share to share a link that loads the level directly. Clicking Edit imports the current level, so you can tweak existing puzzles too. • Also you can play 118 puzzles here, it's developed by one of my friends. • The original game is here."
+ },
+ {
+  "slug": "plunder-survivors",
+  "title": "Plunder Survivors",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "survivors",
+   "top-down",
+   "waves",
+   "pirates"
+  ],
+  "pitch": "Survive waves of enemies on an island map and grab the loot.",
+  "description": "A js13kGames 2023 entry by @mtmckenna. A top-down island map with your character and enemies in view, built in the survivors style.",
+  "pageTitle": "Plunder Survivors - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Purpose • The purpose of this project is to help make building JS13k projects easier for folks who are familiar with the JavaScript ecosystem but don't want to go through the hassle of setting up a JS13k-specific build environment. The bulk of this project is a Webpack config that does the following:  • - Transpiles TypeScript (if any) - Minifies the resulting JavaScript - Inlines the JavaScript into an index.html file (in production) - Zips the index.html file - Checks that the zip file is under 13k - Runs webpack-bundle-analyzer  • Requirements • The commands assume Yarn is installed. • Commands •  yarn install  • Installs dependencies. •  yarn start  • Starts webpack-dev-server at http://0.0.0.0:8080 . You should be able to access the server on your mobile device from your home network by going to your computer's IP address (e.g. http://192.168.0.2:8080 ). •  yarn build  • Builds, min"
+ },
+ {
+  "slug": "porydrive-20",
+  "title": "PoryDrive 2.0",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "driving",
+   "car",
+   "3d",
+   "arcade"
+  ],
+  "pitch": "Drive a night track with a Porygon riding shotgun.",
+  "description": "A third-person car game with Porygon along for the ride. Steer the car around a dark 3D course.",
+  "pageTitle": "PoryDrive",
+  "metaDesc": "",
+  "readme": "•  Play Online: https://mrbid.github.io/porydrive  Flathub: https://flathub.org/apps/com.voxdsp.PoryDrive  Snapcraft: https://snapcraft.io/porydrive  Windows: PoryDrive win.zip • input  ESCAPE = Unlock Mouse  N = New Game and Car Color  W,A,S,D = Drive Car  Space = Brake  L-Shift = Boost  RIGHT CLICK/MOUSE4 = Zoom Snap Close/Ariel  Mouse Scroll = Zoom in/out  C = Random Car Colors  R = Accelerate/step DNA color peel  F = FPS to console  P = Player stats to console  O = Toggle auto drive • config It is possible to tweak the car physics by creating a config.txt file in the exec/working directory of the game, here is an example of such config file with the default car physics variables.   car physics variables - maxspeed - top travel speed of car. - acceleration - increase of speed with respect to time. - inertia - minimum speed before car will move from a stationary state. - drag - loss in"
+ },
+ {
+  "slug": "princess-of-corinium",
+  "title": "Princess OF Corinium",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Princess of Corinium — a js13kGames 2023 game by @picosonic",
+  "description": "Princess of Corinium — a js13kGames 2023 game by @picosonic. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Princess of Corinium - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13k-2023 • JS13KGames entry for 2023, them is \" 13th Century \". • Princess of Corinium You play as a princess who needs to cure the plagued villagers from the rats of Corinium. • Click or press where you want to walk to and the princess will find the best route there. • Watch out for enemies which will chase you when you get too close and will hurt you. There are also shy characters who will run away if you get too close. • The rats will hunt out villagers to infect them. If a villager notices a rat nearby they will flee somewhere else, and only come back if it's safe to do so. • But if a villager and rat cross paths the rat will infect the villager and once below 80% health they will start bleeding a red, green or blue coloured blood. • To heal them, you need to be holding a potion which is coloured the same as the blood coming from the villager. Or a white potion will cure any villag"
+ },
+ {
+  "slug": "quick-dungeon-crawler-rpg-od",
+  "title": "Quick Dungeon Crawler on Demand",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2023,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "dungeon",
+   "crawler",
+   "jam",
+   "short"
+  ],
+  "pitch": "Crawl a small dungeon in short runs, on demand.",
+  "description": "A compact dungeon crawler with a title card and short runs, made for a game jam.",
+  "pageTitle": "Quick Dungeon Crawler on Demand!",
+  "metaDesc": "Quick Dungeon Crawler on Demand! Dive into a fast-paced, browser-based RPG adventure. Explore dungeons, battle monsters, and level up instantly—no downloads required!",
+  "readme": "• Quick Dungeon Crawler on Demand • Quick Dungeon Crawler on Demand is an open-source endless dungeon crawler with randomized floors, enemies and loot. •   • When the path splits, choose your route. In combat, you can heal yourself as a Paladin or dodge the next attack as a Scout. Along the way, you can unlock companions who join you on future runs. •       • The game is available for Android, iOS/iPadOS, macOS and Desktop platforms. You can find official releases of the game on: •      &nbsp;     •   • If you like this game, please consider supporting me on GitHub Sponsors! • Issue reports of all kinds (bug reports, feature requests, etc.) are welcome. • Can I move my save to another device? • On your old device, open Menu → Export/Import Data and select Copy under Export Data . On your new device, open the same menu, paste the full code under Import Data , select Import and confirm. • "
+ },
+ {
+  "slug": "rapid-dominance",
+  "title": "Rapid Dominance",
+  "genre": "Strategy",
+  "players": "both",
+  "year": 2023,
+  "licence": "Apache-2.0",
+  "tags": [
+   "turn-based",
+   "grid",
+   "tactics",
+   "board"
+  ],
+  "pitch": "Take turns to move units and hold the map.",
+  "description": "A turn-based strategy game for the browser, played on a grid of tiles you fight to control.",
+  "pageTitle": "Rapid Dominance",
+  "metaDesc": "",
+  "readme": "Rapid Dominance • It is a simple turn-based strategy game written on Phaser 3 + Typescript. • The game is live on Github Pages: https://wenta.github.io/rapid-dominance/ •   • Installation • To clone and run this game, you'll need Git and Node.js (which comes with npm) installed on your computer. From your command line: •   • About the idea • Rapid Dominance is a clone of the game Enemy Flag (https://www.enemyflag.net/) created by Bartłomiej Baron. It has much more functionality and allows, for example, to play over the network. We recommend! • Saving games • The current match is saved automatically in the browser at the end of every turn. You can also use Save & Resume from the pause menu. A compatible save can be resumed from the main menu. • Computer-controlled opponents prioritize strategic targets, protect damaged townhalls, develop mines and barracks, and fortify exposed borders. • "
+ },
+ {
+  "slug": "react-multiplayer-x-o",
+  "title": "Multiplayer X O",
+  "genre": "Board & Cards",
+  "players": "multi",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "board",
+   "two-players",
+   "noughts",
+   "react"
+  ],
+  "pitch": "Play noughts and crosses against another player in the same browser.",
+  "description": "A React noughts and crosses board built for two players sharing one screen.",
+  "pageTitle": "Multiplayer X-O",
+  "metaDesc": "Web site created using create-react-app",
+  "readme": "React-Multiplayer-X-O • Preview نتیجه ی کار 😊😉 https://codingwithenjoy.github.io/React-Multiplayer-X-O/"
+ },
+ {
+  "slug": "react-tenzi-game",
+  "title": "Tenzi Dice",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "dice",
+   "board",
+   "luck",
+   "react"
+  ],
+  "pitch": "Roll ten dice and race to a matching set before your turn ends.",
+  "description": "A Tenzi dice game in React: roll ten dice, keep the numbers you want and try to make all ten match.",
+  "pageTitle": "Tenzi",
+  "metaDesc": "Tenzi Game With React.Js",
+  "readme": "Tenzi Game بازی تاس ها  • دمو Demo 😁 https://codingwithenjoy.github.io/React-Tenzi-Game  • توسعه داده شده توسط برنامه نویسی با لذت  •"
+ },
+ {
+  "slug": "robin-of-thirteensley",
+  "title": "Robin of Thirteensley",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "The year is Nineteen Seventy Thirteen",
+  "description": "The year is Nineteen Seventy Thirteen. js13kGames 2023, by Chris Subagio. Open source under ISC.",
+  "pageTitle": "Robin of Thirteensley - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Robin of Thirteensley •  The year is Nineteen Seventy Thirteen. The personal computer craze is just starting to really take off, and the most popular computers sold are... video games consoles. Inspired minds around the globe are racing to invent the future, and hungry corporations are eager to fund them.  You're a streetwise 13 year old, browsing casually through the broad aisles of ToysRSus, when you turn the corner into the gaming isle and there it is: Robin of Thirteensley, running on a demo station. The gigantic 13kb cartridge, you learn from the prominently placed sticker, hosts untold adventure; basically the most realistic video game ever made. Your world narrows into focus: You. Must. Play. This game. • Robin of Thirteensley is a tiny vintage adventure game made for the JS13K competition in 2023. As the name suggests, the competition is about writing a game in just 13Kb of JavaS"
+ },
+ {
+  "slug": "ruins",
+  "title": "Ruins",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2023,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "roguelike",
+   "dungeon",
+   "floors",
+   "pixel"
+  ],
+  "pitch": "Descend into ruins and fight your way through each floor.",
+  "description": "A compact browser roguelike about exploring ruins, floor by floor.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "•   • A turn-based survival roguelike. Your ship crashed on a frozen planet, and only your cargo cube survived. Head north with the cube, scavenge ruins to fend off cold and hunger, and repair the escape core to leave the planet. • - Steam - Play in the browser - Test report - Raw data schema - Godoc • Screenshots •    --- --- --- ---   CharacterJob CharacterNaming Character Abilities Character Basic   Character Effects Character Equipment Character Health Character Skills   ChoiceMenuHeaders ChoiceMenuMany ComponentDebug CraftMenu Armor   CraftMenu Consumables CraftMenu Weapons DebugMenu Dungeon   DungeonMenu EquipCompare Detail EquipCompare List EquipSelect   EquipSelectFlow Facing SideOn FeedFuelMenu GameOver   Inset OpenDoor ItemActionDetail ItemAction Amount ItemAction Drop   ItemAction Eat ItemAction Inspect ItemAction Read ItemAction Use   ItemAction VerbJump <img src=\"internal/st"
+ }
+]

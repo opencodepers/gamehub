@@ -1,0 +1,461 @@
+[
+ {
+  "slug": "go-home",
+  "title": "GO Home",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Go Home — a js13kGames 2025 game by @WMAR-9",
+  "description": "Go Home — a js13kGames 2025 game by @WMAR-9. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Go Home - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "2025-JS13K"
+ },
+ {
+  "slug": "godot-roguelike-example",
+  "title": "Godot Roguelike",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "godot",
+   "roguelike",
+   "dungeon",
+   "example"
+  ],
+  "pitch": "Explore a Godot dungeon with vision, inventory and behaviour trees.",
+  "description": "A roguelike made with Godot 4 that shows sight, inventory and BSP dungeon generation in a playable state.",
+  "pageTitle": "Godot Roguelike Example",
+  "metaDesc": "",
+  "readme": "Statico's Godot Roguelike Example • This is an incomplete, copyable roguelike game made with Godot 4. It was originally going to be a sci-fi roguelike, but I decided to open-source it as a learning example. You can use it as a base for your own roguelike game. Play it here, or play my original sci-fi themed roguelike here. • All code and assets are licensed permissively. The code is MIT licensed, the font is CC0, and the tileset is Dawnlike from DawnBringer and has its own license. • Questions? Ping me as @statico on the Roguelikes Discord server. •   •  Tips: Click to move or attack. Right-click to use ranged weapon. WASD and QEZC work as movement. Use the inventory button or i key to pick up and manage items. Yes, there's a delay when you click the \"Play\" button while assets load. • Features • - ✅ Turn-based roguelike mechanics (movement, vision, combat) - ✅ Inventory and equipment sys"
+ },
+ {
+  "slug": "happy-birthday-jerry",
+  "title": "Happy Birthday Jerry",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Happy Birthday, Jerry!",
+  "description": "Happy Birthday, Jerry!. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Happy Birthday, Jerry! - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Purpose • The purpose of this project is to help make building JS13k projects easier for folks who are familiar with the JavaScript ecosystem but don't want to go through the hassle of setting up a JS13k-specific build environment. The bulk of this project is a Webpack config that does the following:  • - Transpiles TypeScript (if any) - Minifies the resulting JavaScript - Inlines the JavaScript into an index.html file (in production) - Zips the index.html file - Checks that the zip file is under 13k - Runs webpack-bundle-analyzer  • Requirements • The commands assume Node and NPM are installed. • Commands •  npm install  • Installs dependencies. •  npm start  • Starts webpack-dev-server at http://0.0.0.0:8080 . You should be able to access the server on your mobile device from your home network by going to your computer's IP address (e.g. http://192.168.0.2:8080 ). •  npm run build  • B"
+ },
+ {
+  "slug": "highseas-arcade",
+  "title": "Highseas Arcade",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MPL-2.0",
+  "tags": [
+   "kaboom",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Your favorite classic games redesigned!",
+  "description": "Your favorite classic games redesigned!. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "HighSeas Arcade",
+  "metaDesc": "",
+  "readme": "HighSeas Arcade Your favorite classic arcade games redesigned!  •  THEME: High Seas / Pirates • List of all games: - Cannonpong (Pong) - Convoys (Snake) - Treasure Frenzy (Minesweeper) - Cannonball! (Asteroids) - Booty Drop (Kaboom!) - High Seas Chase (Highway Rider) - Crew Resscue (sort of original but not really) - Walk The Plank (Hangman) • COMING SOON: - maybe at the next YSWS event... •"
+ },
+ {
+  "slug": "how-x-are-you",
+  "title": "How Polish Are You",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "quiz",
+   "trivia",
+   "questions",
+   "casual"
+  ],
+  "pitch": "Answer a run of questions and see how Polish you turn out to be.",
+  "description": "A data-driven quiz game where each run asks new questions and scores your answers.",
+  "pageTitle": "How Polish Are You? by Bluebuck",
+  "metaDesc": "",
+  "readme": "How X Are You? • A data-driven, expandable quiz game framework built in Unity. Test players' knowledge about any country or topic with localized questions, tiered results, and a charming Boho Matte visual style. •       •               • --- • ✨ Features • - Multi-Country Support — Create unlimited country profiles with unique questions, tiers, and localization - Randomized Gameplay — Questions and answers shuffle every playthrough - Bilingual — Toggle between English and native language instantly, from the menu or mid-quiz via Settings - Tiered Results — 8 result tiers with unique titles, subtitles, and descriptions - Responsive Design — Supports both Portrait and Landscape orientations - Boho Matte Theme — Warm, inviting visual style with custom assets - Google Sheets Integration — Import data directly from Google Sheets URLs - CSV Support — Alternative local CSV import for offline wor"
+ },
+ {
+  "slug": "jazz",
+  "title": "JAZZ",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "tiny",
+   "jam",
+   "arcade"
+  ],
+  "pitch": "A thirteen-kilobyte js13k 2025 entry.",
+  "description": "A js13k 2025 entry by @bacionejs, built to fit inside thirteen kilobytes. It plays straight from the jam's page.",
+  "pageTitle": "JAZZ - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Play  •           • ---  Story  Catwoman is having a snowy run across Gotham's rooftops.  She can hear the jazz clubs playing in the streets below.  • ---  Controls  There are 7 invisible jazz notes evenly spaced across the screen.  The middle note causes her to jump.  • ---  Challenge  Try to play jazz while jumping.  There is no penalty for missing a rooftop.  There is no score, level, mission or bad guys.  • ---  Optional  Tap the top to mute and then play background jazz - spotify  • ---  Tutorial  How to play jazz music - youtube  • --- Credits  - Music Player: pl synth • ---"
+ },
+ {
+  "slug": "js13k-2025-black-cat",
+  "title": "Black Cat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "cat",
+   "js13k",
+   "arcade",
+   "small"
+  ],
+  "pitch": "Cross the road as a black cat, if you dare.",
+  "description": "A js13kGames 2025 entry on the black cat theme, placed thirty-second of 176 and built in thirteen kilobytes.",
+  "pageTitle": "Black Cat Potions / js13k 2025",
+  "metaDesc": "",
+  "readme": "js13k 2025: Black Cat Potions •   • Entry for the js13k competition of 2025.  Theme: Black Cat  • Description • The Black Cat Potions store just opened! • Figure out how to brew potions to fulfill the incoming orders.  Do well and you unlock new ingredients resulting in new kinds of orders.  But don't make too many mistakes or you can close your store. • Controls •  Mouse to point & click  [Esc] to pause • Resources •  \"Kitten meow\" audio by AlexMurphy53  ZzFX – Zuper Zmall Zound Zynth"
+ },
+ {
+  "slug": "kittens-crossing",
+  "title": "Kittens Crossing",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Kittens Crossing — a js13kGames 2025 game by @SamuelVanEgmond",
+  "description": "Kittens Crossing — a js13kGames 2025 game by @SamuelVanEgmond. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Kittens Crossing - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "KittensCrossing My js13kGames 2025 Entry. Can you bring all kittens safely home?"
+ },
+ {
+  "slug": "kleptokitty",
+  "title": "Kleptokitty",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "KleptoKitty — a js13kGames 2025 game by @eoinmcg",
+  "description": "KleptoKitty — a js13kGames 2025 game by @eoinmcg. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "KleptoKitty - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "KleptoKitty • =========================================== • By @eoinmcg   Entry for JS13kGames 2025 jam -- •           • Play here • JS13k Game Jam entry   Latest version • About •  \"If a black cat crosses your path, count your diamonds, for they may vanish by dawn\" • You are Kleptokitty - whisker-twitching, tail-flicking, diamond-snatching master of meow-heist mischief. The mansion is full of riches, traps, and clueless guards... but none of them stand a chance against the purrfect crime. • How To Play •  Swipe / Arrow keys / WASD to move  • - Find keys - Collect loot - Escape - ...and don't get caught    [M] to mute. • ----- • - Made with LittleJS"
+ },
+ {
+  "slug": "krida",
+  "title": "Krida",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "words",
+   "sanskrit",
+   "language",
+   "learning"
+  ],
+  "pitch": "A Sanskrit word game in several Indic scripts.",
+  "description": "A word game for Sanskrit that runs in multiple Indic scripts, built as a small browser app.",
+  "pageTitle": "Krida | Play, Learn, Grow",
+  "metaDesc": "Sanskrit Games — play Padāvalī word search, Padajāla grids, Dvayī matching, Bhramitā jumbles, Surūpa spelling and Anveṣī quizzes across Indian scripts, and grow your vocabulary through fun challenges.",
+  "readme": "Krida (क्रीडा) — Sanskrit Games •  Play, learn, grow. An open-source hub of interactive Sanskrit games for learning Sanskrit through play, built by The Sanskrit Channel. • Krida hosts multiple Sanskrit games under one roof — pick a game, pick a puzzle, and play in the script you are most comfortable reading. • 🎮 Games • पदावली (Padāvalī) — Sanskrit Word Search • Find hidden Sanskrit words in a grid of letters by clicking and dragging across them. • - Drag across adjacent letters (including diagonals) to select a word - Practice / no-hint modes, hints, and per-puzzle word lists - Live timer, accuracy and attempt tracking • पदाजाल (Padajāla) — Sanskrit Crossword • Solve Sanskrit crossword grids with across and down clues. • - Prefilled hint cells, letter inputs and incorrect-attempt tracking - Clue navigation and completion stats • ✨ Features • - Multi-Script Support — play any puzzle in "
+ },
+ {
+  "slug": "lifecycler",
+  "title": "Lifecycler",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Bevy Game Jam #5 submission",
+  "description": "Bevy Game Jam #5 submission. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "lifecycler by cxreiff",
+  "metaDesc": "terminal aquarium. bevy game jam #5 submission.",
+  "readme": "lifecycler •  bevy game jam #5 submission  •   • An aquarium that runs in your terminal! • A decoration/fidget-toy that lets you watch your fishes' lifecycle while you code. Test drive of my plugin bevy ratatui render, a plugin that lets you render a bevy application to the terminal using ratatui/ratatui-image. • play with cargo • If you have cargo installed, you can simply run the following: •   • ...and then to launch the game: •   • controls •    -------------------- ----------------------------   Left Click or Drag Dispense a food pellet.   Space Bar Toggle day/night modes.   M Mute/unmute sound effects.   Q Quit the game.  • resolution • The resolution is determined by the character-wise dimensions of your terminal- so zoom out in your terminal for more detail, zoom in for a more pixelated look. • other install methods • distro packages • AUR • Arch Linux users can also install from"
+ },
+ {
+  "slug": "loderunner-in-a-box",
+  "title": "Loderunner IN A Box",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2025,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play MS-DOS Lode Runner on modern browsers or mobile screens",
+  "description": "Play MS-DOS Lode Runner on modern browsers or mobile screens. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Lode Runner",
+  "metaDesc": "",
+  "readme": "Lode Runner(-in-a-box) • Play MS-DOS Lode Runner on modern browsers or mobile screens HERE •   • Use the following commands •  Action Key Key Alt Gesture   -------- --------- ------------- -----------------------   Up Keypad8 Arrow Up Pan Up   Down Keypad2 Arrow Down Pan Down   Left Keypad4 Arrow Left Pan Left   Right Keypad6 Arrow Right Pan Right   Stop Keypad5 Space Tap near center   FireL Keypad7 Page Up Tap near left corner   FireR Keypad9 Page Down Tap near right corner   Menu Esc - -  • Made possible using: •  DosBox  Em-DosBox  JS-Dos  Emscripten • see LICENSE file."
+ },
+ {
+  "slug": "lucky-charm",
+  "title": "Lucky Charm",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "ISC",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lucky Charm — a js13kGames 2025 game by @stasm",
+  "description": "Lucky Charm — a js13kGames 2025 game by @stasm. Open source under ISC, with a browser build from its own repository.",
+  "pageTitle": "Lucky Charm - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "33 Duels •  33 Duels is a fast-paced, high-energy, micro-roguelike auto-battler built for a game jam with the theme \"Black Cat.\" • The player must win 33 consecutive one-on-one duels against randomly generated opponents to become the last human on Earth. The core loop is built around choosing one of three random upgrades before each fight, creating chaotic and strategic builds that clash in spectacular, 10-second battles. • After each victory, the world's population is halved, and the game presents a historical factoid from the new, earlier era. The goal is to survive all 33 rounds and stand alone at the dawn of humanity. • --- • This project is based on Goodluck, a hackable template for creating small and fast browser games. • Running Locally • To run locally, install the dependencies and start the local dev server: •  npm install  npm start • Then, open http://localhost:1234 in the bro"
+ },
+ {
+  "slug": "meoq-n-shadow",
+  "title": "Meoq N Shadow",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Meoq-n-Shadow — a js13kGames 2025 game by @hostmepanda",
+  "description": "Meoq-n-Shadow — a js13kGames 2025 game by @hostmepanda. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Meoq-n-Shadow - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "pixel kit and packs are taken from itch.io cats https://bowpixel.itch.io/meow-cat-85-animation?download • Music: You must give appropriate credit: Song title, artist name, source (Free Music Archive) and license type (CC BY) • Home level: Lenny Pixels • TODO: - [X] Cats death and game over screens - [X] fix start over mechanics - [X] fix collision - [X] Boss firing - [X] parallax background - [] cleanup artefacts - [] Fix collision for enemies - [] +2 types of enemy: shooting and flying? - [] cut scenes - [X] designs - [] add music and sounds - [] add effects - [] cleanup all logs - [X] fix poops for white cat - [] boss for 2nd and 3rd level - [X] pink cat at 3rd level - [X] compress to fit to 13k - [] add visual effect of taking damage for cat and enemies - [X] pooping pose - [] fix enemies strategy - [] add boss activation only near player • Maps There are two commands to compress and "
+ },
+ {
+  "slug": "meow-mountain",
+  "title": "Meow Mountain",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Meow Mountain — a js13kGames 2025 game by @lopis",
+  "description": "Meow Mountain — a js13kGames 2025 game by @lopis. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Meow Mountain - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Meow Mountain • The spirit cat, protector of the valley and guardian of Meow Mountain, took a slightly too long nap. In that time, the valley fell into disarray - the protective barrier keeping evil spirits at bay has collapsed, and the weary villagers have stopped worshiping their feline protector. Can you restore peace to Whisker’s Valley? • Development •   • Assets • These assets were used and modified in this game. •       • Music Credits • Maurice Ravel - Bolero M. 81 • Useful tools •  - Convert onlinesequence.net .sequence files to plain text, to more easily parse them and use them in games. • Other inspiration • These were not used per se, but were used as inspiration, or I just want to save them for later. •   •   • Magic Escape Room Kevin MacLeod (incompetech.com) •"
+ },
+ {
+  "slug": "miami-mice",
+  "title": "Miami Mice",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "neon",
+   "driving",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "A mouse, a motorbike and a night city.",
+  "description": "A js13k 2025 entry with a neon Miami look. Ride, dodge and chase the next objective through the streets.",
+  "pageTitle": "Miami Mice - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "MIAMI MICE • A JS13k 2025 Game Jam Entry. Theme: \"Black Cat\" • Overview MIAMI MICE is a beat-em-up style game inspired by classics like International Karate and Double Dragon. Built for the JS13k game jam, it fits all gameplay, graphics, and music into a 13KB zipped package. • Features - No image assets : All visuals are generated in real-time using JavaScript and Canvas. - Bone-based animation : Characters are animated with a custom bone system for smooth, dynamic movement. - Keyboard & Gamepad support : Play with your favorite input device. - Original music : Soundtrack and sound effects are composed using SoundBox. - Retro vibes : Karate action, stylish backgrounds, and a cast of feline martial artists. • Controls: Keyboard - [WASD] : Move your character - [H] : Punch - [J] : Kick (more damage, costs more stamina) - [B] : Block  • Controls: Gamepad - Left Stick : Move your character -"
+ },
+ {
+  "slug": "midnight-paws",
+  "title": "Midnight Paws",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Midnight Paws — a js13kGames 2025 game by @sz1521 & @tkjantti",
+  "description": "Midnight Paws — a js13kGames 2025 game by @sz1521 & @tkjantti. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Midnight Paws - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "js13kgames 2025 • An entry to the js13kGames 2025 competition by Frost Sun. • Running and building • First, install dependencies with •  $ npm install • To run the game in the browser for development: •  $ npm start • Building the zip package: •  $ npm run build • License • MIT License."
+ },
+ {
+  "slug": "midnight-prowler",
+  "title": "Midnight Prowler",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "A fast-paced, first-person shooter built with a custom raycasting engine in JavaScript",
+  "description": "A fast-paced, first-person shooter built with a custom raycasting engine in JavaScript. js13kGames 2025, by Liang-CH. Open source under MIT.",
+  "pageTitle": "Midnight Prowler - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Midnight Prowler • A fast-paced, first-person shooter built with a custom raycasting engine in JavaScript. Dive into a dark, maze-like world and fend off monstrous creatures with your powerful fireballs. • This project is an exercise in creating a 3D-like experience using 2D canvas rendering techniques, with a focus on performance and minimal dependencies. • Features •  Custom Raycasting Engine : Renders a 3D world on a 2D canvas, complete with dynamic lighting and sprite rendering.  Procedural Audio : All sound effects, from explosions to enemy attacks, are generated on-the-fly using the Web Audio API, keeping the project size incredibly small.  Dynamic Lighting : Fireballs illuminate the environment, casting light on walls and enemies.  Sprite-based Enemies : Monsters are rendered as 2D sprites within the 3D world, with basic animations for movement and attacks.  Interactive UI : Inclu"
+ },
+ {
+  "slug": "modern-tic-tac-toe-webgame",
+  "title": "Tic Tac Toe",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "tic tac toe",
+   "board",
+   "quick",
+   "casual"
+  ],
+  "pitch": "Noughts and crosses with themes and sound.",
+  "description": "A responsive tic tac toe game with a theme toggle, custom colours, animations and sound effects.",
+  "pageTitle": "Tic Tac Toe Game",
+  "metaDesc": "Tic Tac Toe game with customizable colors and sounds by Vishal Sharma.",
+  "readme": "Modern-Tic-Tac-Toe-WebGame ❌⭕🎮 • A modern, responsive Tic Tac Toe web game built with HTML, CSS, and JavaScript — featuring theme toggle, custom colors, animations, and sound effects. •   • 🔗 Live Demo • 🎮 Try it out here on live running website: Modern-Tic-Tac-Toe-WebGame • Features • - Interactive Gameplay : Clickable grid with real-time win detection and draw handling. - Customizable Colors : Choose different colors for \"X\" and \"O\" using the in-app color pickers. - Theme Toggle : Switch between light and dark modes seamlessly. - Audio Effects : Built-in sounds for click, win, draw, and reset. - Animated Win Line : Draws a line over the winning combination. - Victory Particles : Fun particle burst when someone wins. - Responsive Design : Smooth experience on desktops, tablets, and phones. - No Frameworks : Pure HTML, CSS, and JavaScript — lightweight and fast. • Installation • Step "
+ },
+ {
+  "slug": "mor-chess-2",
+  "title": "Mor Chess 2",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Mor Chess 2 — a js13kGames 2025 game by @eguneys",
+  "description": "Mor Chess 2 — a js13kGames 2025 game by @eguneys. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Mor Chess 2 - js13kGames 2025",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "musical-match-saga",
+  "title": "Musical Match Saga",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "match-three",
+   "puzzle",
+   "music",
+   "levels"
+  ],
+  "pitch": "Swap notes on a match-three board to clear each level.",
+  "description": "A match-three puzzle on a musical theme, made for desktop and mobile browsers.",
+  "pageTitle": "Musical Match Saga – Free Music Match-3 Puzzle Game",
+  "metaDesc": "Swap instruments to make matches in this free music match-3 puzzle game. Beat 20 levels against the clock on desktop or mobile.",
+  "readme": "Musical Match Saga •     [ ][live] • Musical Match Saga is a free match-3 puzzle game with a musical twist, for desktop and mobile browsers. Swap instruments to make rows of three or more, complete each level's objectives before you run out of moves or time, and work your way through 20 levels. • ▶ [Play Musical Match Saga][live] •           • --- • Table of Contents • 1. How to Play 2. Features 3. Getting Started 4. Technologies Used 5. Project Structure 6. Testing 7. Contributing 8. License 9. Credits • --- • How to Play • 1. Press Play Game to start level 1. 2. Swap two neighbouring tiles to line up 3 or more of the same instrument. 3. Collect the instruments shown at the top of the screen before you run out of moves or time. 4. The first time you run out of moves in a level, you can choose Keep Going for 5 extra moves or end the level. If you run out of time, run out of moves again, "
+ },
+ {
+  "slug": "non-mewtonian-cat",
+  "title": "Non Mewtonian Cat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Non-Mewtonian Cat — a js13kGames 2025 game by @rottencandy",
+  "description": "Non-Mewtonian Cat — a js13kGames 2025 game by @rottencandy. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Non-Mewtonian Cat - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Non-mewtonian cat === • A game made for the js13k 2025 game jam. • Build • Requirements: - npm • Install dependencies:   • Build:   • Dev server:   • Build final zip:   • Credits • - todo"
+ },
+ {
+  "slug": "oggys-curse",
+  "title": "Oggy's Curse",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "You are Oggy, a black cat caught in the middle of your witch master’s duels",
+  "description": "You are Oggy, a black cat caught in the middle of your witch master’s duels. js13kGames 2025, by Romain Arnaud. Open source under ISC.",
+  "pageTitle": "Oggy&#39;s Curse - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "• Oggy's Curse • My entry for the js13kGames 2025. • The theme : Black Cat  • Plot • You are Oggy, a black cat caught in the middle of your witch master's duels. • As she unleashes powerful magic against hordes of enemies, you must survive through the chaos of fireballs, lightning, and curses raining from both sides. Your goal isn’t to fight - it’s to hunt. • Dodge, dash, and sneak between spells in this arcade-style bullet hell, where you are not playing as the hero but as the unfortunate feline just trying to survive on the side. • Gameplay •  Arrow keys : Move •  R : Restart the game •  Goal : Catch the most mice without getting hit • --- • Each mouse eaten gives you 1 point. • Each bullet / spell taken makes you lose 1 HP (2 HP if it is one from your witch). • Every 5 mice eaten you gain back 1 HP. • Usage •  npm run dev to launch a local web server (using http-server ) •  npm run bu"
+ },
+ {
+  "slug": "pegma",
+  "title": "Pegma",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "peg solitaire",
+   "board",
+   "classic",
+   "mobile"
+  ],
+  "pitch": "Jump pegs until only one is left.",
+  "description": "A free cross-platform version of Peg solitaire, made for phones and the web.",
+  "pageTitle": "Pegma — classic peg solitaire",
+  "metaDesc": "Pegma is a free, open-source take on classic peg solitaire for iOS and Android.",
+  "readme": "•   •   • A free and cross-platform version of the classic Peg solitaire! Enjoy the timeless puzzle on your mobile device! •   • How to help • - Create issues with suggestions or bug reports - Fork the repository and propose improvements via pull request - Check the contributing section • Contributing •   • Credits • App Store and Google Play screenshots are made with the App Store Screenshots skill by Parth Jadhav. Thanks for the great editor template. • App Store metadata is prepared with App Store Connect CLI and its asc-metadata-sync agent skill, created by Rudrank Riyam. Thanks to Rudrank and all maintainers and contributors. • shared preferences / intl / url launcher / flutter svg / talker / flutter riverpod / gaimon / sqflite / rate my app / upgrader / motor •  [!NOTE]  Fun fact: I made the font specifically for this app myself for uniqueness and fun with fontstruct. Feel free to "
+ },
+ {
+  "slug": "poker-mysterio",
+  "title": "Poker Mysterio",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Poker Mysterio — a js13kGames 2025 game by @vonloxx",
+  "description": "Poker Mysterio — a js13kGames 2025 game by @vonloxx. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Poker Mysterio - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Poker Mysterio Entry for JS13K game competition 2025. Theme: Black Cat • Play here: https://zyxplay.github.io/js13k-2025/ • (It's the PWA version that can be installed on your device to play it offline 🥳) • Background They say crossing paths with a black cat is bad luck. Poker Mysterio disagrees. In a smoky, comic‑book alley of neon signs and stacked decks, a mischievous black cat pads onto the felt and starts dealing fate with a flick of its tail. Every superstition you’ve heard is here—only this time, the cat’s on your side… mostly. • You’ll build poker hands while the cat toys with probability: a purr to peek at the next draw, a hiss that curses your next score, a pounce that swaps a card at the last second, and a scratch that scars the deck and tilts luck toward the shadows. Think Saturday‑morning comic meets late‑night card table—quick, punchy, a little mysterious. • Cross the cat,"
+ }
+]
