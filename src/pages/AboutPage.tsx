@@ -69,6 +69,7 @@ export function AboutPage() {
             ))}
             . The capture pass records one reason per card in <code>data/screens.json</code>.
           </p>
+          <p>Some cards are drawn, not photographed: the game&apos;s page has no screenshot we can use.</p>
           <p>
             The catalogue code is MIT licensed. The games are not: each one keeps its own licence, shown
             below and on its play page.
