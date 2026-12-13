@@ -1,18 +1,59 @@
 /**
- * The drawn card tile, for games whose page never gives us a play field.
+ * The designed cover, for games whose page never gives us a play field.
  *
- * The tile is a small poster, not a missing picture: a soft two-tone gradient
- * seeded from the slug, a motif chosen from the game's own tags, then the genre
- * in small caps and the name in large type. Nothing on it says the screenshot
- * is missing, and it carries the same words the real cards carry below.
+ * The cover is a small poster, not a missing picture: a calm two-tone gradient
+ * chosen from the game's genre, a motif chosen from its tags, then the genre in
+ * small caps and the name in the Meridian type. Nothing on it says the
+ * screenshot is missing, and it carries the same words the real cards carry
+ * below.
  */
 
-export interface DrawnLook {
-  hue: number;
+export interface CoverLook {
   /** Gradient stop colours, dark and a little coloured. */
   from: string;
   to: string;
 }
+
+/** One calm pair per genre: [hue, saturation, lightness] for each stop. */
+const GENRE_COLOURS: Record<string, [[number, number, number], [number, number, number]]> = {
+  Puzzle: [
+    [218, 30, 32],
+    [232, 34, 17],
+  ],
+  Action: [
+    [16, 34, 32],
+    [6, 30, 16],
+  ],
+  Simulation: [
+    [176, 26, 29],
+    [190, 30, 15],
+  ],
+  Strategy: [
+    [84, 22, 29],
+    [96, 24, 14],
+  ],
+  'Board & Cards': [
+    [320, 24, 31],
+    [336, 26, 16],
+  ],
+  Platformer: [
+    [38, 34, 33],
+    [24, 28, 16],
+  ],
+  Idle: [
+    [258, 22, 31],
+    [268, 26, 15],
+  ],
+  RPG: [
+    [150, 24, 28],
+    [160, 28, 14],
+  ],
+};
+
+const NEUTRAL: [[number, number, number], [number, number, number]] = [
+  [216, 18, 29],
+  [226, 20, 15],
+];
 
 export type Motif = 'orbit' | 'blocks' | 'crosshair' | 'steps' | 'lanes' | 'bars' | 'arches' | 'chequer' | 'grid';
 
@@ -26,13 +67,12 @@ function hash(slug: string): number {
   return value >>> 0;
 }
 
-export function drawnLook(slug: string): DrawnLook {
-  const hue = hash(slug) % 360;
-  return {
-    hue,
-    from: `hsl(${hue} 22% 17%)`,
-    to: `hsl(${(hue + 34) % 360} 26% 9%)`,
-  };
+/** The genre picks the pair; the slug only moves the hue by a few degrees. */
+export function coverLook(genre: string, slug: string): CoverLook {
+  const [first, second] = GENRE_COLOURS[genre] ?? NEUTRAL;
+  const shift = (hash(slug) % 7) - 3;
+  const stop = ([h, s, l]: [number, number, number]) => `hsl(${(h + shift + 360) % 360} ${s}% ${l}%)`;
+  return { from: stop(first), to: stop(second) };
 }
 
 /** Tags that carry a picture with them, most specific first. */

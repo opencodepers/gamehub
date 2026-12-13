@@ -9,7 +9,7 @@ Where everything lives, what each script does, and how one game gets from a sour
 | The catalogue | `data/games.json` | One object per game: 2,000 of them. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
-| Pictures | `public/shots/<slug>.webp` | WebP, 1280 px wide, quality 82. Served at `/gamehub/shots/<slug>.webp`. 1,216 cards use one. |
+| Pictures | `public/shots/<slug>.webp` | WebP, 1280 px wide, quality 82. Served at `/gamehub/shots/<slug>.webp`. 1,217 cards use one. |
 | Pipeline scratch files | `tools/ingest/out/` | `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
@@ -109,6 +109,6 @@ Take `08800-space-organizer`, a js13kGames entry.
 3. **Entry gate.** `add-harvested.mjs` picks the row. It rewrites the gallery URL to `https://play.js13kgames.com/<slug>/`, reads the licence from the repository, refuses the entry if the name, slug or play URL already exists, and writes one object to `data/games.json` plus one `menu` row to `data/screens.json`.
 4. **Picture.** `og-shots.mjs` reads the page's own `og:image`; if that is a logo or a text card, `readme-shots.mjs` reads the images in the README. A refused card keeps `status: "menu"` and a reason.
 5. **Cook.** The kept picture is resized to 1280 px wide and written as WebP quality 82 to `public/shots/08800-space-organizer.webp`.
-6. **Card.** The app reads `data/games.json` and `data/screens.json`. `src/components/GameCard.tsx` shows the picture when the status says there is one, and the drawn tile when it does not.
+6. **Card.** The app reads `data/games.json` and `data/screens.json`. `src/components/GameCard.tsx` shows the picture when the status says there is one, and the designed cover when it does not.
 7. **Sitemap.** `npm run build` runs `tools/site/build-seo.mjs`, which writes the game's URL into `dist/sitemap.xml` beside the genre and collection pages.
 8. **Audit.** Later, `audit-live.mjs` and `audit-recheck.mjs` fetch the page again. If it no longer plays, `prune-audit.mjs` removes it with a reason, and that slug is kept out of every future top-up.

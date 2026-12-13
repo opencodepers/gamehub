@@ -1,8 +1,8 @@
-/* Fallback tile ----------------------------------------------------------
+/* Designed cover ---------------------------------------------------------
    Some games open on a menu, so their best shot is not gameplay. Those cards
-   get a drawn poster: a soft gradient seeded from the slug, a motif taken from
-   the game's tags, the genre in small caps and the name in large type.
-   Nothing on the tile refers to a missing picture. */
+   get a designed cover: a calm two-tone gradient chosen from the genre, a motif
+   taken from the game's tags, the genre in small caps and the name in the
+   Meridian type. Nothing on it refers to a missing picture. */
 
 .thumb-fallback {
   background: var(--bg-color-backdrop);
@@ -69,4 +69,14 @@
 .drawn-tile[data-long='true'] .drawn-name {
   font-size: clamp(12px, 7.4cqi, 20px);
   -webkit-line-clamp: 4;
+}
+
+/* The small cards in the curated rows carry the motif alone: their body
+   already prints the name and the genre. */
+.tile-cover {
+  padding: 0;
+}
+
+.tile-cover .drawn-motif {
+  color: rgba(255, 255, 255, 0.16);
 }

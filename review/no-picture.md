@@ -798,3 +798,71 @@ canvas, or a page that did not load in time.
 | `tiny-tinker` | no embedded frame |
 | `toadallyawesome` | title, menu, instruction, splash, loading or near-solid frame |
 | `try-harder` | no embedded frame |
+
+## Turn 9: last untried real-game candidates
+
+Captured on 2026-12-13. The 60 cards that no earlier pass had touched, with
+the frame and path fallback. One Space and one click. This is the picked-over
+end of the pool: most pages were tools, docs, store fronts or loading screens.
+
+| Game | Why it has no picture |
+| --- | --- |
+| `3d-car-viewer` | title, menu, story, tool page, loading or game-over frame |
+| `3d-into-space` | title, menu, story, tool page, loading or game-over frame |
+| `ai-game-art-pipeline-skill` | no canvas |
+| `bataille` | no canvas |
+| `bitbybit` | no canvas |
+| `blender-asl-cheremes-public` | title, menu, story, tool page, loading or game-over frame |
+| `build-world` | no canvas |
+| `canvas-td` | no canvas |
+| `chogan` | no canvas |
+| `ciso-simulator` | no canvas |
+| `dave-gnukem` | title, menu, story, tool page, loading or game-over frame |
+| `demonology` | no canvas |
+| `design-patterns-javascript` | no canvas |
+| `desk-defense` | no canvas |
+| `doomtcha` | no canvas |
+| `dose-response` | title, menu, story, tool page, loading or game-over frame |
+| `ecgaming` | no canvas |
+| `ellathegame` | title, menu, story, tool page, loading or game-over frame |
+| `farmswecha` | no canvas |
+| `fractalattackonlinelite` | title, menu, story, tool page, loading or game-over frame |
+| `frontier-of-hell` | title, menu, story, tool page, loading or game-over frame |
+| `genesis-jump` | title, menu, story, tool page, loading or game-over frame |
+| `godot-servo` | no canvas |
+| `hook-a-fish` | timed out after 30 s |
+| `langterm` | title, menu, story, tool page, loading or game-over frame |
+| `larn` | no canvas |
+| `leltargame` | no canvas |
+| `ligungi` | no canvas |
+| `mazebert-simulation` | no canvas |
+| `mirage` | no canvas |
+| `mixel-desktop` | title, menu, story, tool page, loading or game-over frame |
+| `new-yokosuka` | no canvas |
+| `online-games` | no canvas |
+| `orbitaldelta` | no canvas |
+| `phaser-box2d` | timed out after 30 s |
+| `pillage-first-ask-questions-later` | no canvas |
+| `pusher-websocket-godot` | title, menu, story, tool page, loading or game-over frame |
+| `rectball` | no canvas |
+| `reldens` | no canvas |
+| `rsigame` | title, menu, story, tool page, loading or game-over frame |
+| `scandeck` | no canvas |
+| `sceneforge` | no canvas |
+| `shoot-game` | title, menu, story, tool page, loading or game-over frame |
+| `stampadia` | no canvas |
+| `stims` | loads forever |
+| `sum-zero` | no canvas |
+| `t5c` | title, menu, story, tool page, loading or game-over frame |
+| `team-capture` | no canvas |
+| `the-unessay` | title, menu, story, tool page, loading or game-over frame |
+| `tootsville-org` | no canvas |
+| `wargamesplatform` | no canvas |
+| `webassetstudio` | no canvas |
+| `world-taste` | no canvas |
+| `worldfolk` | timed out after 30 s |
+| `xip` | title, menu, story, tool page, loading or game-over frame |
+| `xiu-xian-game` | no canvas |
+| `youtd2` | no canvas |
+| `zero-k` | title, menu, story, tool page, loading or game-over frame |
+| `zigzag` | title, menu, story, tool page, loading or game-over frame |

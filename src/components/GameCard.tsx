@@ -1,7 +1,7 @@
 import { useCollection } from '../collection';
 import { shotUrl } from '../lib/catalogue';
 import { genreSlug } from '../lib/filters';
-import { drawnLook, motifFor, motifSvg } from '../lib/drawnTile';
+import { coverLook, motifFor, motifSvg } from '../lib/drawnTile';
 import { href } from '../lib/router';
 import { screenStatus } from '../lib/screens';
 import type { Game } from '../types';
@@ -13,9 +13,10 @@ export function GameCard({ game }: { game: Game }) {
   const played = isPlayed(game.slug);
   const times = playCount(game.slug);
   const status = screenStatus(game.slug);
-  const fallback = status === 'menu';
-  const look = fallback ? drawnLook(game.slug) : null;
-  // Long titles get smaller type on the drawn tile, so three lines hold them.
+  // A menu shot and a designed placeholder both give the card its cover.
+  const fallback = status === 'menu' || status === 'placeholder';
+  const look = fallback ? coverLook(game.genre, game.slug) : null;
+  // Long titles get smaller type on the cover, so three lines hold them.
   const longTitle = game.title.length > 26;
 
   return (
@@ -57,7 +58,7 @@ export function GameCard({ game }: { game: Game }) {
         <HeartButton slug={game.slug} title={game.title} className="icon-btn card-heart" />
       </div>
       <div className="card-body">
-        {/* The drawn tile already carries the name in large type, so it is
+        {/* The cover already carries the name in large type, so it is
             not printed a second time under the picture. */}
         {!fallback && (
           <a className="card-title" href={to} title={game.title}>

@@ -9,7 +9,7 @@ A catalogue of **2,000 free, open-source games that run in a browser**. No accou
 ## What is in it
 
 - **2,000 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
-- **1,216 of them have a real screenshot** of the play field. The other 784 cards are drawn tiles, and the reason for each one is recorded in `data/screens.json`.
+- **1,217 of them have a real screenshot** of the play field. The other 783 cards show a designed cover, and the reason for each one is recorded in `data/screens.json`.
 - **Search, filters, collections, a Library and a Wishlist.** The URL keeps the search, the filters and the sort, so a link can be shared.
 - **A page per game** with the pitch, the facts, the licence, the source and four games with similar tags.
 
@@ -96,7 +96,7 @@ The shortest route is to edit the data by hand:
    { "slug": "my-game", "status": "recaptured", "reason": "readme screenshot" }
    ```
 
-   `status` is `ok` or `recaptured` when the card has a real picture, and `menu` when it shows the drawn tile. `reason` says why.
+   `status` is `ok` or `recaptured` when the card has a real picture, and `menu` or `placeholder` when it shows a designed cover. `reason` says why.
 
 3. Put the picture at `public/shots/my-game.webp` — WebP, 1280 px wide, quality 82, under 120 kB.
 4. Run `npm test` and `npm run build`. If a rule fails, the test names the entry.

@@ -7,8 +7,8 @@ import { MENU_BUCKETS, menuBucket, screenStats } from './screens';
  * Every card must have a reviewed screenshot. `data/screens.json` records the
  * decision for each game: `ok` for a shot that shows the play field,
  * `recaptured` when a second shot after a start-button click did, `placeholder`
- * for a drawn card where no usable frame or page image exists, and `menu` when
- * the best shot is still a menu, so the card shows the fallback tile.
+ * for a game with no usable frame or page image, and `menu` when the best shot
+ * is still a menu. Both of the last two show a designed cover.
  *
  * A game is never removed because of its picture. The test fails only when a
  * live game has no row at all.
@@ -19,10 +19,10 @@ const rows = screens as Entry[];
 const byslug = new Map(rows.map((row) => [row.slug, row]));
 const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 
-// 784 cards still show a drawn tile: a `placeholder` file or the `menu` tile.
+// 783 cards still show a designed cover: a `placeholder` row or a `menu` row.
 // This number only goes down. Raise it only when a new game is added without a
 // picture, and say why in the change.
-const DRAWN_TILE_CEILING = 784;
+const DESIGNED_COVER_CEILING = 783;
 
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {
@@ -55,9 +55,9 @@ describe('screenshot decisions', () => {
     expect(bad).toEqual([]);
   });
 
-  it('never lets the drawn-tile count go up between builds', () => {
-    const drawn = rows.filter((row) => row.status === 'placeholder' || row.status === 'menu').length;
-    expect(drawn).toBeLessThanOrEqual(DRAWN_TILE_CEILING);
+  it('never lets the designed-cover count go up between builds', () => {
+    const covers = rows.filter((row) => row.status === 'placeholder' || row.status === 'menu').length;
+    expect(covers).toBeLessThanOrEqual(DESIGNED_COVER_CEILING);
   });
 
   it('counts real shots and fallback tiles for the About page', () => {
