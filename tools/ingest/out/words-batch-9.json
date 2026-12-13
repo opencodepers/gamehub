@@ -1,0 +1,458 @@
+[
+ {
+  "slug": "roygbiv",
+  "title": "Roygbiv",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Roygbiv — a js13kGames 2026 game by @LazyLuigi",
+  "description": "Roygbiv — a js13kGames 2026 game by @LazyLuigi. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Roygbiv - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "ROYGBIV • js13kGames 2026 entry, themed Unicorns and Rainbows . • Everyone talks about unicorns. The rainbow never gets a good part in the story. That changes tonight. • A top-down roguelite shooter where you play the rainbow, armed with a pump-action shotgun, against a horde of sickeningly cute unicorns. •   • Source •  src/index-80.html is the single hand-edited game source: an 80s arcade cabinet with nearest-neighbour scaling, scanlines, a 3x5 bitmap font, and a black background. Open it directly in a browser during development. •  src/font3x5.txt keeps the encoded glyphs as a reference. The same data is embedded in the source's FONT constant; the game has no external assets. Keep both copies in sync if the glyphs change. There is no generation step. • Building •   • The build produces: •  File Role   --- ---   js13k-game.zip Contest archive, with index.html at its root   dist/js13k/i"
+ },
+ {
+  "slug": "runicorn",
+  "title": "Runicorn Zombie Apocalypse",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "zombies",
+   "magic",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "A unicorn, runes and a lot of zombies.",
+  "description": "A js13k 2026 entry about surviving a zombie wave as a runic unicorn. Cast, dodge and keep moving.",
+  "pageTitle": "Runicorn: Zombie Apocalypse - js13kGames 2026",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "scrapyardsteal",
+  "title": "ScrapyardSteal",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Scrapyard Steal is a multiplayer clicker/strategy game built for the Gamedev.js Jam 2026",
+  "description": "Scrapyard Steal is a multiplayer clicker/strategy game built for the Gamedev.js Jam 2026. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "ScrapyardSteal by felartaillier",
+  "metaDesc": "",
+  "readme": "•  🏭 Scrapyard Steal  •    Expand. Absorb. Dominate the scrapyard.    •                 •                 • --- •    🎮 Play Now on GitHub Pages · Play on itch.io · Play on Wavedash    • --- • Table of Contents • - What is Scrapyard Steal? - How to Play - Screenshots - Tech Stack - Architecture Overview - Quick Start - Project Structure - Features - Testing - Deployment - Configuration - Troubleshooting - Architecture Documentation - Jam Challenge Tracks - Issue Tracking - Team - Contributing - License • What is Scrapyard Steal? • A multiplayer clicker/strategy game where 2–20 players compete in a shared scrapyard. Control a factory-machine, expand your territory by claiming scrap tiles, build an army of bots, and attack rival machines. When you destroy an opponent's last tile, they join your team. Lose your factory and you're demoted — but you can still help your team by building defen"
+ },
+ {
+  "slug": "seriesoftubes",
+  "title": "Series of Tubes",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "networking",
+   "puzzle",
+   "cartoon",
+   "cables"
+  ],
+  "pitch": "Lay the cables the internet actually runs on.",
+  "description": "A cartoon strategy game about fibre, subsea cables and the packets that travel them. Connect the cities and keep the traffic moving.",
+  "pageTitle": "Series of Tubes — Build the Internet, One Tube at a Time",
+  "metaDesc": "A free cartoon browser game about building the internet. Lay fiber and subsea cables, buy transit, peer at internet exchanges, host CDN caches and survive backhoes, sharks and BGP leaks on your way to Tier 1.",
+  "readme": "Series of Tubes •  Build the internet, one tube at a time. A free cartoon browser game about how the internet really works. Play it at seriesoftub.es . •   • You start with one router in one city and grow into a transit-free Tier 1: • - Customers: home broadband (\"eyeballs\"), enterprises, hosting, L2VPNs, DDoS  protection, high-frequency traders with latency budgets, AI GPU data centers and  hyperscaler DCI deals. Some come with very specific requirements. - Interconnection: IP transit billed on the 95th percentile, internet exchanges  with route servers, open/selective/restrictive/paid peering, PNIs, embedded CDN  caches, and NNI fabrics for virtual circuits and remote peering. - Infrastructure: leased waves on around 40 subsea cable systems modelled on real ones,  dark fiber (leased or self-built) lit with DWDM and ZR+ optics, router  generations that cap your port speeds, and LAGs to "
+ },
+ {
+  "slug": "shapez",
+  "title": "shapez",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free browser game: shapez",
+  "description": "A free browser game: shapez. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "shapez Demo - Factory Automation Game",
+  "metaDesc": "shapez is a factory automation game about combining and producing different types of shapes. Build, optimize and grow your factory to finally automate everything!",
+  "readme": ""
+ },
+ {
+  "slug": "shippedtoosoon",
+  "title": "ShippedTooSoon",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "One Player Dungeon Crawler in Unity (speed run 2D game)",
+  "description": "One Player Dungeon Crawler in Unity (speed run 2D game). Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Shipped Too Soon by geekymoose",
+  "metaDesc": "2D One Player Dungeon Crawler in Unity (speed run game)",
+  "readme": "Shipped Too Soon •   •  Shipped Too Soon is a 2D Top-Down Single Player Dungeon Crawler done in Unity. It was originally developed under 48h during the Montreal McGameJam 2018. The theme was \"This isn't even my final form!\". This is the final version after several bug fix and cleanup. The goal is to activate all buttons (One per room) as fast as you can. • Synopsis •  The Name of the Game was \"Bearing Arms\"  It should have been an easy game to ship  A Dungeon Crawler starring a cute character  A Zelda rippoff, really...  But the Team got ambitious  And, in the end, the game got... •   • Controls •  Name PC Xbox Controller   ----- ----- -----   Movement WASD Joystick   Attack Space A   Back to menu Escape Start   Reload level R Back  • Unity Development • - Unity version 2017.4.10f1 - Sound design made with Wwise • Screenshots •           • Authors • - Matthieu Godet (artist) - Pierre Hay"
+ },
+ {
+  "slug": "shooooooot",
+  "title": "Shooooooot",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "ISC",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Shooooooot",
+  "description": "A js13kGames entry, Shooooooot. Open source under ISC, with a browser build from its own repository.",
+  "pageTitle": "Shooooooot!! - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Shooooooot!! • The Game •   •   • Controls • I strongly recommend using a gamepad with dual analog thumbsticks. The game can be played with keyboard and mouse. • Gamepad •  Left stick to move.  Right stick to shoot. • Keyboard/Mouse •  WASD or ↑←↓→ to move.  Left mouse button to shoot (in direction of cursor). • A game for 2020's js13kgames competition. • This is my entry for the 2020 js13kgames game jam. The goal is to create an HTML5 game in 13KB or less, in 30 days. Each year, there is a new theme, announced at the start of the competition. • The theme for 2020 is 404 . • Developing • Environment Setup • This project depends on nodejs (for specific version, see .nvmrc). For Mac or Linux, I suggest installing nvm. • With nvm installed, do the following:   • Install dependencies like so:   • Build the app:   • Build and auto-rebuild on file changes:   • JavaScript Code • The build proce"
+ },
+ {
+  "slug": "shramkogsfpv",
+  "title": "FPV Drone Sim",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "drone",
+   "fpv",
+   "flight",
+   "3d"
+  ],
+  "pitch": "Fly a racing drone through a scanned building.",
+  "description": "A browser FPV simulator built on 3D Gaussian splat scans. Quadcopter physics, a real environment and a lot of walls.",
+  "pageTitle": "ShramkoGSFPV — FPV drone simulator for real 3D scans, in your browser",
+  "metaDesc": "Free, open-source FPV simulator in your browser: fly 1,300+ real Gaussian Splatting scans from SuperSplat, shrink to fly a room like a city, crash into real walls, use your radio over USB. No install.",
+  "readme": "ShramkoGSFPV — open-source FPV drone simulator for 3D Gaussian Splatting scenes •  Fly a real-feeling FPV drone through photoreal 3D Gaussian Splatting scans, right in your browser. ShramkoGSFPV loads scenes straight from SuperSplat, flies them with a quadcopter model that has four motors, a mixer, a rate PID and Betaflight-compatible rate curves, crashes you into real walls with swept voxel collision, and takes your own radio (EdgeTX over WebHID), a gamepad or touch sticks. WebGPU, the MIT-licensed PlayCanvas engine, nothing to install. Created by Andrii Shramko. • ▶ Fly now: https://gsfpv.flyreelstudio.eu  •   •  Status: alpha, live since September 2026. The site, the simulator and the measurements below run in public. Every feature claim in this README is either measured (a JSON file in evidence/ with its method) or explicitly marked not tested yet . Most pass/fail checks also run a n"
+ },
+ {
+  "slug": "signal-decay",
+  "title": "Signal Decay",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Signal Decay",
+  "description": "A js13kGames entry, Signal Decay. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Signal Decay - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13k-2020 • Usage • Fork this repo, then add / change code in src/index.js as you see fit! There are dependencies included, but you can remove those. Rollup ensures that only code you import is included! • - Static files can be configured for copying in rollup.config.js. Default is just src/index.html  - Static files that are import ed are automatically copied into the dist/ folder by rollup. - PNG/ZIP optimizations are handled by scripts in the tools directory. PNGs are handled via tinypng.com, which requires an API key in a file named .tinypngapi . •  yarn start  • Run type checking, rollup, and a local http server in watch mode. •  yarn zip  • How close are you to the limit? Compiles in production mode, and creates a zip suitable for JS13K in /dist ! •  yarn deploy  • Build a zip, then deploy the dist folder to gh-pages seamlessly! Best for testing your game on multiple devices. •  y"
+ },
+ {
+  "slug": "skee-ball",
+  "title": "Skee Ball",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free skee-ball game in your browser: flick the ball up the ramp and land it in the rings",
+  "description": "A free skee-ball game in your browser: flick the ball up the ramp and land it in the rings. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Skee-Ball",
+  "metaDesc": "",
+  "readme": "Skee-Ball • A free skee-ball game you play in your browser: flick the ball up the ramp — a real upward flick, the game knows the difference — and land it in the rings for points. •  Live: https://jesuslovestyler.github.io/Skee-ball/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "slash-out",
+  "title": "Slash Out",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "slashing",
+   "browser",
+   "small"
+  ],
+  "pitch": "Cut through whatever comes at you and keep going.",
+  "description": "A small arcade slashing game published to Vercel.",
+  "pageTitle": "Phaser - Template",
+  "metaDesc": "",
+  "readme": "Slash Out •  Slash Out is a 2D action game focused on dynamic combat, inspired by Samurai Gunn , developed with Phaser 3 and a robust architecture based on ECS (Entity Component System) . • --- • 🛠 Tech Stack • - Engine: Phaser 3 + Matter.js - Language: TypeScript (Strict Mode) - Tooling: Vite - Infrastructure: Monorepo (NPM Workspaces) - Automation: GitHub Actions, Aider (LLM-assisted development) • --- • 📂 Project Structure • The project is organized as a monorepo to isolate game logic from automation infrastructure: •   • --- • 🚀 Getting Started • Prerequisites • - Node.js: =22.13.0 =10  • Installation • Clone the repository and install the dependencies. The git-hooks will be installed automatically for commit validation. •   • Running in Development • To start the game client, run: •   • --- • 📑 AI Documentation Pipeline • The project uses Aider to keep technical documentation sy"
+ },
+ {
+  "slug": "snack-hole-game",
+  "title": "Snack Hole",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "3d",
+   "incremental",
+   "city",
+   "three.js"
+  ],
+  "pitch": "Grow a hole that swallows a whole city.",
+  "description": "Steer a hole through a low-poly city and swallow everything smaller than you, from cones to skyscrapers. A 3D incremental game built with three.js.",
+  "pageTitle": "Snack Hole",
+  "metaDesc": "Steer a hungry hole that swallows cones, cars, houses, ships and jumbo jets, then grow it with upgrades, helper holes and prestige. Free browser game.",
+  "readme": "Snack Hole •     • A hole roams a bright low-poly world and swallows everything smaller than itself — cones, people, cars, houses, skyscrapers, cargo ships, jumbo jets — feeding a deep incremental meta-game. •   • Run it •   •   • Controls •  Action Desktop Touch   --- --- ---   Steer Mouse (distance from centre = speed), WASD or arrows Drag anywhere   Dash / Vortex / Mega Mouth Space or 1 / 2 / 3 On-screen buttons   Play Click PLAY or Enter Tap PLAY   Settings / Pause Esc ⚙️ / ⏸  • Gamepads work too: stick or d-pad steers, A / X / Y for abilities, Start pauses. • Features • - 7 procedural maps with traffic, animals and events; 124 prop types - Timed rounds with combos, golden props, landmarks and an early finish when you run out of snacks - Upgrades, helper holes, abilities, Singularity prestige with endless tiers, skins - Casual Tour: no timer and no shop, grow through every map at you"
+ },
+ {
+  "slug": "snack-maze",
+  "title": "Snack Maze",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free maze game in your browser: wind through the maze, gather the snacks, and don't get cornered",
+  "description": "A free maze game in your browser: wind through the maze, gather the snacks, and don't get cornered. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Snack Maze",
+  "metaDesc": "",
+  "readme": "Snack Maze • A free maze game you play in your browser: wind through the maze, gather the snacks, and don't get cornered. •  Live: https://jesuslovestyler.github.io/Snack-maze/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "society-sim",
+  "title": "society sim",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play society sim in your browser, straight from its open-source repository.",
+  "description": "Play society sim in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Society Sim",
+  "metaDesc": "",
+  "readme": "Society Sim --- A complex societal simulation built for the Gamedev.js Jam 2026. The theme for this year's jam is \"Machines\" . • ⚖️ Development & Fair Play I want to be transparent about the timeline of this project. I began working on the core mechanics of this simulation one week before the Jam officially started .  • However, since the announced theme \"Machines\" aligns perfectly with the systemic nature of my project, I decided to enter the competition. To maintain a level playing field and respect the spirit of the jam, I am submitting this game one week before the final deadline . This ensures that the total active development period remains within the fair 13-day window allocated to all participants. • ⚙️ The \"Machine\" Interpretation In this game, the concept of a \"Machine\" is interpreted as a Social Engine .  •  Society as a Mechanism: Instead of literal gears, every agent and bui"
+ },
+ {
+  "slug": "space-game",
+  "title": "Space Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Space Game",
+  "description": "A js13kGames entry, Space Game. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Space Game - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Space Game • This is an entry to js13kGames competition. • Theme : SPACE • Tech Stack • HTM, CSS, Javascript •   License • MIT •"
+ },
+ {
+  "slug": "space-glitchy-invaders",
+  "title": "Space Glitchy Invaders",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Space Glitchy Invaders — a js13kGames 2016 game by @mguinea",
+  "description": "Space Glitchy Invaders — a js13kGames 2016 game by @mguinea. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Space Glitchy Invaders - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "space-glitchy-invaders JS13K Compo 2016"
+ },
+ {
+  "slug": "space-tribute",
+  "title": "Space Tribute",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Space Tribute — a js13kGames 2016 game by @GregPeck",
+  "description": "Space Tribute — a js13kGames 2016 game by @GregPeck. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Space Tribute - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "spaceTribute A shoot'em up against oldies done for the JS13KGames 2016 contest. • Live demo : http://spacetribute.happylive.fr/"
+ },
+ {
+  "slug": "spacecadetpinball",
+  "title": "SpaceCadetPinball",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Reverse engineering of 3D Pinball for Windows – Space Cadet",
+  "description": "Reverse engineering of 3D Pinball for Windows – Space Cadet. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "3D Pinball for Windows - Space Cadet",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "spacecraft-game",
+  "title": "Spacecraft Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "space"
+  ],
+  "pitch": "Amazing Spacecraft - Vanilla JS browser game",
+  "description": "Amazing Spacecraft - Vanilla JS browser game. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Spacecraft Journey",
+  "metaDesc": "a spacecraft that has to survive a journey through space",
+  "readme": "Vanilla JS Game - Amazing Spacecraft 🚀 • Online Demo:  • a spacecraft that has to survive a journey through space • ⌨ Shortcuts • - R reload  - Space fire  - Enter thunder  • 🐛 Bugs • Please file an issue for bugs, missing documentation, or unexpected behavior. • 💡 Feature Requests • Please file an issue to suggest new features. Vote on feature requests by adding a 👍 • 🤘 Contribution • Fork the repo and submit pull requests. • 📃 Todos • - shortcuts modal - choose fighter - add fuel"
+ },
+ {
+  "slug": "spectrum-sprites",
+  "title": "Spectrum Sprites",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Spectrum Sprites — a js13kGames 2026 game by @jacktheclown91",
+  "description": "Spectrum Sprites — a js13kGames 2026 game by @jacktheclown91. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Spectrum Sprites - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Spectrum Sprites • A tiny turn-based artillery game about six elemental weirdos, destructible rainbow islands, underground caverns, online matches, procedural sound/music, and a sea unicorn that eventually gets annoyed enough to join the fight. • Built for js13kGames 2026 . The current 0.20 release packs the whole playable submission into one index.html inside a 13,288 byte ZIP . • What's in it • - Local hotseat, VS Computer, Quick Match, and room-code online play - Six Spectrum Sprites with asymmetric signature attacks - Twelve weapon slots with finite team ammo and battlefield crates - Live destructible terrain and procedurally generated cavern routes - Multi-level deterministic spawns - ROPE and BLINK traversal - Rising tide + mid-match Sea Unicorn encounter - Physics-matched projectile prediction - Synthesized WebAudio effects and generative music - Fullscreen-safe pointer input - De"
+ },
+ {
+  "slug": "splitsecond",
+  "title": "SplitSecond",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "2019 GMTK Game Jam submission",
+  "description": "2019 GMTK Game Jam submission. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Split Second by BenjaminNavarro",
+  "metaDesc": "2019 GMTK game jam submission. A platformer when you have only one second select your action.",
+  "readme": "Split Second • My take on the 2019 GMTK game jam theme \"only one\". • In Split Second the player automatically moves forward and when it is close to an enemy or an obstacle, you will only have one second to select the correct action. • You can play with a keyboard, a controller or a mouse/touchscreen. •  Keyboard: left, up and right arrow keys to select the action.  Controller (Xbox): X, Y and B buttons keys to select the action.  Mouse/touchscreen: just click/tap the buttons • If you encounter any issue to play the game in your browser, try with Google Chrome, it seems to work the best. • This game was developed using Godot 3.1 and can be played online here. • Hope you like QTEs ;)"
+ },
+ {
+  "slug": "stardust-tycoon",
+  "title": "Stardust Tycoon",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "idle",
+   "clicker",
+   "cozy",
+   "mining"
+  ],
+  "pitch": "Mine stardust and watch the numbers go up and stay up.",
+  "description": "A cozy idle game about mining stardust and growing a slow, steady set of numbers.",
+  "pageTitle": "Stardust Tycoon",
+  "metaDesc": "",
+  "readme": "Stardust Tycoon ✨ •   • An idle/clicker game where numbers go up forever — mine stardust, automate galaxies, and prestige for permanent power. • ▶️ Play it now — runs in your browser, no install. •   • Features • - ⛏️ Click mining — tap to earn stardust, with a satisfying pop and floating \"+N\". Press Space or Enter to mine hands-free too. - 🤖 17 upgrades across three tracks: auto-miners (Drone → Singularity), click-power tiers (Fingers → Mecha Fingers), and production multipliers (Amplifiers). - 🔁 Prestige system — reset at 10M ✦ for a permanent +10% production bonus per reset. - 🏆 10 achievements — milestone rewards that pay out bonus stardust. - 💤 Offline progress — earn up to 8 hours of production while you're away. - 💾 Autosave to localStorage (no account needed). - 🛒 Batch buying — buy x1 / x10 / x100 / Max in one click. - 🔊 Sound effects generated live with the Web Audio API"
+ },
+ {
+  "slug": "stars-exhumed",
+  "title": "stars exhumed",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Game for Godot Wild Jam #57",
+  "description": "Game for Godot Wild Jam #57. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "[ɐ⊅] — Stars Exhumed by ian-h-chamberlain",
+  "metaDesc": "Rediscover ancient magical constellations to save Earth!",
+  "readme": "[ɐ⊅] — Stars Exhumed • A game made for Godot Wild Jam #57. • Credits • Code / design by @ian-h-chamberlain. • Inspirations •  LostMagic  Graffiti (Palm OS))  No Man's Sky • Addons •  TrackballCamera by @Gouette  Expresso Character Controller by @expressobits  Draw3D by @nyxkn  HTerrain ( godot4 branch) by @Zylann • Assets •  Skybox generated with procedural space generator by @wwwtyro  and converted using this converter by @danilw •  Spellcasting circle: adapted from public domain alchemical circle •  Sound effects and music from  •  Public domain moon texture by NASA •  Flame particles from Kenney Particle Pack by @Calinou"
+ },
+ {
+  "slug": "stay-safe",
+  "title": "Stay Safe",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Stay Safe",
+  "description": "A js13kGames entry, Stay Safe. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Stay Safe - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13kGames Rollup Boilerplate Starter boilerplate for js13kgames Game Jam using Rollup. • Getting Started • Requirements • - Node.js = v10  - Zip (compatible with info-zip command line). - AdvZip. • Commands • Development mode: •   •  It will open the browser, rebuild on changes and reload the browser. • Production mode:   •  It will minify, compress and inline styles and scripts in a single html file. It will also zip the file. • The generated files will be available in the dist directory. • Development notes • The entry point for the application is the file src/index.js , from there any import will be automatically solved by rollup including external dependencies installed in node modules folder. This includes css files thanks to postcss. • The file src/index.html will be used as a template for the final bundle. •  The files src/index.js and src/index.html are mandatory for the scripts"
+ },
+ {
+  "slug": "still-time",
+  "title": "Still Time",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Slapjam AI #2 (Speed): top-down action pixel art game where time stops while you stand still, and moves while you move 🕹️",
+  "description": "Slapjam AI #2 (Speed): top-down action pixel art game where time stops while you stand still, and moves while you move 🕹️. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Still Time •   • A one-hit assassin game in 30 dungeon rooms. Stand still and the world stops; move and it runs as fast as you do. •  Play it at still-time.typeonce.games in a browser, on phone or desktop. Read about it on its page, and find more games by Typeonce Games. • Made for Slapjam AI #2 (our entry; the jam build stays on itch.io) and built on Ritmo. •   • Result •  41st of 211 ranked entries in Slapjam AI #2 (29 to 31 October 2026, theme Speed, 217 entries). It got 3 ratings (results, 7 November 2026). •  Criterion Average stars (of 5) Rank   --- --: --:   Fun 3.333 28th   Visual Appeal 3.333 39th   Theme Following 3.667 63rd   Overall 3.444 41st  • Lessons for the next jam • A panel of about four judges scored Fun, Visual Appeal and Theme Following with equal weight. • The one comment on Still Time: •  enemies always shoot at where you were, this becomes boring as the outplay i"
+ }
+]

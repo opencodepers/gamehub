@@ -1,0 +1,459 @@
+[
+ {
+  "slug": "pixel-quest",
+  "title": "Pixel Quest",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "rpg",
+   "pixel",
+   "turn-based",
+   "canvas"
+  ],
+  "pitch": "Explore a top-down pixel world and win turn-based fights.",
+  "description": "A 2D top-down turn-based RPG in plain JavaScript and canvas, hosted on GitHub Pages.",
+  "pageTitle": "Pixel Quest: 잊혀진 탑",
+  "metaDesc": "브라우저에서 바로 즐기는 2D 탑다운 턴제 RPG",
+  "readme": "Pixel Quest: 잊혀진 탑 • 브라우저에서 바로 즐기는 2D 탑다운 턴제 RPG. 의존성 0, 빌드 없음, 외부 에셋 없음. •  ▶ 플레이: https://jyp90.github.io/pixel-quest/  •   • 게임 소개 • 북동쪽 잊혀진 탑에서 괴물들이 쏟아져 나온다. 촌장의 부탁을 받아 탑 꼭대기의 탑의 수호자 를 물리치자. • - 마을(상점·여관·퀘스트) → 초록 들판 → 잊혀진 탑 1~3층 → 보스 → 엔딩 (약 20~30분) - 턴제 1:1 전투: 공격 / 스킬(강타·화염·회복) / 아이템 / 도망 - 레벨 1~10 성장, 장비 구매 즉시 장착, 숨겨진 보물 상자 7개 - localStorage 자동 저장(맵 이동·전투 승리·여관 이용 시), 타이틀에서 이어하기 - 키보드 + 모바일 터치 D-pad, Web Audio 합성 효과음·BGM • 조작 •  동작 키보드 터치   --- --- ---   이동 방향키 / WASD D-pad   확인·대화·상자 열기 Z / Enter / Space A   취소·메뉴 X / Esc B   음소거 토글 M —  • 로컬 실행 • ES modules를 쓰므로 정적 서버가 필요합니다. •   • 테스트 • 전투 계산·세이브 직렬화·맵 충돌/연결성은 순수 함수로 분리되어 node:test 로 검증합니다. •   • 구조 •   • 배포 •  main 브랜치에 push하면 GitHub Actions가 테스트 후 GitHub Pages로 배포합니다. • 라이선스 • MIT"
+ },
+ {
+  "slug": "pixelfx",
+  "title": "Pixelfx",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "244 pixel art effects, every one a small piece of code",
+  "description": "244 pixel art effects, every one a small piece of code. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "pixelfx",
+  "metaDesc": "Pixel art effects and animations, every one a small piece of code. Play them, recolor them, export sprite sheets.",
+  "readme": "• pixelfx. •  244 pixel art effects and animations, every one a small piece of code. Fire, explosions, magic, weather, UI, pickups, critters and more. Play them live, recolor and mirror them, drop them into a browser game, or export sprite sheets for any engine. Plus a Claude Code skill that makes new ones the way a picky pixel artist would: draft, render, look, refine. • Every effect that involves a character is acted out : he winds up, lets go, freezes on contact and recovers, and a target takes the hit. Twelve whole moves chain the effects into attacks from wind-up to recovery. • It's also a block on Patch: play pixelfx on Patch, pick an effect and a palette, and start a browser game from it. •  open the gallery · catalog · acting · the skill · make your own · publish it on patch · how it works • The method is Hugo Duprez's, from How to make (good) pixel art effects with Claude: code "
+ },
+ {
+  "slug": "pixi-breakout",
+  "title": "Pixi Breakout",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "pixi.js",
+   "open source",
+   "browser"
+  ],
+  "pitch": "TypeScript reimplementation of Juicy Breakout using Pixi.js",
+  "description": "TypeScript reimplementation of Juicy Breakout using Pixi.js. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "PixiJS - Template",
+  "metaDesc": "",
+  "readme": "•   • Live version •   • Pixi Breakout • This project is TypeScript reimplementation of Juicy Breakout using Pixi.js. • Scripts • In the project directory, you can run: •  npm run dev  • Runs the app in the development mode.\\ Open http://localhost:8080/ to view it in the browser. •  npm run build  • Builds the app for production in the dist folder."
+ },
+ {
+  "slug": "playload",
+  "title": "playload",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "engine",
+   "demos",
+   "toy",
+   "web"
+  ],
+  "pitch": "Share a whole game as a URL.",
+  "description": "A tiny game engine where the game lives inside the link, with a few demos to start from. Open a link and play, no install and no account.",
+  "pageTitle": "Playload",
+  "metaDesc": "A tiny game engine that lets you share games as URLs",
+  "readme": "•    A tiny game engine that lets you share games as URLs   •             •  Website  •             • 4-direction and 2-button input (⬆ ⬇ ⬅ ➡ Ⓐ Ⓑ)"
+ },
+ {
+  "slug": "please-play-again",
+  "title": "Please Play Again",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Please Play Again — a js13kGames 2013 game by @yourpalal",
+  "description": "Please Play Again — a js13kGames 2013 game by @yourpalal. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Please Play Again - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "js13k-2013 ========== • My js13kgames.com entry for 2013."
+ },
+ {
+  "slug": "pmd-fan-web-github-io",
+  "title": "Pmd Fan Web.github.io",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "미궁 탐험대 - 포켓몬 불가사의 던전 풍 비공식 웹 팬게임",
+  "description": "미궁 탐험대 - 포켓몬 불가사의 던전 풍 비공식 웹 팬게임. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "미궁 탐험대",
+  "metaDesc": "",
+  "readme": "미궁 탐험대 • 포켓몬 불가사의 던전 시리즈에서 영감을 받은 비공식·비상업 웹 팬 게임 입니다. 공식 제품과 관련이 없습니다. • ▶ 지금 플레이하기 — pmd-fan-web.github.io 설치 없이 PC·휴대폰 브라우저에서 바로 할 수 있어요. 로그인은 선택입니다. •  마을 던전 도감   --- --- ---    • 어떤 게임인가요? - 턴제 로그라이크 던전 탐험: 내가 한 칸 움직이면 적도 한 칸 움직여요. 층마다 지도·아이템·적이 새로 만들어집니다. - 포켓몬 1,045종 을 골라 플레이할 수 있어요. 리전폼, 메가진화(90여 종), 로토무·기라티나·버드렉스 등 다른 모습도 있어요. - 기술 580여 개와 특성은 던전에 맞게 다시 만들었어요. 캐스퐁은 날씨에 따라, 킬가르도는 공격할 때 모습이 바뀌어요. - 이야기 : 푸크린 길드에 들어온 신입 탐험대의 이야기. 1부 15편(프롤로그 ~ 별의 정상), 2부 4편(운석 낙하지점 ~ 에리어 제로 최심부), 테마 던전 외전 22편. 탐험대 이름은 직접 정해요. - 탐험대 등급 : 임무를 완료하면 포인트가 쌓여 노멀부터 마스터까지 9단계로 승급해요. 승급하면 선물을 받고, 게시판 의뢰와 동시에 받을 수 있는 임무 수가 늘어나요. - 던전 45곳: 일반 던전 18곳, 전설 포켓몬이 보스인 테마 던전 22곳, 로그라이크 던전 5곳(최대 100층), 그리고 날마다 바뀌는 오늘의 도전 . 원작 타일셋과 배경음악으로 꾸몄어요. - 쓰러뜨린 적이 가끔 동료가 되고 싶어 해요. 영입한 포켓몬으로 바꿔 플레이하거나 동료로 데려갈 수 있어요. - 임무 게시판(구조·수배·의뢰품 찾기), 상점, 창고, 기술머신, 영양제·구미, 진화, 업적 37개, 도감. - 구조 게시판 (로그인 시): 던전에서 쓰러지면 구조 요청을 올리고, 다른 탐험대가 구하러 와"
+ },
+ {
+  "slug": "pokesky",
+  "title": "PokeSky",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "pokemon",
+   "social",
+   "collecting",
+   "novelty"
+  ],
+  "pitch": "Catch Pokémon that appear in a live social feed.",
+  "description": "A browser game that turns the live Bluesky post stream into a place to catch Pokémon.",
+  "pageTitle": "PokéSky",
+  "metaDesc": "Pokésky is an open-source idle game like Poké Pelago, but for Bluesky!",
+  "readme": "PokéSky - Catch Pokémon live from Bluesky! •  Play it here!  •   • Like Poké Pelago, but for Bluesky! •  Notice: \"Pokemon\", \"Pokédex\", \"Poké Pelago\", and the assets used in this project are solely owned by the Pokémon Company, Game Freak, and Nintendo. As such, the license for this project does not apply to assets in this repository owned by the aforementioned companies.  • Features • - See every post relating to Pokémon live on Bluesky, for better or worse! - Catch over 1000+ Pokémon and collect ranks! - Detailed 3D recreation of the Poké Pelago from the best generation of Pokémon games! - Vibe code free! • How to use • - Play it in your web browser here - Click on Pokémon as they appear live to catch them - Unlock Pokémon and see them as they appear in your Pokédex • Acknowledgements • - Water shader: https://github.com/cortiz2894/water-anime-shader - Pixel sprites for gen 8 and beyond"
+ },
+ {
+  "slug": "polyhedron-runner",
+  "title": "Polyhedron Runner",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Polyhedron Runner — a js13kGames 2017 game by @BoldBigflank",
+  "description": "Polyhedron Runner — a js13kGames 2017 game by @BoldBigflank. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Polyhedron Runner - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "js13k-polyhedron • MVP TODO ###  X Pick a random face to remove  X Grow a shape exponentially  XHave a game timer manage shapes/scales/colors  XDetect hits - Raycast self;  XReset/New Game/Game Over states  XGame Menu - Instructions, score, best  XMake the intro shape float (this is important)  XMore sounds • BONUS TODO ###  Wireframe - Make PNG texture, set UVs OR make another wireframe mesh  Style - Faster shapes, but same time to find hole  More sound/music to break monotony  Allow full 3d rotation • js13k-toolkit A simple little tool for developing a JS game while keeping it under 13kb zipped • Run gulp init to create a simple folder structure. • Run gulp watch --silent (silent optional) to have gulp continuously build your project and check it's compressed zip file size. A warning will be printed if you exceed 13312 bytes (13kb) to ensure you're under the limit for the js13kgames co"
+ },
+ {
+  "slug": "poopicorn",
+  "title": "Poopicorn",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Poopicorn — a js13kGames 2026 game by @Rybar",
+  "description": "Poopicorn — a js13kGames 2026 game by @Rybar. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Poopicorn - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Poopicorn • A js13kGames 2026 entry. Theme: Rainbows and Unicorns . • You are a rainbow poppy farmer. The darn pegacorns won't leave them alone! Their poo makes great fertilizer but they're eating your entire crop. Thin the heard by latching on with your trusty hose, pump them full of the good stuff until they pop. Buy upgrades along the way, Survive as long as you can.  Controls •  Key Action   --- ---   A / D or arrows walk   W / S or arrows aim the hose   W / up arrow, Z or N jump, and jet while held   space, X or M fire the hose; hold to pump a latched pegacorn   mouse click start, and unlock audio   R retry after a game over  • Run it •   •   •  npm run build:zip needs two system binaries, advzip (Debian/Ubuntu package  advancecomp ) and ect (built from source, on PATH ). Without them the zip step fails, but dist/index.html is still a valid, playable build. • Authoring the assets • "
+ },
+ {
+  "slug": "projectstarfish",
+  "title": "projectStarfish",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A small, physics based game built in Godot 3.5 for browsers",
+  "description": "A small, physics based game built in Godot 3.5 for browsers. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Starfish",
+  "metaDesc": "",
+  "readme": "--               Starfish     v1.0.0       by N. Escobar / nickesc       a small, physics-based game with a simple premise: throw the Starfish as far as you can before the timer runs out!       •         • Game jam submission and ratings: itch.io/jam/gamedevjs-2023/rate/2036989 • How to play •  Starfish is a small, physics-based game with a simple premise: throw the starfish as far as you can before the timer runs out. • Click-and-drag anywhere on the game to select the power and angle, then release to throw! On-screen controls or WASD / arrow keys allow you to apply a small force in either direction to the starfish while it's in the air. • You start by being able to throw the starfish up to 3 times in 15 seconds, and if the time limit is reached the starfish will fall out of the sky and into the ocean. If the starfish hits an obstacle, it will also bounce around, so watch out for birds,"
+ },
+ {
+  "slug": "rail-runner",
+  "title": "Rail Runner",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "runner",
+   "endless",
+   "reflex",
+   "web"
+  ],
+  "pitch": "Run three rails, dodge obstacles, restart in three seconds.",
+  "description": "An endless three-lane runner with fixed level patterns and a fast restart after each death.",
+  "pageTitle": "轨道无限跑酷 · Rail Runner",
+  "metaDesc": "三轨无限跑酷：确定性关卡、可解释死亡、3 秒重开。",
+  "readme": "轨道无限跑酷 · Rail Runner •  在线试玩 →  •  不是更好玩的跑酷，而是更讲道理的跑酷。 • 三轨无限跑酷， 纯 Web 实现、零依赖、零素材、离线可玩 。按  轨道无限跑酷-PRD-V2.0 的 P0 需求实现，手感参数、状态机、 关卡生成规则、存档策略全部与 PRD 对齐；交付前用 165 项离线断言 + 浏览器内自检 + 6×240km 完美玩家通过性模拟做过验证。 •   • --- • 快速开始 •  方式一：双击 index.html （Chrome / Edge 均可）。没有构建步骤、没有 npm 安装、 不联网、不需要服务器。 •  方式二：本地静态服务器 （存档最稳）： •   •  首次点击「开始游戏」后才会解锁音频（浏览器自动播放策略），属正常现象。 • --- • 怎么玩 •  操作 键盘 触屏   --- --- ---   跳 ↑ / W / 空格 上滑 / 轻点   滑铲 ↓ / S 下滑   换道 ← → / A D 左右滑   用道具 1 2 3 / Q 点左下道具格   暂停 Esc / P 右上暂停键  •  三条规则就够：  • 1. 橙色三角 = 跳过去 （低障碍） 2. 黄色横梁 = 滑过去 （高障碍，形状与颜色双重区分，色盲友好） 3. 两块都堵住 = 提前变道 （换道要 0.12 秒完成） • 前 3 块地（0–90m）是保护区：纯金币 → 教跳 → 教滑，不会出现双轨障碍，判定宽容度 放大 1.5 倍。没有教程弹窗。 • --- • 已实现的需求（对照 PRD 第 6 章） •  编号 需求 状态   --- --- ---   R-01 统一输入层（五指令） ✅ js/input.js   R-02 防抖 / 滑动方向识别 / 指令冷却 ✅ 60ms 同类冷却 + 主轴判定   R-03 七状态互斥状态机 ✅ js/fsm.js ，附录 A 矩阵逐格实现   R-04 两套碰撞体（常规 / 滑铲） ✅ Player.box()   R-05 换道 120ms 且期间锁输入 ✅ 实测 0.12s ± "
+ },
+ {
+  "slug": "rainbow-dash",
+  "title": "Rainbow Dash",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbow Dash — a js13kGames 2026 game by @DininduPeiris",
+  "description": "Rainbow Dash — a js13kGames 2026 game by @DininduPeiris. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rainbow Dash - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Rainbow Dash XR 🦄🌈 (js13kGames 2026 Entry) • An immersive WebXR 3D game created for the js13kGames 2026 competition under the theme \"Unicorns and Rainbows\" . • --- • 🎮 Game Concept & Features • - Setting : A winding, glowing 7-color 3D Rainbow Bridge racing through a cosmic starry galaxy with floating low-poly clouds. - Goal : Catch galloping magical Sparkle Unicorns (+100 pts) and rare Golden Pegasus Unicorns (+300 pts & Frenzy Mode) across 3 dynamic lanes. - Hazard / Loss Condition : Avoid Dark Storm Shadow Horses ! Colliding with a dark storm shadow horse reduces your lives (3 Hearts maximum). The game ends when all 3 hearts are lost. - Combo System : Catching consecutive unicorns without missing increases your score multiplier (x2, x3, x4!). - Dual Support : Plays seamlessly in full WebXR VR Mode (Quest, Vive, WebXR browser extension) AND 2D Desktop/Mobile Mode (Keyboard, Mouse, T"
+ },
+ {
+  "slug": "rainbow-dash-runner",
+  "title": "Rainbow Dash Runner",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbow Dash Runner — a js13kGames 2026 game by @romualdk",
+  "description": "Rainbow Dash Runner — a js13kGames 2026 game by @romualdk. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rainbow Runner - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "🌈 Rainbow Runner • Quick-reaction 3-lane action! • Dodge hazards, snatch stars, and stay alive on the rainbow road — all with simple Left , Right , and Jump controls. •   • 💡 Why I Made This • I built this game for the js13kGames 2026 \"Unicorns and Rainbows\" theme. • I wanted to focus on a small, manageable project that still delivers sharp visuals and fun, fast-paced arcade gameplay. • ⚡ Core Gameplay •  3-Lane Movement: Smoothly snap between Left , Center , and Right lanes to navigate the track.  Jump Mechanic: Leap over low obstacles and barriers using the up arrow, W key, or a swipe up.  Dynamic Pacing: Collect 100 stars to gain an extra life and trigger a slowdown effect to catch your breath.  Speed Progression: Pass through rainbow gates to boost your speed and ramp up the challenge. • 🌟 Items & Obstacles •  Element Type Effect / Tactical Role   :--- :--- :---   ⭐ Star Collectib"
+ },
+ {
+  "slug": "rainbow-drift",
+  "title": "Rainbow Drift",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "racing",
+   "drifting",
+   "js13k",
+   "clay"
+  ],
+  "pitch": "Drift a clay unicorn kart around the track.",
+  "description": "A tiny clay-styled kart game made for js13kGames 2026, with drifting as the whole idea.",
+  "pageTitle": "Rainbow Drift",
+  "metaDesc": "",
+  "readme": "Rainbow Drift • A tiny browser drifting game featuring a Blender-authored unicorn kart rendered on an HTML canvas. Built for the js13kGames 2026 theme, Unicorns and Rainbows . • Play Rainbow Drift · Download the 13KB game •   • Controls • - Drive with WASD or the arrow keys. - Hold a steering key above 35 km/h to drift and charge a boost. - Release steering to use the boost. - Rainbow edge rails slow and slide the kart back onto the track. - Press R to restart. - On a touch screen, use the four on-screen controls. • Submission package •  rainbow-drift.zip contains index.html and kart.js at its top level. It has no external dependencies or network requests. • - Size: 11,505 bytes of 13,312 bytes - SHA-256: 5c31c0b8265c7670c93944ab30b005d5b032045aade28597c322453890710b68  • Extract the archive and open index.html to play. • Source • - game/ contains the dependency-free browser game. - rain"
+ },
+ {
+  "slug": "rainbow-fight",
+  "title": "Rainbow Fight",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbow Fight — a js13kGames 2026 game by @LazyLuigi",
+  "description": "Rainbow Fight — a js13kGames 2026 game by @LazyLuigi. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rainbow Fight - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Rainbow Fight • A beat-em-up for js13kGames 2026 (theme: Unicorns and Rainbows). A unicorn cleans the city: it punches wolves and turns trash cans into flowers with a rainbow beam fired from its horn. •   • Everything fits in one HTML file: no framework, no image, no external sound. The sprites are RLE-encoded in the source and the music is generated with the Web Audio API. The contest archive is 13,312 bytes at most; the measured size of the ZIP is printed by every build and changes from one build to the next. • Controls • Move with the arrows, WASD or ZQSD, or with the virtual stick that appears under your finger on the left half of the screen. Hit with space, J, K, X or the pad in the bottom right corner. M mutes the music, R restarts. • - Three hits in a row make a smash with a big knockback. - Holding the hit button charges the rainbow beam. Released at full charge, it  crosses the "
+ },
+ {
+  "slug": "rainbow-run",
+  "title": "Rainbow Run",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbow Run — a js13kGames 2026 game by @BenjaminWFox",
+  "description": "Rainbow Run — a js13kGames 2026 game by @BenjaminWFox. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rainbow Run - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "JS13K Starter • A starter template for the js13kgames competition. •   • Play live demo:  • This starter project uses js13k-vite-plugins for js13k optimized tooling. See js13k-vite-plugins for more information about tooling and configuration. • This demo currently builds to about 4 kB. Don't let this initial size overly concern you! The magic of the js13k compression process means that the final zipped size doesn't simply grow linearly with every line of code you add – the results can be quite unpredictable. The most important thing is to focus on creating your game. Rest assured, this starter equips you with the same powerful optimization toolchain that many js13k veterans rely on. • Usage • Install • Clone and install dependencies: •   • Dev server • Start the dev server with hot reload: •   • Open your web browser to  • Production build • Create a final production build: •   • Preview"
+ },
+ {
+  "slug": "rainbow-runner",
+  "title": "Rainbow Runner",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbow Runner! — a js13kGames 2026 game by @eguneys…",
+  "description": "Rainbow Runner! — a js13kGames 2026 game by @eguneys…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rainbow Runner! - js13kGames 2026",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "rainbowball-2",
+  "title": "Rainbowball 2",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbowball 2 — a js13kGames 2026 game by @rrafols",
+  "description": "Rainbowball 2 — a js13kGames 2026 game by @rrafols. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Rainbowball 2 - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "RAINBOWBALL 2: BRUTAL UNICORNS • A js13k entry: a Speedball 2-inspired future sport played by small aggressive unicorns on a rainbow pitch. One HTML file under 13,312 bytes zipped, with no image, audio or font assets: every pixel, note, name and arena is generated from code at runtime. •  npm install  npm run dev # writes dev.html; open it in a browser, breakpoints land in real files  npm run size # per-module byte report  npm run pack # Terser + Roadroller + zip + advzip, checked against 13,312  npm test # headless: play a match under node-canvas, walk every screen, check text fits  npm run shots # rewrite screenshots/ .png from the packed build • The packed entry is dist/index.html ; dist/game.zip is the submission.  advzip (from advancecomp, brew install advancecomp ) is optional but worth about 430 bytes; the build says which zipper it used. • Screenshots •    --- ---     Title. Ever"
+ },
+ {
+  "slug": "rainbowhoof",
+  "title": "Rainbowhoof",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbowhoof — a js13kGames 2026 game by @huozhehao",
+  "description": "Rainbowhoof — a js13kGames 2026 game by @huozhehao. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rainbowhoof - js13kGames 2026",
+  "metaDesc": "Rainbowhoof - drag to paint rainbow bridges and gallop a tiny unicorn across the dusk hills. A js13kGames 2026 entry.",
+  "readme": "Rainbowhoof 🦄🌈 •  A js13kGames 2026 entry — theme: Unicorns and Rainbows . Everything (code, art, music, sound effects) fits in a 13 KB zip , with zero external assets: every pixel is drawn by code, every sound is synthesized live. •  A tiny unicorn gallops on its own. Drag to paint a rainbow — then gallop on it. Chain rainbows mid-air to raise your multiplier, scoop up stardust to refill your ink, and outpace the void. • Play: open dist/index.html (or unzip dist/game.zip — that's the exact competition build) in any modern browser. Works with mouse or touch. • How to play •  Action Input   --- ---   Start / retry Click, tap, or Space   Paint a rainbow Drag (mouse or finger) — costs rainbow ink   Mute M   Restart run R  • - Painted rainbows stay solid for a few seconds, then dissolve. - Rainbows are momentum physics: dive on a downslope to bank speed, ride the up-slope to launch — or fl"
+ },
+ {
+  "slug": "redocted",
+  "title": "Redocted",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "word",
+   "daily",
+   "guessing",
+   "docs"
+  ],
+  "pitch": "Guess the hidden words that unlock a redacted documentation page.",
+  "description": "A daily guessing game: a page from the AWS or Kubernetes documentation is redacted, and correct words bring the text back.",
+  "pageTitle": "Redocted · guess the docs",
+  "metaDesc": "Daily game: reveal a redacted page from the AWS or Kubernetes documentation by guessing words.",
+  "readme": "Redocted •   •     • A daily guessing game played on a page of the AWS or Kubernetes documentation with most of its words blacked out. Guess words to reveal them; reveal every word of the title to win. Inspired by Redactle, which does the same with Wikipedia. •  Play: https://jhermesn.dev/redocted/ · Português •   •   • How to play • - Every word you guess is revealed everywhere it appears in the article. - Common words ( the , is , of ...) and numbers are visible from the start. - Word forms do not matter: policy reveals policies , run reveals  running and ran . Look-alikes stay apart: plan does not reveal plane . - Service names like S3 or EC2 count as one word, and so do contractions  like don't . - Tap a black bar to see how many letters it hides, or turn on \"Show letter  counts\" to see them all. Screen readers announce each hidden word's length. - Stuck? Hint reveals one word of the"
+ },
+ {
+  "slug": "refuel-the-factory",
+  "title": "Refuel The Factory",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Refuel The Factory",
+  "description": "A js13kGames entry, Refuel The Factory. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Refuel The Factory - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "refuelTheFactoryJamGame13k Source code for Refuel the Factory, a game made for the 2021 Js13kGames game jam. • Want to give a shout out to the great Kontra library, https://straker.github.io/kontra/getting-started, and the following awesome tutorials: • https://gamedevacademy.org/js13kgames-tutorial-video-series/ from Zenva. I also used their kontra.min build. • https://medium.com/web-maker/making-asteroids-with-kontra-js-and-web-maker-95559d39b45f from Steven Lambert; • https://dev.to/github/build-a-tiny-game-for-js13k-with-kontra-js-8pb from Lee Reilly; • https://xem.github.io/MiniSoundEditor/ for the sounds. •"
+ },
+ {
+  "slug": "regravy",
+  "title": "Regravy",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "ReGravy — a js13kGames 2015 game by @andrey-avdeev",
+  "description": "ReGravy — a js13kGames 2015 game by @andrey-avdeev. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "ReGravy - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "ReGravy# • ReGravy is a space themed arcade where you must escape asteroids and walls of a lunar cave by reversing gravity vector. There is laser gun, of course. • This game was made for js13kGames 2015. The theme of the year was 'reversed'. • Notes# It's my first javascript game. Works fine in Chrome, frame rate is worse in others. • By the way, it works fine in Chrome mobile. •  Minimal screen requirements: 400x300 WxH •  Final Size: 7 191 bytes • Features#  Multiple levels: new one per 10 points •  Multiple lives: 3 lives + 1 per 100 points •  Various powerups: 3 unique powerups •  Sounds: by jsfxr generator •  Score: 1 per second left + powerups • Controls#  Reverse gravity: 'R'/touch •  Keep gravity reversed: Hold 'R'/touched •  Shoot: Press 'R'/touch or realease 'R'/untouch • Powerups#  Orange: additional 10 points •  Red: temporary immortality for 3 seconds •  Purple: blown up all"
+ },
+ {
+  "slug": "reqbert",
+  "title": "ReQbert",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free browser game: ReQbert",
+  "description": "A free browser game: ReQbert. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "ReQbert :: An MSX Qbert Remake ;)",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "ridge-run",
+  "title": "Ridge Run",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "racing",
+   "3d",
+   "driving",
+   "arcade"
+  ],
+  "pitch": "Drive a car along a mountain ridge at speed.",
+  "description": "A 3D driving game set on a winding mountain road, built for the browser with a small engine.",
+  "pageTitle": "山脊冲刺 · Ridge Run",
+  "metaDesc": "纯前端无尽爬坡竞速游戏：在晨雾松林、高寒冰川、赤岩峡谷与极夜山巅间冲刺，支持 PB / 好友幽灵同屏竞速、每日试炼、战书挑战与 1200×630 战术战报。",
+  "readme": "山脊冲刺 · Ridge Run   一款纯前端无尽爬坡竞速游戏。驾驶山脊载具迎风爬坡，用特技与氮气跨越四大生态山脊，在燃油耗尽前冲出更远距离。     立即在线试玩   ·  当前版本 v3.1.0   ·  环境要求 Node.js 22.18+   ·  MIT License      •  项目基于 Vite + TypeScript 多模块工程构建，使用 Canvas 2D 程序化绘制全场景、Web Audio API 实时合成引擎与音效。构建输出 dist/ 为可脱离后端独立托管的纯静态资源， 无第三方 JavaScript 运行时依赖 （页面字体默认请求 Google Fonts，离线或受限网络下自动平滑回落本地系统字体）。全部玩家存档仅保存在浏览器 localStorage 中。 • --- • 核心特色 • - 四大生态循环山脊 ：每 500m 依次穿过晨雾松林、高寒冰川、赤岩峡谷与极夜山巅， 2000m+ 后地形起伏加剧并累计标注 STAGE 05+ 多周目阶段。 - 物理悬挂与空中特技 ：多轮悬挂刚体物理支撑车轮/底盘/车顶真实碰撞；通过 360° 空翻、贴坡完美落地连击、持续抬头单轮行驶赚取金币与氮气。 - 同屏幽灵与异步竞速 ：自动录制个人最佳（ PB ）幽灵同屏陪跑；支持 UTC 每日固定种子试炼、 RR2. 战书链接对抗，以及导入/导出内嵌战书数据的 1200×630 战术战报 PNG。 - 车库成长与局内悬赏 ：三款定位鲜明的载具搭配四项 10 级改装，每局同步追踪 3 项三档进阶悬赏合约。 - 高分屏缓存与低功耗循环 ：离屏分帧缓存远景与岩纹、量化复用云层与 20Hz 极光，暂停与弹窗覆盖时冻结后台渲染与挂起音频。 • --- • 快速开始 • 在线试玩 • 直接访问 GitHub Pages 部署页面即可游玩： https://dcjaychou-design.github.io/Ridge-Run/  • 操作指南 •  输入方式 按键 / 操作 说明   --- --- ---   油门 D / → / Space 地面加速；腾"
+ },
+ {
+  "slug": "road-the-game",
+  "title": "Road The Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Road: The Game — a js13kGames 2014 game by @TimPietrusky & @Mobilpadde",
+  "description": "Road: The Game — a js13kGames 2014 game by @TimPietrusky & @Mobilpadde. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Road: The Game - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Road The Game === • Why did the chicken cross the road? • ToDo •  Create the game [Mads Tim]  Better achievements [Mads Tim]  Rewrite to use rAF [Mads Tim] • The Game (& ideas) •  You earn scores for every shit you do (hit special cars, die fast (like a mupliplicator or something))  Stupid sounds like MMOOOOONSTER KILL from Quake3  Intro screen with basic howto  Favicon  A \"storm\"/lot of cars after x minutes (random), but with a x second countdown so that the player will see that he is dying soon  Show current game difficulty (based on how fast the cars are)  Motor cycles in between the cars (on every side) with half the width of a car and a max height  Random bombs, hurricanes, Tsunami - Connected to the \"Storm\"-Countdown so that a random SHIT FUCK will happen to the player  Cooldown \"display\" for power-ups  Use requestAnimationFrame so that the game pauses if the window is not active  "
+ }
+]

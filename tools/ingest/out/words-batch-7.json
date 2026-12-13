@@ -1,0 +1,457 @@
+[
+ {
+  "slug": "miss-city",
+  "title": "Miss City",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Miss City — a js13kGames 2015 game by @michipili",
+  "description": "Miss City — a js13kGames 2015 game by @michipili. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Miss City - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "MissCity • My entry for js13k 2015 game contest • Build •   • Resume • Objectives, controls, history, etc •  Look! It's Euralia. It's like the perfect city. Darío Paz is the perfect mayor... but not for us  Our company, Encisa, is trying to build a super mall in an old house.  The mayor however has promised that if he wins the elections, he will do a library  We must stop it! You have a week (2 minutes) to win the elections. Use our dron!! • So, you must move the dron (use WASD on desktop, rotate the phone on mobile) to spread advertising in the city and convince people to vote you. You win if:   51 people votes you You lose if:  You waste all the money (spread advertising cost money)  Time pass (you have 2 minutes)   There are 4 different types of spreading advertising. Use VBNM on desktop, touch controls on mobile. • Compatibility • Tested under:  • Desktop •  Mozilla Firefox 39  Googl"
+ },
+ {
+  "slug": "mk-js",
+  "title": "mk.js",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free browser game: mk.js",
+  "description": "A free browser game: mk.js. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "mk.js",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "mkgame-blocks",
+  "title": "Blocks",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "blocks",
+   "puzzle",
+   "casual",
+   "browser"
+  ],
+  "pitch": "Fit the falling blocks into the grid.",
+  "description": "A lightweight browser block puzzle game built with TanStack Start and Cloudflare Workers.",
+  "pageTitle": "Super Blocks",
+  "metaDesc": "A relaxing browser-based block puzzle game.",
+  "readme": "Super Blocks • A lightweight, browser-based block puzzle game built with TanStack Start, React, and Cloudflare Workers. •   •  Play online: https://blocks.mksaas.link • Features • - Classic endless mode - Deterministic daily challenge - Mouse, touch, and keyboard-friendly controls - English and Chinese interfaces - Local best scores and score history - Session restore after refresh - Music, sound, haptics, hints, and reduced-motion preferences - Responsive desktop and mobile layouts • Tech stack • - TanStack Start - TanStack Router - React 19 - TypeScript - Cloudflare Workers - Playwright - Biome • Development • Requirements: • - Node.js 22+ - pnpm 10+ •   • The local application is available at http://localhost:3000 . • Test •   • Deployment • Log in to Cloudflare once: •   • Deploy the production Worker: •   • The application does not require runtime environment variables or Worker sec"
+ },
+ {
+  "slug": "motion-skills",
+  "title": "Motion Skills",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography,…",
+  "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography,…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Motion Graphics Skills for AI Coding Agents — 56 open-source skills | iArt.ai",
+  "metaDesc": "56 MIT-licensed skills in 19 packs that teach Claude Code, Cursor and Codex to make motion graphics: kinetic typography, data animation, explainers, Reels, WebGL, Manim, lower thirds and more.",
+  "readme": "Motion Graphics Skills for AI Coding Agents •  Open-source skills that teach your AI coding agent to make motion graphics, animation and video : explainers, animated charts, TikTok / Reels & YouTube videos, b-roll for talking-head recordings, launch videos, transparent lower thirds, Remotion video and code-drawn canvas animation. •   •  Made with iArt, each from a one-line prompt.  •  10 core skills install from this repo in one line · 56+ skills across 19 packs  •  Install the skills Run the local studio Make one online, no install   --- --- ---   npx skills add iart-ai/motion-skills Claude Code, Codex, Cursor, Gemini CLI and 40+ other agents. Setup ↓ npx iart-motion Live preview, versions & click-to-mark feedback with Claude Code or Codex. Local studio ↓ Pick a film below and open its prompt in iArt, or start from a blank prompt. Gallery ↓  • Made from one prompt • Each film below was "
+ },
+ {
+  "slug": "my-first-pong-game",
+  "title": "my First Pong Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "My first pong game — a js13kGames 2016 game by @baylej",
+  "description": "My first pong game — a js13kGames 2016 game by @baylej. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "My first pong game - js13kGames 2016",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "n-gon",
+  "title": "n-gon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Procedural upgrades, weapons, and community-made maps and modifications",
+  "description": "Procedural upgrades, weapons, and community-made maps and modifications. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "n-gon",
+  "metaDesc": "Browser-based side-scrolling video game with the matter.js physics engine.",
+  "readme": ""
+ },
+ {
+  "slug": "nebreck",
+  "title": "NebReck",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Nebula Reckoning - a fast arcade space dogfighter built with three.js",
+  "description": "Nebula Reckoning - a fast arcade space dogfighter built with three.js. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Nebula Reckoning",
+  "metaDesc": "Nebula Reckoning — a procedural arcade space dogfighter.",
+  "readme": "Nebula Reckoning • Last updated: 2026-08-01. • MIT License · Contributing · Security · Play the latest production build •  Development note: This project was vibe-coded over just two real-time days  using a combination of Fable 5 High and GPT-5.6 Sol Max. • A fast arcade space dogfighter in the spirit of Everspace, built from scratch with  three.js + TypeScript + webpack . Original fiction: you are Wren Callis, flying prototype hulls against the Vigil — an ancient machine fleet \"preserving\" the Halcyon Drift by emptying it. • Everything is procedural: ships, cockpit, nebula skyboxes, planets, asteroid fields, particle FX, and even the audio (WebAudio synthesis — zero binary assets in the repo). • Screenshots •                           • The loop • Launch into a peaceful first sector with full jump fuel — mine ore veins, crack cave asteroids and wreck blackboxes, hail haulers (R) for pro"
+ },
+ {
+  "slug": "neon-mayhem",
+  "title": "Neon Mayhem",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Free open-world game in your browser — Costa Rosa, 1986",
+  "description": "Free open-world game in your browser — Costa Rosa, 1986. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "NEON MAYHEM — Costa Rosa, 1986 · play free in your browser",
+  "metaDesc": "Steal a ride and cruise a neon open world at night — race, deliver, evade the heat, or just drive. A free, fan-made, browser-playable open-world game set in Costa Rosa, 1986.",
+  "readme": "NEON MAYHEM •  Costa Rosa, 1986. A neon open world you play in your browser. Steal a ride, outrun the heat, take a job, buy a condo with the takings. Or just cruise the beachfront at night with the radio on. • https://github.com/user-attachments/assets/a386063c-cbb4-454b-8afe-7aab7861db72 •    ▶ PLAY NOW — free, in your browser   No install, no account, no ads · keyboard, controller or touch · saves in your browser    • A free, fan-made tribute inspired by Grand Theft Auto: Vice City (2002). Everything in the project is original work (only the cheat words are borrowed, as a nod) — and the sentence you just read is the only place the original game is named. • What you can do • - 🚗 Drive anything — sports cars, bikes, a limo, an ice-cream truck, a monster truck, a tank. Drift, crash, catch fire. - 🚁 Fly and sail — a helicopter, a plane that loops and rolls, parachutes, speedboats and a j"
+ },
+ {
+  "slug": "nestling-fears",
+  "title": "Nestling Fears",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Nestling Fears",
+  "description": "A js13kGames entry, Nestling Fears. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Nestling Fears - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k 2021: Nestling Fears •   • Entry for the js13k competition of 2021.  Theme: SPACE  • Description • You try to sleep, but there is something at the back of your mind… Making its way to the front, demanding more space. Avoid attacks and the shrinking border in this top-down game. • Controls •  WASD / ZQSD / Arrow keys to move  Space / Enter for various actions  Escape to pause/unpause"
+ },
+ {
+  "slug": "night-shift-barista",
+  "title": "Night Shift Barista",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Night Shift Barista — a js13kGames 2016 game by @kirbysayshi",
+  "description": "Night Shift Barista — a js13kGames 2016 game by @kirbysayshi. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Night Shift Barista - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "game-bucket =========== • Common game utilities + rollup config, suitable for a small game competition. Like JS13k! • Includes: • - Component Entity System - Stable Game Loop with interpolation and panic modes - Scheduling, for game-time dependent time events - JS13K-compatible zip creation + notice of how close you are to the limit: npm run zip  - Rollup, so you still get to use modules and separate files. - More? You should make a PR! • Rollup bundles JS using ES2015 modules, but does not leave any of the import/export syntax in the resulting bundle. It pulls everything into the same lexical scope, uniquely named. This makes it excellent for a size-based competition, because by its very nature it emits the smallest representation of code! Combined with UglifyJS this gets us very close to a nice base size. • Usage ----- • Fork this repo, then add / change code in index.js as you see fit"
+ },
+ {
+  "slug": "nomis-2",
+  "title": "Nomis 2",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Nomis 2 — a js13kGames 2016 game by @NickBranstein",
+  "description": "Nomis 2 — a js13kGames 2016 game by @NickBranstein. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Nomis 2 - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Nomis2 Nomis2 for JS13kGames 2016 (Theme: Glitch) Inspired by Nomis from last year! • After a hard fought battle with Simon, you find out he escaped! You should be able to capture...if the game doesn't break too much. • Running   • Thanks Special thanks to all of the contributors. •  David - https://twitter.com/outerfield  Justin - https://twitter.com/justintindle  Jason #1 - https://twitter.com/JasonPMills  Jason #2 - https://twitter.com/jpdail01  Jonathan   Austin  Tyler - https://twitter.com/TylerBlakeLOU • Credits  Background music and sound effects made using SoundBox by Marcus Geelnard (http://sb.bitsnbites.eu/)"
+ },
+ {
+  "slug": "nova-lancer",
+  "title": "Nova Lancer",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "rail shooter",
+   "3d",
+   "space",
+   "procedural"
+  ],
+  "pitch": "Fly a rail shooter through procedural space.",
+  "description": "A Star Fox-inspired 3D rail shooter built with Three.js, with procedural terrain, models, music and sound effects.",
+  "pageTitle": "NOVA LANCER",
+  "metaDesc": "ブラウザ向けにゼロから作った、オリジナルの 3D レールシューティング。",
+  "readme": "NOVA LANCER（ノヴァ・ランサー） •   •  ▶ ブラウザで遊ぶ：https://tanuu5.github.io/nova-lancer/  •  Claude Code × Claude Opus 5.5（MAX） で、依頼 1 回・約 1 時間 40 分で作りました（トークン使用量は制作についてに記載）。 • スターフォックス系の 3D レールシューティングを、ブラウザ向けにゼロから作ったオリジナル作品です。 Three.js で描画し、地形・海・空・機体・ボスはすべてコードで生成しています。BGM・効果音・無線のキャラクターボイス（ブリップ音）も Web Audio でその場で合成していて、画像ファイルと音声ファイルは 1 つも使っていません。 •    --- ---      • ステージ •  MISSION 01「AZURE COAST」 （約 3 分 ＋ ボス戦） • 1. 夕焼けの海 ：岩のアーチ、海から突き出た岩柱、編隊を組んで飛んでくる敵機、追われた僚機の救出 2. 赤い岩の峡谷 ：蛇行する谷、倒れてくる岩柱、橋の上の砲台、機雷 3. 夜の要塞都市 ：ネオンの摩天楼、対空砲火、エネルギーゲート 4. ボス「ミズチ」 ：海中から現れる機械の海竜。背中の砲台を壊すと口の中のコアが弱点として出てきます。掃射ビームや追尾ミサイルに注意 •   • できること • - チャージショット（長押し）でロックオン、ホーミング弾でまとめて撃墜 - スマートボム、ローリング（敵弾をはじく）、ブースト／ブレーキ - リング（シールド回復）、ゴールドリング 3 つで最大シールドアップ（さらに 3 つで 1UP）、レーザー強化、チェックポイント - 僚機 3 人（コタ／ガンテツ／リオ）と司令部（ホウ司令）の無線。喋るたびに顔グラフィックの口が動きます - 出撃演出、ボス登場の演出、勝利後の旋回カメラ、リザルト画面（ランク・メダル・ハイスコア保存） - 難易度 3 段階、キーボード／マウス／ゲームパッド／スマホのタッチ操作に対応 - 重い環境では描画解像度を自動"
+ },
+ {
+  "slug": "ocean-drive",
+  "title": "Ocean Drive",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "driving",
+   "open world",
+   "3d",
+   "sandbox"
+  ],
+  "pitch": "Drive Miami Beach at sunrise.",
+  "description": "A photoreal open-world sandbox of Miami Beach at golden hour: walk, take any car and drive to the beach, all in the browser with Three.js.",
+  "pageTitle": "Ocean Drive — Sunrise",
+  "metaDesc": "Walk, ride and listen to Ocean Drive, Miami Beach at sunrise, right in your browser — every hotel, palm, wave and sound generated in code.",
+  "readme": "Ocean Drive • A first-person walk along Ocean Drive in Miami Beach at sunrise, built in Three.js. The sun is a hand's width above the Atlantic, the pastel Art Deco hotels are lit gold, and the palms throw shadows the length of the street. You can walk the sidewalk past the cafés, cross to the park, climb a lifeguard tower and go down to the water, where the swash runs in around your feet. Or get into any car on the street, a parked one or a stopped one in the traffic, and drive it anywhere: down the drive, over the park lawn, down the seawall ramps onto the sand and into the surf. It is a sandbox, not a crime game: no weapons, no fighting, and a borrowed car's driver gets out and waves. • The hotels, the palms, the sand, the ocean, the sky, the signs and every sound are generated in code at load time. The only files the scene loads are the cars, modelled in Blender for this project, the "
+ },
+ {
+  "slug": "oh-no-all-the-textures-are-404",
+  "title": "oh no All The Textures Are 404",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "ISC",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, oh no All The Textures Are 404",
+  "description": "A js13kGames entry, oh no All The Textures Are 404. Open source under ISC, with a browser build from its own repository.",
+  "pageTitle": "Oh no! All the textures are 404! - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "🤞 Goodluck • A hackable template for creating small and fast browser games. • Use-Cases • Goodluck is great for: • - Learning game programming and game design. - Prototyping gameplay ideas. - Building size-constrained games. - Experimenting with algorithms and APIs. - Modeling problems through animated simulations. • Getting Started • Goodluck is not a typical library. You don't install it via npm install . Instead, use it as a template: generate a new repository from it, remove features you don't need, and hack away. • 1. Create a new repository using Goodluck as a template. 2. Clone the newly created repository. 3. npm install the build tools. 4. npm start the development server. • You will also find Goodluck on Glitch where you can remix it into your own project! • Design Principles • Goodluck is a template for creating small browser games which fit in a few kilobytes. Apart from the"
+ },
+ {
+  "slug": "oh-no-my-rainbow",
+  "title": "OH NO MY Rainbow",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Oh No My Rainbow! — a js13kGames 2026 game by @eguneys…",
+  "description": "Oh No My Rainbow! — a js13kGames 2026 game by @eguneys…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Oh No My Rainbow! - js13kGames 2026",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "ohmygame",
+  "title": "Ohmygame",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The open-source studio for making games with AI",
+  "description": "The open-source studio for making games with AI. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "OhMyGame | The open-source AI Game Maker for everyone",
+  "metaDesc": "OhMyGame is an open-source AI Game Maker. Design, build, playtest, and publish your own games in one studio, powered by AI and your own model keys.",
+  "readme": "•   •  The open-source studio for making games with AI.  •           •   •  English 简体中文 日本語  •    Website ·  Docs ·  Community games ·  Changelog    •   •   • Describe a game, and the agent designs it, makes the art, writes the code, plays it to check it works, and publishes it to a link anyone can open. Design docs, images, video, 3D, and audio live on one canvas next to the code, instead of across five different apps. •  [!NOTE]  OhMyGame is in beta. Expect rough edges, and tell us what breaks. • Download •  Platform Download   --------------------- ----------------------------------------------------------   macOS (Apple silicon) OhMyGame for Mac   Windows (x64) OhMyGame for Windows  • Older builds and release notes are on Releases. The Windows build isn't code-signed yet, so SmartScreen may warn on first install. Intel Mac and Linux are on the roadmap. • OhMyGame ships without a mod"
+ },
+ {
+  "slug": "opensro",
+  "title": "OpenSRO",
+  "genre": "RPG",
+  "players": "multi",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "mmorpg",
+   "webgpu",
+   "trading",
+   "fantasy"
+  ],
+  "pitch": "Play a rebuilt Silkroad Online in the browser with WebGPU.",
+  "description": "Silkroad Online v1.150 rebuilt end to end, with a WebGPU browser client, a Go game server and its asset tools.",
+  "pageTitle": "OpenSRO — Play Silkroad Online in your browser",
+  "metaDesc": "Silkroad Online v1.150 (Legend III) rebuilt to play in your web browser, nothing to install. Free, open source, in closed beta.",
+  "readme": "🏯 OpenSRO •     •  Silkroad Online v1.150 (Legend III), rebuilt end to end as open-source software for the browser.  • OpenSRO is a complete game stack, not just an emulator: • - 🎮 A full browser client: TypeScript and WebGPU, no install and no plugin. The original interface, world, characters, effects and sound, drawn natively in the browser. - ⚔️ A full game server: Go, with an Agent (login, accounts, characters) and GameWorld shards (combat, skills, monsters, quests, guilds, fortresses, PK, trade). - 🧰 An asset pipeline: turns your own v1.150 client installation into compact browser- and server-ready game data. - 🛰️ Operations tooling: Nomad jobs and a release pipeline for running your own server. • Behaviour is ported from the original game, not guessed: the v1.150 client defines what exists, and server rules follow the original server's instructions. Reverse-engineering evidence"
+ },
+ {
+  "slug": "out-of-office",
+  "title": "Out OF Office",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Out Of Office — a js13kGames 2026 game by @rrafols & Alfred Ferrer",
+  "description": "Out Of Office — a js13kGames 2026 game by @rrafols & Alfred Ferrer. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Out Of Office - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "OUT OF OFFICE •  The grey is the office. The bosses are its supplies. The goal is to be out of it.  • A js13kGames 2026 entry for the theme Unicorns and Rainbows : a top-down arena survival shooter, with a unicorn. One HTML file under 13,260 bytes zipped , no image, audio or font assets. Every pixel, note and word is generated from code at runtime. • Screenshots •    --- ---     Title. The name in the 3x5 font, the rearing unicorn at three times size, the bow behind. The horde. Wave 6, a few hundred of the grey walking in from the wells, bloom on every shot.     The zoo. Every kind of grey, every pickup, a foal and an inkwell in one view. The office. All six bosses at once: censor, eraser, stapler, stamp, shredder and the photocopier.     Perks. Three cards a level, each with its own rarity roll. Game over. Kills, wave, level, time, best combo and how much of the field went to ash.  • Bu"
+ },
+ {
+  "slug": "packet-thief",
+  "title": "Packet Thief",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Packet Thief",
+  "description": "A js13kGames entry, Packet Thief. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Packet Thief - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13kgames.com Game Server • Game server for the js13kGames Competition. • Install • Download the skeleton. Extract the files and install the third party libraries with npm .  •  npm install • Runinng • You can run the server locally with the following command: •  npm start • You can reach the test server at http://localhost:3000 • Code structure • All your code must be in the public folder. Put your server side code into the server.js file. The shared.js file is loaded at the begining of the server.js file. You can also use this code on the client side. • The server.js is a standard Node.js module. You can use the following structure to create new Express routes or Socket.io connection handler. •  module.exports = {  // Express route to /hello  hello = (req, res) { ... }  // Socket.io connection event handler  io = (socket) { ... }  } • Persistent storage • The server category entries c"
+ },
+ {
+  "slug": "paddle-duel",
+  "title": "Paddle Duel",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free paddle game in your browser: two paddles, one ball — the oldest video game duel there is",
+  "description": "A free paddle game in your browser: two paddles, one ball — the oldest video game duel there is. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Paddle Duel",
+  "metaDesc": "",
+  "readme": "Paddle Duel • A free paddle game you play in your browser: two paddles, one ball, first to blink loses — the oldest video game duel there is. •  Live: https://jesuslovestyler.github.io/Paddle-duel/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "panzercorn",
+  "title": "Panzercorn",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Panzercorn — a js13kGames 2026 game by @csubagio",
+  "description": "Panzercorn — a js13kGames 2026 game by @csubagio. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Panzercorn",
+  "metaDesc": "",
+  "readme": "Panzercorn • A Space Harrier-alike game designed primarily for WebXR but playable on desktop and mobile browsers, created for the js13kGames 2026 13KB game jam. • This is a paraphrase of my other entry, Uniphony (if I can finish it!), where I took all the assets I had created for that narrative-musical game and remixed them into an action game instead. Because, you know, sometimes you get the itch. • Construction • This game is written in TypeScript, with a now fairly standard build pipeline of Rollup (w/ TypeScript, to transpile and combine everything into a single file) = Terser (standard minification) = [some custom automated golfing, mostly turning const into let] = Roadroller (crazy golfing minification) = zip . Like Uniphony, the two (relatively, I think) unique dev strategies I focused on were a single-shader WebXR renderer and an audio worklet sound system. • General golfing tips"
+ },
+ {
+  "slug": "penalty-shootout",
+  "title": "Penalty Shootout",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free soccer game in your browser: five kicks, you and the keeper — pick your corner",
+  "description": "A free soccer game in your browser: five kicks, you and the keeper — pick your corner. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Penalty Shootout",
+  "metaDesc": "",
+  "readme": "Penalty Shootout • A free soccer game you play in your browser: five kicks, you and the keeper — pick your corner and bury it. •  Live: https://jesuslovestyler.github.io/Penalty-shootout/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "pigeoncraft",
+  "title": "PigeonCraft",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play the classic Minicraft directly in your browser!",
+  "description": "Play the classic Minicraft directly in your browser!. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Pigeoncraft Web",
+  "metaDesc": "",
+  "readme": "Pigeoncraft • Welcome to Pigeoncraft , a modern JavaScript/Web reimplementation of the classic Java game (originally known as Minicraft). • About The Project This repository is dedicated to bringing the original, pixel-perfect Java game experience directly to your web browser. No complex dependencies, no Java installations—just pure, lightweight browser execution. While almost all core mechanics are fully playable, please note that this is an ongoing port and you may encounter minor inconsistencies compared to the original Java release. • Key Features  Native Canvas Rendering Engine: A fully rewritten pixel-perfect renderer for HTML5 Canvas.  Mob & Combat Parity: Features Slimes, Zombies, and Skeletons, along with the newest additions like Sheep, Chickens, and Pigeons.  Full Building & Crafting System: Craft and place Wood Planks, Wood Walls, Doors, Torches (with flickering effects), Ove"
+ },
+ {
+  "slug": "pixel-atlas",
+  "title": "Pixel Atlas",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Pixel-art resources in one place: 1.4M 16×16 sprites on a searchable map, playable retro worlds, a sprite workshop and…",
+  "description": "Pixel-art resources in one place: 1.4M 16×16 sprites on a searchable map, playable retro worlds, a sprite workshop and…. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "Pixel Atlas · 像素星图",
+  "metaDesc": "像素资源合集，从 140 万张 16×16 素材开始：一张可以搜索的星图，几个能玩的小世界，一间像素画工坊。",
+  "readme": "• Pixel Atlas · 像素星图 • English · 简体中文 •                     •  Millions of pixel-art resources, in one place.  • It starts with every 16×16 sprite of Angais/pixel-art-atlas-1.4m laid out on one zoomable map and sorted by colour, so you can fly from orbit down to a single sprite. Around it are themed worlds with small playable retro games and short pieces on pixel art: colour depth, palettes, squash and stretch. A workshop lets you try pixel-art techniques on any sprite, and a toolbox collects the community's best pixel tools. •    ▶ Watch the 43-second trailer on X  • Live at (Chinese) and (English). Still a work in progress. •  Pixel Atlas is an independent project. It is not made by, or affiliated with, the author of the original dataset. • By the numbers •    ---: ---   1,409,404 16×16 sprites, every one of them on a single 1,344 × 1,344 map   8 lands, one per colour family; zoom out "
+ },
+ {
+  "slug": "pixel-leap",
+  "title": "Pixel Leap",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "pixel",
+   "jumping",
+   "single-file"
+  ],
+  "pitch": "Jump a pixel hero from platform to platform in one file.",
+  "description": "A small pixel jumping game with no install, no adverts and no login, shipped as one file.",
+  "pageTitle": "像素跳跳乐 Pixel Leap — 打开即玩的浏览器跳跃小游戏",
+  "metaDesc": "像素跳跳乐 Pixel Leap：无需安装、无广告、无登录的浏览器跳跃小游戏。点开就能玩，60 秒一局，踩平台、吃星星、刷新最高分，再分享给朋友。",
+  "readme": "像素跳跳乐 · PIXEL LEAP •  一个打开链接就能玩的像素跳跃小游戏：零安装、零广告、零登录，一局 60 秒，失败也公平。  v2.0 实现自 PRD v2.0（ 像素跳跳乐 PRD v2.0.md ）的 P0 范围 + 部分 P1。  发布版本 v2.0.1 （2026-10-20）：含首轮代码评审的修复，变更见 CHANGELOG.md。 •  在线试玩 ：   直接运行 ：双击 index.html （单文件，无构建产物依赖，离线可玩） •       • --- • 30 秒上手 •  操作 键盘 触屏   --- --- ---   左右移动 ← → / A D 按住屏幕左 / 右半边，或底部方向键   开始 / 再来一局 空格 / 回车 点「开始跳跃」「再来一次」   暂停 / 继续 P / Esc 右上角暂停键   静音 M 右上角喇叭键  • 角色会自动弹跳。踩住平台、顺路吃星星、别掉下去。 • --- • 玩法与规则 • - 计分 ：高度分 = floor(最高点高度(px) / 8) ，每颗星星 +10 ，总分 = 高度分 + 星星分。下坠不扣分。 - 区域 ：0–200 m 夜幕 → 200–500 m 霞光层 → 500 m+ 深空。天空、云层与平台密度一起变化。 - 平台 ：普通（青绿）／移动（蓝）／碎裂（橙，先弹一次再碎）／弹簧（黄，一次性高弹）／地面。 - 公平性 （不可谈判）：第一块平台固定在正上方、第一颗星在首跳路径上；垂直间隙 ≤ 跳跃高度的 60%；水平偏移在一次跳跃可覆盖范围内；只从上方判定落地，带 9px 边缘容错；高速下落也不穿透。 - 最高分 ：只存本机 localStorage ，刷新、关站都在；坏了会复位并提示一次。 - 分享 ：只有在刷新最高分时出现「分享成绩」；取消 / 不支持 / 出错都会自动复制链接并给出提示。 • 手感参数（与 PRD 8.2 一致） •  参数 值   --- ---   逻辑分辨率 / 物理步进 480 × 720 / 固定 1/60 s（最多补 5 步）   重力 2300 px"
+ }
+]

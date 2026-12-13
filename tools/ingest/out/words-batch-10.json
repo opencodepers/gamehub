@@ -1,0 +1,458 @@
+[
+ {
+  "slug": "sudoku",
+  "title": "Sudoku",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "sudoku",
+   "numbers",
+   "logic",
+   "grid"
+  ],
+  "pitch": "Fill a 9x9 grid so every row, column and box holds 1 to 9.",
+  "description": "A dependency-free Sudoku game with a Spanish interface, instant checking and a GitHub Pages build.",
+  "pageTitle": "Sudoku 数独",
+  "metaDesc": "Sudoku en español: cuatro niveles, notas, pistas y cronómetro, sin cuentas ni anuncios.",
+  "readme": "sudoku Sudoku :) • Difficulty • A difficulty is the hardest technique a board needs, not how many numbers it starts with. Piola falls to singles, Normal needs locked candidates, Peludo needs pairs, and Brígido needs more than any of those. The generator digs a board, grades it by solving it without ever guessing, and adjusts until the grade matches. The clue count moves to get there, so it is not advertised. • The search is allowed to miss: the pares tier is a narrow band and it lands beside it about one board in eight. What it will not do is lie about it. The end of game summary reports the grade the board was measured at, along with the seed it was built from, and feeding that seed back rebuilds exactly the same puzzle. • Grading and generation run in a worker, so choosing a difficulty no longer freezes the page. If a browser refuses to make one, the same file is loaded into the page a"
+ },
+ {
+  "slug": "super-bash-folds",
+  "title": "Super Bash Folds",
+  "genre": "Action",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "fighting",
+   "platform fighter",
+   "mods",
+   "multiplayer"
+  ],
+  "pitch": "A fast platform fighter you can add fighters to.",
+  "description": "An open-source platform fighter for the browser. Fighters and stages are self-contained packs you can add to the game.",
+  "pageTitle": "Super Bash Folds — Open-source platform fighter",
+  "metaDesc": "Fight, create, and share in an open-source platform fighter built for players and modders.",
+  "readme": "Super Bash Folds •    An open-source platform fighter where fighters and stages are portable content packs.    •    Play in your browser   ·  Good first issues   ·  Join the community    •             •   • Super Bash Folds is a fast local platform fighter for the web. The engine supports keyboard and controllers, configurable controls, CPU opponents, shields, rolls, air dodges, grabs, throws, ledges, projectiles, items, stock matches, timed matches, and sudden death. • Its defining feature is the content system: a fighter or stage lives in one folder, is validated by the project tools, and joins the game without a manual engine registry edit. •  [!IMPORTANT]  The playable build and this repository contain only original or  redistributable content. Third-party franchise assets shown in early private  development footage are not included, supported, or required. • Project status • The cur"
+ },
+ {
+  "slug": "suupaa-yunikoon",
+  "title": "Suupaa Yunikoon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "SUUPAA YUNIKOON — a js13kGames 2026 game by @wololoa",
+  "description": "SUUPAA YUNIKOON — a js13kGames 2026 game by @wololoa. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "SUUPAA YUNIKOON - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "スーパーユニコーン (SUUPAA YUNIKOON) • The repo for my JS13K 2026 compo \"スーパーユニコーン\" • A game by Almar. • Play the game HERE • The postmortem is [in progress maybe?] •   • Have fun!"
+ },
+ {
+  "slug": "tang-soo-do",
+  "title": "Tang-Soo Do",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2026,
+  "licence": "CC0-1.0",
+  "tags": [
+   "fighting",
+   "1v1",
+   "demo",
+   "sprites"
+  ],
+  "pitch": "Trade blows in a one-on-one fighter demo.",
+  "description": "A demo 1v1 fighting game made with Spritulus.",
+  "pageTitle": "Tang-Soo Do  - Games - Spritulus",
+  "metaDesc": "Play the game Tang-Soo Do  built with a low-code/no-code game builder",
+  "readme": "• Tang-Soo Do by Spritulus •  Installation  •  1. Ensure you have Node.js v22 or higher and npm installed on your machine. •  2. Open a terminal and navigate to this directory. •  3. Run npm install to install the necessary dependencies.    Usage   Run npm run dev and navigate to the URL provided. •  License  Tang-Soo Do by Spritulus is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/. • This package was created using Spritulus version 0.4.1."
+ },
+ {
+  "slug": "tet-craft",
+  "title": "Tet Craft",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A 4Sphere 5D Kleinverse Simulator and P2P Gamified Communication Protocol",
+  "description": "A 4Sphere 5D Kleinverse Simulator and P2P Gamified Communication Protocol. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "TET~CRAFT: The Fourth Temple (v4.3) by ceneezer",
+  "metaDesc": "The Fourth Temple #opWorldPeace P2P Chat and Klienverse Simulation",
+  "readme": "(Everything is Apache 2.0 - How could I otherwise as a pirate? - Thank you Jesus, and all) ### •  - \\app.py (The only file you need for TET~CRAFT - see instructions bellow)  - \\mobeus.py (a nice visualizer for the different dimensions of a mobeus)  - \\fractalOfceneeze.py (self explanatory - the python for my fractal) \\ (The .json's are example save files... the .ico is an icon :D)  - \\old (old versions of app.py - watch it evolve over a few weeks with ASI?)  - \\bitvote (Direct Local Democracy, Hash Obfuscated, Blockchain Backed)  - \\IQ (Lost In The Digital Roots IQ Gamified Test)   - \\research\\txt (Text based research)  - \\research\\pdf (PDF based research)  - \\research\\pics (Image based research)  - \\research\\m4a (Audio based research)  - \\research\\mp4 (Too much? Video based research) • BitVote.ca ## • (expired, circa 2015 3rd version, beginning from about 2010) \\ The domain expired 3 ti"
+ },
+ {
+  "slug": "the-empire-str13ks-back",
+  "title": "The Empire Str13ks Back",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, The Empire Str13ks Back",
+  "description": "A js13kGames entry, The Empire Str13ks Back. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Empire Str13ks Back - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "The-empire-str13ks-back 2019 Entry for the JS13k competition!"
+ },
+ {
+  "slug": "the-lost-storm",
+  "title": "The Lost Storm",
+  "genre": "RPG",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "action-rpg",
+   "co-op",
+   "3d",
+   "campaign"
+  ],
+  "pitch": "Fight through a three-act action RPG campaign with up to four players.",
+  "description": "A free browser action role-playing game with a three-act story and four-player co-op, built with Three.js and TypeScript.",
+  "pageTitle": "The Lost Storm · Free 3D action RPG in your browser",
+  "metaDesc": "The Lost Storm is a free 3D hack-and-slash action RPG that runs in your browser: three voiced acts, a deep skill tree, and loot. No download, no account required.",
+  "readme": "The Lost Storm •  Play free in your browser · Download for offline play · Player guide · Discord • Fight through three acts of an isometric dark-fantasy action RPG, build around blade, crossbow, staff or heavy weapons, and bring up to three friends into co-op. It plays on desktop and touch devices without an install or account. The browser client is built with Three.js, TypeScript and Vite, and its code is MIT-licensed. The game is in open alpha. •   • Play • The official build has sound, voiced dialogue, cloud saves and live co-op. From the pause menu, use Invite a friend to copy a party link. From the Skill Tree or Character Sheet, copy a build link to share your choices. • Play the offline solo build on itch.io, GamePix, Game Jolt or Open Web Arcade. Portal builds save locally and play without sound or the shared world. •   • Download and play offline • Download the double-click ZIP f"
+ },
+ {
+  "slug": "the-unicorns-trial",
+  "title": "The Unicorns Trial",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Unicorn's Trial — a js13kGames 2026 game by @loprabbit-tech",
+  "description": "The Unicorn's Trial — a js13kGames 2026 game by @loprabbit-tech. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Unicorn's Trial - js13kGames 2026",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "the-unseen-network",
+  "title": "The Unseen Network",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Unseen Network — a js13kGames 2020 game by @imscary",
+  "description": "The Unseen Network — a js13kGames 2020 game by @imscary. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Unseen Network - js13kGames 2020",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "thehumanbox",
+  "title": "The Human Box",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "civilization",
+   "sandbox",
+   "generated",
+   "experiment"
+  ],
+  "pitch": "A civilisation in a box, inventing itself.",
+  "description": "A sandbox about tribes that make their own languages, cultures and wars. Watch them develop from stone tools to something stranger.",
+  "pageTitle": "The Human Box",
+  "metaDesc": "Watch a world of agents live, learn, bond, and build. A live emergent simulation - language, lineages, and civilisation rising from primitive instincts.",
+  "readme": "The Human Box  •    A free browser sim where Stone Age tribes invent, fight and evolve. No install needed.    •  ▶ Play in your browser  •       •    If the tribes made you smile, a star helps more people find it.  ★ Star the repo    •             •    Desktop app   &nbsp;·&nbsp;  How it works   &nbsp;·&nbsp;  FAQ    • Autonomous people learn, form tribes, develop language, build cities, found religions, declare wars, sign treaties, invent computers and pass culture across generations, through 45 eras. Watch, or play god: answer their prayers, reshape the land, send blessings, plagues and disasters. • The whole simulation is Rust compiled to WebAssembly and runs on your device, with nothing to sign up for. Every thought, conversation and chronicle is written by the simulation itself. Your world saves locally and can be exported. • Structure •   • Working on the code • - docs/FAQ.md: how "
+ },
+ {
+  "slug": "they-follow",
+  "title": "They Follow",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, They Follow",
+  "description": "A js13kGames entry, They Follow. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "They Follow - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "They Follow • An action-horror-adventure game. Collect artifacts and stay away from the ghosts. • This is an entry to the JS13kGames 2018 competition. That is, a competition to create a game using web technologies that fits in 13 kilobytes. • How to play • Use arrow keys to move. • Running and building • First, install dependencies with •  $ npm install • To run the game in the browser for development: •  $ npm run watch • Building the zip package: •  $ npm run build • Tools and libraries used • - Kontra.js - SoundBox synth music tracker - SoundBox player library - JS13kGames Boilerplate was helpful in creating a workflow with Gulp. • Authors • - Tero Jäntti - programming, graphics, game concept - Sami Heikkinen - music, sound, programming, graphics • License • MIT License. • See links to libraries for their licenses."
+ },
+ {
+  "slug": "tic-tac-toe-game",
+  "title": "Tic Tac Toe Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play Tic Tac Toe Game in your browser, straight from its open-source repository.",
+  "description": "Play Tic Tac Toe Game in your browser, straight from its open-source repository.. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "Neon Tic-Tac-Toe",
+  "metaDesc": "",
+  "readme": "🎮 Neon Tic-Tac-Toe •  A glowing, dark-neon themed Tic-Tac-Toe game for the browser with particle effects, scoreboard, undo, and a \"Mystery Mode\" twist. 100% client-side — no backend, no build step, no dependencies. • ✨ Features • - Neon dark theme — glowing board, animated background particle canvas, victory particle burst - 2-player local play — X vs O on a classic 3×3 board - Scoreboard — running X/O scores with neon avatars - Undo — step back through move history - Mystery Mode — checkbox-enabled twist that hides moves for extra challenge - Sound effects — toggleable in-game sounds (Web Audio, no assets) - Move timer / progress bar — visual turn indicator - Victory screen — animated win overlay with \"Play Again\" • 🛠 Tech Stack • - HTML5 — semantic game structure ( HTML Structure & UI Elements.html ) - CSS3 — DarkNeon theme, glow effects, responsive layout ( CSS Styling with DarkNeon"
+ },
+ {
+  "slug": "tilescollector",
+  "title": "tilesCollector",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A minimalist puzzle game for Ludum Dare 58 (theme: *Collector*)",
+  "description": "A minimalist puzzle game for Ludum Dare 58 (theme: *Collector*). Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Tiles Collector",
+  "metaDesc": "Tiles Collector is a minimalist puzzle game where you collect unique color pairs by carefully arranging colored tiles in 1D friezes and 2D grids.",
+  "readme": "• Tile Collector • Tile Collector on Ludum Dare • About Tiles Collector  •  Tiles Collector is a minimalist puzzle game where you collect unique color pairs by carefully arranging colored tiles in 1D friezes and 2D grids.  Your goal: fill each row and column to maximize the number of distinct adjacent color pairs — a bit like dominoes , a bit like sudoku , but with a colorful twist. • The game starts simple, with just two colors in 1D mode, and ramps up the challenge as you unlock more colors and dimensions — from 2, to 3, and finally 4 colors, exploring the full complexity of 2D tiling. • --- • Gameplay Modes • I managed for once to have : • - A Tutorial Mode – that guides you through the controls and the game logic - 3 Daily Challenges – Three new puzzles every day with an online leaderboard . - A Sandbox Mode – Experiment freely and create your own beautiful, balanced grids. • --- • F"
+ },
+ {
+  "slug": "tim-e-scape",
+  "title": "Tim E Scape",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Submission for gamedevjs jam 2023",
+  "description": "Submission for gamedevjs jam 2023. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "⏳ Tim-E-Scape ⌛  •    Our game for gamedev.js jam 2023   (Theme : TIME)   •              A small and simple maze game: Help the blob escape the maze using the portal before the bomb timer runs out!     • Table of Contents • - Getting Started - Running the Game - Built With - How To Play? - Authors - License • Getting Started • These instructions will help you get a copy of the project up and running on your local machine for development and testing purposes. If you do not want to build from source you can skip to Running the Game • Prerequisites • - Node.js (version 19.8.1 or higher) - npm (version 8.19.2 or higher) • Installing (Build from source) • 1. Clone the repository to your local machine: •   • 2. Install the required dependencies: •   • Running the Game • - Without Building: • The game is deployed to Vercel so you can play the game online by visiting the following link: •   • - "
+ },
+ {
+  "slug": "toontown-anywhere",
+  "title": "Toontown Anywhere",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play Toontown on iPhone, iPad, Android and PC: free, in your browser",
+  "description": "Play Toontown on iPhone, iPad, Android and PC: free, in your browser. Open source under BSD-3-Clause, with a browser build from its own repository.",
+  "pageTitle": "Toontown: Anywhere | Play Toontown on mobile and PC, free in your browser",
+  "metaDesc": "Play Toontown on mobile with Toontown: Anywhere, a free, fan-made server of the classic Toontown Online game that runs in your web browser on iPhone, iPad, Android, Windows and Linux, with optional full-screen apps. No app store needed: open the page and play.",
+  "readme": "Toontown: Anywhere •  Play Toontown on iPhone, iPad, Android and PC, free, in your web browser:  • An unofficial, fan-made way to play Toontown on your phone: in your browser, as an installable web app for iPhone, iPad and Android. It is not affiliated with, endorsed by, or connected to Disney. • The game is built on Open Toontown (the open-source Toontown Online code) with this project's own changes, and it runs on its own server. The browser client is Python running in WebAssembly (pygbag with Panda3D). • Play • Open on your phone or tablet, then add it to your Home Screen so it opens full screen in landscape. •  iPhone or iPad (Safari): open the address, tap Share (tap the ... button first if you don't see it), then  View More if it is shown, then Add to Home Screen , then Add . Open TT: Anywhere from your Home Screen. •  Android (Chrome works best): open the address in the browser ap"
+ },
+ {
+  "slug": "totes-signal",
+  "title": "Totes Signal",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Co-op zombie shooter in the browser, rebuilt for phones",
+  "description": "Co-op zombie shooter in the browser, rebuilt for phones. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Amazon Product Photos &amp; Videos | TOTES SIGNAL",
+  "metaDesc": "Heavy Small Beta: phone photos in, Amazon-ready images and product videos out, delivered within 48–72 hours after you say go. Personal quote. AI-powered, hand-finished.",
+  "readme": "• TOTES SIGNAL •  Co-op zombie shooter in the browser, rebuilt for phones.  A fork of Nazi Zombies: Portable (NZ:P) with a complete mobile layer, a settings screen, German localisation, accounts and browser co-op. •  ▶ Play at totersignal.de · Credits · Roadmap •  🇩🇪 Koop-Zombie-Shooter im Browser, fürs Handy umgebaut. Fork von Nazi Zombies: Portable, Open Source unter GPL-2.0.  •   •  Work in progress. Playable, and it looks good, but still in development.  Expect rough edges; the roadmap lists what comes next. •             •  Real captures of the live build on a phone profile in landscape. Left: a solo round with the touch controls. Right: the main menu.  • --- • Credits: what's theirs, what's mine • I want this to be unambiguous. • Theirs: the NZ:P Team • TOTES SIGNAL stands on years of work by the NZ:P Team : • - The game itself: rules, weapons, zombies, perks, maps, models, textu"
+ },
+ {
+  "slug": "touchdown-run",
+  "title": "Touchdown Run",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free football game in your browser: dodge the defense and run it all the way in for six",
+  "description": "A free football game in your browser: dodge the defense and run it all the way in for six. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Touchdown Run",
+  "metaDesc": "",
+  "readme": "Touchdown Run • A free football game you play in your browser: take the ball, dodge the defense, and run it all the way in for six. •  Live: https://jesuslovestyler.github.io/Touchdown-run/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "tow-escape",
+  "title": "tow escape",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Little Godot game made overnight for the GMTK Game Jam 2021",
+  "description": "Little Godot game made overnight for the GMTK Game Jam 2021. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "test",
+  "metaDesc": "",
+  "readme": "tow escape Little Godot game made overnight for the GMTK Game Jam 2021"
+ },
+ {
+  "slug": "tunnel-trouble",
+  "title": "Tunnel Trouble",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free arcade game in your browser: thread your way through the tunnel — fast walls, tight gaps",
+  "description": "A free arcade game in your browser: thread your way through the tunnel — fast walls, tight gaps. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Tunnel Trouble",
+  "metaDesc": "",
+  "readme": "Tunnel Trouble • A free arcade game you play in your browser: thread your way through the tunnel — fast walls, tight gaps, no room for drifting. •  Live: https://jesuslovestyler.github.io/Tunnel-trouble/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "turkey-cooking-simulator",
+  "title": "Turkey Cooking Simulator",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Turkey Cooking Simulator - You have been invited to craft the centerpiece of the American thanksgiving dinner, the…",
+  "description": "Turkey Cooking Simulator - You have been invited to craft the centerpiece of the American thanksgiving dinner, the…. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Turkey Cooking Simulator",
+  "metaDesc": "",
+  "readme": "• Overview • It is another Thanksgiving holiday, a time of retrospection and blessings. • You have been invited to craft the centerpiece of the American thanksgiving dinner, the turkey. Woo your girlfriend / boyfriend and be judged by your future in-laws! Apply your culinary expertise to impress your family! • ☞ Play Now  • Turkey Cooking Simulator Features:  Real-time cooking action!  Unparalleled turkey-based thermodynamics!  Hours of gripping stories and drama!  Accessorize your turkey with stuffing, frills, and other awesomeness!  Day-night environmental cycle!  High-fidelity stereo audio!  Masterfully crafted scenes of an American household! • Compatibility  Chrome 22 - Full compatibility, recommended browser.  Safari 6.0.5 - Full compatibility, recommended browser.  Firefox 25 - Playable. [GStreamer] (http://gstreamer.freedesktop.org/) required for sound on Mac. Sound only plays on"
+ },
+ {
+  "slug": "turnometry",
+  "title": "Turnometry",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Turnometry — a js13kGames 2015 game by @AmaanC & @mikedidthis",
+  "description": "Turnometry — a js13kGames 2015 game by @AmaanC & @mikedidthis. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Turnometry - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "• JS13KGames - 2015 • Play it here • A game where you dodge oncoming enemy blocks. People keep saying it reminds them of Super Hexagon. • Screenshots •   •   •"
+ },
+ {
+  "slug": "u6sr6s",
+  "title": "U6sr6s",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "U6S+R6S — a js13kGames 2026 game by @kruffin",
+  "description": "U6S+R6S — a js13kGames 2026 game by @kruffin. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "U6S+R6S - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "u6s and r6s • Entry for js13k (Unicorns and Rainbows). • Story Sumas (you) received a distress signal from the planet Unicon-6 and landed to investigate. Meeting Neera, Sumas learns that the Blerguns have locked away the unicorns. With unicorns sealed, their rainbows can't bathe the world in color making it dull and bland. • Objectives  Break the unicorns out and restore color to the planet.  Get upgrades to help break them out (missles, high jump).  The more unicorns broken out, the easier the boss will be. (they shoot rainbows at the boss to debuff it). • Upgrades Two upgrades will be in the game: • 1. Missles - Ammo limited exploding projectiles. 2. High Jump - Jump higher. 3. Max Health - Increase your maximum health. 4. Max Missles - Increase your maximum missles. • Drops Defeated enemies can drop health (if your player is hurt) and missles (if you have the upgrade and have space). "
+ },
+ {
+  "slug": "underglass",
+  "title": "Underglass",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Experimental React layer that renders real HTML controls through WebGPU via Chrome's HTML-in-Canvas API, for GPU motio…",
+  "description": "Experimental React layer that renders real HTML controls through WebGPU via Chrome's HTML-in-Canvas API, for GPU motio…. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Underglass: HTML-in-Canvas React controls, painted by the GPU",
+  "metaDesc": "Underglass draws your original React DOM into one shared WebGPU compositor with Chrome",
+  "readme": "Underglass • Underglass is a UI layer for React and Vue that presents your original DOM controls through Chrome's HTML-in-Canvas API and WebGPU (via @babylonjs/lite ) while keeping native interaction: real inputs, focus, selection, forms and hit-testing keep working on the same elements React created. The GPU draws those elements with transforms, motion and decorative effects; it does not replace them with canvas-drawn clones. • Principles (the GPU-first contract): • - One control tree. React owns the original controls and state. There are no  cloned interactive controls or hidden duplicate trees, and one shared renderer  serves the application. - GPU stays on. Once GPU is enabled, supported layer, ref and content updates  stay GPU-presented with fresh pixels and current native hit geometry. Only a  GPU error or a factual lack of required browser support justifies a diagnosed  fallback t"
+ },
+ {
+  "slug": "unfinished-hand",
+  "title": "The Unfinished Hand",
+  "genre": "RPG",
+  "players": "multi",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "hand drawn",
+   "3d",
+   "mmo",
+   "exploration"
+  ],
+  "pitch": "A pencil-sketched 3D world you can walk around.",
+  "description": "An MMO-lite RPG drawn entirely as pencil sketch, with a Rust simulation compiled to WebAssembly. Explore, meet other players and pick up quests.",
+  "pageTitle": "The Unfinished Hand: open-source pencil-drawn action RPG (live demo)",
+  "metaDesc": "Live demo of an open-source (MIT) pencil-drawn action RPG in your browser, online for testing and feedback. Six classes, shared world, dungeons, rifts and story. No shop, no ads.",
+  "readme": "The Unfinished Hand • A pencil-drawn MMO-lite action RPG that runs in the browser. The world was drawn on paper over an older one somebody rubbed out; you play a Wayfarer who walks the page wider. Vietnamese by default, and English. • One deterministic simulation written in Rust runs in the browser (WASM, in a worker) and on the game server, which keeps zones in sync for many players. •  Live demo: unfinishedhand.birchapps.com. The game server is in Asia, so from other regions the game may feel laggy. • What is in the game • - Six classes: Warden, Emberwright, Strider, Tamer (with companions), Glossator and Cyborg, 102 skills, skill  trees and loadouts. - A shared world: zone rooms on shards, travel by road gates, parties, chat, guilds and houses. - The story, Pentimento: chapter 1 is playable, with quests, dialogue, a journal, cutscenes and bounty boards. - Fighting: six monster familie"
+ },
+ {
+  "slug": "unicorn-castle-defense",
+  "title": "Unicorn Castle Defense",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Unicorn Castle Defense — a js13kGames 2026 game by @HiroshiITO-personal",
+  "description": "Unicorn Castle Defense — a js13kGames 2026 game by @HiroshiITO-personal. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Unicorn Castle Defense: Rainbow Rush - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "🦄 Unicorn Castle Defense: Rainbow Rush 🌈 • A tiny rainbow-powered tower defense game created for js13kGames 2026 . • The theme for this year's competition is: •  Unicorns and Rainbows  • Defend a magical unicorn castle from an endless storm of colorful creatures. Build enchanted towers, combine their abilities, survive boss waves, and keep the rainbow magic alive for as long as possible. • js13kGames 2026 Entry • This game was created for the js13kGames 2026 competition, where the complete playable game must fit inside a ZIP archive no larger than 13,312 bytes . • The competition build is designed to be: • - Playable directly in a modern web browser - Fully self-contained - Free from external libraries - Free from external images, fonts, and audio files - Controlled with mouse, touch, or keyboard - Rendered entirely with HTML5 Canvas - Accompanied by procedurally generated Web Audio mu"
+ }
+]

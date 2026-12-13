@@ -1023,13 +1023,15 @@
   {
     "slug": "a-voiding-your-problems",
     "title": "A Voiding Your Problems",
-    "pitch": "A Voiding Your Problems — a js13kGames 2025 game by @attilahorvath",
-    "description": "A Voiding Your Problems — a js13kGames 2025 game by @attilahorvath. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Play six small cat games as a newly adopted void kitten trying to win over the resident tabby queen. Each win builds a little more trust with the clowder.",
+    "description": "Play six small cat games as a newly adopted void kitten trying to win over the resident tabby queen. The minigames include a memory round, a matching round and a sudoku board, and each win builds trust with the clowder.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "minigames",
+      "cats",
+      "collection",
+      "wholesome",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/a-voiding-your-problems",
     "licence": "MIT",
@@ -1482,13 +1484,15 @@
   {
     "slug": "alley-cat-noir",
     "title": "Alley Cat Noir",
-    "pitch": "Welcome to the Alley Cat Noir",
+    "pitch": "Play an arcade run as a black cat, with levels generated fresh each time. The author built it around a couple of basic mechanics and procedural levels.",
     "description": "Welcome to the Alley Cat Noir. js13kGames 2025, by Justin Sullard. Open source under ISC.",
     "genre": "Action",
     "tags": [
+      "arcade",
+      "procedural",
+      "cat",
       "action",
-      "short",
-      "js13k"
+      "open source"
     ],
     "repo": "https://github.com/justinsullard/js13kgames2025",
     "licence": "ISC",
@@ -2134,13 +2138,15 @@
   {
     "slug": "asylum",
     "title": "Asylum",
-    "pitch": "Platform game written in C and SDL2 for Windows, Linux and WebAssembly",
+    "pitch": "Jump through a platform level where teleporters can strand you if you miss them. A modern port of Asylum that runs in a browser tab as well as natively.",
     "description": "Platform game written in C and SDL2 for Windows, Linux and WebAssembly. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Platformer",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "platformer",
+      "teleporters",
+      "retro",
+      "port",
+      "open source"
     ],
     "repo": "https://github.com/GMH-Code/Asylum",
     "licence": "GPL-3.0-only",
@@ -2274,28 +2280,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "aurora-manual",
-    "title": "Aurora Manual",
-    "pitch": "Read an unofficial manual for the Aurora C# 4X space strategy game. It covers tutorials, ship design and combat, and warns that some figures are unverified.",
-    "description": "Comprehensive reference manual for Aurora C# 4X space strategy game by Steve Walmsley. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "manual",
-      "guide",
-      "4x",
-      "reference",
-      "open source"
-    ],
-    "repo": "https://github.com/ErikEvenson/aurora-manual",
-    "licence": "MIT",
-    "playUrl": "https://erikevenson.github.io/aurora-manual",
-    "embed": true,
-    "thumbnail": "shots/aurora-manual.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "aurora-snap",
     "title": "Aurora Snap",
     "pitch": "You’ve been sent out into the wilderness to photograph the aurora borealis",
@@ -2354,46 +2338,6 @@
     "playUrl": "https://avabranch.zolmeister.com",
     "embed": true,
     "thumbnail": "shots/avabranch.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-3d-model-tools",
-    "title": "Awesome 3D Model Tools",
-    "pitch": "A curated list of free tools, libraries, and resources for working with 3D model files - GLB, glTF viewers",
-    "description": "A curated list of free tools, libraries, and resources for working with 3D model files - GLB, glTF viewers. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/glbkit-tools/awesome-3d-model-tools",
-    "licence": "CC0-1.0",
-    "playUrl": "https://www.glbkit.com",
-    "embed": true,
-    "thumbnail": "shots/awesome-3d-model-tools.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-gbdev",
-    "title": "Awesome Gbdev",
-    "pitch": "A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs",
-    "description": "A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs. Open source under GPL-3.0-only, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/gbdev/awesome-gbdev",
-    "licence": "GPL-3.0-only",
-    "playUrl": "https://gbdev.io/resources",
-    "embed": true,
-    "thumbnail": "shots/awesome-gbdev.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -2519,48 +2463,6 @@
     "embed": true,
     "thumbnail": "shots/babybouncingballgame.webp",
     "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "babylon-js-jp-community-github-io",
-    "title": "Babylon JS JP Community.github.io",
-    "pitch": "This entry is a developer community site for Babylon.js, not a game. It carries articles, examples and build notes for the 3D library.",
-    "description": "Babylon.js Japanese Community Website. Open source under Apache-2.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "babylonjs",
-      "docs",
-      "community",
-      "webgl",
-      "open source"
-    ],
-    "repo": "https://github.com/babylon-js-jp-community/babylon-js-jp-community.github.io",
-    "licence": "Apache-2.0",
-    "playUrl": "https://babylon-js-jp-community.github.io",
-    "embed": true,
-    "thumbnail": "shots/babylon-js-jp-community-github-io.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "babylon-webar-sandbox",
-    "title": "Babylon Webar Sandbox",
-    "pitch": "WebAR for Chromium-based Edge on Hololens2 with Babylon.js :sparkles:",
-    "description": "WebAR for Chromium-based Edge on Hololens2 with Babylon.js :sparkles:. Open source under Apache-2.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/drumath2237/babylon-webar-sandbox",
-    "licence": "Apache-2.0",
-    "playUrl": "https://drumath2237.github.io/babylon-webar-sandbox",
-    "embed": true,
-    "thumbnail": "shots/babylon-webar-sandbox.webp",
-    "year": 2021,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -3106,14 +3008,15 @@
   {
     "slug": "bartender-jp",
     "title": "Bartender JP",
-    "pitch": "Mix cocktails for a queue of customers with strong opinions.",
+    "pitch": "Take a customer's order in Japanese, pick the ingredients, add ice and shake the cocktail. The bar, its music and its regulars can all be changed.",
     "description": "A small bartender simulation in the browser. Make the drink each customer asks for, in Japanese.",
     "genre": "Simulation",
     "tags": [
-      "bartender",
+      "bartending",
       "cocktails",
       "japanese",
-      "customers"
+      "customers",
+      "simulation"
     ],
     "repo": "https://github.com/imshota1009/Bartender-JP",
     "licence": "Apache-2.0",
@@ -3121,28 +3024,6 @@
     "embed": true,
     "thumbnail": "shots/bartender-jp.webp",
     "year": 2025,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "bartop-2-players-with-raspberry-pi",
-    "title": "Bartop 2 Players With Raspberry PI",
-    "pitch": "Build a wooden tabletop arcade cabinet for two players around a Raspberry Pi. The plans cover the 17 inch screen, the lit marquee and the RetroPie setup.",
-    "description": "Wooden Bartop Arcade 2 Players with Raspberry Pi: 17\" LCD monitor, Marquee with LED lights and stereo speakers. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "arcade-cabinet",
-      "raspberry-pi",
-      "retropie",
-      "diy",
-      "open source"
-    ],
-    "repo": "https://github.com/SnaKKo/Bartop-2-Players-with-Raspberry-Pi",
-    "licence": "MIT",
-    "playUrl": "https://melodycode.com",
-    "embed": true,
-    "thumbnail": "shots/bartop-2-players-with-raspberry-pi.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -3395,14 +3276,14 @@
   {
     "slug": "bike",
     "title": "Bike",
-    "pitch": "Ride a bike through a tiny js13k world.",
+    "pitch": "Jump and flip a bike down a mountain, clearing obstacles and passing cats to score points. You have to land within 45 degrees of the slope, on both wheels.",
     "description": "A js13k 2025 entry about riding a bike. A small game with a short loop, made to fit in thirteen kilobytes.",
     "genre": "Action",
     "tags": [
-      "bike",
-      "arcade",
-      "tiny",
-      "js13k"
+      "cycling",
+      "stunts",
+      "physics",
+      "arcade"
     ],
     "repo": "https://github.com/js13kGames/bike",
     "licence": "GPL-3.0-only",
@@ -3457,14 +3338,14 @@
   {
     "slug": "binding-isaac",
     "title": "Binding of Isaac Web",
-    "pitch": "A top-down roguelike shrine to The Binding of Isaac.",
+    "pitch": "Shoot tears through twelve dungeon floors with thirteen bosses and fifty-five items to build around. A fan-made roguelike in the style of The Binding of Isaac.",
     "description": "Twelve dungeon floors, thirteen bosses and fifty-five items, drawn with Canvas and no build step. A fan-made browser roguelike in the Isaac style.",
     "genre": "RPG",
     "tags": [
       "roguelike",
+      "twin-stick",
       "dungeon",
-      "twin stick",
-      "pixel"
+      "items"
     ],
     "repo": "https://github.com/liyupi/binding-of-isaac-webgame",
     "licence": "MIT",
@@ -3520,7 +3401,7 @@
   {
     "slug": "biralo",
     "title": "Biralo",
-    "pitch": "Biralo — a js13kGames 2025 game by @smiley405",
+    "pitch": "No description from the author yet.",
     "description": "Biralo — a js13kGames 2025 game by @smiley405. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -3649,7 +3530,7 @@
   {
     "slug": "black-cat-detective-agency",
     "title": "Black Cat Detective Agency",
-    "pitch": "You’re a detective at the Black Cat Detective Agency: don’t even think about crossing us!",
+    "pitch": "No description from the author yet.",
     "description": "You’re a detective at the Black Cat Detective Agency: don’t even think about crossing us!. js13kGames 2025, by Sarah Hubschman. Open source under MIT.",
     "genre": "Action",
     "tags": [
@@ -3669,13 +3550,15 @@
   {
     "slug": "black-cat-on-a-hot-tin-roof",
     "title": "Black Cat ON A Hot Tin Roof",
-    "pitch": "Black Cat on a Hot Tin Roof — a js13kGames 2025 game by @tricsi",
+    "pitch": "Run across a hot roof with one minute to save Kitty. Tap or press space to jump, hold for a bigger jump and press again to double jump.",
     "description": "Black Cat on a Hot Tin Roof — a js13kGames 2025 game by @tricsi. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "platformer",
+      "cat",
+      "chase",
+      "jumping",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/black-cat-on-a-hot-tin-roof",
     "licence": "MIT",
@@ -3689,13 +3572,15 @@
   {
     "slug": "black-cat-potions",
     "title": "Black Cat Potions",
-    "pitch": "Black Cat Potions — a js13kGames 2025 game by @sebadorn",
+    "pitch": "Brew potions to fill the orders at the Black Cat Potions store. Get the recipes right to unlock new ingredients, and too many mistakes closes the shop.",
     "description": "Black Cat Potions — a js13kGames 2025 game by @sebadorn. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "potions",
+      "shop",
+      "recipe",
+      "point-and-click",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/black-cat-potions",
     "licence": "MIT",
@@ -3709,13 +3594,16 @@
   {
     "slug": "black-cat-survivor",
     "title": "Black Cat Survivor",
-    "pitch": "Black Cat Survivor — a js13kGames 2025 game by @kruffin & J",
+    "pitch": "Collect gems from stray cats while a boss hands out random weapons. Catnip draws the cats to you, and every scratch costs you.",
     "description": "Black Cat Survivor — a js13kGames 2025 game by @kruffin & J. Open source under AGPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "survival",
+      "top-down",
+      "cat",
+      "gems",
+      "weapons",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/black-cat-survivor",
     "licence": "AGPL-3.0-only",
@@ -3750,13 +3638,15 @@
   {
     "slug": "blackcathacker",
     "title": "Blackcathacker",
-    "pitch": "BlackCat_Hacker — a js13kGames 2025 game by @Beanminchild",
+    "pitch": "Guide Script, a cat who wants to be a hacker, onto her owner's desk and computer. Spam the letter keys to ship code before the owner comes back.",
     "description": "BlackCat_Hacker — a js13kGames 2025 game by @Beanminchild. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "stealth",
+      "platformer",
+      "cat",
+      "typing",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/blackcathacker",
     "licence": "MIT",
@@ -4188,13 +4078,13 @@
   {
     "slug": "brain-training-app",
     "title": "Brain Training",
-    "pitch": "Run quick memory and number drills to warm up your brain.",
+    "pitch": "Match the shape or the sound you met N steps back in a dual n-back drill. Visual and audio cues, with stats and history to show your progress.",
     "description": "A brain training game built with React and Vite and published on Cloudflare Pages.",
     "genre": "Puzzle",
     "tags": [
-      "brain",
       "memory",
-      "quiz",
+      "n-back",
+      "brain",
       "drills"
     ],
     "repo": "https://github.com/souta-lab/brain-training-app",
@@ -4460,28 +4350,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "build-world",
-    "title": "Build World",
-    "pitch": "Pair a coding agent with an asset generator to build 3D scenes from text. The workflow covers Three.js, Roblox, Unity and Unreal projects.",
-    "description": "Build interactive 3D worlds with high-quality assets from Thrixel and your AI agent of choice. Open source under Apache-2.0, with a browser build from its own repository.",
-    "genre": "Simulation",
-    "tags": [
-      "3d",
-      "ai",
-      "tooling",
-      "three.js",
-      "open source"
-    ],
-    "repo": "https://github.com/thrixel/build-world",
-    "licence": "Apache-2.0",
-    "playUrl": "https://thrixel.com",
-    "embed": true,
-    "thumbnail": "shots/build-world.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "bullethell",
     "title": "Bullet Hell",
     "pitch": "Dodge a screen full of bullets and shoot back.",
@@ -4612,14 +4480,14 @@
   {
     "slug": "byte-armada",
     "title": "Byte Armada",
-    "pitch": "Command a small fleet in a 2025 jam game.",
+    "pitch": "Send ships across the field by clicking two of five zones: the first sets the lane and speed, the second sets range. Faster ships carry less health.",
     "description": "A js13kGames 2025 entry by Bacione, built for the competition and played in the browser.",
     "genre": "Strategy",
     "tags": [
+      "tactics",
       "fleet",
-      "js13k",
-      "jam",
-      "small"
+      "space",
+      "multiplayer"
     ],
     "repo": "https://github.com/js13kGames/byte-armada",
     "licence": "GPL-3.0-only",
@@ -5009,14 +4877,15 @@
   {
     "slug": "cat-apult",
     "title": "Cat-apult",
-    "pitch": "Launch cats from a catapult and hit the target.",
+    "pitch": "Aim a catapult and launch a cat at the target. A short physics game made for js13kGames 2025 on the black cat theme.",
     "description": "A js13k 2025 entry about a catapult and its cats. Aim, fire and try to land the shot.",
     "genre": "Action",
     "tags": [
-      "cats",
+      "catapult",
       "physics",
-      "arcade",
-      "js13k"
+      "aiming",
+      "cat",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/cat-apult",
     "licence": "Zlib",
@@ -5030,13 +4899,15 @@
   {
     "slug": "cat-astrophe",
     "title": "Cat-astrophe",
-    "pitch": "Welcome to Cat-astrophe!",
+    "pitch": "Guide your hero to the sweets, but cross the black cat and it triggers a run of random bad luck. A small game of skill, luck and sugar.",
     "description": "Welcome to Cat-astrophe!. js13kGames 2025, by Filip Paulů. Open source under ISC.",
     "genre": "Action",
     "tags": [
-      "action",
-      "short",
-      "js13k"
+      "luck",
+      "events",
+      "cat",
+      "sweets",
+      "skill"
     ],
     "repo": "https://github.com/ingSlonik/cat-astrophe",
     "licence": "ISC",
@@ -5071,7 +4942,7 @@
   {
     "slug": "cat-mouse-hunt",
     "title": "Cat Mouse Hunt",
-    "pitch": "Cat & Mouse Hunt — a js13kGames 2025 game by @AndrewKasper",
+    "pitch": "No description from the author yet.",
     "description": "Cat & Mouse Hunt — a js13kGames 2025 game by @AndrewKasper. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -5112,13 +4983,15 @@
   {
     "slug": "cat-rooftop-adventure",
     "title": "Cat Rooftop Adventure",
-    "pitch": "Cat Rooftop Adventure — a js13kGames 2025 game by @FPSVlad",
+    "pitch": "Help a cat climb as high as it can across the rooftops. A small climbing game that had to fit in thirteen kilobytes for js13kGames 2025.",
     "description": "Cat Rooftop Adventure — a js13kGames 2025 game by @FPSVlad. Open source under MIT, with a browser build from its own repository.",
     "genre": "RPG",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "climbing",
+      "rooftop",
+      "cat",
+      "jumping",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/cat-rooftop-adventure",
     "licence": "MIT",
@@ -5132,14 +5005,14 @@
   {
     "slug": "cat-shooter",
     "title": "Cat Shooter",
-    "pitch": "Shoot your way through catacombs as a cat.",
+    "pitch": "Shoot through cursed catacombs, collecting glowing shards to open runic doors before the ritual ends. Black cats, wraiths and stone idols hunt you.",
     "description": "A tiny 3D horror shooter made for js13kGames 2025, with a director's cut that adds levels and weapons.",
     "genre": "Action",
     "tags": [
       "horror",
-      "3d",
+      "first-person",
       "shooter",
-      "js13k"
+      "catacombs"
     ],
     "repo": "https://github.com/dkozhukhar/cat-shooter",
     "licence": "MIT",
@@ -5153,13 +5026,15 @@
   {
     "slug": "cat-shooter-ritual-catacombs",
     "title": "Cat Shooter Ritual Catacombs",
-    "pitch": "Cat Shooter Ritual Catacombs — a js13kGames 2025 game by @dkozhukhar",
+    "pitch": "Collect glowing shards in cursed catacombs to unseal the ritual doors and live through nine lives. Enemies charge when their eyes flare red.",
     "description": "Cat Shooter Ritual Catacombs — a js13kGames 2025 game by @dkozhukhar. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "horror",
+      "first-person",
+      "shooter",
+      "ritual",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/cat-shooter-ritual-catacombs",
     "licence": "MIT",
@@ -5173,13 +5048,15 @@
   {
     "slug": "catapoolt",
     "title": "Catapoolt",
-    "pitch": "Catapoolt — a js13kGames 2025 game by @malec-palec",
+    "pitch": "Jump, eat and grow, until something goes wrong. A short arcade game built for js13kGames 2025 around one simple rule.",
     "description": "Catapoolt — a js13kGames 2025 game by @malec-palec. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "jumping",
+      "eating",
+      "growth",
+      "cat",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/catapoolt",
     "licence": "MIT",
@@ -5214,13 +5091,14 @@
   {
     "slug": "catculus",
     "title": "Catculus",
-    "pitch": "Catculus puts your maths skills and memory to the test!",
+    "pitch": "Put your maths and memory to the test in a short cat-themed round. A js13kGames 2025 entry built by Antti Haavikko.",
     "description": "Catculus puts your maths skills and memory to the test!. js13kGames 2025, by Antti Haavikko. Open source under MIT.",
     "genre": "Action",
     "tags": [
-      "action",
-      "short",
-      "js13k"
+      "maths",
+      "memory",
+      "quiz",
+      "cat"
     ],
     "repo": "https://github.com/anttihaavikko/catculus",
     "licence": "MIT",
@@ -5566,14 +5444,14 @@
   {
     "slug": "civic-nightmare",
     "title": "Civic Nightmare",
-    "pitch": "Run a city that is falling apart around you.",
+    "pitch": "Play a debt-burdened citizen trying to renew a passport in a satirical top-down world. Districts, caricatures and red tape stand in your way.",
     "description": "A short management game about juggling a budget, a council and a public that wants answers. Decisions stack up faster than the money does.",
     "genre": "Strategy",
     "tags": [
-      "management",
-      "policy",
-      "satire",
-      "short"
+      "satirical",
+      "top-down",
+      "story",
+      "bureaucracy"
     ],
     "repo": "https://github.com/Daniele-Cangi/civic-nightmare",
     "licence": "MIT",
@@ -5757,7 +5635,7 @@
   {
     "slug": "clawdia",
     "title": "Clawdia",
-    "pitch": "🐾 Clawdia: The Meanest Cat Around 🐾 Objectives; 🐈‍⬛ You are Clawdia",
+    "pitch": "No description from the author yet.",
     "description": "🐾 Clawdia: The Meanest Cat Around 🐾 Objectives; 🐈‍⬛ You are Clawdia. js13kGames 2025, by Shauna Lynch. Open source under ISC.",
     "genre": "Action",
     "tags": [
@@ -6172,14 +6050,14 @@
   {
     "slug": "cosmic-dash-jam-2025",
     "title": "Cosmic Dash",
-    "pitch": "Fly a small ship through a jam-sized gauntlet of hazards.",
+    "pitch": "Slide a small ship through the cosmos and keep the flow going. A calm arcade game made for the MadeWithDefold jam in 2025.",
     "description": "A Defold game jam entry built on a tiny entity-component-system library.",
     "genre": "Action",
     "tags": [
-      "defold",
-      "jam",
       "arcade",
-      "shooter"
+      "space",
+      "flow",
+      "relaxing"
     ],
     "repo": "https://github.com/Insality/cosmic-dash-jam-2025",
     "licence": "MIT",
@@ -7340,26 +7218,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "didi-dev-lab",
-    "title": "Didi Dev Lab",
-    "pitch": "No description from the author yet.",
-    "description": "Godot demos, source projects, VFX experiments, and practical game-dev resources share. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/ffttasd/Didi-Dev-Lab",
-    "licence": "CC0-1.0",
-    "playUrl": "https://discord.gg/bJS4QzNqxW",
-    "embed": true,
-    "thumbnail": "shots/didi-dev-lab.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "digger",
     "title": "Digger",
     "pitch": "Dig through a tile map to find the way out.",
@@ -7383,7 +7241,7 @@
   {
     "slug": "dinner-for-two",
     "title": "Dinner for Two",
-    "pitch": "Time to set the table!",
+    "pitch": "No description from the author yet.",
     "description": "Time to set the table!. js13kGames 2025, by Feenposhleen. Open source under ISC.",
     "genre": "Action",
     "tags": [
@@ -7882,14 +7740,14 @@
   {
     "slug": "drive-mad",
     "title": "Drive Mad",
-    "pitch": "Race a car through an arcade track at speed.",
+    "pitch": "Race a car around an arcade track in short bursts. Keyboard, gamepad and touch all work, and the whole game runs from one page.",
     "description": "A dependency-free arcade racer drawn with canvas and WebGL. It takes keyboard, gamepad and touch input.",
     "genre": "Action",
     "tags": [
       "racing",
       "arcade",
       "cars",
-      "canvas"
+      "touch"
     ],
     "repo": "https://github.com/md-abu-kayser/drive-mad",
     "licence": "MIT",
@@ -8188,26 +8046,6 @@
     "embed": true,
     "thumbnail": "shots/edge-not-found.webp",
     "year": 2020,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "egui",
-    "title": "Egui",
-    "pitch": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native",
-    "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native. Open source under Apache-2.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/emilk/egui",
-    "licence": "Apache-2.0",
-    "playUrl": "https://www.egui.rs",
-    "embed": true,
-    "thumbnail": "shots/egui.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9302,13 +9140,13 @@
   {
     "slug": "fate",
     "title": "Fate",
-    "pitch": "Fight mythical monsters in a fast first-person shooter.",
+    "pitch": "Fight mythical monsters in the first person with a small set of weapons. Each level brings tougher enemies, and the 3D engine is plain JavaScript.",
     "description": "A fast first-person shooter set in fantasy places. Each level brings tougher monsters, and the fights get harder as you go.",
     "genre": "Action",
     "tags": [
       "fps",
-      "fantasy",
       "monsters",
+      "fantasy",
       "3d"
     ],
     "repo": "https://github.com/KylerCondran/Fate",
@@ -9364,13 +9202,15 @@
   {
     "slug": "feline-fury",
     "title": "Feline Fury",
-    "pitch": "Feline Fury — a js13kGames 2025 game by @VincentSkylark",
+    "pitch": "Dodge through a house as a black cat and bounce cucumbers back at your enemies. Melee has a long cooldown, so the flippers and the robot vacuum matter.",
     "description": "Feline Fury — a js13kGames 2025 game by @VincentSkylark. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "top-down",
+      "cat",
+      "dodging",
+      "melee",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/feline-fury",
     "licence": "MIT",
@@ -10213,14 +10053,14 @@
   {
     "slug": "freiren-the-funeral",
     "title": "Frieren: The Funeral",
-    "pitch": "Walk a young mage through a short fan-made role-playing story.",
+    "pitch": "Travel as an elf mage through forest, snow and desert, fighting monsters in turn-based battles. Towns, shops, chests and a boss fight line the way.",
     "description": "A fan RPG prototype inspired by Frieren: Beyond Journey's End, built in plain HTML, CSS and JavaScript.",
     "genre": "RPG",
     "tags": [
       "rpg",
-      "story",
-      "fan-made",
-      "anime"
+      "turn-based",
+      "exploration",
+      "fantasy"
     ],
     "repo": "https://github.com/imshota1009/Freiren-the-Funeral",
     "licence": "Apache-2.0",
@@ -10359,38 +10199,17 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "funlink",
-    "title": "Funlink",
-    "pitch": "A specification and small libraries that let apps on one machine find each other and offer a one-click connect. It handles discovery only, not the connection.",
-    "description": "Funlink: local app discovery for funscript players, games and device apps (spec + Rust, TypeScript, C#, Java, C/Arduin…. Open source under LGPL-3.0-only, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "protocol",
-      "discovery",
-      "libraries",
-      "tools",
-      "open source"
-    ],
-    "repo": "https://github.com/FapLandPartyDev/funlink",
-    "licence": "LGPL-3.0-only",
-    "playUrl": "https://faplandpartydev.github.io/funlink",
-    "embed": true,
-    "thumbnail": "shots/funlink.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "furball",
     "title": "Furball",
-    "pitch": "A thirteen-kilobyte js13k 2025 entry.",
+    "pitch": "Tap left or right to make a cat jump between floating platforms and climb as high as you can. Where you tap decides the jump, and a fall costs points.",
     "description": "A js13k 2025 entry by @bacionejs, built to fit inside thirteen kilobytes. It plays straight from the jam's page.",
     "genre": "Action",
     "tags": [
-      "js13k",
-      "tiny",
-      "jam",
-      "arcade"
+      "arcade",
+      "jumping",
+      "procedural",
+      "cat",
+      "endless"
     ],
     "repo": "https://github.com/js13kGames/furball",
     "licence": "GPL-3.0-only",
@@ -10874,27 +10693,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "gladiatuscrazyaddon",
-    "title": "GladiatusCrazyAddon",
-    "pitch": "An extension that adds features to the Gladiatus browser game. It is an add-on for another game rather than a game of its own.",
-    "description": "A browser addon for the Gladiatus browser game. Open source under GPL-3.0-only, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "extension",
-      "gladiatus",
-      "tools",
-      "open source"
-    ],
-    "repo": "https://github.com/DinoDevs/GladiatusCrazyAddon",
-    "licence": "GPL-3.0-only",
-    "playUrl": "https://gladiatus.dinodevs.com",
-    "embed": true,
-    "thumbnail": "shots/gladiatuscrazyaddon.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "glitch-cube",
     "title": "Glitch Cube",
     "pitch": "Turn a giant coloured cube until every face matches.",
@@ -11223,26 +11021,6 @@
     "embed": false,
     "thumbnail": "shots/godot-2d-platformer-demo.webp",
     "year": 2025,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "godot-dockable-container",
-    "title": "Godot Dockable Container",
-    "pitch": "Dockable/tiling UI panels Container addon for Godot",
-    "description": "Dockable/tiling UI panels Container addon for Godot. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/gilzoide/godot-dockable-container",
-    "licence": "CC0-1.0",
-    "playUrl": "https://gilzoide.github.io/godot-dockable-container",
-    "embed": true,
-    "thumbnail": "shots/godot-dockable-container.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -12435,28 +12213,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "image-to-3dlab",
-    "title": "Image TO 3dlab",
-    "pitch": "Type one sentence into a local studio and get a rigged, animated 3D character back, with the licence of every asset written down.",
-    "description": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Open source under Apache-2.0, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "characters",
-      "tools",
-      "pipeline",
-      "open source"
-    ],
-    "repo": "https://github.com/Bingeljell/image-to-3dlab",
-    "licence": "Apache-2.0",
-    "playUrl": "https://assetfurnace.com",
-    "embed": true,
-    "thumbnail": "shots/image-to-3dlab.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "infernal-adolescence",
     "title": "Infernal Adolescence",
     "pitch": "Infernal Adolescence — a js13kGames 2024 game by @ldrummond",
@@ -12809,27 +12565,6 @@
     "playUrl": "https://supernapie.itch.io/stasis-doodle",
     "embed": false,
     "thumbnail": "shots/jam-base-code.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "jambrain",
-    "title": "JamBrain",
-    "pitch": "The software that runs the Ludum Dare game jams, now called Jammer Core. It is the site behind the event, so there is no game to play here.",
-    "description": "The software powering Ludum Dare game jam events. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "jam-software",
-      "tools",
-      "backend",
-      "open source"
-    ],
-    "repo": "https://github.com/JamBrain/JamBrain",
-    "licence": "MIT",
-    "playUrl": "https://ldjam.com",
-    "embed": false,
-    "thumbnail": "shots/jambrain.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -13990,26 +13725,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "kit-predios-brasil-lowpoly",
-    "title": "Kit Predios Brasil Lowpoly",
-    "pitch": "Low Poly Brazil Buildings Kit: 45 free CC0 low poly 3D buildings of a Brazilian town in glTF/GLB (clay tile houses, so…",
-    "description": "Low Poly Brazil Buildings Kit: 45 free CC0 low poly 3D buildings of a Brazilian town in glTF/GLB (clay tile houses, so…. Open source under CC0-1.0, with a browser build from its own repository.",
-    "genre": "Puzzle",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/kayquer/kit-predios-brasil-lowpoly",
-    "licence": "CC0-1.0",
-    "playUrl": "https://kkyqr.itch.io/low-poly-brazil-buildings-kit",
-    "embed": true,
-    "thumbnail": "shots/kit-predios-brasil-lowpoly.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "kite-kaos",
     "title": "Kite Kaos",
     "pitch": "By the 13th century, the Taoist monks had made man-carrying kites into a common technology",
@@ -15151,27 +14866,6 @@
     "added": "2026-12-11"
   },
   {
-    "slug": "lopda",
-    "title": "Lopda",
-    "pitch": "A four-tone handheld from 1986 that never was.",
-    "description": "A pocket handheld with games, a tape machine, flashcards and a film camera, all in four tones. It works offline as a PWA and needs no account.",
-    "genre": "Simulation",
-    "tags": [
-      "handheld",
-      "retro",
-      "pwa",
-      "toy"
-    ],
-    "repo": "https://github.com/nowheremanx/lopda",
-    "licence": "MIT",
-    "playUrl": "https://nowheremanx.github.io/lopda/",
-    "embed": true,
-    "thumbnail": "shots/lopda.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-11"
-  },
-  {
     "slug": "lost-and-angry",
     "title": "LOST AND ANGRY",
     "pitch": "Getting lost in a multiverse makes me angry… would you help me get back home?",
@@ -15783,26 +15477,6 @@
     "playUrl": "https://play.js13kgames.com/mane-course",
     "embed": true,
     "thumbnail": "shots/mane-course.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "map3d",
-    "title": "Map3d",
-    "pitch": "No description from the author yet.",
-    "description": "🗺️ Generate City 3D map with R3F. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Strategy",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/cartesiancs/map3d",
-    "licence": "MIT",
-    "playUrl": "https://map.fleet.im",
-    "embed": true,
-    "thumbnail": "shots/map3d.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -16826,13 +16500,15 @@
   {
     "slug": "miss-city",
     "title": "Miss City",
-    "pitch": "Miss City — a js13kGames 2015 game by @michipili",
-    "description": "Miss City — a js13kGames 2015 game by @michipili. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Fly a drone across the city to spread adverts and win 51 votes before your week runs out. Two minutes of flying decide the election.",
+    "description": "Fly a drone across Euralia to spread advertising and win 51 votes before your week runs out. The whole election takes two minutes of flying, and the mayor would rather build a library.",
     "genre": "Strategy",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "drone",
+      "election",
+      "city",
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/miss-city",
     "licence": "MIT",
@@ -16887,7 +16563,7 @@
   {
     "slug": "mk-js",
     "title": "mk.js",
-    "pitch": "A free browser game: mk.js",
+    "pitch": "No description from the author yet.",
     "description": "A free browser game: mk.js. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -16928,14 +16604,14 @@
   {
     "slug": "mkgame-blocks",
     "title": "Blocks",
-    "pitch": "Fit the falling blocks into the grid.",
+    "pitch": "Stack falling blocks into full lines, in a long run or in the same daily challenge for everyone. Mouse, touch and keyboard all work.",
     "description": "A lightweight browser block puzzle game built with TanStack Start and Cloudflare Workers.",
     "genre": "Puzzle",
     "tags": [
       "blocks",
       "puzzle",
-      "casual",
-      "browser"
+      "daily-challenge",
+      "endless"
     ],
     "repo": "https://github.com/MkThingsHQ/mkgame-blocks",
     "licence": "MIT",
@@ -17215,13 +16891,15 @@
   {
     "slug": "motion-skills",
     "title": "Motion Skills",
-    "pitch": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography,…",
+    "pitch": "A pack of skills that teach a coding agent to make motion graphics and video from a prompt. It is a tool for making videos, not a game.",
     "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography,…. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "tool",
+      "ai",
+      "motion-graphics",
+      "animation",
+      "open source"
     ],
     "repo": "https://github.com/iart-ai/motion-skills",
     "licence": "MIT",
@@ -17276,13 +16954,15 @@
   {
     "slug": "my-first-pong-game",
     "title": "my First Pong Game",
-    "pitch": "My first pong game — a js13kGames 2016 game by @baylej",
+    "pitch": "Play the original duel: two paddles, one ball and a wall behind each player. A small Pong made for js13kGames 2016.",
     "description": "My first pong game — a js13kGames 2016 game by @baylej. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "pong",
+      "paddle",
+      "arcade",
+      "retro",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/my-first-pong-game",
     "licence": "GPL-3.0-only",
@@ -17337,13 +17017,15 @@
   {
     "slug": "n-gon",
     "title": "n-gon",
-    "pitch": "Procedural upgrades, weapons, and community-made maps and modifications",
+    "pitch": "Fly a side-scrolling ship through physics-driven levels and pick up new weapons as you go. Upgrades are procedural and the maps come from the community.",
     "description": "Procedural upgrades, weapons, and community-made maps and modifications. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "physics",
+      "side-scroller",
+      "upgrades",
+      "sandbox",
+      "open source"
     ],
     "repo": "https://github.com/landgreen/n-gon.git",
     "licence": "GPL-3.0-only",
@@ -17378,13 +17060,15 @@
   {
     "slug": "nebreck",
     "title": "NebReck",
-    "pitch": "Nebula Reckoning - a fast arcade space dogfighter built with three.js",
+    "pitch": "Fly prototype hulls against an ancient machine fleet in a fast arcade dogfight. Ships, skyboxes and even the audio are generated in code.",
     "description": "Nebula Reckoning - a fast arcade space dogfighter built with three.js. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "space",
+      "dogfight",
+      "procedural",
+      "three.js",
+      "open source"
     ],
     "repo": "https://github.com/VictorZakharov/NebReck",
     "licence": "MIT",
@@ -17481,13 +17165,15 @@
   {
     "slug": "neon-mayhem",
     "title": "Neon Mayhem",
-    "pitch": "Free open-world game in your browser — Costa Rosa, 1986",
-    "description": "Free open-world game in your browser — Costa Rosa, 1986. Open source under Apache-2.0, with a browser build from its own repository.",
+    "pitch": "Steal a ride and cruise a neon open world at night. Take jobs, outrun the heat, buy a condo, or drive the beachfront with the radio on.",
+    "description": "Steal a ride and cruise a neon open world at night. Take jobs, outrun the heat, buy a condo with the takings, or just drive the beachfront with the radio on. Keyboard, controller and touch all work.",
     "genre": "Simulation",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "open-world",
+      "driving",
+      "crime",
+      "neon",
+      "open source"
     ],
     "repo": "https://github.com/pranshuparmar/neon-mayhem",
     "licence": "Apache-2.0",
@@ -17522,13 +17208,15 @@
   {
     "slug": "nestling-fears",
     "title": "Nestling Fears",
-    "pitch": "A js13kGames entry, Nestling Fears",
+    "pitch": "Stay alive in a top-down arena while attacks close in and the border shrinks. Something at the back of your mind keeps taking up space.",
     "description": "A js13kGames entry, Nestling Fears. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "top-down",
+      "survival",
+      "arena",
+      "dodging",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/nestling-fears",
     "licence": "MIT",
@@ -17645,7 +17333,7 @@
   {
     "slug": "night-shift-barista",
     "title": "Night Shift Barista",
-    "pitch": "Night Shift Barista — a js13kGames 2016 game by @kirbysayshi",
+    "pitch": "No description from the author yet.",
     "description": "Night Shift Barista — a js13kGames 2016 game by @kirbysayshi. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -17726,13 +17414,15 @@
   {
     "slug": "nomis-2",
     "title": "Nomis 2",
-    "pitch": "Nomis 2 — a js13kGames 2016 game by @NickBranstein",
+    "pitch": "Chase Simon through a game that keeps breaking around you. A follow-up to Nomis, built for the glitch theme of js13kGames 2016.",
     "description": "Nomis 2 — a js13kGames 2016 game by @NickBranstein. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "chase",
+      "glitch",
+      "sequel",
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/nomis-2",
     "licence": "MIT",
@@ -17828,13 +17518,14 @@
   {
     "slug": "nova-lancer",
     "title": "Nova Lancer",
-    "pitch": "Fly a rail shooter through procedural space.",
+    "pitch": "Fly a rail shooter over a sunset coast, a canyon and a neon fortress, then fight the sea dragon boss. Hold the button to lock on and clear a formation.",
     "description": "A Star Fox-inspired 3D rail shooter built with Three.js, with procedural terrain, models, music and sound effects.",
     "genre": "Action",
     "tags": [
-      "rail shooter",
+      "rail-shooter",
       "3d",
       "space",
+      "boss-fight",
       "procedural"
     ],
     "repo": "https://github.com/tanuu5/nova-lancer",
@@ -17890,14 +17581,15 @@
   {
     "slug": "ocean-drive",
     "title": "Ocean Drive",
-    "pitch": "Drive Miami Beach at sunrise.",
+    "pitch": "Walk the Ocean Drive sidewalk at sunrise, climb a lifeguard tower, then get into any car and drive onto the sand. A calm sandbox with no weapons.",
     "description": "A photoreal open-world sandbox of Miami Beach at golden hour: walk, take any car and drive to the beach, all in the browser with Three.js.",
     "genre": "Simulation",
     "tags": [
+      "walking",
+      "sandbox",
       "driving",
-      "open world",
-      "3d",
-      "sandbox"
+      "miami",
+      "three.js"
     ],
     "repo": "https://github.com/StarKnightt/ocean-drive",
     "licence": "MIT",
@@ -18115,7 +17807,7 @@
   {
     "slug": "oh-no-all-the-textures-are-404",
     "title": "oh no All The Textures Are 404",
-    "pitch": "A js13kGames entry, oh no All The Textures Are 404",
+    "pitch": "No description from the author yet.",
     "description": "A js13kGames entry, oh no All The Textures Are 404. Open source under ISC, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -18135,7 +17827,7 @@
   {
     "slug": "oh-no-my-rainbow",
     "title": "OH NO MY Rainbow",
-    "pitch": "Oh No My Rainbow! — a js13kGames 2026 game by @eguneys…",
+    "pitch": "No description from the author yet.",
     "description": "Oh No My Rainbow! — a js13kGames 2026 game by @eguneys…. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -18155,13 +17847,15 @@
   {
     "slug": "ohmygame",
     "title": "Ohmygame",
-    "pitch": "The open-source studio for making games with AI",
+    "pitch": "Describe a game and the studio designs it, makes the art, writes the code and publishes it to a link. A tool for building games, not a game to play.",
     "description": "The open-source studio for making games with AI. Open source under Apache-2.0, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "tool",
+      "ai",
+      "game-maker",
+      "studio",
+      "open source"
     ],
     "repo": "https://github.com/WhiteTowerAI/ohmygame",
     "licence": "Apache-2.0",
@@ -18384,14 +18078,15 @@
   {
     "slug": "opensro",
     "title": "OpenSRO",
-    "pitch": "Play a rebuilt Silkroad Online in the browser with WebGPU.",
+    "pitch": "Play a rebuilt Silkroad Online in the browser, with trading, guilds and fortresses on its own server. The client needs WebGPU and the project is in closed beta.",
     "description": "Silkroad Online v1.150 rebuilt end to end, with a WebGPU browser client, a Go game server and its asset tools.",
     "genre": "RPG",
     "tags": [
       "mmorpg",
-      "webgpu",
       "trading",
-      "fantasy"
+      "silkroad",
+      "webgpu",
+      "beta"
     ],
     "repo": "https://github.com/opensro-dev/opensro",
     "licence": "AGPL-3.0-only",
@@ -18573,13 +18268,15 @@
   {
     "slug": "out-of-office",
     "title": "Out OF Office",
-    "pitch": "Out Of Office — a js13kGames 2026 game by @rrafols & Alfred Ferrer",
-    "description": "Out Of Office — a js13kGames 2026 game by @rrafols & Alfred Ferrer. Open source under Apache-2.0, with a browser build from its own repository.",
+    "pitch": "Survive waves of grey office supplies as a unicorn in a top-down arena. Every pixel, note and word is generated in the one HTML file.",
+    "description": "Survive waves of grey office supplies as a unicorn in a top-down arena. Every pixel, note and word is generated at runtime inside one HTML file under thirteen kilobytes.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "arena",
+      "survival",
+      "unicorn",
+      "top-down",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/out-of-office",
     "licence": "Apache-2.0",
@@ -18675,7 +18372,7 @@
   {
     "slug": "packet-thief",
     "title": "Packet Thief",
-    "pitch": "A js13kGames entry, Packet Thief",
+    "pitch": "No description from the author yet.",
     "description": "A js13kGames entry, Packet Thief. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -18695,13 +18392,15 @@
   {
     "slug": "paddle-duel",
     "title": "Paddle Duel",
-    "pitch": "A free paddle game in your browser: two paddles, one ball — the oldest video game duel there is",
+    "pitch": "Two paddles, one ball, and the first to blink loses. A plain browser duel with nothing to install and no account.",
     "description": "A free paddle game in your browser: two paddles, one ball — the oldest video game duel there is. Open source under Unlicense, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "pong",
+      "paddle",
+      "duel",
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/jesuslovestyler/Paddle-duel",
     "licence": "Unlicense",
@@ -18735,13 +18434,15 @@
   {
     "slug": "panzercorn",
     "title": "Panzercorn",
-    "pitch": "Panzercorn — a js13kGames 2026 game by @csubagio",
+    "pitch": "Fly forward and shoot in a Space Harrier-style run built for WebXR but playable on a desktop or a phone. The unicorn art comes from the author's other entry.",
     "description": "Panzercorn — a js13kGames 2026 game by @csubagio. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "rail-shooter",
+      "webxr",
+      "unicorn",
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/panzercorn",
     "licence": "MIT",
@@ -18918,13 +18619,15 @@
   {
     "slug": "penalty-shootout",
     "title": "Penalty Shootout",
-    "pitch": "A free soccer game in your browser: five kicks, you and the keeper — pick your corner",
+    "pitch": "Take five kicks against the keeper and pick your corner each time. A short browser football game with nothing to install.",
     "description": "A free soccer game in your browser: five kicks, you and the keeper — pick your corner. Open source under Unlicense, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "football",
+      "penalties",
+      "keeper",
+      "sport",
+      "open source"
     ],
     "repo": "https://github.com/jesuslovestyler/Penalty-shootout",
     "licence": "Unlicense",
@@ -19148,13 +18851,15 @@
   {
     "slug": "pigeoncraft",
     "title": "PigeonCraft",
-    "pitch": "Play the classic Minicraft directly in your browser!",
+    "pitch": "Play a JavaScript rebuild of Minicraft, the small top-down survival game, with the same pixel art. It is an ongoing port of the original Java game.",
     "description": "Play the classic Minicraft directly in your browser!. Open source under Unlicense, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "survival",
+      "top-down",
+      "mining",
+      "remake",
+      "open source"
     ],
     "repo": "https://github.com/cookieukw/PigeonCraft",
     "licence": "Unlicense",
@@ -19273,13 +18978,15 @@
   {
     "slug": "pixel-atlas",
     "title": "Pixel Atlas",
-    "pitch": "Pixel-art resources in one place: 1.4M 16×16 sprites on a searchable map, playable retro worlds, a sprite workshop and…",
+    "pitch": "Fly from orbit down to a single 16×16 sprite across a map of 1.4 million pixel-art tiles. Small playable retro worlds and a sprite workshop sit around it.",
     "description": "Pixel-art resources in one place: 1.4M 16×16 sprites on a searchable map, playable retro worlds, a sprite workshop and…. Open source under MPL-2.0, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "pixel-art",
+      "sprites",
+      "map",
+      "workshop",
+      "open source"
     ],
     "repo": "https://github.com/polang233/pixel-atlas",
     "licence": "MPL-2.0",
@@ -19293,13 +19000,14 @@
   {
     "slug": "pixel-leap",
     "title": "Pixel Leap",
-    "pitch": "Jump a pixel hero from platform to platform in one file.",
+    "pitch": "Bounce a pixel hero upward, land on platforms and collect stars before the 60 seconds run out. Every run ends with a height score to beat.",
     "description": "A small pixel jumping game with no install, no adverts and no login, shipped as one file.",
     "genre": "Platformer",
     "tags": [
-      "platformer",
-      "pixel",
       "jumping",
+      "endless",
+      "pixel",
+      "stars",
       "single-file"
     ],
     "repo": "https://github.com/chenjunquan798/pixel-leap",
@@ -19314,14 +19022,15 @@
   {
     "slug": "pixel-quest",
     "title": "Pixel Quest",
-    "pitch": "Explore a top-down pixel world and win turn-based fights.",
+    "pitch": "Take the chief's request and climb the forgotten tower through three floors to its guardian. Turn based fights, levels 1 to 10, about half an hour a run.",
     "description": "A 2D top-down turn-based RPG in plain JavaScript and canvas, hosted on GitHub Pages.",
     "genre": "RPG",
     "tags": [
       "rpg",
-      "pixel",
+      "top-down",
       "turn-based",
-      "canvas"
+      "pixel",
+      "dungeon"
     ],
     "repo": "https://github.com/jyp90/pixel-quest",
     "licence": "MIT",
@@ -19335,13 +19044,15 @@
   {
     "slug": "pixelfx",
     "title": "Pixelfx",
-    "pitch": "244 pixel art effects, every one a small piece of code",
+    "pitch": "Browse 244 pixel art effects, from fire to critters, and play each one live. Recolour them, mirror them or export sprite sheets for your own engine.",
     "description": "244 pixel art effects, every one a small piece of code. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "pixel",
+      "effects",
+      "animation",
+      "sprite-sheet",
+      "open source"
     ],
     "repo": "https://github.com/patch-gg/pixelfx",
     "licence": "MIT",
@@ -19355,13 +19066,15 @@
   {
     "slug": "pixi-breakout",
     "title": "Pixi Breakout",
-    "pitch": "TypeScript reimplementation of Juicy Breakout using Pixi.js",
-    "description": "TypeScript reimplementation of Juicy Breakout using Pixi.js. Open source under Unlicense, with a browser build from its own repository.",
+    "pitch": "Break the bricks with a paddle in this TypeScript rebuild of Juicy Breakout, drawn with Pixi.js. It runs in the browser from the project's own build.",
+    "description": "Break the bricks with a paddle in this TypeScript rebuild of Juicy Breakout, drawn with Pixi.js. It runs in the browser from the project's own build.",
     "genre": "Action",
     "tags": [
+      "breakout",
+      "brick-breaker",
       "pixi.js",
-      "open source",
-      "browser"
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/vangelov/pixi-breakout",
     "licence": "Unlicense",
@@ -19541,14 +19254,14 @@
   {
     "slug": "playload",
     "title": "playload",
-    "pitch": "Share a whole game as a URL.",
+    "pitch": "A tiny game engine where a whole game travels inside a URL, so one link is all a player needs. Input is four directions and two buttons.",
     "description": "A tiny game engine where the game lives inside the link, with a few demos to start from. Open a link and play, no install and no account.",
     "genre": "Simulation",
     "tags": [
       "engine",
-      "demos",
-      "toy",
-      "web"
+      "url",
+      "sharing",
+      "toy"
     ],
     "repo": "https://github.com/kitao/playload",
     "licence": "MIT",
@@ -19584,7 +19297,7 @@
   {
     "slug": "please-play-again",
     "title": "Please Play Again",
-    "pitch": "Please Play Again — a js13kGames 2013 game by @yourpalal",
+    "pitch": "No description from the author yet.",
     "description": "Please Play Again — a js13kGames 2013 game by @yourpalal. Open source under GPL-2.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -19626,13 +19339,15 @@
   {
     "slug": "pmd-fan-web-github-io",
     "title": "Pmd Fan Web.github.io",
-    "pitch": "미궁 탐험대 - 포켓몬 불가사의 던전 풍 비공식 웹 팬게임",
+    "pitch": "Explore randomly made dungeon floors from a roster of 1,045 Pokemon, one step at a time for you and the enemies. Forty-five dungeons and guild ranks to climb.",
     "description": "미궁 탐험대 - 포켓몬 불가사의 던전 풍 비공식 웹 팬게임. Open source under AGPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "roguelike",
+      "dungeon-crawler",
+      "pokemon",
+      "turn-based",
+      "open source"
     ],
     "repo": "https://github.com/pmd-fan-web/pmd-fan-web.github.io",
     "licence": "AGPL-3.0-only",
@@ -19666,14 +19381,15 @@
   {
     "slug": "pokesky",
     "title": "PokeSky",
-    "pitch": "Catch Pokémon that appear in a live social feed.",
+    "pitch": "Watch Pokémon posts arrive live from Bluesky and catch the ones that show up on the island. Build a Poké Pelago-style home and collect ranks as you go.",
     "description": "A browser game that turns the live Bluesky post stream into a place to catch Pokémon.",
     "genre": "RPG",
     "tags": [
+      "idle",
       "pokemon",
-      "social",
+      "bluesky",
       "collecting",
-      "novelty"
+      "island"
     ],
     "repo": "https://github.com/IdreesInc/PokeSky",
     "licence": "GPL-3.0-only",
@@ -19687,13 +19403,15 @@
   {
     "slug": "polyhedron-runner",
     "title": "Polyhedron Runner",
-    "pitch": "Polyhedron Runner — a js13kGames 2017 game by @BoldBigflank",
-    "description": "Polyhedron Runner — a js13kGames 2017 game by @BoldBigflank. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Knock the faces off a floating polyhedron before the timer runs out. A small target game made for js13kGames 2017 with a raycast against its own shape.",
+    "description": "Knock the faces off a floating polyhedron before the timer runs out. The shape and its hits are handled with a raycast, and the whole game fits in a js13kGames 2017 entry.",
     "genre": "Platformer",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "3d",
+      "shooting",
+      "polyhedron",
+      "timer",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/polyhedron-runner",
     "licence": "MIT",
@@ -19707,13 +19425,15 @@
   {
     "slug": "poopicorn",
     "title": "Poopicorn",
-    "pitch": "Poopicorn — a js13kGames 2026 game by @Rybar",
-    "description": "Poopicorn — a js13kGames 2026 game by @Rybar. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Farm rainbow poppies while pegacorns eat the crop, latch your hose onto one and pump until it pops. Their poo feeds the next row, and upgrades keep you going.",
+    "description": "Farm rainbow poppies while pegacorns eat the crop, latch your hose onto one and pump until it pops. Their poo fertilises the next row, and upgrades bought along the way keep the farm alive.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "farming",
+      "defence",
+      "unicorns",
+      "upgrades",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/poopicorn",
     "licence": "MIT",
@@ -19975,13 +19695,15 @@
   {
     "slug": "projectstarfish",
     "title": "projectStarfish",
-    "pitch": "A small, physics based game built in Godot 3.5 for browsers",
+    "pitch": "Drag to set the power and angle, then throw a starfish as far as you can before the timer runs out. Small pushes in the air keep it flying.",
     "description": "A small, physics based game built in Godot 3.5 for browsers. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "physics",
+      "throwing",
+      "starfish",
+      "score-attack",
+      "open source"
     ],
     "repo": "https://github.com/nickesc/projectStarfish",
     "licence": "MIT",
@@ -20539,14 +20261,14 @@
   {
     "slug": "rail-runner",
     "title": "Rail Runner",
-    "pitch": "Run three rails, dodge obstacles, restart in three seconds.",
+    "pitch": "Run three lanes, jump the orange triangles and slide under the yellow beams. The levels are fixed rather than random, and a death restarts in three seconds.",
     "description": "An endless three-lane runner with fixed level patterns and a fast restart after each death.",
     "genre": "Action",
     "tags": [
-      "runner",
-      "endless",
-      "reflex",
-      "web"
+      "endless-runner",
+      "lanes",
+      "reflexes",
+      "daily"
     ],
     "repo": "https://github.com/Gubao-tian/rail-runner",
     "licence": "MIT",
@@ -20580,13 +20302,16 @@
   {
     "slug": "rainbow-dash",
     "title": "Rainbow Dash",
-    "pitch": "Rainbow Dash — a js13kGames 2026 game by @DininduPeiris",
-    "description": "Rainbow Dash — a js13kGames 2026 game by @DininduPeiris. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Catch sparkle unicorns on a rainbow bridge in three lanes and dodge the dark storm horses. Three hearts, combo bonuses and a WebXR mode.",
+    "description": "Catch sparkle unicorns on a rainbow bridge in three lanes and dodge the dark storm horses. Three hearts, combo bonuses and a WebXR mode for a headset.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "webxr",
+      "runner",
+      "unicorns",
+      "lanes",
+      "combo",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/rainbow-dash",
     "licence": "MIT",
@@ -20600,13 +20325,15 @@
   {
     "slug": "rainbow-dash-runner",
     "title": "Rainbow Dash Runner",
-    "pitch": "Rainbow Dash Runner — a js13kGames 2026 game by @romualdk",
-    "description": "Rainbow Dash Runner — a js13kGames 2026 game by @romualdk. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Run a three-lane rainbow road, jump the low barriers and grab stars. Every hundred stars adds a life and slows the pace for a moment.",
+    "description": "Run a three-lane rainbow road, jump the low barriers and grab stars. Every hundred stars adds a life and slows the pace for a moment.",
     "genre": "Platformer",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "endless-runner",
+      "lanes",
+      "jumping",
+      "stars",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/rainbow-dash-runner",
     "licence": "MIT",
@@ -20620,14 +20347,14 @@
   {
     "slug": "rainbow-drift",
     "title": "Rainbow Drift",
-    "pitch": "Drift a clay unicorn kart around the track.",
+    "pitch": "Drive a clay unicorn kart and hold a steer above 35 km/h to drift and charge a boost. Rainbow rails slide you back when you run wide.",
     "description": "A tiny clay-styled kart game made for js13kGames 2026, with drifting as the whole idea.",
     "genre": "Action",
     "tags": [
       "racing",
       "drifting",
-      "js13k",
-      "clay"
+      "kart",
+      "unicorns"
     ],
     "repo": "https://github.com/AndreaGriffiths11/rainbow-drift",
     "licence": "AGPL-3.0-only",
@@ -20641,13 +20368,15 @@
   {
     "slug": "rainbow-fight",
     "title": "Rainbow Fight",
-    "pitch": "Rainbow Fight — a js13kGames 2026 game by @LazyLuigi",
-    "description": "Rainbow Fight — a js13kGames 2026 game by @LazyLuigi. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Punch wolves in a city street as a unicorn and turn trash cans into flowers with a beam from your horn. A small beat-em-up that fits in one HTML file.",
+    "description": "Punch wolves in a city street as a unicorn and turn trash cans into flowers with a beam from your horn. A small beat-em-up that fits in one HTML file, with sprites encoded in the source.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "beat-em-up",
+      "unicorns",
+      "brawler",
+      "city",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/rainbow-fight",
     "licence": "MIT",
@@ -20701,7 +20430,7 @@
   {
     "slug": "rainbow-run",
     "title": "Rainbow Run",
-    "pitch": "Rainbow Run — a js13kGames 2026 game by @BenjaminWFox",
+    "pitch": "No description from the author yet.",
     "description": "Rainbow Run — a js13kGames 2026 game by @BenjaminWFox. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -20721,7 +20450,7 @@
   {
     "slug": "rainbow-runner",
     "title": "Rainbow Runner",
-    "pitch": "Rainbow Runner! — a js13kGames 2026 game by @eguneys…",
+    "pitch": "No description from the author yet.",
     "description": "Rainbow Runner! — a js13kGames 2026 game by @eguneys…. Open source under MIT, with a browser build from its own repository.",
     "genre": "Platformer",
     "tags": [
@@ -20741,13 +20470,15 @@
   {
     "slug": "rainbowball-2",
     "title": "Rainbowball 2",
-    "pitch": "Rainbowball 2 — a js13kGames 2026 game by @rrafols",
-    "description": "Rainbowball 2 — a js13kGames 2026 game by @rrafols. Open source under Apache-2.0, with a browser build from its own repository.",
+    "pitch": "Play a future sport in the spirit of Speedball 2, with small aggressive unicorns on a rainbow pitch. Every pixel, name and sound is generated from code.",
+    "description": "Play a future sport in the spirit of Speedball 2, with small aggressive unicorns on a rainbow pitch. Every pixel, note, name and arena is generated from code at runtime.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "sports",
+      "arena",
+      "unicorns",
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/rainbowball-2",
     "licence": "Apache-2.0",
@@ -20761,13 +20492,15 @@
   {
     "slug": "rainbowhoof",
     "title": "Rainbowhoof",
-    "pitch": "Rainbowhoof — a js13kGames 2026 game by @huozhehao",
-    "description": "Rainbowhoof — a js13kGames 2026 game by @huozhehao. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "A unicorn gallops on its own while you drag to paint rainbow bridges under its hooves. Chain bridges in mid-air to raise the multiplier and gather ink.",
+    "description": "A unicorn gallops on its own while you drag to paint rainbow bridges under its hooves. Chain bridges in mid-air to raise the multiplier, collect stardust for ink and outpace the void.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "one-button",
+      "painting",
+      "unicorns",
+      "endless",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/rainbowhoof",
     "licence": "MIT",
@@ -21030,14 +20763,14 @@
   {
     "slug": "redocted",
     "title": "Redocted",
-    "pitch": "Guess the hidden words that unlock a redacted documentation page.",
+    "pitch": "Guess words to unblacken a page of AWS or Kubernetes documentation, one guess at a time. Reveal every word of the title to win the day's puzzle.",
     "description": "A daily guessing game: a page from the AWS or Kubernetes documentation is redacted, and correct words bring the text back.",
     "genre": "Puzzle",
     "tags": [
       "word",
       "daily",
       "guessing",
-      "docs"
+      "documentation"
     ],
     "repo": "https://github.com/jhermesn/redocted",
     "licence": "MIT",
@@ -21072,7 +20805,7 @@
   {
     "slug": "refuel-the-factory",
     "title": "Refuel The Factory",
-    "pitch": "A js13kGames entry, Refuel The Factory",
+    "pitch": "No description from the author yet.",
     "description": "A js13kGames entry, Refuel The Factory. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -21092,13 +20825,16 @@
   {
     "slug": "regravy",
     "title": "Regravy",
-    "pitch": "ReGravy — a js13kGames 2015 game by @andrey-avdeev",
-    "description": "ReGravy — a js13kGames 2015 game by @andrey-avdeev. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Fly through a lunar cave, fire the laser and flip gravity to dodge the walls and asteroids. Levels arrive every ten points and three lives keep the run going.",
+    "description": "Fly through a lunar cave, fire the laser and flip gravity to dodge the walls and asteroids. Levels arrive every ten points, three lives keep the run going and powerups change the flight.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "space",
+      "gravity",
+      "arcade",
+      "cave",
+      "laser",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/regravy",
     "licence": "MIT",
@@ -21173,13 +20909,15 @@
   {
     "slug": "reqbert",
     "title": "ReQbert",
-    "pitch": "A free browser game: ReQbert",
+    "pitch": "Hop a Q*bert-style pyramid and change the colour of every tile you land on. A remake of the MSX game, played in the browser.",
     "description": "A free browser game: ReQbert. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "qbert",
+      "isometric",
+      "arcade",
+      "remake",
+      "open source"
     ],
     "repo": "https://github.com/leonicolas/ReQbert.git",
     "licence": "GPL-3.0-only",
@@ -21338,14 +21076,15 @@
   {
     "slug": "ridge-run",
     "title": "Ridge Run",
-    "pitch": "Drive a car along a mountain ridge at speed.",
+    "pitch": "Drive uphill on an endless ridge and pass forest, glacier, canyon and polar night every 500 metres. Tricks and nitro carry you further before the fuel runs out.",
     "description": "A 3D driving game set on a winding mountain road, built for the browser with a small engine.",
     "genre": "Action",
     "tags": [
       "racing",
-      "3d",
+      "endless",
       "driving",
-      "arcade"
+      "tricks",
+      "uphill"
     ],
     "repo": "https://github.com/dcjaychou-design/Ridge-Run",
     "licence": "MIT",
@@ -21523,13 +21262,15 @@
   {
     "slug": "road-the-game",
     "title": "Road The Game",
-    "pitch": "Road: The Game — a js13kGames 2014 game by @TimPietrusky & @Mobilpadde",
-    "description": "Road: The Game — a js13kGames 2014 game by @TimPietrusky & @Mobilpadde. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Cross a road as a chicken and score for the cars you hit, with a bonus for a quick death. Traffic thickens over time and a countdown warns of a storm of cars.",
+    "description": "Cross a road as a chicken and score for the cars you hit, with a bonus for a quick death. Traffic thickens over time and a countdown warns before a storm of cars arrives.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "arcade",
+      "crossing",
+      "chicken",
+      "traffic",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/road-the-game",
     "licence": "MIT",
@@ -21833,13 +21574,15 @@
   {
     "slug": "roygbiv",
     "title": "Roygbiv",
-    "pitch": "Roygbiv — a js13kGames 2026 game by @LazyLuigi",
-    "description": "Roygbiv — a js13kGames 2026 game by @LazyLuigi. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Play the rainbow in a top-down roguelite shooter with a pump-action shotgun, against a horde of cute unicorns. The game wears an 80s arcade look.",
+    "description": "Play the rainbow in a top-down roguelite shooter, armed with a pump-action shotgun against a horde of cute unicorns. The presentation copies an 80s arcade cabinet, with scanlines and a small bitmap font.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "roguelite",
+      "shooter",
+      "unicorns",
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/roygbiv",
     "licence": "MIT",
@@ -21998,14 +21741,14 @@
   {
     "slug": "runicorn",
     "title": "Runicorn Zombie Apocalypse",
-    "pitch": "A unicorn, runes and a lot of zombies.",
+    "pitch": "Survive waves of zombies as a runic unicorn, casting spells between dodges. A short arcade entry about staying on the move.",
     "description": "A js13k 2026 entry about surviving a zombie wave as a runic unicorn. Cast, dodge and keep moving.",
     "genre": "Action",
     "tags": [
       "zombies",
       "magic",
       "arcade",
-      "js13k"
+      "survival"
     ],
     "repo": "https://github.com/js13kGames/runicorn-zombie-apocalypse",
     "licence": "MIT",
@@ -22329,13 +22072,15 @@
   {
     "slug": "scrapyardsteal",
     "title": "ScrapyardSteal",
-    "pitch": "Scrapyard Steal is a multiplayer clicker/strategy game built for the Gamedev.js Jam 2026",
-    "description": "Scrapyard Steal is a multiplayer clicker/strategy game built for the Gamedev.js Jam 2026. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Click to grow a scrapyard business and take over the plots next door. The author built it as a multiplayer clicker and strategy game for a 2026 jam.",
+    "description": "Click to grow a scrapyard business and take over the plots next door. The author built it as a multiplayer clicker and strategy game for the Gamedev.js Jam 2026, with room for several players on one map.",
     "genre": "Strategy",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "clicker",
+      "strategy",
+      "multiplayer",
+      "scrapyard",
+      "open source"
     ],
     "repo": "https://github.com/stephthedevops/ScrapyardSteal",
     "licence": "MIT",
@@ -22515,14 +22260,14 @@
   {
     "slug": "seriesoftubes",
     "title": "Series of Tubes",
-    "pitch": "Lay the cables the internet actually runs on.",
+    "pitch": "Start with one router and grow into a Tier 1 network, laying fibre and subsea cable between cities. Customers pay for transit, and the traffic keeps coming.",
     "description": "A cartoon strategy game about fibre, subsea cables and the packets that travel them. Connect the cities and keep the traffic moving.",
     "genre": "Strategy",
     "tags": [
-      "networking",
-      "puzzle",
-      "cartoon",
-      "cables"
+      "strategy",
+      "internet",
+      "cables",
+      "tycoon"
     ],
     "repo": "https://github.com/fjaeckel/seriesoftubes",
     "licence": "MIT",
@@ -22703,13 +22448,15 @@
   {
     "slug": "shapez",
     "title": "shapez",
-    "pitch": "A free browser game: shapez",
-    "description": "A free browser game: shapez. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "pitch": "Combine shapes into more complex ones and build the factory that does it for you. You cut, rotate and stack shapes on an open grid, then watch the lines fill.",
+    "description": "Combine shapes into more complex ones and build the factory that does it for you. You cut, rotate and stack shapes on an open grid, then let conveyor lines carry them away.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "factory",
+      "automation",
+      "shapes",
+      "sandbox",
+      "open source"
     ],
     "repo": "https://github.com/tobspr-games/shapez-community-edition.git",
     "licence": "GPL-3.0-only",
@@ -22806,13 +22553,15 @@
   {
     "slug": "shippedtoosoon",
     "title": "ShippedTooSoon",
-    "pitch": "One Player Dungeon Crawler in Unity (speed run 2D game)",
+    "pitch": "Race through a top-down dungeon and press the button in every room as fast as you can. The author made it in 48 hours at a Montreal game jam.",
     "description": "One Player Dungeon Crawler in Unity (speed run 2D game). Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "RPG",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "dungeon-crawler",
+      "speedrun",
+      "top-down",
+      "unity",
+      "open source"
     ],
     "repo": "https://github.com/geekymoose/ShippedTooSoon",
     "licence": "GPL-3.0-only",
@@ -22826,13 +22575,15 @@
   {
     "slug": "shooooooot",
     "title": "Shooooooot",
-    "pitch": "A js13kGames entry, Shooooooot",
+    "pitch": "Move with one stick and fire with the other in a twin-stick arena shooter. Keyboard and mouse work too, with the shot going toward the cursor.",
     "description": "A js13kGames entry, Shooooooot. Open source under ISC, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "twin-stick",
+      "shooter",
+      "arcade",
+      "gamepad",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/shooooooot",
     "licence": "ISC",
@@ -22866,13 +22617,14 @@
   {
     "slug": "shramkogsfpv",
     "title": "FPV Drone Sim",
-    "pitch": "Fly a racing drone through a scanned building.",
+    "pitch": "Fly an FPV drone through photoreal 3D scans of real places, with four motors and a rate curve. Crash into walls, or plug in your own radio and fly it for real.",
     "description": "A browser FPV simulator built on 3D Gaussian splat scans. Quadcopter physics, a real environment and a lot of walls.",
     "genre": "Simulation",
     "tags": [
       "drone",
       "fpv",
       "flight",
+      "simulation",
       "3d"
     ],
     "repo": "https://github.com/AndriiShramko/ShramkoGSFPV",
@@ -22927,7 +22679,7 @@
   {
     "slug": "signal-decay",
     "title": "Signal Decay",
-    "pitch": "A js13kGames entry, Signal Decay",
+    "pitch": "No description from the author yet.",
     "description": "A js13kGames entry, Signal Decay. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -23029,13 +22781,15 @@
   {
     "slug": "skee-ball",
     "title": "Skee Ball",
-    "pitch": "A free skee-ball game in your browser: flick the ball up the ramp and land it in the rings",
+    "pitch": "Flick a ball up the ramp and land it in the rings for points. The game reads the speed and angle of your flick, and the whole thing runs from one page.",
     "description": "A free skee-ball game in your browser: flick the ball up the ramp and land it in the rings. Open source under Unlicense, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "arcade",
+      "flick",
+      "sports",
+      "target",
+      "open source"
     ],
     "repo": "https://github.com/jesuslovestyler/Skee-ball",
     "licence": "Unlicense",
@@ -23133,14 +22887,14 @@
   {
     "slug": "slash-out",
     "title": "Slash Out",
-    "pitch": "Cut through whatever comes at you and keep going.",
+    "pitch": "Cut through enemies in a 2D action game built on fast, close combat. The author names Samurai Gunn as inspiration and builds it with Phaser 3.",
     "description": "A small arcade slashing game published to Vercel.",
     "genre": "Action",
     "tags": [
-      "arcade",
-      "slashing",
-      "browser",
-      "small"
+      "action",
+      "melee",
+      "arena",
+      "phaser"
     ],
     "repo": "https://github.com/Vulpy-Labs/slash-out",
     "licence": "MIT",
@@ -23237,14 +22991,14 @@
   {
     "slug": "snack-hole-game",
     "title": "Snack Hole",
-    "pitch": "Grow a hole that swallows a whole city.",
+    "pitch": "Steer a hole that swallows cones, cars, houses and jumbo jets, and grow it with upgrades. Helper holes and a prestige layer keep the run going.",
     "description": "Steer a hole through a low-poly city and swallow everything smaller than you, from cones to skyscrapers. A 3D incremental game built with three.js.",
     "genre": "Simulation",
     "tags": [
-      "3d",
       "incremental",
-      "city",
-      "three.js"
+      "3d",
+      "swallowing",
+      "upgrade"
     ],
     "repo": "https://github.com/SamadiPour/snack-hole-game",
     "licence": "MIT",
@@ -23258,13 +23012,15 @@
   {
     "slug": "snack-maze",
     "title": "Snack Maze",
-    "pitch": "A free maze game in your browser: wind through the maze, gather the snacks, and don't get cornered",
+    "pitch": "Wind through a maze, pick up the snacks and keep away from the corners. One page, no account, and it plays with a keyboard or a touchscreen.",
     "description": "A free maze game in your browser: wind through the maze, gather the snacks, and don't get cornered. Open source under Unlicense, with a browser build from its own repository.",
     "genre": "Puzzle",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "maze",
+      "collecting",
+      "arcade",
+      "one-page",
+      "open source"
     ],
     "repo": "https://github.com/jesuslovestyler/Snack-maze",
     "licence": "Unlicense",
@@ -23380,13 +23136,15 @@
   {
     "slug": "society-sim",
     "title": "society sim",
-    "pitch": "Play society sim in your browser, straight from its open-source repository.",
-    "description": "Play society sim in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Run a societal simulation and watch the systems react to what you change. The author built it for a 2026 game jam with the theme Machines.",
+    "description": "Run a societal simulation and watch the systems react to what you change. The author built it for the Gamedev.js Jam 2026, where the theme was Machines, and started the core mechanics a week before the jam began.",
     "genre": "Simulation",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "simulation",
+      "society",
+      "systems",
+      "sandbox",
+      "open source"
     ],
     "repo": "https://github.com/hoangkhoaa/society-sim",
     "licence": "MIT",
@@ -23609,7 +23367,7 @@
   {
     "slug": "space-game",
     "title": "Space Game",
-    "pitch": "A js13kGames entry, Space Game",
+    "pitch": "No description from the author yet.",
     "description": "A js13kGames entry, Space Game. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -23649,7 +23407,7 @@
   {
     "slug": "space-glitchy-invaders",
     "title": "Space Glitchy Invaders",
-    "pitch": "Space Glitchy Invaders — a js13kGames 2016 game by @mguinea",
+    "pitch": "No description from the author yet.",
     "description": "Space Glitchy Invaders — a js13kGames 2016 game by @mguinea. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -23813,13 +23571,15 @@
   {
     "slug": "space-tribute",
     "title": "Space Tribute",
-    "pitch": "Space Tribute — a js13kGames 2016 game by @GregPeck",
-    "description": "Space Tribute — a js13kGames 2016 game by @GregPeck. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "pitch": "Shoot your way through waves of oldies in a vertical shoot'em up made for the 2016 js13kGames contest. The author also published a demo outside the jam build.",
+    "description": "Shoot your way through waves of oldies in a vertical shoot'em up made for the 2016 js13kGames contest. The author also published a playable demo outside the jam build.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "shoot-em-up",
+      "arcade",
+      "retro",
+      "vertical",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/space-tribute",
     "licence": "GPL-3.0-only",
@@ -23894,13 +23654,15 @@
   {
     "slug": "spacecadetpinball",
     "title": "SpaceCadetPinball",
-    "pitch": "Reverse engineering of 3D Pinball for Windows – Space Cadet",
-    "description": "Reverse engineering of 3D Pinball for Windows – Space Cadet. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Play 3D Pinball for Windows Space Cadet in the browser. The project is a reverse engineering of the original game, rebuilt to run on modern machines.",
+    "description": "Play 3D Pinball for Windows Space Cadet in the browser. The project reverses the original game so the same tables, flippers and bumpers run on modern machines.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "pinball",
+      "port",
+      "windows",
+      "3d",
+      "open source"
     ],
     "repo": "https://github.com/k4zmu2a/SpaceCadetPinball.git",
     "licence": "MIT",
@@ -23955,13 +23717,14 @@
   {
     "slug": "spacecraft-game",
     "title": "Spacecraft Game",
-    "pitch": "Amazing Spacecraft - Vanilla JS browser game",
-    "description": "Amazing Spacecraft - Vanilla JS browser game. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Keep a spacecraft alive through a journey across space, firing with the space bar and calling thunder with Enter. Plain JavaScript, no build step.",
+    "description": "Keep a spacecraft alive through a journey across space, firing with the space bar and calling thunder with Enter. The whole game is plain JavaScript, and R restarts a run.",
     "genre": "Action",
     "tags": [
-      "action",
-      "short",
-      "space"
+      "space",
+      "shooter",
+      "survival",
+      "arcade"
     ],
     "repo": "https://github.com/danialdezfouli/spacecraft-game",
     "licence": "MIT",
@@ -24242,13 +24005,15 @@
   {
     "slug": "spectrum-sprites",
     "title": "Spectrum Sprites",
-    "pitch": "Spectrum Sprites — a js13kGames 2026 game by @jacktheclown91",
-    "description": "Spectrum Sprites — a js13kGames 2026 game by @jacktheclown91. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Fire turn by turn across destructible rainbow islands with six elemental fighters. Local hotseat, a computer opponent and online matches are all there.",
+    "description": "Fire turn by turn across destructible rainbow islands with a team of six elemental fighters. Local hotseat, a computer opponent and online matches are all there, plus a sea unicorn that joins in once it gets annoyed.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "artillery",
+      "turn-based",
+      "destructible",
+      "multiplayer",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/spectrum-sprites",
     "licence": "MIT",
@@ -24303,13 +24068,15 @@
   {
     "slug": "splitsecond",
     "title": "SplitSecond",
-    "pitch": "2019 GMTK Game Jam submission",
+    "pitch": "Run forward on your own and pick the right action within one second when an obstacle appears. Keyboard, controller and touchscreen all work.",
     "description": "2019 GMTK Game Jam submission. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "platformer",
+      "reaction",
+      "speedrun",
+      "one-second",
+      "open source"
     ],
     "repo": "https://github.com/BenjaminNavarro/SplitSecond",
     "licence": "MIT",
@@ -24448,14 +24215,14 @@
   {
     "slug": "stardust-tycoon",
     "title": "Stardust Tycoon",
-    "pitch": "Mine stardust and watch the numbers go up and stay up.",
+    "pitch": "Mine stardust by clicking, then spend it on auto-miners and click power so the numbers keep rising. A prestige layer resets the run for permanent bonuses.",
     "description": "A cozy idle game about mining stardust and growing a slow, steady set of numbers.",
     "genre": "Idle",
     "tags": [
       "idle",
       "clicker",
-      "cozy",
-      "mining"
+      "mining",
+      "upgrades"
     ],
     "repo": "https://github.com/Noah-Simons/Stardust-Tycoon",
     "licence": "MIT",
@@ -24490,13 +24257,15 @@
   {
     "slug": "stars-exhumed",
     "title": "stars exhumed",
-    "pitch": "Game for Godot Wild Jam #57",
-    "description": "Game for Godot Wild Jam #57. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Rediscover ancient constellations to save Earth, drawing spells as you go. A 3D Godot game with a spellcasting circle and a world to fly around.",
+    "description": "Rediscover ancient constellations to save Earth, drawing spells as you go. A 3D Godot game with a spellcasting circle, a skybox of procedural stars and terrain to cross.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "exploration",
+      "magic",
+      "3d",
+      "constellations",
+      "open source"
     ],
     "repo": "https://github.com/ian-h-chamberlain/stars-exhumed",
     "licence": "MIT",
@@ -24572,7 +24341,7 @@
   {
     "slug": "stay-safe",
     "title": "Stay Safe",
-    "pitch": "A js13kGames entry, Stay Safe",
+    "pitch": "No description from the author yet.",
     "description": "A js13kGames entry, Stay Safe. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -24673,13 +24442,15 @@
   {
     "slug": "still-time",
     "title": "Still Time",
-    "pitch": "Slapjam AI #2 (Speed): top-down action pixel art game where time stops while you stand still, and moves while you move 🕹️",
+    "pitch": "Cross 30 dungeon rooms as a one-hit assassin: stand still and time stops, move and the world runs at your speed. One touch from an enemy ends the run.",
     "description": "Slapjam AI #2 (Speed): top-down action pixel art game where time stops while you stand still, and moves while you move 🕹️. Open source under Apache-2.0, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "stealth",
+      "time-manipulation",
+      "dungeons",
+      "pixel",
+      "open source"
     ],
     "repo": "https://github.com/SandroMaglione/still-time",
     "licence": "Apache-2.0",
@@ -24796,26 +24567,6 @@
     "added": "2026-12-11"
   },
   {
-    "slug": "stud-and-stack",
-    "title": "Stud And Stack",
-    "pitch": "Bilingual parts storefront and interactive Three.js building studio with product filters, variants, a generated parts…",
-    "description": "Bilingual parts storefront and interactive Three.js building studio with product filters, variants, a generated parts…. Open source under GPL-2.0-only, with a browser build from its own repository.",
-    "genre": "Puzzle",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/Steffen-src/stud-and-stack",
-    "licence": "GPL-2.0-only",
-    "playUrl": "https://bauveris.de/en/projects/shops/#stud-stack",
-    "embed": true,
-    "thumbnail": "shots/stud-and-stack.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "sub13",
     "title": "SUB13",
     "pitch": "SUB13 is a lane-racer where you need to keep a high speed by picking up speed boost power-ups",
@@ -24899,14 +24650,14 @@
   {
     "slug": "sudoku",
     "title": "Sudoku",
-    "pitch": "Fill a 9x9 grid so every row, column and box holds 1 to 9.",
+    "pitch": "Pick a difficulty by the hardest technique a board needs, not by its clues. Each puzzle is graded by solving it without guessing, and its seed rebuilds it.",
     "description": "A dependency-free Sudoku game with a Spanish interface, instant checking and a GitHub Pages build.",
     "genre": "Puzzle",
     "tags": [
       "sudoku",
-      "numbers",
       "logic",
-      "grid"
+      "grid",
+      "procedural"
     ],
     "repo": "https://github.com/diegovalenzuelaiturra/sudoku",
     "licence": "MIT",
@@ -25003,14 +24754,14 @@
   {
     "slug": "super-bash-folds",
     "title": "Super Bash Folds",
-    "pitch": "A fast platform fighter you can add fighters to.",
+    "pitch": "Fight on a platform stage with shields, rolls, grabs and items, against the CPU or friends. Fighters and stages are packs, so new ones join without code work.",
     "description": "An open-source platform fighter for the browser. Fighters and stages are self-contained packs you can add to the game.",
     "genre": "Action",
     "tags": [
       "fighting",
-      "platform fighter",
-      "mods",
-      "multiplayer"
+      "platform-fighter",
+      "multiplayer",
+      "mods"
     ],
     "repo": "https://github.com/blancmathis/Super_Bash_Folds",
     "licence": "MIT",
@@ -25314,7 +25065,7 @@
   {
     "slug": "suupaa-yunikoon",
     "title": "Suupaa Yunikoon",
-    "pitch": "SUUPAA YUNIKOON — a js13kGames 2026 game by @wololoa",
+    "pitch": "No description from the author yet.",
     "description": "SUUPAA YUNIKOON — a js13kGames 2026 game by @wololoa. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -25460,14 +25211,14 @@
   {
     "slug": "tang-soo-do",
     "title": "Tang-Soo Do",
-    "pitch": "Trade blows in a one-on-one fighter demo.",
+    "pitch": "Fight one opponent in a small one-on-one match with two fighters and sprite art. The whole demo came out of a low-code builder rather than hand-written code.",
     "description": "A demo 1v1 fighting game made with Spritulus.",
     "genre": "Action",
     "tags": [
       "fighting",
       "1v1",
       "demo",
-      "sprites"
+      "spritulus"
     ],
     "repo": "https://github.com/Spritulus/tang-soo-do",
     "licence": "CC0-1.0",
@@ -25646,13 +25397,15 @@
   {
     "slug": "tet-craft",
     "title": "Tet Craft",
-    "pitch": "A 4Sphere 5D Kleinverse Simulator and P2P Gamified Communication Protocol",
+    "pitch": "Chat with other players over a peer-to-peer link while you explore a simulated fourth dimension. The author calls it a Kleinverse simulator and a chat in one.",
     "description": "A 4Sphere 5D Kleinverse Simulator and P2P Gamified Communication Protocol. Open source under Apache-2.0, with a browser build from its own repository.",
     "genre": "Simulation",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "simulation",
+      "p2p",
+      "chat",
+      "fourth-dimension",
+      "open source"
     ],
     "repo": "https://github.com/ceneezer/Tet-craft",
     "licence": "Apache-2.0",
@@ -25912,7 +25665,7 @@
   {
     "slug": "the-empire-str13ks-back",
     "title": "The Empire Str13ks Back",
-    "pitch": "A js13kGames entry, The Empire Str13ks Back",
+    "pitch": "No description from the author yet.",
     "description": "A js13kGames entry, The Empire Str13ks Back. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -26176,14 +25929,14 @@
   {
     "slug": "the-lost-storm",
     "title": "The Lost Storm",
-    "pitch": "Fight through a three-act action RPG campaign with up to four players.",
+    "pitch": "Fight through three acts of an isometric dark fantasy action RPG, alone or with up to three friends. Build around a blade, a crossbow, a staff or heavy weapons.",
     "description": "A free browser action role-playing game with a three-act story and four-player co-op, built with Three.js and TypeScript.",
     "genre": "RPG",
     "tags": [
       "action-rpg",
       "co-op",
-      "3d",
-      "campaign"
+      "isometric",
+      "loot"
     ],
     "repo": "https://github.com/marginsystems/the-lost-storm",
     "licence": "MIT",
@@ -26380,7 +26133,7 @@
   {
     "slug": "the-unicorns-trial",
     "title": "The Unicorns Trial",
-    "pitch": "The Unicorn's Trial — a js13kGames 2026 game by @loprabbit-tech",
+    "pitch": "No description from the author yet.",
     "description": "The Unicorn's Trial — a js13kGames 2026 game by @loprabbit-tech. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -26421,7 +26174,7 @@
   {
     "slug": "the-unseen-network",
     "title": "The Unseen Network",
-    "pitch": "The Unseen Network — a js13kGames 2020 game by @imscary",
+    "pitch": "No description from the author yet.",
     "description": "The Unseen Network — a js13kGames 2020 game by @imscary. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -26586,14 +26339,15 @@
   {
     "slug": "thehumanbox",
     "title": "The Human Box",
-    "pitch": "A civilisation in a box, inventing itself.",
+    "pitch": "Watch Stone Age tribes invent language, cities and religions across 45 eras, or act as a god with plagues and blessings. The whole sim runs in the browser.",
     "description": "A sandbox about tribes that make their own languages, cultures and wars. Watch them develop from stone tools to something stranger.",
     "genre": "Simulation",
     "tags": [
-      "civilization",
+      "simulation",
       "sandbox",
-      "generated",
-      "experiment"
+      "emergent",
+      "tribes",
+      "god-game"
     ],
     "repo": "https://github.com/1homsi/thehumanbox",
     "licence": "MIT",
@@ -26628,13 +26382,15 @@
   {
     "slug": "they-follow",
     "title": "They Follow",
-    "pitch": "A js13kGames entry, They Follow",
+    "pitch": "Collect artifacts in a dark level and keep away from the ghosts that follow you. You move with the arrow keys, and the ghosts never stop coming.",
     "description": "A js13kGames entry, They Follow. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "horror",
+      "adventure",
+      "ghosts",
+      "collecting",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/they-follow",
     "licence": "MIT",
@@ -26794,13 +26550,15 @@
   {
     "slug": "tic-tac-toe-game",
     "title": "Tic Tac Toe Game",
-    "pitch": "Play Tic Tac Toe Game in your browser, straight from its open-source repository.",
+    "pitch": "Play three in a row on a neon board with two players at one screen, a running scoreboard and an undo for every move. Mystery mode hides moves to make it harder.",
     "description": "Play Tic Tac Toe Game in your browser, straight from its open-source repository.. Open source under CC0-1.0, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "tic-tac-toe",
+      "local-multiplayer",
+      "neon",
+      "board",
+      "open source"
     ],
     "repo": "https://github.com/girishlade111/Tic-Tac-Toe-game",
     "licence": "CC0-1.0",
@@ -26855,13 +26613,15 @@
   {
     "slug": "tilescollector",
     "title": "tilesCollector",
-    "pitch": "A minimalist puzzle game for Ludum Dare 58 (theme: *Collector*)",
+    "pitch": "Place coloured tiles in rows and grids so each neighbour makes a different pair. It starts with two colours in one line and grows to four on a 2D board.",
     "description": "A minimalist puzzle game for Ludum Dare 58 (theme: *Collector*). Open source under MIT, with a browser build from its own repository.",
     "genre": "Puzzle",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "tiles",
+      "puzzle",
+      "patterns",
+      "daily",
+      "open source"
     ],
     "repo": "https://github.com/dhmmasson/tilesCollector",
     "licence": "MIT",
@@ -26875,13 +26635,15 @@
   {
     "slug": "tim-e-scape",
     "title": "Tim E Scape",
-    "pitch": "Submission for gamedevjs jam 2023",
+    "pitch": "Guide a blob through a maze to a portal before the bomb timer runs out. A small maze game made for the 2023 Game Dev JS jam, with one maze and one countdown.",
     "description": "Submission for gamedevjs jam 2023. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "maze",
+      "timer",
+      "escape",
+      "blob",
+      "open source"
     ],
     "repo": "https://github.com/BitBrigade/Tim-E-Scape",
     "licence": "GPL-3.0-only",
@@ -27037,13 +26799,15 @@
   {
     "slug": "toontown-anywhere",
     "title": "Toontown Anywhere",
-    "pitch": "Play Toontown on iPhone, iPad, Android and PC: free, in your browser",
+    "pitch": "Play the fan-made Toontown server in a browser on a phone or a PC. It runs the open Toontown code with Python on WebAssembly and installs to a home screen.",
     "description": "Play Toontown on iPhone, iPad, Android and PC: free, in your browser. Open source under BSD-3-Clause, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "mmo",
+      "toontown",
+      "fan-made",
+      "mobile",
+      "open source"
     ],
     "repo": "https://github.com/lPuffyy/toontown-anywhere",
     "licence": "BSD-3-Clause",
@@ -27057,13 +26821,15 @@
   {
     "slug": "totes-signal",
     "title": "Totes Signal",
-    "pitch": "Co-op zombie shooter in the browser, rebuilt for phones",
+    "pitch": "Shoot zombies with friends in the browser, on a phone or a desktop. A fork of Nazi Zombies: Portable with touch controls and a mobile settings screen.",
     "description": "Co-op zombie shooter in the browser, rebuilt for phones. Open source under GPL-2.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "zombies",
+      "co-op",
+      "shooter",
+      "mobile",
+      "open source"
     ],
     "repo": "https://github.com/nebulausername/totes-signal",
     "licence": "GPL-2.0-only",
@@ -27077,13 +26843,15 @@
   {
     "slug": "touchdown-run",
     "title": "Touchdown Run",
-    "pitch": "A free football game in your browser: dodge the defense and run it all the way in for six",
+    "pitch": "Take the ball and run it in for six, dodging the defence on the way. A one-page football game you play with a keyboard or a touch screen.",
     "description": "A free football game in your browser: dodge the defense and run it all the way in for six. Open source under Unlicense, with a browser build from its own repository.",
     "genre": "Platformer",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "football",
+      "running",
+      "arcade",
+      "sport",
+      "open source"
     ],
     "repo": "https://github.com/jesuslovestyler/Touchdown-run",
     "licence": "Unlicense",
@@ -27097,7 +26865,7 @@
   {
     "slug": "tow-escape",
     "title": "tow escape",
-    "pitch": "Little Godot game made overnight for the GMTK Game Jam 2021",
+    "pitch": "No description from the author yet.",
     "description": "Little Godot game made overnight for the GMTK Game Jam 2021. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -27511,13 +27279,15 @@
   {
     "slug": "tunnel-trouble",
     "title": "Tunnel Trouble",
-    "pitch": "A free arcade game in your browser: thread your way through the tunnel — fast walls, tight gaps",
+    "pitch": "Steer through a tunnel of fast walls and tight gaps without drifting into them. An arcade run that ends the moment you touch the side.",
     "description": "A free arcade game in your browser: thread your way through the tunnel — fast walls, tight gaps. Open source under Unlicense, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "tunnel",
+      "reflex",
+      "arcade",
+      "flying",
+      "open source"
     ],
     "repo": "https://github.com/jesuslovestyler/Tunnel-trouble",
     "licence": "Unlicense",
@@ -27531,13 +27301,15 @@
   {
     "slug": "turkey-cooking-simulator",
     "title": "Turkey Cooking Simulator",
-    "pitch": "Turkey Cooking Simulator - You have been invited to craft the centerpiece of the American thanksgiving dinner, the…",
+    "pitch": "Cook the Thanksgiving turkey in real time, add stuffing and frills, then face your future in-laws. A short comedy cooking game where the bird is the whole job.",
     "description": "Turkey Cooking Simulator - You have been invited to craft the centerpiece of the American thanksgiving dinner, the…. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Simulation",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "cooking",
+      "turkey",
+      "comedy",
+      "timer",
+      "open source"
     ],
     "repo": "https://github.com/fernjager/game-off-2013",
     "licence": "GPL-3.0-only",
@@ -27551,13 +27323,15 @@
   {
     "slug": "turnometry",
     "title": "Turnometry",
-    "pitch": "Turnometry — a js13kGames 2015 game by @AmaanC & @mikedidthis",
+    "pitch": "Dodge blocks that come at you from every side and keep clear of the walls. The author says the game reminds people of Super Hexagon.",
     "description": "Turnometry — a js13kGames 2015 game by @AmaanC & @mikedidthis. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "dodging",
+      "reflex",
+      "arcade",
+      "hexagon",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/turnometry",
     "licence": "MIT",
@@ -27694,13 +27468,15 @@
   {
     "slug": "u6sr6s",
     "title": "U6sr6s",
-    "pitch": "U6S+R6S — a js13kGames 2026 game by @kruffin",
+    "pitch": "Break the unicorns out of their cages and bring colour back to the planet. Each one you free fires at the boss, and missiles or a high jump open the way.",
     "description": "U6S+R6S — a js13kGames 2026 game by @kruffin. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "platformer",
+      "unicorns",
+      "boss-fight",
+      "upgrades",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/u6sr6s",
     "licence": "GPL-3.0-only",
@@ -27798,13 +27574,15 @@
   {
     "slug": "underglass",
     "title": "Underglass",
-    "pitch": "Experimental React layer that renders real HTML controls through WebGPU via Chrome's HTML-in-Canvas API, for GPU motio…",
+    "pitch": "Draw real React controls through WebGPU while inputs, focus and forms keep working. A rendering layer for a user interface, not a playable game.",
     "description": "Experimental React layer that renders real HTML controls through WebGPU via Chrome's HTML-in-Canvas API, for GPU motio…. Open source under Apache-2.0, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "rendering",
+      "webgpu",
+      "react",
+      "ui",
+      "open source"
     ],
     "repo": "https://github.com/RaananW/underglass",
     "licence": "Apache-2.0",
@@ -27818,14 +27596,14 @@
   {
     "slug": "unfinished-hand",
     "title": "The Unfinished Hand",
-    "pitch": "A pencil-sketched 3D world you can walk around.",
+    "pitch": "Walk a world drawn in pencil as one of six classes, in a shared online world with dungeons, rifts and quests. The author runs one live demo with no shop or ads.",
     "description": "An MMO-lite RPG drawn entirely as pencil sketch, with a Rust simulation compiled to WebAssembly. Explore, meet other players and pick up quests.",
     "genre": "RPG",
     "tags": [
-      "hand drawn",
-      "3d",
+      "action-rpg",
       "mmo",
-      "exploration"
+      "hand-drawn",
+      "classes"
     ],
     "repo": "https://github.com/dongnguyenvie/the-unfinished-hand-online",
     "licence": "MIT",
@@ -27839,13 +27617,15 @@
   {
     "slug": "unicorn-castle-defense",
     "title": "Unicorn Castle Defense",
-    "pitch": "Unicorn Castle Defense — a js13kGames 2026 game by @HiroshiITO-personal",
+    "pitch": "Build enchanted towers around a unicorn castle and hold off waves of colourful creatures. The towers combine their abilities, and boss waves test the line.",
     "description": "Unicorn Castle Defense — a js13kGames 2026 game by @HiroshiITO-personal. Open source under MIT, with a browser build from its own repository.",
     "genre": "Strategy",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "tower-defence",
+      "unicorns",
+      "waves",
+      "fantasy",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unicorn-castle-defense",
     "licence": "MIT",
@@ -27859,13 +27639,15 @@
   {
     "slug": "unicorn-escape",
     "title": "Unicorn Escape",
-    "pitch": "Unicorn Escape — a js13kGames 2026 game by @BinaryMoon",
-    "description": "Unicorn Escape — a js13kGames 2026 game by @BinaryMoon. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Explore a cave as a unicorn and find the missing colours of the rainbow. Each colour unlocks an ability that opens the way back to the surface.",
+    "description": "Explore a cave as a unicorn and find the missing colours of the rainbow. Each colour you recover unlocks an ability that helps you reach the surface, and the whole game fits in thirteen kilobytes.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "metroidvania",
+      "exploration",
+      "unicorn",
+      "abilities",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unicorn-escape",
     "licence": "MIT",
@@ -27879,13 +27661,15 @@
   {
     "slug": "unicorn-kingdoms",
     "title": "Unicorn Kingdoms",
-    "pitch": "Unicorn Kingdoms — a js13kGames 2026 game by @psema4",
+    "pitch": "Visit three places on each kingdom map and win a gem round by lining up unicorns. Clear the map and a harder kingdom takes its place.",
     "description": "Unicorn Kingdoms — a js13kGames 2026 game by @psema4. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "matching",
+      "overworld",
+      "unicorn",
+      "puzzle",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unicorn-kingdoms",
     "licence": "MIT",
@@ -27899,13 +27683,15 @@
   {
     "slug": "unicorn-rescue",
     "title": "Unicorn Rescue",
-    "pitch": "Unicorn Rescue — a js13kGames 2026 game by @LazyLuigi",
-    "description": "Unicorn Rescue — a js13kGames 2026 game by @LazyLuigi. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Fly a fighter up through the clouds to free 43 caged unicorns from steam-powered goblins. A pastel vertical shooter with a fortress at the top.",
+    "description": "Fly a fighter up through the clouds to free 43 caged unicorns from steam-powered goblins. The run ends at their flying fortress, and the briefing plays before each descent.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "shoot-em-up",
+      "vertical",
+      "unicorn",
+      "rescue",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unicorn-rescue",
     "licence": "MIT",
@@ -27939,13 +27725,15 @@
   {
     "slug": "unicorn-stampede",
     "title": "Unicorn Stampede",
-    "pitch": "Unicorn Stampede — a js13kGames 2026 game by @sidhulyalkar",
+    "pitch": "Guide one unicorn while the rest of the herd follows your route and wanders off. Break the town landmarks, then gather the herd at the hall.",
     "description": "Unicorn Stampede — a js13kGames 2026 game by @sidhulyalkar. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "herd",
+      "strategy",
+      "unicorn",
+      "destruction",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unicorn-stampede",
     "licence": "MIT",
@@ -27959,7 +27747,7 @@
   {
     "slug": "unicorn-storm",
     "title": "Unicorn Storm",
-    "pitch": "Unicorn Storm — a js13kGames 2026 game by @mtmckenna",
+    "pitch": "No description from the author yet.",
     "description": "Unicorn Storm — a js13kGames 2026 game by @mtmckenna. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -27979,13 +27767,15 @@
   {
     "slug": "unicorn-tycoon",
     "title": "Unicorn Tycoon",
-    "pitch": "Unicorn Tycoon — a js13kGames 2026 game by @Naeliah",
+    "pitch": "Tap the unicorn, pick a building and she trots across the meadow to raise it herself. Thirteen days to make the happiest park before the parade.",
     "description": "Unicorn Tycoon — a js13kGames 2026 game by @Naeliah. Open source under MIT, with a browser build from its own repository.",
     "genre": "Simulation",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "park-management",
+      "isometric",
+      "unicorn",
+      "building",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unicorn-tycoon",
     "licence": "MIT",
@@ -27999,13 +27789,15 @@
   {
     "slug": "unicorn-vr-missions",
     "title": "Unicorn VR Missions",
-    "pitch": "Unicorn VR Missions — a js13kGames 2026 game by @PaulRichez",
+    "pitch": "Sneak a unicorn across thirteen floating platforms past hunters on fixed rounds. Take the key, reach the exit unseen, and each sighting costs colour.",
     "description": "Unicorn VR Missions — a js13kGames 2026 game by @PaulRichez. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "stealth",
+      "unicorn",
+      "platforms",
+      "sneaking",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unicorn-vr-missions",
     "licence": "MIT",
@@ -28019,13 +27811,15 @@
   {
     "slug": "unicorn-vs-nightmares",
     "title": "Unicorn VS Nightmares",
-    "pitch": "Unicorn vs Nightmares — a js13kGames 2026 game by @Radrael",
+    "pitch": "Draw a line from your unicorn to the monster's castle and keep it joined to your own. Eight boards make one night, and you must win all of them.",
     "description": "Unicorn vs Nightmares — a js13kGames 2026 game by @Radrael. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "board-game",
+      "lines",
+      "unicorn",
+      "puzzle",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unicorn-vs-nightmares",
     "licence": "MIT",
@@ -28079,13 +27873,15 @@
   {
     "slug": "unirush",
     "title": "Unirush",
-    "pitch": "UniRush — a js13kGames 2026 game by @Rubikou",
+    "pitch": "Play snake as a unicorn and eat the colours in rainbow order to put them back in the world. The order is the puzzle, across seven worlds.",
     "description": "UniRush — a js13kGames 2026 game by @Rubikou. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "snake",
+      "colour",
+      "unicorn",
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/unirush",
     "licence": "MIT",
@@ -28222,14 +28018,15 @@
   {
     "slug": "vackrooms",
     "title": "Vackrooms",
-    "pitch": "Walk an endless backrooms corridor recorded on a damaged tape.",
+    "pitch": "Walk an endless office maze as a damaged VHS tape from 1994. Something in the poolrooms stalks you, freezes when watched and runs when you do.",
     "description": "A first-person backrooms game in the browser, presented as a grainy VHS recording.",
     "genre": "Action",
     "tags": [
       "horror",
       "first-person",
+      "backrooms",
       "vhs",
-      "3d"
+      "procedural"
     ],
     "repo": "https://github.com/pablostanley/vackrooms",
     "licence": "MIT",
@@ -28513,13 +28310,15 @@
   {
     "slug": "wahoo",
     "title": "Wahoo",
-    "pitch": "Wahoo Board Game, on the web",
+    "pitch": "Race two teams of bunnies around a board and into their safe burrows, stomping anyone in the way. Play hot seat, CPU or a room code with friends.",
     "description": "Wahoo Board Game, on the web. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Board & Cards",
     "tags": [
-      "pixi.js",
-      "open source",
-      "browser"
+      "board-game",
+      "racing",
+      "multiplayer",
+      "bunnies",
+      "open source"
     ],
     "repo": "https://github.com/RobLoach/wahoo",
     "licence": "GPL-3.0-only",
@@ -28554,13 +28353,15 @@
   {
     "slug": "wallnuss",
     "title": "Wallnuss",
-    "pitch": "Play Wallnuss in your browser, straight from its open-source repository.",
+    "pitch": "Roll a giant walnut through the streets and decide whether to collect everything or nothing at all. A one-day prototype about mass collecting.",
     "description": "Play Wallnuss in your browser, straight from its open-source repository.. Open source under Apache-2.0, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "littlejsengine",
-      "open source",
-      "browser"
+      "rolling",
+      "collecting",
+      "walnut",
+      "arcade",
+      "open source"
     ],
     "repo": "https://github.com/we-art-o-nauts/wallnuss",
     "licence": "Apache-2.0",
@@ -28574,13 +28375,15 @@
   {
     "slug": "wamvg-lastminslimesesh",
     "title": "WaMVG LastMinSlimeSesh",
-    "pitch": "A Godot game made in 48 hours for the 2023 GMTK Game Jam",
+    "pitch": "Send slimes to stop the adventurers before they reach the dragon, since the heroes cannot do the job. A 48 hour Godot game from the 2023 GMTK jam.",
     "description": "A Godot game made in 48 hours for the 2023 GMTK Game Jam. Open source under GPL-3.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "strategy",
+      "slimes",
+      "fantasy",
+      "godot",
+      "open source"
     ],
     "repo": "https://github.com/BOBtheman2000/WaMVG-LastMinSlimeSesh",
     "licence": "GPL-3.0-only",
@@ -28864,13 +28667,15 @@
   {
     "slug": "wheelie",
     "title": "Wheelie",
-    "pitch": "Wheelie! — an unofficial fan-made web port of Gravity Defied, the classic J2ME trial racing game. Mods, replays and sh…",
+    "pitch": "Ride a trial bike over the tracks of Gravity Defied, with the original physics and menus ported from the Android remaster. All the leagues and medals are here.",
     "description": "Wheelie! — an unofficial fan-made web port of Gravity Defied, the classic J2ME trial racing game. Mods, replays and sh…. Open source under GPL-2.0-only, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "trials",
+      "motorbike",
+      "physics",
+      "retro",
+      "open source"
     ],
     "repo": "https://github.com/MihailPreis/Wheelie",
     "licence": "GPL-2.0-only",
@@ -28966,7 +28771,7 @@
   {
     "slug": "who-would-you-choose",
     "title": "Who Would You Choose",
-    "pitch": "Who would you choose ?",
+    "pitch": "No description from the author yet.",
     "description": "Who would you choose ?. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -29361,12 +29166,12 @@
   {
     "slug": "xotrix",
     "title": "XOTrix",
-    "pitch": "Tic-tac-toe with a tunable AI.",
+    "pitch": "Play noughts and crosses against a minimax opponent you can weaken or sharpen. It keeps local statistics and can replay a finished match.",
     "description": "Play noughts and crosses against a minimax opponent you can weaken or sharpen. Keeps local stats and can replay a finished game.",
     "genre": "Board & Cards",
     "tags": [
-      "tic tac toe",
-      "ai",
+      "tic-tac-toe",
+      "minimax",
       "board",
       "quick"
     ],
@@ -29424,13 +29229,15 @@
   {
     "slug": "yet-another-doom-clone",
     "title": "Yet Another Doom Clone",
-    "pitch": "A js13kGames entry, Yet Another Doom Clone",
-    "description": "A js13kGames entry, Yet Another Doom Clone. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "pitch": "Walk a small Doom level rendered in WebGL, packed into thirteen kilobytes of JavaScript. The author wrote up how it fits, and a map editor ships with it.",
+    "description": "Walk a small Doom level rendered in WebGL, packed into thirteen kilobytes of JavaScript. The author wrote up how the level fits, and the repository also opens a developer view with a map editor and frame statistics.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "first-person",
+      "shooter",
+      "doom",
+      "webgl",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/yet-another-doom-clone",
     "licence": "GPL-3.0-only",
@@ -29630,13 +29437,14 @@
   {
     "slug": "zigclimb-reborn",
     "title": "Zigclimb Reborn",
-    "pitch": "A js13kGames entry, Zigclimb Reborn",
-    "description": "A js13kGames entry, Zigclimb Reborn. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Climb with the numpad and squeeze through gaps that the normal cursor keys cannot reach. A small climbing game from js13kGames 2020.",
+    "description": "Climb with the numpad and squeeze through gaps that the normal cursor keys cannot reach. The game comes from js13kGames 2020, and a zip of the build is on the release page.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "climbing",
+      "keyboard",
+      "skill",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/zigclimb-reborn",
     "licence": "MIT",
@@ -29691,13 +29499,15 @@
   {
     "slug": "zombusters",
     "title": "Zombusters",
-    "pitch": "🕹️ A retro style zombies shooter with cool isometric pixel art for Windows and MacOS",
+    "pitch": "Shoot through hordes of zombies in an isometric view across ten maps with four characters. Weapons and power-ups vary, and scores go to a leaderboard.",
     "description": "🕹️ A retro style zombies shooter with cool isometric pixel art for Windows and MacOS. Open source under Apache-2.0, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "zombies",
+      "isometric",
+      "shooter",
+      "survival",
+      "open source"
     ],
     "repo": "https://github.com/retrowax/Zombusters",
     "licence": "Apache-2.0",

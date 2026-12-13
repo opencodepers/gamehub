@@ -1,0 +1,462 @@
+[
+ {
+  "slug": "biralo",
+  "title": "Biralo",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Biralo — a js13kGames 2025 game by @smiley405",
+  "description": "Biralo — a js13kGames 2025 game by @smiley405. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Biralo - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Biralo • This is a game-jam entry for js13kgames 2025. Theme: Black Cat •   •  Description : Meow... Meow, Meow.... Meow, Meow Meow..     •  Tools Used: :  GrafX2 - Arts and Animation,  spritesheet-viewer - for playing animation and exporting spritesheet,  Ogmo-Editor-3 - level design,  Neovim - Text Editor, •  How to test and run the game: :  1. Clone this repository  2. Install packages: open the terminal and run: npm i  3. Run the game: open the terminal and run: npm run dev  4. To build the game: open the terminal and run: npm run build:max  5. The built game will be inside the /dist directory   6. Requires installation of advzip for the build command •  How to edit and export images: :  Goto here •  Screenshots :"
+ },
+ {
+  "slug": "black-cat-detective-agency",
+  "title": "Black Cat Detective Agency",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "You’re a detective at the Black Cat Detective Agency: don’t even think about crossing us!",
+  "description": "You’re a detective at the Black Cat Detective Agency: don’t even think about crossing us!. js13kGames 2025, by Sarah Hubschman. Open source under MIT.",
+  "pageTitle": "Black Cat Detective Agency - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "This is where my project will be! :) I'll organize this and make it more official later! • My Process Not much to write because I'm literally going through it currently! • Running and Zipping To run this on port 8080, just do npm run dev . To zip, run npm run zip . I'll add more info here later!  • Resources I'll compile all the resources I'm using here!  - https://webglfundamentals.org/ is basically my bible for this - The amazing Frank Force/KilledByAPixel's js13k branch of LittleJS https://github.com/KilledByAPixel/LittleJS/tree/js13k for the build process! - I will also use https://github.com/KilledByAPixel/JSONCrush and https://github.com/KilledByAPixel/ZzFX when I get there! - I'm using https://github.com/greggman/webgl-lint for linting! - https://developer.mozilla.org/en-US/play?uuid=55a1f0bd-e51c-4cc8-ba02-800acc3f6a56&state=RYzBCsIwEER%2FJcypQqhV8NKaHhQPXvWaS0nWtpKmYFZpEf9d0hZ6G"
+ },
+ {
+  "slug": "black-cat-on-a-hot-tin-roof",
+  "title": "Black Cat ON A Hot Tin Roof",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Black Cat on a Hot Tin Roof — a js13kGames 2025 game by @tricsi",
+  "description": "Black Cat on a Hot Tin Roof — a js13kGames 2025 game by @tricsi. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Black Cat on a Hot Tin Roof - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Black Cat on a Hot Tin Roof Black Bird and his gang captured Kitty. Black Cat has only one minute left to save her. The roof is full of dangers and getting hot. Run till the end and catch Black Bird! • TIPS - Clear obstacles and earn points. - You can clear the spikes from the side. - Attack the birds from above. - Unlock Black Cat's super power. • CONTROLS - CLICK or press SPACE to jump. - Hold the button for bigger jumps. - Press the button in mid air to double jump. • [[PLAY]](https://tricsi.github.io/blackcat/build/)"
+ },
+ {
+  "slug": "black-cat-potions",
+  "title": "Black Cat Potions",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Black Cat Potions — a js13kGames 2025 game by @sebadorn",
+  "description": "Black Cat Potions — a js13kGames 2025 game by @sebadorn. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Black Cat Potions - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "js13k 2025: Black Cat Potions •   • Entry for the js13k competition of 2025.  Theme: Black Cat  • Description • The Black Cat Potions store just opened! • Figure out how to brew potions to fulfill the incoming orders.  Do well and you unlock new ingredients resulting in new kinds of orders.  But don't make too many mistakes or you can close your store. • Controls •  Mouse to point & click  [Esc] to pause • Resources •  \"Kitten meow\" audio by AlexMurphy53  ZzFX – Zuper Zmall Zound Zynth"
+ },
+ {
+  "slug": "black-cat-survivor",
+  "title": "Black Cat Survivor",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Black Cat Survivor — a js13kGames 2025 game by @kruffin & J",
+  "description": "Black Cat Survivor — a js13kGames 2025 game by @kruffin & J. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Black Cat Survivor - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Black Cat Survivor • Introduction • Your boss, Catniss, threw you in the woods and \"encouraged\" you to collect gems from stray cats and their buddies. The more gems you collect, the more help she'll give you. However, you don't get to choose the kind of help she gives. Get the pink gem from Big Black Cat before she'll save you. She's also hidden some catnip on you that attracts them to you; the effect gets stronger over time. Don't let them touch you; they scratch. • Note: While a higher score is better for your boss; a lower score shows more skill. • Controls •  wasd or arrow keys for movement.  space to restart after death/win.  'm' key to mute/unmute the background music. • Items •  Pew Pew - Standard pea shooter; basic weapon against pesky cats.  Lightning Bounce - Jumps to nearby cats on hit.  Flame Shield - Spinning flames for area protection.  Magnet - Pulls nearby experience gems"
+ },
+ {
+  "slug": "blackcathacker",
+  "title": "Blackcathacker",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "BlackCat_Hacker — a js13kGames 2025 game by @Beanminchild",
+  "description": "BlackCat_Hacker — a js13kGames 2025 game by @Beanminchild. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "BlackCat_Hacker - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "BlackCat Hacker Game for 2025 js13k game jam.  • BlackCat Hacker is a mini stealth platformer where you play as Script, an aspiring hacker trying to become the best the world has ever seen.  • Only problem is... shes a cat and can only use the computer when her owner doesnt know shes there.  • Guide Script to the computer and ship as much malicous code as you can before the work day is over, (good programmers dont work unpaid overtime) or you are caught using the computer by your owner! • How to play Use the left and right arrow keys to move around your owners desk and the up arrow key to jump on the shelves. • When in front of the computer spam all the letter keys on you keyboard with your paws to commit as much malicious code as you can before your owner comes back to the computer! • When your owner is at the computer not only can Script not use it, but her owner will also start undoin"
+ },
+ {
+  "slug": "brain-training-app",
+  "title": "Brain Training",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "brain",
+   "memory",
+   "quiz",
+   "drills"
+  ],
+  "pitch": "Run quick memory and number drills to warm up your brain.",
+  "description": "A brain training game built with React and Vite and published on Cloudflare Pages.",
+  "pageTitle": "Brain Training - Dual N-Back",
+  "metaDesc": "",
+  "readme": "Brain Training App • Dual N-Back brain training game built with React and Cloudflare Pages. • Match the current stimulus against the one shown N steps back — visual, audio, or both. Stats and history track your progress. • Stack • - React 18 + Vite - Express (local dev server) - Cloudflare Pages / Workers ( functions/api/tts.js — Google TTS proxy for voice cues) • Getting Started •   • Deploy (Cloudflare Pages) •   • License • MIT"
+ },
+ {
+  "slug": "byte-armada",
+  "title": "Byte Armada",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2025,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "fleet",
+   "js13k",
+   "jam",
+   "small"
+  ],
+  "pitch": "Command a small fleet in a 2025 jam game.",
+  "description": "A js13kGames 2025 entry by Bacione, built for the competition and played in the browser.",
+  "pageTitle": "Byte Armada | js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Play  •   •  Byte Armada is a real-time-tactics 🚀 game • --- Modes: single and multiplayer • - 🚀🤖 - click intro  - 🚀🚀 - long-press intro and scan each other's 📱 (Android Chrome on same wifi) • --- • 🥅 Objective: get a 🚀 to the other side. • --- • 🎮 Controls • To create a 🚀, click 🚨 TWO 🚨 of the five zones: • - Your first click determines the 🚀 horizontal position and speed  - Your second click determines the 🔫 range  - For example, to create a fast 🚀 in the lower-right, click upper-right  •  With 5 zones for 🎚️ speed and 🎚️ range, there are 25 possible 🚀 configurations  • 🚀 higher speed = less health  🔫 higher range = less damage  • ⚙️ The default level is 13, but you can change it manually if you like  • --- • 📚 Post-Mortem • 💡 Inspiration • Age of Empires was my inspiration. I aimed to create a real-time tactics space shooter that emphasizes strategic decision-mak"
+ },
+ {
+  "slug": "cat-apult",
+  "title": "Cat-apult",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "Zlib",
+  "tags": [
+   "cats",
+   "physics",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "Launch cats from a catapult and hit the target.",
+  "description": "A js13k 2025 entry about a catapult and its cats. Aim, fire and try to land the shot.",
+  "pageTitle": "Cat-apult - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Cat-apult # • A js13k game jam entry 2025 • Theme: Black Cat • You can play the game at: https://labrat.mobi/games/catapult/ • Game developed using: karlib • Requirements • - Node.js LTS • Local Developement •   • Packing for js13k • - Run npm run build:js13k , to build game and create dist.zip for distribution • Run in native (opengl/metal/vulkan) env with skia-canvas •"
+ },
+ {
+  "slug": "cat-astrophe",
+  "title": "Cat-astrophe",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Welcome to Cat-astrophe!",
+  "description": "Welcome to Cat-astrophe!. js13kGames 2025, by Filip Paulů. Open source under ISC.",
+  "pageTitle": "Cat-astrophe - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Cat-astrophe! 🐈‍⬛🍬 •   • A small game of skill, luck, and lots of sugar. Guide your hero to their sweet reward, but be warned: a very unlucky black cat is on the prowl. Cross its path, and you'll trigger a \"Cat-astrophe\" – a series of ridiculous, randomly generated unfortunate events. • The Js13kGames Challenge • This project was built for the js13kGames competition, a coding competition where the entire game must fit within a  13-kilobyte zip file. • This was also a personal weekend challenge for me. The code was written with passion and speed, which is a nice way of saying please don't judge its quality too harshly! 😉 • Tech Stack & Assets • - Pure Vanilla JS: The entire game is written in plain TypeScript. No  libraries, no frameworks, just me against the world. • - Self-Made Assets: I'm not a graphic designer or a musician, but I created  all the visual and audio assets myself. Th"
+ },
+ {
+  "slug": "cat-mouse-hunt",
+  "title": "Cat Mouse Hunt",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Cat & Mouse Hunt — a js13kGames 2025 game by @AndrewKasper",
+  "description": "Cat & Mouse Hunt — a js13kGames 2025 game by @AndrewKasper. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Cat &amp; Mouse Hunt - js13kGames 2025",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "cat-rooftop-adventure",
+  "title": "Cat Rooftop Adventure",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Cat Rooftop Adventure — a js13kGames 2025 game by @FPSVlad",
+  "description": "Cat Rooftop Adventure — a js13kGames 2025 game by @FPSVlad. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Cat Rooftop Adventure - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Cat-Rooftop-Adventure-13kb This game 13kb! In \"Cat Rooftop Adventure,\" you need to help the cat climb as high as possible across the rooftops!"
+ },
+ {
+  "slug": "cat-shooter",
+  "title": "Cat Shooter",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "horror",
+   "3d",
+   "shooter",
+   "js13k"
+  ],
+  "pitch": "Shoot your way through catacombs as a cat.",
+  "description": "A tiny 3D horror shooter made for js13kGames 2025, with a director's cut that adds levels and weapons.",
+  "pageTitle": "Cat Shooter Ritual Catacombs — Director's Cut Version 05.10.2025",
+  "metaDesc": "",
+  "readme": "Cat Shooter: Ritual Catacombs — Director's Cut Version  • A tiny 3D horror-shooter in cursed catacombs. Collect glowing shards, open runic doors, survive the ritual of nine lives. Beware — don’t stare too long into the eyes. •  Controls:  •  WASD / Right Mouse — move  Mouse — look around  Left Mouse — shoot  Esc — unlock cursor • --- • Enemies •  Black Cats – charge when their eyes flare red.  White Wraiths – split shadows that orbit and drain you if you stare.  Turret Idols – stone sentinels shooting cursed orbs.  Boss Avatar – nine lives, glowing eyes, fills the chamber with orbs. • Items •  Shards (green) – collect to open ritual doors.  Hearts (cyan) – restore your health.  Orbs (magenta) – hostile projectiles, avoid or shoot.  Runic Doors – sealed until enough shards are gathered. • --- • Media • Gameplay video   • Preview images     • Links  Making of: Short and polished notes on h"
+ },
+ {
+  "slug": "cat-shooter-ritual-catacombs",
+  "title": "Cat Shooter Ritual Catacombs",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Cat Shooter Ritual Catacombs — a js13kGames 2025 game by @dkozhukhar",
+  "description": "Cat Shooter Ritual Catacombs — a js13kGames 2025 game by @dkozhukhar. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Cat Shooter Ritual Catacombs - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Cat Shooter: Ritual Catacombs  • A tiny 3D horror-shooter in cursed catacombs. Collect glowing shards, open runic doors, survive the ritual of nine lives. Beware — don’t stare too long into the eyes. •  Controls:  •  WASD / Right Mouse — move  Mouse — look around  Left Mouse — shoot  Esc — unlock cursor • --- • Enemies •  Black Cats – charge when their eyes flare red.  White Wraiths – split shadows that orbit and drain you if you stare.  Turret Idols – stone sentinels shooting cursed orbs.  Boss Avatar – nine lives, glowing eyes, fills the chamber with orbs. • Items •  Shards (green) – collect to open ritual doors.  Hearts (cyan) – restore your health.  Orbs (magenta) – hostile projectiles, avoid or shoot.  Runic Doors – sealed until enough shards are gathered."
+ },
+ {
+  "slug": "catapoolt",
+  "title": "Catapoolt",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Catapoolt — a js13kGames 2025 game by @malec-palec",
+  "description": "Catapoolt — a js13kGames 2025 game by @malec-palec. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Catapoolt - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Catapoolt • “Jump. Eat. Grow. Oops.” • Setup • Execute npm i command to install dependencies. • Build • Execute npm run build command to build the game. • Run • Execute npm run preview command to launch it. • Dev • Execute npm run dev command to start dev-server."
+ },
+ {
+  "slug": "catculus",
+  "title": "Catculus",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Catculus puts your maths skills and memory to the test!",
+  "description": "Catculus puts your maths skills and memory to the test!. js13kGames 2025, by Antti Haavikko. Open source under MIT.",
+  "pageTitle": "Catculus - js13kGames 2025",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "civic-nightmare",
+  "title": "Civic Nightmare",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "management",
+   "policy",
+   "satire",
+   "short"
+  ],
+  "pitch": "Run a city that is falling apart around you.",
+  "description": "A short management game about juggling a budget, a council and a public that wants answers. Decisions stack up faster than the money does.",
+  "pageTitle": "Civic Nightmare",
+  "metaDesc": "A 16-bit political satire RPG where power becomes bureaucracy.",
+  "readme": "•  📺 CIVIC NIGHTMARE  •    The Bureaucracy RPG   A surreal political satire about the most dangerous quest of all: renewing a passport.   •           •       •      OpenSourceVideoGames ·  OpenSourceGames ·  Up for Grabs      •                   •               •  Civic Nightmare is a satirical, top-down RPG built in Godot 4.6 that explores the absurdity of modern global governance, corporate dominance, and the digital age. You play as a scrawny, debt-burdened citizen on a desperate quest to renew a passport, crossing high-detail districts where pixel-scale citizens, monumental political caricature, arcade confrontation, and CRT bureaucracy occupy the same collapsing reality. • 🎙️ Interviews & Media • - Power Data News — Civic Nightmare interview (October 2026): Listen on Spotify. A conversation with Bertrand Ond about the game and the ideas behind it. • 🕹️ Game Features • 🚗 The Admi"
+ },
+ {
+  "slug": "clawdia",
+  "title": "Clawdia",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "🐾 Clawdia: The Meanest Cat Around 🐾 Objectives; 🐈‍⬛ You are Clawdia",
+  "description": "🐾 Clawdia: The Meanest Cat Around 🐾 Objectives; 🐈‍⬛ You are Clawdia. js13kGames 2025, by Shauna Lynch. Open source under ISC.",
+  "pageTitle": "Clawdia - js13kGames 2025",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "cosmic-dash-jam-2025",
+  "title": "Cosmic Dash",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "defold",
+   "jam",
+   "arcade",
+   "shooter"
+  ],
+  "pitch": "Fly a small ship through a jam-sized gauntlet of hazards.",
+  "description": "A Defold game jam entry built on a tiny entity-component-system library.",
+  "pageTitle": "Cosmic Dash by Insality",
+  "metaDesc": "Slide through the cosmos. Relax. Discover. Flow.",
+  "readme": "Cosmic Dash #MadeWithDefold Jam 2025 •   •   • Overview • This is the source code of the Cosmic Dash game, which was made for MadeWithDefold Jam 2025. • Play on itch.io: https://insality.itch.io/cosmic-dash • Forum postmortem: https://forum.defold.com/t/cosmic-dash-is-published-madewithdefold-jam-2025/81557 • This game was made with tiny-ecs wrapped in the Decore library. • Project structure •   • Start reading the game from loader.script and game.script files. Start with loader.script to initialize the game, then game.script to create the world and start the game itself. • ECS part • All systems are defined in the system/systems.lua file. • Each system can be split into the following structures: •   • All entities are defined in the entity/entities.lua file. • Each entity can be split into the following structures: •   • License • This project is licensed under the MIT License - see the"
+ },
+ {
+  "slug": "dinner-for-two",
+  "title": "Dinner for Two",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Time to set the table!",
+  "description": "Time to set the table!. js13kGames 2025, by Feenposhleen. Open source under ISC.",
+  "pageTitle": "Dinner for Two - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "js13k25 • Tech • TBD • Bundling • TBD"
+ },
+ {
+  "slug": "drive-mad",
+  "title": "Drive Mad",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "racing",
+   "arcade",
+   "cars",
+   "canvas"
+  ],
+  "pitch": "Race a car through an arcade track at speed.",
+  "description": "A dependency-free arcade racer drawn with canvas and WebGL. It takes keyboard, gamepad and touch input.",
+  "pageTitle": "drive mad",
+  "metaDesc": "",
+  "readme": "DriveMad - High‑Octane Arcade Racing •   •   •   •   •   •     •   •   • --- • DriveMad is a lightweight, arcade‑style HTML5 racing game optimized for short, high‑energy browser play sessions. It is implemented as a static single‑page web app (Canvas/WebGL) with responsive controls and multi‑input support (keyboard, gamepad, touch). • This README is designed to be visitor‑facing and client‑ready: it documents how to play, how to run the project locally, development guidance, project layout, performance notes, and recommended next steps to make the repository impressive to potential clients and employers. • Table of Contents • - Overview - Demo & Media - Key Features - How to Play (Controls) - Quick Local Run (PowerShell) - Development & Build (recommended) - Project Structure - Performance Tips - Contributing & Code Quality - Roadmap & Changelog - License & Contact • Overview • DriveMad "
+ },
+ {
+  "slug": "fate",
+  "title": "Fate",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "fps",
+   "fantasy",
+   "monsters",
+   "3d"
+  ],
+  "pitch": "Fight mythical monsters in a fast first-person shooter.",
+  "description": "A fast first-person shooter set in fantasy places. Each level brings tougher monsters, and the fights get harder as you go.",
+  "pageTitle": "Fate",
+  "metaDesc": "",
+  "readme": "Fate • Fate is a fast-paced first-person shooter where players battle dangerous mythical monsters from an array of unique fantasy environments. As the levels progress the enemies get more capable and more lethal. Can you survive until the end, or was it... Fate. • Fate is a 3D FPS Game Engine built on pure JavaScript. Hunt And Shoot Monsters. Arrow Keys To Move, A & D To Strafe, Gather Pickups, Space To Shoot. Number Keys To Swap Weapons. •    Play This Game    •   •    Report bug   ·  Request feature    • Disclaimer • THIS SOFTWARE IS PROVIDED \"AS IS\" WITHOUT WARRANTY OF ANY KIND. YOU MAY USE THIS SOFTWARE AT YOUR OWN RISK. THE USE OF THIS SOFTWARE IS THE COMPLETE RESPONSIBILITY OF THE END-USER. THE DEVELOPERS ASSUME NO LIABILITY AND ARE NOT RESPONSIBLE FOR ANY MISUSE OR DAMAGE CAUSED BY THIS PROGRAM. • Getting Started • 1. Download   2. Setup A Web Server To Host The Files   3. Copy Th"
+ },
+ {
+  "slug": "feline-fury",
+  "title": "Feline Fury",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Feline Fury — a js13kGames 2025 game by @VincentSkylark",
+  "description": "Feline Fury — a js13kGames 2025 game by @VincentSkylark. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Feline Fury - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Feline Fury • A top-down dodging game where a black cat uses a short-range melee (Z, long cooldown) and bounces cucumbers back at enemies — for js13k 2025. • Story • Embark on a black cat's adventure through the house, battling pesky cucumbers, a relentless robot vacuum, and slippery flippers — all in pursuit of his favorite snack: cookie. • Gameplay • Use the arrow keys to move and press Z to attack. If you hit a cucumber, it will bounce back and strike enemies. • Build and Run • For best compression with google closure compiler, please make sure you have jdk 21 installed (optional) To build the game, run the following command: •   • To run the game in development mode, run the following command: •   • Technologies Used •  Vite  TypeScript  Roadroller  Google Closure Compiler  ECT (Efficient Compression Tool) • Special Thanks •  Rob Louie for his TypeScript js13k template."
+ },
+ {
+  "slug": "freiren-the-funeral",
+  "title": "Frieren: The Funeral",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2025,
+  "licence": "Apache-2.0",
+  "tags": [
+   "rpg",
+   "story",
+   "fan-made",
+   "anime"
+  ],
+  "pitch": "Walk a young mage through a short fan-made role-playing story.",
+  "description": "A fan RPG prototype inspired by Frieren: Beyond Journey's End, built in plain HTML, CSS and JavaScript.",
+  "pageTitle": "Frieren: Beyond Journey's End Online - A Journey Beyond Time",
+  "metaDesc": "",
+  "readme": "Frieren Online - Journey Beyond Time ✨ •    🇯🇵 日本語のドキュメントを表示 (Click to expand)  • フリーレン オンライン - 時を越える旅 (Frieren Online) ✨ •   •  「人間を知るための旅。その旅の終わりに、一体何が待っているのだろう。」  •   •  『葬送のフリーレン』の世界観にインスパイアされた、ファンによる二次創作のブラウザRPGプロトタイプです。  • --- • 🎮 ゲームについて •  Frieren Online - Journey Beyond Time は、HTML / CSS / JavaScript で作られたシンプルなブラウザRPGです。 • プレイヤーは エルフの魔法使い となり、広大な土地を探索し、仲間や敵と出会いながら、終わりのない旅を進めていきます。 • --- • ✨ 主な特徴・機能 • - キャラクター作成 : エルフの魔法使いとして冒険を始めます。 - 広大な世界 : 豊かな森、雪原、砂漠、環境、そして忘れ去られた王都などを旅します。 - ターン制バトル : 『ゾルトラーク（一般攻撃魔法）』などの魔法を駆使して、魔物たちと戦います。 - 街や村 : 宿屋で体力を回復したり、お店や鍛冶屋で装備を強化したりできます。 - 宝箱探し : 各地に隠された宝箱を見つけます。ただし、 ミミック の罠にかかることもあります。 - クエスト管理 : 大陸魔法協会からの試験や、様々な依頼をこなしていきます。 - ボスバトル : 『断頭台のアウラ』に挑み、彼女の服従の魔法『アゼリューゼ』と対決します。 - ダイナミックBGM : タイトル画面、探索、通常戦闘、ボス戦でそれぞれ異なる音楽が流れます。 • --- • 🕹️ 遊び方 • - 移動 : 矢印キー（↑ ↓ ← →） - 戦闘 : 画面のコマンドを選択して魔法を唱えます。 - 探索 : マップを歩き回り、村や宝箱、隠された秘密を探します。 • --- • 🛠️ 使用している技術 • - HTML"
+ },
+ {
+  "slug": "furball",
+  "title": "Furball",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "tiny",
+   "jam",
+   "arcade"
+  ],
+  "pitch": "A thirteen-kilobyte js13k 2025 entry.",
+  "description": "A js13k 2025 entry by @bacionejs, built to fit inside thirteen kilobytes. It plays straight from the jam's page.",
+  "pageTitle": "Furball - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Play  •   • FURBALL 🐱💨 • FURBALL is a minimalist arcade platformer where you guide a little cat leaping across floating diamond platforms in the sky. Time your jumps carefully, keep your balance, and climb as high as you can to rack up points.  But be careful — miss a platform and you’ll pay the price! • 🎮 How to Play - Click / Tap anywhere on the screen to make the cat jump. - The jump’s horizontal direction and strength depend on where you tap: - Tap on the left side → jump left. - Tap on the right side → jump right. - Tap closer to the middle → smaller sideways movement. - A very faint vertical line appears in the middle to help you orient your taps. - Land on new platforms to score points. - Falling costs you -5 points (ouch!). • ⚙️ Extra Features - Difficulty slider: adjust the platform scroll speed (1 = easy, 10 = hard). - Procedurally generated platforms for endless play. - Sim"
+ }
+]

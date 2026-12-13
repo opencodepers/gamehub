@@ -1,0 +1,248 @@
+[
+ {
+  "slug": "roygbiv",
+  "pitch": "Play the rainbow in a top-down roguelite shooter with a pump-action shotgun, against a horde of cute unicorns. The game wears an 80s arcade look.",
+  "tags": [
+   "roguelite",
+   "shooter",
+   "unicorns",
+   "arcade",
+   "open source"
+  ],
+  "description": "Play the rainbow in a top-down roguelite shooter, armed with a pump-action shotgun against a horde of cute unicorns. The presentation copies an 80s arcade cabinet, with scanlines and a small bitmap font."
+ },
+ {
+  "slug": "runicorn",
+  "pitch": "Survive waves of zombies as a runic unicorn, casting spells between dodges. A short arcade entry about staying on the move.",
+  "tags": [
+   "zombies",
+   "magic",
+   "arcade",
+   "survival"
+  ]
+ },
+ {
+  "slug": "scrapyardsteal",
+  "pitch": "Click to grow a scrapyard business and take over the plots next door. The author built it as a multiplayer clicker and strategy game for a 2026 jam.",
+  "tags": [
+   "clicker",
+   "strategy",
+   "multiplayer",
+   "scrapyard",
+   "open source"
+  ],
+  "description": "Click to grow a scrapyard business and take over the plots next door. The author built it as a multiplayer clicker and strategy game for the Gamedev.js Jam 2026, with room for several players on one map."
+ },
+ {
+  "slug": "seriesoftubes",
+  "pitch": "Start with one router and grow into a Tier 1 network, laying fibre and subsea cable between cities. Customers pay for transit, and the traffic keeps coming.",
+  "tags": [
+   "strategy",
+   "internet",
+   "cables",
+   "tycoon"
+  ]
+ },
+ {
+  "slug": "shapez",
+  "pitch": "Combine shapes into more complex ones and build the factory that does it for you. You cut, rotate and stack shapes on an open grid, then watch the lines fill.",
+  "tags": [
+   "factory",
+   "automation",
+   "shapes",
+   "sandbox",
+   "open source"
+  ],
+  "description": "Combine shapes into more complex ones and build the factory that does it for you. You cut, rotate and stack shapes on an open grid, then let conveyor lines carry them away."
+ },
+ {
+  "slug": "shippedtoosoon",
+  "pitch": "Race through a top-down dungeon and press the button in every room as fast as you can. The author made it in 48 hours at a Montreal game jam.",
+  "tags": [
+   "dungeon-crawler",
+   "speedrun",
+   "top-down",
+   "unity"
+  ]
+ },
+ {
+  "slug": "shooooooot",
+  "pitch": "Move with one stick and fire with the other in a twin-stick arena shooter. Keyboard and mouse work too, with the shot going toward the cursor.",
+  "tags": [
+   "twin-stick",
+   "shooter",
+   "arcade",
+   "gamepad"
+  ]
+ },
+ {
+  "slug": "shramkogsfpv",
+  "pitch": "Fly an FPV drone through photoreal 3D scans of real places, with four motors and a rate curve. Crash into walls, or plug in your own radio and fly it for real.",
+  "tags": [
+   "drone",
+   "fpv",
+   "flight",
+   "simulation",
+   "3d"
+  ]
+ },
+ {
+  "slug": "signal-decay",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "skee-ball",
+  "pitch": "Flick a ball up the ramp and land it in the rings for points. The game reads the speed and angle of your flick, and the whole thing runs from one page.",
+  "tags": [
+   "arcade",
+   "flick",
+   "sports",
+   "target"
+  ]
+ },
+ {
+  "slug": "slash-out",
+  "pitch": "Cut through enemies in a 2D action game built on fast, close combat. The author names Samurai Gunn as inspiration and builds it with Phaser 3.",
+  "tags": [
+   "action",
+   "melee",
+   "arena",
+   "phaser"
+  ]
+ },
+ {
+  "slug": "snack-hole-game",
+  "pitch": "Steer a hole that swallows cones, cars, houses and jumbo jets, and grow it with upgrades. Helper holes and a prestige layer keep the run going.",
+  "tags": [
+   "incremental",
+   "3d",
+   "swallowing",
+   "upgrade"
+  ]
+ },
+ {
+  "slug": "snack-maze",
+  "pitch": "Wind through a maze, pick up the snacks and keep away from the corners. One page, no account, and it plays with a keyboard or a touchscreen.",
+  "tags": [
+   "maze",
+   "collecting",
+   "arcade",
+   "one-page"
+  ]
+ },
+ {
+  "slug": "society-sim",
+  "pitch": "Run a societal simulation and watch the systems react to what you change. The author built it for a 2026 game jam with the theme Machines.",
+  "tags": [
+   "simulation",
+   "society",
+   "systems",
+   "sandbox",
+   "open source"
+  ],
+  "description": "Run a societal simulation and watch the systems react to what you change. The author built it for the Gamedev.js Jam 2026, where the theme was Machines, and started the core mechanics a week before the jam began."
+ },
+ {
+  "slug": "space-game",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "space-glitchy-invaders",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "space-tribute",
+  "pitch": "Shoot your way through waves of oldies in a vertical shoot'em up made for the 2016 js13kGames contest. The author also published a demo outside the jam build.",
+  "tags": [
+   "shoot-em-up",
+   "arcade",
+   "retro",
+   "vertical"
+  ],
+  "description": "Shoot your way through waves of oldies in a vertical shoot'em up made for the 2016 js13kGames contest. The author also published a playable demo outside the jam build."
+ },
+ {
+  "slug": "spacecadetpinball",
+  "pitch": "Play 3D Pinball for Windows Space Cadet in the browser. The project is a reverse engineering of the original game, rebuilt to run on modern machines.",
+  "tags": [
+   "pinball",
+   "port",
+   "windows",
+   "3d"
+  ],
+  "description": "Play 3D Pinball for Windows Space Cadet in the browser. The project reverses the original game so the same tables, flippers and bumpers run on modern machines."
+ },
+ {
+  "slug": "spacecraft-game",
+  "pitch": "Keep a spacecraft alive through a journey across space, firing with the space bar and calling thunder with Enter. Plain JavaScript, no build step.",
+  "tags": [
+   "space",
+   "shooter",
+   "survival",
+   "arcade"
+  ],
+  "description": "Keep a spacecraft alive through a journey across space, firing with the space bar and calling thunder with Enter. The whole game is plain JavaScript, and R restarts a run."
+ },
+ {
+  "slug": "spectrum-sprites",
+  "pitch": "Fire turn by turn across destructible rainbow islands with six elemental fighters. Local hotseat, a computer opponent and online matches are all there.",
+  "tags": [
+   "artillery",
+   "turn-based",
+   "destructible",
+   "multiplayer",
+   "open source"
+  ],
+  "description": "Fire turn by turn across destructible rainbow islands with a team of six elemental fighters. Local hotseat, a computer opponent and online matches are all there, plus a sea unicorn that joins in once it gets annoyed."
+ },
+ {
+  "slug": "splitsecond",
+  "pitch": "Run forward on your own and pick the right action within one second when an obstacle appears. Keyboard, controller and touchscreen all work.",
+  "tags": [
+   "platformer",
+   "reaction",
+   "speedrun",
+   "one-second"
+  ]
+ },
+ {
+  "slug": "stardust-tycoon",
+  "pitch": "Mine stardust by clicking, then spend it on auto-miners and click power so the numbers keep rising. A prestige layer resets the run for permanent bonuses.",
+  "tags": [
+   "idle",
+   "clicker",
+   "mining",
+   "upgrades"
+  ]
+ },
+ {
+  "slug": "stars-exhumed",
+  "pitch": "Rediscover ancient constellations to save Earth, drawing spells as you go. A 3D Godot game with a spellcasting circle and a world to fly around.",
+  "tags": [
+   "exploration",
+   "magic",
+   "3d",
+   "constellations",
+   "open source"
+  ],
+  "description": "Rediscover ancient constellations to save Earth, drawing spells as you go. A 3D Godot game with a spellcasting circle, a skybox of procedural stars and terrain to cross."
+ },
+ {
+  "slug": "stay-safe",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "still-time",
+  "pitch": "Cross 30 dungeon rooms as a one-hit assassin: stand still and time stops, move and the world runs at your speed. One touch from an enemy ends the run.",
+  "tags": [
+   "stealth",
+   "time-manipulation",
+   "dungeons",
+   "pixel"
+  ]
+ }
+]

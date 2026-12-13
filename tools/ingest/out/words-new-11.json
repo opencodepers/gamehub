@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "unicorn-escape",
+  "pitch": "Explore a cave as a unicorn and find the missing colours of the rainbow. Each colour unlocks an ability that opens the way back to the surface.",
+  "tags": ["metroidvania", "exploration", "unicorn", "abilities", "open source"],
+  "description": "Explore a cave as a unicorn and find the missing colours of the rainbow. Each colour you recover unlocks an ability that helps you reach the surface, and the whole game fits in thirteen kilobytes."
+ },
+ {
+  "slug": "unicorn-kingdoms",
+  "pitch": "Visit three places on each kingdom map and win a gem round by lining up unicorns. Clear the map and a harder kingdom takes its place.",
+  "tags": ["matching", "overworld", "unicorn", "puzzle", "open source"]
+ },
+ {
+  "slug": "unicorn-rescue",
+  "pitch": "Fly a fighter up through the clouds to free 43 caged unicorns from steam-powered goblins. A pastel vertical shooter with a fortress at the top.",
+  "tags": ["shoot-em-up", "vertical", "unicorn", "rescue", "open source"],
+  "description": "Fly a fighter up through the clouds to free 43 caged unicorns from steam-powered goblins. The run ends at their flying fortress, and the briefing plays before each descent."
+ },
+ {
+  "slug": "unicorn-stampede",
+  "pitch": "Guide one unicorn while the rest of the herd follows your route and wanders off. Break the town landmarks, then gather the herd at the hall.",
+  "tags": ["herd", "strategy", "unicorn", "destruction", "open source"]
+ },
+ {
+  "slug": "unicorn-storm",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "unicorn-tycoon",
+  "pitch": "Tap the unicorn, pick a building and she trots across the meadow to raise it herself. Thirteen days to make the happiest park before the parade.",
+  "tags": ["park-management", "isometric", "unicorn", "building", "open source"]
+ },
+ {
+  "slug": "unicorn-vr-missions",
+  "pitch": "Sneak a unicorn across thirteen floating platforms past hunters on fixed rounds. Take the key, reach the exit unseen, and each sighting costs colour.",
+  "tags": ["stealth", "unicorn", "platforms", "sneaking", "open source"]
+ },
+ {
+  "slug": "unicorn-vs-nightmares",
+  "pitch": "Draw a line from your unicorn to the monster's castle and keep it joined to your own. Eight boards make one night, and you must win all of them.",
+  "tags": ["board-game", "lines", "unicorn", "puzzle", "open source"]
+ },
+ {
+  "slug": "unirush",
+  "pitch": "Play snake as a unicorn and eat the colours in rainbow order to put them back in the world. The order is the puzzle, across seven worlds.",
+  "tags": ["snake", "colour", "unicorn", "arcade", "open source"]
+ },
+ {
+  "slug": "vackrooms",
+  "pitch": "Walk an endless office maze as a damaged VHS tape from 1994. Something in the poolrooms stalks you, freezes when watched and runs when you do.",
+  "tags": ["horror", "first-person", "backrooms", "vhs", "procedural"]
+ },
+ {
+  "slug": "wahoo",
+  "pitch": "Race two teams of bunnies around a board and into their safe burrows, stomping anyone in the way. Play hot seat, CPU or a room code with friends.",
+  "tags": ["board-game", "racing", "multiplayer", "bunnies", "open source"]
+ },
+ {
+  "slug": "wallnuss",
+  "pitch": "Roll a giant walnut through the streets and decide whether to collect everything or nothing at all. A one-day prototype about mass collecting.",
+  "tags": ["rolling", "collecting", "walnut", "arcade", "open source"]
+ },
+ {
+  "slug": "wamvg-lastminslimesesh",
+  "pitch": "Send slimes to stop the adventurers before they reach the dragon, since the heroes cannot do the job. A 48 hour Godot game from the 2023 GMTK jam.",
+  "tags": ["strategy", "slimes", "fantasy", "godot", "open source"]
+ },
+ {
+  "slug": "wheelie",
+  "pitch": "Ride a trial bike over the tracks of Gravity Defied, with the original physics and menus ported from the Android remaster. All the leagues and medals are here.",
+  "tags": ["trials", "motorbike", "physics", "retro", "open source"]
+ },
+ {
+  "slug": "who-would-you-choose",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "xotrix",
+  "pitch": "Play noughts and crosses against a minimax opponent you can weaken or sharpen. It keeps local statistics and can replay a finished match.",
+  "tags": ["tic-tac-toe", "minimax", "board", "quick"]
+ },
+ {
+  "slug": "yet-another-doom-clone",
+  "pitch": "Walk a small Doom level rendered in WebGL, packed into thirteen kilobytes of JavaScript. The author wrote up how it fits, and a map editor ships with it.",
+  "tags": ["first-person", "shooter", "doom", "webgl", "open source"],
+  "description": "Walk a small Doom level rendered in WebGL, packed into thirteen kilobytes of JavaScript. The author wrote up how the level fits, and the repository also opens a developer view with a map editor and frame statistics."
+ },
+ {
+  "slug": "zigclimb-reborn",
+  "pitch": "Climb with the numpad and squeeze through gaps that the normal cursor keys cannot reach. A small climbing game from js13kGames 2020.",
+  "tags": ["climbing", "keyboard", "skill", "open source"],
+  "description": "Climb with the numpad and squeeze through gaps that the normal cursor keys cannot reach. The game comes from js13kGames 2020, and a zip of the build is on the release page.",
+  "why": "formula description"
+ },
+ {
+  "slug": "zombusters",
+  "pitch": "Shoot through hordes of zombies in an isometric view across ten maps with four characters. Weapons and power-ups vary, and scores go to a leaderboard.",
+  "tags": ["zombies", "isometric", "shooter", "survival", "open source"]
+ },
+ {
+  "slug": "a-voiding-your-problems",
+  "pitch": "Play six small cat games as a newly adopted void kitten trying to win over the resident tabby queen. Each win builds a little more trust with the clowder.",
+  "tags": ["minigames", "cats", "collection", "wholesome", "open source"],
+  "description": "Play six small cat games as a newly adopted void kitten trying to win over the resident tabby queen. The minigames include a memory round, a matching round and a sudoku board, and each win builds trust with the clowder.",
+  "why": "formula description"
+ },
+ {
+  "slug": "alley-cat-noir",
+  "pitch": "Play an arcade run as a black cat, with levels generated fresh each time. The author built it around a couple of basic mechanics and procedural levels.",
+  "tags": ["arcade", "procedural", "cat", "action", "open source"]
+ },
+ {
+  "slug": "asylum",
+  "pitch": "Jump through a platform level where teleporters can strand you if you miss them. A modern port of Asylum that runs in a browser tab as well as natively.",
+  "tags": ["platformer", "teleporters", "retro", "port", "open source"]
+ },
+ {
+  "slug": "bartender-jp",
+  "pitch": "Take a customer's order in Japanese, pick the ingredients, add ice and shake the cocktail. The bar, its music and its regulars can all be changed.",
+  "tags": ["bartending", "cocktails", "japanese", "customers", "simulation"]
+ },
+ {
+  "slug": "bike",
+  "pitch": "Jump and flip a bike down a mountain, clearing obstacles and passing cats to score points. You have to land within 45 degrees of the slope, on both wheels.",
+  "tags": ["cycling", "stunts", "physics", "arcade"]
+ },
+ {
+  "slug": "binding-isaac",
+  "pitch": "Shoot tears through twelve dungeon floors with thirteen bosses and fifty-five items to build around. A fan-made roguelike in the style of The Binding of Isaac.",
+  "tags": ["roguelike", "twin-stick", "dungeon", "items"]
+ }
+]

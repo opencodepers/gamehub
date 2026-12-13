@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "sudoku",
+  "pitch": "Pick a difficulty by the hardest technique a board needs, not by its clues. Each puzzle is graded by solving it without guessing, and its seed rebuilds it.",
+  "tags": ["sudoku", "logic", "grid", "procedural"]
+ },
+ {
+  "slug": "super-bash-folds",
+  "pitch": "Fight on a platform stage with shields, rolls, grabs and items, against the CPU or friends. Fighters and stages are packs, so new ones join without code work.",
+  "tags": ["fighting", "platform-fighter", "multiplayer", "mods"]
+ },
+ {
+  "slug": "suupaa-yunikoon",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "tang-soo-do",
+  "pitch": "Fight one opponent in a small one-on-one match with two fighters and sprite art. The whole demo came out of a low-code builder rather than hand-written code.",
+  "tags": ["fighting", "1v1", "demo", "spritulus"]
+ },
+ {
+  "slug": "tet-craft",
+  "pitch": "Chat with other players over a peer-to-peer link while you explore a simulated fourth dimension. The author calls it a Kleinverse simulator and a chat in one.",
+  "tags": ["simulation", "p2p", "chat", "fourth-dimension"]
+ },
+ {
+  "slug": "the-empire-str13ks-back",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "the-lost-storm",
+  "pitch": "Fight through three acts of an isometric dark fantasy action RPG, alone or with up to three friends. Build around a blade, a crossbow, a staff or heavy weapons.",
+  "tags": ["action-rpg", "co-op", "isometric", "loot"]
+ },
+ {
+  "slug": "the-unicorns-trial",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "the-unseen-network",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "thehumanbox",
+  "pitch": "Watch Stone Age tribes invent language, cities and religions across 45 eras, or act as a god with plagues and blessings. The whole sim runs in the browser.",
+  "tags": ["simulation", "sandbox", "emergent", "tribes", "god-game"]
+ },
+ {
+  "slug": "they-follow",
+  "pitch": "Collect artifacts in a dark level and keep away from the ghosts that follow you. You move with the arrow keys, and the ghosts never stop coming.",
+  "tags": ["horror", "adventure", "ghosts", "collecting"]
+ },
+ {
+  "slug": "tic-tac-toe-game",
+  "pitch": "Play three in a row on a neon board with two players at one screen, a running scoreboard and an undo for every move. Mystery mode hides moves to make it harder.",
+  "tags": ["tic-tac-toe", "local-multiplayer", "neon", "board"]
+ },
+ {
+  "slug": "tilescollector",
+  "pitch": "Place coloured tiles in rows and grids so each neighbour makes a different pair. It starts with two colours in one line and grows to four on a 2D board.",
+  "tags": ["tiles", "puzzle", "patterns", "daily"]
+ },
+ {
+  "slug": "tim-e-scape",
+  "pitch": "Guide a blob through a maze to a portal before the bomb timer runs out. A small maze game made for the 2023 Game Dev JS jam, with one maze and one countdown.",
+  "tags": ["maze", "timer", "escape", "blob"]
+ },
+ {
+  "slug": "toontown-anywhere",
+  "pitch": "Play the fan-made Toontown server in a browser on a phone or a PC. It runs the open Toontown code with Python on WebAssembly and installs to a home screen.",
+  "tags": ["mmo", "toontown", "fan-made", "mobile"]
+ },
+ {
+  "slug": "totes-signal",
+  "pitch": "Shoot zombies with friends in the browser, on a phone or a desktop. A fork of Nazi Zombies: Portable with touch controls and a mobile settings screen.",
+  "tags": ["zombies", "co-op", "shooter", "mobile"]
+ },
+ {
+  "slug": "touchdown-run",
+  "pitch": "Take the ball and run it in for six, dodging the defence on the way. A one-page football game you play with a keyboard or a touch screen.",
+  "tags": ["football", "running", "arcade", "sport"]
+ },
+ {
+  "slug": "tow-escape",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "tunnel-trouble",
+  "pitch": "Steer through a tunnel of fast walls and tight gaps without drifting into them. An arcade run that ends the moment you touch the side.",
+  "tags": ["tunnel", "reflex", "arcade", "flying"]
+ },
+ {
+  "slug": "turkey-cooking-simulator",
+  "pitch": "Cook the Thanksgiving turkey in real time, add stuffing and frills, then face your future in-laws. A short comedy cooking game where the bird is the whole job.",
+  "tags": ["cooking", "turkey", "comedy", "timer"]
+ },
+ {
+  "slug": "turnometry",
+  "pitch": "Dodge blocks that come at you from every side and keep clear of the walls. The author says the game reminds people of Super Hexagon.",
+  "tags": ["dodging", "reflex", "arcade", "hexagon"]
+ },
+ {
+  "slug": "u6sr6s",
+  "pitch": "Break the unicorns out of their cages and bring colour back to the planet. Each one you free fires at the boss, and missiles or a high jump open the way.",
+  "tags": ["platformer", "unicorns", "boss-fight", "upgrades"]
+ },
+ {
+  "slug": "underglass",
+  "pitch": "Draw real React controls through WebGPU while inputs, focus and forms keep working. A rendering layer for a user interface, not a playable game.",
+  "tags": ["rendering", "webgpu", "react", "ui"]
+ },
+ {
+  "slug": "unfinished-hand",
+  "pitch": "Walk a world drawn in pencil as one of six classes, in a shared online world with dungeons, rifts and quests. The author runs one live demo with no shop or ads.",
+  "tags": ["action-rpg", "mmo", "hand-drawn", "classes"]
+ },
+ {
+  "slug": "unicorn-castle-defense",
+  "pitch": "Build enchanted towers around a unicorn castle and hold off waves of colourful creatures. The towers combine their abilities, and boss waves test the line.",
+  "tags": ["tower-defence", "unicorns", "waves", "fantasy"]
+ }
+]

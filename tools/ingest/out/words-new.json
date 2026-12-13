@@ -1,242 +1,127 @@
 [
  {
-  "slug": "mindustry",
-  "pitch": "Mine ore, feed conveyor belts and build turrets that guard your core. Each map is a factory you design while waves of enemies test the line.",
-  "tags": [
-   "automation",
-   "tower-defence",
-   "factory",
-   "rts"
-  ]
- },
- {
-  "slug": "openttd",
-  "pitch": "Link towns and industries with rail, road, docks and airports, then watch the towns grow. A transport tycoon built on the open-sourced Transport Tycoon Deluxe.",
-  "tags": [
-   "transport",
-   "tycoon",
-   "rail",
-   "simulation"
-  ]
- },
- {
-  "slug": "dcss",
-  "pitch": "Pick a species and a background, then take one character down through the dungeon and try to survive. Turn based combat, magic and gods that answer prayers.",
-  "tags": [
-   "roguelike",
-   "dungeon",
-   "turn-based",
-   "magic"
-  ]
- },
- {
-  "slug": "xonotic",
-  "pitch": "Run, jump and rocket-jump through arena maps with a full weapon set. A fast Quake-style first person shooter, against bots or other players.",
-  "tags": [
-   "arena",
-   "fps",
-   "multiplayer",
-   "movement"
-  ]
- },
- {
-  "slug": "a-step-in-time",
-  "pitch": "Mash parts of different games together to solve each room. A meta puzzler made for GMTK Jam 2021, where the mixed rules are the puzzle.",
-  "tags": [
-   "meta",
-   "puzzle",
-   "mashup",
-   "logic",
-   "open source"
-  ]
- },
- {
-  "slug": "aaaaxy",
-  "pitch": "Explore a nonlinear 2D puzzle platformer where the rooms sit in impossible spaces. Levels connect in ways that do not add up.",
-  "tags": [
-   "puzzle-platformer",
-   "nonlinear",
-   "impossible-geometry",
-   "2d"
-  ]
- },
- {
-  "slug": "ace-cadet",
+  "slug": "biralo",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "acombatgame",
-  "pitch": "Fight through procedural voxel battlefields with seven unlockable weapons and four classes. Waves build to a boss and a second player can join over WebRTC.",
-  "tags": [
-   "fps",
-   "voxel",
-   "wave-survival",
-   "webgl",
-   "pvp"
-  ]
- },
- {
-  "slug": "azetz",
-  "pitch": "Fly a small ship in the galaxy and survive as long as you can. A minimal arcade shooter made for the js13k contest.",
-  "tags": [
-   "shooter",
-   "space",
-   "arcade",
-   "survival",
-   "open source"
-  ]
- },
- {
-  "slug": "alien-spaceship",
+  "slug": "black-cat-detective-agency",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "almostheroic",
-  "pitch": "Play Alex, grab a sword and rescue Arianne from the emperor who wants to marry her. A short NES-style role-playing game made for Ludum Dare 33.",
-  "tags": [
-   "rpg",
-   "nes-style",
-   "rescue",
-   "adventure",
-   "open source"
-  ]
+  "slug": "black-cat-on-a-hot-tin-roof",
+  "pitch": "Run across a hot roof with one minute to save Kitty. Tap or press space to jump, hold for a bigger jump and press again to double jump.",
+  "tags": ["platformer", "cat", "chase", "jumping", "open source"]
  },
  {
-  "slug": "ancientbeast",
-  "pitch": "Build an army of creatures with their own abilities, then fight 1v1 or 2v2 against bots or players. A turn based strategy game decided by unit choice.",
-  "tags": [
-   "turn-based",
-   "strategy",
-   "creatures",
-   "1v1",
-   "2v2",
-   "open source"
-  ]
+  "slug": "black-cat-potions",
+  "pitch": "Brew potions to fill the orders at the Black Cat Potions store. Get the recipes right to unlock new ingredients, and too many mistakes closes the shop.",
+  "tags": ["potions", "shop", "recipe", "point-and-click"]
  },
  {
-  "slug": "antsy-alien-attack-pico",
-  "pitch": "Fly a hired fighter up a scrolling screen and clear the aliens, by shooting them or by ramming them. One ship and one life for the whole contract.",
-  "tags": [
-   "shoot-em-up",
-   "vertical",
-   "retro",
-   "arcade",
-   "open source"
-  ]
+  "slug": "black-cat-survivor",
+  "pitch": "Collect gems from stray cats while a boss hands out random weapons. Catnip draws the cats to you, and every scratch costs you.",
+  "tags": ["survival", "top-down", "cat", "gems", "weapons", "open source"]
  },
  {
-  "slug": "ap11",
+  "slug": "blackcathacker",
+  "pitch": "Guide Script, a cat who wants to be a hacker, onto her owner's desk and computer. Spam the letter keys to ship code before the owner comes back.",
+  "tags": ["stealth", "platformer", "cat", "typing", "open source"]
+ },
+ {
+  "slug": "brain-training-app",
+  "pitch": "Match the shape or the sound you met N steps back in a dual n-back drill. Visual and audio cues, with stats and history to show your progress.",
+  "tags": ["memory", "n-back", "brain", "drills"]
+ },
+ {
+  "slug": "byte-armada",
+  "pitch": "Send ships across the field by clicking two of five zones: the first sets the lane and speed, the second sets range. Faster ships carry less health.",
+  "tags": ["tactics", "fleet", "space", "multiplayer"]
+ },
+ {
+  "slug": "cat-apult",
+  "pitch": "Aim a catapult and launch a cat at the target. A short physics game made for js13kGames 2025 on the black cat theme.",
+  "tags": ["catapult", "physics", "aiming", "cat", "open source"]
+ },
+ {
+  "slug": "cat-astrophe",
+  "pitch": "Guide your hero to the sweets, but cross the black cat and it triggers a run of random bad luck. A small game of skill, luck and sugar.",
+  "tags": ["luck", "events", "cat", "sweets", "skill"]
+ },
+ {
+  "slug": "cat-mouse-hunt",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "arkai-games",
-  "pitch": "Play six logic puzzles that put new boards up at midnight. The same page also collects free browser games made in house.",
-  "tags": [
-   "logic",
-   "puzzle",
-   "daily",
-   "collection"
-  ]
+  "slug": "cat-rooftop-adventure",
+  "pitch": "Help a cat climb as high as it can across the rooftops. A small climbing game that had to fit in thirteen kilobytes for js13kGames 2025.",
+  "tags": ["climbing", "rooftop", "cat", "jumping", "open source"]
  },
  {
-  "slug": "around-the-world",
-  "pitch": "Shoot from around the court, one spot at a time, and see how far you get before the misses catch up. A one-page basketball shooting game you can play at once.",
-  "tags": [
-   "basketball",
-   "sports",
-   "arcade",
-   "timing"
-  ]
+  "slug": "cat-shooter",
+  "pitch": "Shoot through cursed catacombs, collecting glowing shards to open runic doors before the ritual ends. Black cats, wraiths and stone idols hunt you.",
+  "tags": ["horror", "first-person", "shooter", "catacombs"]
  },
  {
-  "slug": "asteroids-extended",
-  "pitch": "Fly a spaceship through a space-themed exploration game with keyboard or touch controls. A js13kGames 2021 entry built without a framework.",
-  "tags": [
-   "space",
-   "exploration",
-   "asteroids",
-   "touch",
-   "open source"
-  ]
+  "slug": "cat-shooter-ritual-catacombs",
+  "pitch": "Collect glowing shards in cursed catacombs to unseal the ritual doors and live through nine lives. Enemies charge when their eyes flare red.",
+  "tags": ["horror", "first-person", "shooter", "ritual", "open source"]
  },
  {
-  "slug": "astrorunner",
-  "pitch": "Rotate a spaceship through a 3D corridor, dodge obstacles that grow as your speed rises and collect power-ups. One hit ends the run.",
-  "tags": [
-   "endless-runner",
-   "spaceship",
-   "3d",
-   "dodging",
-   "open source"
-  ]
+  "slug": "catapoolt",
+  "pitch": "Jump, eat and grow, until something goes wrong. A short arcade game built for js13kGames 2025 around one simple rule.",
+  "tags": ["jumping", "eating", "growth", "cat", "open source"]
  },
  {
-  "slug": "aurora-manual",
-  "pitch": "Read an unofficial manual for the Aurora C# 4X space strategy game. It covers tutorials, ship design and combat, and warns that some figures are unverified.",
-  "tags": [
-   "manual",
-   "guide",
-   "4x",
-   "reference"
-  ]
+  "slug": "catculus",
+  "pitch": "Put your maths and memory to the test in a short cat-themed round. A js13kGames 2025 entry built by Antti Haavikko.",
+  "tags": ["maths", "memory", "quiz", "cat"]
  },
  {
-  "slug": "auto-blocks",
-  "pitch": "Stack falling blocks on a ten by twenty board and clear lines, or let the built-in AI play the round for you. You can tune the AI weights and ask it for a hint.",
-  "tags": [
-   "falling-blocks",
-   "puzzle",
-   "ai",
-   "autoplay"
-  ]
+  "slug": "civic-nightmare",
+  "pitch": "Play a debt-burdened citizen trying to renew a passport in a satirical top-down world. Districts, caricatures and red tape stand in your way.",
+  "tags": ["satirical", "top-down", "story", "bureaucracy"]
  },
  {
-  "slug": "avabranch",
-  "pitch": "Keep Ava clear of the blocks that drift between each other. A small browser game built around one dodging rule.",
-  "tags": [
-   "dodging",
-   "blocks",
-   "arcade",
-   "open source"
-  ]
- },
- {
-  "slug": "baby-please-come-back-home",
+  "slug": "clawdia",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "babybouncingballgame",
-  "pitch": "Tap anywhere to throw a ball around a screen with clouds and a sun. Built for babies and toddlers, with big shapes that scale to the screen.",
-  "tags": [
-   "kids",
-   "one-tap",
-   "ball",
-   "playground"
-  ]
+  "slug": "cosmic-dash-jam-2025",
+  "pitch": "Slide a small ship through the cosmos and keep the flow going. A calm arcade game made for the MadeWithDefold jam in 2025.",
+  "tags": ["arcade", "space", "flow", "relaxing"]
  },
  {
-  "slug": "babylon-js-jp-community-github-io",
-  "pitch": "This entry is a developer community site for Babylon.js, not a game. It carries articles, examples and build notes for the 3D library.",
-  "tags": [
-   "babylonjs",
-   "docs",
-   "community",
-   "webgl"
-  ]
+  "slug": "dinner-for-two",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "angry-aliens-phaser",
-  "pitch": "Launch aliens from a slingshot to knock down the structures holding the Greenelings. Each alien type has its own ability, so the order you fire matters.",
-  "tags": [
-   "physics",
-   "slingshot",
-   "puzzle",
-   "phaser"
-  ],
-  "description": "Launch aliens from a slingshot to knock down the structures that hold the Greenelings. Each alien type has its own ability, and the levels use matter-based physics."
+  "slug": "drive-mad",
+  "pitch": "Race a car around an arcade track in short bursts. Keyboard, gamepad and touch all work, and the whole game runs from one page.",
+  "tags": ["racing", "arcade", "cars", "touch"]
+ },
+ {
+  "slug": "fate",
+  "pitch": "Fight mythical monsters in the first person with a small set of weapons. Each level brings tougher enemies, and the 3D engine is plain JavaScript.",
+  "tags": ["fps", "monsters", "fantasy", "3d"]
+ },
+ {
+  "slug": "feline-fury",
+  "pitch": "Dodge through a house as a black cat and bounce cucumbers back at your enemies. Melee has a long cooldown, so the flippers and the robot vacuum matter.",
+  "tags": ["top-down", "cat", "dodging", "melee", "open source"]
+ },
+ {
+  "slug": "freiren-the-funeral",
+  "pitch": "Travel as an elf mage through forest, snow and desert, fighting monsters in turn-based battles. Towns, shops, chests and a boss fight line the way.",
+  "tags": ["rpg", "turn-based", "exploration", "fantasy"]
+ },
+ {
+  "slug": "furball",
+  "pitch": "Tap left or right to make a cat jump between floating platforms and climb as high as you can. Where you tap decides the jump, and a fall costs points.",
+  "tags": ["arcade", "jumping", "procedural", "cat", "endless"]
  }
 ]

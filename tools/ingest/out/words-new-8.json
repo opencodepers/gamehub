@@ -1,0 +1,250 @@
+[
+ {
+  "slug": "pixel-quest",
+  "pitch": "Take the chief's request and climb the forgotten tower through three floors to its guardian. Turn based fights, levels 1 to 10, about half an hour a run.",
+  "tags": [
+   "rpg",
+   "top-down",
+   "turn-based",
+   "pixel",
+   "dungeon"
+  ]
+ },
+ {
+  "slug": "pixelfx",
+  "pitch": "Browse 244 pixel art effects, from fire to critters, and play each one live. Recolour them, mirror them or export sprite sheets for your own engine.",
+  "tags": [
+   "pixel",
+   "effects",
+   "animation",
+   "sprite-sheet",
+   "open source"
+  ]
+ },
+ {
+  "slug": "pixi-breakout",
+  "pitch": "Break the bricks with a paddle in this TypeScript rebuild of Juicy Breakout, drawn with Pixi.js. It runs in the browser from the project's own build.",
+  "tags": [
+   "breakout",
+   "brick-breaker",
+   "pixi.js",
+   "arcade"
+  ],
+  "description": "Break the bricks with a paddle in this TypeScript rebuild of Juicy Breakout, drawn with Pixi.js. It runs in the browser from the project's own build."
+ },
+ {
+  "slug": "playload",
+  "pitch": "A tiny game engine where a whole game travels inside a URL, so one link is all a player needs. Input is four directions and two buttons.",
+  "tags": [
+   "engine",
+   "url",
+   "sharing",
+   "toy"
+  ]
+ },
+ {
+  "slug": "please-play-again",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "pmd-fan-web-github-io",
+  "pitch": "Explore randomly made dungeon floors from a roster of 1,045 Pokemon, one step at a time for you and the enemies. Forty-five dungeons and guild ranks to climb.",
+  "tags": [
+   "roguelike",
+   "dungeon-crawler",
+   "pokemon",
+   "turn-based",
+   "open source"
+  ]
+ },
+ {
+  "slug": "pokesky",
+  "pitch": "Watch Pokémon posts arrive live from Bluesky and catch the ones that show up on the island. Build a Poké Pelago-style home and collect ranks as you go.",
+  "tags": [
+   "idle",
+   "pokemon",
+   "bluesky",
+   "collecting",
+   "island"
+  ]
+ },
+ {
+  "slug": "polyhedron-runner",
+  "pitch": "Knock the faces off a floating polyhedron before the timer runs out. A small target game made for js13kGames 2017 with a raycast against its own shape.",
+  "tags": [
+   "3d",
+   "shooting",
+   "polyhedron",
+   "timer",
+   "open source"
+  ],
+  "description": "Knock the faces off a floating polyhedron before the timer runs out. The shape and its hits are handled with a raycast, and the whole game fits in a js13kGames 2017 entry."
+ },
+ {
+  "slug": "poopicorn",
+  "pitch": "Farm rainbow poppies while pegacorns eat the crop, latch your hose onto one and pump until it pops. Their poo feeds the next row, and upgrades keep you going.",
+  "tags": [
+   "farming",
+   "defence",
+   "unicorns",
+   "upgrades"
+  ],
+  "description": "Farm rainbow poppies while pegacorns eat the crop, latch your hose onto one and pump until it pops. Their poo fertilises the next row, and upgrades bought along the way keep the farm alive."
+ },
+ {
+  "slug": "projectstarfish",
+  "pitch": "Drag to set the power and angle, then throw a starfish as far as you can before the timer runs out. Small pushes in the air keep it flying.",
+  "tags": [
+   "physics",
+   "throwing",
+   "starfish",
+   "score-attack"
+  ]
+ },
+ {
+  "slug": "rail-runner",
+  "pitch": "Run three lanes, jump the orange triangles and slide under the yellow beams. The levels are fixed rather than random, and a death restarts in three seconds.",
+  "tags": [
+   "endless-runner",
+   "lanes",
+   "reflexes",
+   "daily"
+  ]
+ },
+ {
+  "slug": "rainbow-dash",
+  "pitch": "Catch sparkle unicorns on a rainbow bridge in three lanes and dodge the dark storm horses. Three hearts, combo bonuses and a WebXR mode.",
+  "tags": [
+   "webxr",
+   "runner",
+   "unicorns",
+   "lanes",
+   "combo"
+  ],
+  "description": "Catch sparkle unicorns on a rainbow bridge in three lanes and dodge the dark storm horses. Three hearts, combo bonuses and a WebXR mode for a headset."
+ },
+ {
+  "slug": "rainbow-dash-runner",
+  "pitch": "Run a three-lane rainbow road, jump the low barriers and grab stars. Every hundred stars adds a life and slows the pace for a moment.",
+  "tags": [
+   "endless-runner",
+   "lanes",
+   "jumping",
+   "stars"
+  ],
+  "description": "Run a three-lane rainbow road, jump the low barriers and grab stars. Every hundred stars adds a life and slows the pace for a moment."
+ },
+ {
+  "slug": "rainbow-drift",
+  "pitch": "Drive a clay unicorn kart and hold a steer above 35 km/h to drift and charge a boost. Rainbow rails slide you back when you run wide.",
+  "tags": [
+   "racing",
+   "drifting",
+   "kart",
+   "unicorns"
+  ]
+ },
+ {
+  "slug": "rainbow-fight",
+  "pitch": "Punch wolves in a city street as a unicorn and turn trash cans into flowers with a beam from your horn. A small beat-em-up that fits in one HTML file.",
+  "tags": [
+   "beat-em-up",
+   "unicorns",
+   "brawler",
+   "city"
+  ],
+  "description": "Punch wolves in a city street as a unicorn and turn trash cans into flowers with a beam from your horn. A small beat-em-up that fits in one HTML file, with sprites encoded in the source."
+ },
+ {
+  "slug": "rainbow-run",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "rainbow-runner",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "rainbowball-2",
+  "pitch": "Play a future sport in the spirit of Speedball 2, with small aggressive unicorns on a rainbow pitch. Every pixel, name and sound is generated from code.",
+  "tags": [
+   "sports",
+   "arena",
+   "unicorns",
+   "arcade"
+  ],
+  "description": "Play a future sport in the spirit of Speedball 2, with small aggressive unicorns on a rainbow pitch. Every pixel, note, name and arena is generated from code at runtime."
+ },
+ {
+  "slug": "rainbowhoof",
+  "pitch": "A unicorn gallops on its own while you drag to paint rainbow bridges under its hooves. Chain bridges in mid-air to raise the multiplier and gather ink.",
+  "tags": [
+   "one-button",
+   "painting",
+   "unicorns",
+   "endless"
+  ],
+  "description": "A unicorn gallops on its own while you drag to paint rainbow bridges under its hooves. Chain bridges in mid-air to raise the multiplier, collect stardust for ink and outpace the void."
+ },
+ {
+  "slug": "redocted",
+  "pitch": "Guess words to unblacken a page of AWS or Kubernetes documentation, one guess at a time. Reveal every word of the title to win the day's puzzle.",
+  "tags": [
+   "word",
+   "daily",
+   "guessing",
+   "documentation"
+  ]
+ },
+ {
+  "slug": "refuel-the-factory",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "regravy",
+  "pitch": "Fly through a lunar cave, fire the laser and flip gravity to dodge the walls and asteroids. Levels arrive every ten points and three lives keep the run going.",
+  "tags": [
+   "space",
+   "gravity",
+   "arcade",
+   "cave",
+   "laser"
+  ],
+  "description": "Fly through a lunar cave, fire the laser and flip gravity to dodge the walls and asteroids. Levels arrive every ten points, three lives keep the run going and powerups change the flight."
+ },
+ {
+  "slug": "reqbert",
+  "pitch": "Hop a Q*bert-style pyramid and change the colour of every tile you land on. A remake of the MSX game, played in the browser.",
+  "tags": [
+   "qbert",
+   "isometric",
+   "arcade",
+   "remake"
+  ]
+ },
+ {
+  "slug": "ridge-run",
+  "pitch": "Drive uphill on an endless ridge and pass forest, glacier, canyon and polar night every 500 metres. Tricks and nitro carry you further before the fuel runs out.",
+  "tags": [
+   "racing",
+   "endless",
+   "driving",
+   "tricks",
+   "uphill"
+  ]
+ },
+ {
+  "slug": "road-the-game",
+  "pitch": "Cross a road as a chicken and score for the cars you hit, with a bonus for a quick death. Traffic thickens over time and a countdown warns of a storm of cars.",
+  "tags": [
+   "arcade",
+   "crossing",
+   "chicken",
+   "traffic"
+  ],
+  "description": "Cross a road as a chicken and score for the cars you hit, with a bonus for a quick death. Traffic thickens over time and a countdown warns before a storm of cars arrives."
+ }
+]
