@@ -13,6 +13,10 @@ interface Props {
  */
 export function GameGrid({ games, emptyText = 'No games match those filters.' }: Props) {
   const { visible, containerRef, padTop, padBottom, first, shown, total } = useVirtualGrid(games);
+  // The grid can sit below the fold, so no row is in view yet. Say so plainly
+  // instead of printing a range that runs backwards.
+  const inView = shown > 0;
+  const last = Math.max(first, Math.min(first + shown - 1, total));
 
   if (games.length === 0) {
     return (
@@ -35,7 +39,7 @@ export function GameGrid({ games, emptyText = 'No games match those filters.' }:
         <div className="grid-pad" style={{ height: padBottom }} aria-hidden="true" />
       </div>
       <p className="end-note" aria-live="polite">
-        {total} games · showing {first}–{Math.min(first + shown - 1, total)}
+        {total} games · {inView ? `showing ${first}–${last}` : 'scroll to the first one'}
         {padBottom > 0 ? ' · scroll for more' : ' · that is all of them'}
       </p>
     </>
