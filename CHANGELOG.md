@@ -5,6 +5,46 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-13
+
+131 new games, checked one by one, and the whole catalogue audited again.
+The catalogue now holds **2,008 games**, live at
+<https://opencodepers.github.io/gamehub/>. The release comes with the same two
+files as before: `gamehub-v1.1.0-site.zip` for the built site and
+`gamehub-v1.1.0-catalogue.zip` for the data only.
+
+### Added
+
+- 131 games from GitHub topics and keyword searches, the jam archives and the
+  curated lists: match-three puzzles, tower defence, 2048 variants, card and
+  board games, racing, shooters, platformers and idle games. Each one has a
+  real screenshot of its play field, a ten-to-twenty word description, a genre,
+  tags, an SPDX licence and its source repository.
+- 114 of the new games allow framing, so they play inside GameHub. The other 17
+  are real games that block framing and open in a new tab.
+
+### Changed
+
+- The catalogue counts in `README.md`, `docs/REPO-MAP.md`, `data/meta.json`,
+  `data/first-slice.json` and `public/catalogue.json` follow the data: 2,008
+  games, 1,294 real screenshots and 714 designed covers.
+- 15 new entries carried a short licence id (`GPL-3.0`, `GPL-2.0`, `AGPL-3.0`).
+  They now state the SPDX id the repository means, with `-only`.
+- The framing table `data/frames.json` and the link table `data/links.json` were
+  rebuilt for every game, new and old.
+
+### Removed
+
+- Two new candidates whose only licence is WTFPL were left out, because the
+  catalogue records the SPDX ids on its allow-list and WTFPL is not one of
+  them.
+
+### Fixed
+
+- Three new entries said they allowed framing while the header check could not
+  tell. They now say they do not, so the play page opens them in a new tab
+  instead of showing a blank frame.
+
 ## [1.0.0] - 2026-12-13
 
 The first release. The catalogue is built, checked, pictured and published as a
