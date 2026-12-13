@@ -28,6 +28,13 @@ if (source === 'cards') {
     .filter(Boolean)
     .sort();
   items = slugs.map((slug) => ({ slug, file: path.join('public/shots', `${slug}.webp`) })).filter((row) => fs.existsSync(row.file));
+} else if (source === 'capture') {
+  const dir = 'docs/review/candidates-capture';
+  items = fs
+    .readdirSync(dir)
+    .filter((file) => file.endsWith('.webp'))
+    .sort()
+    .map((file) => ({ slug: file.replace('.webp', ''), file: path.join(dir, file) }));
 } else {
   const candidates = JSON.parse(fs.readFileSync('tools/ingest/out/readme-candidates.json', 'utf8'));
   items = Object.keys(candidates)
@@ -65,11 +72,12 @@ for (let start = 0; start < items.length; start += PER_SHEET) {
     .png()
     .toBuffer();
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">${labels.join('')}</svg>`;
-  const prefix = source === 'cards' ? 'cards' : 'readme';
+  const prefix = source === 'cards' ? 'cards' : source === 'capture' ? 'capture' : 'readme';
   const file = path.join(OUT, `${prefix}-sheet-${sheetNo}.webp`);
   await sharp(withTiles).composite([{ input: Buffer.from(svg), left: 0, top: 0 }]).webp({ quality: 82 }).toFile(file);
   index.push({ sheet: file, slugs: group.map((g) => g.slug) });
 }
 
-fs.writeFileSync(path.join(OUT, `${source === 'cards' ? 'cards' : 'readme'}-sheets.json`), `${JSON.stringify(index, null, 1)}\n`);
+const prefixOut = source === 'cards' ? 'cards' : source === 'capture' ? 'capture' : 'readme';
+fs.writeFileSync(path.join(OUT, `${prefixOut}-sheets.json`), `${JSON.stringify(index, null, 1)}\n`);
 console.log('sheets', index.length, 'tiles', items.length, 'source', source);
