@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useCollection } from '../collection';
 import { shotUrl } from '../lib/catalogue';
 import { genreSlug } from '../lib/filters';
@@ -13,16 +14,20 @@ export function GameCard({ game }: { game: Game }) {
   const times = playCount(game.slug);
   const status = screenStatus(game.slug);
   // A menu shot and a designed placeholder both give the card its cover.
-  const fallback = status === 'menu' || status === 'placeholder';
-  // Long titles get smaller type on the cover, so three lines hold them.
-  const longTitle = game.title.length > 26;
+  const designed = status === 'menu' || status === 'placeholder';
+  // A file that will not decode must never leave an empty box.
+  const [broken, setBroken] = useState(false);
+  const fallback = designed || broken;
+  // Longer titles get smaller ink in three steps, so every line survives.
+  const titleSize = game.title.length > 42 ? 'longer' : game.title.length > 26 ? 'long' : 'short';
 
   return (
     <article className="card">
       <div className={fallback ? 'thumb thumb-fallback' : 'thumb'}>
         <a className="card-link" href={to} aria-label={`Open ${game.title}`}>
           {fallback ? (
-            <span className="drawn-tile" data-long={longTitle ? 'true' : undefined}>
+            <span className="drawn-tile" data-size={titleSize}>
+              <span className="drawn-genre">{game.genre}</span>
               <span className="drawn-name">{game.title}</span>
             </span>
           ) : (
@@ -33,6 +38,7 @@ export function GameCard({ game }: { game: Game }) {
               decoding="async"
               width={880}
               height={495}
+              onError={() => setBroken(true)}
             />
           )}
         </a>
@@ -51,10 +57,12 @@ export function GameCard({ game }: { game: Game }) {
             {game.title}
           </a>
         )}
-        <div className="card-meta">
-          <a className="card-genre" href={href(`/genre/${genreSlug(game.genre)}`)}>
-            {game.genre}
-          </a>
+        <div className={fallback ? 'card-meta is-year' : 'card-meta'}>
+          {!fallback && (
+            <a className="card-genre" href={href(`/genre/${genreSlug(game.genre)}`)}>
+              {game.genre}
+            </a>
+          )}
           <span className="card-year">{game.year}</span>
         </div>
       </div>

@@ -25,10 +25,12 @@ export function PlayPage({ slug }: { slug: string }) {
   const stage = useRef<HTMLDivElement>(null);
   const [playing, setPlaying] = useState(false);
   const [framing, setFraming] = useState<FrameStatus>('unknown');
+  const [shotBroken, setShotBroken] = useState(false);
 
   useEffect(() => {
     if (game) rememberPlayed(game.slug);
     setPlaying(false);
+    setShotBroken(false);
   }, [game, rememberPlayed, version]);
 
   useEffect(() => {
@@ -65,7 +67,10 @@ export function PlayPage({ slug }: { slug: string }) {
 
   const players =
     game.players === 'both' ? 'Single or multiplayer' : game.players === 'multi' ? 'Two or more' : 'Single player';
-  const screenshot = screenStatus(game.slug) !== 'menu';
+  // Only a real play-field shot goes on the stage. A menu, a designed
+  // placeholder or a file that will not decode gets the designed cover.
+  const status = screenStatus(game.slug);
+  const screenshot = (status === 'ok' || status === 'recaptured') && !shotBroken;
   const canFrame = framing === 'allowed';
   const site = siteName(game.playUrl);
   const repoPath = game.repo.replace(/^https:\/\/github\.com\//, '');
@@ -120,7 +125,13 @@ export function PlayPage({ slug }: { slug: string }) {
             allow="fullscreen; gamepad; autoplay; clipboard-write"
           />
         ) : screenshot ? (
-          <img src={shotUrl(game)} alt={`Screenshot of ${game.title}`} width={880} height={495} />
+          <img
+            src={shotUrl(game)}
+            alt={`Screenshot of ${game.title}`}
+            width={880}
+            height={495}
+            onError={() => setShotBroken(true)}
+          />
         ) : (
           <div className="stage-cover">
             <span className="label">{game.genre}</span>

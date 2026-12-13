@@ -575,6 +575,7 @@ body {
   position: relative;
   aspect-ratio: 16 / 9;
   background: var(--surface-2);
+  container-type: inline-size;
 }
 
 .tile-shot img {
@@ -584,9 +585,11 @@ body {
 }
 
 .tile-body {
+  flex: 1;
   padding: var(--s-2) var(--s-3);
   display: flex;
   flex-direction: column;
+  justify-content: flex-end;
   gap: 2px;
 }
 
@@ -923,6 +926,10 @@ body {
 
 .card-body {
   padding: var(--s-2) var(--s-3);
+}
+
+.card-meta.is-year {
+  justify-content: flex-end;
 }
 
 .thumb {
