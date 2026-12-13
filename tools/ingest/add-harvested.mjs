@@ -252,9 +252,11 @@ const ranked = [...rows].sort((a, b) => {
 });
 
 // A slug that the audit took out must never come back in through a later top-up.
-const PRUNED = fs.existsSync(path.join(OUT, 'pruned.json'))
-  ? new Set(JSON.parse(fs.readFileSync(path.join(OUT, 'pruned.json'), 'utf8')).map((row) => row.slug))
-  : new Set();
+const PRUNED = new Set(
+  ['pruned.json', 'pruned-all.json']
+    .filter((file) => fs.existsSync(path.join(OUT, file)))
+    .flatMap((file) => JSON.parse(fs.readFileSync(path.join(OUT, file), 'utf8')).map((row) => row.slug)),
+);
 
 for (const row of ranked) {
   if (picked.length >= need) break;

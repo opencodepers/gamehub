@@ -225,6 +225,7 @@ describe('catalogue', () => {
     const LIST_WORDS =
       /(\bawesome lists?\b|\ba list of\b|\blist of\b|\bcollection of\b|\bcurated\b|\bshowcase\b|\bportal of\b|\bdirectory of\b|\basset pack\b|\bstarter (project|template|kit)\b|\blevel editor\b|\bmap editor\b|\bparticle editor\b|\bpuzzle maker\b|\bgame engine\b|\brenderer\b|\bgithub\.io\b|\bsample project\b|\bsample game\b|\bpersonal site\b|\bhome page\b)/i;
     const AWESOME = /^awesome\s+.*(\blists?\b|\bgames?\b|\bgamedev\b|\bresources?\b|\busecase\b|\bprojects?\b|\bopen source\b)/i;
+    const BARE_TOOL = /^(editor|creator|maker|website|site|portal|games?|tools?|assets?)$/i;
     const GENERIC_REPO = /^(website|site|game|games|app|project|portfolio|blog|homepage|home|page|web|demo|personal-website|my-site)$/i;
     const owner = (game: Game) => /github\.com\/([^/]+)\//.exec(game.repo)?.[1].toLowerCase() ?? '';
     const repoName = (game: Game) => /github\.com\/[^/]+\/([^/]+)/.exec(game.repo)?.[1].toLowerCase() ?? '';
@@ -232,7 +233,9 @@ describe('catalogue', () => {
     const bad: string[] = [];
     for (const game of games) {
       const title = game.title;
-      if (LIST_WORDS.test(title) || AWESOME.test(title)) bad.push(`${game.slug} looks like a list: ${title}`);
+      if (LIST_WORDS.test(title) || AWESOME.test(title) || BARE_TOOL.test(title.trim())) {
+        bad.push(`${game.slug} looks like a list: ${title}`);
+      }
       if (loose(title) === loose(owner(game)) && GENERIC_REPO.test(repoName(game))) {
         bad.push(`${game.slug} is named after a repository owner: ${title}`);
       }

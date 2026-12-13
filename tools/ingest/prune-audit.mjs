@@ -87,4 +87,8 @@ if (!DRY) {
   fs.writeFileSync('data/games.json', `${JSON.stringify(kept, null, 2)}\n`);
   fs.writeFileSync('data/screens.json', `${JSON.stringify(keptScreens, null, 2)}\n`);
   fs.writeFileSync('tools/ingest/out/pruned.json', `${JSON.stringify(removed, null, 1)}\n`);
+  // The full list, so a later top-up can never put one of them back.
+  const all = new Map(Object.entries(NOT_GAMES));
+  for (const row of JSON.parse(fs.readFileSync('tools/ingest/out/pruned-all.json', 'utf8'))) if (!all.has(row.slug)) all.set(row.slug, row.why);
+  fs.writeFileSync('tools/ingest/out/pruned-all.json', `${JSON.stringify([...all].map(([slug, why]) => ({ slug, why })), null, 1)}\n`);
 }

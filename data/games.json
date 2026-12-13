@@ -11890,26 +11890,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "editor",
-    "title": "Editor",
-    "pitch": "Editor is a fast-moving action game you can play in the browser. Pascal Editor is the free, open-source 3D building editor.",
-    "description": "Pascal Editor is the free, open-source 3D building editor. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/pascalorg/editor",
-    "licence": "MIT",
-    "playUrl": "https://www.pascal.app/editor",
-    "embed": false,
-    "thumbnail": "shots/editor.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "electro",
     "title": "Electro",
     "pitch": "No description from the author yet.",
@@ -33582,6 +33562,26 @@
     "embed": false,
     "thumbnail": "shots/space-jump.webp",
     "year": 2021,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "space-owner",
+    "title": "Space Owner",
+    "pitch": "Space Owner is a fast-moving action game you can play in the browser. Space Owner: a pixel-art space mission design game (NASA Space Apps Challenge 2026).",
+    "description": "Space Owner: a pixel-art space mission design game (NASA Space Apps Challenge 2026). Free in the browser. Source on GitHub under Apache-2.0.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "pixel-art",
+      "action"
+    ],
+    "repo": "https://github.com/vsevolod-ost/space-owner",
+    "licence": "Apache-2.0",
+    "playUrl": "https://vsevolod-ost.github.io/space-owner",
+    "embed": false,
+    "thumbnail": "shots/space-owner.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-13"
   },
