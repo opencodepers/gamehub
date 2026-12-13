@@ -30,6 +30,12 @@ for (const slug of keep) {
     console.log('no row', slug);
     continue;
   }
+  // Never trade a card that is already a real shot for another candidate: the
+  // pass writes a fresh candidate file for a game it has seen before.
+  if (row.status === 'recaptured' && row.reason === 'capture-sheet') {
+    console.log('already installed', slug);
+    continue;
+  }
   if (!DRY) {
     fs.mkdirSync(OLD, { recursive: true });
     const live = path.join(SHOTS, `${slug}.webp`);
