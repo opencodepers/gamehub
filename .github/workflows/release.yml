@@ -24,16 +24,7 @@ jobs:
 
       # The notes for this tag are the top section of CHANGELOG.md.
       - name: Take the release notes from the changelog
-        run: node -e "
-          const fs = require('node:fs');
-          const version = process.env.GITHUB_REF_NAME.replace(/^v/, '');
-          const text = fs.readFileSync('CHANGELOG.md', 'utf8');
-          const start = text.indexOf('## [' + version + ']');
-          if (start < 0) throw new Error('no changelog section for ' + version);
-          const rest = text.slice(start);
-          const end = rest.slice(1).search(/\n## \[/);
-          fs.writeFileSync('release-notes.md', (end < 0 ? rest : rest.slice(0, end + 1)).trim() + '\n');
-          "
+        run: node tools/site/release-notes.mjs
 
       - name: Zip the site
         run: cd dist && zip -qr "../gamehub-${GITHUB_REF_NAME}-site.zip" .
