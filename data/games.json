@@ -606,26 +606,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "3ds-web-stuff",
-    "title": "3DS Web stuff - home",
-    "pitch": "3DS Web stuff - home is a fast-moving action game you can play in the browser. A collection of games and other stuff designed specifically for the Nintendo 3DS browser.",
-    "description": "A collection of games and other stuff designed specifically for the Nintendo 3DS browser. Free in the browser. Source on GitHub under LGPL-2.1-only.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/Wolfyxon/3ds-web-stuff",
-    "licence": "LGPL-2.1-only",
-    "playUrl": "https://wolfyxon.github.io/3ds-web-stuff",
-    "embed": false,
-    "thumbnail": "shots/3ds-web-stuff.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "404-bc-pinball",
     "title": "404 BC Pinball",
     "pitch": "404 BC Pinball is a puzzle game you can play in the browser. (431 BC) The Spartan assembly voted war against the Delian League, led by Athens: it is the beginning of the Peloponnesian War.",
@@ -982,28 +962,6 @@
     "thumbnail": "shots/9-lives.webp",
     "year": 2025,
     "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "99points",
-    "title": "99 Points",
-    "pitch": "Play the Chinese 99 card game with two or more people around one table. Each player holds five cards and the score pool must never pass 99.",
-    "description": "A multiplayer card game for several players at one table, played with a standard deck and a running score.",
-    "genre": "Board & Cards",
-    "tags": [
-      "cards",
-      "multiplayer",
-      "chinese",
-      "trick-taking",
-      "table"
-    ],
-    "repo": "https://github.com/cuixiping/99points",
-    "licence": "LGPL-2.1-only",
-    "playUrl": "https://cuixiping.github.io/99points",
-    "embed": true,
-    "thumbnail": "shots/99points.webp",
-    "year": 2012,
-    "players": "both",
     "added": "2026-12-12"
   },
   {
@@ -2327,26 +2285,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "anything-about-game",
-    "title": "Anything About Game",
-    "pitch": "Anything About Game is a fast-moving action game you can play in the browser. A wonderful list of Game Development resources.",
-    "description": "A wonderful list of Game Development resources. Free in the browser. Source on GitHub under Apache-2.0.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/killop/anything_about_game",
-    "licence": "Apache-2.0",
-    "playUrl": "https://killop.github.io/anything_about_game",
-    "embed": false,
-    "thumbnail": "shots/anything-about-game.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "ap11",
     "title": "Ap11",
     "pitch": "No description from the author yet.",
@@ -3184,46 +3122,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "awesome-fable-5-2",
-    "title": "Awesome Fable 5.2",
-    "pitch": "Awesome Fable 5.2 is a fast-moving action game you can play in the browser. 309 live works and 179 video demos made with Claude Fable 5.2: browser games, 3D worlds, tools and animation, each with a GIF preview and a link",
-    "description": "309 live works and 179 video demos made with Claude Fable 5.2: browser games, 3D worlds, tools and animation, each with a GIF preview and a link to th. Free in the browser. Source on GitHub under CC0-1.0.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-    "licence": "CC0-1.0",
-    "playUrl": "https://fablelist.000ooo.ooo",
-    "embed": false,
-    "thumbnail": "shots/awesome-fable-5-2.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "awesome-gamedev",
-    "title": "Awesome Gamedev",
-    "pitch": "Awesome Gamedev is a fast-moving action game you can play in the browser. Im Martin Bustos, a game developer with 25&#43; years of experience, 15&#43; published games and 100&#43; Unity assets.",
-    "description": "Im Martin Bustos, a game developer with 25&#43; years of experience, 15&#43; published games and 100&#43; Unity assets. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/FronkonGames/Awesome-Gamedev",
-    "licence": "MIT",
-    "playUrl": "https://fronkongames.github.io",
-    "embed": false,
-    "thumbnail": "shots/awesome-gamedev.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "awesome-gamedev-agent-skills",
     "title": "Game Development Agent Skills for AI Coding Agents",
     "pitch": "Game Development Agent Skills for AI Coding Agents is a fast-moving action game you can play in the browser. 79 game dev agent skills for AI coding agents across Godot, Unity, Unreal, Ebitengine, Phaser, three.js, Bevy, ",
@@ -3239,108 +3137,6 @@
     "playUrl": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills",
     "embed": false,
     "thumbnail": "shots/awesome-gamedev-agent-skills.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "awesome-learning-resource",
-    "title": "Awesome Learning Resource",
-    "pitch": "Play Tetris, written with React, Redux and Immutable, on a small Chinese-language page. The blocks fall and the lines clear, and that is the whole of it.",
-    "description": "A curated list of all kinds of learning resources, blogs, books, videos and so on. Open source under GPL-3.0-only, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "tetris",
-      "puzzle",
-      "blocks",
-      "react",
-      "open source"
-    ],
-    "repo": "https://github.com/EdisonLeeeee/Awesome-Learning-Resource",
-    "licence": "GPL-3.0-only",
-    "playUrl": "https://chvin.github.io/react-tetris/?lan=cn",
-    "embed": true,
-    "thumbnail": "shots/awesome-learning-resource.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "awesome-open-source-games",
-    "title": "awesome open source games",
-    "pitch": "awesome open source games is a fast-moving action game you can play in the browser. Collection of Games that have the source code available on GitHub.",
-    "description": "Collection of Games that have the source code available on GitHub. Free in the browser. Source on GitHub under CC0-1.0.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/michelpereira/awesome-open-source-games",
-    "licence": "CC0-1.0",
-    "playUrl": "https://mindustrygame.github.io",
-    "embed": false,
-    "thumbnail": "shots/awesome-open-source-games.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "awesome-opus-5-5",
-    "title": "Awesome Opus 5.5",
-    "pitch": "Awesome Opus 5.5 is a fast-moving action game you can play in the browser. 195 live works and 621 video demos made with Claude Opus 5.5: browser games, 3D worlds, tools and animation, each with a GIF preview and a link t",
-    "description": "195 live works and 621 video demos made with Claude Opus 5.5: browser games, 3D worlds, tools and animation, each with a GIF preview and a link to the. Free in the browser. Source on GitHub under CC0-1.0.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/fengyiqicoder/awesome-opus-5.5",
-    "licence": "CC0-1.0",
-    "playUrl": "https://opuslist.000ooo.ooo",
-    "embed": false,
-    "thumbnail": "shots/awesome-opus-5-5.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "awesome-opus-5-5-usecase",
-    "title": "awesome opus 5.5 usecase",
-    "pitch": "awesome opus 5.5 usecase is a fast-moving action game you can play in the browser. Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
-    "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN. Free in the browser. Source on GitHub under CC0-1.0.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/coolbat/awesome-opus-5.5-usecase",
-    "licence": "CC0-1.0",
-    "playUrl": "https://aureliengmz.github.io/clearwater",
-    "embed": false,
-    "thumbnail": "shots/awesome-opus-5-5-usecase.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "awesome-rea",
-    "title": "awesome rea",
-    "pitch": "awesome rea is a fast-moving action game you can play in the browser. Discover open-source reverse-engineering projects, app reimplementations, game engines and compatibility layers.",
-    "description": "Discover open-source reverse-engineering projects, app reimplementations, game engines and compatibility layers. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "retro",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/kaixinbaba/awesome-rea",
-    "licence": "MIT",
-    "playUrl": "https://awesomerea.com",
-    "embed": false,
-    "thumbnail": "shots/awesome-rea.webp",
     "year": 2024,
     "players": "single",
     "added": "2026-12-13"
@@ -4745,27 +4541,6 @@
     "embed": true,
     "thumbnail": "shots/big-fish.webp",
     "year": 2019,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "big2small",
-    "title": "Big 2 Small",
-    "pitch": "Shrink and grow your way through puzzles on a top-down adventure map. A homebrew Game Boy and Game Boy Color game, played here in an emulator.",
-    "description": "A Game Boy puzzle game with a top-down adventure map, played in the browser through an emulator.",
-    "genre": "Puzzle",
-    "tags": [
-      "puzzle",
-      "gameboy",
-      "homebrew",
-      "adventure"
-    ],
-    "repo": "https://github.com/mdsteele/big2small",
-    "licence": "GPL-3.0-only",
-    "playUrl": "https://mdsteele.games/big2small",
-    "embed": true,
-    "thumbnail": "shots/big2small.webp",
-    "year": 2020,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -9196,28 +8971,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "craft",
-    "title": "Craft",
-    "pitch": "Walk a blocky world, dig it out and build with more than ten block types. A small Minecraft-like written in C with OpenGL, plus a server for online play.",
-    "description": "Craft - A 3D voxel world game. Open source under MIT, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "voxel",
-      "sandbox",
-      "building",
-      "multiplayer",
-      "open source"
-    ],
-    "repo": "https://github.com/fogleman/Craft",
-    "licence": "MIT",
-    "playUrl": "https://directory.fsf.org/wiki/License:Expat",
-    "embed": true,
-    "thumbnail": "shots/craft.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "crappybird",
     "title": "CrappyBird",
     "pitch": "CrappyBird is a fast-moving action game you can play in the browser. Clone of Flappy bird game in javascript using canvas 2d.",
@@ -12157,26 +11910,6 @@
     "added": "2026-12-13"
   },
   {
-    "slug": "eldiron",
-    "title": "Retro RPG Creator | Eldiron",
-    "pitch": "Retro RPG Creator | Eldiron is a role-playing game you can play in the browser. Eldiron is a retro RPG game creator for 2D, isometric, and first-person adventures.",
-    "description": "Eldiron is a retro RPG game creator for 2D, isometric, and first-person adventures. Free in the browser. Source on GitHub under MIT.",
-    "genre": "RPG",
-    "tags": [
-      "retro",
-      "rpg",
-      "browser"
-    ],
-    "repo": "https://github.com/markusmoenig/Eldiron",
-    "licence": "MIT",
-    "playUrl": "https://eldiron.com",
-    "embed": false,
-    "thumbnail": "shots/eldiron.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "electro",
     "title": "Electro",
     "pitch": "No description from the author yet.",
@@ -13604,27 +13337,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "fifteen-puzzle-maker",
-    "title": "Fifteen Puzzle Maker",
-    "pitch": "Give the page a picture and it cuts it into tiles for a classic fifteen puzzle. You can slide a whole row or column in one move.",
-    "description": "The classic fifteen puzzle with a twist: give it a picture and the page cuts it into squares and shuffles them. Then slide the tiles back into order.",
-    "genre": "Puzzle",
-    "tags": [
-      "sliding-puzzle",
-      "pictures",
-      "keyboard",
-      "gamepad"
-    ],
-    "repo": "https://github.com/Kirilllive/Fifteen_puzzle_maker",
-    "licence": "MIT",
-    "playUrl": "https://kirilllive.github.io/Fifteen_puzzle_maker/",
-    "embed": true,
-    "thumbnail": "shots/fifteen-puzzle-maker.webp",
-    "year": 2021,
-    "players": "single",
-    "added": "2026-12-11"
-  },
-  {
     "slug": "fight-back",
     "title": "Fight Back",
     "pitch": "No description from the author yet.",
@@ -14615,26 +14327,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "free-game-dev-assets",
-    "title": "Free Game Dev Assets",
-    "pitch": "Free Game Dev Assets is a fast-moving action game you can play in the browser. Curated free game assets and tools, with every licence read at its source.",
-    "description": "Curated free game assets and tools, with every licence read at its source. Free in the browser. Source on GitHub under CC0-1.0.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/TMHSDigital/Free-Game-Dev-Assets",
-    "licence": "CC0-1.0",
-    "playUrl": "https://tmhsdigital.github.io/Free-Game-Dev-Assets",
-    "embed": false,
-    "thumbnail": "shots/free-game-dev-assets.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "freeciv",
     "title": "Freeciv",
     "pitch": "Found cities, collect resources and build an empire from ancient times to space. Play alone against the computer or with other people, in 2D or WebGL.",
@@ -15306,26 +14998,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "gamejam-tools",
-    "title": "Gamejam Tools",
-    "pitch": "Gamejam Tools is a fast-moving action game you can play in the browser. Un repositorio con herramientas útiles y consejos para participar de una game jam y no morir en el intento.",
-    "description": "Un repositorio con herramientas útiles y consejos para participar de una game jam y no morir en el intento. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/natayadev/gamejam-tools",
-    "licence": "MIT",
-    "playUrl": "https://natayadev.github.io/gamejam-tools",
-    "embed": false,
-    "thumbnail": "shots/gamejam-tools.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "gameoff-2021",
     "title": "GameOff 2021",
     "pitch": "Start as a lone ant and build a super colony from the different ants you meet along the way. A roguelite entry for Game Off 2021.",
@@ -15347,26 +15019,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "games",
-    "title": "games",
-    "pitch": "games is a fast-moving action game you can play in the browser. A curated collection of 140+ playable HTML/Phaser/Three.js browser games.",
-    "description": "A curated collection of 140+ playable HTML/Phaser/Three.js browser games. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/sausi-7/games",
-    "licence": "MIT",
-    "playUrl": "https://sausi-7.github.io/games",
-    "embed": false,
-    "thumbnail": "shots/games.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "games-on-web-2023",
     "title": "Games ON Web 2023",
     "pitch": "Games ON Web 2023 is a simulation game you can play in the browser. A GTA-Like racing game to participate to the Games on Web (2023) competition.",
@@ -15383,26 +15035,6 @@
     "embed": false,
     "thumbnail": "shots/games-on-web-2023.webp",
     "year": 2023,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "games-tools",
-    "title": "Games Tools",
-    "pitch": "Games Tools is a puzzle game you can play in the browser. A web application featuring an engaging jigsaw puzzle and caro game and versatile image processing tools (square crop, grid splitter, resizer).",
-    "description": "A web application featuring an engaging jigsaw puzzle and caro game and versatile image processing tools (square crop, grid splitter, resizer). Free in the browser. Source on GitHub under MIT.",
-    "genre": "Puzzle",
-    "tags": [
-      "puzzle",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/TranHuuDat2004/games_tools",
-    "licence": "MIT",
-    "playUrl": "https://tranhuudat2004.github.io/games_tools",
-    "embed": false,
-    "thumbnail": "shots/games-tools.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -16315,26 +15947,6 @@
     "added": "2026-12-13"
   },
   {
-    "slug": "godot-game-dev-studio",
-    "title": "Godot Game Dev Studio",
-    "pitch": "Godot Game Dev Studio is a fast-moving action game you can play in the browser. À Brignais, création de site internet pour PME, audit IA & automatisation, agents IA, open source et évolution de site pour Lyon, Rhône et I",
-    "description": "À Brignais, création de site internet pour PME, audit IA & automatisation, agents IA, open source et évolution de site pour Lyon, Rhône et Isère. Free in the browser. Source on GitHub under LGPL-3.0-only.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/bgrenat/godot-game-dev-studio",
-    "licence": "LGPL-3.0-only",
-    "playUrl": "https://powehi.eu",
-    "embed": false,
-    "thumbnail": "shots/godot-game-dev-studio.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "godot-roguelike-example",
     "title": "Godot Roguelike",
     "pitch": "Click to move or attack and right-click to fire a ranged weapon through a generated dungeon. An unfinished Godot 4 roguelike kept as a learning example.",
@@ -16435,26 +16047,6 @@
     "year": 2021,
     "players": "single",
     "added": "2026-12-11"
-  },
-  {
-    "slug": "gp-sample-game",
-    "title": "GP Sample Game",
-    "pitch": "GP Sample Game is a role-playing game you can play in the browser. 적을 휩쓸고, 장비의 고유 효과를 조합해 승천에 도전하는 3D 액션 RPG.",
-    "description": "적을 휩쓸고, 장비의 고유 효과를 조합해 승천에 도전하는 3D 액션 RPG. Free in the browser. Source on GitHub under Unlicense.",
-    "genre": "RPG",
-    "tags": [
-      "3d",
-      "rpg",
-      "browser"
-    ],
-    "repo": "https://github.com/totokim222111/gp-sample-game",
-    "licence": "Unlicense",
-    "playUrl": "https://testlancegame.pages.dev",
-    "embed": false,
-    "thumbnail": "shots/gp-sample-game.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
   },
   {
     "slug": "grainearsopposite",
@@ -16892,26 +16484,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "happymapeditor",
-    "title": "HappyMapEditor",
-    "pitch": "HappyMapEditor is a platform game you can play in the browser. A online tilemap editor for 2d platform games.",
-    "description": "A online tilemap editor for 2d platform games. Free in the browser. Source on GitHub under Apache-2.0.",
-    "genre": "Platformer",
-    "tags": [
-      "platformer",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/alsritter/HappyMapEditor",
-    "licence": "Apache-2.0",
-    "playUrl": "https://alsritter.github.io/Genergaming",
-    "embed": false,
-    "thumbnail": "shots/happymapeditor.webp",
-    "year": 2022,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "harmonist",
     "title": "Harmonist",
     "pitch": "Sneak through a clan dungeon as a monkey to rescue your friend Shaedra. Light, noise and line of sight decide whether the guards see you.",
@@ -17080,26 +16652,6 @@
     "thumbnail": "shots/hero-academy.webp",
     "added": "2026-12-11",
     "embed": false
-  },
-  {
-    "slug": "heroscape-map-editor",
-    "title": "Heroscape Map Editor",
-    "pitch": "Heroscape Map Editor is a fast-moving action game you can play in the browser. Build a 3D map with hex-grid based pieces.",
-    "description": "Build a 3D map with hex-grid based pieces. Free in the browser. Source on GitHub under CC0-1.0.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/Dissolutio/heroscape-map-editor",
-    "licence": "CC0-1.0",
-    "playUrl": "https://hexoscape.com",
-    "embed": false,
-    "thumbnail": "shots/heroscape-map-editor.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
   },
   {
     "slug": "hexa-battle",
@@ -18645,26 +18197,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "javascript-graphic-adventure-maker",
-    "title": "JavaScript Graphic Adventure Maker",
-    "pitch": "JavaScript Graphic Adventure Maker is a role-playing game you can play in the browser. A free browser game: JavaScript Graphic Adventure Maker.",
-    "description": "A free browser game: JavaScript Graphic Adventure Maker. Free in the browser. Source on GitHub under MIT.",
-    "genre": "RPG",
-    "tags": [
-      "rpg",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/kreezii/jsgam.git",
-    "licence": "MIT",
-    "playUrl": "https://kreezii.github.io/jsgam",
-    "embed": false,
-    "thumbnail": "shots/javascript-graphic-adventure-maker.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "javascript-projects-beginners",
     "title": "JavaScript Projects: Biginners",
     "pitch": "JavaScript Projects: Biginners is a role-playing game you can play in the browser. Explore JavaScript projects for biginners to enhance your coding skills.",
@@ -19751,27 +19283,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "keep-them-off-the-line",
-    "title": "Keep Them Off the Line",
-    "pitch": "Keep zombies off the red line in a defence game built for VR. Each wave places them somewhere new, so you cannot hold one spot and wait.",
-    "description": "A js13kGames 2018 entry by Gabboraron. You defend a line on a green field from shapes that push toward it.",
-    "genre": "Strategy",
-    "tags": [
-      "vr",
-      "defence",
-      "zombies",
-      "waves"
-    ],
-    "repo": "https://github.com/js13kGames/keep-them-off-the-line",
-    "licence": "MPL-2.0",
-    "playUrl": "https://play.js13kgames.com/keep-them-off-the-line",
-    "embed": true,
-    "thumbnail": "shots/keep-them-off-the-line.webp",
-    "year": 2018,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "keepem-404",
     "title": "keepem-404",
     "pitch": "No description from the author yet.",
@@ -20355,28 +19866,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "lambdahack-github-io",
-    "title": "Lambdahack.github.io",
-    "pitch": "Crawl through a small dungeon that shows off the roguelike engine underneath it. Turn based movement, monsters and loot, all in the browser.",
-    "description": "The page where the JS version of the game runs from:. Open source under BSD-3-Clause, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "roguelike",
-      "dungeon-crawler",
-      "turn-based",
-      "engine",
-      "open source"
-    ],
-    "repo": "https://github.com/LambdaHack/lambdahack.github.io",
-    "licence": "BSD-3-Clause",
-    "playUrl": "https://lambdahack.github.io",
-    "embed": true,
-    "thumbnail": "shots/lambdahack-github-io.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "langterm",
     "title": "Ian Langworth ☠",
     "pitch": "Ian Langworth ☠ is a fast-moving action game you can play in the browser. Play The Archive, a game by Ian Langworth.",
@@ -20880,26 +20369,6 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
-  },
-  {
-    "slug": "leonaderi-com",
-    "title": "Leonaderi.com",
-    "pitch": "Leonaderi.com is a fast-moving action game you can play in the browser. I build products with language models: Sachbearbeiter.io, Artesiana, Agent2, Meditor24, Trawl.",
-    "description": "I build products with language models: Sachbearbeiter.io, Artesiana, Agent2, Meditor24, Trawl. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "retro",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/duozokker/leonaderi.com",
-    "licence": "MIT",
-    "playUrl": "https://www.leonaderi.com",
-    "embed": false,
-    "thumbnail": "shots/leonaderi-com.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
   },
   {
     "slug": "leonida",
@@ -22190,6 +21659,86 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "ludumdare46",
+    "title": "LudumDare46",
+    "pitch": "LudumDare46 is a fast-moving action game you can play in the browser. My entry to the 46th Ludum Dare game jam (compo rules).",
+    "description": "My entry to the 46th Ludum Dare game jam (compo rules). Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Aggrathon/LudumDare46",
+    "licence": "MIT",
+    "playUrl": "https://ldjam.com/events/ludum-dare/46/wkam-western-keep-it-alive-mission",
+    "embed": false,
+    "thumbnail": "shots/ludumdare46.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "ludumdare47",
+    "title": "LudumDare47",
+    "pitch": "LudumDare47 is a fast-moving action game you can play in the browser. My entry to the 47th Ludum Dare game jam (compo rules).",
+    "description": "My entry to the 47th Ludum Dare game jam (compo rules). Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Aggrathon/LudumDare47",
+    "licence": "MIT",
+    "playUrl": "https://ldjam.com/events/ludum-dare/47/the-lord-of-time",
+    "embed": false,
+    "thumbnail": "shots/ludumdare47.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "ludumdare48",
+    "title": "LudumDare48",
+    "pitch": "LudumDare48 is a fast-moving action game you can play in the browser. My entry to the 48th Ludum Dare game jam.",
+    "description": "My entry to the 48th Ludum Dare game jam. Free in the browser. Source on GitHub under Apache-2.0.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Aggrathon/LudumDare48",
+    "licence": "Apache-2.0",
+    "playUrl": "https://ldjam.com/events/ludum-dare/48/hextraordinary-hexplorers",
+    "embed": false,
+    "thumbnail": "shots/ludumdare48.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "ludumdare49",
+    "title": "LudumDare49",
+    "pitch": "LudumDare49 is a fast-moving action game you can play in the browser. My entry to the 49th Ludum Dare game jam.",
+    "description": "My entry to the 49th Ludum Dare game jam. Free in the browser. Source on GitHub under Apache-2.0.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Aggrathon/LudumDare49",
+    "licence": "Apache-2.0",
+    "playUrl": "https://ldjam.com/events/ludum-dare/49/sirtet",
+    "embed": false,
+    "thumbnail": "shots/ludumdare49.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "ludumdare50",
     "title": "LudumDare50",
     "pitch": "LudumDare50 is a fast-moving action game you can play in the browser. My entry to the 50th Ludum Dare game jam.",
@@ -22231,6 +21780,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "ludumdare52",
+    "title": "LudumDare52",
+    "pitch": "LudumDare52 is a fast-moving action game you can play in the browser. My entry to the 52nd Ludum Dare game jam.",
+    "description": "My entry to the 52nd Ludum Dare game jam. Free in the browser. Source on GitHub under Apache-2.0.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Aggrathon/LudumDare52",
+    "licence": "Apache-2.0",
+    "playUrl": "https://ldjam.com/events/ludum-dare/52/hardcore-combine-harvester",
+    "embed": false,
+    "thumbnail": "shots/ludumdare52.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "lumina",
+    "title": "Lumina",
+    "pitch": "Lumina is a puzzle game you can play in the browser. A minimalist optical physics simulation and puzzle game.",
+    "description": "A minimalist optical physics simulation and puzzle game. Free in the browser. Source on GitHub under AGPL-3.0-only.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "simulation",
+      "physics"
+    ],
+    "repo": "https://github.com/farhan-real/lumina",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://farhan-real.github.io/lumina",
+    "embed": false,
+    "thumbnail": "shots/lumina.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "luna-adventures",
     "title": "Luna Adventures",
     "pitch": "Run and jump as Luna the pug, dashing toward her human. Each run builds a fresh level and picks a new themed world, from a Canadian street to a soda world.",
@@ -22252,21 +21841,21 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "mados-kit-builder",
-    "title": "Mados Kit Builder",
-    "pitch": "Mados Kit Builder is a fast-moving action game you can play in the browser. Snap MADOS building blocks together on screen, then download the parts list and the files to print.",
-    "description": "Snap MADOS building blocks together on screen, then download the parts list and the files to print. Free in the browser. Source on GitHub under CC0-1.0.",
-    "genre": "Action",
+    "slug": "lycius",
+    "title": "Lycius",
+    "pitch": "Lycius is a strategy game you can play in the browser. Free real-time strategy in your browser, inspired by Rise of Nations.",
+    "description": "Free real-time strategy in your browser, inspired by Rise of Nations. Free in the browser. Source on GitHub under AGPL-3.0-only.",
+    "genre": "Strategy",
     "tags": [
-      "3d",
-      "action",
-      "browser"
+      "strategy",
+      "browser",
+      "open source"
     ],
-    "repo": "https://github.com/AlexK-Notable/mados-kit-builder",
-    "licence": "CC0-1.0",
-    "playUrl": "https://alexk-notable.github.io/mados-kit-builder",
+    "repo": "https://github.com/fazilaltinel/lycius",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://lycius.io",
     "embed": false,
-    "thumbnail": "shots/mados-kit-builder.webp",
+    "thumbnail": "shots/lycius.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-13"
@@ -22311,6 +21900,26 @@
     "year": 2023,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "mahjong",
+    "title": "Mahjong",
+    "pitch": "Mahjong is a card and board game you can play in the browser. A free mahjong solitaire game in your browser: match the open pairs and clear the tiles.",
+    "description": "A free mahjong solitaire game in your browser: match the open pairs and clear the tiles. Free in the browser. Source on GitHub under Unlicense.",
+    "genre": "Board & Cards",
+    "tags": [
+      "cards",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/jesuslovestyler/Mahjong",
+    "licence": "Unlicense",
+    "playUrl": "https://jesuslovestyler.github.io/Mahjong",
+    "embed": false,
+    "thumbnail": "shots/mahjong.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "maligna-kodera-classic",
@@ -22819,6 +22428,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "mcp-arcade-cabinets",
+    "title": "mcp arcade cabinets",
+    "pitch": "mcp arcade cabinets is a puzzle game you can play in the browser. Arcade games on one deterministic chassis: Ghost on the Menu (a replay shooter), Vibe Typer (a typing game), and COMPACT!",
+    "description": "Arcade games on one deterministic chassis: Ghost on the Menu (a replay shooter), Vibe Typer (a typing game), and COMPACT! Free in the browser. Source on GitHub under MIT.",
+    "genre": "Puzzle",
+    "tags": [
+      "retro",
+      "puzzle",
+      "shooter",
+      "arcade"
+    ],
+    "repo": "https://github.com/mcp-tool-shop-org/mcp-arcade-cabinets",
+    "licence": "MIT",
+    "playUrl": "https://mcp-tool-shop-org.github.io/mcp-arcade-cabinets",
+    "embed": false,
+    "thumbnail": "shots/mcp-arcade-cabinets.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "mecha-mayhem",
     "title": "mecha mayhem",
     "pitch": "A mech has malfunctioned and you must switch its terminals back on by cranking, mashing and typing codes. A GMTK Jam 2020 entry built from quick mini-games.",
@@ -23217,6 +22847,26 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "micras-globe",
+    "title": "Micras Globe",
+    "pitch": "Micras Globe is a fast-moving action game you can play in the browser. View the Micras world map as a 3D globe and measure distances.",
+    "description": "View the Micras world map as a 3D globe and measure distances. Free in the browser. Source on GitHub under MPL-2.0.",
+    "genre": "Action",
+    "tags": [
+      "3d",
+      "action",
+      "browser"
+    ],
+    "repo": "https://github.com/eddyplolz/micras-globe",
+    "licence": "MPL-2.0",
+    "playUrl": "https://eddyplolz.github.io/micras-globe",
+    "embed": false,
+    "thumbnail": "shots/micras-globe.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "micropolisjs",
@@ -23908,26 +23558,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "monster-2",
-    "title": "Monster 2",
-    "pitch": "No description from the author yet.",
-    "description": "Monster 2 - A JRPG-style game. Open source under Zlib, with a browser build from its own repository.",
-    "genre": "RPG",
-    "tags": [
-      "jam",
-      "open source",
-      "browser"
-    ],
-    "repo": "https://github.com/Nooskewl/monster-rpg-2",
-    "licence": "Zlib",
-    "playUrl": "https://directory.fsf.org/wiki/License:Zlib",
-    "embed": true,
-    "thumbnail": "shots/monster-2.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "monster-steps",
     "title": "Monster Steps",
     "pitch": "Cross a grid where a monster appears every 13 steps you take. Each of the 13 levels asks you to plan the whole route before you move.",
@@ -24097,6 +23727,46 @@
     "year": 2025,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "mort",
+    "title": "MORT",
+    "pitch": "MORT is a fast-moving action game you can play in the browser. MORT 번역기 프로젝트 - Real-time game translator with OCR.",
+    "description": "MORT 번역기 프로젝트 - Real-time game translator with OCR. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/kmonkeyhead/MORT",
+    "licence": "MIT",
+    "playUrl": "https://blog.naver.com/killkimno/70179867557",
+    "embed": false,
+    "thumbnail": "shots/mort.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "mr-bb-game",
+    "title": "Mr Bb Game",
+    "pitch": "Mr Bb Game is a platform game you can play in the browser. Run the jobsite, collect varied HVAC parts, and dodge falling construction debris in Mr.",
+    "description": "Run the jobsite, collect varied HVAC parts, and dodge falling construction debris in Mr. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/SergeiSysoev/mr-bb-game",
+    "licence": "MIT",
+    "playUrl": "https://sergeisysoev.github.io/mr-bb-game",
+    "embed": false,
+    "thumbnail": "shots/mr-bb-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "mr13lackie",
@@ -24890,6 +24560,26 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "nixie-fx",
+    "title": "Nixie FX",
+    "pitch": "Nixie FX is a fast-moving action game you can play in the browser. NixieFX is a free browser-based particle and VFX editor for Three.js and PixiJS web games, with an open-source runtime, CLI, and dedicated coding-agen.",
+    "description": "NixieFX is a free browser-based particle and VFX editor for Three.js and PixiJS web games, with an open-source runtime, CLI, and dedicated coding-agen. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/azakhary/nixie-fx",
+    "licence": "MIT",
+    "playUrl": "https://nixiefx.com",
+    "embed": false,
+    "thumbnail": "shots/nixie-fx.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "no-flight-zone-13",
     "title": "NO Flight Zone 13",
     "pitch": "Shoot down enemy planes and collect numbered coins, but keep your total under 13. Go over and the wallet empties as a penalty.",
@@ -24950,6 +24640,26 @@
     "embed": true,
     "thumbnail": "shots/noctis-gp.webp",
     "year": 2025,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "node",
+    "title": "Node",
+    "pitch": "Node is a fast-moving action game you can play in the browser. Run PixiJS but in Node.js environments, no browser required!",
+    "description": "Run PixiJS but in Node.js environments, no browser required! Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/pixijs-userland/node",
+    "licence": "MIT",
+    "playUrl": "https://pixijs.com",
+    "embed": false,
+    "thumbnail": "shots/node.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -25142,26 +24852,6 @@
     "added": "2026-12-11"
   },
   {
-    "slug": "novel-to-game",
-    "title": "Novel to Game — 用 AI 把小说改编成可玩的游戏 | ZenStory AI",
-    "pitch": "Novel to Game — 用 AI 把小说改编成可玩的游戏 | ZenStory AI is a fast-moving action game you can play in the browser. 5 个小说改游戏 skill，支持 Claude Code、Codex 与 Kimi Code：带出处设定集、玩法与美术策划、先灰盒后正式构建及新玩家盲玩验收。.",
-    "description": "5 个小说改游戏 skill，支持 Claude Code、Codex 与 Kimi Code：带出处设定集、玩法与美术策划、先灰盒后正式构建及新玩家盲玩验收。. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/zenstory-ai/novel-to-game",
-    "licence": "MIT",
-    "playUrl": "https://zenstory.ai/zh/novel-to-game",
-    "embed": false,
-    "thumbnail": "shots/novel-to-game.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "noxious-nebula",
     "title": "Noxious Nebula",
     "pitch": "No description from the author yet.",
@@ -25180,6 +24870,26 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "ns-shaft",
+    "title": "NS SHAFT",
+    "pitch": "NS SHAFT is a fast-moving action game you can play in the browser. An imitation of the NS-SHAFT game, which also named as 是男人就下一百层 or 小朋友下樓梯.",
+    "description": "An imitation of the NS-SHAFT game, which also named as 是男人就下一百层 or 小朋友下樓梯. Free in the browser. Source on GitHub under Apache-2.0.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/iPel/NS-SHAFT",
+    "licence": "Apache-2.0",
+    "playUrl": "https://ipel.github.io/NS-SHAFT",
+    "embed": false,
+    "thumbnail": "shots/ns-shaft.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "nuedeck",
@@ -25220,6 +24930,26 @@
     "embed": true,
     "thumbnail": "shots/numerusmaximus.webp",
     "year": 2022,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "o-o",
+    "title": "(o o)",
+    "pitch": "(o o) is a fast-moving action game you can play in the browser. ![65f69.gif](///raw/dca/a4/z/66135.gif) (o o) is an ASCII bullet hell game that is rendered entirely in the HTML DOM.",
+    "description": "![65f69.gif](///raw/dca/a4/z/66135.gif) (o o) is an ASCII bullet hell game that is rendered entirely in the HTML DOM. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "action",
+      "browser"
+    ],
+    "repo": "https://github.com/zimonitrome/LD56",
+    "licence": "MIT",
+    "playUrl": "https://zimonitrome.github.io/LD56",
+    "embed": false,
+    "thumbnail": "shots/o-o.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -25638,6 +25368,46 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "omf-2097-remastered",
+    "title": "OMF 2097 Remastered",
+    "pitch": "OMF 2097 Remastered is a fast-moving action game you can play in the browser. One Must Fall 2097 Remastered: the 1994 robot fighting classic, rebuilt in HD.",
+    "description": "One Must Fall 2097 Remastered: the 1994 robot fighting classic, rebuilt in HD. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "retro",
+      "3d",
+      "action"
+    ],
+    "repo": "https://github.com/Jared-woodruff/OMF-2097-Remastered",
+    "licence": "MIT",
+    "playUrl": "https://jared-woodruff.github.io/OMF-2097-Remastered",
+    "embed": false,
+    "thumbnail": "shots/omf-2097-remastered.webp",
+    "year": 2097,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "one-bar",
+    "title": "ONE BAR",
+    "pitch": "ONE BAR is a fast-moving action game you can play in the browser. ONE BAR is a one-shot physical signal ritual where your location becomes your score.",
+    "description": "ONE BAR is a one-shot physical signal ritual where your location becomes your score. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Salnika/ldjam-59-signal",
+    "licence": "MIT",
+    "playUrl": "https://ldjam-59-signal.vercel.app",
+    "embed": false,
+    "thumbnail": "shots/one-bar.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "one-guard",
     "title": "one-guard",
     "pitch": "Defend the one tower in the kingdom with a bow and a handful of arrows. Buy more arrows, faster shots and a quicker bow between rounds.",
@@ -25760,6 +25530,26 @@
     "year": 2026,
     "players": "multi",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "open-source-the-world",
+    "title": "Open Source The World",
+    "pitch": "Open Source The World is a fast-moving action game you can play in the browser. An open-world hacking game in the browser: walk the Grid, breach proprietary nodes and help the Solid Geeks crew set every line of code free",
+    "description": "An open-world hacking game in the browser: walk the Grid, breach proprietary nodes and help the Solid Geeks crew set every line of code free. Free in the browser. Source on GitHub under AGPL-3.0-only.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/SolidGeeks/open-source-the-world",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://solidgeeks.github.io/open-source-the-world",
+    "embed": false,
+    "thumbnail": "shots/open-source-the-world.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "opendominion",
@@ -25971,26 +25761,6 @@
     "added": "2026-12-04"
   },
   {
-    "slug": "openworld-js",
-    "title": "Home | Open World Zone",
-    "pitch": "Home | Open World Zone is a fast-moving action game you can play in the browser. A personal knowledge habitat in 3D.",
-    "description": "A personal knowledge habitat in 3D. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/kohunglee/openworld-js",
-    "licence": "MIT",
-    "playUrl": "https://openworld.zone",
-    "embed": false,
-    "thumbnail": "shots/openworld-js.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "openxcom",
     "title": "OpenXcom",
     "pitch": "Fight alien incursions with base building, interceptors and turn-based squad combat. The web build runs the full engine, but you upload your own game data.",
@@ -26090,6 +25860,26 @@
     "playUrl": "https://orbital.mfournier.com",
     "embed": false,
     "thumbnail": "shots/orbitaldelta.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "orchard-slots",
+    "title": "Orchard Slots",
+    "pitch": "Orchard Slots is a fast-moving action game you can play in the browser. A free slot machine game in your browser — spin the orchard reels and line up the fruit.",
+    "description": "A free slot machine game in your browser — spin the orchard reels and line up the fruit. Free in the browser. Source on GitHub under Unlicense.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/jesuslovestyler/Orchard-slots",
+    "licence": "Unlicense",
+    "playUrl": "https://jesuslovestyler.github.io/Orchard-slots",
+    "embed": false,
+    "thumbnail": "shots/orchard-slots.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-13"
@@ -26242,6 +26032,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "pac-fpom",
+    "title": "Pac Fpom",
+    "pitch": "Pac Fpom is a fast-moving action game you can play in the browser. FPOM Meme Hunt: a lightweight Pac-Man-style promo game for Fake Pepe On Massa.",
+    "description": "FPOM Meme Hunt: a lightweight Pac-Man-style promo game for Fake Pepe On Massa. Free in the browser. Source on GitHub under ISC.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/massivedev0/pac-fpom",
+    "licence": "ISC",
+    "playUrl": "https://massivedev0.github.io/pac-fpom",
+    "embed": false,
+    "thumbnail": "shots/pac-fpom.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "pacific-black-cats",
     "title": "Pacific Black Cats",
     "pitch": "Fly a black PBY Catalina on night missions over the Pacific, from picking up downed pilots to dropping torpedoes on ships. A tribute to the WWII squadron.",
@@ -26323,6 +26133,26 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "pacman-canvas",
+    "title": "pacman-canvas",
+    "pitch": "pacman-canvas is a fast-moving action game you can play in the browser. Play Pacman Canvas for free on your desktop or mobile.",
+    "description": "Play Pacman Canvas for free on your desktop or mobile. Free in the browser. Source on GitHub under CC-BY-SA-4.0.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/platzhersh/pacman-canvas.git",
+    "licence": "CC-BY-SA-4.0",
+    "playUrl": "https://pacman.platzh1rsch.ch",
+    "embed": false,
+    "thumbnail": "shots/pacman-canvas.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "paddle-duel",
@@ -26450,6 +26280,46 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "parity",
+    "title": "Parity",
+    "pitch": "Parity is a fast-moving action game you can play in the browser. Parity, an open-source browser game.",
+    "description": "Parity, an open-source browser game. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/abejfehr/parity",
+    "licence": "MIT",
+    "playUrl": "https://www.abefehr.com/parity",
+    "embed": false,
+    "thumbnail": "shots/parity.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "particle-clicker",
+    "title": "Particle Clicker",
+    "pitch": "Particle Clicker is a idle game you can play in the browser. An addictive incremental game that was made during the CERN Webfest 2014.",
+    "description": "An addictive incremental game that was made during the CERN Webfest 2014. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Idle",
+    "tags": [
+      "idle",
+      "physics",
+      "browser"
+    ],
+    "repo": "https://github.com/particle-clicker/particle-clicker.git",
+    "licence": "MIT",
+    "playUrl": "https://particle-clicker.github.io/particle-clicker",
+    "embed": false,
+    "thumbnail": "shots/particle-clicker.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "particularism",
     "title": "Particularism",
     "pitch": "No description from the author yet.",
@@ -26468,6 +26338,26 @@
     "year": 2014,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "path-of-summoner",
+    "title": "Path Of Summoner",
+    "pitch": "Path Of Summoner is a fast-moving action game you can play in the browser. Game about summoning creatures by item combinations.",
+    "description": "Game about summoning creatures by item combinations. Free in the browser. Source on GitHub under CC0-1.0.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/pedryx/path-of-summoner",
+    "licence": "CC0-1.0",
+    "playUrl": "https://pedryx.github.io/path-of-summoner",
+    "embed": false,
+    "thumbnail": "shots/path-of-summoner.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "pathfinding-race",
@@ -26489,6 +26379,26 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "pawfect-stack",
+    "title": "Pawfect Stack",
+    "pitch": "Pawfect Stack is a fast-moving action game you can play in the browser. Two web browser games, made for JS13K 2025.",
+    "description": "Two web browser games, made for JS13K 2025. Free in the browser. Source on GitHub under Apache-2.0.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/adrien-gueret/pawfect-stack",
+    "licence": "Apache-2.0",
+    "playUrl": "https://adrien-gueret.github.io/pawfect-stack",
+    "embed": false,
+    "thumbnail": "shots/pawfect-stack.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "pawfect-stack-oracle-of-chaos",
@@ -26577,27 +26487,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "pegma",
-    "title": "Pegma",
-    "pitch": "Jump one peg over another to remove it, and keep going until a single peg is left on the board. A free version of peg solitaire for phones and the browser.",
-    "description": "A free cross-platform version of Peg solitaire, made for phones and the web.",
-    "genre": "Puzzle",
-    "tags": [
-      "peg-solitaire",
-      "board",
-      "puzzle",
-      "mobile"
-    ],
-    "repo": "https://github.com/khlebobul/pegma",
-    "licence": "MIT",
-    "playUrl": "https://pegma.vercel.app",
-    "embed": true,
-    "thumbnail": "shots/pegma.webp",
-    "year": 2025,
-    "players": "single",
-    "added": "2026-12-11"
-  },
-  {
     "slug": "penalty-shootout",
     "title": "Penalty Shootout",
     "pitch": "Take five kicks against the keeper and pick your corner each time. A short browser football game with nothing to install.",
@@ -26618,6 +26507,26 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "pendulum",
+    "title": "Pendulum",
+    "pitch": "Pendulum is a fast-moving action game you can play in the browser. A physics-inspired 2D browser game for both mobile and desktop that involves an alien swinging from a rope to avoid obst.",
+    "description": "A physics-inspired 2D browser game for both mobile and desktop that involves an alien swinging from a rope to avoid obst. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "physics",
+      "action"
+    ],
+    "repo": "https://github.com/christophmark/pendulum",
+    "licence": "MIT",
+    "playUrl": "https://christophmark.github.io/pendulum/pendulum/index.html",
+    "embed": false,
+    "thumbnail": "shots/pendulum.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "penguin-platformer",
@@ -26808,42 +26717,42 @@
     "added": "2026-12-11"
   },
   {
-    "slug": "phaser-ce-npm-webpack-typescript-starter-project",
-    "title": "Phaser CE Npm Webpack Typescript Starter Project",
-    "pitch": "Phaser CE Npm Webpack Typescript Starter Project is a simulation game you can play in the browser. Project to get you started with your Phaser-CE (using the npm module) game using Typescript and Webpack for building!",
-    "description": "Project to get you started with your Phaser-CE (using the npm module) game using Typescript and Webpack for building! Free in the browser. Source on GitHub under Unlicense.",
-    "genre": "Simulation",
-    "tags": [
-      "simulation",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/rroylance/phaser-ce-npm-webpack-typescript-starter-project",
-    "licence": "Unlicense",
-    "playUrl": "https://rroylance.github.io/phaser-npm-webpack-typescript-starter-project",
-    "embed": false,
-    "thumbnail": "shots/phaser-ce-npm-webpack-typescript-starter-project.webp",
-    "year": 2023,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "phaser3-particle-editor",
-    "title": "Phaser3 Particle Editor",
-    "pitch": "Phaser3 Particle Editor is a fast-moving action game you can play in the browser. A flexible editor for building phaser particles.",
-    "description": "A flexible editor for building phaser particles. Free in the browser. Source on GitHub under MIT.",
+    "slug": "phaser-game",
+    "title": "phaser game",
+    "pitch": "phaser game is a fast-moving action game you can play in the browser. This is the repo for The super-natural power troll, a game built with phaser.",
+    "description": "This is the repo for The super-natural power troll, a game built with phaser. Free in the browser. Source on GitHub under MIT.",
     "genre": "Action",
     "tags": [
       "action",
       "browser",
       "open source"
     ],
-    "repo": "https://github.com/koreezgames/phaser3-particle-editor",
+    "repo": "https://github.com/jacklehamster/phaser-game",
     "licence": "MIT",
-    "playUrl": "https://koreezgames.github.io/phaser3-particle-editor",
+    "playUrl": "https://jacklehamster.github.io/phaser-game",
     "embed": false,
-    "thumbnail": "shots/phaser3-particle-editor.webp",
-    "year": 2020,
+    "thumbnail": "shots/phaser-game.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "phaser-node-kit",
+    "title": "Phaser Node Kit",
+    "pitch": "Phaser Node Kit is a fast-moving action game you can play in the browser. Rapid Game Development with PhaserJS and Node for Modern Browsers.",
+    "description": "Rapid Game Development with PhaserJS and Node for Modern Browsers. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/develephant/phaser-node-kit",
+    "licence": "MIT",
+    "playUrl": "https://develephant.github.io/phaser-node-kit",
+    "embed": false,
+    "thumbnail": "shots/phaser-node-kit.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -26869,23 +26778,43 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "phasereditor2d-v3",
-    "title": "PhaserEditor2D V3",
-    "pitch": "PhaserEditor2D V3 is a fast-moving action game you can play in the browser. A web-based IDE for HTML5 game development.",
-    "description": "A web-based IDE for HTML5 game development. Free in the browser. Source on GitHub under MIT.",
+    "slug": "phaser3-swipeable-level-selection",
+    "title": "Phaser3 Swipeable Level Selection",
+    "pitch": "Phaser3 Swipeable Level Selection is a fast-moving action game you can play in the browser. A very nice swipeable level selection menu for Phaser 3 games.",
+    "description": "A very nice swipeable level selection menu for Phaser 3 games. Free in the browser. Source on GitHub under MIT.",
     "genre": "Action",
     "tags": [
       "action",
       "browser",
       "open source"
     ],
-    "repo": "https://github.com/PhaserEditor2D/PhaserEditor2D-v3",
+    "repo": "https://github.com/yandeu/phaser3-swipeable-level-selection",
     "licence": "MIT",
-    "playUrl": "https://phasereditor2d.com",
+    "playUrl": "https://yandeu.github.io/phaser3-swipeable-level-selection",
     "embed": false,
-    "thumbnail": "shots/phasereditor2d-v3.webp",
+    "thumbnail": "shots/phaser3-swipeable-level-selection.webp",
     "year": 2024,
     "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "phaserquest",
+    "title": "Phaserquest",
+    "pitch": "Phaserquest is a role-playing game you can play in the browser. Phaser Quest is a reproduction of Mozilla&#8217;s multiplayer online game Browserquest.",
+    "description": "Phaser Quest is a reproduction of Mozilla&#8217;s multiplayer online game Browserquest. Free in the browser. Source on GitHub under MIT.",
+    "genre": "RPG",
+    "tags": [
+      "multiplayer",
+      "rpg",
+      "browser"
+    ],
+    "repo": "https://github.com/Jerenaux/phaserquest",
+    "licence": "MIT",
+    "playUrl": "https://www.dynetisgames.com/2017/03/18/phaser-quest",
+    "embed": false,
+    "thumbnail": "shots/phaserquest.webp",
+    "year": 2024,
+    "players": "both",
     "added": "2026-12-13"
   },
   {
@@ -27643,28 +27572,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "pmd-fan-web-github-io",
-    "title": "Pmd Fan Web.github.io",
-    "pitch": "Explore randomly made dungeon floors from a roster of 1,045 Pokemon, one step at a time for you and the enemies. Forty-five dungeons and guild ranks to climb.",
-    "description": "미궁 탐험대 - 포켓몬 불가사의 던전 풍 비공식 웹 팬게임. Open source under AGPL-3.0-only, with a browser build from its own repository.",
-    "genre": "Action",
-    "tags": [
-      "roguelike",
-      "dungeon-crawler",
-      "pokemon",
-      "turn-based",
-      "open source"
-    ],
-    "repo": "https://github.com/pmd-fan-web/pmd-fan-web.github.io",
-    "licence": "AGPL-3.0-only",
-    "playUrl": "https://pmd-fan-web.github.io",
-    "embed": true,
-    "thumbnail": "shots/pmd-fan-web-github-io.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "poke-survivors",
     "title": "Poke Survivors",
     "pitch": "Poke Survivors is a role-playing game you can play in the browser. Pokémon × Vampire Survivors — open source fan game built with Phaser 3 + TypeScript.",
@@ -27681,6 +27588,26 @@
     "embed": false,
     "thumbnail": "shots/poke-survivors.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "pokemon-survivors",
+    "title": "Pokemon Survivors",
+    "pitch": "Pokemon Survivors is a role-playing game you can play in the browser. Fan game gratuito estilo Vampire Survivors com Pokémon.",
+    "description": "Fan game gratuito estilo Vampire Survivors com Pokémon. Free in the browser. Source on GitHub under MIT.",
+    "genre": "RPG",
+    "tags": [
+      "roguelike",
+      "rpg",
+      "browser"
+    ],
+    "repo": "https://github.com/pedrobarretto/pokemon-survivors",
+    "licence": "MIT",
+    "playUrl": "https://www.pokemonsurvivors.com",
+    "embed": false,
+    "thumbnail": "shots/pokemon-survivors.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -27771,6 +27698,26 @@
     "year": 2026
   },
   {
+    "slug": "pond",
+    "title": "Pond",
+    "pitch": "Pond is a fast-moving action game you can play in the browser. Pond - Pound is about relaxing and exploring a beautiful world.",
+    "description": "Pond - Pound is about relaxing and exploring a beautiful world. Free in the browser. Source on GitHub under GPL-3.0-only.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Zolmeister/pond",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://zolmeister.com",
+    "embed": false,
+    "thumbnail": "shots/pond.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "pong-almost-from-scratch",
     "title": "PONG ALMOST FROM SCRATCH",
     "pitch": "PONG ALMOST FROM SCRATCH is a fast-moving action game you can play in the browser. This is an attempt of making the game pong using modern programming languages.",
@@ -27829,28 +27776,6 @@
     "playUrl": "https://play.js13kgames.com/poopicorn",
     "embed": true,
     "thumbnail": "shots/poopicorn.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "pop-pop-win",
-    "title": "Pop, Pop, Win!",
-    "pitch": "Play Minesweeper in the browser: click to open a square, shift-click to flag it, shift-click a number to clear fast. One wrong flag and you hit a bomb.",
-    "description": "A version of Minesweeper written in Dart. Click hidden squares to open them, shift-click to flag a mine, and shift-click a revealed number to clear around it while you take the risk. Pete Parisi drew the art.",
-    "genre": "Action",
-    "tags": [
-      "minesweeper",
-      "puzzle",
-      "classic",
-      "logic",
-      "open source"
-    ],
-    "repo": "https://github.com/dart-lang/sample-pop_pop_win",
-    "licence": "BSD-3-Clause",
-    "playUrl": "https://directory.fsf.org/wiki/License:BSD_3Clause",
-    "embed": true,
-    "thumbnail": "shots/pop-pop-win.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
@@ -28293,6 +28218,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "protector-game",
+    "title": "Protector Game",
+    "pitch": "Protector Game is a fast-moving action game you can play in the browser. Retro 2D helicopter arcade shooter inspired by 16-bit Amiga classics.",
+    "description": "Retro 2D helicopter arcade shooter inspired by 16-bit Amiga classics. Free in the browser. Source on GitHub under AGPL-3.0-only.",
+    "genre": "Action",
+    "tags": [
+      "pixel-art",
+      "retro",
+      "shooter",
+      "arcade",
+      "action"
+    ],
+    "repo": "https://github.com/dtechniker/Protector-Game-",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://dtechniker.github.io/Protector-Game-",
+    "embed": false,
+    "thumbnail": "shots/protector-game.webp",
+    "year": 2026,
+    "players": "both",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "pulse",
     "title": "Pulse",
     "pitch": "No description from the author yet.",
@@ -28564,26 +28511,6 @@
     "year": 2024,
     "players": "single",
     "added": "2026-12-12"
-  },
-  {
-    "slug": "python-wasm-plus",
-    "title": "python wasm plus",
-    "pitch": "python wasm plus is a simulation game you can play in the browser. ~~sandbox for making Pygame CPython apps on WebAssembly, and also run CPython testsuite in browser~~ use Pygbag instead on https://github.com/pygame-w.",
-    "description": "~~sandbox for making Pygame CPython apps on WebAssembly, and also run CPython testsuite in browser~~ use Pygbag instead on https://github.com/pygame-w. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Simulation",
-    "tags": [
-      "simulation",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/pmp-p/python-wasm-plus",
-    "licence": "MIT",
-    "playUrl": "https://pmp-p.github.io/python-wasm-plus/python311.html?org.python3.11.0&all",
-    "embed": false,
-    "thumbnail": "shots/python-wasm-plus.webp",
-    "year": 2022,
-    "players": "single",
-    "added": "2026-12-13"
   },
   {
     "slug": "pyxyzzy",
@@ -28916,6 +28843,26 @@
     "embed": false,
     "thumbnail": "shots/raiders-of-the-lost-page.webp",
     "year": 2020,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "raidhealersimulator",
+    "title": "RaidHealerSimulator",
+    "pitch": "RaidHealerSimulator is a simulation game you can play in the browser. The simulation experience of what it&#x2019;s like to be a healer in an MMORPG raid, complete with a variety of abilities and a challenging boss battl",
+    "description": "The simulation experience of what it&#x2019;s like to be a healer in an MMORPG raid, complete with a variety of abilities and a challenging boss battl. Free in the browser. Source on GitHub under Apache-2.0.",
+    "genre": "Simulation",
+    "tags": [
+      "simulation",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/fydar/RaidHealerSimulator",
+    "licence": "Apache-2.0",
+    "playUrl": "https://fydar.dev/portfolio/raidhealersimulator",
+    "embed": false,
+    "thumbnail": "shots/raidhealersimulator.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -29319,6 +29266,26 @@
     "embed": false,
     "thumbnail": "shots/raven.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "rbg",
+    "title": "RBG",
+    "pitch": "RBG is a role-playing game you can play in the browser. A Phaser game demo for a tile-matching RPG.",
+    "description": "A Phaser game demo for a tile-matching RPG. Free in the browser. Source on GitHub under MIT.",
+    "genre": "RPG",
+    "tags": [
+      "rpg",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Osmose/RBG",
+    "licence": "MIT",
+    "playUrl": "https://osmose.ceo/RBG",
+    "embed": false,
+    "thumbnail": "shots/rbg.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -30264,6 +30231,46 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "rlcard",
+    "title": "Rlcard",
+    "pitch": "Rlcard is a card and board game you can play in the browser. Reinforcement Learning / AI Bots in Card (Poker) Games - Blackjack, Leduc, Texas, DouDizhu, Mahjong, UNO.",
+    "description": "Reinforcement Learning / AI Bots in Card (Poker) Games - Blackjack, Leduc, Texas, DouDizhu, Mahjong, UNO. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Board & Cards",
+    "tags": [
+      "cards",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/datamllab/rlcard",
+    "licence": "MIT",
+    "playUrl": "https://rlcard.org",
+    "embed": false,
+    "thumbnail": "shots/rlcard.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "road-brawler",
+    "title": "Road Brawler",
+    "pitch": "Road Brawler is a simulation game you can play in the browser. A simple racing game inspired by the classic.",
+    "description": "A simple racing game inspired by the classic. Free in the browser. Source on GitHub under MPL-2.0.",
+    "genre": "Simulation",
+    "tags": [
+      "retro",
+      "racing",
+      "simulation"
+    ],
+    "repo": "https://github.com/jfmdev/road-brawler",
+    "licence": "MPL-2.0",
+    "playUrl": "https://jfmdev.github.io/road-brawler",
+    "embed": false,
+    "thumbnail": "shots/road-brawler.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "road-the-game",
     "title": "Road The Game",
     "pitch": "Cross a road as a chicken and score for the cars you hit, with a bonus for a quick death. Traffic thickens over time and a countdown warns of a storm of cars.",
@@ -30533,6 +30540,26 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "roclicker",
+    "title": "Roclicker",
+    "pitch": "Roclicker is a idle game you can play in the browser. 2D incremental clicker game built in one day with Godot 4.5.1 and GDScript.",
+    "description": "2D incremental clicker game built in one day with Godot 4.5.1 and GDScript. Free in the browser. Source on GitHub under AGPL-3.0-only.",
+    "genre": "Idle",
+    "tags": [
+      "idle",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/teri-farti/Roclicker",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://teri-farti.github.io/roclicker_page",
+    "embed": false,
+    "thumbnail": "shots/roclicker.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "roguelike",
     "title": "Oath",
     "pitch": "Escape a goblin outpost as a prisoner with almost no health and no healing. Every fight can pull the whole floor, so end each one fast or slip past it.",
@@ -30651,26 +30678,6 @@
     "playUrl": "https://lihor-hub.github.io/romanian-folk-fight",
     "embed": false,
     "thumbnail": "shots/romanian-folk-fight.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "room",
-    "title": "Room",
-    "pitch": "Room is a fast-moving action game you can play in the browser. A personal site that is a 3D room: switch camera shots, play VHS tapes on a TV, listen to lofi radio.",
-    "description": "A personal site that is a 3D room: switch camera shots, play VHS tapes on a TV, listen to lofi radio. Free in the browser. Source on GitHub under MPL-2.0.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/piabrota/room",
-    "licence": "MPL-2.0",
-    "playUrl": "https://room.piabrota.art",
-    "embed": false,
-    "thumbnail": "shots/room.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-13"
@@ -30841,28 +30848,6 @@
     "embed": true,
     "thumbnail": "shots/rpg.webp",
     "year": 2021,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
-    "slug": "rsc-server",
-    "title": "Rsc Server",
-    "pitch": "Run a RuneScape Classic private server with quests, skills and NPC combat, from Node.js. The browser client can join over WebRTC for multiplayer.",
-    "description": "🌎 runescape classic private server mmorpg emulator. Open source under AGPL-3.0-only, with a browser build from its own repository.",
-    "genre": "RPG",
-    "tags": [
-      "mmorpg",
-      "runescape",
-      "server",
-      "nodejs",
-      "open source"
-    ],
-    "repo": "https://github.com/2003scape/rsc-server",
-    "licence": "AGPL-3.0-only",
-    "playUrl": "https://2003scape.github.io",
-    "embed": true,
-    "thumbnail": "shots/rsc-server.webp",
-    "year": 2023,
     "players": "single",
     "added": "2026-12-12"
   },
@@ -31117,6 +31102,26 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "sacred-spark",
+    "title": "Sacred Spark",
+    "pitch": "Sacred Spark is a puzzle game you can play in the browser. Summon cleansing fire by placing gems around tablets in this otherworldly puzzle game!!",
+    "description": "Summon cleansing fire by placing gems around tablets in this otherworldly puzzle game!! Free in the browser. Source on GitHub under MIT.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/SethRobinson/sacredspark",
+    "licence": "MIT",
+    "playUrl": "https://www.rtsoft.com/sacredspark_original",
+    "embed": false,
+    "thumbnail": "shots/sacred-spark.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "sadracer",
@@ -31938,6 +31943,26 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "shadow-of-the-beast-html5",
+    "title": "shadow-of-the-beast-html5",
+    "pitch": "shadow-of-the-beast-html5 is a fast-moving action game you can play in the browser. A free browser game: shadow-of-the-beast-html5.",
+    "description": "A free browser game: shadow-of-the-beast-html5. Free in the browser. Source on GitHub under Apache-2.0.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/spleennooname/shadow-of-the-beast-html5.git",
+    "licence": "Apache-2.0",
+    "playUrl": "https://spleennooname.github.io/shadow-of-the-beast-html5",
+    "embed": false,
+    "thumbnail": "shots/shadow-of-the-beast-html5.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "shadow-of-the-keening-star",
     "title": "Shadow of the Keening Star",
     "pitch": "In this retro text-based puzzle adventure game, you’ve been led to an abandoned New England house by a mysterious letter",
@@ -32063,6 +32088,27 @@
     "year": 2024,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "shattered-pixel-dungeon",
+    "title": "Shattered Pixel Dungeon",
+    "pitch": "Shattered Pixel Dungeon is a role-playing game you can play in the browser. This is Shattered Pixel, the home page of Evans various works, most notably Shattered Pixel Dungeon.",
+    "description": "This is Shattered Pixel, the home page of Evans various works, most notably Shattered Pixel Dungeon. Free in the browser. Source on GitHub under GPL-3.0-only.",
+    "genre": "RPG",
+    "tags": [
+      "roguelike",
+      "dungeon",
+      "pixel-art",
+      "rpg"
+    ],
+    "repo": "https://github.com/00-Evan/shattered-pixel-dungeon",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://shatteredpixel.com/shatteredpd",
+    "embed": false,
+    "thumbnail": "shots/shattered-pixel-dungeon.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "shield-maiden",
@@ -32192,6 +32238,26 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "shmup-re",
+    "title": "Shmup.re",
+    "pitch": "Shmup.re is a fast-moving action game you can play in the browser. Learning Reason/OCaml by making an old-school canvas game.",
+    "description": "Learning Reason/OCaml by making an old-school canvas game. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "action",
+      "browser"
+    ],
+    "repo": "https://github.com/af/shmup.re",
+    "licence": "MIT",
+    "playUrl": "https://af.github.io/shmup.re",
+    "embed": false,
+    "thumbnail": "shots/shmup-re.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "shooooooot",
     "title": "Shooooooot",
     "pitch": "Move with one stick and fire with the other in a twin-stick arena shooter. Keyboard and mouse work too, with the shot going toward the cursor.",
@@ -32250,6 +32316,26 @@
     "embed": false,
     "thumbnail": "shots/shoot-game.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "shooterv2",
+    "title": "Shooterv2",
+    "pitch": "Shooterv2 is a platform game you can play in the browser. A run and gun roguelike platformer with destructible environments.",
+    "description": "A run and gun roguelike platformer with destructible environments. Free in the browser. Source on GitHub under GPL-3.0-only.",
+    "genre": "Platformer",
+    "tags": [
+      "roguelike",
+      "platformer",
+      "shooter"
+    ],
+    "repo": "https://github.com/vishnu5104/shooterv2",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://vishnu5104.github.io/shooterv2",
+    "embed": false,
+    "thumbnail": "shots/shooterv2.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -32817,6 +32903,26 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "snake-game-p5",
+    "title": "Snake Game P5",
+    "pitch": "Snake Game P5 is a puzzle game you can play in the browser. The Snake Game made with p5.js :snake::video_game.",
+    "description": "The Snake Game made with p5.js :snake::video_game. Free in the browser. Source on GitHub under ISC.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/rich-97/snake-game-p5",
+    "licence": "ISC",
+    "playUrl": "https://rich-97.github.io/snake-game-p5",
+    "embed": false,
+    "thumbnail": "shots/snake-game-p5.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "snake-monochrome",
     "title": "404 Snake Monochrome",
     "pitch": "Play the Nokia snake again in black and white: eat the dots, grow longer and do not bite your own tail. One screen, one colour.",
@@ -32836,6 +32942,26 @@
     "thumbnail": "shots/snake-monochrome.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "snake-new",
+    "title": "Snake_new",
+    "pitch": "Snake_new is a puzzle game you can play in the browser. Snake_new - Classic nokia snake game using web.",
+    "description": "Snake_new - Classic nokia snake game using web. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Puzzle",
+    "tags": [
+      "retro",
+      "puzzle",
+      "browser"
+    ],
+    "repo": "https://github.com/RabiRoshan/snake_game",
+    "licence": "MIT",
+    "playUrl": "https://rabiroshan.github.io/snake_game",
+    "embed": false,
+    "thumbnail": "shots/snake-new.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "snake-vs-invaders",
@@ -33064,6 +33190,26 @@
     "year": 2017,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "solid-pixi",
+    "title": "Solid Pixi",
+    "pitch": "Solid Pixi is a fast-moving action game you can play in the browser. Build games and interactive applications with PIXI and Solid.",
+    "description": "Build games and interactive applications with PIXI and Solid. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "action",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/sammccord/solid-pixi",
+    "licence": "MIT",
+    "playUrl": "https://sammccord.github.io/solid-pixi",
+    "embed": false,
+    "thumbnail": "shots/solid-pixi.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "solitairelib",
@@ -35615,27 +35761,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "syzygy",
-    "title": "Syzygy",
-    "pitch": "Work through interlocking word and logic puzzles that only make sense together, in the style of The Fool's Errand. Each grid opens the next.",
-    "description": "System Syzygy is a puzzle game in the style of Cliff Johnson's The Fool's Errand and 3 in Three, and Andrew Plotkin's System's Twilight. The puzzles share one story that you piece together as you solve them.",
-    "genre": "Puzzle",
-    "tags": [
-      "puzzle",
-      "wordplay",
-      "meta",
-      "narrative"
-    ],
-    "repo": "https://github.com/mdsteele/syzygy",
-    "licence": "GPL-3.0-only",
-    "playUrl": "https://mdsteele.games/syzygy",
-    "embed": true,
-    "thumbnail": "shots/syzygy.webp",
-    "year": 2016,
-    "players": "single",
-    "added": "2026-12-12"
-  },
-  {
     "slug": "t5c",
     "title": "T5c",
     "pitch": "T5c is a role-playing game you can play in the browser. Building a open source multiplayer 3d rpg using babylon.js and colyseus.",
@@ -36005,26 +36130,6 @@
     "year": 2014,
     "players": "single",
     "added": "2026-12-12"
-  },
-  {
-    "slug": "terrarium",
-    "title": "Terrarium",
-    "pitch": "Terrarium is a fast-moving action game you can play in the browser. A comprehensive collection of the latest 3D games, worlds, videos and visualizations—with trending refreshed every 8 hours and free archives of comple.",
-    "description": "A comprehensive collection of the latest 3D games, worlds, videos and visualizations—with trending refreshed every 8 hours and free archives of comple. Free in the browser. Source on GitHub under CC0-1.0.",
-    "genre": "Action",
-    "tags": [
-      "3d",
-      "action",
-      "browser"
-    ],
-    "repo": "https://github.com/AI-Terrarium/terrarium",
-    "licence": "CC0-1.0",
-    "playUrl": "https://terraium.ai/index.html",
-    "embed": false,
-    "thumbnail": "shots/terrarium.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
   },
   {
     "slug": "tessel",
@@ -36501,27 +36606,6 @@
     "year": 2021,
     "players": "single",
     "added": "2026-12-13"
-  },
-  {
-    "slug": "the-hallway",
-    "title": "The Hallway",
-    "pitch": "Walk one corridor of doors, find the keycard and reach the exit without a sound. Every floor you clear adds another, and the hallway remembers your runs.",
-    "description": "A first-person escape loop in a corridor of doors, where the keycard is never where you left it. Each cleared floor adds another and makes the hallway less friendly.",
-    "genre": "Simulation",
-    "tags": [
-      "horror",
-      "first-person",
-      "escape",
-      "procedural"
-    ],
-    "repo": "https://github.com/the-silly-team/the-hallway",
-    "licence": "MIT",
-    "playUrl": "https://the-silly-team.github.io/the-hallway",
-    "embed": true,
-    "thumbnail": "shots/the-hallway.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-12"
   },
   {
     "slug": "the-hidden-death",
@@ -40130,26 +40214,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "wasmcart",
-    "title": "wasmcart",
-    "pitch": "wasmcart is a simulation game you can play in the browser. Portable, sandboxed game cartridges powered by WebAssembly.",
-    "description": "Portable, sandboxed game cartridges powered by WebAssembly. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Simulation",
-    "tags": [
-      "retro",
-      "simulation",
-      "browser"
-    ],
-    "repo": "https://github.com/wasmcart/wasmcart",
-    "licence": "MIT",
-    "playUrl": "https://wasmcart.org",
-    "embed": false,
-    "thumbnail": "shots/wasmcart.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "watashi-no-shashin",
     "title": "Watashi No Shashin",
     "pitch": "Hunt the mall for a wifi signal and take selfies for Tony's followers, typing the caption before anyone else takes the hotspot. Mum arrives in an hour.",
@@ -40254,26 +40318,6 @@
     "added": "2026-12-13"
   },
   {
-    "slug": "web-games",
-    "title": "Web Games — Free Online Games, No Install, No Signup",
-    "pitch": "Web Games — Free Online Games, No Install, No Signup is a fast-moving action game you can play in the browser. A collection of free online games you can play instantly in your browser.",
-    "description": "A collection of free online games you can play instantly in your browser. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/mashukui/web-games",
-    "licence": "MIT",
-    "playUrl": "https://mashukui.github.io/web-games",
-    "embed": false,
-    "thumbnail": "shots/web-games.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "webassetstudio",
     "title": "WebAssetStudio",
     "pitch": "WebAssetStudio is a fast-moving action game you can play in the browser. WebAssetStudio is an online viewer and extractor for game asset bundles.",
@@ -40311,26 +40355,6 @@
     "embed": true,
     "thumbnail": "shots/webosu-2-github-io.webp",
     "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
-    "slug": "website",
-    "title": "Website",
-    "pitch": "Website is a role-playing game you can play in the browser. Explore The Expanse, the first interactive act on the LibreCosta website.",
-    "description": "Explore The Expanse, the first interactive act on the LibreCosta website. Free in the browser. Source on GitHub under BSD-3-Clause.",
-    "genre": "RPG",
-    "tags": [
-      "rpg",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/librecosta/website",
-    "licence": "BSD-3-Clause",
-    "playUrl": "https://librecosta.com",
-    "embed": false,
-    "thumbnail": "shots/website.webp",
-    "year": 2026,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -40540,26 +40564,6 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
-  },
-  {
-    "slug": "wi-unity-game",
-    "title": "lucasctnh | Unity Play",
-    "pitch": "lucasctnh | Unity Play is a platform game you can play in the browser. Play free browser games made with Unity, from FPS and karting to 2D platformers, and share your own creations with the community.",
-    "description": "Play free browser games made with Unity, from FPS and karting to 2D platformers, and share your own creations with the community. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Platformer",
-    "tags": [
-      "platformer",
-      "racing",
-      "browser"
-    ],
-    "repo": "https://github.com/lucscout/wi-unity-game",
-    "licence": "MIT",
-    "playUrl": "https://play.unity.com/en/user/253b7b4e-0f7e-4bc0-9b77-96bb59baba29",
-    "embed": false,
-    "thumbnail": "shots/wi-unity-game.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
   },
   {
     "slug": "widelands",
@@ -40873,26 +40877,6 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
-  },
-  {
-    "slug": "workbench",
-    "title": "GameSpice - Open Source Gaming Platform",
-    "pitch": "GameSpice - Open Source Gaming Platform is a platform game you can play in the browser. GameSpice is an open source gaming platform for Godot games.",
-    "description": "GameSpice is an open source gaming platform for Godot games. Free in the browser. Source on GitHub under MIT.",
-    "genre": "Platformer",
-    "tags": [
-      "platformer",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/gamespice-platform/workbench",
-    "licence": "MIT",
-    "playUrl": "https://gamespice.net",
-    "embed": false,
-    "thumbnail": "shots/workbench.webp",
-    "year": 2024,
-    "players": "single",
-    "added": "2026-12-13"
   },
   {
     "slug": "workmelt",

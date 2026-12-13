@@ -15,11 +15,6 @@
     "reason": "football pitch with teams"
   },
   {
-    "slug": "99points",
-    "status": "ok",
-    "reason": "card table in play with hands and score"
-  },
-  {
     "slug": "a-trivia-game",
     "status": "ok",
     "reason": "lit floor with letter blocks"
@@ -63,11 +58,6 @@
     "slug": "beerplop",
     "status": "ok",
     "reason": "idle game; first frame asks for a game speed, plays after the pick. curl gets 405, a browser loads it"
-  },
-  {
-    "slug": "big2small",
-    "status": "ok",
-    "reason": "Game Boy emulator running the game"
   },
   {
     "slug": "bike",
@@ -258,11 +248,6 @@
     "slug": "farmsim",
     "status": "ok",
     "reason": "play field visible"
-  },
-  {
-    "slug": "fifteen-puzzle-maker",
-    "status": "recaptured",
-    "reason": "slider puzzle tiles being arranged, editor panel beside"
   },
   {
     "slug": "flamesimpleplatformer",
@@ -1930,11 +1915,6 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "pegma",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "pew-pew",
     "status": "ok",
     "reason": "play field in the first frame (js13k review)"
@@ -2230,11 +2210,6 @@
     "reason": "play field after the start pass"
   },
   {
-    "slug": "syzygy",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "taileater",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -2256,11 +2231,6 @@
   },
   {
     "slug": "th08-web",
-    "status": "recaptured",
-    "reason": "own browser capture"
-  },
-  {
-    "slug": "the-hallway",
     "status": "recaptured",
     "reason": "own browser capture"
   },
@@ -2681,11 +2651,6 @@
   },
   {
     "slug": "invoke-the-code",
-    "status": "ok",
-    "reason": "play field in the first frame (js13k review)"
-  },
-  {
-    "slug": "keep-them-off-the-line",
     "status": "ok",
     "reason": "play field in the first frame (js13k review)"
   },
@@ -4965,11 +4930,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "awesome-learning-resource",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "godot-wild-jam-29",
     "status": "placeholder",
     "reason": "no usable frame"
@@ -5875,11 +5835,6 @@
     "reason": "play field after the start pass"
   },
   {
-    "slug": "lambdahack-github-io",
-    "status": "menu",
-    "reason": "picture was a page, editor or text screen"
-  },
-  {
     "slug": "fslemming",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -5961,11 +5916,6 @@
   },
   {
     "slug": "tunnel-trouble",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "pmd-fan-web-github-io",
     "status": "recaptured",
     "reason": "play field after the start pass"
   },
@@ -6115,21 +6065,6 @@
     "reason": "capture-sheet"
   },
   {
-    "slug": "craft",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "monster-2",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "pop-pop-win",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "avabranch",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -6168,11 +6103,6 @@
     "slug": "dungeon-crawler-rpg-od",
     "status": "recaptured",
     "reason": "play field after the start pass"
-  },
-  {
-    "slug": "rsc-server",
-    "status": "placeholder",
-    "reason": "no usable frame"
   },
   {
     "slug": "pixelfx",
@@ -8450,11 +8380,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "editor",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
     "slug": "img2threejs",
     "status": "menu",
     "reason": "no usable frame"
@@ -8525,11 +8450,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "awesome-fable-5-2",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
     "slug": "arch",
     "status": "menu",
     "reason": "page image was a logo, badge or text card"
@@ -8548,11 +8468,6 @@
     "slug": "image-to-3dlab",
     "status": "menu",
     "reason": "readme image was not a game picture"
-  },
-  {
-    "slug": "novel-to-game",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "prehistoric-animal-museum",
@@ -8580,11 +8495,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "eldiron",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "programming-language-benchmarks",
     "status": "menu",
     "reason": "no usable frame"
@@ -8596,16 +8506,6 @@
   },
   {
     "slug": "reldens",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "phasereditor2d-v3",
-    "status": "menu",
-    "reason": "readme image was not a game picture"
-  },
-  {
-    "slug": "phaser-ce-npm-webpack-typescript-starter-project",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -8680,11 +8580,6 @@
     "reason": "page image was a logo, badge or text card"
   },
   {
-    "slug": "phaser3-particle-editor",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "phaser-box2d",
     "status": "menu",
     "reason": "no usable frame"
@@ -8743,11 +8638,6 @@
     "slug": "dave-gnukem",
     "status": "menu",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "free-game-dev-assets",
-    "status": "menu",
-    "reason": "readme image was not a game picture"
   },
   {
     "slug": "character-simulator",
@@ -8835,11 +8725,6 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "games",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "hook-a-fish",
     "status": "menu",
     "reason": "readme image was not a game picture"
@@ -8855,21 +8740,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "games-tools",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "openworld-js",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "3ds-web-stuff",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "flock",
     "status": "recaptured",
     "reason": "readme-auto"
@@ -8881,11 +8751,6 @@
   },
   {
     "slug": "aigeneratedgame",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "godot-game-dev-studio",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -8933,11 +8798,6 @@
     "slug": "snowling",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "wi-unity-game",
-    "status": "recaptured",
-    "reason": "social image"
   },
   {
     "slug": "ak-archive",
@@ -9025,24 +8885,9 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "python-wasm-plus",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "terrarium",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "zombie-hunter",
     "status": "menu",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "awesome-opus-5-5",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "cayley-flight-simulator",
@@ -9145,11 +8990,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "gamejam-tools",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "night-city",
     "status": "menu",
     "reason": "no usable frame"
@@ -9190,19 +9030,9 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "web-games",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "bash-fighter",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "happymapeditor",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "mirrorisk",
@@ -9225,11 +9055,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "wasmcart",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
     "slug": "bataille",
     "status": "menu",
     "reason": "no usable frame"
@@ -9243,11 +9068,6 @@
     "slug": "crayon-contraptions",
     "status": "menu",
     "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "heroscape-map-editor",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "scandeck",
@@ -9333,11 +9153,6 @@
     "slug": "threejs-shmup",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "website",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "688-attack-hub",
@@ -9530,11 +9345,6 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "mados-kit-builder",
-    "status": "menu",
-    "reason": "picture was a page, editor or text screen"
-  },
-  {
     "slug": "memory",
     "status": "menu",
     "reason": "no usable frame"
@@ -9555,11 +9365,6 @@
     "reason": "social image"
   },
   {
-    "slug": "room",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
     "slug": "shifter",
     "status": "menu",
     "reason": "no usable frame"
@@ -9578,11 +9383,6 @@
     "slug": "turnbasedbattles",
     "status": "menu",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "workbench",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "3d-runner-game",
@@ -9610,11 +9410,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "anything-about-game",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "ares",
     "status": "menu",
     "reason": "no usable frame"
@@ -9636,26 +9431,6 @@
   },
   {
     "slug": "auto-sudoku",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "awesome-gamedev",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "awesome-open-source-games",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "awesome-opus-5-5-usecase",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "awesome-rea",
     "status": "menu",
     "reason": "page image was a logo, badge or text card"
   },
@@ -9880,11 +9655,6 @@
     "reason": "page image was a logo, badge or text card"
   },
   {
-    "slug": "gp-sample-game",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
     "slug": "grandma-gta",
     "status": "recaptured",
     "reason": "readme-auto"
@@ -9921,11 +9691,6 @@
   },
   {
     "slug": "jambrain",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "javascript-graphic-adventure-maker",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -9975,11 +9740,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "leonaderi-com",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
     "slug": "linuxgsm",
     "status": "menu",
     "reason": "no usable frame"
@@ -9996,6 +9756,246 @@
   },
   {
     "slug": "ludum-dare-28",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ludumdare46",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ludumdare47",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ludumdare48",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ludumdare49",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ludumdare52",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "lumina",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "lycius",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "mahjong",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "mcp-arcade-cabinets",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "micras-globe",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "mort",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "mr-bb-game",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "nixie-fx",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "node",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ns-shaft",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "o-o",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "omf-2097-remastered",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "one-bar",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "open-source-the-world",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "orchard-slots",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "pac-fpom",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "pacman-canvas",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "parity",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "particle-clicker",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "path-of-summoner",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "pawfect-stack",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "pendulum",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "phaser-game",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "phaser-node-kit",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "phaser3-swipeable-level-selection",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "phaserquest",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "pokemon-survivors",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "pond",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "protector-game",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "raidhealersimulator",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "rbg",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "rlcard",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "road-brawler",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "roclicker",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "sacred-spark",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "shadow-of-the-beast-html5",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "shattered-pixel-dungeon",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "shmup-re",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "shooterv2",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "snake-game-p5",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "snake-new",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "solid-pixi",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "editor",
     "status": "menu",
     "reason": "no usable frame"
   }

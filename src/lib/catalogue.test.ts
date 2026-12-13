@@ -217,6 +217,29 @@ describe('catalogue', () => {
     }
   });
 
+  it('holds at least 2000 games', () => {
+    expect(games.length).toBeGreaterThanOrEqual(2000);
+  });
+
+  it('has no title that reads like a list or a repository handle', () => {
+    const LIST_WORDS =
+      /(\bawesome lists?\b|\ba list of\b|\blist of\b|\bcollection of\b|\bcurated\b|\bshowcase\b|\bportal of\b|\bdirectory of\b|\basset pack\b|\bstarter (project|template|kit)\b|\blevel editor\b|\bmap editor\b|\bparticle editor\b|\bpuzzle maker\b|\bgame engine\b|\brenderer\b|\bgithub\.io\b|\bsample project\b|\bsample game\b|\bpersonal site\b|\bhome page\b)/i;
+    const AWESOME = /^awesome\s+.*(\blists?\b|\bgames?\b|\bgamedev\b|\bresources?\b|\busecase\b|\bprojects?\b|\bopen source\b)/i;
+    const GENERIC_REPO = /^(website|site|game|games|app|project|portfolio|blog|homepage|home|page|web|demo|personal-website|my-site)$/i;
+    const owner = (game: Game) => /github\.com\/([^/]+)\//.exec(game.repo)?.[1].toLowerCase() ?? '';
+    const repoName = (game: Game) => /github\.com\/[^/]+\/([^/]+)/.exec(game.repo)?.[1].toLowerCase() ?? '';
+    const loose = (text: string) => text.toLowerCase().replace(/[^a-z0-9]/g, '');
+    const bad: string[] = [];
+    for (const game of games) {
+      const title = game.title;
+      if (LIST_WORDS.test(title) || AWESOME.test(title)) bad.push(`${game.slug} looks like a list: ${title}`);
+      if (loose(title) === loose(owner(game)) && GENERIC_REPO.test(repoName(game))) {
+        bad.push(`${game.slug} is named after a repository owner: ${title}`);
+      }
+    }
+    expect(bad).toEqual([]);
+  });
+
   it('marks embed games and browser pages consistently', () => {
     expect(games.some((game) => game.embed)).toBe(true);
     expect(games.some((game) => !game.embed)).toBe(true);

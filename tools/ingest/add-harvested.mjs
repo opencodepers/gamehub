@@ -251,8 +251,14 @@ const ranked = [...rows].sort((a, b) => {
   return jamB - jamA || (b.stars ?? 0) - (a.stars ?? 0) || String(a.slug).localeCompare(String(b.slug));
 });
 
+// A slug that the audit took out must never come back in through a later top-up.
+const PRUNED = fs.existsSync(path.join(OUT, 'pruned.json'))
+  ? new Set(JSON.parse(fs.readFileSync(path.join(OUT, 'pruned.json'), 'utf8')).map((row) => row.slug))
+  : new Set();
+
 for (const row of ranked) {
   if (picked.length >= need) break;
+  if (PRUNED.has(row.slug)) continue;
   // A jam entry has one playable address. The gallery page wraps the game in a
   // frame, so the direct play host is used when the gallery address is seen.
   const playUrl = clean(row.finalUrl || row.playUrl).replace(
