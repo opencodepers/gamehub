@@ -19,6 +19,11 @@ const rows = screens as Entry[];
 const byslug = new Map(rows.map((row) => [row.slug, row]));
 const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 
+// 862 cards still show a drawn tile: a `placeholder` file or the `menu` tile.
+// This number only goes down. Raise it only when a new game is added without a
+// picture, and say why in the change.
+const DRAWN_TILE_CEILING = 862;
+
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {
     const missing = games.map((game) => game.slug).filter((slug) => !byslug.has(slug));
@@ -48,6 +53,11 @@ describe('screenshot decisions', () => {
       .filter((row) => !allowed.has(menuBucket(row.reason)) || row.reason.trim().length === 0)
       .map((row) => `${row.slug}: ${row.reason}`);
     expect(bad).toEqual([]);
+  });
+
+  it('never lets the drawn-tile count go up between builds', () => {
+    const drawn = rows.filter((row) => row.status === 'placeholder' || row.status === 'menu').length;
+    expect(drawn).toBeLessThanOrEqual(DRAWN_TILE_CEILING);
   });
 
   it('counts real shots and fallback tiles for the About page', () => {
