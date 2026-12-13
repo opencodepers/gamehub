@@ -15,11 +15,10 @@ const path = require('path');
 const sharp = require('sharp');
 
 const STAGING = path.resolve('public/shots/.staging');
-const STATE = path.resolve('tools/ingest/out/menu-recapture.json');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-function loadState() {
-  return fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : {};
+function loadState(file) {
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
 }
 
 async function shoot(page) {
@@ -43,9 +42,18 @@ async function changed(a, b) {
   }
 }
 
-module.exports = async function captureMenu({ context, games, concurrency = 2, gapMs = 3000, budgetMs = 240000 }) {
+module.exports = async function captureMenu({
+  context,
+  games,
+  concurrency = 2,
+  gapMs = 3000,
+  budgetMs = 240000,
+  firstWaitMs = 20000,
+  stateFile = 'menu-recapture.json',
+}) {
   fs.mkdirSync(STAGING, { recursive: true });
-  const state = loadState();
+  const STATE = path.resolve('tools/ingest/out', stateFile);
+  const state = loadState(STATE);
   const queue = games.filter((g) => !state[g.slug]);
   const started = Date.now();
   const report = [];
@@ -60,9 +68,10 @@ module.exports = async function captureMenu({ context, games, concurrency = 2, g
       if (gapMs) await sleep(gapMs);
       try {
         await page.goto(game.playUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
-        // 20 s for the first frame: poll for a canvas or a game frame.
+        // 20 s by default for the first frame: poll for a canvas or a game frame.
         let ready = false;
-        for (let i = 0; i < 40; i += 1) {
+        const polls = Math.ceil(firstWaitMs / 500);
+        for (let i = 0; i < polls; i += 1) {
           ready = await page.evaluate(() => {
             const own = [...document.querySelectorAll('canvas')].some((c) => c.width > 60 && c.height > 40);
             return own || document.querySelectorAll('iframe').length > 0;
