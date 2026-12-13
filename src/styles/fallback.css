@@ -1,11 +1,10 @@
 /* Designed cover ---------------------------------------------------------
-   Some games open on a menu, so their best shot is not gameplay. Those cards
-   get a designed cover: a calm two-tone gradient chosen from the genre, a motif
-   taken from the game's tags, the genre in small caps and the name in the
-   Meridian type. Nothing on it refers to a missing picture. */
+   A game with no play-field picture gets a quiet cover, not a broken image:
+   a flat charcoal surface, the genre as a mono label, and the name in Inter.
+   No gradient, no motif, no shadow. The card border does the framing. */
 
 .thumb-fallback {
-  background: var(--bg-color-backdrop);
+  background: var(--surface-2);
 }
 
 .drawn-tile {
@@ -14,69 +13,86 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  gap: 2px;
-  padding: var(--core-3);
+  gap: var(--s-1);
+  padding: var(--s-4);
   overflow: hidden;
-}
-
-.drawn-motif {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  color: rgba(255, 255, 255, 0.12);
-  pointer-events: none;
-  transition: color 160ms ease;
-}
-
-.card:hover .drawn-motif {
-  color: rgba(255, 255, 255, 0.18);
+  background: var(--surface-2);
 }
 
 .drawn-genre {
   position: relative;
   flex: none;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.4;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.62);
+  color: var(--faint);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
+.drawn-name::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 1px;
+  margin-bottom: var(--s-2);
+  background: var(--line-strong);
+}
+
 .drawn-name {
   position: relative;
-  /* The tile is a fixed box: the name keeps its lines instead of shrinking. */
   flex: none;
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
   overflow: hidden;
   overflow-wrap: anywhere;
-  font-size: clamp(13px, 9cqi, 26px);
-  /* Room for descenders, so the clip never touches the letters. */
-  line-height: 1.2;
+  font-size: clamp(15px, 9cqi, 24px);
+  line-height: 1.15;
   font-weight: 600;
   letter-spacing: -0.03em;
-  color: #fff;
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+  color: var(--text);
 }
 
-/* A long name gets a size down and one more line, so it still reads whole. */
 .drawn-tile[data-long='true'] .drawn-name {
-  font-size: clamp(12px, 7.4cqi, 20px);
+  font-size: clamp(14px, 7.4cqi, 19px);
   -webkit-line-clamp: 4;
 }
 
-/* The small cards in the curated rows carry the motif alone: their body
+/* The small cards in the curated rows carry the surface alone: their body
    already prints the name and the genre. */
 .tile-cover {
   padding: 0;
 }
 
-.tile-cover .drawn-motif {
-  color: rgba(255, 255, 255, 0.16);
+/* The game stage when there is no screenshot either. */
+.stage-cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: var(--s-2);
+  width: 100%;
+  height: 100%;
+  padding: var(--s-6);
+  background: var(--surface-2);
+}
+
+.stage-cover-title::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 1px;
+  margin-bottom: var(--s-3);
+  background: var(--line-strong);
+}
+
+.stage-cover-title {
+  font-size: clamp(24px, 3.4vw, 40px);
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  color: var(--text);
 }

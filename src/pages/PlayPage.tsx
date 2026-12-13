@@ -6,15 +6,16 @@ import { catalogueLoaded, gameBySlug, loadCatalogue, shotUrl } from '../lib/cata
 import { useCatalogue } from '../hooks/useCatalogue';
 import { collectionGames, collectionsForGame } from '../lib/collections';
 import { controlsFor, sessionLength, similarByTags } from '../lib/discover';
+import { loadFrames, siteName, statusOf, type FrameStatus } from '../lib/frames';
 import { genreSlug } from '../lib/filters';
 import { href } from '../lib/router';
 import { screenStatus } from '../lib/screens';
 import { useCollection } from '../collection';
 
 /**
- * One game, one URL. The stage shows the best screenshot we took; Play swaps
- * it for the game itself when the page allows framing, and Full screen hands
- * the stage to the browser.
+ * One game, one URL. The stage shows the best screenshot we took. Play swaps
+ * it for the game itself only when the page allows framing; a page that blocks
+ * framing opens on its own site instead, so the stage never shows a refusal.
  */
 export function PlayPage({ slug }: { slug: string }) {
   // A deep link may point at a game that is not in the first slice.
@@ -23,13 +24,23 @@ export function PlayPage({ slug }: { slug: string }) {
   const { rememberPlayed } = useCollection();
   const stage = useRef<HTMLDivElement>(null);
   const [playing, setPlaying] = useState(false);
-  const [loaded, setLoaded] = useState(false);
+  const [framing, setFraming] = useState<FrameStatus>('unknown');
 
   useEffect(() => {
     if (game) rememberPlayed(game.slug);
     setPlaying(false);
-    setLoaded(false);
   }, [game, rememberPlayed, version]);
+
+  useEffect(() => {
+    if (!game) return;
+    let live = true;
+    void loadFrames().then((table) => {
+      if (live) setFraming(statusOf(table, game.slug));
+    });
+    return () => {
+      live = false;
+    };
+  }, [game]);
 
   if (!game) {
     if (!catalogueLoaded()) {
@@ -55,6 +66,8 @@ export function PlayPage({ slug }: { slug: string }) {
   const players =
     game.players === 'both' ? 'Single or multiplayer' : game.players === 'multi' ? 'Two or more' : 'Single player';
   const screenshot = screenStatus(game.slug) !== 'menu';
+  const canFrame = framing === 'allowed';
+  const site = siteName(game.playUrl);
   const repoPath = game.repo.replace(/^https:\/\/github\.com\//, '');
   const similar = similarByTags(game, 4);
   const memberships = collectionsForGame(game);
@@ -86,53 +99,45 @@ export function PlayPage({ slug }: { slug: string }) {
           </div>
         </div>
         <div className="game-actions">
-          {game.embed ? (
+          {canFrame ? (
             <button type="button" className="btn btn-primary" onClick={() => setPlaying(true)}>
-              Play
+              {playing ? 'Restart' : 'Play'}
             </button>
           ) : (
             <a className="btn btn-primary" href={game.playUrl} target="_blank" rel="noreferrer noopener">
-              Play in a new tab
+              Play on {site}
             </a>
           )}
           <HeartButton slug={game.slug} title={game.title} />
         </div>
       </header>
 
-      <div className="game-stage" ref={stage}>
-        {playing && game.embed ? (
+      <div className={screenshot ? 'game-stage' : 'game-stage is-cover'} ref={stage}>
+        {canFrame && playing ? (
           <iframe
             src={game.playUrl}
             title={`${game.title} — play in the browser`}
             allow="fullscreen; gamepad; autoplay; clipboard-write"
-            onLoad={() => setLoaded(true)}
           />
         ) : screenshot ? (
           <img src={shotUrl(game)} alt={`Screenshot of ${game.title}`} width={880} height={495} />
         ) : (
-          <div className="stage-fallback">
-            <span className="stage-fallback-title">{game.title}</span>
-            <span className="stage-fallback-note">The first screen of this game is its menu.</span>
+          <div className="stage-cover">
+            <span className="label">{game.genre}</span>
+            <span className="stage-cover-title">{game.title}</span>
           </div>
         )}
 
-        {!game.embed && <span className="stage-note">Opens in its own tab</span>}
-
-        <div className="game-stage-actions">
-          {game.embed ? (
-            <button type="button" className="stage-btn stage-btn-primary" onClick={() => setPlaying(true)}>
-              {playing ? (loaded ? 'Restart' : 'Loading…') : 'Play'}
+        {canFrame && (
+          <div className="game-stage-actions">
+            <button type="button" className="stage-btn" onClick={enterFullscreen}>
+              Full screen
             </button>
-          ) : (
-            <a className="stage-btn stage-btn-primary" href={game.playUrl} target="_blank" rel="noreferrer noopener">
-              Play
-            </a>
-          )}
-          <button type="button" className="stage-btn" onClick={enterFullscreen}>
-            Full screen
-          </button>
-        </div>
+          </div>
+        )}
       </div>
+
+      {!canFrame && <p className="stage-line">Opens on {site} in a new tab.</p>}
 
       <ShareRow game={game} />
 
@@ -179,11 +184,6 @@ export function PlayPage({ slug }: { slug: string }) {
               </span>
             ))}
           </div>
-          <p className="game-text" style={{ marginTop: 'var(--s-4)', fontSize: 13 }}>
-            {game.embed
-              ? 'This game allows its page inside another site, so Play keeps you here.'
-              : 'This game does not allow framing, so Play opens it in its own tab.'}
-          </p>
         </aside>
       </div>
 

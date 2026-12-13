@@ -10,17 +10,22 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  background: var(--bg-color-default);
-  border: 1px solid var(--border-color-default);
-  border-radius: var(--border-radius-3);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
   overflow: hidden;
-  transition: box-shadow var(--anim-duration-sm) var(--anim-ease-out),
-    border-color var(--anim-duration-sm) var(--anim-ease-out);
+  transition: transform var(--dur-2) var(--ease-out), border-color var(--dur-2) var(--ease-soft);
 }
 
 .card:hover {
-  border-color: var(--border-color-disabled);
-  box-shadow: var(--shadow-2);
+  border-color: var(--line-strong);
+  transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card:hover {
+    transform: none;
+  }
 }
 
 .card-link {
@@ -30,9 +35,9 @@
 .thumb {
   position: relative;
   aspect-ratio: 16 / 9;
-  background: var(--bg-color-hover);
+  background: var(--surface-2);
   overflow: hidden;
-  /* The drawn tile sizes its name against this box. */
+  /* The cover sizes its name against this box. */
   container-type: inline-size;
 }
 
@@ -52,17 +57,18 @@
 }
 
 .card-body {
-  padding: var(--core-3);
+  padding: var(--s-3);
   display: flex;
   flex-direction: column;
-  gap: var(--core-1);
+  gap: 2px;
 }
 
 .card-title {
-  font-size: var(--type-size-14);
-  line-height: var(--type-height-20);
-  font-weight: var(--font-weight-600);
-  color: var(--type-color-heading);
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--text);
 }
 
 .card-meta {
@@ -73,9 +79,9 @@
 }
 
 .card-genre {
-  font-size: var(--type-size-12);
-  line-height: var(--type-height-16);
-  color: var(--type-color-subtle);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--faint);
   white-space: normal;
 }
 
@@ -84,10 +90,10 @@
 }
 
 .card-year {
-  font-size: var(--type-size-12);
-  line-height: var(--type-height-16);
-  color: var(--type-color-subtle);
-  opacity: 0.7;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--faint);
+  font-variant-numeric: tabular-nums;
 }
 
 /* Played badge */

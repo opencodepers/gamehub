@@ -1,7 +1,6 @@
 import { useCollection } from '../collection';
 import { shotUrl } from '../lib/catalogue';
 import { genreSlug } from '../lib/filters';
-import { coverLook, motifFor, motifSvg } from '../lib/drawnTile';
 import { href } from '../lib/router';
 import { screenStatus } from '../lib/screens';
 import type { Game } from '../types';
@@ -15,7 +14,6 @@ export function GameCard({ game }: { game: Game }) {
   const status = screenStatus(game.slug);
   // A menu shot and a designed placeholder both give the card its cover.
   const fallback = status === 'menu' || status === 'placeholder';
-  const look = fallback ? coverLook(game.genre, game.slug) : null;
   // Long titles get smaller type on the cover, so three lines hold them.
   const longTitle = game.title.length > 26;
 
@@ -23,20 +21,8 @@ export function GameCard({ game }: { game: Game }) {
     <article className="card">
       <div className={fallback ? 'thumb thumb-fallback' : 'thumb'}>
         <a className="card-link" href={to} aria-label={`Open ${game.title}`}>
-          {fallback && look ? (
-            <span
-              className="drawn-tile"
-              style={{ backgroundImage: `linear-gradient(135deg, ${look.from}, ${look.to})` }}
-              data-long={longTitle ? 'true' : undefined}
-            >
-              <svg
-                className="drawn-motif"
-                viewBox="0 0 236 133"
-                preserveAspectRatio="xMidYMid slice"
-                aria-hidden="true"
-                dangerouslySetInnerHTML={{ __html: motifSvg(motifFor(game.tags, game.genre)) }}
-              />
-              <span className="drawn-genre">{game.genre}</span>
+          {fallback ? (
+            <span className="drawn-tile" data-long={longTitle ? 'true' : undefined}>
               <span className="drawn-name">{game.title}</span>
             </span>
           ) : (
