@@ -1,8 +1,4 @@
 {
- "airhockey": {
-  "status": "still",
-  "at": "2026-12-13T03:38:29.715Z"
- },
  "angkat-rumah": {
   "status": "candidate",
   "changes": 2,
@@ -57,22 +53,6 @@
   "diff": 0.0347,
   "at": "2026-12-13T03:40:59.609Z"
  },
- "cluck-shift": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:41:11.649Z"
- },
- "codebattle": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:41:12.867Z"
- },
- "collect-and-conquer": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:41:24.554Z"
- },
- "courier-city": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:41:28.758Z"
- },
  "ctrl-alt-revenge-2d": {
   "status": "candidate",
   "changes": 2,
@@ -97,36 +77,74 @@
   "diff": 0.088,
   "at": "2026-12-13T03:41:53.976Z"
  },
- "dive": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:42:07.029Z"
- },
- "delixia": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:42:07.189Z"
- },
  "dream-scape": {
   "status": "candidate",
   "changes": 0,
   "diff": 0.0134,
   "at": "2026-12-13T03:42:18.695Z"
  },
- "dontpanicisland": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:42:42.007Z"
- },
- "escape-space": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:42:55.100Z"
- },
- "expo-crossy-road": {
-  "status": "no-frame",
-  "at": "2026-12-13T03:43:08.258Z"
- },
  "flappy-bird-sdl": {
   "status": "candidate",
   "changes": 2,
   "diff": 0.0721,
   "at": "2026-12-13T03:43:14.405Z"
+ },
+ "blue-balls": {
+  "status": "candidate",
+  "changes": 2,
+  "diff": 0.576,
+  "at": "2026-12-13T03:53:19.044Z"
+ },
+ "airhockey": {
+  "status": "still",
+  "at": "2026-12-13T03:53:23.537Z"
+ },
+ "cluck-shift": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:53:32.209Z"
+ },
+ "codebattle": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:53:36.548Z"
+ },
+ "collect-and-conquer": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:53:45.170Z"
+ },
+ "courier-city": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:53:49.742Z"
+ },
+ "delixia": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:53:58.497Z"
+ },
+ "dive": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:54:02.681Z"
+ },
+ "dontpanicisland": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:54:59.806Z"
+ },
+ "escape-space": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:55:12.927Z"
+ },
+ "expo-crossy-road": {
+  "status": "no-frame",
+  "at": "2026-12-13T03:55:26.209Z"
+ },
+ "focushunt": {
+  "status": "candidate",
+  "changes": 1,
+  "diff": 0.0496,
+  "at": "2026-12-13T03:55:39.765Z"
+ },
+ "game-of-life": {
+  "status": "candidate",
+  "changes": 2,
+  "diff": 1,
+  "at": "2026-12-13T03:55:46.051Z"
  }
 }

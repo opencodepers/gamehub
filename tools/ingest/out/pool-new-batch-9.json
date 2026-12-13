@@ -9,5 +9,181 @@
   "pageTitle": "Multiplayer rooms for Cocos Creator — Hibira",
   "metaDesc": "A client with no dependencies for Cocos Creator 3.x on web, native and mini-game builds, a HibiraConnection component that keeps the connection across scenes, and rooms with seats, a host, ready flags and chat.",
   "readme": ""
+ },
+ {
+  "slug": "coffee-snake",
+  "title": "Coffee Snake",
+  "licence": "GPL-3.0-only",
+  "repo": "https://github.com/dommmel/coffee-snake",
+  "playUrl": "https://dommmel.github.io/coffee-snake",
+  "repoDescription": "Coffee Snake, an open-source browser game. Source: https://github.com/dommmel/coffee-snake.",
+  "pageTitle": "Stake",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "coil",
+  "title": "Coil",
+  "licence": "MIT",
+  "repo": "https://github.com/leereilly/Coil",
+  "playUrl": "https://hakim.se/experiments/html5/coil",
+  "repoDescription": "Coil, an open-source browser game. Source: https://github.com/leereilly/Coil.",
+  "pageTitle": "Coil - Use your trail to enclose enemies in this reflex HTML5 game.",
+  "metaDesc": "Coil - An addictive HTML5 canvas game where you have to defeat your enemies by enclosing them in your trail.",
+  "readme": ""
+ },
+ {
+  "slug": "fluid-table-tennis",
+  "title": "Fluid Table Tennis",
+  "licence": "MIT",
+  "repo": "https://github.com/anirudhjoshi/fluid_table_tennis",
+  "playUrl": "https://anirudhjoshi.github.io/fluid_table_tennis",
+  "repoDescription": "Fluid Table Tennis, an open-source browser game. Source: https://github.com/anirudhjoshi/fluid_table_tennis.",
+  "pageTitle": "Fluid Table Tennis",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "ludum-dare-27",
+  "title": "hurry!",
+  "licence": "MIT",
+  "repo": "https://github.com/hughsk/ludum-dare-27",
+  "playUrl": "https://hughsk.io/ludum-dare-27",
+  "repoDescription": "hurry!, an open-source browser game. Source: https://github.com/hughsk/ludum-dare-27.",
+  "pageTitle": "hurry!",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "squareoff",
+  "title": "Square Off!",
+  "licence": "AGPL-3.0-only",
+  "repo": "https://github.com/ScriptaGames/SquareOff",
+  "playUrl": "https://sqoff.com",
+  "repoDescription": "Square Off!, an open-source browser game. Source: https://github.com/ScriptaGames/SquareOff.",
+  "pageTitle": "Square Off!",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "blk-game",
+  "title": "Blk Game",
+  "licence": "Apache-2.0",
+  "repo": "https://github.com/morozd/blk-game",
+  "playUrl": "https://benvanik.github.io/blk-game",
+  "repoDescription": "Blk Game, an open-source browser game. Source: https://github.com/morozd/blk-game.",
+  "pageTitle": "BLK, a voxel world tech demo",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "blockrain-js",
+  "title": "Blockrain.js",
+  "licence": "MIT",
+  "repo": "https://github.com/Aerolab/blockrain.js",
+  "playUrl": "https://aerolab.github.io/blockrain.js",
+  "repoDescription": "Blockrain.js, an open-source browser game. Source: https://github.com/Aerolab/blockrain.js.",
+  "pageTitle": "Blockrain.js - A Tetris game in HTML5 + Javascript (with autoplay!)",
+  "metaDesc": "Blockrain.js lets you embed the classic Tetris game on your website",
+  "readme": ""
+ },
+ {
+  "slug": "ludum-dare-28",
+  "title": "Monkey Rally",
+  "licence": "CC-BY-4.0",
+  "repo": "https://github.com/antila/ludum-dare-28",
+  "playUrl": "https://antila.github.io/ludum-dare-28",
+  "repoDescription": "Monkey Rally, an open-source browser game. Source: https://github.com/antila/ludum-dare-28.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "parity",
+  "title": "Parity",
+  "licence": "MIT",
+  "repo": "https://github.com/abejfehr/parity",
+  "playUrl": "https://abefehr.com/parity",
+  "repoDescription": "Parity, an open-source browser game. Source: https://github.com/abejfehr/parity.",
+  "pageTitle": "Parity",
+  "metaDesc": "An addicting numbers puzzle game.",
+  "readme": ""
+ },
+ {
+  "slug": "zop",
+  "title": "Zop",
+  "licence": "MIT",
+  "repo": "https://github.com/Zolmeister/zop",
+  "playUrl": "https://zop.zolmeister.com",
+  "repoDescription": "Zop, an open-source browser game. Source: https://github.com/Zolmeister/zop.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "binb",
+  "title": "binb",
+  "licence": "MIT",
+  "repo": "https://github.com/lpinca/binb",
+  "playUrl": "https://binb.co",
+  "repoDescription": "binb, an open-source browser game. Source: https://github.com/lpinca/binb.",
+  "pageTitle": "binb",
+  "metaDesc": "Simple, realtime, multiplayer, competitive music listening game. Guess the song and prove your music knowledge!",
+  "readme": ""
+ },
+ {
+  "slug": "descensus2",
+  "title": "Descensus 2",
+  "licence": "MIT",
+  "repo": "https://github.com/TomWHall/Descensus2",
+  "playUrl": "https://tomwhall.github.io/descensus2",
+  "repoDescription": "Descensus 2, an open-source browser game. Source: https://github.com/TomWHall/Descensus2.",
+  "pageTitle": "Descensus 2",
+  "metaDesc": "Guide the ball to the ground by swiping bars on screen, bouncing it around spinning saws and off moving terrain objects.",
+  "readme": ""
+ },
+ {
+  "slug": "openspades",
+  "title": "openspades",
+  "licence": "GPL-3.0-only",
+  "repo": "https://github.com/yvt/openspades",
+  "playUrl": "https://yvt.github.io/openspades",
+  "repoDescription": "openspades, an open-source browser game. Source: https://github.com/yvt/openspades.",
+  "pageTitle": "Play OpenSpades, the open-source voxel first-person shooter",
+  "metaDesc": "Official OpenSpades website. OpenSpades is an online first-person shooter  that combines fast-paced gunfights and the creative building of Minecraft.",
+  "readme": ""
+ },
+ {
+  "slug": "openfodder",
+  "title": "OpenFodder",
+  "licence": "GPL-3.0-only",
+  "repo": "https://github.com/OpenFodder/openfodder",
+  "playUrl": "https://openfodder.github.io/openfodder",
+  "repoDescription": "OpenFodder, an open-source browser game. Source: https://github.com/OpenFodder/openfodder.",
+  "pageTitle": "Open Fodder — Cannon Fodder, modern and open source",
+  "metaDesc": "Open Fodder is an open-source recommissioning of Sensible Software",
+  "readme": ""
+ },
+ {
+  "slug": "memory-game",
+  "title": "Memory Game",
+  "licence": "Apache-2.0",
+  "repo": "https://github.com/sromku/memory-game",
+  "playUrl": "https://sromku.github.io/memory-game",
+  "repoDescription": "Memory Game, an open-source browser game. Source: https://github.com/sromku/memory-game.",
+  "pageTitle": "Memory Game",
+  "metaDesc": "Memory Game: an ad-free memory card game for kids on Android. Four worlds, roads of rounds, mini-games, a friends album, 21 languages, nothing collected.",
+  "readme": ""
+ },
+ {
+  "slug": "bridges",
+  "title": "Bridges",
+  "licence": "Apache-2.0",
+  "repo": "https://github.com/zgrossbart/bridges",
+  "playUrl": "https://zgrossbart.github.io/bridges",
+  "repoDescription": "Bridges, an open-source browser game. Source: https://github.com/zgrossbart/bridges.",
+  "pageTitle": "The Seven Bridges of Königsberg",
+  "metaDesc": "",
+  "readme": ""
  }
 ]

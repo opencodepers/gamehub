@@ -7276,8 +7276,8 @@
   },
   {
     "slug": "game-of-life",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "backroom-level-0",
@@ -7306,8 +7306,8 @@
   },
   {
     "slug": "focushunt",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "numerusmaximus",
@@ -7441,8 +7441,8 @@
   },
   {
     "slug": "blue-balls",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "vectorzone",
@@ -7466,6 +7466,41 @@
   },
   {
     "slug": "saucer-siege",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "coil",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "blockrain-js",
+    "status": "ok",
+    "reason": "page social image"
+  },
+  {
+    "slug": "binb",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "descensus2",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "openspades",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "memory-game",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "bridges",
     "status": "menu",
     "reason": "no usable frame"
   }

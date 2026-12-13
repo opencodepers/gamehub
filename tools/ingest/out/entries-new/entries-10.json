@@ -1,0 +1,72 @@
+[
+ {
+  "slug": "coil",
+  "title": "Coil",
+  "pitch": "Drag your ship around the arena and leave a trail behind you. Close the loop around an enemy to trap it before it traps you.",
+  "description": "A reflex game on a canvas field: your ship draws a trail as it moves, and an enemy caught inside a closed loop is beaten. Miss the loop and the enemy survives.",
+  "genre": "Action",
+  "tags": ["reflex", "trail", "enemies", "arcade"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "blockrain-js",
+  "title": "Blockrain",
+  "pitch": "Stack falling blocks and clear a full line before the pile reaches the top. A Tetris clone you can drop into a web page, with an autoplay mode.",
+  "description": "The classic Tetris rules in a small embeddable script: four-block pieces fall on a ten-wide field, lines clear when they fill, and the pile speeds up. An autoplay mode plays itself.",
+  "genre": "Puzzle",
+  "tags": ["tetris", "blocks", "falling", "arcade"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "binb",
+  "title": "Binb",
+  "pitch": "Guess the song from a short clip and answer faster than the other players. A realtime music quiz for a room full of people.",
+  "description": "A competitive listening game: a clip plays, everyone guesses the song, and the quickest right answer scores. It runs in real time with several players in one room.",
+  "genre": "Puzzle",
+  "tags": ["music", "quiz", "multiplayer", "guessing"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "descensus2",
+  "title": "Descensus 2",
+  "pitch": "Swipe the bars to bounce a falling ball towards the ground. Steer it around spinning saws and moving blocks on the way down.",
+  "description": "A physics game about getting one ball to the bottom of a shaft. You swipe bars on the screen to knock it sideways and keep it off the saws and moving terrain.",
+  "genre": "Action",
+  "tags": ["physics", "ball", "falling", "obstacles"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "openspades",
+  "title": "OpenSpades",
+  "pitch": "Fight in fast voxel arenas with a full set of guns, and build cover where you need it. An open-source first-person shooter with the building of Minecraft.",
+  "description": "An online voxel shooter: teams fight with rifles and explosives, and every player can place and remove blocks to make cover or a path. It is the open-source rebuild of Ace of Spades.",
+  "genre": "Action",
+  "tags": ["voxel", "first-person", "shooter", "building"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "memory-game",
+  "title": "Memory Game",
+  "pitch": "Turn over two cards at a time and keep the pairs you find. A plain memory card game for children, with no ads and nothing to collect.",
+  "description": "A card-matching game: every card starts face down, you turn two, and a matching pair stays open. There are several worlds of rounds to work through.",
+  "genre": "Puzzle",
+  "tags": ["memory", "cards", "matching", "pairs"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "bridges",
+  "title": "Bridges",
+  "pitch": "Walk the seven bridges of Königsberg without crossing any of them twice. A small puzzle built on Euler's famous problem.",
+  "description": "A browser version of the Seven Bridges of Königsberg: you walk the city and try to cross every bridge exactly once, which is the problem that started graph theory.",
+  "genre": "Puzzle",
+  "tags": ["bridges", "euler", "graph", "walking"],
+  "players": "single",
+  "year": 2024
+ }
+]

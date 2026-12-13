@@ -3591,6 +3591,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "binb",
+    "title": "Binb",
+    "pitch": "Guess the song from a short clip and answer faster than the other players. A realtime music quiz for a room full of people.",
+    "description": "A competitive listening game: a clip plays, everyone guesses the song, and the quickest right answer scores. It runs in real time with several players in one room.",
+    "genre": "Puzzle",
+    "tags": [
+      "music",
+      "quiz",
+      "multiplayer",
+      "guessing"
+    ],
+    "repo": "https://github.com/lpinca/binb",
+    "licence": "MIT",
+    "playUrl": "https://binb.co",
+    "embed": true,
+    "thumbnail": "shots/binb.webp",
+    "year": 2024,
+    "players": "multi",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "binding-isaac",
     "title": "Binding of Isaac Web",
     "pitch": "Shoot tears through twelve dungeon floors with thirteen bosses and fifty-five items to build around. A fan-made roguelike in the style of The Binding of Isaac.",
@@ -4162,6 +4183,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "blockrain-js",
+    "title": "Blockrain",
+    "pitch": "Stack falling blocks and clear a full line before the pile reaches the top. A Tetris clone you can drop into a web page, with an autoplay mode.",
+    "description": "The classic Tetris rules in a small embeddable script: four-block pieces fall on a ten-wide field, lines clear when they fill, and the pile speeds up. An autoplay mode plays itself.",
+    "genre": "Puzzle",
+    "tags": [
+      "tetris",
+      "blocks",
+      "falling",
+      "arcade"
+    ],
+    "repo": "https://github.com/Aerolab/blockrain.js",
+    "licence": "MIT",
+    "playUrl": "https://aerolab.github.io/blockrain.js",
+    "embed": true,
+    "thumbnail": "shots/blockrain-js.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "blocksbeyondthestars",
     "title": "BlocksBeyondTheStars",
     "pitch": "Mine and build on generated planets across many star systems. A block-based 3D crafting game with ships, bases and multiplayer, made for families.",
@@ -4543,6 +4585,27 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "bridges",
+    "title": "Bridges",
+    "pitch": "Walk the seven bridges of Königsberg without crossing any of them twice. A small puzzle built on Euler's famous problem.",
+    "description": "A browser version of the Seven Bridges of Königsberg: you walk the city and try to cross every bridge exactly once, which is the problem that started graph theory.",
+    "genre": "Puzzle",
+    "tags": [
+      "bridges",
+      "euler",
+      "graph",
+      "walking"
+    ],
+    "repo": "https://github.com/zgrossbart/bridges",
+    "licence": "Apache-2.0",
+    "playUrl": "https://zgrossbart.github.io/bridges",
+    "embed": true,
+    "thumbnail": "shots/bridges.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "bring-the-number-back",
@@ -6212,6 +6275,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "coil",
+    "title": "Coil",
+    "pitch": "Drag your ship around the arena and leave a trail behind you. Close the loop around an enemy to trap it before it traps you.",
+    "description": "A reflex game on a canvas field: your ship draws a trail as it moves, and an enemy caught inside a closed loop is beaten. Miss the loop and the enemy survives.",
+    "genre": "Action",
+    "tags": [
+      "reflex",
+      "trail",
+      "enemies",
+      "arcade"
+    ],
+    "repo": "https://github.com/leereilly/Coil",
+    "licence": "MIT",
+    "playUrl": "https://hakim.se/experiments/html5/coil",
+    "embed": true,
+    "thumbnail": "shots/coil.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "coler",
     "title": "Coler",
     "pitch": "Climb five tight platformer levels with wall jumps and a short grace window after you leave the ground. Twelve collectibles wait off the safe path.",
@@ -7661,6 +7745,27 @@
     "players": "single",
     "added": "2026-12-12",
     "year": 2026
+  },
+  {
+    "slug": "descensus2",
+    "title": "Descensus 2",
+    "pitch": "Swipe the bars to bounce a falling ball towards the ground. Steer it around spinning saws and moving blocks on the way down.",
+    "description": "A physics game about getting one ball to the bottom of a shaft. You swipe bars on the screen to knock it sideways and keep it off the saws and moving terrain.",
+    "genre": "Action",
+    "tags": [
+      "physics",
+      "ball",
+      "falling",
+      "obstacles"
+    ],
+    "repo": "https://github.com/TomWHall/Descensus2",
+    "licence": "MIT",
+    "playUrl": "https://tomwhall.github.io/descensus2",
+    "embed": true,
+    "thumbnail": "shots/descensus2.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "deserter",
@@ -17085,6 +17190,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "memory-game",
+    "title": "Memory Game",
+    "pitch": "Turn over two cards at a time and keep the pairs you find. A plain memory card game for children, with no ads and nothing to collect.",
+    "description": "A card-matching game: every card starts face down, you turn two, and a matching pair stays open. There are several worlds of rounds to work through.",
+    "genre": "Puzzle",
+    "tags": [
+      "memory",
+      "cards",
+      "matching",
+      "pairs"
+    ],
+    "repo": "https://github.com/sromku/memory-game",
+    "licence": "Apache-2.0",
+    "playUrl": "https://sromku.github.io/memory-game",
+    "embed": true,
+    "thumbnail": "shots/memory-game.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "memory-game-bsi",
     "title": "Jogo da Memória",
     "pitch": "Turn over cards and match the pairs in as few tries as you can. A Portuguese memory game built with plain HTML, CSS and JavaScript.",
@@ -19361,6 +19487,27 @@
     "year": 2014,
     "players": "both",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "openspades",
+    "title": "OpenSpades",
+    "pitch": "Fight in fast voxel arenas with a full set of guns, and build cover where you need it. An open-source first-person shooter with the building of Minecraft.",
+    "description": "An online voxel shooter: teams fight with rifles and explosives, and every player can place and remove blocks to make cover or a path. It is the open-source rebuild of Ace of Spades.",
+    "genre": "Action",
+    "tags": [
+      "voxel",
+      "first-person",
+      "shooter",
+      "building"
+    ],
+    "repo": "https://github.com/yvt/openspades",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://yvt.github.io/openspades",
+    "embed": true,
+    "thumbnail": "shots/openspades.webp",
+    "year": 2024,
+    "players": "multi",
+    "added": "2026-12-13"
   },
   {
     "slug": "opensro",
