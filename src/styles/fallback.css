@@ -35,6 +35,7 @@
 
 .drawn-genre {
   position: relative;
+  flex: none;
   font-family: var(--font-mono);
   font-size: 10px;
   line-height: 1.4;
@@ -48,6 +49,8 @@
 
 .drawn-name {
   position: relative;
+  /* The tile is a fixed box: the name keeps its lines instead of shrinking. */
+  flex: none;
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
