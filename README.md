@@ -3,18 +3,18 @@
 [![Release](https://img.shields.io/github/v/release/opencodepers/gamehub?label=release)](https://github.com/opencodepers/gamehub/releases/latest)
 [![Deploy](https://github.com/opencodepers/gamehub/actions/workflows/deploy.yml/badge.svg)](https://github.com/opencodepers/gamehub/actions/workflows/deploy.yml)
 
-A catalogue of **2,008 free, open-source games that run in a browser**. No account, no ads, no store pages. Every entry links to a real web build and to the public repository it comes from.
+A catalogue of **2,055 free, open-source games that run in a browser**. No account, no ads, no store pages. Every entry links to a real web build and to the public repository it comes from.
 
 **Play it: <https://opencodepers.github.io/gamehub/>**
 
-**Download:** [the site as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.1.0-site.zip) for any static host, or [the catalogue data as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.1.0-catalogue.zip) to reuse the games list. The [release notes](https://github.com/opencodepers/gamehub/releases/latest) say what changed.
+**Download:** [the site as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.2.0-site.zip) for any static host, or [the catalogue data as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.2.0-catalogue.zip) to reuse the games list. The [release notes](https://github.com/opencodepers/gamehub/releases/latest) say what changed.
 
-![The Discover page: 2,008 games, one tab](docs/screens/discover-1440.png)
+![The Discover page: 2,055 games, one tab](docs/screens/discover-1440.png)
 
 ## What is in it
 
-- **2,008 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
-- **1,294 of them have a real screenshot** of the play field. The other 714 cards show a designed cover, and the reason for each one is recorded in `data/screens.json`.
+- **2,055 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
+- **1,341 of them have a real screenshot** of the play field. The other 714 cards show a designed cover, and the reason for each one is recorded in `data/screens.json`.
 - **Search, filters, collections, a Library and a Wishlist.** The URL keeps the search, the filters and the sort, so a link can be shared.
 - **A page per game** with the pitch, the facts, the licence, the source and four games with similar tags.
 
@@ -26,23 +26,23 @@ A catalogue of **2,008 free, open-source games that run in a browser**. No accou
 
 | | |
 | --- | --- |
-| Games | 2,008 |
-| Genres | 8: Action 1,101 · Puzzle 279 · Platformer 141 · Simulation 135 · Strategy 129 · RPG 105 · Board & Cards 80 · Idle 38 |
+| Games | 2,055 |
+| Genres | 8: Action 1,121 · Puzzle 285 · Platformer 144 · Simulation 145 · Strategy 131 · RPG 110 · Board & Cards 81 · Idle 38 |
 | Collections | 11, each a rule over the data rather than a hand-written list |
 | Licences | 20 in use, listed below |
 
 | Licence | Games | Licence | Games |
 | --- | ---: | --- | ---: |
-| MIT | 1,307 | GPL-3.0-or-later | 12 |
-| GPL-3.0-only | 177 | Zlib | 5 |
+| MIT | 1,346 | GPL-3.0-or-later | 12 |
+| GPL-3.0-only | 180 | Zlib | 5 |
 | ISC | 172 | BSD-2-Clause | 4 |
-| Apache-2.0 | 83 | CC-BY-4.0 | 2 |
-| AGPL-3.0-only | 64 | LGPL-3.0-only, GPL-2.0-or-later, LGPL-2.1-only, NGPL, CC-BY-SA-4.0 | 1 each |
-| Unlicense | 55 | | |
+| Apache-2.0 | 85 | CC-BY-4.0 | 2 |
+| AGPL-3.0-only | 65 | LGPL-3.0-only, GPL-2.0-or-later, LGPL-2.1-only, NGPL, CC-BY-SA-4.0 | 1 each |
+| Unlicense | 56 | | |
 | GPL-2.0-only | 36 | | |
 | BSD-3-Clause, AGPL-3.0-or-later | 23 and 22 | | |
 | MPL-2.0 | 21 | | |
-| CC0-1.0 | 20 | | |
+| CC0-1.0 | 21 | | |
 
 Every game keeps its own licence. GameHub only records it and links to the source.
 

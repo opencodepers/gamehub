@@ -1602,6 +1602,50 @@
     "embed": false
   },
   {
+    "slug": "aetherwing",
+    "title": "Aetherwing",
+    "pitch": "Keep an ancient drake aloft with one button and thread it between colossal floating monoliths.",
+    "description": "Tap to beat a sky drake's wings and glide through floating monoliths across five painted skies.",
+    "genre": "Action",
+    "tags": [
+      "one-button",
+      "flight",
+      "drake",
+      "arcade",
+      "high-score"
+    ],
+    "repo": "https://github.com/he-is-talha/aetherwing",
+    "licence": "MIT",
+    "playUrl": "https://he-is-talha.github.io/aetherwing",
+    "embed": true,
+    "thumbnail": "shots/aetherwing.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "afterglow",
+    "title": "Afterglow",
+    "pitch": "Open the shutter, drag to paint light trails, then develop the photo for a score.",
+    "description": "Hold the shutter and steer glowing pens to paint lasting trails across a night sky.",
+    "genre": "Puzzle",
+    "tags": [
+      "light",
+      "painting",
+      "art",
+      "score",
+      "night"
+    ],
+    "repo": "https://github.com/DLinacre/afterglow",
+    "licence": "MIT",
+    "playUrl": "https://dlinacre.github.io/afterglow",
+    "embed": true,
+    "thumbnail": "shots/afterglow.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "afterlife",
     "title": "afterlife",
     "pitch": "No description from the author yet.",
@@ -1747,6 +1791,28 @@
     "year": 2021,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "airstry",
+    "title": "Airstry",
+    "pitch": "Run the tower and the terminal: sequence flights, clear runways and watch the budget.",
+    "description": "Sequence arrivals, clear runways and negotiate gate leases as an airport manager.",
+    "genre": "Simulation",
+    "tags": [
+      "airport",
+      "management",
+      "flights",
+      "tycoon",
+      "runway"
+    ],
+    "repo": "https://github.com/patrickklaeren/Airstry",
+    "licence": "MIT",
+    "playUrl": "https://airstry.com",
+    "embed": true,
+    "thumbnail": "shots/airstry.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "alien-spaceship",
@@ -2459,6 +2525,27 @@
     "embed": true,
     "thumbnail": "shots/arriba-jump.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "ascending-and-descending-numbers-using-gdevelop",
+    "title": "Number Order",
+    "pitch": "Put five shuffled numbers in order, check your answer, and see the result straight away.",
+    "description": "Arrange five shuffled numbers in ascending or descending order, then check your answer for instant feedback.",
+    "genre": "Puzzle",
+    "tags": [
+      "numbers",
+      "educational",
+      "ordering",
+      "math"
+    ],
+    "repo": "https://github.com/sucheendradas/Ascending-and-descending-Numbers-using-gdevelop",
+    "licence": "CC0-1.0",
+    "playUrl": "https://sucheendradas.itch.io/ascending-and-descending-numbers",
+    "embed": false,
+    "thumbnail": "shots/ascending-and-descending-numbers-using-gdevelop.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -7434,6 +7521,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "channel-blue",
+    "title": "Clean It Up!",
+    "pitch": "Swim through polluted lakes, rivers and sea as a water spirit, clearing trash and slipping past corrupted predators.",
+    "description": "Guide a water spirit through three polluted ecosystems, collecting trash and slipping past predators to restore each habitat.",
+    "genre": "Action",
+    "tags": [
+      "top-down",
+      "environmental",
+      "pixel-art",
+      "educational",
+      "swimming"
+    ],
+    "repo": "https://github.com/kayo-willian/channel-blue",
+    "licence": "MIT",
+    "playUrl": "https://gd.games/kayozkx/clean-it-up",
+    "embed": true,
+    "thumbnail": "shots/channel-blue.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "character-simulator",
     "title": "Character Simulator",
     "pitch": "Character Simulator is a simulation game you can play in the browser. Character Simulator(Walk Simulator) is inspired by digital pavilions and third-person games, and is developed based on the gallery.",
@@ -7655,6 +7764,50 @@
     "playUrl": "https://playchogan.com",
     "embed": true,
     "thumbnail": "shots/chogan.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "chokepoint",
+    "title": "Chokepoint",
+    "pitch": "Hold a winding path for twenty-five rounds, then keep going in endless mode.",
+    "description": "Hold a winding path through twenty-five waves, buying and upgrading towers between each assault.",
+    "genre": "Strategy",
+    "tags": [
+      "tower defense",
+      "waves",
+      "upgrades",
+      "endless mode",
+      "path"
+    ],
+    "repo": "https://github.com/vectorviolet/chokepoint",
+    "licence": "MIT",
+    "playUrl": "https://umutcanekinci.itch.io/chokepoint",
+    "embed": false,
+    "thumbnail": "shots/chokepoint.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "christian-trivia-v2",
+    "title": "ARCA: Creation",
+    "pitch": "Walk a child through the seven days of Creation and answer a question at each gate.",
+    "description": "Walk a child through the seven days of Creation, answering questions to open each gate.",
+    "genre": "Puzzle",
+    "tags": [
+      "bible",
+      "trivia",
+      "kids",
+      "adventure",
+      "reading"
+    ],
+    "repo": "https://github.com/maumoya/christian-trivia-v2",
+    "licence": "MIT",
+    "playUrl": "https://maumoya.github.io/christian-trivia-v2",
+    "embed": true,
+    "thumbnail": "shots/christian-trivia-v2.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-13"
@@ -8751,6 +8904,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "corics-quest",
+    "title": "Coric's Quest",
+    "pitch": "A compact fantasy RPG: explore three realms, win turn-based fights and beat each dungeon boss.",
+    "description": "Guide a lone hero through three realms, fighting turn-based battles and clearing a dungeon in each.",
+    "genre": "RPG",
+    "tags": [
+      "jrpg",
+      "turn-based",
+      "fantasy",
+      "dungeon",
+      "pixel-art"
+    ],
+    "repo": "https://github.com/tung/corics-quest",
+    "licence": "MIT",
+    "playUrl": "https://tungtn.itch.io/corics-quest",
+    "embed": false,
+    "thumbnail": "shots/corics-quest.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "corona-market",
     "title": "Corona Market",
     "pitch": "Corona Market is a fast-moving action game you can play in the browser. CoronaMarket is a free online game.",
@@ -9104,6 +9279,28 @@
     "playUrl": "https://jesuslovestyler.github.io/Crazy-8s",
     "embed": true,
     "thumbnail": "shots/crazy-8s.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "crictrend",
+    "title": "Cricket Arena",
+    "pitch": "Time your shot against a simulated delivery, or take on a friend on one keyboard in an arcade cricket match.",
+    "description": "Face simulated deliveries, choose your timing and shot, then chase the target with a full scorecard.",
+    "genre": "Action",
+    "tags": [
+      "cricket",
+      "sports",
+      "timing",
+      "arcade",
+      "1v1"
+    ],
+    "repo": "https://github.com/bhushanj71/crictrend",
+    "licence": "MIT",
+    "playUrl": "https://bhushanj71.github.io/crictrend",
+    "embed": true,
+    "thumbnail": "shots/crictrend.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-13"
@@ -10935,6 +11132,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "dodger-game-demo",
+    "title": "Dodger",
+    "pitch": "Cross a zombie-filled highway, collect coins and keep moving before the horde catches you.",
+    "description": "Dodge traffic and grab coins on a busy road while zombies close in from both sides.",
+    "genre": "Action",
+    "tags": [
+      "dodger",
+      "highway",
+      "zombies",
+      "coins",
+      "arcade"
+    ],
+    "repo": "https://github.com/eddOrnelas/Dodger-Game-Demo",
+    "licence": "MIT",
+    "playUrl": "https://eddornelas.github.io/Dodger-Game-Demo",
+    "embed": true,
+    "thumbnail": "shots/dodger-game-demo.webp",
+    "year": 2017,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "dodging-fish",
     "title": "Dodging Fish",
     "pitch": "Tap to swim and keep a small fish clear of spikes that slide along the walls. Collect the roe as you go and last as long as you can.",
@@ -11562,6 +11781,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "drunkenviking",
+    "title": "Drunken Viking",
+    "pitch": "Steer a swaying viking through a trap-filled maze and reach the mead before the room spins.",
+    "description": "Guide a swaying viking through a top-down maze of spikes and traps to the mead.",
+    "genre": "Puzzle",
+    "tags": [
+      "viking",
+      "maze",
+      "top-down",
+      "pixel-art",
+      "traps"
+    ],
+    "repo": "https://github.com/cxong/DrunkenViking",
+    "licence": "MIT",
+    "playUrl": "https://cxong.github.io/DrunkenViking",
+    "embed": true,
+    "thumbnail": "shots/drunkenviking.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "drysland",
     "title": "Drysland",
     "pitch": "Rotate the tiles on a small island until the river runs from the spring to the sea. A calm 3D puzzle that also works with a thumb on a phone screen.",
@@ -11687,6 +11928,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "dung-salvation-shooter-game-js",
+    "title": "Dung Salvation",
+    "pitch": "A vertical space shooter: dodge asteroids, blast alien waves and chase the leaderboard.",
+    "description": "Fly a small ship through space, dodging asteroids and shooting alien waves for score.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "space",
+      "asteroids",
+      "arcade",
+      "score"
+    ],
+    "repo": "https://github.com/javitocor/Dung-Salvation-Shooter-Game-JS",
+    "licence": "MIT",
+    "playUrl": "https://javitocor.github.io/Dung-Salvation-Shooter-Game-JS",
+    "embed": true,
+    "thumbnail": "shots/dung-salvation-shooter-game-js.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "dungeon-crawler-rpg-od",
@@ -12147,6 +12410,28 @@
     "year": 2014,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "elemental-one",
+    "title": "Elemental One",
+    "pitch": "Switch elements to cross short platformer rooms built for the Ludum Dare 28 theme.",
+    "description": "Jump a small hero through fire, water and earth rooms in a Ludum Dare platformer.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "elements",
+      "jam",
+      "pixel-art",
+      "short"
+    ],
+    "repo": "https://github.com/voithos/elemental-one",
+    "licence": "MIT",
+    "playUrl": "https://voithos.io/elemental-one",
+    "embed": true,
+    "thumbnail": "shots/elemental-one.webp",
+    "year": 2015,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "elemental-stone",
@@ -13199,6 +13484,28 @@
     "year": 2016,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "factory-flow-first-shift",
+    "title": "Factory Flow: First Shift",
+    "pitch": "Take contracts, move parts through workstations and ship loads before the deadline.",
+    "description": "Turn a small workshop into a reliable factory by hiring staff and planning the floor.",
+    "genre": "Simulation",
+    "tags": [
+      "factory",
+      "management",
+      "logistics",
+      "contracts",
+      "planning"
+    ],
+    "repo": "https://github.com/sammarich/factory-flow-first-shift",
+    "licence": "MIT",
+    "playUrl": "https://sammarich.github.io/factory-flow-first-shift",
+    "embed": true,
+    "thumbnail": "shots/factory-flow-first-shift.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "fall-back-hero",
@@ -14383,6 +14690,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "four-letter-blocks",
+    "title": "Four Letter Blocks",
+    "pitch": "Assemble a rack of lettered blocks into a small crossword, one clue at a time.",
+    "description": "Place lettered tiles on a wooden rack to complete compact crossword puzzles against the clock.",
+    "genre": "Puzzle",
+    "tags": [
+      "crossword",
+      "words",
+      "tiles",
+      "letters",
+      "daily"
+    ],
+    "repo": "https://github.com/donkirkby/four-letter-blocks",
+    "licence": "MIT",
+    "playUrl": "https://donkirkby.github.io/four-letter-blocks",
+    "embed": true,
+    "thumbnail": "shots/four-letter-blocks.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "fourfold",
     "title": "fourfold",
     "pitch": "No description from the author yet.",
@@ -14696,6 +15025,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "fshockey",
+    "title": "FS Hockey League",
+    "pitch": "Pick a team and play a fast retro ice-hockey match, with a league tournament waiting after the exhibition.",
+    "description": "Pass, shoot and check across a retro ice rink, holding the shoot key longer to fire a harder shot.",
+    "genre": "Action",
+    "tags": [
+      "hockey",
+      "sports",
+      "retro",
+      "two-player",
+      "league"
+    ],
+    "repo": "https://github.com/Thorium/FsHockey",
+    "licence": "Unlicense",
+    "playUrl": "https://thorium.github.io/FsHockey",
+    "embed": true,
+    "thumbnail": "shots/fshockey.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "fslemming",
@@ -15074,6 +15425,28 @@
     "embed": true,
     "thumbnail": "shots/game-off-2026-2.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "gantt-runner",
+    "title": "Super Gantt Runner",
+    "pitch": "Sprint along a pixel office as the TeamGantt mascot and grab every project milestone before time runs out.",
+    "description": "Run and jump as an office mascot, collecting project milestones before the deadline bar empties.",
+    "genre": "Platformer",
+    "tags": [
+      "runner",
+      "pixel-art",
+      "office",
+      "speedrun",
+      "pico-8"
+    ],
+    "repo": "https://github.com/teamgantt/gantt-runner",
+    "licence": "MIT",
+    "playUrl": "https://runner.teamgantt.games",
+    "embed": true,
+    "thumbnail": "shots/gantt-runner.webp",
+    "year": 2023,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -16808,6 +17181,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "highrise",
+    "title": "Highrise",
+    "pitch": "Slide matching buildings together on an isometric block until the city grows into a new age.",
+    "description": "Merge matching buildings on an isometric city block, raise income and advance through four ages.",
+    "genre": "Simulation",
+    "tags": [
+      "merge",
+      "city",
+      "isometric",
+      "builder",
+      "2048"
+    ],
+    "repo": "https://github.com/vectorviolet/highrise",
+    "licence": "MIT",
+    "playUrl": "https://umutcanekinci.itch.io/highrise",
+    "embed": false,
+    "thumbnail": "shots/highrise.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "highseas-arcade",
     "title": "Highseas Arcade",
     "pitch": "Play eight arcade classics rebuilt with a pirate theme, from Cannonpong to Walk The Plank. Pong, Snake, Minesweeper and Asteroids are all in the set.",
@@ -16911,6 +17306,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "hollow-pines-farm",
+    "title": "Hollow Pines Farm",
+    "pitch": "Till a small plot, plant what you can afford, water every day and sell the harvest to buy the valley.",
+    "description": "Work a ten-by-ten plot through till, plant, water and harvest until the valley deed is yours.",
+    "genre": "Simulation",
+    "tags": [
+      "farming",
+      "3d",
+      "low-poly",
+      "economy",
+      "exploration"
+    ],
+    "repo": "https://github.com/ctbot000/hollow-pines-farm",
+    "licence": "MIT",
+    "playUrl": "https://ctbot000.github.io/hollow-pines-farm",
+    "embed": true,
+    "thumbnail": "shots/hollow-pines-farm.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "hook-a-fish",
@@ -17707,6 +18124,28 @@
     "year": 2026,
     "players": "both",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "inkandthread",
+    "title": "Ink and Thread",
+    "pitch": "Build a character, then speak and act only as that character in a story written as you play.",
+    "description": "Read and steer a story that writes itself around your choices, one chapter at a time.",
+    "genre": "RPG",
+    "tags": [
+      "visual-novel",
+      "story",
+      "choices",
+      "text",
+      "character"
+    ],
+    "repo": "https://github.com/brianh014/inkandthread",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://play.inkandthread.app",
+    "embed": true,
+    "thumbnail": "shots/inkandthread.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "innerself-daily-3d-mind-maze",
@@ -19901,6 +20340,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "lantern-league",
+    "title": "Lantern League",
+    "pitch": "Play night gully cricket on a street ground: step out, time the ball and loft it toward the lanterns.",
+    "description": "Swing at street cricket under lanterns, timing each ball to clear the rope or find a gap.",
+    "genre": "Action",
+    "tags": [
+      "cricket",
+      "sports",
+      "night",
+      "three-js",
+      "multiplayer"
+    ],
+    "repo": "https://github.com/sunny-ctrl-alt-del/lantern-league",
+    "licence": "MIT",
+    "playUrl": "https://sunny-ctrl-alt-del.github.io/lantern-league",
+    "embed": true,
+    "thumbnail": "shots/lantern-league.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "larn",
     "title": "Larn",
     "pitch": "Larn is a role-playing game you can play in the browser. Larn Game: Play Larn and Ularn Online - A DOS/Amiga/Unix Roguelike Video Game.",
@@ -19983,6 +20444,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "last-return",
+    "title": "Last Return",
+    "pitch": "Descend into a flooded pumping annex where a handheld LiDAR scanner is the only way to see.",
+    "description": "Sweep a LiDAR scanner through a lightless pumping station to recover three survey spools and spot what moves.",
+    "genre": "Action",
+    "tags": [
+      "horror",
+      "lidar",
+      "first-person",
+      "exploration",
+      "atmospheric"
+    ],
+    "repo": "https://github.com/StefanKnol/Last-Return",
+    "licence": "MIT",
+    "playUrl": "https://last-return.sknol.com",
+    "embed": true,
+    "thumbnail": "shots/last-return.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "last-stand",
@@ -20262,6 +20745,50 @@
     "year": 2024,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "ldjam38",
+    "title": "Pod2000",
+    "pitch": "Explore a strange planet in a one-thruster pod and gather readings before the fuel runs out.",
+    "description": "Pilot a small pod across an alien landscape, scanning rocks and surviving the trip home.",
+    "genre": "Simulation",
+    "tags": [
+      "exploration",
+      "space",
+      "pod",
+      "jam",
+      "3d"
+    ],
+    "repo": "https://github.com/nidup/ldjam38",
+    "licence": "MIT",
+    "playUrl": "https://grena.itch.io/pod2000",
+    "embed": false,
+    "thumbnail": "shots/ldjam38.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "ldjam53",
+    "title": "Deliver Punch",
+    "pitch": "Guide a delivery owl across town, punching every obstacle out of the way to reach the address.",
+    "description": "Guide a delivery owl through streets, punching obstacles aside to reach each address.",
+    "genre": "Action",
+    "tags": [
+      "delivery",
+      "brawler",
+      "owl",
+      "ludum-dare",
+      "unity"
+    ],
+    "repo": "https://github.com/BaoCaiH/ldjam53",
+    "licence": "MIT",
+    "playUrl": "https://skitefall.itch.io/deliverpunch",
+    "embed": false,
+    "thumbnail": "shots/ldjam53.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "learn-to-code-cat",
@@ -21655,6 +22182,72 @@
     "embed": true,
     "thumbnail": "shots/ludumdare34.webp",
     "year": 2015,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "ludumdare36",
+    "title": "The Last Train Steaming",
+    "pitch": "Command a steam locomotive in a crash derby, choosing your loadout before ramming rival trains off the map.",
+    "description": "Drive a steam locomotive in a crash derby, ramming rival trains to stay on the rails.",
+    "genre": "Action",
+    "tags": [
+      "trains",
+      "vehicles",
+      "arena",
+      "ludum-dare",
+      "steampunk"
+    ],
+    "repo": "https://github.com/Aggrathon/LudumDare36",
+    "licence": "Apache-2.0",
+    "playUrl": "https://aggrathon.github.io/LudumDare36",
+    "embed": true,
+    "thumbnail": "shots/ludumdare36.webp",
+    "year": 2016,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "ludumdare54",
+    "title": "Conveyor Chaos",
+    "pitch": "Lay conveyor belts across a cramped factory floor so every block reaches its matching exit.",
+    "description": "Lay conveyor belts in a cramped factory so each block reaches its matching exit.",
+    "genre": "Puzzle",
+    "tags": [
+      "conveyors",
+      "factory",
+      "blocks",
+      "ludum-dare",
+      "3d"
+    ],
+    "repo": "https://github.com/Aggrathon/LudumDare54",
+    "licence": "Apache-2.0",
+    "playUrl": "https://aggrathon.github.io/LudumDare54",
+    "embed": true,
+    "thumbnail": "shots/ludumdare54.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "lullwood",
+    "title": "Lullwood",
+    "pitch": "Cross a foggy night forest to reach a glowing child while wolves, bears and lions hunt by sight and scent.",
+    "description": "Cross a foggy forest at night, hide still when predators sniff nearby, and reach the lost glowing child.",
+    "genre": "Action",
+    "tags": [
+      "horror",
+      "stealth",
+      "forest",
+      "first-person",
+      "survival"
+    ],
+    "repo": "https://github.com/DadonStyle/LULLWOOD",
+    "licence": "MIT",
+    "playUrl": "https://www.lullwoodgame.com",
+    "embed": true,
+    "thumbnail": "shots/lullwood.webp",
+    "year": 2026,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -23674,6 +24267,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "muse-midi-dx",
+    "title": "Muse MIDI DX",
+    "pitch": "Play falling notes on a MIDI keyboard or drum kit, or use the computer keys.",
+    "description": "Hit falling notes on a MIDI keyboard or drum kit and chase a perfect score.",
+    "genre": "Action",
+    "tags": [
+      "rhythm",
+      "midi",
+      "music",
+      "timing",
+      "drums"
+    ],
+    "repo": "https://github.com/shan-sherif/muse-midi-dx",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://shan-sherif.github.io/muse-midi-dx",
+    "embed": true,
+    "thumbnail": "shots/muse-midi-dx.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "music-video-games",
     "title": "Music Video Games",
     "pitch": "Music Video Games is a fast-moving action game you can play in the browser. Beat-synced three.js music videos and playable web games for haivivi AIGC songs.",
@@ -24011,6 +24626,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "neon-ledger",
+    "title": "Neon Ledger",
+    "pitch": "Read candle charts, bet with leverage and grow an underground fund in neo-City.",
+    "description": "Trade twenty fictional stocks with leverage, bribe the dark web and buy rivals out.",
+    "genre": "Simulation",
+    "tags": [
+      "trading",
+      "cyberpunk",
+      "stocks",
+      "tycoon",
+      "leverage"
+    ],
+    "repo": "https://github.com/jeiel85/neon-ledger",
+    "licence": "MIT",
+    "playUrl": "https://jeiel85.github.io/neon-ledger",
+    "embed": true,
+    "thumbnail": "shots/neon-ledger.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "neon-mayhem",
@@ -25538,6 +26175,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "orbita-84",
+    "title": "Orbita 84",
+    "pitch": "Fly a tiny two-tone ship through ten UFO case files, each ending in its own boss.",
+    "description": "Pilot two ships through ten UFO case files on an 84 by 48 monochrome screen.",
+    "genre": "Action",
+    "tags": [
+      "shmup",
+      "monochrome",
+      "ufo",
+      "retro",
+      "bosses"
+    ],
+    "repo": "https://github.com/D4rk3r-03/orbita-84",
+    "licence": "MIT",
+    "playUrl": "https://darker03.itch.io/orbita-84",
+    "embed": false,
+    "thumbnail": "shots/orbita-84.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "orbital-golfing",
     "title": "Orbital Golfing",
     "pitch": "Orbital Golfing is a fast-moving action game you can play in the browser. This is a multiplayer golfing game where the obstacles are planets and gravity instead of hills and sand traps.",
@@ -26289,6 +26948,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "peep-break",
+    "title": "Peep Break",
+    "pitch": "Visit a barn of chicks on your break, or run the brooder and raise a brood to week six.",
+    "description": "Keep a barn of chicks warm under lamps, scatter feed, name them and raise the brood to week six.",
+    "genre": "Simulation",
+    "tags": [
+      "cosy",
+      "chicks",
+      "farming",
+      "care",
+      "sandbox"
+    ],
+    "repo": "https://github.com/manunamz/peep-break",
+    "licence": "MIT",
+    "playUrl": "https://peepbreak.netlify.app",
+    "embed": true,
+    "thumbnail": "shots/peep-break.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "pegacorn-blood",
     "title": "Pegacorn Blood",
     "pitch": "Fling a winged unicorn through a dungeon like a pinball, ramming enemies and smashing chests. Take back every blood chalice and survive the fights.",
@@ -26604,6 +27285,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "phaser3-boink",
+    "title": "Boink",
+    "pitch": "A short 2D platformer: hop between ledges, grab stars and dodge the smiling clouds.",
+    "description": "Bounce a round hero across grassy platforms, collect stars and reach the flag.",
+    "genre": "Platformer",
+    "tags": [
+      "platformer",
+      "jumping",
+      "stars",
+      "pixel-art",
+      "short"
+    ],
+    "repo": "https://github.com/okrohan/phaser3-boink",
+    "licence": "MIT",
+    "playUrl": "https://oknagisa.github.io/boink",
+    "embed": true,
+    "thumbnail": "shots/phaser3-boink.webp",
+    "year": 2023,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "phaser3-simple-rpg",
     "title": "Simple RPG",
     "pitch": "Walk a Tiled map as a small character in a Phaser 3 and TypeScript demo. The author built it as a learning exercise, so the code is as much the point.",
@@ -26725,6 +27428,28 @@
     "embed": false,
     "thumbnail": "shots/pickr.webp",
     "year": 2018,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "pictomage",
+    "title": "Pictomage",
+    "pitch": "Draw your way through tight top-down rooms, firing painted shapes at whatever blocks the path.",
+    "description": "Turn into a painted mage and shoot shapes through short top-down puzzle rooms.",
+    "genre": "Action",
+    "tags": [
+      "top-down",
+      "shooter",
+      "puzzle",
+      "raylib",
+      "game-jam"
+    ],
+    "repo": "https://github.com/blat-blatnik/Pictomage",
+    "licence": "MIT",
+    "playUrl": "https://blatnik.itch.io/pictomage",
+    "embed": false,
+    "thumbnail": "shots/pictomage.webp",
+    "year": 2025,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -27045,6 +27770,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "pixeltown",
+    "title": "PIXELTOWN",
+    "pitch": "Build a small town, keep the shops stocked and stop unhappy citizens from rebelling.",
+    "description": "Build houses and shops, keep citizens happy and stop a coup in a pixel city.",
+    "genre": "Simulation",
+    "tags": [
+      "city builder",
+      "resources",
+      "pixel art",
+      "happiness",
+      "tycoon"
+    ],
+    "repo": "https://github.com/RaulSalasSahuquillo/PIXELTOWN",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://portfolio.raulsalas.com/PIXELTOWN",
+    "embed": true,
+    "thumbnail": "shots/pixeltown.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "pixi-breakout-game",
@@ -27440,6 +28187,28 @@
     "year": 2023,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "pocketmaine",
+    "title": "Pocket Maine",
+    "pitch": "Run bush planes, ferries and lobster boats between ports across New England.",
+    "description": "Fly bush planes and run ferries between fifty-four New England ports in real time.",
+    "genre": "Simulation",
+    "tags": [
+      "tycoon",
+      "transport",
+      "planes",
+      "boats",
+      "pixel art"
+    ],
+    "repo": "https://github.com/jamesccupps/PocketMaine",
+    "licence": "MIT",
+    "playUrl": "https://jamesccupps.github.io/PocketMaine",
+    "embed": true,
+    "thumbnail": "shots/pocketmaine.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "poke-survivors",
@@ -29711,6 +30480,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "retro-fantasy-shooter",
+    "title": "Retro Fantasy Shooter",
+    "pitch": "Fly a chiptune fighter sideways through dense waves of pixel enemies in this eight-bit shoot-em-up.",
+    "description": "Fly a chiptune spaceship sideways through waves of pixel enemies and dense bullet patterns.",
+    "genre": "Action",
+    "tags": [
+      "shoot-em-up",
+      "pixel-art",
+      "chiptune",
+      "retro",
+      "side-scrolling"
+    ],
+    "repo": "https://github.com/virtuanista/retro-fantasy-shooter",
+    "licence": "MIT",
+    "playUrl": "https://virtuanista.github.io/retro-fantasy-shooter",
+    "embed": true,
+    "thumbnail": "shots/retro-fantasy-shooter.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "retrocycles-io",
     "title": "Retrocycles.io",
     "pitch": "Ride a light cycle and cut off your rivals in Quick Play or in a one-on-one duel. A browser build of Armagetron, with training rounds against the AI.",
@@ -29940,6 +30731,28 @@
     "year": 2015,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "ricciflow",
+    "title": "Ricci Flow Capital",
+    "pitch": "Run a tiny hedge fund where AI staff research leads and you sign off every trade.",
+    "description": "Run a pixel-art hedge fund: hire AI analysts, research leads and approve every trade.",
+    "genre": "Simulation",
+    "tags": [
+      "finance",
+      "management",
+      "pixel art",
+      "office",
+      "trading"
+    ],
+    "repo": "https://github.com/rrclaw/ricciflow",
+    "licence": "MIT",
+    "playUrl": "https://ricciflow.playbookex.com",
+    "embed": true,
+    "thumbnail": "shots/ricciflow.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "rick-survival",
@@ -30401,6 +31214,28 @@
     "thumbnail": "shots/roboden.webp",
     "added": "2026-12-11",
     "embed": false
+  },
+  {
+    "slug": "rock-dodger",
+    "title": "Rock Dodger",
+    "pitch": "A one-screen survival game: collect what falls, dodge the rest and beat your own score.",
+    "description": "Collect falling rocks and power-ups while dodging debris on a scrolling hilltop.",
+    "genre": "Action",
+    "tags": [
+      "dodger",
+      "collecting",
+      "falling",
+      "arcade",
+      "score"
+    ],
+    "repo": "https://github.com/IsleBeeGun/rock-dodger",
+    "licence": "MIT",
+    "playUrl": "https://islebeegun.github.io/rock-dodger",
+    "embed": true,
+    "thumbnail": "shots/rock-dodger.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "rock-paper-scissors",
@@ -31198,6 +32033,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "safe-tea",
+    "title": "Safe Tea",
+    "pitch": "Place cannons along a pirate harbour and stop each wave before it reaches the dock.",
+    "description": "Defend a pirate harbour from waves of attackers by placing cannons along the shore.",
+    "genre": "Strategy",
+    "tags": [
+      "tower defense",
+      "pirates",
+      "waves",
+      "harbour",
+      "cannons"
+    ],
+    "repo": "https://github.com/JoelQ/safe-tea",
+    "licence": "MIT",
+    "playUrl": "https://joelq.itch.io/safe-tea",
+    "embed": false,
+    "thumbnail": "shots/safe-tea.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "salvadoran-reclamation-ms-13",
     "title": "Salvadoran Reclamation MS 13",
     "pitch": "Play a soldier in El Salvador and clear MS-13 gangs from the country. Dash, fire three kinds of gun and fall back on a melee strike.",
@@ -31850,6 +32707,28 @@
     "embed": true
   },
   {
+    "slug": "seriousshooter",
+    "title": "Serious Shooter",
+    "pitch": "A fast 3D arena shooter in the browser: strafe, jump and blast waves of blocky enemies.",
+    "description": "Run and gun through blocky 3D arenas, clearing waves of enemies with a shotgun.",
+    "genre": "Action",
+    "tags": [
+      "fps",
+      "shooter",
+      "arena",
+      "3d",
+      "waves"
+    ],
+    "repo": "https://github.com/mrbid/SeriousShooter",
+    "licence": "MIT",
+    "playUrl": "https://mrbid.github.io/seriousshooter",
+    "embed": true,
+    "thumbnail": "shots/seriousshooter.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "server-rider-vr",
     "title": "Server Rider VR",
     "pitch": "Ride through a computer in first person in a VR game made for js13k 2020. It runs in the browser and is built for a headset.",
@@ -31974,6 +32853,28 @@
     "thumbnail": "shots/seven-balls.webp",
     "added": "2026-12-11",
     "embed": true
+  },
+  {
+    "slug": "sf-kart",
+    "title": "SF Kart",
+    "pitch": "Pick a car and race one lap of the Golden Gate course against five CPU rivals.",
+    "description": "Race five CPU karts around real San Francisco streets, from Crissy Field to the Golden Gate.",
+    "genre": "Action",
+    "tags": [
+      "racing",
+      "kart",
+      "san-francisco",
+      "threejs",
+      "lap"
+    ],
+    "repo": "https://github.com/freecode-sh/sf-kart",
+    "licence": "MIT",
+    "playUrl": "https://freecode.sh/sf-kart",
+    "embed": false,
+    "thumbnail": "shots/sf-kart.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "shadow-alley",
@@ -32375,6 +33276,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "shoot-habibi-2026",
+    "title": "Shoot Habibi 2026",
+    "pitch": "Run, pass and shoot street football, using a phone as the controller and tilting it to sprint.",
+    "description": "Play street football with a phone as controller, tilting to sprint and tapping to pass or shoot.",
+    "genre": "Action",
+    "tags": [
+      "football",
+      "sports",
+      "phone-controller",
+      "three-js",
+      "local-multiplayer"
+    ],
+    "repo": "https://github.com/Dr-Zaid/shoot-habibi-2026",
+    "licence": "MIT",
+    "playUrl": "https://dr-zaid.github.io/shoot-habibi-2026",
+    "embed": true,
+    "thumbnail": "shots/shoot-habibi-2026.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "shooterv2",
     "title": "Shooterv2",
     "pitch": "Shooterv2 is a platform game you can play in the browser. A run and gun roguelike platformer with destructible environments.",
@@ -32515,6 +33438,28 @@
     "playUrl": "https://davidwang1231.github.io/signal-defender",
     "embed": true,
     "thumbnail": "shots/signal-defender.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "signal-lost",
+    "title": "Signal Lost",
+    "pitch": "An observation game: follow AI vessels across ruined Earth and decide when to boost or ping them.",
+    "description": "Watch five AI factions explore a post-human Earth, nudging their signals but never controlling them.",
+    "genre": "RPG",
+    "tags": [
+      "zero-player",
+      "simulation",
+      "sci-fi",
+      "terminal",
+      "artificial-intelligence"
+    ],
+    "repo": "https://github.com/vuvko-lab/signal-lost",
+    "licence": "MIT",
+    "playUrl": "https://vuvko.itch.io/signal-lost",
+    "embed": false,
+    "thumbnail": "shots/signal-lost.webp",
     "year": 2026,
     "players": "single",
     "added": "2026-12-13"
@@ -34129,6 +35074,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "spacefield",
+    "title": "Spacefield",
+    "pitch": "Land at Outpost Kestrel-7, walk its dusk-lit ground and fly out to the planets beyond.",
+    "description": "Explore a dusk-lit outpost, fly your ship between planets and take on small quests.",
+    "genre": "RPG",
+    "tags": [
+      "space",
+      "exploration",
+      "quests",
+      "threejs",
+      "open-world"
+    ],
+    "repo": "https://github.com/CodingFreeze/SpaceField",
+    "licence": "MIT",
+    "playUrl": "https://spacefield-beryl.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/spacefield.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "spacefortress",
     "title": "Spacefortress",
     "pitch": "Run a small space colony: build floors, balance power and send crews into orbit for supplies.",
@@ -34147,6 +35114,28 @@
     "embed": true,
     "thumbnail": "shots/spacefortress.webp",
     "year": 2026,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "spaceguard",
+    "title": "Spaceguard",
+    "pitch": "Pilot a tiny ship through drifting asteroids and clear a path with your cannon.",
+    "description": "Fly a small ship through an asteroid field and shoot the rocks before they hit you.",
+    "genre": "Action",
+    "tags": [
+      "asteroids",
+      "arcade",
+      "space",
+      "shooter",
+      "canvas"
+    ],
+    "repo": "https://github.com/alextselegidis-games/spaceguard",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://alextselegidis.com/try/spaceguard",
+    "embed": true,
+    "thumbnail": "shots/spaceguard.webp",
+    "year": 2024,
     "players": "single",
     "added": "2026-12-13"
   },
@@ -38124,6 +39113,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "tiny-dungeon-online",
+    "title": "Tiny Land Online",
+    "pitch": "A small online RPG: pick a character and explore a shared world with other players.",
+    "description": "Build a hero and roam a tiny shared world, fighting monsters with other players in the browser.",
+    "genre": "RPG",
+    "tags": [
+      "mmorpg",
+      "multiplayer",
+      "fantasy",
+      "pixel-art",
+      "deno"
+    ],
+    "repo": "https://github.com/tiny-devs/tiny-dungeon-online",
+    "licence": "MIT",
+    "playUrl": "https://diguifi.itch.io/tiny-land",
+    "embed": false,
+    "thumbnail": "shots/tiny-dungeon-online.webp",
+    "year": 2022,
+    "players": "multi",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "tiny-rogue",
     "title": "Tiny Rogue",
     "pitch": "Walk a small roguelike dungeon that is split into rooms as it is generated. It is a gameplay prototype built with Unity Project Tiny for phones and the web.",
@@ -39302,6 +40313,28 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "undercover-game",
+    "title": "Undercover",
+    "pitch": "Hand one phone around the table and find the player who does not know the word.",
+    "description": "Pass one phone around as players bluff their way through a hidden-word deduction round.",
+    "genre": "Board & Cards",
+    "tags": [
+      "party",
+      "deduction",
+      "words",
+      "pass and play",
+      "bluffing"
+    ],
+    "repo": "https://github.com/MASJV/undercover-game",
+    "licence": "MIT",
+    "playUrl": "https://undercover-party-game.netlify.app",
+    "embed": true,
+    "thumbnail": "shots/undercover-game.webp",
+    "year": 2026,
+    "players": "multi",
+    "added": "2026-12-13"
   },
   {
     "slug": "underrun",

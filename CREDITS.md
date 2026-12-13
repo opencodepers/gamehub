@@ -4,7 +4,7 @@ GameHub is a catalogue. Every game here was made by other people and stays under
 The table lists each game with the licence recorded in `data/games.json` and the source repository.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2008.
+Games: 2055.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -91,7 +91,9 @@ Games: 2008.
 | Adventures of Red | MIT | [RedEdge967/adventures-of-red](https://github.com/RedEdge967/adventures-of-red) |
 | Aelbahkat The Lost Islands | MIT | [js13kGames/aelbahkat-the-lost-islands](https://github.com/js13kGames/aelbahkat-the-lost-islands) |
 | Aerofoil | GPL-2.0-only | [elasota/Aerofoil](https://github.com/elasota/Aerofoil) |
+| Aetherwing | MIT | [he-is-talha/aetherwing](https://github.com/he-is-talha/aetherwing) |
 | Aevi Dou Dizhu | MIT | [AurexloveU/doudizhu](https://github.com/AurexloveU/doudizhu) |
+| Afterglow | MIT | [DLinacre/afterglow](https://github.com/DLinacre/afterglow) |
 | afterlife | ISC | [js13kGames/afterlife](https://github.com/js13kGames/afterlife) |
 | Age of AI | MIT | [alexvilelabah/age-of-ai](https://github.com/alexvilelabah/age-of-ai) |
 | Agent 8-Ball | MIT | [thinkpixellab/agent8ball.git](https://github.com/thinkpixellab/agent8ball.git) |
@@ -100,6 +102,7 @@ Games: 2008.
 | AI, Begone! | MIT | [js13kGames/ai-begone](https://github.com/js13kGames/ai-begone) |
 | Air Hockey | MIT | [manuu1311/AirHockey](https://github.com/manuu1311/AirHockey) |
 | airspace-alpha-zulu | MIT | [js13kGames/airspace-alpha-zulu](https://github.com/js13kGames/airspace-alpha-zulu) |
+| Airstry | MIT | [patrickklaeren/Airstry](https://github.com/patrickklaeren/Airstry) |
 | Alien Spaceship | GPL-3.0-only | [js13kGames/alien-spaceship](https://github.com/js13kGames/alien-spaceship) |
 | Alien War Begins | GPL-3.0-only | [js13kGames/alien-war-begins](https://github.com/js13kGames/alien-war-begins) |
 | Alienix | MIT | [DanMat/Alienix](https://github.com/DanMat/Alienix) |
@@ -130,6 +133,7 @@ Games: 2008.
 | Ap11 | GPL-3.0-only | [js13kGames/ap11](https://github.com/js13kGames/ap11) |
 | Apex Formula 2026 | Apache-2.0 | [ahacker-1/apex-formula-2026](https://github.com/ahacker-1/apex-formula-2026) |
 | Aquatic Beast Force | Unlicense | [js13kGames/aquatic-beast-force](https://github.com/js13kGames/aquatic-beast-force) |
+| ARCA: Creation | MIT | [maumoya/christian-trivia-v2](https://github.com/maumoya/christian-trivia-v2) |
 | ArchaicQuest | MIT | [LiamKenneth/ArchaicQuest](https://github.com/LiamKenneth/ArchaicQuest) |
 | ArcherFire: Duet of Aces | MIT | [slashman/gantaria](https://github.com/slashman/gantaria) |
 | area-404-signal-not-found | MIT | [js13kGames/area-404-signal-not-found](https://github.com/js13kGames/area-404-signal-not-found) |
@@ -283,6 +287,7 @@ Games: 2008.
 | Bobby | AGPL-3.0-only | [yannicka/bobby.git](https://github.com/yannicka/bobby.git) |
 | Body Hop | MIT | [VladimirLi/game-off-2026](https://github.com/VladimirLi/game-off-2026) |
 | Boing Kat | MIT | [makeclassicgames/BoingKat](https://github.com/makeclassicgames/BoingKat) |
+| Boink | MIT | [okrohan/phaser3-boink](https://github.com/okrohan/phaser3-boink) |
 | Bolos The Dog | GPL-3.0-only | [js13kGames/bolos-the-dog](https://github.com/js13kGames/bolos-the-dog) |
 | Bomberman JS | GPL-3.0-only | [pr0mming/Bomberman-JS](https://github.com/pr0mming/Bomberman-JS) |
 | BombJack | MIT | [DanMat/BombJack](https://github.com/DanMat/BombJack) |
@@ -390,6 +395,7 @@ Games: 2008.
 | Chime Valley | MIT | [wangshengithub/chime-valley](https://github.com/wangshengithub/chime-valley) |
 | Chinese Chess Online | MIT | [frei-x/ChineseChessOnline](https://github.com/frei-x/ChineseChessOnline) |
 | Chogan | MIT | [choganhq/chogan](https://github.com/choganhq/chogan) |
+| Chokepoint | MIT | [vectorviolet/chokepoint](https://github.com/vectorviolet/chokepoint) |
 | Chromatic Drift | MIT | [billynegwoo/chromatic-drift](https://github.com/billynegwoo/chromatic-drift) |
 | Chrome Dino | MIT | [KarthikNedunchezhiyan/google-chrome-dino](https://github.com/KarthikNedunchezhiyan/google-chrome-dino) |
 | Chwat | MIT | [praghus/chwat](https://github.com/praghus/chwat) |
@@ -410,6 +416,7 @@ Games: 2008.
 | Claude of Tanks | MIT | [Kevin-Liu-01/Claude-of-Tanks](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
 | Clawdia | ISC | [lynchbyte/js13k_Clawdia](https://github.com/lynchbyte/js13k_Clawdia) |
 | Clawz | MIT | [js13kGames/clawz](https://github.com/js13kGames/clawz) |
+| Clean It Up! | MIT | [kayo-willian/channel-blue](https://github.com/kayo-willian/channel-blue) |
 | click it | MIT | [Clemix37/click-it](https://github.com/Clemix37/click-it) |
 | Click the Four Elements | LGPL-3.0-only | [js13kGames/click-the-four-element](https://github.com/js13kGames/click-the-four-element) |
 | Clock Patience | GPL-3.0-only | [milsaware/Javascript-Clock-Patience-Solitaire](https://github.com/milsaware/Javascript-Clock-Patience-Solitaire) |
@@ -438,11 +445,13 @@ Games: 2008.
 | Connection | GPL-3.0-or-later | [js13kGames/connection](https://github.com/js13kGames/connection) |
 | Constellation Wars | MPL-2.0 | [js13kGames/constellation-wars](https://github.com/js13kGames/constellation-wars) |
 | Control | MIT | [js13kGames/control](https://github.com/js13kGames/control) |
+| Conveyor Chaos | Apache-2.0 | [Aggrathon/LudumDare54](https://github.com/Aggrathon/LudumDare54) |
 | Convo Irl | MIT | [js13kGames/convo-irl](https://github.com/js13kGames/convo-irl) |
 | cooking-for-skully | MIT | [js13kGames/cooking-for-skully](https://github.com/js13kGames/cooking-for-skully) |
 | Cooler | MIT | [js13kGames/cooler](https://github.com/js13kGames/cooler) |
 | Coop Co | GPL-3.0-only | [VoidCloud04/Coop-Co](https://github.com/VoidCloud04/Coop-Co) |
 | Cordite | MIT | [Bassman8K/cordite](https://github.com/Bassman8K/cordite) |
+| Coric's Quest | MIT | [tung/corics-quest](https://github.com/tung/corics-quest) |
 | Corona Market | GPL-3.0-only | [dordchn/corona-market](https://github.com/dordchn/corona-market) |
 | Cosmic Dash | MIT | [Insality/cosmic-dash-jam-2025](https://github.com/Insality/cosmic-dash-jam-2025) |
 | Cosmic Shooters | MIT | [js13kGames/cosmic-shooters](https://github.com/js13kGames/cosmic-shooters) |
@@ -462,6 +471,7 @@ Games: 2008.
 | crater-space | MIT | [js13kGames/crater-space](https://github.com/js13kGames/crater-space) |
 | Crayon Contraptions | MIT | [winchxyz/crayon-contraptions](https://github.com/winchxyz/crayon-contraptions) |
 | Crazy 8S | Unlicense | [jesuslovestyler/Crazy-8s](https://github.com/jesuslovestyler/Crazy-8s) |
+| Cricket Arena | MIT | [bhushanj71/crictrend](https://github.com/bhushanj71/crictrend) |
 | Critter Defense | MIT | [olsn/qmarks](https://github.com/olsn/qmarks) |
 | Crossy Road | MIT | [EvanBacon/Expo-Crossy-Road](https://github.com/EvanBacon/Expo-Crossy-Road) |
 | Crusaders and their Journeys | ISC | [RomanMiniv/js13k-2023-Crusaders-and-their-Journeys](https://github.com/RomanMiniv/js13k-2023-Crusaders-and-their-Journeys) |
@@ -521,6 +531,7 @@ Games: 2008.
 | Deep Space | MIT | [Eray114514/Deep-Space](https://github.com/Eray114514/Deep-Space) |
 | defold ld50 game | MIT | [aglitchman/defold-ld50-game](https://github.com/aglitchman/defold-ld50-game) |
 | Deglitcher13k | GPL-3.0-only | [js13kGames/deglitcher13k](https://github.com/js13kGames/deglitcher13k) |
+| Deliver Punch | MIT | [BaoCaiH/ldjam53](https://github.com/BaoCaiH/ldjam53) |
 | Deliwar | MIT | [deliteam/Deliwar](https://github.com/deliteam/Deliwar) |
 | Delixia | Apache-2.0 | [TriForMine/Delixia](https://github.com/TriForMine/Delixia) |
 | Delph | MIT | [js13kGames/delph](https://github.com/js13kGames/delph) |
@@ -551,6 +562,7 @@ Games: 2008.
 | Doctor Strange | MIT | [RedEdge967/Doctor-Strange](https://github.com/RedEdge967/Doctor-Strange) |
 | Dodge That Shit | MIT | [js13kGames/dodge-that-shit](https://github.com/js13kGames/dodge-that-shit) |
 | Dodgeborn | MIT | [tingweihu/dodgeborn](https://github.com/tingweihu/dodgeborn) |
+| Dodger | MIT | [eddOrnelas/Dodger-Game-Demo](https://github.com/eddOrnelas/Dodger-Game-Demo) |
 | Dodging Fish | MIT | [yudinikita/dodging-fish](https://github.com/yudinikita/dodging-fish) |
 | Dodging Turtis | MIT | [Dodging-Turtis/Dodging-Turtis](https://github.com/Dodging-Turtis/Dodging-Turtis) |
 | Dodos Escaping from Extinction | GPL-3.0-only | [js13kGames/dodos-escaping-from-extinction](https://github.com/js13kGames/dodos-escaping-from-extinction) |
@@ -580,12 +592,14 @@ Games: 2008.
 | Drive Mad | MIT | [md-abu-kayser/drive-mad](https://github.com/md-abu-kayser/drive-mad) |
 | droneWorld | MIT | [blaze33/droneWorld](https://github.com/blaze33/droneWorld) |
 | drop game | MIT | [haliphax/drop-game](https://github.com/haliphax/drop-game) |
+| Drunken Viking | MIT | [cxong/DrunkenViking](https://github.com/cxong/DrunkenViking) |
 | Drysland | AGPL-3.0-only | [dammafra/drysland](https://github.com/dammafra/drysland) |
 | Dsh Game Tidemark | MIT | [CocoSgt/dsh-game-tidemark](https://github.com/CocoSgt/dsh-game-tidemark) |
 | Duck Hunt JS | MIT | [MattSurabian/DuckHunt-JS](https://github.com/MattSurabian/DuckHunt-JS) |
 | Dude's Quest | MIT | [diguifi/Dude-SideScroll](https://github.com/diguifi/Dude-SideScroll) |
 | Duelo | MIT | [js13kGames/duelo](https://github.com/js13kGames/duelo) |
 | Dunekeep Rts | Apache-2.0 | [andreashxc/dunekeep-rts](https://github.com/andreashxc/dunekeep-rts) |
+| Dung Salvation | MIT | [javitocor/Dung-Salvation-Shooter-Game-JS](https://github.com/javitocor/Dung-Salvation-Shooter-Game-JS) |
 | Dungeon Crawl Stone Soup | GPL-2.0-only | [crawl/crawl](https://github.com/crawl/crawl) |
 | Dungeon Crawler Rpg OD | GPL-3.0-only | [redpangilinan/dungeon-crawler-rpg-od](https://github.com/redpangilinan/dungeon-crawler-rpg-od) |
 | Dungeon OF Souls | GPL-3.0-only | [Yrahcaz7/Dungeon-of-Souls](https://github.com/Yrahcaz7/Dungeon-of-Souls) |
@@ -609,6 +623,7 @@ Games: 2008.
 | Electron Life Simulator | MIT | [js13kGames/electron-life-simulator](https://github.com/js13kGames/electron-life-simulator) |
 | Elematter | MIT | [js13kGames/elematter](https://github.com/js13kGames/elematter) |
 | Element War | MIT | [blueboxes/JS13K-2014](https://github.com/blueboxes/JS13K-2014) |
+| Elemental One | MIT | [voithos/elemental-one](https://github.com/voithos/elemental-one) |
 | Elemental Stone | MIT | [js13kGames/elemental-stone](https://github.com/js13kGames/elemental-stone) |
 | Elemental Tower Defense | MIT | [vidushisen/Elemental-Tower-Defence](https://github.com/vidushisen/Elemental-Tower-Defence) |
 | Elemental Vanguard | MIT | [js13kGames/elemental-vanguard](https://github.com/js13kGames/elemental-vanguard) |
@@ -659,6 +674,7 @@ Games: 2008.
 | F1nal L3vel | MIT | [js13kGames/f1nal-l3vel](https://github.com/js13kGames/f1nal-l3vel) |
 | Factorish | MIT | [msakuta/FactorishJS](https://github.com/msakuta/FactorishJS) |
 | Factors Game | MIT | [mnito/factors-game](https://github.com/mnito/factors-game) |
+| Factory Flow: First Shift | MIT | [sammarich/factory-flow-first-shift](https://github.com/sammarich/factory-flow-first-shift) |
 | FALL BACK HERO | MIT | [tricsi/back](https://github.com/tricsi/back) |
 | Fall Down | GPL-3.0-only | [js13kGames/fall-down](https://github.com/js13kGames/fall-down) |
 | Falling Down | MIT | [js13kGames/falling-down](https://github.com/js13kGames/falling-down) |
@@ -717,6 +733,7 @@ Games: 2008.
 | Fort Loop | MIT | [deepnight/ld47-fortLoop](https://github.com/deepnight/ld47-fortLoop) |
 | Fortify | MIT | [remarkablegames/fortify](https://github.com/remarkablegames/fortify) |
 | Founders Way | AGPL-3.0-only | [tobeficv/founders-way](https://github.com/tobeficv/founders-way) |
+| Four Letter Blocks | MIT | [donkirkby/four-letter-blocks](https://github.com/donkirkby/four-letter-blocks) |
 | fourfold | MIT | [js13kGames/fourfold](https://github.com/js13kGames/fourfold) |
 | FPS2 | MIT | [Parking-Master/FPS2](https://github.com/Parking-Master/FPS2) |
 | FPV Drone Sim | MIT | [AndriiShramko/ShramkoGSFPV](https://github.com/AndriiShramko/ShramkoGSFPV) |
@@ -733,6 +750,7 @@ Games: 2008.
 | Frozen Bubble Sdl3 | GPL-2.0-only | [dchau360/frozen-bubble-sdl3](https://github.com/dchau360/frozen-bubble-sdl3) |
 | Fruit Hopper | Unlicense | [jesuslovestyler/Fruit-hopper](https://github.com/jesuslovestyler/Fruit-hopper) |
 | Fruit Invaders | Unlicense | [jesuslovestyler/Fruit-invaders](https://github.com/jesuslovestyler/Fruit-invaders) |
+| FS Hockey League | Unlicense | [Thorium/FsHockey](https://github.com/Thorium/FsHockey) |
 | FsLemming | Unlicense | [Thorium/FsLemming](https://github.com/Thorium/FsLemming) |
 | Furball | GPL-3.0-only | [js13kGames/furball](https://github.com/js13kGames/furball) |
 | Furnace Choir | MIT | [oryn-dev/babylonjs-boomer-shooter](https://github.com/oryn-dev/babylonjs-boomer-shooter) |
@@ -835,11 +853,13 @@ Games: 2008.
 | HexGL | MIT | [BKcore/HexGL](https://github.com/BKcore/HexGL) |
 | Hexit | MIT | [Calbabreaker/hexit](https://github.com/Calbabreaker/hexit) |
 | Hide and Seek | MIT | [arpittyagi102/HideandSeek](https://github.com/arpittyagi102/HideandSeek) |
+| Highrise | MIT | [vectorviolet/highrise](https://github.com/vectorviolet/highrise) |
 | Highseas Arcade | MPL-2.0 | [incognitobot-official/highseas-arcade](https://github.com/incognitobot-official/highseas-arcade) |
 | Highway 404 | MIT | [js13kGames/highway-404](https://github.com/js13kGames/highway-404) |
 | Hilo | MIT | [hiloteam/Hilo](https://github.com/hiloteam/Hilo) |
 | HiveNova | AGPL-3.0-only | [Hive-Pizza-Team/HiveNova](https://github.com/Hive-Pizza-Team/HiveNova) |
 | Hn Commando | MIT | [adecentrai/hn-commando](https://github.com/adecentrai/hn-commando) |
+| Hollow Pines Farm | MIT | [ctbot000/hollow-pines-farm](https://github.com/ctbot000/hollow-pines-farm) |
 | Hook A Fish | AGPL-3.0-only | [dammafra/hook-a-fish](https://github.com/dammafra/hook-a-fish) |
 | Hoosdere | GPL-3.0-only | [js13kGames/hoosdere](https://github.com/js13kGames/hoosdere) |
 | Horizontal Timing | GPL-3.0-only | [js13kGames/horizontal-timing](https://github.com/js13kGames/horizontal-timing) |
@@ -883,6 +903,7 @@ Games: 2008.
 | Infernal Adolescence | MIT | [js13kGames/infernal-adolescence](https://github.com/js13kGames/infernal-adolescence) |
 | Infernal Sigil | MIT | [arikwex/infernal-sigil](https://github.com/arikwex/infernal-sigil) |
 | Infinite Pokemon | MIT | [Shellishack/infinite-pokemon](https://github.com/Shellishack/infinite-pokemon) |
+| Ink and Thread | AGPL-3.0-only | [brianh014/inkandthread](https://github.com/brianh014/inkandthread) |
 | Inner Self | BSD-3-Clause | [xls101/innerself-daily-3d-mind-maze](https://github.com/xls101/innerself-daily-3d-mind-maze) |
 | Inside Cat | CC0-1.0 | [js13kGames/inside-cat](https://github.com/js13kGames/inside-cat) |
 | Interlocking Puzzle | MIT | [anig1scur/interlocking-puzzle](https://github.com/anig1scur/interlocking-puzzle) |
@@ -966,10 +987,12 @@ Games: 2008.
 | Labyio | MIT | [js13kGames/labyio](https://github.com/js13kGames/labyio) |
 | Labyrinth | MIT | [codeKonami/labyrinth](https://github.com/codeKonami/labyrinth) |
 | Labyrinth Vr Experience | ISC | [Nienormalny/labyrinth-game](https://github.com/Nienormalny/labyrinth-game) |
+| Lantern League | MIT | [sunny-ctrl-alt-del/lantern-league](https://github.com/sunny-ctrl-alt-del/lantern-league) |
 | Larn | MIT | [primeau/Larn](https://github.com/primeau/Larn) |
 | Laser Pointer Cat | MIT | [js13kGames/laser-pointer-cat](https://github.com/js13kGames/laser-pointer-cat) |
 | Lasergrid | MIT | [js13kGames/lasergrid](https://github.com/js13kGames/lasergrid) |
 | LaserWyrm | AGPL-3.0-or-later | [sheaksadi/laserwyrm](https://github.com/sheaksadi/laserwyrm) |
+| Last Return | MIT | [StefanKnol/Last-Return](https://github.com/StefanKnol/Last-Return) |
 | Last Stand | MIT | [VictorZakharov/last-stand](https://github.com/VictorZakharov/last-stand) |
 | Last Unicorn | MIT | [js13kGames/last-unicorn](https://github.com/js13kGames/last-unicorn) |
 | Last Viking | MIT | [sacerdev/last-viking](https://github.com/sacerdev/last-viking) |
@@ -1041,6 +1064,7 @@ Games: 2008.
 | Luanti (Minetest) | LGPL-2.1-only | [luanti-org/luanti](https://github.com/luanti-org/luanti) |
 | Lucky Alien | MIT | [deltea/luckyalien](https://github.com/deltea/luckyalien) |
 | Lucky Charm | ISC | [js13kGames/lucky-charm](https://github.com/js13kGames/lucky-charm) |
+| Lullwood | MIT | [DadonStyle/LULLWOOD](https://github.com/DadonStyle/LULLWOOD) |
 | Lumina | AGPL-3.0-only | [farhan-real/lumina](https://github.com/farhan-real/lumina) |
 | Luna Adventures | MIT | [xnt/luna-adventures](https://github.com/xnt/luna-adventures) |
 | Lunar Defense | MIT | [smkwray/lunardefense-p8](https://github.com/smkwray/lunardefense-p8) |
@@ -1137,6 +1161,7 @@ Games: 2008.
 | Mr13lackie | MIT | [js13kGames/mr13lackie](https://github.com/js13kGames/mr13lackie) |
 | Multiplayer X O | MIT | [CodingWithEnjoy/React-Multiplayer-X-O](https://github.com/CodingWithEnjoy/React-Multiplayer-X-O) |
 | Murder Map Monkey | MIT | [baturinsky/mumamo](https://github.com/baturinsky/mumamo) |
+| Muse MIDI DX | GPL-3.0-only | [shan-sherif/muse-midi-dx](https://github.com/shan-sherif/muse-midi-dx) |
 | Music Video Games | BSD-3-Clause | [GizClaw/music-video-games](https://github.com/GizClaw/music-video-games) |
 | Musical Match Saga | MIT | [hannahro15/Musical-Match-Saga](https://github.com/hannahro15/Musical-Match-Saga) |
 | Mythical Meadows Godot | MPL-2.0 | [jhanp12/mythical-meadows-godot](https://github.com/jhanp12/mythical-meadows-godot) |
@@ -1153,6 +1178,7 @@ Games: 2008.
 | Neko Shift | Apache-2.0 | [euuuuuuan/neko-shift-public](https://github.com/euuuuuuan/neko-shift-public) |
 | Neon Breaker | MIT | [UCAS-yangxb/neon-breaker](https://github.com/UCAS-yangxb/neon-breaker) |
 | Neon Dungeon | MIT | [js13kGames/neon-dungeon](https://github.com/js13kGames/neon-dungeon) |
+| Neon Ledger | MIT | [jeiel85/neon-ledger](https://github.com/jeiel85/neon-ledger) |
 | Neon Mayhem | Apache-2.0 | [pranshuparmar/neon-mayhem](https://github.com/pranshuparmar/neon-mayhem) |
 | Neon Racing | MIT | [bhanu2006-24/racing-game](https://github.com/bhanu2006-24/racing-game) |
 | Neon Serpent | MIT | [HH200606/neon-serpent](https://github.com/HH200606/neon-serpent) |
@@ -1190,6 +1216,7 @@ Games: 2008.
 | Nova Lancer | MIT | [tanuu5/nova-lancer](https://github.com/tanuu5/nova-lancer) |
 | Noxious Nebula | MIT | [js13kGames/noxious-nebula](https://github.com/js13kGames/noxious-nebula) |
 | NS SHAFT | Apache-2.0 | [iPel/NS-SHAFT](https://github.com/iPel/NS-SHAFT) |
+| Number Order | CC0-1.0 | [sucheendradas/Ascending-and-descending-Numbers-using-gdevelop](https://github.com/sucheendradas/Ascending-and-descending-Numbers-using-gdevelop) |
 | Numerus Maximus | GPL-3.0-only | [SimplePotential/NumerusMaximus](https://github.com/SimplePotential/NumerusMaximus) |
 | Oath | GPL-3.0-only | [kiedtl/roguelike](https://github.com/kiedtl/roguelike) |
 | Ocean Drive | MIT | [StarKnightt/ocean-drive](https://github.com/StarKnightt/ocean-drive) |
@@ -1230,6 +1257,7 @@ Games: 2008.
 | Operation Cleanaholeic | MIT | [js13kGames/operation-cleanaholeic](https://github.com/js13kGames/operation-cleanaholeic) |
 | Operation Ironhold | MIT | [StarKnightt/operation-ironhold](https://github.com/StarKnightt/operation-ironhold) |
 | Orbit Jump | MIT | [js13kGames/orbit-jump](https://github.com/js13kGames/orbit-jump) |
+| Orbita 84 | MIT | [D4rk3r-03/orbita-84](https://github.com/D4rk3r-03/orbita-84) |
 | Orbital Golfing | MIT | [benjamin-t-brown/orbital-golfing](https://github.com/benjamin-t-brown/orbital-golfing) |
 | Orbital Survivor | MIT | [Elpiu/space-war](https://github.com/Elpiu/space-war) |
 | Orbitaldelta | GPL-3.0-or-later | [MartinFournier/orbitaldelta](https://github.com/MartinFournier/orbitaldelta) |
@@ -1265,6 +1293,7 @@ Games: 2008.
 | Pawfect Stack Oracle OF Chaos | Apache-2.0 | [js13kGames/pawfect-stack-oracle-of-chaos](https://github.com/js13kGames/pawfect-stack-oracle-of-chaos) |
 | Pawfect Stack Oracle OF Order | Apache-2.0 | [js13kGames/pawfect-stack-oracle-of-order](https://github.com/js13kGames/pawfect-stack-oracle-of-order) |
 | PCBArt Eagle | GPL-3.0-only | [alongruss/PCBArt_Eagle](https://github.com/alongruss/PCBArt_Eagle) |
+| Peep Break | MIT | [manunamz/peep-break](https://github.com/manunamz/peep-break) |
 | Pegacorn Blood | MIT | [js13kGames/pegacorn-blood](https://github.com/js13kGames/pegacorn-blood) |
 | Pekka Kana 2 | MIT | [GMH-Code/PK2](https://github.com/GMH-Code/PK2) |
 | Penalty Shootout | Unlicense | [jesuslovestyler/Penalty-shootout](https://github.com/jesuslovestyler/Penalty-shootout) |
@@ -1284,6 +1313,7 @@ Games: 2008.
 | Phoenix Infinity | MIT | [qn5530/phoenix-infinity](https://github.com/qn5530/phoenix-infinity) |
 | Piano Flow | MIT | [SuneBear/Piano-Flow](https://github.com/SuneBear/Piano-Flow) |
 | Pickr | ISC | [ilesar/pickr-game](https://github.com/ilesar/pickr-game) |
+| Pictomage | MIT | [blat-blatnik/Pictomage](https://github.com/blat-blatnik/Pictomage) |
 | Pig Game | MIT | [gouri-panda/Pig-game](https://github.com/gouri-panda/Pig-game) |
 | PigeonCraft | Unlicense | [cookieukw/PigeonCraft](https://github.com/cookieukw/PigeonCraft) |
 | Pillage First Ask Questions Later | AGPL-3.0-or-later | [jurerotar/Pillage-First-Ask-Questions-Later](https://github.com/jurerotar/Pillage-First-Ask-Questions-Later) |
@@ -1299,6 +1329,7 @@ Games: 2008.
 | Pixel Quest | MIT | [jyp90/pixel-quest](https://github.com/jyp90/pixel-quest) |
 | Pixel Valentine | MIT | [JuanLara18/pixel-valentine](https://github.com/JuanLara18/pixel-valentine) |
 | Pixelfx | MIT | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) |
+| PIXELTOWN | GPL-3.0-only | [RaulSalasSahuquillo/PIXELTOWN](https://github.com/RaulSalasSahuquillo/PIXELTOWN) |
 | pixi breakout game | MIT | [TomC333/pixi-breakout-game](https://github.com/TomC333/pixi-breakout-game) |
 | Pixi Game Match3 | MIT | [xiaozhu188/pixi-game-match3](https://github.com/xiaozhu188/pixi-game-match3) |
 | Pixi Solitaire | Apache-2.0 | [s2031215/PixiJS-Solitaire](https://github.com/s2031215/PixiJS-Solitaire) |
@@ -1317,6 +1348,8 @@ Games: 2008.
 | Please Play Again | GPL-2.0-only | [js13kGames/please-play-again](https://github.com/js13kGames/please-play-again) |
 | Please, die | MIT | [satanas/please-die](https://github.com/satanas/please-die) |
 | Plunder Survivors | MIT | [js13kGames/plunder-survivors](https://github.com/js13kGames/plunder-survivors) |
+| Pocket Maine | MIT | [jamesccupps/PocketMaine](https://github.com/jamesccupps/PocketMaine) |
+| Pod2000 | MIT | [nidup/ldjam38](https://github.com/nidup/ldjam38) |
 | Poke Survivors | MIT | [giovanneluna/poke-survivors](https://github.com/giovanneluna/poke-survivors) |
 | Pokemon Survivors | MIT | [pedrobarretto/pokemon-survivors](https://github.com/pedrobarretto/pokemon-survivors) |
 | Poker Mysterio | MIT | [js13kGames/poker-mysterio](https://github.com/js13kGames/poker-mysterio) |
@@ -1420,6 +1453,7 @@ Games: 2008.
 | Republic of Rome Online | MIT | [iamlogand/republic-of-rome-online](https://github.com/iamlogand/republic-of-rome-online) |
 | ReQbert | GPL-3.0-only | [leonicolas/ReQbert.git](https://github.com/leonicolas/ReQbert.git) |
 | Rescue Mission | ISC | [luisgurmendez/rescue-mission](https://github.com/luisgurmendez/rescue-mission) |
+| Retro Fantasy Shooter | MIT | [virtuanista/retro-fantasy-shooter](https://github.com/virtuanista/retro-fantasy-shooter) |
 | Retro Flight Sim | MIT | [ruben3d/retroflightsim](https://github.com/ruben3d/retroflightsim) |
 | Retrocycles.io | GPL-2.0-only | [nanubula/retrocycles.io](https://github.com/nanubula/retrocycles.io) |
 | Return | MIT | [reece-bennett/js13k-2019](https://github.com/reece-bennett/js13k-2019) |
@@ -1431,6 +1465,7 @@ Games: 2008.
 | Rhythm Plus | ISC | [henryzt/Rhythm-Plus-Music-Game](https://github.com/henryzt/Rhythm-Plus-Music-Game) |
 | Rhythmism | MIT | [remarkablegames/rhythmism](https://github.com/remarkablegames/rhythmism) |
 | Ribbit Smash | Apache-2.0 | [js13kGames/ribbit-smash](https://github.com/js13kGames/ribbit-smash) |
+| Ricci Flow Capital | MIT | [rrclaw/ricciflow](https://github.com/rrclaw/ricciflow) |
 | Rick Survival | MIT | [yudinikita/rick-survival](https://github.com/yudinikita/rick-survival) |
 | Ricochet Reaper | MIT | [CursedPrograms/RicochetReaper](https://github.com/CursedPrograms/RicochetReaper) |
 | Ridge Run | MIT | [dcjaychou-design/Ridge-Run](https://github.com/dcjaychou-design/Ridge-Run) |
@@ -1453,6 +1488,7 @@ Games: 2008.
 | ROBO SLAYER 3000 | MIT | [andyfleming/js13k-game](https://github.com/andyfleming/js13k-game) |
 | Robo Wars | MIT | [furstenheim/robo-wars](https://github.com/furstenheim/robo-wars) |
 | Roboden | MIT | [quasilyte/roboden-game](https://github.com/quasilyte/roboden-game) |
+| Rock Dodger | MIT | [IsleBeeGun/rock-dodger](https://github.com/IsleBeeGun/rock-dodger) |
 | Rock Paper Scissors | MIT | [Amey-Thakur/ROCK-PAPER-SCISSORS](https://github.com/Amey-Thakur/ROCK-PAPER-SCISSORS) |
 | Rock Paper Scissors 3D | AGPL-3.0-or-later | [michaelkolesidis/rock-paper-scissors-3d](https://github.com/michaelkolesidis/rock-paper-scissors-3d) |
 | rock-raiders-remake | MIT | [rystills/rock-raiders-remake.git](https://github.com/rystills/rock-raiders-remake.git) |
@@ -1488,6 +1524,7 @@ Games: 2008.
 | S2online Kpop ArcadeS2 | Apache-2.0 | [Aiyumi3/S2online_kpop_arcadeS2](https://github.com/Aiyumi3/S2online_kpop_arcadeS2) |
 | Sacred Spark | MIT | [SethRobinson/sacredspark](https://github.com/SethRobinson/sacredspark) |
 | SadRacer | CC0-1.0 | [Coestar/sadRacer](https://github.com/Coestar/sadRacer) |
+| Safe Tea | MIT | [JoelQ/safe-tea](https://github.com/JoelQ/safe-tea) |
 | safe-space | MIT | [js13kGames/safe-space](https://github.com/js13kGames/safe-space) |
 | Salvadoran Reclamation MS 13 | MIT | [js13kGames/salvadoran-reclamation-ms-13](https://github.com/js13kGames/salvadoran-reclamation-ms-13) |
 | Sandboxels | MIT | [R74nCom/sandboxels](https://github.com/R74nCom/sandboxels) |
@@ -1518,12 +1555,14 @@ Games: 2008.
 | semantle umap | MIT | [derpylz/semantle_umap](https://github.com/derpylz/semantle_umap) |
 | senshi | MIT | [js13kGames/senshi](https://github.com/js13kGames/senshi) |
 | Series of Tubes | MIT | [fjaeckel/seriesoftubes](https://github.com/fjaeckel/seriesoftubes) |
+| Serious Shooter | MIT | [mrbid/SeriousShooter](https://github.com/mrbid/SeriousShooter) |
 | Server Rider VR | MIT | [js13kGames/server-rider-vr](https://github.com/js13kGames/server-rider-vr) |
 | Server Survival | MIT | [pshenok/server-survival](https://github.com/pshenok/server-survival) |
 | Service Provider | MIT | [js13kGames/service-provider](https://github.com/js13kGames/service-provider) |
 | Setlerio | MIT | [fatfisz/setlerio](https://github.com/fatfisz/setlerio) |
 | Settlement | MIT | [GMartigny/settlement](https://github.com/GMartigny/settlement) |
 | Seven Balls | MIT | [piecioshka/7balls](https://github.com/piecioshka/7balls) |
+| SF Kart | MIT | [freecode-sh/sf-kart](https://github.com/freecode-sh/sf-kart) |
 | Shadow Alley | ISC | [kisimediaDE/Shadow-Alley](https://github.com/kisimediaDE/Shadow-Alley) |
 | Shadow of the Keening Star | MIT | [elliot-nelson/js13k-2021-keening-star](https://github.com/elliot-nelson/js13k-2021-keening-star) |
 | shadow-of-the-beast-html5 | Apache-2.0 | [spleennooname/shadow-of-the-beast-html5.git](https://github.com/spleennooname/shadow-of-the-beast-html5.git) |
@@ -1544,12 +1583,14 @@ Games: 2008.
 | Shooooooot | ISC | [js13kGames/shooooooot](https://github.com/js13kGames/shooooooot) |
 | Shoot Back | ISC | [jesstelford/shoot-back](https://github.com/jesstelford/shoot-back) |
 | Shoot Game | MIT | [akon47/shoot_game](https://github.com/akon47/shoot_game) |
+| Shoot Habibi 2026 | MIT | [Dr-Zaid/shoot-habibi-2026](https://github.com/Dr-Zaid/shoot-habibi-2026) |
 | Shooterv2 | GPL-3.0-only | [vishnu5104/shooterv2](https://github.com/vishnu5104/shooterv2) |
 | Shooty Alien Game | ISC | [nikigawlik/js13k2020](https://github.com/nikigawlik/js13k2020) |
 | Shutdown | MIT | [js13kGames/shutdown](https://github.com/js13kGames/shutdown) |
 | SHUTTLEDECK | ISC | [arikwex/space-js13k2021](https://github.com/arikwex/space-js13k2021) |
 | Signal | MIT | [DavidWang1231/signal-defender](https://github.com/DavidWang1231/signal-defender) |
 | Signal Decay | MIT | [js13kGames/signal-decay](https://github.com/js13kGames/signal-decay) |
+| Signal Lost | MIT | [vuvko-lab/signal-lost](https://github.com/vuvko-lab/signal-lost) |
 | Signalmon | MIT | [lopis/signalmon](https://github.com/lopis/signalmon) |
 | Silent network | MIT | [Julien-laville/js13k2018](https://github.com/Julien-laville/js13k2018) |
 | Silly Goose and Moose | MIT | [js13kGames/silly-goose-and-moose](https://github.com/js13kGames/silly-goose-and-moose) |
@@ -1630,7 +1671,9 @@ Games: 2008.
 | SPACECRAFT | MIT | [tricsi/spacecraft](https://github.com/tricsi/spacecraft) |
 | Spacecraft Game | MIT | [danialdezfouli/spacecraft-game](https://github.com/danialdezfouli/spacecraft-game) |
 | Spaceducts | MIT | [js13kGames/spaceducts](https://github.com/js13kGames/spaceducts) |
+| Spacefield | MIT | [CodingFreeze/SpaceField](https://github.com/CodingFreeze/SpaceField) |
 | Spacefortress | MIT | [Jaredcastorena/spacefortress](https://github.com/Jaredcastorena/spacefortress) |
+| Spaceguard | GPL-3.0-only | [alextselegidis-games/spaceguard](https://github.com/alextselegidis-games/spaceguard) |
 | Spaceinvader | MIT | [FranciscoKnebel/spaceinvader](https://github.com/FranciscoKnebel/spaceinvader) |
 | SpaceMiner | MIT | [mrbid/SpaceMiner](https://github.com/mrbid/SpaceMiner) |
 | Spacepi | MIT | [js13kGames/spacepi](https://github.com/js13kGames/spacepi) |
@@ -1702,6 +1745,7 @@ Games: 2008.
 | Super Bunny Strikes Back | BSD-2-Clause | [js13kGames/super-bunny-strikes-back](https://github.com/js13kGames/super-bunny-strikes-back) |
 | Super Castle Game | GPL-3.0-only | [mvasilkov/super2023](https://github.com/mvasilkov/super2023) |
 | Super Dragon Rescue | MIT | [madmarcel/js13k-boilerplate-platformer](https://github.com/madmarcel/js13k-boilerplate-platformer) |
+| Super Gantt Runner | MIT | [teamgantt/gantt-runner](https://github.com/teamgantt/gantt-runner) |
 | Super Glitch Box | MIT | [Rybar/js13k2016](https://github.com/Rybar/js13k2016) |
 | SUPER IS HOT | MIT | [Pyrofoux/SUPER-IS-HOT](https://github.com/Pyrofoux/SUPER-IS-HOT) |
 | Super Mario Phaser | MIT | [pablogozalvez/Super-Mario-Phaser](https://github.com/pablogozalvez/Super-Mario-Phaser) |
@@ -1776,6 +1820,7 @@ Games: 2008.
 | The Last Spartan | MIT | [js13kGames/the-last-spartan](https://github.com/js13kGames/the-last-spartan) |
 | The Last Tear | ISC | [corpille/the-last-tear](https://github.com/corpille/the-last-tear) |
 | The Last Tower | ISC | [0ctothorp/js13k23](https://github.com/0ctothorp/js13k23) |
+| The Last Train Steaming | Apache-2.0 | [Aggrathon/LudumDare36](https://github.com/Aggrathon/LudumDare36) |
 | The Line | MIT | [js13kGames/the-line](https://github.com/js13kGames/the-line) |
 | The Lost Panda Miner | MIT | [js13kGames/the-lost-panda-miner](https://github.com/js13kGames/the-lost-panda-miner) |
 | The Lost Storm | MIT | [marginsystems/the-lost-storm](https://github.com/marginsystems/the-lost-storm) |
@@ -1830,6 +1875,7 @@ Games: 2008.
 | Time Runner | ISC | [MarekLabuz/time-runner](https://github.com/MarekLabuz/time-runner) |
 | Timer Madness | MIT | [js13kGames/timer-madness](https://github.com/js13kGames/timer-madness) |
 | Tiny Crate HD | MIT | [HarmonyHoney/tiny_crate2](https://github.com/HarmonyHoney/tiny_crate2) |
+| Tiny Land Online | MIT | [tiny-devs/tiny-dungeon-online](https://github.com/tiny-devs/tiny-dungeon-online) |
 | Tiny Rogue | MIT | [NagaChiang/tiny-rogue](https://github.com/NagaChiang/tiny-rogue) |
 | Tiny Tinker | MIT | [The-Shady-Shade/Tiny-Tinker](https://github.com/The-Shady-Shade/Tiny-Tinker) |
 | Tiny Town | MIT | [nazariitaran/tiny-town-threejs-game](https://github.com/nazariitaran/tiny-town-threejs-game) |
@@ -1888,6 +1934,7 @@ Games: 2008.
 | Ultimate Warfare | MIT | [FrankProjects/UltimateWarfare](https://github.com/FrankProjects/UltimateWarfare) |
 | Unangband | GPL-2.0-only | [DGoldDragon28/Unangband](https://github.com/DGoldDragon28/Unangband) |
 | Under the Crypt | GPL-3.0-only | [js13kGames/under-the-crypt](https://github.com/js13kGames/under-the-crypt) |
+| Undercover | MIT | [MASJV/undercover-game](https://github.com/MASJV/undercover-game) |
 | UNDERRUN | ISC | [phoboslab/underrun](https://github.com/phoboslab/underrun) |
 | Unicorn Castle Defense | MIT | [js13kGames/unicorn-castle-defense](https://github.com/js13kGames/unicorn-castle-defense) |
 | Unicorn Escape | MIT | [js13kGames/unicorn-escape](https://github.com/js13kGames/unicorn-escape) |

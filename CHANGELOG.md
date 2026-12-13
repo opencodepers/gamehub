@@ -5,6 +5,46 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-13
+
+47 new games, and every one of them checked by eye and by hand. The catalogue
+holds **2,055 games**, live at <https://opencodepers.github.io/gamehub/>.
+The release comes with `gamehub-v1.2.0-site.zip` for the built site and
+`gamehub-v1.2.0-catalogue.zip` for the data only.
+
+### Added
+
+- 47 games from GitHub topics and keyword searches, the jam organisations
+  (js13kGames) and the large curated lists: match-three and word puzzles, tower
+  defence, city and farm simulations, racing, shooters, card games, RPGs and
+  visual novels. Each has a captured play-field picture, a ten-to-twenty word
+  description, a genre, tags, an SPDX licence and its source repository.
+- 35 of the new games allow framing, so they play inside GameHub. The other 12
+  are real games that block framing and open in a new tab.
+
+### Changed
+
+- The catalogue counts follow the data: 2,055 games, 1,341 real screenshots and
+  714 designed covers, in `README.md`, `docs/REPO-MAP.md`, `data/meta.json`,
+  `data/first-slice.json` and `public/catalogue.json`.
+- Four short licence ids from the new entries (`GPL-3.0`, `GPL-2.0`,
+  `AGPL-3.0`) now state the `-only` SPDX id.
+- `data/frames.json` and `data/links.json` were rebuilt for the whole catalogue.
+
+### Notes
+
+The aim was 200 games. The search covered all 13 requested topics, 30 keyword
+phrases across the thin genres, the js13kGames organisation, the Game Off
+organisations and the two big curated lists. Most of what was left in that long
+tail was engines, tools, asset packs, store pages and jam pages that only offer
+a download, so 47 games passed the bar. The rest of the candidates that did load
+were opened and refused by eye.
+
+### Fixed
+
+- Two entries from the 1.1.0 notes that had no place in the licence list were
+  kept out again after a text batch brought them back.
+
 ## [1.1.0] - 2026-12-13
 
 131 new games, checked one by one, and the whole catalogue audited again.
