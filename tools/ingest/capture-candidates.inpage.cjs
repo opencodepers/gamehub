@@ -163,8 +163,11 @@ module.exports = async function captureCandidates({ context, games, concurrency 
         state[game.slug] = { status: 'candidate', changes, diff: Number(bestDiff.toFixed(4)), at: new Date().toISOString() };
         save();
       } catch (error) {
-        report.push({ slug: game.slug, status: 'no-frame', error: String(error.message || error).slice(0, 50) });
-        state[game.slug] = { status: 'no-frame', at: new Date().toISOString() };
+        // A navigation that the browser aborts itself is not a game that never
+        // draws. Keep those out of the no-frame list so they get another run.
+        const text = String(error.message || error);
+        report.push({ slug: game.slug, status: 'aborted', error: text.slice(0, 50) });
+        state[game.slug] = { status: 'aborted', error: text.slice(0, 80), at: new Date().toISOString() };
         save();
       }
     }
