@@ -235,3 +235,146 @@ their drawn tile after the eye check or had no canvas.
 | `yet-another-moba` | loads forever |
 | `yildizlarin-kervani` | title, menu, text or intro screen |
 | `zombie-state-university-munchies-late-for-class` | no canvas |
+
+## Turn 4: 150-game pass, one extra start click
+
+Captured on 2026-12-13. A still play field is accepted. One more click on the
+canvas centre was added for a title screen. These games kept their tile after
+the eye check or had no canvas.
+
+| Game | Why it has no picture |
+| --- | --- |
+| `13kars` | title, menu, name entry, instructions or near-solid frame |
+| `20461-dioretsa` | title, menu, name entry, instructions or near-solid frame |
+| `3dc5s` | no canvas |
+| `404kph` | title, menu, name entry, instructions or near-solid frame |
+| `a-box-invaders` | title, menu, name entry, instructions or near-solid frame |
+| `angle` | title, menu, name entry, instructions or near-solid frame |
+| `at-journeys-end` | title, menu, name entry, instructions or near-solid frame |
+| `audio-dash` | title, menu, name entry, instructions or near-solid frame |
+| `back-in-black` | no canvas |
+| `backshooter` | title, menu, name entry, instructions or near-solid frame |
+| `beyonder` | title, menu, name entry, instructions or near-solid frame |
+| `billionaire-space-golf` | title, menu, name entry, instructions or near-solid frame |
+| `bio-server` | no canvas |
+| `blasting-shrapnel` | title, menu, name entry, instructions or near-solid frame |
+| `book-of-death` | title, menu, name entry, instructions or near-solid frame |
+| `bouncing-button` | title, menu, name entry, instructions or near-solid frame |
+| `bring-the-number-back` | title, menu, name entry, instructions or near-solid frame |
+| `bubble-jumper` | no canvas |
+| `buggytar` | title, menu, name entry, instructions or near-solid frame |
+| `bye-roll` | title, menu, name entry, instructions or near-solid frame |
+| `byte-rider` | no canvas |
+| `captains-log` | title, menu, name entry, instructions or near-solid frame |
+| `cat-out` | title, menu, name entry, instructions or near-solid frame |
+| `changing-world` | no canvas |
+| `chicken-on-a-line` | title, menu, name entry, instructions or near-solid frame |
+| `click-the-four-element` | no canvas |
+| `coding-golf-broken-links` | title, menu, name entry, instructions or near-solid frame |
+| `complicit` | no canvas |
+| `connection` | title, menu, name entry, instructions or near-solid frame |
+| `control` | title, menu, name entry, instructions or near-solid frame |
+| `cosmic-shooters` | no canvas |
+| `cryonics-inc` | title, menu, name entry, instructions or near-solid frame |
+| `darkened-path` | title, menu, name entry, instructions or near-solid frame |
+| `dawn-breaker` | title, menu, name entry, instructions or near-solid frame |
+| `death-and-taxes` | title, menu, name entry, instructions or near-solid frame |
+| `death-hole` | title, menu, name entry, instructions or near-solid frame |
+| `deathkeeper` | title, menu, name entry, instructions or near-solid frame |
+| `delph` | title, menu, name entry, instructions or near-solid frame |
+| `dreaming-of-fire` | title, menu, name entry, instructions or near-solid frame |
+| `dwarfs-there-and-back-again` | title, menu, name entry, instructions or near-solid frame |
+| `electro` | no canvas |
+| `elemental-vanguard` | title, menu, name entry, instructions or near-solid frame |
+| `endless-death` | title, menu, name entry, instructions or near-solid frame |
+| `escape-2021` | title, menu, name entry, instructions or near-solid frame |
+| `fantastic-monster-chronicles` | title, menu, name entry, instructions or near-solid frame |
+| `find-an-exit` | title, menu, name entry, instructions or near-solid frame |
+| `find-the-papers` | no canvas |
+| `forgotten-island` | title, menu, name entry, instructions or near-solid frame |
+| `forsaken` | title, menu, name entry, instructions or near-solid frame |
+| `fourfold` | title, menu, name entry, instructions or near-solid frame |
+| `frog-jumper` | title, menu, name entry, instructions or near-solid frame |
+| `fyranollfyra` | title, menu, name entry, instructions or near-solid frame |
+| `galactic-communications-inc` | title, menu, name entry, instructions or near-solid frame |
+| `galaxies` | title, menu, name entry, instructions or near-solid frame |
+| `game-of-life-fight-to-the-death` | title, menu, name entry, instructions or near-solid frame |
+| `gear-of-war` | title, menu, name entry, instructions or near-solid frame |
+| `hoosdere` | no canvas |
+| `invertagon` | title, menu, name entry, instructions or near-solid frame |
+| `island-hopper` | title, menu, name entry, instructions or near-solid frame |
+| `its-a-lovely-day-for-a-drive` | title, menu, name entry, instructions or near-solid frame |
+| `kazukis-escape` | title, menu, name entry, instructions or near-solid frame |
+| `labyio` | no canvas |
+| `lido-space` | no canvas |
+| `lost-in-cyberspace` | no canvas |
+| `lost-in-font` | title, menu, name entry, instructions or near-solid frame |
+| `lost-in-metaverse` | title, menu, name entry, instructions or near-solid frame |
+| `lost-island` | no canvas |
+| `lost-luggage` | title, menu, name entry, instructions or near-solid frame |
+| `lost-square` | title, menu, name entry, instructions or near-solid frame |
+| `lost-tab-the-evil-autoplaying-video-strikes-again` | title, menu, name entry, instructions or near-solid frame |
+| `lost-time` | title, menu, name entry, instructions or near-solid frame |
+| `lost-vision` | title, menu, name entry, instructions or near-solid frame |
+| `magik-404` | no canvas |
+| `megafauna-not-found` | title, menu, name entry, instructions or near-solid frame |
+| `mitternacht` | title, menu, name entry, instructions or near-solid frame |
+| `neon-dungeon` | title, menu, name entry, instructions or near-solid frame |
+| `nilo` | title, menu, name entry, instructions or near-solid frame |
+| `nomis` | title, menu, name entry, instructions or near-solid frame |
+| `not-found` | no canvas |
+| `of-all-trades` | no canvas |
+| `office-404` | title, menu, name entry, instructions or near-solid frame |
+| `offline-pizza` | title, menu, name entry, instructions or near-solid frame |
+| `omega-glitch` | title, menu, name entry, instructions or near-solid frame |
+| `operation-cleanaholeic` | title, menu, name entry, instructions or near-solid frame |
+| `particularism` | title, menu, name entry, instructions or near-solid frame |
+| `population-404` | title, menu, name entry, instructions or near-solid frame |
+| `putt-till-you-die` | title, menu, name entry, instructions or near-solid frame |
+| `quintessential` | no canvas |
+| `radius-raid` | title, menu, name entry, instructions or near-solid frame |
+| `reverse-gravity-ninja` | title, menu, name entry, instructions or near-solid frame |
+| `ribbit-smash` | no canvas |
+| `right` | title, menu, name entry, instructions or near-solid frame |
+| `risky-nav` | title, menu, name entry, instructions or near-solid frame |
+| `river-of-woe` | title, menu, name entry, instructions or near-solid frame |
+| `round-robin` | title, menu, name entry, instructions or near-solid frame |
+| `run-chicken-run` | title, menu, name entry, instructions or near-solid frame |
+| `safe-space` | loads forever |
+| `save-the-lost-friend` | title, menu, name entry, instructions or near-solid frame |
+| `sciara-of-colors` | no canvas |
+| `scriptfox13k` | title, menu, name entry, instructions or near-solid frame |
+| `search-of-sounds` | title, menu, name entry, instructions or near-solid frame |
+| `senshi` | title, menu, name entry, instructions or near-solid frame |
+| `service-provider` | title, menu, name entry, instructions or near-solid frame |
+| `shapewars` | no canvas |
+| `shield-maiden` | title, menu, name entry, instructions or near-solid frame |
+| `shutdown` | title, menu, name entry, instructions or near-solid frame |
+| `sir-coadalot-and-the-holy-grail` | timed out after 30 s |
+| `snake-monochrome` | title, menu, name entry, instructions or near-solid frame |
+| `space-garden` | title, menu, name entry, instructions or near-solid frame |
+| `space-invaders-reimagined` | title, menu, name entry, instructions or near-solid frame |
+| `spacepi` | title, menu, name entry, instructions or near-solid frame |
+| `spaceships` | title, menu, name entry, instructions or near-solid frame |
+| `spare-me` | no canvas |
+| `stand-by-me` | title, menu, name entry, instructions or near-solid frame |
+| `storage-space-13` | title, menu, name entry, instructions or near-solid frame |
+| `sunset-stars` | title, menu, name entry, instructions or near-solid frame |
+| `super-section` | title, menu, name entry, instructions or near-solid frame |
+| `teapot-not-found-poker` | title, menu, name entry, instructions or near-solid frame |
+| `the-cat-jumper` | no canvas |
+| `the-elemental-quest` | title, menu, name entry, instructions or near-solid frame |
+| `the-hidden-death` | title, menu, name entry, instructions or near-solid frame |
+| `the-neatness` | title, menu, name entry, instructions or near-solid frame |
+| `the-unavoidable` | title, menu, name entry, instructions or near-solid frame |
+| `trench-fisher` | title, menu, name entry, instructions or near-solid frame |
+| `tube-masters` | title, menu, name entry, instructions or near-solid frame |
+| `universe-not-found` | no canvas |
+| `unseen` | title, menu, name entry, instructions or near-solid frame |
+| `warp-station-13k` | loads forever |
+| `we-fight-back` | title, menu, name entry, instructions or near-solid frame |
+| `where-were-going-we-do-need-roads` | title, menu, name entry, instructions or near-solid frame |
+| `whistleblower` | title, menu, name entry, instructions or near-solid frame |
+| `you-have-to-get-off-line` | title, menu, name entry, instructions or near-solid frame |
+| `youve-bot-mail` | no canvas |
+| `zero-distraction` | title, menu, name entry, instructions or near-solid frame |
