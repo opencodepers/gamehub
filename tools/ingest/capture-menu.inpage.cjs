@@ -21,9 +21,34 @@ function loadState(file) {
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
 }
 
+// Crop the biggest visible canvas out of a page shot. An element screenshot
+// hangs when the canvas is hidden or sits in a frame that never paints, so the
+// page shot with a clip is the safe way to get the frame.
 async function shoot(page) {
-  const canvas = await page.$('canvas');
-  return canvas ? canvas.screenshot({ type: 'png' }) : page.screenshot({ type: 'png' });
+  const box = await page
+    .evaluate(() => {
+      let best = null;
+      for (const c of document.querySelectorAll('canvas')) {
+        const r = c.getBoundingClientRect();
+        const area = r.width * r.height;
+        if (!best || area > best.area) best = { area, x: r.x, y: r.y, w: r.width, h: r.height };
+      }
+      return best;
+    })
+    .catch(() => null);
+  const viewport = page.viewportSize() ?? { width: 1024, height: 700 };
+  try {
+    if (box && box.w > 80 && box.h > 60) {
+      const x = Math.max(0, Math.round(box.x));
+      const y = Math.max(0, Math.round(box.y));
+      const width = Math.min(Math.round(box.w), viewport.width - x, 2400);
+      const height = Math.min(Math.round(box.h), viewport.height - y, 2400);
+      if (width > 80 && height > 60) return await page.screenshot({ type: 'png', clip: { x, y, width, height }, timeout: 5000 });
+    }
+    return await page.screenshot({ type: 'png', timeout: 5000 });
+  } catch {
+    return page.screenshot({ type: 'png', timeout: 5000 }).catch(() => null);
+  }
 }
 
 async function changed(a, b) {
@@ -61,6 +86,9 @@ module.exports = async function captureMenu({
 
   async function worker() {
     const page = await context.newPage();
+    // A page that is stuck should cost seconds, not half a minute: more games
+    // get a turn that way.
+    page.setDefaultTimeout(10000);
     page.on('dialog', (d) => d.dismiss().catch(() => {}));
     while (cursor < queue.length && Date.now() - started < budgetMs) {
       const game = queue[cursor];
@@ -86,6 +114,9 @@ module.exports = async function captureMenu({
           continue;
         }
 
+        // A tab in the background stops painting, so a canvas screenshot hangs.
+        // Bring the tab forward before every shot.
+        await page.bringToFront().catch(() => {});
         await page.waitForTimeout(1500);
         const box = await page.locator('canvas').first().boundingBox().catch(() => null);
         if (box) await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2).catch(() => {});
@@ -95,15 +126,24 @@ module.exports = async function captureMenu({
         let changes = 0;
         let keys = 0;
         for (let i = 0; i < 3; i += 1) {
+          await page.bringToFront().catch(() => {});
           await page.keyboard.press(i === 0 ? 'Enter' : i === 1 ? 'Space' : 'ArrowUp').catch(() => {});
           keys += 1;
           await page.waitForTimeout(3000);
+          await page.bringToFront().catch(() => {});
           const next = await shoot(page);
+          if (!next) break;
           if ((await changed(frame, next)) > 0.002) changes += 1;
           frame = next;
           if (changes >= 2) break;
         }
 
+        if (!frame) {
+          report.push({ slug: game.slug, status: 'menuOnly', reason: 'no frame' });
+          state[game.slug] = { status: 'menuOnly', reason: 'no frame', at: new Date().toISOString() };
+          fs.writeFileSync(STATE, `${JSON.stringify(state, null, 1)}\n`);
+          continue;
+        }
         await sharp(frame).resize(880, 495, { fit: 'cover' }).webp({ quality: 82 }).toFile(path.join(STAGING, `${game.slug}.webp`));
         const status = changes >= 2 ? 'staged' : changes === 1 ? 'staged-one' : 'menuOnly';
         report.push({ slug: game.slug, status, changes, keys });
