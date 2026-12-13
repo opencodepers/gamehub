@@ -530,3 +530,107 @@ field, had no canvas or timed out.
 | `wild-catch` | timed out after 30 s |
 | `xiicur-surviivors` | title, menu, instruction, story or near-solid frame |
 | `zubspace` | title, menu, instruction, story or near-solid frame |
+
+## Turn 6: better queue, still play fields allowed
+
+Captured on 2026-12-13. One Space and one click are the cheap try, then the
+frame is kept even if it does not move. The queue skips store pages and puts
+canvas games first. These games still gave no play field.
+
+| Game | Why it has no picture |
+| --- | --- |
+| `3d-car` | title, menu, instruction, story, tool page or near-solid frame |
+| `688-attack-hub` | no canvas |
+| `8800-simulator` | no canvas |
+| `absurd-jigsaw-puzzle` | no canvas |
+| `agent-8-ball` | no canvas |
+| `aigeneratedgame` | loads forever |
+| `ak-archive` | no canvas |
+| `auto-2048` | no canvas |
+| `auto-minesweeper` | no canvas |
+| `awesome-gamedev-agent-skills` | title, menu, instruction, story, tool page or near-solid frame |
+| `b1t-5-gamejam` | title, menu, instruction, story, tool page or near-solid frame |
+| `block-crasher` | title, menu, instruction, story, tool page or near-solid frame |
+| `blockdrop` | no canvas |
+| `bonfire` | no canvas |
+| `bounce` | title, menu, instruction, story, tool page or near-solid frame |
+| `cayley-flight-simulator` | timed out after 30 s |
+| `cga-jam` | title, menu, instruction, story, tool page or near-solid frame |
+| `character-simulator` | loads forever |
+| `citadel-game` | title, menu, instruction, story, tool page or near-solid frame |
+| `crayon-contraptions` | title, menu, instruction, story, tool page or near-solid frame |
+| `cuqueclicker` | title, menu, instruction, story, tool page or near-solid frame |
+| `decho` | title, menu, instruction, story, tool page or near-solid frame |
+| `destiny-echo-web` | title, menu, instruction, story, tool page or near-solid frame |
+| `dgs` | title, menu, instruction, story, tool page or near-solid frame |
+| `diy-arcade-machine` | title, menu, instruction, story, tool page or near-solid frame |
+| `drop-game` | no canvas |
+| `dungeon-of-souls` | title, menu, instruction, story, tool page or near-solid frame |
+| `emberwind` | solid colour |
+| `ergoudan` | loads forever |
+| `firewall-trail` | no canvas |
+| `fleet-battle` | no canvas |
+| `forkbuild` | title, menu, instruction, story, tool page or near-solid frame |
+| `games-on-web-2023` | title, menu, instruction, story, tool page or near-solid frame |
+| `grainearsopposite` | title, menu, instruction, story, tool page or near-solid frame |
+| `gravolve` | timed out after 30 s |
+| `hacktoberfest-2020` | title, menu, instruction, story, tool page or near-solid frame |
+| `impact` | no canvas |
+| `javascript-projects-beginners` | no canvas |
+| `lemmicorns` | title, menu, instruction, story, tool page or near-solid frame |
+| `loomvale` | no canvas |
+| `melvor-idle-2-save-manager` | no canvas |
+| `mins-max-vs-unicorp` | title, menu, instruction, story, tool page or near-solid frame |
+| `mirrorisk` | title, menu, instruction, story, tool page or near-solid frame |
+| `mirrormove` | no canvas |
+| `mission-darkwhite` | title, menu, instruction, story, tool page or near-solid frame |
+| `moonsbox` | title, menu, instruction, story, tool page or near-solid frame |
+| `nasa-app` | title, menu, instruction, story, tool page or near-solid frame |
+| `neo-museum` | title, menu, instruction, story, tool page or near-solid frame |
+| `neon-pulse` | title, menu, instruction, story, tool page or near-solid frame |
+| `newtons-unicorn` | title, menu, instruction, story, tool page or near-solid frame |
+| `ngx-snake` | no canvas |
+| `night-city` | no canvas |
+| `notbot` | no canvas |
+| `off-my-garden` | title, menu, instruction, story, tool page or near-solid frame |
+| `omega-meta-zero` | no canvas |
+| `opengamehub` | no canvas |
+| `openspades` | no canvas |
+| `pcbart-eagle` | title, menu, instruction, story, tool page or near-solid frame |
+| `pixi-breakout-game` | title, menu, instruction, story, tool page or near-solid frame |
+| `poke-survivors` | title, menu, instruction, story, tool page or near-solid frame |
+| `poliguard` | no canvas |
+| `prismhoof` | title, menu, instruction, story, tool page or near-solid frame |
+| `programming-language-benchmarks` | no canvas |
+| `project-000-751` | no canvas |
+| `quilly-s-adventure` | title, menu, instruction, story, tool page or near-solid frame |
+| `rainbow-assault` | title, menu, instruction, story, tool page or near-solid frame |
+| `rainbow-in-the-dark` | title, menu, instruction, story, tool page or near-solid frame |
+| `react-connections-game` | no canvas |
+| `rock-raiders-remake` | title, menu, instruction, story, tool page or near-solid frame |
+| `roguelike-universe` | no canvas |
+| `rush-to-the-rainbow` | title, menu, instruction, story, tool page or near-solid frame |
+| `semantle-umap` | title, menu, instruction, story, tool page or near-solid frame |
+| `skifree-js` | title, menu, instruction, story, tool page or near-solid frame |
+| `snake-game` | title, menu, instruction, story, tool page or near-solid frame |
+| `space-shooter-c` | title, menu, instruction, story, tool page or near-solid frame |
+| `spacewar-almost-from-scratch` | title, menu, instruction, story, tool page or near-solid frame |
+| `spectral-horn` | title, menu, instruction, story, tool page or near-solid frame |
+| `taktix-app` | no canvas |
+| `tbh-taskbar-hero-optimizer` | no canvas |
+| `tbh-taskbar-hero-tracker` | no canvas |
+| `thelegendofericc` | no canvas |
+| `tinydefence2` | title, menu, instruction, story, tool page or near-solid frame |
+| `tinynedo` | title, menu, instruction, story, tool page or near-solid frame |
+| `tower-bloxx` | title, menu, instruction, story, tool page or near-solid frame |
+| `tuxscape` | loads forever |
+| `unicorn-resurrection` | title, menu, instruction, story, tool page or near-solid frame |
+| `unicorpse` | title, menu, instruction, story, tool page or near-solid frame |
+| `uniphony` | title, menu, instruction, story, tool page or near-solid frame |
+| `unity-mcp` | no canvas |
+| `vier` | title, menu, instruction, story, tool page or near-solid frame |
+| `virtual-batting-cage` | title, menu, instruction, story, tool page or near-solid frame |
+| `wasm-adventure` | title, menu, instruction, story, tool page or near-solid frame |
+| `xonix-js` | title, menu, instruction, story, tool page or near-solid frame |
+| `zephyrjs` | no canvas |
+| `zombie-hunter` | title, menu, instruction, story, tool page or near-solid frame |
