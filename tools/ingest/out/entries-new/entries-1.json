@@ -1,0 +1,152 @@
+[
+ {
+  "slug": "game-off-2017",
+  "title": "KickPunch",
+  "pitch": "Throw punches through an 8-bit street in Game Boy colours and clear every enemy in your way. A short retro beat 'em up made for Game Off 2017.",
+  "description": "KickPunch is an old school beat 'em up in Game Boy green. Fight your way through each screen of enemies with punches and kicks until the street is clear.",
+  "genre": "Action",
+  "tags": ["beat-em-up", "retro", "game-boy", "fighting"],
+  "players": "single",
+  "year": 2017
+ },
+ {
+  "slug": "ctfbourgpalette",
+  "title": "CTF BourgPalette",
+  "pitch": "Play a new hacker who captures flags instead of monsters in a Pokémon-style world. Every level is a small security puzzle to break into.",
+  "description": "CTF BourgPalette takes the shape of a Pokémon game and swaps catching creatures for capturing flags. You start as a new hacker and work through simulated systems to exploit them.",
+  "genre": "RPG",
+  "tags": ["hacking", "capture-the-flag", "exploration", "cybersecurity"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "citius-invaders",
+  "title": "CiTIUS Invaders",
+  "pitch": "Shoot invaders that pass their genes to the next wave, so each round evolves new behaviour. A Phaser arcade game built to teach genetic algorithms.",
+  "description": "CiTIUS Invaders starts with four invaders that mate and carry genes for speed and behaviour. As you shoot them, the surviving traits shape the next wave, which shows evolution at work in a game.",
+  "genre": "Action",
+  "tags": ["invaders", "evolution", "arcade", "genetic-algorithms"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "collect-and-conquer",
+  "title": "Collect & Conquer",
+  "pitch": "Command a small army in a quick real-time strategy match on a procedurally generated map. Once you send a unit, it steers and fights on its own.",
+  "description": "Collect & Conquer is a mini RTS built around steering behaviours and stacked state machines. Maps are generated for each match, and your units find their own path to the fight.",
+  "genre": "Strategy",
+  "tags": ["rts", "procedural", "units", "steering"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "through-the-ages",
+  "title": "Through the Ages",
+  "pitch": "Fight your way through history in a fast arcade action game, one era at a time. A Phaser game from a three-person student team.",
+  "description": "Through the Ages is a fast paced, arcade style action game that moves the player through different periods of history. It was built with Phaser.js by a team of three.",
+  "genre": "Action",
+  "tags": ["history", "arcade", "phaser", "action"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "monster-wars",
+  "title": "Monster Wars",
+  "pitch": "An action game in the spirit of Doom and Enter the Gungeon. Blast the monsters that come at you and keep moving to stay alive.",
+  "description": "Monster Wars is an action game built on the idea of Doom and Enter the Gungeon. You fight monsters with your weapon and have to keep moving as they close in.",
+  "genre": "Action",
+  "tags": ["monsters", "shooter", "top-down", "survival"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "rhythmism",
+  "title": "Rhythmism",
+  "pitch": "Pick a track and hit the on-screen keys in time with the music. A browser rhythm game with no download and a score at the end of every run.",
+  "description": "Rhythmism is a browser-based rhythm game. You choose a track, then press the on-screen keys in time with the notes and get a score for the run.",
+  "genre": "Action",
+  "tags": ["rhythm", "music", "timing", "keys"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "water-pipe",
+  "title": "Water Pipe",
+  "pitch": "Rotate the pipe pieces until water can run from the start of the line to the end. A small pipe-rotation puzzle you can finish in a break.",
+  "description": "Water Pipe is a casual pipe-rotation puzzle. You turn each piece on the board until the water finds a path through the whole line.",
+  "genre": "Puzzle",
+  "tags": ["pipes", "rotation", "puzzle", "logic"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "code-arcade",
+  "title": "Code Arcade",
+  "pitch": "Solve small puzzles by writing the instructions that move your character. A game that teaches programming ideas one level at a time.",
+  "description": "Code Arcade is a puzzle game where you learn to program as you play. Each level asks for a short set of instructions that gets your character to the goal.",
+  "genre": "Puzzle",
+  "tags": ["programming", "puzzle", "learning", "logic"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "raining-sky",
+  "title": "Raining Sky",
+  "pitch": "Stay alive as long as you can while the sky keeps falling. An endless game where the only score is how long you last.",
+  "description": "Raining Sky is an endless browser game built with Kaboom.js. The goal is simple: stay alive as long as possible and beat your own time.",
+  "genre": "Action",
+  "tags": ["endless", "survival", "dodging", "arcade"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "delixia",
+  "title": "Delixia",
+  "pitch": "Cook with other chefs in a Japanese kitchen and get every order out before the clock runs out. An online co-op game in the spirit of Overcooked.",
+  "description": "Delixia is an online multiplayer cooking game inspired by Overcooked. Take orders, gather and combine ingredients to the recipe, plate the dish and deliver it before time runs out.",
+  "genre": "Simulation",
+  "tags": ["cooking", "co-op", "multiplayer", "timed", "kitchen"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "pretence-i-a-babylon-js-endless-procedural-car-d",
+  "title": "PRETENCE",
+  "pitch": "Drive an endless highway through a synthwave city at night, dodging traffic and roadside obstacles. The day and night cycle never stops.",
+  "description": "PRETENCE is a browser endless driving game built with Babylon.js. The highway and the city around it are generated as you drive, and the light shifts through a full day and night cycle.",
+  "genre": "Action",
+  "tags": ["driving", "endless", "procedural", "synthwave", "3d"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "deathstar",
+  "title": "Stellar Abyss",
+  "pitch": "Fly a fighter through a 3D space battle with arcade controls, enemy squadrons and a capital ship to bring down. Ships, worlds and audio are procedural.",
+  "description": "Stellar Abyss is a browser 3D space combat game built with Babylon.js and TypeScript. It has arcade flight controls, squadrons of enemies, weapons that grow stronger and a capital ship boss fight.",
+  "genre": "Action",
+  "tags": ["space", "combat", "flight", "3d", "boss"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "survival-game",
+  "title": "The Wilds",
+  "pitch": "Survive in a 3D wilderness of procedural regions and dungeons, with graded loot, building and a dog to tame. It runs in the browser with touch controls.",
+  "description": "The Wilds is a free 3D survival game for the browser built with Babylon.js. Regions and dungeons are generated, loot is graded, and you can build, tame a dog and play offline.",
+  "genre": "Simulation",
+  "tags": ["survival", "crafting", "procedural", "dogs", "3d"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "dream-scape",
+  "title": "Dreamscape",
+  "pitch": "Collect twelve orbs hidden across a surreal dream world and escape before morning. The clock gives you thirty minutes.",
+  "description": "Dreamscape is a 3D browser game built with Babylon.js. You have thirty minutes to find all twelve orbs in a dream world and get out before morning.",
+  "genre": "Action",
+  "tags": ["collecting", "dreams", "time-limit", "first-person", "3d"],
+  "players": "single",
+  "year": 2025
+ }
+]

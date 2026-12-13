@@ -12,9 +12,9 @@ export interface FilterState {
 export const emptyFilters: FilterState = { genres: [], worksInTab: false, sort: 'newest' };
 
 export const SORT_LABELS: Record<SortKey, string> = {
-  newest: 'Newest first',
-  az: 'A to Z',
-  played: 'Most played here',
+  newest: 'Newest',
+  az: 'A–Z',
+  played: 'Most played',
 };
 
 export function matchesFilters(game: Game, filters: FilterState): boolean {

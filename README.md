@@ -10,7 +10,7 @@ in the tab or in a new one.
 
 ## What you get
 
-- **1392 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
+- **1474 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
 - Some cards are drawn, not photographed: the game's page has no screenshot we can use.
 - **Eight genres with shareable URLs**, for example `#/genre/strategy` or `#/genre/board-cards`.
 - **Search** with `Ctrl K`, plus a Library and a Wishlist kept in `localStorage`.

@@ -4,9 +4,10 @@ import { GameGrid } from '../components/GameGrid';
 import { GameRow } from '../components/GameRow';
 import { HomeSearch } from '../components/HomeSearch';
 import { useCollection } from '../collection';
-import { games } from '../lib/catalogue';
+import { games, randomGame } from '../lib/catalogue';
 import { CHIPS, curatedRows, gamesForChip } from '../lib/discover';
 import { emptyFilters, filterGames, type FilterState } from '../lib/filters';
+import { navigate } from '../lib/router';
 import { screenStats } from '../lib/screens';
 
 /**
@@ -39,7 +40,19 @@ export function HomePage() {
           Play in the browser, no account and no ads. Every entry credits its own repository, and{' '}
           {stats.real.toLocaleString('en-GB')} of them have a screenshot of the play field.
         </p>
-        <HomeSearch />
+        <div className="home-search-row">
+          <HomeSearch />
+          <button
+            type="button"
+            className="btn btn-surprise"
+            onClick={() => navigate(`/play/${randomGame().slug}`)}
+          >
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M2 2h4v2H4v2H2V2zm8 0h4v4h-2V4h-2V2zM2 10h2v2h2v2H2v-4zm10 0h2v4h-4v-2h2v-2z" />
+            </svg>
+            Surprise me
+          </button>
+        </div>
         <div className="chips" role="group" aria-label="Quick filters">
           {CHIPS.map((item) => (
             <button

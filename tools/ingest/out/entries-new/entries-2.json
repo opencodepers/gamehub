@@ -1,0 +1,92 @@
+[
+ {
+  "slug": "babylonjs-tornado-simulator",
+  "title": "Tornado Simulator",
+  "pitch": "Start as a thin rope of wind, tear up fences and cars, and grow until houses and silos fly. Play a three-minute damage run or a sandbox storm.",
+  "description": "A tornado simulator you play in the browser: you are the storm, and what you damage makes you bigger. Take a three-minute run or build your own storm in the sandbox.",
+  "genre": "Simulation",
+  "tags": ["tornado", "destruction", "sandbox", "physics"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "babylonjs-submarine-game",
+  "title": "Deep Salvage",
+  "pitch": "Pilot a small salvage sub from a bright coral reef into a dark trench, raise cargo from wrecks and get home before the power or the hull gives out.",
+  "description": "A submarine exploration game. You dive from a coral reef into a trench, lift cargo off sunken wrecks, and bring it back while power and hull wear down.",
+  "genre": "Simulation",
+  "tags": ["submarine", "salvage", "ocean", "exploration"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "strainworks",
+  "title": "Strainworks",
+  "pitch": "Write strands of living DNA that act as your factory and your defence, then watch them grow. An incremental game where the building is code.",
+  "description": "An incremental factory and tower defence game. You write DNA strands, and the strands you write become the machines and the guards.",
+  "genre": "Idle",
+  "tags": ["incremental", "factory", "tower-defence", "dna"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "battlechoc",
+  "title": "Battlechoc",
+  "pitch": "Grow cacao, build a chocolate factory and hide it under cream while you fire rum truffles at your opponent. A real-time strategy game you play online.",
+  "description": "A real-time strategy game with a chocolate theme. Grow cacao, build the factory, cover it with cream and shoot truffles at the other player, online or against the computer.",
+  "genre": "Strategy",
+  "tags": ["rts", "chocolate", "online", "base-building"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "babylonjs-bullet-hell",
+  "title": "Moth Hour",
+  "pitch": "Steer a glowing moth through gardens, fireworks and lighthouse beams, and graze the light to collect dust. Save your Eclipse for the run to the moon.",
+  "description": "A bullet hell game in Babylon.js. You fly a moth through dense patterns, graze the light to gather dust, and spend it on an Eclipse that clears the screen.",
+  "genre": "Action",
+  "tags": ["bullet-hell", "moth", "grazing", "arcade"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "babylonjs-boomer-shooter",
+  "title": "Furnace Choir",
+  "pitch": "Move fast, carry six weapons and never stop to reload in a retro shooter that runs in the browser. White-hot guns and tight arenas, with no waiting.",
+  "description": "A retro boomer shooter in Babylon.js and TypeScript: quick movement, six weapons, and no reloading at all.",
+  "genre": "Action",
+  "tags": ["shooter", "retro", "weapons", "arena"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "rimpocalypse",
+  "title": "RimPocalypse",
+  "pitch": "Run a colony and wire its work into systems that run without you. A colony simulation built around automation rather than direct orders.",
+  "description": "A colony simulation in the spirit of RimWorld, with the focus on automation and systems building. The web build asks for Chrome.",
+  "genre": "Simulation",
+  "tags": ["colony", "automation", "systems", "base-building"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "tiny-crate2",
+  "title": "Tiny Crate HD",
+  "pitch": "Drop and stack physics crates to solve a small block puzzle. A Godot prototype where the pieces fall and slide the way real boxes would.",
+  "description": "A prototype physics block puzzle: stack and balance crates until the shape works and the level clears.",
+  "genre": "Puzzle",
+  "tags": ["physics", "blocks", "stacking", "prototype"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "innerself-daily-3d-mind-maze",
+  "title": "Inner Self",
+  "pitch": "One move moves two minds. Each day brings a new 3D maze where a wall-rub lets your two selves shift places, and there are 365 of them.",
+  "description": "A daily 3D spatial puzzle. One move moves both of your selves, and a wall-rub phase shift swaps which one is where. There are 365 daily cubes.",
+  "genre": "Puzzle",
+  "tags": ["daily", "3d", "spatial", "puzzle"],
+  "players": "single",
+  "year": 2024
+ }
+]

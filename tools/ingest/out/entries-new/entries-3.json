@@ -1,0 +1,192 @@
+[
+ {
+  "slug": "no-survivor-game",
+  "title": "No Survivor",
+  "pitch": "Hold a beach landing line while waves of enemies come at you, and collect the XP gems they drop. Every run you evolve the build until nothing survives.",
+  "description": "A Godot 4 arena survival game set on a beach landing. Enemies arrive in waves, drop XP gems, and your build evolves between runs.",
+  "genre": "Action",
+  "tags": ["survival", "waves", "arena", "roguelite", "xp"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "game-hungario",
+  "title": "Hungario",
+  "pitch": "Steer a hungry monster and eat food and other players to grow. Space splits you in two so you can throw half of yourself, and mass sets size, speed and score.",
+  "description": "A 2D multiplayer game in the spirit of Agar.io. You start small, grow by eating food and rivals, and can split in two with Space to fling half your mass.",
+  "genre": "Action",
+  "tags": ["io", "multiplayer", "growth", "monsters", "arena"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "invade-io",
+  "title": "Invade.io",
+  "pitch": "Drag between bases to rally troops and take real-world maps, one region at a time. The whole conquest runs offline in your browser on Godot.",
+  "description": "A territory conquest game in the State.io style, played on maps of real places. Drag from one base to another to send troops, and keep the front moving.",
+  "genre": "Strategy",
+  "tags": ["territory", "conquest", "maps", "offline", "troops"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "airhockey",
+  "title": "Air Hockey",
+  "pitch": "Hit the puck past a reinforcement-learning agent, a scripted bot, or a friend. Pick your opponent and play a match on a table that runs in the browser.",
+  "description": "An air hockey table built in Godot 4 as a playground for reinforcement learning. Play against an RL agent, a scripted AI, or another person.",
+  "genre": "Action",
+  "tags": ["air-hockey", "sports", "ai", "two-player", "physics"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "ctrl-alt-revenge-2d",
+  "title": "CTRL+ALT Revenge",
+  "pitch": "Run and fight through a pixel-art Taranto of 2087, where your own arm is sold as a subscription. The revenge, at least, is not.",
+  "description": "A cyberpunk action platformer set in Taranto in 2087. This browser build is the work-in-progress demo.",
+  "genre": "Platformer",
+  "tags": ["cyberpunk", "pixel-art", "action", "taranto"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "black-site",
+  "title": "Black Site",
+  "pitch": "Walk into a facility that remembers you, and follow what it left behind. A short psychological horror story you play in the browser.",
+  "description": "A short browser horror game about a facility that remembers the people who enter it. It is played as a story rather than a fight.",
+  "genre": "Action",
+  "tags": ["horror", "psychological", "story"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "blob-island",
+  "title": "Blob Island",
+  "pitch": "Nudge a blob around an isometric island and let the physics carry it. The game was built in Godot 4.7 and runs in the browser.",
+  "description": "A physics-driven action game on an isometric island, made in Godot 4.7. The blob moves with the world rather than against it.",
+  "genre": "Action",
+  "tags": ["physics", "isometric", "blob", "sandbox"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "math-quest-runner",
+  "title": "Math Quest Runner",
+  "pitch": "Run and jump through a pixel-art jungle where star coins and gremlins stop you with a maths question. Pick a grade from 1 to 5 before you set off.",
+  "description": "A jungle platformer where the star coins and the gremlins each ask a maths question. The questions follow the grade you pick, from 1 to 5.",
+  "genre": "Platformer",
+  "tags": ["maths", "pixel-art", "runner", "educational", "jungle"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "dontpanicisland",
+  "title": "Don't Panic Island",
+  "pitch": "Clear a minesweeper board laid over a sunny hexagon island, one flag at a time. Numbers count the mines around each hex, so read them before you dig.",
+  "description": "Minesweeper on a hexagonal island. Each hex shows how many mines touch it, so the numbers are the only clue you get.",
+  "genre": "Puzzle",
+  "tags": ["minesweeper", "hex", "logic", "island"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "base13",
+  "title": "Base 13",
+  "pitch": "Clear 35 levels of the classic NES tank game, rebuilt in Godot for the browser. Two players can also drive together over the network.",
+  "description": "A remake of the NES tank game with 35 levels, built on Godot for desktop and the browser. Two players can co-operate over the network.",
+  "genre": "Action",
+  "tags": ["tanks", "remake", "co-op", "levels", "retro"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "wargrid",
+  "title": "Wargrid",
+  "pitch": "Command an army on an isometric map where both sides step in lockstep, so nobody gets an early move. Real-time strategy with online matches.",
+  "description": "An isometric real-time strategy game in Godot 4. Its lockstep simulation keeps two players on the same tick, and a small relay server carries the match.",
+  "genre": "Strategy",
+  "tags": ["rts", "isometric", "multiplayer", "lockstep"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "glowshift",
+  "title": "Glowshift",
+  "pitch": "Collect sparks in a neon arena while hunters close in, then dash straight through them. Each dash buys a moment, and the arena keeps sending more.",
+  "description": "A neon arena game made in Godot. Gather sparks, dodge the hunters that chase you, and dash through them to escape.",
+  "genre": "Action",
+  "tags": ["arena", "neon", "dash", "arcade", "dodging"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "yildizlarin-kervani",
+  "title": "Caravan of the Stars",
+  "pitch": "Lead a caravan across a calm side-scrolling road, with the lights of the sky above you. A slow game made for a phone and playable in the browser.",
+  "description": "A calm side-scrolling caravan game, made with Godot 4 and GDScript. It was built for a phone screen and also runs in a browser.",
+  "genre": "Simulation",
+  "tags": ["caravan", "side-scrolling", "calm", "journey"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "aurora-drift",
+  "title": "Aurora Drift",
+  "pitch": "Fly through the northern lights and dash through a swarm that moves as one flock. An arcade run built in Godot, with an AI autopilot that playtests it.",
+  "description": "An arcade game about flying through the northern lights and breaking through a flocking swarm. An AI autopilot plays every build before release.",
+  "genre": "Action",
+  "tags": ["arcade", "flight", "swarm", "aurora", "dashing"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "subterraneo",
+  "title": "Subterraneo",
+  "pitch": "Go down nine levels of a mine with a blade in hand, fight what lives there and ride minecarts deeper. A top-down cave adventure with a boss at the bottom.",
+  "description": "A 2D top-down cave adventure in Godot 4.3: nine mine levels, melee combat, minecart rides and a final boss. It was made for a computer graphics course.",
+  "genre": "Action",
+  "tags": ["top-down", "mine", "melee", "minecart", "boss"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "duckhunt-js",
+  "title": "Duck Hunt JS",
+  "pitch": "Shoot the ducks as they launch from the grass and let the dog laugh when you miss. A browser rebuild of Duck Hunt that adapts to your screen.",
+  "description": "Duck Hunt ported to JavaScript and rendered in canvas or WebGL, whichever your browser supports. It is built to work on a phone as well.",
+  "genre": "Action",
+  "tags": ["shooting", "ducks", "retro", "remake", "light-gun"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "suroi",
+  "title": "Suroi",
+  "pitch": "Drop onto a 2D map, find guns and survive a shrinking battle royale against other players. An open-source take on surviv.io, still in progress.",
+  "description": "An open-source 2D battle royale in the style of surviv.io. You land on a map, loot weapons and fight until one player is left.",
+  "genre": "Action",
+  "tags": ["battle-royale", "top-down", "multiplayer", "looting", "shooter"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "tosios",
+  "title": "TOSIOS",
+  "pitch": "Join a browser shooter match with other players and fight over a small arena. There is no install and no account, just a room and a gun.",
+  "description": "The Open-Source IO Shooter is a multiplayer arena shooter that runs in the browser. Join a match, pick up a weapon and fight other players.",
+  "genre": "Action",
+  "tags": ["shooter", "multiplayer", "arena", "io"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "rotten-soup",
+  "title": "Rotten Soup",
+  "pitch": "Take one character into a roguelike dungeon where every room, item and fight is generated. Death ends the run and starts a new one.",
+  "description": "A browser roguelike built with Vue, PixiJS, rot.js and Tiled. Dungeons, items and fights are generated for each run.",
+  "genre": "RPG",
+  "tags": ["roguelike", "dungeon", "pixel-art", "procedural"],
+  "players": "single",
+  "year": 2024
+ }
+]

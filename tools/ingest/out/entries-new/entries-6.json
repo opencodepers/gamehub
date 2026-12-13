@@ -1,0 +1,52 @@
+[
+ {
+  "slug": "backroom-level-0",
+  "title": "The Backrooms: Level 0",
+  "pitch": "Walk the endless yellow rooms of Level 0 and look for a way out that may not exist. A first person maze crawler built in Three.js.",
+  "description": "A browser maze crawler set in the Backrooms, Level 0: endless yellow rooms to walk through in first person, built with Three.js.",
+  "genre": "Action",
+  "tags": ["horror", "first-person", "maze", "exploration"],
+  "players": "single",
+  "year": 2025
+ },
+ {
+  "slug": "courier-city",
+  "title": "Courier City",
+  "pitch": "Walk or drive an auto rickshaw around seven Indian cities, each a small planet you can circle on foot. Trains and trams run along the equator.",
+  "description": "Seven Indian cities built as small planets in Three.js, each with a train, tram or metro line on the equator. You walk them on foot or drive an auto rickshaw with physics.",
+  "genre": "Simulation",
+  "tags": ["open-world", "city", "driving", "cel-shaded", "india"],
+  "players": "single",
+  "year": 2025
+ },
+ {
+  "slug": "noctis-gp",
+  "title": "Noctis GP",
+  "pitch": "Race eight maglev open-wheelers over three laps of the Serenitatis circuit on the moon at night. A small Three.js racing game.",
+  "description": "A lunar night grand prix: eight maglev open-wheelers race three laps of the Serenitatis circuit, built with Three.js and TypeScript.",
+  "genre": "Action",
+  "tags": ["racing", "moon", "three-js", "arcade"],
+  "players": "single",
+  "year": 2025
+ },
+ {
+  "slug": "htmx-invaders",
+  "title": "HTMX Invaders",
+  "pitch": "Defend the web as HTMX and shoot down the waves of JavaScript that come for it. A small invaders game built with pygame-ce in WebAssembly.",
+  "description": "A browser invaders game in which HTMX defends the web from JavaScript, written with pygame-ce and compiled to WebAssembly.",
+  "genre": "Action",
+  "tags": ["invaders", "shooter", "parody", "webassembly"],
+  "players": "single",
+  "year": 2025
+ },
+ {
+  "slug": "flappy-bird-sdl",
+  "title": "Flappy Bird SDL",
+  "pitch": "Tap to keep the bird flying through the pipes. A C++ Flappy Bird written with SDL, built for the browser with Emscripten.",
+  "description": "A C++ console version of Flappy Bird using SDL, compiled to WebAssembly with Emscripten so it runs in a browser tab.",
+  "genre": "Action",
+  "tags": ["flappy-bird", "one-button", "cpp", "arcade"],
+  "players": "single",
+  "year": 2024
+ }
+]

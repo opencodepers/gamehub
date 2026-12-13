@@ -1,0 +1,122 @@
+[
+ {
+  "slug": "focushunt",
+  "title": "Focus Hunt",
+  "pitch": "Hunt for the listed objects in a room where only one narrow band stays sharp and the rest blurs away. A look-and-find game made in 48 hours.",
+  "description": "A look-and-find game with a very shallow depth of field: move the focus, not the camera, and pick the named objects out of the scene. Made for Ludum Dare 57, with the theme Depths.",
+  "genre": "Puzzle",
+  "tags": ["hidden-object", "focus", "search", "photography"],
+  "players": "single",
+  "year": 2025
+ },
+ {
+  "slug": "numerusmaximus",
+  "title": "Numerus Maximus",
+  "pitch": "Reveal numbered tiles and try never to turn up the highest number left on the board. The longer you dodge it, the better you score.",
+  "description": "A Ludum Dare 50 entry. The goal is to avoid finding the maximum numbered tile for as long as possible, so every reveal is a small gamble.",
+  "genre": "Puzzle",
+  "tags": ["numbers", "push-your-luck", "tiles", "risk"],
+  "players": "single",
+  "year": 2022
+ },
+ {
+  "slug": "tiny-tinker",
+  "title": "Tiny Tinker",
+  "pitch": "Jump and climb through small levels to repair computers that have stopped working. A little platformer about fixing machines instead of fighting.",
+  "description": "A simple platformer where the job is to reach and fix broken computers, one level at a time.",
+  "genre": "Platformer",
+  "tags": ["platformer", "repair", "computers", "levels"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "game-off-2026-2",
+  "title": "Body Hop",
+  "pitch": "Hop from one body to the next in a turn-based puzzle, and use the one colour each body can see. Every switch changes what the room shows you.",
+  "description": "A turn-based browser puzzle made for GitHub Game Off 2026 on the theme SHIFT. Each body you hop into sees a single colour, so the room only makes sense when you swap.",
+  "genre": "Puzzle",
+  "tags": ["turn-based", "colour", "perspective", "body-swap"],
+  "players": "single",
+  "year": 2026
+ },
+ {
+  "slug": "chromatic-drift",
+  "title": "Chromatic Drift",
+  "pitch": "Shift a lens to change which parts of a paper-cut world you can cross. A puzzle platformer filed as a 1950s patent, made for Game Off 2026.",
+  "description": "A lens-shifting puzzle platformer presented as a 1950s patent, cut from paper. Moving the lens changes the terrain you can stand on.",
+  "genre": "Platformer",
+  "tags": ["puzzle-platformer", "lens", "colour", "paper"],
+  "players": "single",
+  "year": 2026
+ },
+ {
+  "slug": "shift-tab",
+  "title": "Shift+Tab",
+  "pitch": "Move through a website with only the keyboard, the way many people must, then fix the page so the next visit is easier. A puzzle about access.",
+  "description": "A puzzle game about web accessibility: navigate the site the way millions of people do every day, then repair what blocks them.",
+  "genre": "Puzzle",
+  "tags": ["accessibility", "keyboard", "focus", "interface"],
+  "players": "single",
+  "year": 2026
+ },
+ {
+  "slug": "double-shift",
+  "title": "Double Shift",
+  "pitch": "Press Shift to step between the day shift and the night shift, even in mid-jump, and see what each world lets you reach. A puzzle platformer.",
+  "description": "A day and night puzzle platformer for GitHub Game Off 2026: daylight changes what the night can reach. Every clock-in, the freaks move something.",
+  "genre": "Platformer",
+  "tags": ["puzzle-platformer", "day-night", "shifting", "2d"],
+  "players": "single",
+  "year": 2026
+ },
+ {
+  "slug": "schichtwechsel",
+  "title": "Schichtwechsel",
+  "pitch": "Work the night shift in a chip fab above Lago Maggiore and keep the line going until morning. A Game Off 2026 story about changing shifts.",
+  "description": "A night shift in a chip fab on Lago Maggiore, made for GitHub Game Off 2026 on the theme SHIFT.",
+  "genre": "Simulation",
+  "tags": ["night-shift", "factory", "chips", "story"],
+  "players": "single",
+  "year": 2026
+ },
+ {
+  "slug": "angkat-rumah",
+  "title": "Angkat Rumah",
+  "pitch": "Lift a stilt house with the whole village and steer it to a new place, one turn at a time. A turn-based puzzle about moving a home.",
+  "description": "A turn-based browser puzzle from Game Off 2026: a village lifts a stilt house together and you steer it where it needs to go.",
+  "genre": "Puzzle",
+  "tags": ["turn-based", "village", "house", "moving"],
+  "players": "single",
+  "year": 2026
+ },
+ {
+  "slug": "cluck-shift",
+  "title": "Cluck Shift",
+  "pitch": "Keep a cartoon chicken packing line running through the night with nothing but the two Shift keys. Each key moves one side of the line.",
+  "description": "A night shift at a cartoon chicken packing line where the only controls are the Shift keys. Built in Godot 4 for GitHub Game Off 2026.",
+  "genre": "Action",
+  "tags": ["shift-keys", "packing", "night-shift", "arcade"],
+  "players": "single",
+  "year": 2026
+ },
+ {
+  "slug": "escape-space",
+  "title": "Escape Space",
+  "pitch": "Bounce a ball around a top-down arena that mixes Pong, Breakout and pinball rules. Clear the field without losing the ball.",
+  "description": "A top-down game that borrows from Pong, Breakout and pinball: keep the ball in play and clear what the arena throws at you.",
+  "genre": "Action",
+  "tags": ["breakout", "pinball", "pong", "arcade"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "antipacman",
+  "title": "AntiPacMan",
+  "pitch": "Play a Pac-Man maze with your hands instead of the arrow keys, because a webcam reads your gestures. A small arcade game about dodging ghosts.",
+  "description": "An HTML5 Pac-Man game that steers from gesture recognition through your webcam, so the maze is played with hand movements.",
+  "genre": "Action",
+  "tags": ["pac-man", "webcam", "gestures", "maze"],
+  "players": "single",
+  "year": 2024
+ }
+]

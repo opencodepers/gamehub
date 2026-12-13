@@ -1,0 +1,142 @@
+[
+ {
+  "slug": "sorcerers",
+  "title": "Sorcerers",
+  "pitch": "Take turns casting spells at the other team on a small destructible map. Play against a friend on one keyboard or over a direct peer-to-peer link.",
+  "description": "A Worms-inspired turn-based game with a magic theme that runs fully in the browser. It supports local multiplayer and peer-to-peer matches, and a map builder lets you make and play your own maps.",
+  "genre": "Strategy",
+  "tags": ["turn-based", "artillery", "magic", "multiplayer", "map-editor"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "webosu-2-github-io",
+  "title": "WebOsu 2",
+  "pitch": "Click the circles as the beat map plays, following the rhythm of the song. A browser rebuild of osu! that pulls its beat maps from an online library.",
+  "description": "An unofficial web recreation of the osu! standard mode, built with PixiJS and beat maps served by Sayobot. The repository notes that the project is no longer maintained and points at its successor.",
+  "genre": "Action",
+  "tags": ["rhythm", "clicking", "beatmaps", "osu"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "pixijs-solitaire",
+  "title": "Pixi Solitaire",
+  "pitch": "Lay out a deck of cards and build the four suits up from ace to king. It runs as an offline app on a phone, and a double click sends a card home.",
+  "description": "A web solitaire game built with PixiJS. It installs as a progressive web app, keeps working offline, and places a card automatically when you double click it.",
+  "genre": "Board & Cards",
+  "tags": ["solitaire", "cards", "patience", "offline", "pwa"],
+  "players": "single",
+  "year": 2020
+ },
+ {
+  "slug": "pixi-breakout-game",
+  "title": "Breakout",
+  "pitch": "Bounce a ball off a paddle and clear every brick on the board. A small Breakout built with Pixi.js, made for a desktop screen and a mouse.",
+  "description": "A Breakout game first written as a university project with Stanford's Java library, then rewritten in TypeScript and Pixi.js. The author calls it a basic side project and says it is not responsive, so it is best played on desktop.",
+  "genre": "Action",
+  "tags": ["breakout", "bricks", "paddle", "arcade"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "expo-crossy-road",
+  "title": "Crossy Road",
+  "pitch": "Hop a chicken across lanes of traffic without getting flattened. A Crossy Road clone with voxel models that runs in the browser and on a phone.",
+  "description": "A clone of Crossy Road made with Expo, THREE.js and React Native, with models built in MagicaVoxel. The author marks it as strictly for educational purposes.",
+  "genre": "Action",
+  "tags": ["endless", "hopping", "voxel", "traffic"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "cuberun",
+  "title": "CubeRun",
+  "pitch": "Fly forward through a tunnel of cubes and dodge them as the speed climbs. A 3D take on the old flash game Cubefield, with a synthwave soundtrack.",
+  "description": "A 3D runner built with React, THREE.js and react-three-fiber, inspired by the flash game Cubefield. It won the 2022 React Open Source Award for Fun Side Project of the Year and has a rainbow level at the end.",
+  "genre": "Action",
+  "tags": ["endless", "runner", "synthwave", "3d"],
+  "players": "single",
+  "year": 2022
+ },
+ {
+  "slug": "jungle-trail",
+  "title": "Jungle Trail",
+  "pitch": "Walk a first-person trail through a jungle to stone ruins and a waterfall. Every texture, mesh and sound is generated in code, so nothing was drawn.",
+  "description": "A first-person walk down a winding jungle trail into overgrown ruins, built in Three.js with no image files, models, audio recordings or material libraries. The leaf atlas, bark, stone and sixty audio buffers are computed at load time.",
+  "genre": "Simulation",
+  "tags": ["walking", "first-person", "procedural", "jungle"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "bull-rush",
+  "title": "Bull Rush",
+  "pitch": "Run a neon course that is the same for every player that day, and prove your time. A 3D endless runner on a daily grid, with runs checked on chain.",
+  "description": "A 3D neon endless runner built with React Three Fiber. Every Daily Grid gives players the same deterministic course, and competitive runs are replay-verified against prize vaults on BOT Chain.",
+  "genre": "Action",
+  "tags": ["runner", "neon", "daily", "competitive"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "konterball",
+  "title": "Konterball",
+  "pitch": "Bat a ping pong ball back and forth in a room you can look around. It plays in a browser with a mouse or in VR, against a friend over the web.",
+  "description": "A VR Chrome Experiment by WILD: a ping pong game for one player or two over the network. It runs on a laptop, a phone, Google Cardboard or Daydream, an HTC Vive or an Oculus Rift.",
+  "genre": "Action",
+  "tags": ["ping-pong", "vr", "multiplayer", "physics"],
+  "players": "multi",
+  "year": 2024
+ },
+ {
+  "slug": "retroflightsim",
+  "title": "Retro Flight Sim",
+  "pitch": "Fly a jet over land drawn to look like a flight simulator from 1991. It copies the CGA, EGA and VGA palettes of MicroProse's F-117A Nighthawk.",
+  "description": "An attempt to replicate the visuals of late 1980s and early 1990s flight simulators, using MicroProse's F-117A Nighthawk Stealth Fighter 2.0 as the reference. The demo renders the same scene in four old graphics modes, by day and by night.",
+  "genre": "Simulation",
+  "tags": ["flight", "retro", "palette", "screenshots"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "synthblast-threejs-game",
+  "title": "SYNTHBLAST",
+  "pitch": "Drive a tank around a retro-futuristic battlefield and shoot the other tanks. A fast arcade shooter drawn with Three.js in a synthwave palette.",
+  "description": "A retro-futuristic tank game written in plain JavaScript with Three.js and Pixi. You move a tank across the field and shoot enemy tanks before they shoot you.",
+  "genre": "Action",
+  "tags": ["tank", "shooter", "synthwave", "arcade"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "moon-rover",
+  "title": "REGOLITH",
+  "pitch": "Drive a rover over the moon at one sixth of gravity and survey the basin floor. The ground deforms under your wheels and a radar reads what is below.",
+  "description": "A lunar rover survey game that runs in a browser tab from one vendored copy of three.js, with no build step and no asset files. It models one sixth gravity, deformable regolith and ground-penetrating radar, and something sits under the basin floor.",
+  "genre": "Simulation",
+  "tags": ["moon", "rover", "exploration", "physics", "radar"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "three-descent",
+  "title": "Three.js Descent",
+  "pitch": "Fly a ship through underground mines in six degrees of freedom and clear the reactor. A Three.js port of Descent, shipping the shareware first episode.",
+  "description": "A port of Descent to Three.js by mrdoob, with the shareware descent.hog and descent.pig files for Episode 1 included. A full game needs the files from a registered copy of Descent.",
+  "genre": "Action",
+  "tags": ["six-degrees", "mines", "shooter", "port"],
+  "players": "single",
+  "year": 2024
+ },
+ {
+  "slug": "drysland",
+  "title": "Drysland",
+  "pitch": "Rotate the tiles on a small island until the river runs from the spring to the sea. A calm 3D puzzle that also works with a thumb on a phone screen.",
+  "description": "A relaxing pipe-connection puzzle built with Three.js, where you turn tiles to restore the course of a dried river and un-dry the island. It took first place in the Three.js Journey Challenge 017 and saves progress online.",
+  "genre": "Puzzle",
+  "tags": ["tiles", "river", "island", "rotation", "relaxing"],
+  "players": "single",
+  "year": 2024
+ }
+]
