@@ -1047,7 +1047,7 @@
   {
     "slug": "adarkroom",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (no frame)"
+    "reason": "no usable frame"
   },
   {
     "slug": "aerofoil",
@@ -1062,7 +1062,7 @@
   {
     "slug": "ai-death-game",
     "status": "placeholder",
-    "reason": "tried3: readme image was a menu, poster or empty room"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "almojarife-game",
@@ -1127,7 +1127,7 @@
   {
     "slug": "bartender-en",
     "status": "placeholder",
-    "reason": "tried3: readme image was a menu, poster or empty room"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "bartender-jp",
@@ -1137,7 +1137,7 @@
   {
     "slug": "battle-city",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (no frame)"
+    "reason": "no usable frame"
   },
   {
     "slug": "beachy-beachy-ball",
@@ -1281,8 +1281,8 @@
   },
   {
     "slug": "claude-of-tanks",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "clickerultimategithubio",
@@ -1351,8 +1351,8 @@
   },
   {
     "slug": "dodging-fish",
-    "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "doom",
@@ -1561,8 +1561,8 @@
   },
   {
     "slug": "how-x-are-you",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "html5platformer",
@@ -1691,8 +1691,8 @@
   },
   {
     "slug": "kinema",
-    "status": "placeholder",
-    "reason": "tried3: readme image was a menu, poster or empty room"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "kings-valley-2",
@@ -1742,7 +1742,7 @@
   {
     "slug": "lopda",
     "status": "placeholder",
-    "reason": "no usable frame"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "lost-in-metaverse",
@@ -1782,7 +1782,7 @@
   {
     "slug": "maxpayne-re",
     "status": "placeholder",
-    "reason": "tried3: readme image was a menu, poster or empty room"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "mcd-rogue",
@@ -1872,7 +1872,7 @@
   {
     "slug": "nfshp2-web",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "norman-the-necromancer",
@@ -2197,7 +2197,7 @@
   {
     "slug": "star-race",
     "status": "placeholder",
-    "reason": "no usable frame"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "starlink-13kb-game",
@@ -2226,8 +2226,8 @@
   },
   {
     "slug": "super-bash-folds",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "superboar",
@@ -2236,13 +2236,13 @@
   },
   {
     "slug": "supertux",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "supertux-classic",
-    "status": "placeholder",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "sword-art-offline",
@@ -2286,18 +2286,18 @@
   },
   {
     "slug": "the-lost-storm",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "third-person-mc",
-    "status": "placeholder",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "thousand-lives",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "threecraft",
@@ -2421,13 +2421,13 @@
   },
   {
     "slug": "voidstrike",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "voxel-musou",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "no usable frame"
   },
   {
     "slug": "wall-go",
@@ -2497,7 +2497,7 @@
   {
     "slug": "yarn-planet",
     "status": "placeholder",
-    "reason": "no usable frame"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "yet-another-idle-rpg",
@@ -2506,8 +2506,8 @@
   },
   {
     "slug": "yknytt",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "youre-the-os",
@@ -2522,7 +2522,7 @@
   {
     "slug": "zubspace",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "no usable frame"
   },
   {
     "slug": "08800-space-organizer",
@@ -4031,8 +4031,8 @@
   },
   {
     "slug": "sussy-bird",
-    "status": "placeholder",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "dragon-city",
@@ -4042,7 +4042,7 @@
   {
     "slug": "3d-ball-maze",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "fireball-minigame",
@@ -4092,7 +4092,7 @@
   {
     "slug": "hn-commando",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "little-last-light-web",
@@ -4207,7 +4207,7 @@
   {
     "slug": "ap11",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "road-the-game",
@@ -4226,8 +4226,8 @@
   },
   {
     "slug": "miss-city",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "galactic-backfire",
@@ -4277,7 +4277,7 @@
   {
     "slug": "cosmic-shooters",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "population-404",
@@ -4307,7 +4307,7 @@
   {
     "slug": "deglitcher13k",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "buggytar",
@@ -4317,7 +4317,7 @@
   {
     "slug": "aelbahkat-the-lost-islands",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "earth-the-orbitless-planet",
@@ -4347,7 +4347,7 @@
   {
     "slug": "hoosdere",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "lost-in-a-space-odyssey",
@@ -4357,7 +4357,7 @@
   {
     "slug": "forsaken",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "mazeren",
@@ -4377,7 +4377,7 @@
   {
     "slug": "at-journeys-end",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "city-of-lost-drones",
@@ -4397,7 +4397,7 @@
   {
     "slug": "a-box-invaders",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (menuOnly)"
+    "reason": "no usable frame"
   },
   {
     "slug": "right",
@@ -4412,7 +4412,7 @@
   {
     "slug": "13kars",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged-one)"
+    "reason": "no usable frame"
   },
   {
     "slug": "internet-quest",
@@ -4432,12 +4432,12 @@
   {
     "slug": "blasting-shrapnel",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (menuOnly)"
+    "reason": "no usable frame"
   },
   {
     "slug": "audio-dash",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "offline-pizza",
@@ -4462,7 +4462,7 @@
   {
     "slug": "gear-of-war",
     "status": "placeholder",
-    "reason": "no usable frame"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "misconnected",
@@ -4487,7 +4487,7 @@
   {
     "slug": "angle",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "the-wandering-wraith",
@@ -4497,7 +4497,7 @@
   {
     "slug": "20461-dioretsa",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged-one)"
+    "reason": "no usable frame"
   },
   {
     "slug": "yet-another-doom-clone",
@@ -4522,7 +4522,7 @@
   {
     "slug": "connection",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "island-hopper",
@@ -4556,8 +4556,8 @@
   },
   {
     "slug": "electron-life-simulator",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "find-an-exit",
@@ -4577,7 +4577,7 @@
   {
     "slug": "an-offline-life",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "zigclimb-reborn",
@@ -4587,7 +4587,7 @@
   {
     "slug": "azetz",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "dodge-that-shit",
@@ -4597,7 +4597,7 @@
   {
     "slug": "2ap-backyard-assault",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "back-to-space",
@@ -4652,7 +4652,7 @@
   {
     "slug": "billionaire-space-golf",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "youve-bot-mail",
@@ -4677,7 +4677,7 @@
   {
     "slug": "idle-necromancer",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "the-hidden-death",
@@ -4707,7 +4707,7 @@
   {
     "slug": "beyonder",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "endless-death",
@@ -4722,7 +4722,7 @@
   {
     "slug": "galaxies",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "firstgame",
@@ -4781,8 +4781,8 @@
   },
   {
     "slug": "society-sim",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "scrap-arena",
@@ -4956,13 +4956,13 @@
   },
   {
     "slug": "ldjam49-unstable-island-farming",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "tennis",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "pigeoncraft",
@@ -5007,7 +5007,7 @@
   {
     "slug": "an-http-story",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "cant-find-the-page",
@@ -5027,7 +5027,7 @@
   {
     "slug": "awesome-learning-resource",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "godot-wild-jam-29",
@@ -5067,7 +5067,7 @@
   {
     "slug": "13th-century-siege",
     "status": "placeholder",
-    "reason": "tried3: readme image was a menu, poster or empty room"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "castle-wars",
@@ -5087,7 +5087,7 @@
   {
     "slug": "belly-flop",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "shikken",
@@ -5107,7 +5107,7 @@
   {
     "slug": "barbenheim-13",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (menuOnly)"
+    "reason": "no usable frame"
   },
   {
     "slug": "feast-night",
@@ -5117,7 +5117,7 @@
   {
     "slug": "cathar",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "the-horde-the-horde-the-horde",
@@ -5217,7 +5217,7 @@
   {
     "slug": "aargh-triskaideka-attacks",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "rollermaze",
@@ -5237,7 +5237,7 @@
   {
     "slug": "1-13-am",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "xiicur-surviivors",
@@ -5251,13 +5251,13 @@
   },
   {
     "slug": "the-city-without-that-number",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "aud13nd",
     "status": "placeholder",
-    "reason": "tried3: readme image was a menu, poster or empty room"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "six-and-seven",
@@ -5267,7 +5267,7 @@
   {
     "slug": "13-steps-to-escape",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "infernal-adolescence",
@@ -5287,7 +5287,7 @@
   {
     "slug": "assault-on-city-13",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (menuOnly)"
+    "reason": "no usable frame"
   },
   {
     "slug": "cat-mouse-hunt",
@@ -5407,7 +5407,7 @@
   {
     "slug": "darkline-paws",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "go-home",
@@ -5417,7 +5417,7 @@
   {
     "slug": "mochi-and-the-midnight-escape",
     "status": "placeholder",
-    "reason": "tried3: readme image was a menu, poster or empty room"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "black-cat-potions",
@@ -5492,7 +5492,7 @@
   {
     "slug": "clawz",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "lucky-charm",
@@ -5501,8 +5501,8 @@
   },
   {
     "slug": "meoq-n-shadow",
-    "status": "placeholder",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "non-mewtonian-cat",
@@ -5522,7 +5522,7 @@
   {
     "slug": "blade-13-prism-break",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "spectrum-sprites",
@@ -5641,8 +5641,8 @@
   },
   {
     "slug": "unicorn-tycoon",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "unicorn-rescue",
@@ -5667,7 +5667,7 @@
   {
     "slug": "rush-to-the-rainbow",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "jetout",
@@ -5692,12 +5692,12 @@
   {
     "slug": "unicorpse",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "no usable frame"
   },
   {
     "slug": "f1nal-l3vel",
-    "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "dr1ll3r",
@@ -5721,18 +5721,18 @@
   },
   {
     "slug": "last-unicorn",
-    "status": "placeholder",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "pegacorn-blood",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "uniphony",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "no usable frame"
   },
   {
     "slug": "unicorn-escape",
@@ -5766,8 +5766,8 @@
   },
   {
     "slug": "suupaa-yunikoon",
-    "status": "placeholder",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "newtons-unicorn",
@@ -5797,7 +5797,7 @@
   {
     "slug": "unicorn-resurrection",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "bitbout",
@@ -5837,7 +5837,7 @@
   {
     "slug": "the-browsing-of-isaac",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "gladiatuscrazyaddon",
@@ -5896,13 +5896,13 @@
   },
   {
     "slug": "pixel-atlas",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "evozen",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "f117a-stealth-glider",
@@ -5917,17 +5917,17 @@
   {
     "slug": "forkbuild",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "big-bang-incremental",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "3d-car",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (menuOnly)"
+    "reason": "no usable frame"
   },
   {
     "slug": "tic-tac-toe-game",
@@ -5967,7 +5967,7 @@
   {
     "slug": "around-the-world",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "fruit-hopper",
@@ -6022,7 +6022,7 @@
   {
     "slug": "block-crasher",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "virtual-batting-cage",
@@ -6072,7 +6072,7 @@
   {
     "slug": "destiny-echo-web",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "vue-material-admin",
@@ -6087,12 +6087,12 @@
   {
     "slug": "babylonjs-editor-webxr-app",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "babylon-webar-sandbox",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "underglass",
@@ -6122,7 +6122,7 @@
   {
     "slug": "awesome-3d-model-tools",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "kit-cidade-lowpoly",
@@ -6132,7 +6132,7 @@
   {
     "slug": "kit-predios-brasil-lowpoly",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "motion-skills",
@@ -6157,7 +6157,7 @@
   {
     "slug": "splat-walkthrough",
     "status": "placeholder",
-    "reason": "no usable frame"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "build-world",
@@ -6167,17 +6167,17 @@
   {
     "slug": "linkwalk",
     "status": "placeholder",
-    "reason": "tried3: readme image was a menu, poster or empty room"
+    "reason": "no usable frame"
   },
   {
     "slug": "stud-and-stack",
     "status": "placeholder",
-    "reason": "no usable frame"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "city-of-code-github",
     "status": "placeholder",
-    "reason": "tried2: kept the drawn card (staged)"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "portfolio-website-v2",
@@ -6197,7 +6197,7 @@
   {
     "slug": "b1t-5-gamejam",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "centrix",
@@ -6217,7 +6217,7 @@
   {
     "slug": "godot-dockable-container",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "didi-dev-lab",
@@ -6232,7 +6232,7 @@
   {
     "slug": "agent-8-ball",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "arkai-games",
@@ -6242,7 +6242,7 @@
   {
     "slug": "armor-alley",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged)"
+    "reason": "no usable frame"
   },
   {
     "slug": "minilens",
@@ -6377,12 +6377,12 @@
   {
     "slug": "awesome-gbdev",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (staged-one)"
+    "reason": "no usable frame"
   },
   {
     "slug": "the-order-1886-pc-port",
     "status": "placeholder",
-    "reason": "no usable frame"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "lifecycler",
@@ -6437,7 +6437,7 @@
   {
     "slug": "baixada-game-jam-game",
     "status": "placeholder",
-    "reason": "tried1: kept the drawn card (loads forever)"
+    "reason": "no usable frame"
   },
   {
     "slug": "bartop-2-players-with-raspberry-pi",
@@ -6451,8 +6451,8 @@
   },
   {
     "slug": "tuxpusher",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "snowboarder",
@@ -6472,7 +6472,7 @@
   {
     "slug": "dog-squad",
     "status": "placeholder",
-    "reason": "readme-shot"
+    "reason": "tried4: readme auto pick was a menu, poster or a page"
   },
   {
     "slug": "cosmosjourneyer",
@@ -6491,8 +6491,8 @@
   },
   {
     "slug": "generic-space-shooter",
-    "status": "placeholder",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "readme-auto"
   },
   {
     "slug": "exmachinis",
@@ -6516,8 +6516,8 @@
   },
   {
     "slug": "zombusters",
-    "status": "placeholder",
-    "reason": "readme-shot"
+    "status": "recaptured",
+    "reason": "readme-sheet"
   },
   {
     "slug": "element-war",

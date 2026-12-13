@@ -1,41 +1,44 @@
-// Take a gameplay shot from a repo README instead of loading the game.
-// Usage: node tools/ingest/readme-shots.mjs [--dry] [--limit=0]
+// Take a gameplay shot from a repo README, at scale.
+// Usage: node tools/ingest/readme-shots.mjs [--limit=200] [--dry]
 //
 // For each game whose card is still drawn, read the README from raw.github
-// (main, master, then README.md / README.rst), list every image link, and keep
-// the first that looks like a gameplay shot: the path or alt text says
-// screenshot, gameplay, play, preview, shot, capture, demo, the game's own
-// title, or the file sits in screenshots / screens / docs / images. The image
-// must be 480 px wide or more and 1.2 to 2.4 times as wide as it is tall.
-// Logos, badges, icons, banners, store art, licence art, avatars and social
-// cards are refused.
+// (HEAD, main, master; README.md then README.rst), list every image link and
+// judge the image itself.
 //
-// A GIF is welcome: a moving card is better than a drawn one. The card file is
-// a webp of its first frame, because the card grid shows a still image.
+// Clear shots are taken with no eye-check: the image path says screenshot,
+// screen, gameplay, play, preview, capture or gif, or it sits in a screenshots
+// or docs folder, it is 640 px wide or more, and the path says nothing about a
+// logo, badge, icon, banner, store or social card. Those become the card and are
+// marked `readme-auto`.
 //
-// The new card goes straight to public/shots/<slug>.webp, and the drawn card
-// moves to public/shots/.old first. data/screens.json marks the row
-// `recaptured` with the reason `readme-shot`.
+// Everything else that is close is written to docs/review/candidates and listed
+// in tools/ingest/out/readme-candidates.json. `make-sheets.mjs` turns those into
+// contact sheets for a person to judge; none of them touches the site.
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 
 const SHOTS = 'public/shots';
 const OLD = path.join(SHOTS, '.old');
-const STATE = 'tools/ingest/out/readme-shots.json';
+const STATE = 'tools/ingest/out/readme-auto.json';
+const CANDIDATES = 'tools/ingest/out/readme-candidates.json';
+const CANDIDATE_DIR = 'docs/review/candidates';
 const DRY = process.argv.includes('--dry');
 const LIMIT = Number((process.argv.find((a) => a.startsWith('--limit=')) ?? '--limit=0').split('=')[1]);
 
-const GOOD = /(screenshot|screen-?shots?|gameplay|game-?play|in-?game|preview|^shot|shot[._-]|capture|demo|screens?\/|docs\/|images?\/)/i;
+const CLEAR = /(screenshot|screen-?shot|screen|gameplay|game-?play|preview|capture|\.gif)/i;
+const FOLDER = /\/(screenshots?|docs|images?)\//i;
 const BAD = /(logo|badge|icon|banner|store|licen[cs]e|avatar|social|shield|travis|workflow|sprite|favicon|cover|key-?art|header|hero|promo|poster)/i;
 
 const games = JSON.parse(fs.readFileSync('data/games.json', 'utf8'));
 const screens = JSON.parse(fs.readFileSync('data/screens.json', 'utf8'));
 const rowBySlug = new Map(screens.map((row) => [row.slug, row]));
 const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : {};
+const candidates = fs.existsSync(CANDIDATES) ? JSON.parse(fs.readFileSync(CANDIDATES, 'utf8')) : {};
 const save = () => fs.writeFileSync(STATE, `${JSON.stringify(state, null, 1)}\n`);
+const saveCandidates = () => fs.writeFileSync(CANDIDATES, `${JSON.stringify(candidates, null, 1)}\n`);
 
-const drawn = games.filter((g) => rowBySlug.get(g.slug)?.status === 'placeholder' && !state[g.slug]);
+const drawn = games.filter((g) => rowBySlug.get(g.slug)?.status === 'placeholder' && !state[g.slug] && /^https:\/\/github\.com\//.test(g.repo));
 const queue = LIMIT ? drawn.slice(0, LIMIT) : drawn;
 
 async function get(url) {
@@ -52,18 +55,12 @@ async function get(url) {
   }
 }
 
-function slugWords(game) {
-  return game.slug.replace(/-/g, ' ');
-}
-
 async function readReadme(repo) {
-  const base = repo.replace(/\/$/, '');
-  const m = /^https:\/\/github\.com\/([^/]+)\/([^/]+)$/.exec(base);
+  const m = /^https:\/\/github\.com\/([^/]+)\/([^/]+)$/.exec(repo.replace(/\/$/, ''));
   if (!m) return null;
   const [, owner, name] = m;
   const rawBase = `https://raw.githubusercontent.com/${owner}/${name}`;
-  // Five requests at most, in the order that hits the README first: the API
-  // would be one call but its unauthenticated limit is too small for 338 games.
+  // Five requests at most, in the order that hits the README first.
   const tries = [
     ['HEAD', 'README.md'],
     ['HEAD', 'readme.md'],
@@ -73,23 +70,20 @@ async function readReadme(repo) {
   ];
   for (const [branch, file] of tries) {
     const got = await get(`${rawBase}/${branch}/${file}`);
-    if (got) return { text: got.body.toString('utf8'), dir: `${rawBase}/${branch}/`, owner, name };
+    if (got) return { text: got.body.toString('utf8'), dir: `${rawBase}/${branch}/` };
   }
   return null;
 }
 
 function images(text, dir) {
   const found = [];
-  const md = /!\[([^\]]*)\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\s*\)/g;
-  for (const m of text.matchAll(md)) found.push({ alt: m[1], url: m[2] });
-  const html = /<img\s+[^>]*>/gi;
-  for (const m of text.matchAll(html)) {
+  for (const m of text.matchAll(/!\[([^\]]*)\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\s*\)/g)) found.push({ alt: m[1], url: m[2] });
+  for (const m of text.matchAll(/<img\s+[^>]*>/gi)) {
     const src = /src\s*=\s*["']([^"']+)["']/i.exec(m[0])?.[1];
     const alt = /alt\s*=\s*["']([^"']*)["']/i.exec(m[0])?.[1] ?? '';
     if (src) found.push({ alt, url: src });
   }
-  const rst = /\.\.\s+(?:image|figure)::\s*(\S+)/g;
-  for (const m of text.matchAll(rst)) found.push({ alt: '', url: m[1] });
+  for (const m of text.matchAll(/\.\.\s+(?:image|figure)::\s*(\S+)/g)) found.push({ alt: '', url: m[1] });
   return found
     .map((row) => {
       try {
@@ -101,26 +95,31 @@ function images(text, dir) {
     .filter((row) => row && /^https?:/.test(row.href));
 }
 
-function looksGood(candidate, game) {
-  const tail = decodeURIComponent(candidate.href.split('/').slice(-2).join('/')).toLowerCase();
-  const alt = (candidate.alt || '').toLowerCase();
-  const hay = `${tail} ${alt}`;
-  if (BAD.test(hay)) return false;
-  if (GOOD.test(hay)) return true;
-  return hay.includes(slugWords(game)) || (alt.length > 3 && game.title.toLowerCase().includes(alt));
+const pathOf = (href) => {
+  try {
+    return decodeURIComponent(new URL(href).pathname);
+  } catch {
+    return '';
+  }
+};
+
+/** True when the path alone says this is a real game shot, not art. */
+export function clearShot(href, width) {
+  const p = pathOf(href);
+  if (BAD.test(p)) return false;
+  if (width < 640) return false;
+  return CLEAR.test(p) || FOLDER.test(p);
 }
 
-async function evaluate(candidate) {
-  const got = await get(candidate.href);
+async function evaluate(href) {
+  const got = await get(href);
   if (!got || got.body.length < 4000) return null;
-  const isGif = /gif/i.test(got.type) || /\.gif($|\?)/i.test(candidate.href);
-  const buffer = got.body;
-  const meta = await sharp(buffer, { pages: 1 }).metadata().catch(() => null);
+  const meta = await sharp(got.body, { pages: 1 }).metadata().catch(() => null);
   if (!meta || !meta.width || !meta.height) return null;
   const aspect = meta.width / meta.height;
   if (meta.width < 480 || aspect < 1.2 || aspect > 2.4) return null;
-  const file = await sharp(buffer, { pages: 1 }).resize(880, 495, { fit: 'cover' }).webp({ quality: 84 }).toBuffer();
-  return { buffer: file, isGif, width: meta.width, height: meta.height, url: candidate.href };
+  const card = await sharp(got.body, { pages: 1 }).resize(880, 495, { fit: 'cover' }).webp({ quality: 84 }).toBuffer();
+  return { card, width: meta.width, height: meta.height, gif: /gif/i.test(got.type) || /\.gif($|\?)/i.test(href), aspect };
 }
 
 async function work(game) {
@@ -130,27 +129,43 @@ async function work(game) {
     save();
     return { status: 'no-readme' };
   }
-  const links = images(readme.text, readme.dir).filter((c) => looksGood(c, game));
-  for (const candidate of links.slice(0, 8)) {
-    const shot = await evaluate(candidate);
+  const links = images(readme.text, readme.dir).filter((c) => !BAD.test(pathOf(c.href))).slice(0, 10);
+  const soft = [];
+  for (const link of links) {
+    const shot = await evaluate(link.href);
     if (!shot) continue;
-    if (!DRY) {
-      fs.mkdirSync(OLD, { recursive: true });
-      const live = path.join(SHOTS, `${game.slug}.webp`);
-      const staged = path.join(SHOTS, `.staging`, `${game.slug}.webp`);
-      fs.mkdirSync(path.dirname(staged), { recursive: true });
-      fs.writeFileSync(staged, shot.buffer);
-      if (fs.existsSync(live)) fs.renameSync(live, path.join(OLD, `${game.slug}.webp`));
-      fs.renameSync(staged, live);
-      const row = rowBySlug.get(game.slug);
-      if (row) {
-        row.status = 'recaptured';
-        row.reason = 'readme-shot';
+    if (clearShot(link.href, shot.width)) {
+      if (!DRY) {
+        fs.mkdirSync(OLD, { recursive: true });
+        const live = path.join(SHOTS, `${game.slug}.webp`);
+        const staged = path.join(SHOTS, `.staging`, `${game.slug}.webp`);
+        fs.mkdirSync(path.dirname(staged), { recursive: true });
+        fs.writeFileSync(staged, shot.card);
+        if (fs.existsSync(live)) fs.renameSync(live, path.join(OLD, `${game.slug}.webp`));
+        fs.renameSync(staged, live);
+        const row = rowBySlug.get(game.slug);
+        if (row) {
+          row.status = 'recaptured';
+          row.reason = 'readme-auto';
+        }
       }
+      state[game.slug] = { status: 'readme-auto', gif: shot.gif, url: link.href, at: new Date().toISOString() };
+      save();
+      return { status: 'readme-auto', gif: shot.gif };
     }
-    state[game.slug] = { status: 'readme-shot', gif: shot.isGif, url: shot.url, at: new Date().toISOString() };
+    soft.push({ url: link.href, card: shot.card, width: shot.width, height: shot.height });
+  }
+  if (soft.length) {
+    if (!DRY) {
+      fs.mkdirSync(CANDIDATE_DIR, { recursive: true });
+      const tile = await sharp(soft[0].card).resize(320, 180, { fit: 'cover' }).png().toBuffer();
+      fs.writeFileSync(path.join(CANDIDATE_DIR, `${game.slug}.png`), tile);
+    }
+    candidates[game.slug] = { url: soft[0].url, width: soft[0].width, height: soft[0].height, title: game.title };
+    saveCandidates();
+    state[game.slug] = { status: 'sheet', at: new Date().toISOString() };
     save();
-    return { status: 'readme-shot', gif: shot.isGif };
+    return { status: 'sheet' };
   }
   state[game.slug] = { status: links.length ? 'no-suitable-image' : 'no-image-link', at: new Date().toISOString() };
   save();
@@ -175,5 +190,4 @@ await Promise.all(
 
 if (!DRY) fs.writeFileSync('data/screens.json', `${JSON.stringify(screens, null, 2)}\n`);
 const counts = results.reduce((acc, r) => ({ ...acc, [r.status]: (acc[r.status] ?? 0) + 1 }), {});
-const gifs = results.filter((r) => r.gif).length;
-console.log(counts, 'gifs', gifs, 'seen', results.length, 'queue', queue.length);
+console.log(counts, 'gifs', results.filter((r) => r.gif).length, 'seen', results.length);
