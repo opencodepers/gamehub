@@ -52,7 +52,7 @@ export function HomeSearch() {
         ref={input}
         type="search"
         value={query}
-        placeholder="Search 1,000+ games — try “tower”, “pixel”, “two player”"
+        placeholder="Search the catalogue — try “tower” or “pixel”"
         aria-label="Search games"
         role="combobox"
         aria-expanded={show}
