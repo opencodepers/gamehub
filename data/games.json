@@ -2079,6 +2079,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "ashworth-station",
+    "title": "Ashworth Station",
+    "pitch": "Hold a subway platform against a zombie horde for fifteen waves, alone with a mouse and a keyboard. The whole game is one HTML file that loads and plays.",
+    "description": "A single-file zombie survival shooter. You hold one platform through fifteen waves, built with three.js and WebGL and no build step.",
+    "genre": "Action",
+    "tags": [
+      "fps",
+      "zombies",
+      "waves",
+      "survival"
+    ],
+    "repo": "https://github.com/AUAggy/ashworth-station",
+    "licence": "MIT",
+    "playUrl": "https://auaggy.github.io/ashworth-station",
+    "embed": true,
+    "thumbnail": "shots/ashworth-station.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "assault-on-city-13",
     "title": "Assault ON City 13",
     "pitch": "Move troops on a map and fight number-based battles for City 13, spending what you find in your inventory. A strategy game with map, troop and item screens.",
@@ -4161,6 +4182,27 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "blue-balls",
+    "title": "Blue Balls",
+    "pitch": "Shoot through forty levels and eight bosses in a first person arcade game kept inside one HTML file. A synthesised trance soundtrack runs underneath.",
+    "description": "A first person arcade shooter in a single HTML file: forty levels, eight bosses and a synthesised trance soundtrack.",
+    "genre": "Action",
+    "tags": [
+      "fps",
+      "arcade",
+      "bosses",
+      "trance"
+    ],
+    "repo": "https://github.com/jbryan79/Blue-Balls",
+    "licence": "MIT",
+    "playUrl": "https://jbryan79.github.io/Blue-Balls",
+    "embed": true,
+    "thumbnail": "shots/blue-balls.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "bluegill-pond",
@@ -6446,6 +6488,27 @@
     "year": 2024,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "cordite",
+    "title": "Cordite",
+    "pitch": "Play a six-chapter tactical shooter campaign as one soldier, with a large armoury of real-world weapons. The whole game is small enough to run in a tab.",
+    "description": "A lightweight single-player tactical first person shooter with a six-chapter campaign and hundreds of real-world weapons, built for desktop, mobile and the browser.",
+    "genre": "Action",
+    "tags": [
+      "fps",
+      "tactical",
+      "campaign",
+      "weapons"
+    ],
+    "repo": "https://github.com/Bassman8K/cordite",
+    "licence": "MIT",
+    "playUrl": "https://bassman8k.github.io/cordite",
+    "embed": true,
+    "thumbnail": "shots/cordite.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "cosmic-dash-jam-2025",
@@ -13309,6 +13372,27 @@
     "added": "2026-12-04"
   },
   {
+    "slug": "invaders-2",
+    "title": "Invaders",
+    "pitch": "Clear a level of this arcade shooter and the game cuts a trailer of your own run. Worlds, bosses and power-ups, all played in the browser.",
+    "description": "A cinematic arcade shooter with worlds, levels, bosses and power-ups. After each cleared level it cuts a trailer from your own play.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "shooter",
+      "bosses",
+      "levels"
+    ],
+    "repo": "https://github.com/cocodedk/invaders",
+    "licence": "Apache-2.0",
+    "playUrl": "https://invaders.cocode.dk",
+    "embed": true,
+    "thumbnail": "shots/invaders-2.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "invaderz",
     "title": "InvaderZ",
     "pitch": "Fight Space Invaders where each wave evolves with a genetic algorithm instead of repeating. Shoot the ships before they land, and watch the next wave change.",
@@ -13747,6 +13831,27 @@
     "thumbnail": "shots/jewelsback.webp",
     "added": "2026-12-11",
     "embed": true
+  },
+  {
+    "slug": "jimao",
+    "title": "Jimao",
+    "pitch": "Fight through a port defence system that has gone out of control and cut three relays to break the blockade. One HTML file, played with mouse, touch or a pad.",
+    "description": "A single-file first person shooter with WebGL rendering. Your job is to sever three relays, get past the lock-down and reach the ship that takes you out.",
+    "genre": "Action",
+    "tags": [
+      "fps",
+      "webgl",
+      "defence",
+      "relays"
+    ],
+    "repo": "https://github.com/odin1024/jimao",
+    "licence": "MIT",
+    "playUrl": "https://odin1024.github.io/jimao",
+    "embed": true,
+    "thumbnail": "shots/jimao.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "jk2-web",
@@ -18247,6 +18352,48 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "neon-swarm",
+    "title": "Neon Swarm",
+    "pitch": "Survive waves of enemies in a neon arena and stack roguelite upgrades between them. It plays in the browser on a desktop or a phone.",
+    "description": "A wave-survival arena shooter with roguelite upgrades, written in plain JavaScript and drawn with Canvas 2D.",
+    "genre": "Action",
+    "tags": [
+      "arena",
+      "waves",
+      "roguelite",
+      "upgrades"
+    ],
+    "repo": "https://github.com/Alexden28/neon-swarm",
+    "licence": "MIT",
+    "playUrl": "https://alexden28.github.io/neon-swarm",
+    "embed": true,
+    "thumbnail": "shots/neon-swarm.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "neon-swarm-2",
+    "title": "Neon Swarm: Bullet Heaven",
+    "pitch": "Last ten minutes against a neon swarm, pick an upgrade at every level and hunt the weapon evolutions that break the run open. Plays on desktop and phone.",
+    "description": "A survivors-like bullet heaven: survive ten minutes, choose an upgrade each level and look for the combinations that evolve your weapons.",
+    "genre": "Action",
+    "tags": [
+      "survivors",
+      "bullet-heaven",
+      "roguelite",
+      "upgrades"
+    ],
+    "repo": "https://github.com/TahaGabu/neon-swarm",
+    "licence": "MIT",
+    "playUrl": "https://tahagabu.github.io/neon-swarm",
+    "embed": true,
+    "thumbnail": "shots/neon-swarm-2.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "neptune-blue",
     "title": "Neptune Blue",
     "pitch": "Fly a ship through a space ocean, dodging rocks and fireballs and grabbing health. The run never ends, and three lives are all you get.",
@@ -18395,6 +18542,27 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "night-city-siege",
+    "title": "Night City Siege",
+    "pitch": "Run and shoot through neon streets in a pixel-art platformer written from scratch in C. It plays in the browser and also installs as an app.",
+    "description": "A neon pixel-art platform shooter written in C and compiled for the browser, with desktop builds for Windows and Linux.",
+    "genre": "Platformer",
+    "tags": [
+      "shooter",
+      "pixel-art",
+      "neon",
+      "platformer"
+    ],
+    "repo": "https://github.com/TTShadowTT/night-city-siege",
+    "licence": "MIT",
+    "playUrl": "https://ttshadowtt.github.io/night-city-siege",
+    "embed": true,
+    "thumbnail": "shots/night-city-siege.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "night-shift-barista",
@@ -19766,6 +19934,27 @@
     "year": 2021,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "persia-game",
+    "title": "Persia",
+    "pitch": "Fight ten levels of angry animals, each named in Persian as it arrives, and end each level against a giant. A small browser arcade shooter.",
+    "description": "An arcade shooter with ten levels of animals, each introduced by its Persian name, with a giant waiting at the end of every level.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "shooter",
+      "waves",
+      "persian"
+    ],
+    "repo": "https://github.com/cocodedk/persia-game",
+    "licence": "Apache-2.0",
+    "playUrl": "https://persia.cocode.dk",
+    "embed": true,
+    "thumbnail": "shots/persia-game.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "pew-pew",
@@ -21745,6 +21934,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "rattle-boom",
+    "title": "Rattle Boom",
+    "pitch": "Crawl a star in low gravity, point, jump the gap and shoot your friends. A third-person browser shooter where the ground curves away under you.",
+    "description": "A null-g third-person shooter set on a small star, where you crawl the surface, jump gaps and fight other players.",
+    "genre": "Action",
+    "tags": [
+      "third-person",
+      "shooter",
+      "low-gravity",
+      "multiplayer"
+    ],
+    "repo": "https://github.com/cushmachine/rattle-boom",
+    "licence": "MIT",
+    "playUrl": "https://rattleboom.com",
+    "embed": true,
+    "thumbnail": "shots/rattle-boom.webp",
+    "year": 2024,
+    "players": "multi",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "react-multiplayer-x-o",
     "title": "Multiplayer X O",
     "pitch": "Play noughts and crosses against a second player on the same screen. A small React board with nothing else on it.",
@@ -22273,6 +22483,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "ricochetreaper",
+    "title": "Ricochet Reaper",
+    "pitch": "Shoot in an arena where the laser bounces off the walls, so every miss can come back at you. A frantic browser shooter with no install.",
+    "description": "A frantic arena shooter where your laser ricochets off the walls, so the room itself is part of the fight.",
+    "genre": "Action",
+    "tags": [
+      "arena",
+      "shooter",
+      "ricochet",
+      "arcade"
+    ],
+    "repo": "https://github.com/CursedPrograms/RicochetReaper",
+    "licence": "MIT",
+    "playUrl": "https://cursedprograms.github.io/RicochetReaper",
+    "embed": true,
+    "thumbnail": "shots/ricochetreaper.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "ridge-run",
     "title": "Ridge Run",
     "pitch": "Drive uphill on an endless ridge and pass forest, glacier, canyon and polar night every 500 metres. Tricks and nitro carry you further before the fuel runs out.",
@@ -22358,6 +22589,27 @@
     "year": 2025,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "ring-battle",
+    "title": "Ring Battle",
+    "pitch": "Join a 10v10 team fight on a ring world, with jetpacks, energy shields and gunships. The first team to fifty points takes the match.",
+    "description": "A big team browser shooter on a ring-shaped world, with jetpacks, energy shields and VTOL gunships, played to fifty points.",
+    "genre": "Action",
+    "tags": [
+      "fps",
+      "teams",
+      "jetpacks",
+      "ring-world"
+    ],
+    "repo": "https://github.com/stas4000/ring-battle",
+    "licence": "MIT",
+    "playUrl": "https://ring-battle.bles-software.com",
+    "embed": true,
+    "thumbnail": "shots/ring-battle.webp",
+    "year": 2024,
+    "players": "multi",
+    "added": "2026-12-13"
   },
   {
     "slug": "risky-nav",
@@ -22630,6 +22882,27 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "rocksofruin",
+    "title": "Rocks of Ruin",
+    "pitch": "Blast through an enormous asteroid field where some rocks hide things that crawl out and hunt you. A browser arcade shooter from the Arcade Phantasm set.",
+    "description": "An arcade shooter through a dense asteroid field, where a share of the rocks are not rocks at all.",
+    "genre": "Action",
+    "tags": [
+      "asteroids",
+      "arcade",
+      "shooter",
+      "survival"
+    ],
+    "repo": "https://github.com/CursedPrograms/RocksOfRuin",
+    "licence": "MIT",
+    "playUrl": "https://cursedprograms.github.io/RocksOfRuin",
+    "embed": true,
+    "thumbnail": "shots/rocksofruin.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "roguelike",
@@ -23186,6 +23459,27 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "saucer-siege",
+    "title": "Saucer Siege",
+    "pitch": "Defend a sector from six waves of saucers, swarms and motherships with one dart-ship that aims itself. Kills chain together for a bigger score.",
+    "description": "A top-down arcade defence: six waves of labelled saucers and motherships, auto-aiming lasers, power pods and kill chains, with a short debrief between waves.",
+    "genre": "Action",
+    "tags": [
+      "waves",
+      "defence",
+      "space",
+      "combos"
+    ],
+    "repo": "https://github.com/siddhant-pardeshi/saucer-siege",
+    "licence": "MIT",
+    "playUrl": "https://siddhant-pardeshi.github.io/saucer-siege",
+    "embed": true,
+    "thumbnail": "shots/saucer-siege.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "sauerbraten",
@@ -24772,6 +25066,27 @@
     "thumbnail": "shots/space-huggers.webp",
     "added": "2026-12-11",
     "embed": true
+  },
+  {
+    "slug": "space-invaders-2",
+    "title": "Space Invaders Retro",
+    "pitch": "Hold the line against rows of invaders that march closer each time you clear one. A retro arcade shooter in a single index.html file with no dependencies.",
+    "description": "A browser remake of the arcade shooter, written in plain JavaScript and drawn on a canvas, with one file and no dependencies.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "retro",
+      "arcade",
+      "invaders"
+    ],
+    "repo": "https://github.com/stonedhawk/space-invaders",
+    "licence": "MIT",
+    "playUrl": "https://stonedhawk.github.io/space-invaders",
+    "embed": true,
+    "thumbnail": "shots/space-invaders-2.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
   },
   {
     "slug": "space-invaders-reimagined",
@@ -27701,6 +28016,27 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "the-weather-inside",
+    "title": "The Weather Inside",
+    "pitch": "Fight your own intrusive thoughts in an endless top-down shooter set in a rainy city square painted in oils. A sad radio plays and never stops.",
+    "description": "An endless top-down shooter about intrusive thoughts, set in a rainy city square painted in oils, with a radio that keeps playing.",
+    "genre": "Action",
+    "tags": [
+      "top-down",
+      "shooter",
+      "endless",
+      "oil-painting"
+    ],
+    "repo": "https://github.com/BernieTv/The-Weather-Inside",
+    "licence": "MIT",
+    "playUrl": "https://the-weather-inside.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/the-weather-inside.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "the-zen-of-hangman",
     "title": "The Zen of Hangman",
     "pitch": "Guess a hidden word one letter at a time on a quiet, empty board. A minimal hangman made for phones, with none of the gallows drawings.",
@@ -28866,6 +29202,27 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "turfwar",
+    "title": "Turf War: Taipei",
+    "pitch": "Pick a side in a round of SWAT against militia in Taipei and fight elimination or demolition matches on city maps. Play 1v1 or 6v6 against bots.",
+    "description": "A round-based browser shooter set in Taipei, with maps drawn from the city and both elimination and demolition modes.",
+    "genre": "Action",
+    "tags": [
+      "fps",
+      "multiplayer",
+      "teams",
+      "taipei"
+    ],
+    "repo": "https://github.com/madeyexz/turfwar",
+    "licence": "MIT",
+    "playUrl": "https://turfwar.ianhsiao.me",
+    "embed": true,
+    "thumbnail": "shots/turfwar.webp",
+    "year": 2024,
+    "players": "multi",
+    "added": "2026-12-13"
+  },
+  {
     "slug": "turkey-cooking-simulator",
     "title": "Turkey Cooking Simulator",
     "pitch": "Cook the Thanksgiving turkey in real time, add stuffing and frills, then face your future in-laws. A short comedy cooking game where the bird is the whole job.",
@@ -29615,6 +29972,27 @@
     "year": 2021,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "vectorzone",
+    "title": "Vectorzone",
+    "pitch": "Drive a vector tank in the spirit of Battlezone and fight free-for-all or team matches. Local multiplayer runs from the host in the browser.",
+    "description": "A vector tank game in the style of Battlezone, with free-for-all and team modes and host-authoritative local multiplayer.",
+    "genre": "Action",
+    "tags": [
+      "tanks",
+      "vector",
+      "multiplayer",
+      "battlezone"
+    ],
+    "repo": "https://github.com/sky-is-green/vectorzone",
+    "licence": "MIT",
+    "playUrl": "https://sky-is-green.github.io/vectorzone",
+    "embed": true,
+    "thumbnail": "shots/vectorzone.webp",
+    "year": 2024,
+    "players": "multi",
+    "added": "2026-12-13"
   },
   {
     "slug": "vegananagame",
@@ -30686,6 +31064,48 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "workmelt",
+    "title": "Workmelt",
+    "pitch": "Take a tactical shooter break with your co-workers in the browser, on an arena built out of the office floor you already work on. No install, no account.",
+    "description": "A browser-first tactical arena shooter for a short break with colleagues, set on an office floor turned into a map.",
+    "genre": "Action",
+    "tags": [
+      "fps",
+      "multiplayer",
+      "arena",
+      "office"
+    ],
+    "repo": "https://github.com/eriknomitch/workmelt",
+    "licence": "MIT",
+    "playUrl": "https://workmelt.com",
+    "embed": true,
+    "thumbnail": "shots/workmelt.webp",
+    "year": 2024,
+    "players": "multi",
+    "added": "2026-12-13"
+  },
+  {
+    "slug": "wormage-demo",
+    "title": "Wormage",
+    "pitch": "Take turns firing across destructible pixel terrain with two to four teams and a wind that bends every shot. The computer opponents aim with the same physics.",
+    "description": "A turn-based artillery game for two to four teams, with destructible terrain, wind-aware ballistics and bots that simulate the same rules.",
+    "genre": "Strategy",
+    "tags": [
+      "artillery",
+      "turn-based",
+      "destructible",
+      "teams"
+    ],
+    "repo": "https://github.com/fworks-tech/wormage-demo",
+    "licence": "MIT",
+    "playUrl": "https://wormage.flabs.tech",
+    "embed": true,
+    "thumbnail": "shots/wormage-demo.webp",
+    "year": 2024,
+    "players": "multi",
+    "added": "2026-12-13"
   },
   {
     "slug": "xiicur-surviivors",

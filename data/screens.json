@@ -6966,13 +6966,13 @@
   },
   {
     "slug": "ctfbourgpalette",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "citius-invaders",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "collect-and-conquer",
@@ -7021,8 +7021,8 @@
   },
   {
     "slug": "deathstar",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "survival-game",
@@ -7031,8 +7031,8 @@
   },
   {
     "slug": "dream-scape",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "babylonjs-tornado-simulator",
@@ -7101,18 +7101,18 @@
   },
   {
     "slug": "ctrl-alt-revenge-2d",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "black-site",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "blob-island",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "math-quest-runner",
@@ -7126,8 +7126,8 @@
   },
   {
     "slug": "base13",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "wargrid",
@@ -7146,8 +7146,8 @@
   },
   {
     "slug": "aurora-drift",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "subterraneo",
@@ -7196,8 +7196,8 @@
   },
   {
     "slug": "cuberun",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "jungle-trail",
@@ -7281,8 +7281,8 @@
   },
   {
     "slug": "backroom-level-0",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "courier-city",
@@ -7301,8 +7301,8 @@
   },
   {
     "slug": "flappy-bird-sdl",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "focushunt",
@@ -7326,8 +7326,8 @@
   },
   {
     "slug": "chromatic-drift",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "shift-tab",
@@ -7346,8 +7346,8 @@
   },
   {
     "slug": "angkat-rumah",
-    "status": "menu",
-    "reason": "no usable frame"
+    "status": "recaptured",
+    "reason": "capture-sheet"
   },
   {
     "slug": "cluck-shift",
@@ -7361,11 +7361,111 @@
   },
   {
     "slug": "antipacman",
+    "status": "recaptured",
+    "reason": "capture-sheet"
+  },
+  {
+    "slug": "navigate-me",
     "status": "menu",
     "reason": "no usable frame"
   },
   {
-    "slug": "navigate-me",
+    "slug": "jimao",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "turfwar",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "workmelt",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ashworth-station",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "night-city-siege",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "wormage-demo",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ricochetreaper",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "rattle-boom",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "space-invaders-2",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "neon-swarm",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "invaders-2",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "rocksofruin",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "persia-game",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "ring-battle",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "blue-balls",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "vectorzone",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "neon-swarm-2",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "cordite",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "the-weather-inside",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "saucer-siege",
     "status": "menu",
     "reason": "no usable frame"
   }
