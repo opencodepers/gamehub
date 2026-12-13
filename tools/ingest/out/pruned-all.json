@@ -198,5 +198,497 @@
  {
   "slug": "the-hallway",
   "why": "page runs no game"
+ },
+ {
+  "slug": "3d-car-viewer",
+  "why": "3D car model viewer, not a game"
+ },
+ {
+  "slug": "ai-game-art-pipeline-skill",
+  "why": "AI agent skill page, not a game"
+ },
+ {
+  "slug": "ares",
+  "why": "multi-system emulator"
+ },
+ {
+  "slug": "awesome-gamedev-agent-skills",
+  "why": "prompt skills pack for coding agents"
+ },
+ {
+  "slug": "bitbybit",
+  "why": "3D CAD platform"
+ },
+ {
+  "slug": "blender-asl-cheremes-public",
+  "why": "Blender add-on for signing characters"
+ },
+ {
+  "slug": "bunnymuralhelper",
+  "why": "puzzle solver tool for another game"
+ },
+ {
+  "slug": "build-world",
+  "why": "AI 3D model generator"
+ },
+ {
+  "slug": "carve-sim",
+  "why": "CNC carving tool"
+ },
+ {
+  "slug": "cocos",
+  "why": "multiplayer room service for Cocos"
+ },
+ {
+  "slug": "dethrace",
+  "why": "X profile, no game on the page"
+ },
+ {
+  "slug": "dive",
+  "why": "AI showcase demo"
+ },
+ {
+  "slug": "dragon-palm",
+  "why": "fantasy console for cartridges"
+ },
+ {
+  "slug": "flare",
+  "why": "engine only, ships no game"
+ },
+ {
+  "slug": "funlink",
+  "why": "app discovery tool"
+ },
+ {
+  "slug": "game-dna",
+  "why": "game elements pack for coding agents"
+ },
+ {
+  "slug": "gamedevjs-2026-machines",
+  "why": "play URL is a music asset pack"
+ },
+ {
+  "slug": "glitchless",
+  "why": "game analytics SDK"
+ },
+ {
+  "slug": "godot-dialogue-manager",
+  "why": "Godot dialogue add-on"
+ },
+ {
+  "slug": "godot-servo",
+  "why": "Godot asset store item"
+ },
+ {
+  "slug": "godsvg",
+  "why": "SVG editor"
+ },
+ {
+  "slug": "image-to-3dlab",
+  "why": "image-to-3D asset pipeline"
+ },
+ {
+  "slug": "img2threejs",
+  "why": "3D model tool"
+ },
+ {
+  "slug": "insect-world",
+  "why": "interactive 3D field guide"
+ },
+ {
+  "slug": "javascript-projects-beginners",
+  "why": "JavaScript tutorials"
+ },
+ {
+  "slug": "jambrain",
+  "why": "Ludum Dare event software"
+ },
+ {
+  "slug": "kinema",
+  "why": "platformer framework"
+ },
+ {
+  "slug": "linuxgsm",
+  "why": "game server manager"
+ },
+ {
+  "slug": "mcp-arcade-cabinets",
+  "why": "MCP arcade packaging"
+ },
+ {
+  "slug": "melvor-idle-2-save-manager",
+  "why": "save file editor"
+ },
+ {
+  "slug": "mirage",
+  "why": "benchmark for AI models"
+ },
+ {
+  "slug": "mixel-desktop",
+  "why": "AI game studio"
+ },
+ {
+  "slug": "nakama",
+  "why": "game backend server"
+ },
+ {
+  "slug": "nasa-app",
+  "why": "data app, not a game"
+ },
+ {
+  "slug": "neo-museum",
+  "why": "virtual museum"
+ },
+ {
+  "slug": "neon-pulse",
+  "why": "AI clicker platform"
+ },
+ {
+  "slug": "node",
+  "why": "PixiJS runner for Node"
+ },
+ {
+  "slug": "nonogram",
+  "why": "nonogram editor and solver"
+ },
+ {
+  "slug": "nuedeck",
+  "why": "card game template"
+ },
+ {
+  "slug": "ohmygame",
+  "why": "AI game maker"
+ },
+ {
+  "slug": "online-games",
+  "why": "site that holds several games"
+ },
+ {
+  "slug": "online3dviewer",
+  "why": "3D model viewer"
+ },
+ {
+  "slug": "opengamehub",
+  "why": "game hosting platform"
+ },
+ {
+  "slug": "phaser-box2d",
+  "why": "physics engine page"
+ },
+ {
+  "slug": "piball",
+  "why": "book chapter, no game on the page"
+ },
+ {
+  "slug": "pixel-atlas",
+  "why": "sprite library and map"
+ },
+ {
+  "slug": "programming-language-benchmarks",
+  "why": "language benchmarks"
+ },
+ {
+  "slug": "project-000-751",
+  "why": "Gameboy design demo"
+ },
+ {
+  "slug": "pusher-websocket-godot",
+  "why": "Godot network client library"
+ },
+ {
+  "slug": "remixvr",
+  "why": "VR authoring tool"
+ },
+ {
+  "slug": "slopy-platform",
+  "why": "sample code for a platformer"
+ },
+ {
+  "slug": "tbh-taskbar-hero-optimizer",
+  "why": "Windows tool for another game"
+ },
+ {
+  "slug": "tbh-taskbar-hero-tracker",
+  "why": "Windows tool for another game"
+ },
+ {
+  "slug": "tic-80",
+  "why": "fantasy computer for making games"
+ },
+ {
+  "slug": "tinynedo",
+  "why": "WebGPU physics sandbox"
+ },
+ {
+  "slug": "tres",
+  "why": "Vue/Three.js framework"
+ },
+ {
+  "slug": "trompe",
+  "why": "level texturing tool"
+ },
+ {
+  "slug": "unity-mcp",
+  "why": "MCP bridge for Unity"
+ },
+ {
+  "slug": "venom-board",
+  "why": "planning board"
+ },
+ {
+  "slug": "wasm4",
+  "why": "fantasy console"
+ },
+ {
+  "slug": "webassetstudio",
+  "why": "asset bundle viewer"
+ },
+ {
+  "slug": "world-taste",
+  "why": "AI skill for 3D art direction"
+ },
+ {
+  "slug": "xip",
+  "why": "game engine"
+ },
+ {
+  "slug": "yarnspinner",
+  "why": "dialogue system"
+ },
+ {
+  "slug": "zephyrjs",
+  "why": "game toolbox"
+ },
+ {
+  "slug": "arch",
+  "why": "C# ECS library docs"
+ },
+ {
+  "slug": "shapez-io",
+  "why": "Steam store page, duplicate of the playable demo"
+ },
+ {
+  "slug": "8800-simulator",
+  "why": "emulator of an Altair 8800 computer"
+ },
+ {
+  "slug": "farmswecha",
+  "why": "farming community website"
+ },
+ {
+  "slug": "wargamesplatform",
+  "why": "event platform, no game"
+ },
+ {
+  "slug": "3d-into-space",
+  "why": "3D art project"
+ },
+ {
+  "slug": "ak-archive",
+  "why": "game data archive"
+ },
+ {
+  "slug": "asylamba-game",
+  "why": "play URL now opens a gambling page"
+ },
+ {
+  "slug": "cubyz",
+  "why": "desktop game, page is a team home page"
+ },
+ {
+  "slug": "arkai-games",
+  "why": "site that holds a daily puzzle"
+ },
+ {
+  "slug": "th08-web",
+  "why": "needs your own Touhou 8 data files"
+ },
+ {
+  "slug": "socom-legacy",
+  "why": "launcher, needs your own game disc"
+ },
+ {
+  "slug": "godot-2d-platformer-demo",
+  "why": "educational demo"
+ },
+ {
+  "slug": "html5platformer",
+  "why": "tutorial demo"
+ },
+ {
+  "slug": "platformgame",
+  "why": "course assignment demo"
+ },
+ {
+  "slug": "genesis-jump",
+  "why": "engine demo runner"
+ },
+ {
+  "slug": "tang-soo-do",
+  "why": "engine demo fighter"
+ },
+ {
+  "slug": "blk-game",
+  "why": "voxel tech demo"
+ },
+ {
+  "slug": "elemental-rts",
+  "why": "engine experiment"
+ },
+ {
+  "slug": "canvas-game",
+  "why": "placeholder title and demo"
+ },
+ {
+  "slug": "pixi-breakout",
+  "why": "PixiJS template demo"
+ },
+ {
+  "slug": "slash-out",
+  "why": "Phaser template demo"
+ },
+ {
+  "slug": "third-person-mc",
+  "why": "Vite template demo"
+ },
+ {
+  "slug": "pond",
+  "why": "personal home page, no game"
+ },
+ {
+  "slug": "harmonist",
+  "why": "page says obsolete and links away"
+ },
+ {
+  "slug": "aigeneratedgame",
+  "why": "AI asset demo, not a game"
+ },
+ {
+  "slug": "maxpayne-re",
+  "why": "recompiled commercial game, assets not open source"
+ },
+ {
+  "slug": "the-browsing-of-isaac",
+  "why": "recompiled commercial game, assets not open source"
+ },
+ {
+  "slug": "nfshp2-web",
+  "why": "recompiled commercial game, assets not open source"
+ },
+ {
+  "slug": "jk2-web",
+  "why": "commercial game data, not open source"
+ },
+ {
+  "slug": "jka-web",
+  "why": "commercial game data, not open source"
+ },
+ {
+  "slug": "empire-at-war-browser-edition",
+  "why": "commercial game data, not open source"
+ },
+ {
+  "slug": "opensro",
+  "why": "commercial MMO data, not open source"
+ },
+ {
+  "slug": "jazz2",
+  "why": "needs the commercial Jazz Jackrabbit 2 data"
+ },
+ {
+  "slug": "doom3",
+  "why": "Doom 3 demo data, not open source"
+ },
+ {
+  "slug": "omf-2097-remastered",
+  "why": "fan remaster of a commercial game, no open licence"
+ },
+ {
+  "slug": "b1t-5-gamejam",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "baixada-game-jam-game",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "firstgame",
+  "why": "placeholder title"
+ },
+ {
+  "slug": "game-off-2026",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "gameoff-2021",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "games-on-web-2023",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ld38",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ld44",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ld46",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludum-dare-42",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludum-dare-44",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludumdare45",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludumdare46",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludumdare47",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludumdare48",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludumdare49",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludumdare50",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludumdare51",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "ludumdare52",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "my-first-pong-game",
+  "why": "placeholder title"
+ },
+ {
+  "slug": "ldjam49-unstable-island-farming",
+  "why": "placeholder jam title"
+ },
+ {
+  "slug": "tow-escape",
+  "why": "page title is \"test\""
  }
 ]

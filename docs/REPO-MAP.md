@@ -6,10 +6,10 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 2,000 of them. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 1,877 of them. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
-| Pictures | `public/shots/<slug>.webp` | WebP, 1280 px wide, quality 82. Served at `/gamehub/shots/<slug>.webp`. 1,217 cards use one. |
+| Pictures | `public/shots/<slug>.webp` | WebP, 1280 px wide, quality 82. Served at `/gamehub/shots/<slug>.webp`. 1,163 cards use one. |
 | Pipeline scratch files | `tools/ingest/out/` | `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
@@ -95,7 +95,7 @@ Audit and prune: keep the catalogue honest.
 | `audit-live.mjs` | Fetches every play page and records status, final URL, canvas or script, and page title; writes `out/audit.jsonl`. |
 | `audit-recheck.mjs` | Fetches the pages that failed, slowly and three times. |
 | `prune-audit.mjs` | Removes what is not a game, with one written reason each, and keeps the full pruned list. |
-| `prune-not-games.mjs` | Removes a named list of slugs that are not games. |
+| `prune-not-games.mjs` | Removes a named list of slugs that are not games, either one `--reason` for all or a `--reasons` file with one line per slug. |
 | `credits.mjs` | Regenerates `CREDITS.md` from `data/games.json`. |
 
 Support files: `README.md` (the pipeline in short), `fonts/` and `fonts.conf` (fonts for the review sheets), `out/` (scratch output, not committed except where noted).

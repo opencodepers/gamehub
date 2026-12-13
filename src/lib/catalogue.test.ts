@@ -217,8 +217,11 @@ describe('catalogue', () => {
     }
   });
 
-  it('holds at least 2000 games', () => {
-    expect(games.length).toBeGreaterThanOrEqual(2000);
+  // The July catalogue clean-out took the list from 2,000 to 1,877: tools,
+  // demos, store pages and placeholder jam titles went. This floor only goes
+  // down when entries are removed on purpose.
+  it('holds at least 1850 games', () => {
+    expect(games.length).toBeGreaterThanOrEqual(1850);
   });
 
   it('has no title that reads like a list or a repository handle', () => {

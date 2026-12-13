@@ -334,5 +334,949 @@
   "repo": "https://github.com/js13kGames/os13k",
   "reason": "not a game: page shows a sample app, an OS toy or a picture",
   "removed": "2026-12-13"
+ },
+ {
+  "slug": "3d-car-viewer",
+  "title": "3D Car Viewer",
+  "playUrl": "https://3d.themagehub.com",
+  "repo": "https://github.com/longtv2222/3D-Car-Viewer",
+  "reason": "3D car model viewer, not a game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "3d-into-space",
+  "title": "3D Into Space",
+  "playUrl": "https://into-space.harwin.nl",
+  "repo": "https://github.com/HarwinBorger/3D-into-space",
+  "reason": "3D art project",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "8800-simulator",
+  "title": "8800 Simulator",
+  "playUrl": "https://wixette.github.io/8800-simulator",
+  "repo": "https://github.com/wixette/8800-simulator",
+  "reason": "emulator of an Altair 8800 computer",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ai-game-art-pipeline-skill",
+  "title": "ai game art pipeline skill",
+  "playUrl": "https://www.ybuild.ai/en",
+  "repo": "https://github.com/ybuild-ai/ai-game-art-pipeline-skill",
+  "reason": "AI agent skill page, not a game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "aigeneratedgame",
+  "title": "AIGeneratedGame",
+  "playUrl": "https://mrbid.github.io/aigeneratedgame",
+  "repo": "https://github.com/mrbid/AIGeneratedGame",
+  "reason": "AI asset demo, not a game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ak-archive",
+  "title": "AK Archive",
+  "playUrl": "https://steve1316.github.io/ak-archive",
+  "repo": "https://github.com/steve1316/ak-archive",
+  "reason": "game data archive",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "arch",
+  "title": "Arch",
+  "playUrl": "https://arch-ecs.gitbook.io/arch",
+  "repo": "https://github.com/genaray/Arch",
+  "reason": "C# ECS library docs",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ares",
+  "title": "Ares",
+  "playUrl": "https://ares-emu.net",
+  "repo": "https://github.com/ares-emulator/ares",
+  "reason": "multi-system emulator",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "arkai-games",
+  "title": "Arkai games",
+  "playUrl": "https://arkai.win",
+  "repo": "https://github.com/646826/arkai-games.git",
+  "reason": "site that holds a daily puzzle",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "asylamba-game",
+  "title": "Asylamba Game",
+  "playUrl": "https://tankpetrol.com",
+  "repo": "https://github.com/rtfmcorp/asylamba-game",
+  "reason": "play URL now opens a gambling page",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "awesome-gamedev-agent-skills",
+  "title": "Game Development Agent Skills for AI Coding Agents",
+  "playUrl": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills",
+  "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "reason": "prompt skills pack for coding agents",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "b1t-5-gamejam",
+  "title": "B1t 5 Gamejam",
+  "playUrl": "https://sintutiers.github.io/b1t-5-gamejam",
+  "repo": "https://github.com/sintutiers/b1t-5-gamejam",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "baixada-game-jam-game",
+  "title": "Baixada Game Jam Game",
+  "playUrl": "https://andre-la.github.io/baixada-game-jam-game/index.html",
+  "repo": "https://github.com/Andre-LA/baixada-game-jam-game",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "bitbybit",
+  "title": "Bitbybit",
+  "playUrl": "https://bitbybit.dev",
+  "repo": "https://github.com/bitbybit-dev/bitbybit",
+  "reason": "3D CAD platform",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "blender-asl-cheremes-public",
+  "title": "Blender Asl Cheremes Public",
+  "playUrl": "https://bryanchasko.com/blender-asl-cheremes/?host=fiona&shot=signing",
+  "repo": "https://github.com/BryanChasko/blender-asl-cheremes-public",
+  "reason": "Blender add-on for signing characters",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "blk-game",
+  "title": "Blk Game",
+  "playUrl": "https://benvanik.github.io/blk-game",
+  "repo": "https://github.com/morozd/blk-game",
+  "reason": "voxel tech demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "bunnymuralhelper",
+  "title": "Bunnymuralhelper",
+  "playUrl": "https://philippgitpush.github.io/bunnymuralhelper",
+  "repo": "https://github.com/philippgitpush/bunnymuralhelper",
+  "reason": "puzzle solver tool for another game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "canvas-game",
+  "title": "Canvas Game",
+  "playUrl": "https://emanuelefavero.github.io/canvas-game",
+  "repo": "https://github.com/emanuelefavero/canvas-game",
+  "reason": "placeholder title and demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "carve-sim",
+  "title": "Carve Sim",
+  "playUrl": "https://snazzygaz.github.io/carve-sim",
+  "repo": "https://github.com/SnazzyGaz/carve-sim",
+  "reason": "CNC carving tool",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "cocos",
+  "title": "cocos",
+  "playUrl": "https://hibira.io/guides/cocos",
+  "repo": "https://github.com/hibira-io/cocos",
+  "reason": "multiplayer room service for Cocos",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "cubyz",
+  "title": "Cubyz",
+  "playUrl": "https://pixelguys.github.io",
+  "repo": "https://github.com/PixelGuys/Cubyz",
+  "reason": "desktop game, page is a team home page",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "dethrace",
+  "title": "Dethrace Labs (@dethrace_labs) / X",
+  "playUrl": "https://x.com/dethrace_labs",
+  "repo": "https://github.com/dethrace-labs/dethrace",
+  "reason": "X profile, no game on the page",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "dive",
+  "title": "DIVE",
+  "playUrl": "https://raw.githack.com/Mugen87/dive/master/app/index.html",
+  "repo": "https://github.com/Mugen87/dive",
+  "reason": "AI showcase demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "doom3",
+  "title": "Doom 3",
+  "playUrl": "https://wasm.continuation-labs.com/d3demo/",
+  "repo": "https://github.com/gabrielcuvillier/d3wasm",
+  "reason": "Doom 3 demo data, not open source",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "dragon-palm",
+  "title": "Dragon Palm",
+  "playUrl": "https://0xe25f.github.io/dragon-palm/",
+  "repo": "https://github.com/0xe25f/dragon-palm",
+  "reason": "fantasy console for cartridges",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "elemental-rts",
+  "title": "Elemental RTS",
+  "playUrl": "https://seanmcn.github.io/Elemental-RTS",
+  "repo": "https://github.com/seanmcn/Elemental-RTS",
+  "reason": "engine experiment",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "empire-at-war-browser-edition",
+  "title": "Empire at War: Browser Edition",
+  "playUrl": "https://playeaw.com",
+  "repo": "https://github.com/Glenn332/Empire-At-War-Browser-Edition",
+  "reason": "commercial game data, not open source",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "farmswecha",
+  "title": "FarmSwecha",
+  "playUrl": "https://farmswecha.vartavahan.in",
+  "repo": "https://github.com/chaitu43/FarmSwecha",
+  "reason": "farming community website",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "firstgame",
+  "title": "Firstgame",
+  "playUrl": "https://play.js13kgames.com/firstgame",
+  "repo": "https://github.com/js13kGames/firstgame",
+  "reason": "placeholder title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "flare",
+  "title": "Flare",
+  "playUrl": "https://dorkster.itch.io/flare-emscripten-version",
+  "repo": "https://github.com/flareteam/flare-engine",
+  "reason": "engine only, ships no game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "game-dna",
+  "title": "Game Dna",
+  "playUrl": "https://game-dna.pages.dev/site/preview",
+  "repo": "https://github.com/lucemia/game-dna",
+  "reason": "game elements pack for coding agents",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "game-off-2026",
+  "title": "game off 2026",
+  "playUrl": "https://quocviet-it.github.io/game-off-2026",
+  "repo": "https://github.com/quocviet-IT/game-off-2026",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "gamedevjs-2026-machines",
+  "title": "gamedevjs 2026 machines",
+  "playUrl": "https://alkakrab.itch.io/free-shooter-synthwave-music-pack",
+  "repo": "https://github.com/romualdk/gamedevjs-2026-machines",
+  "reason": "play URL is a music asset pack",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "gameoff-2021",
+  "title": "GameOff 2021",
+  "playUrl": "https://itch.io/jam/game-off-2021/rate/1300856",
+  "repo": "https://github.com/Huntrt/GameOff-2021",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "games-on-web-2023",
+  "title": "Games ON Web 2023",
+  "playUrl": "https://florianlechat.github.io/Games-On-Web-2023",
+  "repo": "https://github.com/FlorianLeChat/Games-On-Web-2023",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "genesis-jump",
+  "title": "Genesis Jump",
+  "playUrl": "https://www.spritulus.com/games/1",
+  "repo": "https://github.com/Spritulus/genesis-jump",
+  "reason": "engine demo runner",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "glitchless",
+  "title": "Glitchless",
+  "playUrl": "https://www.glitchless.gg",
+  "repo": "https://github.com/glitchless-gg/glitchless",
+  "reason": "game analytics SDK",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "godot-2d-platformer-demo",
+  "title": "Godot 2D Platformer Demo",
+  "playUrl": "https://slayhorizon.itch.io/godot-2d-platformer-demo",
+  "repo": "https://github.com/SlayHorizon/godot-2d-platformer-demo",
+  "reason": "educational demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "godot-dialogue-manager",
+  "title": "Godot Dialogue Manager",
+  "playUrl": "https://dialogue.nathanhoad.net",
+  "repo": "https://github.com/nathanhoad/godot_dialogue_manager",
+  "reason": "Godot dialogue add-on",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "godot-servo",
+  "title": "godot servo",
+  "playUrl": "https://store.godotengine.org/asset/shiena/godot-servo",
+  "repo": "https://github.com/shiena/godot-servo",
+  "reason": "Godot asset store item",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "godsvg",
+  "title": "GodSVG",
+  "playUrl": "https://godsvg.com",
+  "repo": "https://github.com/MewPurPur/GodSVG",
+  "reason": "SVG editor",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "harmonist",
+  "title": "Harmonist",
+  "playUrl": "https://harmonist.tuxfamily.org",
+  "repo": "https://github.com/anaseto/harmonist",
+  "reason": "page says obsolete and links away",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "html5platformer",
+  "title": "HTML5 Platformer",
+  "playUrl": "https://zerodayarcade.com/demos/platformer",
+  "repo": "https://github.com/ZeroDayArcade/HTML5_Platformer",
+  "reason": "tutorial demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "img2threejs",
+  "title": "Img2threejs",
+  "playUrl": "https://img2threejs.io",
+  "repo": "https://github.com/img2threejs/img2threejs",
+  "reason": "3D model tool",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "insect-world",
+  "title": "Insect World",
+  "playUrl": "https://insect-world.pages.dev/en",
+  "repo": "https://github.com/xr843/insect-world",
+  "reason": "interactive 3D field guide",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "javascript-projects-beginners",
+  "title": "JavaScript Projects: Biginners",
+  "playUrl": "https://prajapatiroshan.github.io/javascript-projects-beginners",
+  "repo": "https://github.com/PrajapatiRoshan/javascript-projects-beginners",
+  "reason": "JavaScript tutorials",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "jazz2",
+  "title": "Jazz Jackrabbit 2",
+  "playUrl": "https://de4th.dev/jazz2/wasm/",
+  "repo": "https://github.com/deathkiller/jazz2",
+  "reason": "needs the commercial Jazz Jackrabbit 2 data",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "jk2-web",
+  "title": "Jk2 Web",
+  "playUrl": "https://jk2.virtastic.app",
+  "repo": "https://github.com/Virtastic/jk2-web",
+  "reason": "commercial game data, not open source",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "jka-web",
+  "title": "Jka Web",
+  "playUrl": "https://jka.virtastic.app",
+  "repo": "https://github.com/Virtastic/jka-web",
+  "reason": "commercial game data, not open source",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "kinema",
+  "title": "Kinema",
+  "playUrl": "https://kinema-play.vercel.app",
+  "repo": "https://github.com/2600th/Kinema",
+  "reason": "platformer framework",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ld38",
+  "title": "LD38",
+  "playUrl": "https://guillaume-gomez.github.io/LD38/build",
+  "repo": "https://github.com/guillaume-gomez/LD38",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ld44",
+  "title": "ld44",
+  "playUrl": "https://seb-jones.github.io/ld44",
+  "repo": "https://github.com/seb-jones/ld44",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ld46",
+  "title": "ld46",
+  "playUrl": "https://ldjam.com/events/ludum-dare/46/xtreme-gardening-2020",
+  "repo": "https://github.com/loig/ld46",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ldjam49-unstable-island-farming",
+  "title": "ldjam49 unstable island farming",
+  "playUrl": "https://devyumao.github.io/ldjam49-unstable-island-farming/index.html",
+  "repo": "https://github.com/devyumao/ldjam49-unstable-island-farming",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "linuxgsm",
+  "title": "LinuxGSM",
+  "playUrl": "https://linuxgsm.com",
+  "repo": "https://github.com/GameServerManagers/LinuxGSM",
+  "reason": "game server manager",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludum-dare-42",
+  "title": "ludum dare 42",
+  "playUrl": "https://ldjam.com/events/ludum-dare/42/dysons-fear",
+  "repo": "https://github.com/zeta0134/ludum-dare-42",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludum-dare-44",
+  "title": "ludum dare 44",
+  "playUrl": "https://jaxs.onl/projects/ludum-dare-44/play",
+  "repo": "https://github.com/woofers/ludum-dare-44",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludumdare45",
+  "title": "LudumDare45",
+  "playUrl": "https://frozenfire92.github.io/LudumDare45",
+  "repo": "https://github.com/Frozenfire92/LudumDare45",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludumdare46",
+  "title": "LudumDare46",
+  "playUrl": "https://ldjam.com/events/ludum-dare/46/wkam-western-keep-it-alive-mission",
+  "repo": "https://github.com/Aggrathon/LudumDare46",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludumdare47",
+  "title": "LudumDare47",
+  "playUrl": "https://ldjam.com/events/ludum-dare/47/the-lord-of-time",
+  "repo": "https://github.com/Aggrathon/LudumDare47",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludumdare48",
+  "title": "LudumDare48",
+  "playUrl": "https://ldjam.com/events/ludum-dare/48/hextraordinary-hexplorers",
+  "repo": "https://github.com/Aggrathon/LudumDare48",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludumdare49",
+  "title": "LudumDare49",
+  "playUrl": "https://ldjam.com/events/ludum-dare/49/sirtet",
+  "repo": "https://github.com/Aggrathon/LudumDare49",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludumdare50",
+  "title": "LudumDare50",
+  "playUrl": "https://ldjam.com/events/ludum-dare/50/the-extraterrestial-farm-enterprise",
+  "repo": "https://github.com/Aggrathon/LudumDare50",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludumdare51",
+  "title": "ludumdare51",
+  "playUrl": "https://rhroberts.github.io/ludumdare51",
+  "repo": "https://github.com/rhroberts/ludumdare51",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "ludumdare52",
+  "title": "LudumDare52",
+  "playUrl": "https://ldjam.com/events/ludum-dare/52/hardcore-combine-harvester",
+  "repo": "https://github.com/Aggrathon/LudumDare52",
+  "reason": "placeholder jam title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "maxpayne-re",
+  "title": "Max Payne (Browser)",
+  "playUrl": "https://maxpayne.cc",
+  "repo": "https://github.com/Caliko06/maxpayne-re",
+  "reason": "recompiled commercial game, assets not open source",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "mcp-arcade-cabinets",
+  "title": "mcp arcade cabinets",
+  "playUrl": "https://mcp-tool-shop-org.github.io/mcp-arcade-cabinets",
+  "repo": "https://github.com/mcp-tool-shop-org/mcp-arcade-cabinets",
+  "reason": "MCP arcade packaging",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "melvor-idle-2-save-manager",
+  "title": "Melvor Idle 2 Save Manager",
+  "playUrl": "https://planetkaencoder.github.io/melvor-idle-2-save-manager",
+  "repo": "https://github.com/Planetkaencoder/melvor-idle-2-save-manager",
+  "reason": "save file editor",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "mirage",
+  "title": "Mirage",
+  "playUrl": "https://mirageml.com",
+  "repo": "https://github.com/KSHR-AI/Mirage",
+  "reason": "benchmark for AI models",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "mixel-desktop",
+  "title": "Play browser games & create with AI · Mixel",
+  "playUrl": "https://mixel.games",
+  "repo": "https://github.com/mixel-games/mixel-desktop",
+  "reason": "AI game studio",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "my-first-pong-game",
+  "title": "my First Pong Game",
+  "playUrl": "https://play.js13kgames.com/my-first-pong-game",
+  "repo": "https://github.com/js13kGames/my-first-pong-game",
+  "reason": "placeholder title",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "nakama",
+  "title": "Nakama",
+  "playUrl": "https://heroiclabs.com",
+  "repo": "https://github.com/heroiclabs/nakama",
+  "reason": "game backend server",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "nasa-app",
+  "title": "Nasa App",
+  "playUrl": "https://trendcompass-techpirates.vercel.app",
+  "repo": "https://github.com/samjoshua7/nasa-app",
+  "reason": "data app, not a game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "neo-museum",
+  "title": "Neo Museum",
+  "playUrl": "https://neo-museum.vercel.app",
+  "repo": "https://github.com/zouari-oss/neo-museum",
+  "reason": "virtual museum",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "neon-pulse",
+  "title": "Neon-Pulse · Pixel Clicker AI Platform",
+  "playUrl": "https://nikhil-creat.github.io/neon-pulse",
+  "repo": "https://github.com/Nikhil-creat/neon-pulse",
+  "reason": "AI clicker platform",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "nfshp2-web",
+  "title": "Need for Speed: Hot Pursuit 2 (Browser)",
+  "playUrl": "https://nfshp2.fyi",
+  "repo": "https://github.com/vitorinii/nfshp2-web",
+  "reason": "recompiled commercial game, assets not open source",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "node",
+  "title": "Node",
+  "playUrl": "https://pixijs.com",
+  "repo": "https://github.com/pixijs-userland/node",
+  "reason": "PixiJS runner for Node",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "nonogram",
+  "title": "Nonogram",
+  "playUrl": "https://handsomeone.github.io/Nonogram/",
+  "repo": "https://github.com/HandsomeOne/Nonogram",
+  "reason": "nonogram editor and solver",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "nuedeck",
+  "title": "Nue Deck",
+  "playUrl": "https://nuegames.com",
+  "repo": "https://github.com/Arefnue/NueDeck",
+  "reason": "card game template",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "omf-2097-remastered",
+  "title": "OMF 2097 Remastered",
+  "playUrl": "https://jared-woodruff.github.io/OMF-2097-Remastered",
+  "repo": "https://github.com/Jared-woodruff/OMF-2097-Remastered",
+  "reason": "fan remaster of a commercial game, no open licence",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "online-games",
+  "title": "Online Games",
+  "playUrl": "https://djalowiecki.toadres.pl/online-games",
+  "repo": "https://github.com/dominikjalowiecki/Online-Games",
+  "reason": "site that holds several games",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "online3dviewer",
+  "title": "Online3DViewer",
+  "playUrl": "https://3dviewer.net",
+  "repo": "https://github.com/kovacsv/Online3DViewer",
+  "reason": "3D model viewer",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "opengamehub",
+  "title": "OpenGameHub",
+  "playUrl": "https://open-games-hub.vercel.app",
+  "repo": "https://github.com/vkop007/OpenGameHub",
+  "reason": "game hosting platform",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "opensro",
+  "title": "OpenSRO",
+  "playUrl": "https://opensro.online",
+  "repo": "https://github.com/opensro-dev/opensro",
+  "reason": "commercial MMO data, not open source",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "phaser-box2d",
+  "title": "phaser box2d",
+  "playUrl": "https://phaser.io/phaser4",
+  "repo": "https://github.com/phaserjs/phaser-box2d",
+  "reason": "physics engine page",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "piball",
+  "title": "Piball",
+  "playUrl": "https://ser-mk.github.io/pinect/androidgame",
+  "repo": "https://github.com/ser-mk/piball",
+  "reason": "book chapter, no game on the page",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "pixel-atlas",
+  "title": "Pixel Atlas",
+  "playUrl": "https://pixelatlas.org",
+  "repo": "https://github.com/polang233/pixel-atlas",
+  "reason": "sprite library and map",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "pixi-breakout",
+  "title": "Pixi Breakout",
+  "playUrl": "https://vangelov.github.io/pixi-breakout",
+  "repo": "https://github.com/vangelov/pixi-breakout",
+  "reason": "PixiJS template demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "platformgame",
+  "title": "Phaser Platform Game",
+  "playUrl": "https://ncpleslie.github.io/PlatformGame",
+  "repo": "https://github.com/ncpleslie/PlatformGame",
+  "reason": "course assignment demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "pond",
+  "title": "Pond",
+  "playUrl": "https://zolmeister.com",
+  "repo": "https://github.com/Zolmeister/pond",
+  "reason": "personal home page, no game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "programming-language-benchmarks",
+  "title": "Programming Language Benchmarks",
+  "playUrl": "https://programming-language-benchmarks.vercel.app",
+  "repo": "https://github.com/hanabi1224/Programming-Language-Benchmarks",
+  "reason": "language benchmarks",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "project-000-751",
+  "title": "Project 000 751",
+  "playUrl": "https://20essentials.github.io/project-000-751",
+  "repo": "https://github.com/20essentials/project-000-751",
+  "reason": "Gameboy design demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "pusher-websocket-godot",
+  "title": "pusher websocket godot",
+  "playUrl": "https://pusher.com/channels",
+  "repo": "https://github.com/btzr-io/pusher-websocket-godot",
+  "reason": "Godot network client library",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "remixvr",
+  "title": "Remixvr",
+  "playUrl": "https://remixvr.org",
+  "repo": "https://github.com/teliportme/remixvr",
+  "reason": "VR authoring tool",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "shapez-io",
+  "title": "Shapez.io",
+  "playUrl": "https://store.steampowered.com/app/1318690/shapez/?utm_source=click&utm_campaign=gh&utm_medium=web",
+  "repo": "https://github.com/tobspr-games/shapez.io",
+  "reason": "Steam store page, duplicate of the playable demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "slash-out",
+  "title": "Slash Out",
+  "playUrl": "https://slash-out-topaz.vercel.app",
+  "repo": "https://github.com/Vulpy-Labs/slash-out",
+  "reason": "Phaser template demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "slopy-platform",
+  "title": "Sloped Platformer",
+  "playUrl": "https://atp-slopes.netlify.app",
+  "repo": "https://github.com/coderATP/slopy-platform",
+  "reason": "sample code for a platformer",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "socom-legacy",
+  "title": "SOCOM Legacy",
+  "playUrl": "https://socomlegacy.com",
+  "repo": "https://github.com/Scotho/socom-legacy",
+  "reason": "launcher, needs your own game disc",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "tang-soo-do",
+  "title": "Tang-Soo Do",
+  "playUrl": "https://spritulus.com/games/2",
+  "repo": "https://github.com/Spritulus/tang-soo-do",
+  "reason": "engine demo fighter",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "tbh-taskbar-hero-optimizer",
+  "title": "Tbh Taskbar Hero Optimizer",
+  "playUrl": "https://bordernufill8.github.io/tbh-taskbar-hero-optimizer",
+  "repo": "https://github.com/Bordernufill8/tbh-taskbar-hero-optimizer",
+  "reason": "Windows tool for another game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "tbh-taskbar-hero-tracker",
+  "title": "Tbh Taskbar Hero Tracker",
+  "playUrl": "https://nanopicollar.github.io/tbh-taskbar-hero-tracker",
+  "repo": "https://github.com/Nanopicollar/tbh-taskbar-hero-tracker",
+  "reason": "Windows tool for another game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "th08-web",
+  "title": "Touhou 8 in the Browser",
+  "playUrl": "https://th08-web.pages.dev",
+  "repo": "https://github.com/N0zoM1z0/th08-web",
+  "reason": "needs your own Touhou 8 data files",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "the-browsing-of-isaac",
+  "title": "The Browsing OF Isaac",
+  "playUrl": "https://tboi.online",
+  "repo": "https://github.com/chiikabu/the-browsing-of-isaac",
+  "reason": "recompiled commercial game, assets not open source",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "third-person-mc",
+  "title": "Third Person MC",
+  "playUrl": "https://third-person-mc.vercel.app",
+  "repo": "https://github.com/hexianWeb/Third-Person-MC",
+  "reason": "Vite template demo",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "tic-80",
+  "title": "TIC 80",
+  "playUrl": "https://tic80.com",
+  "repo": "https://github.com/nesbox/TIC-80",
+  "reason": "fantasy computer for making games",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "tinynedo",
+  "title": "TinyNeDO",
+  "playUrl": "https://wrong-nebula.github.io/tinyNeDO",
+  "repo": "https://github.com/wrong-nebula/tinyNeDO",
+  "reason": "WebGPU physics sandbox",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "tow-escape",
+  "title": "tow escape",
+  "playUrl": "https://diguifi.github.io/tow_escape",
+  "repo": "https://github.com/diguifi/tow_escape",
+  "reason": "page title is \"test\"",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "tres",
+  "title": "Tres",
+  "playUrl": "https://tresjs.org",
+  "repo": "https://github.com/Tresjs/tres",
+  "reason": "Vue/Three.js framework",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "trompe",
+  "title": "Trompe",
+  "playUrl": "https://patch.gg",
+  "repo": "https://github.com/patch-gg/trompe",
+  "reason": "level texturing tool",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "unity-mcp",
+  "title": "Unity Mcp",
+  "playUrl": "https://coplaydev.github.io/unity-mcp",
+  "repo": "https://github.com/CoplayDev/unity-mcp",
+  "reason": "MCP bridge for Unity",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "venom-board",
+  "title": "venom board",
+  "playUrl": "https://venomboard.com",
+  "repo": "https://github.com/1337VIPER/venom-board",
+  "reason": "planning board",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "wargamesplatform",
+  "title": "WargamesPlatform",
+  "playUrl": "https://www.wcewlug.org",
+  "repo": "https://github.com/AdityaAparadh/WargamesPlatform",
+  "reason": "event platform, no game",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "wasm4",
+  "title": "WASM-4",
+  "playUrl": "https://wasm4.org",
+  "repo": "https://github.com/aduros/wasm4",
+  "reason": "fantasy console",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "webassetstudio",
+  "title": "WebAssetStudio",
+  "playUrl": "https://webassetstudio.dumbserg.al",
+  "repo": "https://github.com/ashduino101/WebAssetStudio",
+  "reason": "asset bundle viewer",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "world-taste",
+  "title": "world taste",
+  "playUrl": "https://www.skills.sh/starknightt/world-taste",
+  "repo": "https://github.com/StarKnightt/world-taste",
+  "reason": "AI skill for 3D art direction",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "xip",
+  "title": "CubeForge",
+  "playUrl": "https://cubeforge.dev",
+  "repo": "https://github.com/1homsi/xip",
+  "reason": "game engine",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "yarnspinner",
+  "title": "Yarn Spinner",
+  "playUrl": "https://yarnspinner.dev",
+  "repo": "https://github.com/YarnSpinnerTool/YarnSpinner",
+  "reason": "dialogue system",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "zephyrjs",
+  "title": "ZephyrJS",
+  "playUrl": "https://zephyrjs.pages.dev",
+  "repo": "https://github.com/ZephyrStudio/ZephyrJS",
+  "reason": "game toolbox",
+  "removed": "2026-12-13"
  }
 ]

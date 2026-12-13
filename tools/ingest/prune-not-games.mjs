@@ -1,5 +1,9 @@
 // Remove pages that are not games from the catalogue.
 // Usage: node tools/ingest/prune-not-games.mjs --slugs=a,b,c [--dry]
+//        node tools/ingest/prune-not-games.mjs --reasons=file.json [--dry]
+//
+// With --reasons, the file holds one object per slug: `{ "slug": "x", "reason": "y" }`.
+// With --slugs, one reason covers them all.
 //
 // Every slug is removed from data/games.json, data/screens.json and CREDITS.md,
 // its card image moves to public/shots/.removed, and the removal is written to
@@ -9,7 +13,15 @@ import fs from 'node:fs';
 
 const DRY = process.argv.includes('--dry');
 const arg = process.argv.find((a) => a.startsWith('--slugs='));
-const slugs = new Set((arg?.slice('--slugs='.length) ?? '').split(',').map((s) => s.trim()).filter(Boolean));
+const REASONS_FILE = process.argv.find((a) => a.startsWith('--reasons='))?.slice('--reasons='.length);
+const reasonsArg = process.argv.find((a) => a.startsWith('--reasons='));
+const perSlug = new Map(REASONS_FILE
+  ? JSON.parse(fs.readFileSync(REASONS_FILE, 'utf8')).map((row) => [row.slug, row.reason])
+  : []);
+const slugs = new Set([
+  ...(arg?.slice('--slugs='.length) ?? '').split(',').map((s) => s.trim()).filter(Boolean),
+  ...perSlug.keys(),
+]);
 const REMOVED = 'tools/ingest/out/removed.json';
 const reason =
   (process.argv.find((a) => a.startsWith('--reason='))?.slice('--reason='.length) ??
@@ -48,7 +60,7 @@ if (!DRY) {
       title: game.title,
       playUrl: game.playUrl,
       repo: game.repo,
-      reason,
+      reason: perSlug.get(game.slug) ?? reason,
       removed: new Date().toISOString().slice(0, 10),
     });
   }

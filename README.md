@@ -1,15 +1,15 @@
 # GameHub
 
-A catalogue of **2,000 free, open-source games that run in a browser**. No account, no ads, no store pages. Every entry links to a real web build and to the public repository it comes from.
+A catalogue of **1,877 free, open-source games that run in a browser**. No account, no ads, no store pages. Every entry links to a real web build and to the public repository it comes from.
 
 **Play it: <https://opencodepers.github.io/gamehub/>**
 
-![The Discover page: 2,000 games, one tab](docs/screens/discover-1440.png)
+![The Discover page: 1,877 games, one tab](docs/screens/discover-1440.png)
 
 ## What is in it
 
-- **2,000 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
-- **1,217 of them have a real screenshot** of the play field. The other 783 cards show a designed cover, and the reason for each one is recorded in `data/screens.json`.
+- **1,877 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
+- **1,163 of them have a real screenshot** of the play field. The other 714 cards show a designed cover, and the reason for each one is recorded in `data/screens.json`.
 - **Search, filters, collections, a Library and a Wishlist.** The URL keeps the search, the filters and the sort, so a link can be shared.
 - **A page per game** with the pitch, the facts, the licence, the source and four games with similar tags.
 
@@ -21,21 +21,22 @@ A catalogue of **2,000 free, open-source games that run in a browser**. No accou
 
 | | |
 | --- | --- |
-| Games | 2,000 |
-| Genres | 8: Action 1,130 · Puzzle 262 · Platformer 145 · Simulation 131 · Strategy 118 · RPG 111 · Board & Cards 72 · Idle 31 |
+| Games | 1,877 |
+| Genres | 8: Action 1,048 · Puzzle 258 · Platformer 134 · Simulation 121 · Strategy 115 · RPG 102 · Board & Cards 70 · Idle 29 |
 | Collections | 11, each a rule over the data rather than a hand-written list |
-| Licences | 19 in use, listed below |
+| Licences | 20 in use, listed below |
 
 | Licence | Games | Licence | Games |
 | --- | ---: | --- | ---: |
-| MIT | 1,251 | CC0-1.0 | 21 |
-| GPL-3.0-only | 213 | Zlib | 5 |
-| ISC | 164 | BSD-2-Clause | 4 |
-| Apache-2.0 | 98 | LGPL-3.0-only | 2 |
-| AGPL-3.0-only | 86 | CC-BY-4.0 | 2 |
-| Unlicense | 60 | CC-BY-SA-3.0, CC-BY-SA-4.0 | 1 each |
-| GPL-2.0-only | 43 | AGPL-3.0-or-later, LGPL-2.1-only, NGPL | 1 each |
-| MPL-2.0, BSD-3-Clause | 23 each | | |
+| MIT | 1,199 | CC0-1.0 | 17 |
+| ISC | 172 | GPL-3.0-or-later | 12 |
+| GPL-3.0-only | 167 | Zlib | 5 |
+| Apache-2.0 | 79 | BSD-2-Clause | 4 |
+| AGPL-3.0-only | 60 | CC-BY-4.0 | 2 |
+| Unlicense | 55 | LGPL-3.0-only, GPL-2.0-or-later, LGPL-2.1-only, NGPL, CC-BY-SA-4.0 | 1 each |
+| GPL-2.0-only | 35 | | |
+| BSD-3-Clause, AGPL-3.0-or-later | 22 each | | |
+| MPL-2.0 | 21 | | |
 
 Every game keeps its own licence. GameHub only records it and links to the source.
 
@@ -46,9 +47,9 @@ Every game keeps its own licence. GameHub only records it and links to the sourc
 3. **Entry gate.** `add-harvested.mjs` takes a page only when it gives a real description, the repository states a licence, the play URL is https, and no other game shares its slug, name or play URL. It also refuses lists, editors, starter projects and other pages that are not games.
 4. **Picture pass.** `og-shots.mjs` reads the page's own `og:image`; `readme-shots.mjs` reads the images in the repository README. A logo, badge, social card, avatar or banner is refused, and so is anything under 300 px wide.
 5. **Cook.** Each kept picture becomes WebP at 1280 px wide, quality 82, in `public/shots/<slug>.webp`.
-6. **Audit.** `audit-live.mjs` fetches all 2,000 play pages again, `audit-recheck.mjs` retries the ones that failed, and `prune-audit.mjs` removes what no longer plays, with a written reason per entry. A pruned slug can never come back through a later top-up.
+6. **Audit.** `audit-live.mjs` fetches all 1,877 play pages again, `audit-recheck.mjs` retries the ones that failed, and `prune-audit.mjs` removes what no longer plays, with a written reason per entry. A pruned slug can never come back through a later top-up.
 
-Tests guard the bar: no duplicate play URL, slug or title, no game without a licence, no card picture narrower than 300 px, no title that reads like a list or a repository handle, and never fewer than 2,000 games.
+Tests guard the bar: no duplicate play URL, slug or title, no game without a licence, no card picture narrower than 300 px, no title that reads like a list or a repository handle, and never fewer than 1,850 games.
 
 ## Run it
 

@@ -215,11 +215,6 @@
     "reason": "play field visible"
   },
   {
-    "slug": "elemental-rts",
-    "status": "ok",
-    "reason": "play field visible"
-  },
-  {
     "slug": "elevatorsaga",
     "status": "ok",
     "reason": "play field visible"
@@ -261,11 +256,6 @@
   },
   {
     "slug": "flappy-bird-ai",
-    "status": "ok",
-    "reason": "play field visible"
-  },
-  {
-    "slug": "flare",
     "status": "ok",
     "reason": "play field visible"
   },
@@ -378,11 +368,6 @@
     "slug": "jazz",
     "status": "recaptured",
     "reason": "stick figure running on the yellow platform level"
-  },
-  {
-    "slug": "jazz2",
-    "status": "ok",
-    "reason": "side view with the character armed"
   },
   {
     "slug": "js-15-puzzle",
@@ -540,11 +525,6 @@
     "reason": "ascii dungeon map and inventory"
   },
   {
-    "slug": "nonogram",
-    "status": "ok",
-    "reason": "nonogram grid with clue numbers and filled cells"
-  },
-  {
     "slug": "ocean-drive",
     "status": "ok",
     "reason": "driving view with the press-to-drive prompt"
@@ -633,11 +613,6 @@
     "slug": "platformer-game",
     "status": "ok",
     "reason": "platform level with coins and blocks"
-  },
-  {
-    "slug": "platformgame",
-    "status": "ok",
-    "reason": "street scene with the player camera"
   },
   {
     "slug": "playstrategy",
@@ -780,19 +755,9 @@
     "reason": "breakout paddle and ball"
   },
   {
-    "slug": "slash-out",
-    "status": "ok",
-    "reason": "pixel cave level"
-  },
-  {
     "slug": "slaytheweb",
     "status": "recaptured",
     "reason": "battle scene with energy HUD and dialogue"
-  },
-  {
-    "slug": "slopy-platform",
-    "status": "ok",
-    "reason": "platform level with keys"
   },
   {
     "slug": "snack-hole-game",
@@ -1340,16 +1305,6 @@
     "reason": "loads forever"
   },
   {
-    "slug": "doom3",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "dragon-palm",
-    "status": "menu",
-    "reason": "loads forever"
-  },
-  {
     "slug": "dream-arcade",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -1383,11 +1338,6 @@
     "slug": "elusion-rpg",
     "status": "recaptured",
     "reason": "own browser capture"
-  },
-  {
-    "slug": "empire-at-war-browser-edition",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
   },
   {
     "slug": "esviji",
@@ -1470,11 +1420,6 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "godot-2d-platformer-demo",
-    "status": "recaptured",
-    "reason": "play field captured"
-  },
-  {
     "slug": "godot-roguelike-example",
     "status": "recaptured",
     "reason": "play field after a start click: inventory and minimap over the level"
@@ -1505,11 +1450,6 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "harmonist",
-    "status": "recaptured",
-    "reason": "own browser capture"
-  },
-  {
     "slug": "harvest-hollow",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -1538,11 +1478,6 @@
     "slug": "how-x-are-you",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "html5platformer",
-    "status": "menu",
-    "reason": "menuOnly"
   },
   {
     "slug": "hunt-shadow",
@@ -1660,11 +1595,6 @@
     "reason": "readme-shot"
   },
   {
-    "slug": "kinema",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
     "slug": "kings-valley-2",
     "status": "menu",
     "reason": "stays on a menu"
@@ -1743,11 +1673,6 @@
     "slug": "material-snake",
     "status": "recaptured",
     "reason": "play field after the menu pass"
-  },
-  {
-    "slug": "maxpayne-re",
-    "status": "recaptured",
-    "reason": "own browser capture"
   },
   {
     "slug": "mcd-rogue",
@@ -1835,11 +1760,6 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "nfshp2-web",
-    "status": "recaptured",
-    "reason": "own browser capture"
-  },
-  {
     "slug": "norman-the-necromancer",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -1848,11 +1768,6 @@
     "slug": "nova-lancer",
     "status": "recaptured",
     "reason": "readme-shot"
-  },
-  {
-    "slug": "nuedeck",
-    "status": "menu",
-    "reason": "stays on a menu"
   },
   {
     "slug": "oceanpop",
@@ -1895,11 +1810,6 @@
     "reason": "stays on a menu"
   },
   {
-    "slug": "opensro",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "openxcom",
     "status": "menu",
     "reason": "stays on a menu"
@@ -1923,11 +1833,6 @@
     "slug": "phaser-cat",
     "status": "recaptured",
     "reason": "play field after the start pass"
-  },
-  {
-    "slug": "piball",
-    "status": "menu",
-    "reason": "stays on a menu"
   },
   {
     "slug": "pip-web",
@@ -2130,11 +2035,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "socom-legacy",
-    "status": "menu",
-    "reason": "stays on a menu"
-  },
-  {
     "slug": "space-runner",
     "status": "menu",
     "reason": "stays on a menu"
@@ -2215,11 +2115,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "tang-soo-do",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "tether",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -2230,17 +2125,7 @@
     "reason": "own browser capture"
   },
   {
-    "slug": "th08-web",
-    "status": "recaptured",
-    "reason": "own browser capture"
-  },
-  {
     "slug": "the-lost-storm",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
-    "slug": "third-person-mc",
     "status": "recaptured",
     "reason": "readme-auto"
   },
@@ -4030,11 +3915,6 @@
     "reason": "play field after the start pass"
   },
   {
-    "slug": "pixi-breakout",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "counterfire",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -4213,11 +4093,6 @@
     "slug": "omega-glitch",
     "status": "placeholder",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "my-first-pong-game",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
   },
   {
     "slug": "deglitcher13k",
@@ -4640,11 +4515,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "firstgame",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "dawn-breaker",
     "status": "placeholder",
     "reason": "no usable frame"
@@ -4815,11 +4685,6 @@
     "reason": "play field after the start pass"
   },
   {
-    "slug": "tow-escape",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
     "slug": "ld44-stabman",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -4840,21 +4705,6 @@
     "reason": "play field after the start pass"
   },
   {
-    "slug": "ld38",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "ludum-dare-42",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
-  },
-  {
-    "slug": "ludumdare51",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "deliwar",
     "status": "placeholder",
     "reason": "no usable frame"
@@ -4863,11 +4713,6 @@
     "slug": "marvinc",
     "status": "recaptured",
     "reason": "play field after the start pass"
-  },
-  {
-    "slug": "ldjam49-unstable-island-farming",
-    "status": "recaptured",
-    "reason": "readme-auto"
   },
   {
     "slug": "tennis",
@@ -4880,29 +4725,14 @@
     "reason": "readme-shot"
   },
   {
-    "slug": "ld44",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "crab-escape",
     "status": "recaptured",
     "reason": "play field after the start pass"
   },
   {
-    "slug": "ludumdare45",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "ld48-sweet-dreams",
     "status": "recaptured",
     "reason": "play field after the start pass"
-  },
-  {
-    "slug": "ludum-dare-44",
-    "status": "placeholder",
-    "reason": "no usable frame"
   },
   {
     "slug": "coler",
@@ -4921,11 +4751,6 @@
   },
   {
     "slug": "cant-find-the-page",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "gamedevjs-2026-machines",
     "status": "placeholder",
     "reason": "no usable frame"
   },
@@ -5730,11 +5555,6 @@
     "reason": "play field after the start pass"
   },
   {
-    "slug": "the-browsing-of-isaac",
-    "status": "placeholder",
-    "reason": "tried4: readme auto pick was a menu, poster or a page"
-  },
-  {
     "slug": "minesweeper",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -5755,16 +5575,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "jka-web",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "jk2-web",
-    "status": "recaptured",
-    "reason": "capture-sheet"
-  },
-  {
     "slug": "crack-attack-web",
     "status": "recaptured",
     "reason": "readme-shot"
@@ -5783,11 +5593,6 @@
     "slug": "retrocycles-io",
     "status": "placeholder",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "pixel-atlas",
-    "status": "recaptured",
-    "reason": "readme-auto"
   },
   {
     "slug": "evozen",
@@ -5975,11 +5780,6 @@
     "reason": "play field after the start pass"
   },
   {
-    "slug": "b1t-5-gamejam",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "centrix",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -5998,11 +5798,6 @@
     "slug": "agent-8-ball",
     "status": "placeholder",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "arkai-games",
-    "status": "recaptured",
-    "reason": "play field after the start pass"
   },
   {
     "slug": "armor-alley",
@@ -6145,11 +5940,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "gameoff-2021",
-    "status": "placeholder",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "moon-dragoon",
     "status": "recaptured",
     "reason": "play field after the start pass"
@@ -6158,11 +5948,6 @@
     "slug": "antsy-alien-attack-pico",
     "status": "recaptured",
     "reason": "play field after the start pass"
-  },
-  {
-    "slug": "baixada-game-jam-game",
-    "status": "menu",
-    "reason": "picture was a page, editor or text screen"
   },
   {
     "slug": "cubes2",
@@ -7188,11 +6973,6 @@
     "slug": "rhythm-plus-music-game",
     "status": "ok",
     "reason": "page social image"
-  },
-  {
-    "slug": "dive",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "game-of-life",
@@ -8380,82 +8160,12 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "img2threejs",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "unity-mcp",
-    "status": "menu",
-    "reason": "readme image was not a game picture"
-  },
-  {
-    "slug": "awesome-gamedev-agent-skills",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "nakama",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "shapez-io",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "tic-80",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
-    "slug": "ohmygame",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
     "slug": "git-city",
     "status": "recaptured",
     "reason": "social image"
   },
   {
-    "slug": "godot-dialogue-manager",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "tres",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "online3dviewer",
-    "status": "menu",
-    "reason": "readme image was not a game picture"
-  },
-  {
-    "slug": "yarnspinner",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "godsvg",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "paint-board",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "arch",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "wasm4",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -8465,19 +8175,9 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "image-to-3dlab",
-    "status": "menu",
-    "reason": "readme image was not a game picture"
-  },
-  {
     "slug": "prehistoric-animal-museum",
     "status": "menu",
     "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "dethrace",
-    "status": "recaptured",
-    "reason": "social image"
   },
   {
     "slug": "openfootmanager",
@@ -8495,11 +8195,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "programming-language-benchmarks",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "design-patterns-javascript",
     "status": "menu",
     "reason": "no usable frame"
@@ -8510,34 +8205,14 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "tinynedo",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "droneworld",
     "status": "recaptured",
     "reason": "readme-auto"
   },
   {
-    "slug": "ai-game-art-pipeline-skill",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
     "slug": "chogan",
     "status": "menu",
     "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "world-taste",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "trompe",
-    "status": "recaptured",
-    "reason": "readme-auto"
   },
   {
     "slug": "youtd2",
@@ -8548,11 +8223,6 @@
     "slug": "gauguin",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "bitbybit",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "pillage-first-ask-questions-later",
@@ -8575,34 +8245,9 @@
     "reason": "page image was a logo, badge or text card"
   },
   {
-    "slug": "phaser-box2d",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "8800-simulator",
-    "status": "menu",
-    "reason": "readme image was not a game picture"
-  },
-  {
-    "slug": "remixvr",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
     "slug": "snake-game",
     "status": "menu",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "mixel-desktop",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "build-world",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "dose-response",
@@ -8665,22 +8310,7 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "melvor-idle-2-save-manager",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "react-connections-game",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "tbh-taskbar-hero-optimizer",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "tbh-taskbar-hero-tracker",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -8730,22 +8360,12 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "webassetstudio",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "flock",
     "status": "recaptured",
     "reason": "readme-auto"
   },
   {
     "slug": "sum-zero",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "aigeneratedgame",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -8758,11 +8378,6 @@
     "slug": "pcbart-eagle",
     "status": "menu",
     "reason": "page image was a logo, badge or text card"
-  },
-  {
-    "slug": "bunnymuralhelper",
-    "status": "recaptured",
-    "reason": "social image"
   },
   {
     "slug": "towerdefense",
@@ -8795,19 +8410,9 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "ak-archive",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "snowball2",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "3d-car-viewer",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "rock-paper-scissors-3d",
@@ -8890,11 +8495,6 @@
     "reason": "page image was a logo, badge or text card"
   },
   {
-    "slug": "godot-servo",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "poliguard",
     "status": "menu",
     "reason": "no usable frame"
@@ -8910,19 +8510,9 @@
     "reason": "social image"
   },
   {
-    "slug": "project-000-751",
-    "status": "menu",
-    "reason": "picture was a page, editor or text screen"
-  },
-  {
     "slug": "velocityio",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "xip",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "impact",
@@ -8941,11 +8531,6 @@
   },
   {
     "slug": "zigzag",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "zephyrjs",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -9015,11 +8600,6 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "javascript-projects-beginners",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "tootsville-org",
     "status": "menu",
     "reason": "no usable frame"
@@ -9075,11 +8655,6 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "venom-board",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
     "slug": "worldfolk",
     "status": "menu",
     "reason": "no usable frame"
@@ -9115,11 +8690,6 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "neon-pulse",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "pixel-fortress",
     "status": "recaptured",
     "reason": "social image"
@@ -9131,11 +8701,6 @@
   },
   {
     "slug": "sceneforge",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "farmswecha",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -9170,16 +8735,6 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "games-on-web-2023",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "genesis-jump",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
     "slug": "gravolve",
     "status": "menu",
     "reason": "no usable frame"
@@ -9190,27 +8745,7 @@
     "reason": "page image was a logo, badge or text card"
   },
   {
-    "slug": "nasa-app",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "neo-museum",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "notbot",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "online-games",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "opengamehub",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -9218,11 +8753,6 @@
     "slug": "plant-watering-game",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "pusher-websocket-godot",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "pvz",
@@ -9245,17 +8775,7 @@
     "reason": "page image was a logo, badge or text card"
   },
   {
-    "slug": "wargamesplatform",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "xiu-xian-game",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "3d-into-space",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -9283,11 +8803,6 @@
     "slug": "ballistic",
     "status": "recaptured",
     "reason": "play field captured"
-  },
-  {
-    "slug": "blender-asl-cheremes-public",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "browser-sim-tower",
@@ -9320,11 +8835,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "funlink",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "leltargame",
     "status": "menu",
     "reason": "no usable frame"
@@ -9335,19 +8845,9 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "ludumdare50",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
     "slug": "memory",
     "status": "menu",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "mirage",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "music-video-games",
@@ -9405,19 +8905,9 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "ares",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "asteroid-game",
     "status": "recaptured",
     "reason": "readme-auto"
-  },
-  {
-    "slug": "asylamba-game",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "aurora",
@@ -9455,11 +8945,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "blk-game",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "bobby",
     "status": "menu",
     "reason": "no usable frame"
@@ -9475,19 +8960,9 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "canvas-game",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "capture-the-deck",
     "status": "menu",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "carve-sim",
-    "status": "menu",
-    "reason": "readme image was not a game picture"
   },
   {
     "slug": "castle-of-the-winds-in-elm",
@@ -9525,11 +9000,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "cocos",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
     "slug": "coffee-snake",
     "status": "menu",
     "reason": "no usable frame"
@@ -9548,11 +9018,6 @@
     "slug": "crazy-8s",
     "status": "menu",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "cubyz",
-    "status": "recaptured",
-    "reason": "readme-auto"
   },
   {
     "slug": "danoniplus",
@@ -9620,16 +9085,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "game-dna",
-    "status": "recaptured",
-    "reason": "social image"
-  },
-  {
-    "slug": "game-off-2026",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "garden-guard",
     "status": "menu",
     "reason": "no usable frame"
@@ -9643,11 +9098,6 @@
     "slug": "glidiebirdie",
     "status": "menu",
     "reason": "no usable frame"
-  },
-  {
-    "slug": "glitchless",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
   },
   {
     "slug": "grandma-gta",
@@ -9670,11 +9120,6 @@
     "reason": "readme-auto"
   },
   {
-    "slug": "insect-world",
-    "status": "menu",
-    "reason": "page image was a logo, badge or text card"
-  },
-  {
     "slug": "invaders-game",
     "status": "recaptured",
     "reason": "readme-auto"
@@ -9683,11 +9128,6 @@
     "slug": "isowords",
     "status": "menu",
     "reason": "readme image was not a game picture"
-  },
-  {
-    "slug": "jambrain",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "javascript-rock-paper-scissors",
@@ -9725,19 +9165,9 @@
     "reason": "page image was a logo, badge or text card"
   },
   {
-    "slug": "ld46",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "lelion",
     "status": "recaptured",
     "reason": "play field captured"
-  },
-  {
-    "slug": "linuxgsm",
-    "status": "menu",
-    "reason": "no usable frame"
   },
   {
     "slug": "lockedworld",
@@ -9755,31 +9185,6 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "ludumdare46",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "ludumdare47",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "ludumdare48",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "ludumdare49",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "ludumdare52",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "lumina",
     "status": "menu",
     "reason": "no usable frame"
@@ -9791,11 +9196,6 @@
   },
   {
     "slug": "mahjong",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "mcp-arcade-cabinets",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -9820,22 +9220,12 @@
     "reason": "no usable frame"
   },
   {
-    "slug": "node",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
     "slug": "ns-shaft",
     "status": "recaptured",
     "reason": "play field captured"
   },
   {
     "slug": "o-o",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "omf-2097-remastered",
     "status": "menu",
     "reason": "no usable frame"
   },
@@ -9911,11 +9301,6 @@
   },
   {
     "slug": "pokemon-survivors",
-    "status": "menu",
-    "reason": "no usable frame"
-  },
-  {
-    "slug": "pond",
     "status": "menu",
     "reason": "no usable frame"
   },

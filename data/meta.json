@@ -1,47 +1,55 @@
 {
- "total": 2000,
- "real": 1199,
+ "total": 1877,
+ "real": 1163,
  "slice": 60,
  "licences": [
   [
    "MIT",
-   1251
-  ],
-  [
-   "GPL-3.0-only",
-   213
+   1199
   ],
   [
    "ISC",
-   164
+   172
+  ],
+  [
+   "GPL-3.0-only",
+   167
   ],
   [
    "Apache-2.0",
-   98
+   79
   ],
   [
    "AGPL-3.0-only",
-   86
-  ],
-  [
-   "Unlicense",
    60
   ],
   [
-   "GPL-2.0-only",
-   43
+   "Unlicense",
+   55
   ],
   [
-   "MPL-2.0",
-   23
+   "GPL-2.0-only",
+   35
   ],
   [
    "BSD-3-Clause",
-   23
+   22
+  ],
+  [
+   "AGPL-3.0-or-later",
+   22
+  ],
+  [
+   "MPL-2.0",
+   21
   ],
   [
    "CC0-1.0",
-   21
+   17
+  ],
+  [
+   "GPL-3.0-or-later",
+   12
   ],
   [
    "Zlib",
@@ -52,19 +60,15 @@
    4
   ],
   [
-   "LGPL-3.0-only",
-   2
-  ],
-  [
    "CC-BY-4.0",
    2
   ],
   [
-   "CC-BY-SA-3.0",
+   "LGPL-3.0-only",
    1
   ],
   [
-   "AGPL-3.0-or-later",
+   "GPL-2.0-or-later",
    1
   ],
   [
