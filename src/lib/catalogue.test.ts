@@ -37,6 +37,10 @@ const LICENCES = new Set([
   'Unlicense',
   'CC0-1.0',
   'CC-BY-SA-3.0',
+  // The Internet Archive states these three for its browser games.
+  'CC-BY-4.0',
+  'CC-BY-SA-4.0',
+  'CC-PDM-1.0',
   'NGPL',
   'GPL-2.0-only',
   'GPL-3.0-only',
