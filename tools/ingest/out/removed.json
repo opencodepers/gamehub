@@ -214,5 +214,21 @@
   "repo": "https://github.com/Christopher-Hayes/fractal_visuals_prototype",
   "reason": "not a game: a fractal data visualiser",
   "removed": "2026-12-13"
+ },
+ {
+  "slug": "dodgeball",
+  "title": "Dodgeball",
+  "playUrl": "https://kkkescape.netlify.app",
+  "repo": "https://github.com/tahlilma/dodgeball",
+  "reason": "theme not suitable for the catalogue",
+  "removed": "2026-12-13"
+ },
+ {
+  "slug": "humwin-darbold",
+  "title": "Humwin & Darbold",
+  "playUrl": "https://play.js13kgames.com/humwin-darbold",
+  "repo": "https://github.com/js13kGames/humwin-darbold",
+  "reason": "duplicate of humwinanddarbold",
+  "removed": "2026-12-13"
  }
 ]

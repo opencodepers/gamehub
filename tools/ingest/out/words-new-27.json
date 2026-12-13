@@ -1,0 +1,131 @@
+[
+ {
+  "slug": "back-to-the-80s",
+  "pitch": "Steer with WASD to dodge the rocks and catch the blue orbs for a psychedelic bonus. Built as a 13 kilobyte entry for js13kGames 2019.",
+  "tags": ["arcade", "dodging", "psychedelic"]
+ },
+ {
+  "slug": "back-to-the-stars",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "backbeat",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "backout",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "backspace-return-to-planet-figadore",
+  "pitch": "Play Jade, whose brother Fred was kidnapped by the Reguliths on planet Figadore. Race to take the planet back and stop the aliens spreading an infection.",
+  "tags": ["action", "aliens", "rescue", "story"],
+  "description": "Play as Jade, whose brother Fred was kidnapped by the Reguliths. They fled to planet Figadore after light-jumping away from Earth, and you must take the planet back before they spread a deadly infection. A js13kGames 2019 entry on the theme back."
+ },
+ {
+  "slug": "backstabber-hero",
+  "pitch": "Follow the story of a mysterious backstabber hero in a role-playing game squeezed into 13 kilobytes. The 2019 jam theme was back, and that gave the idea.",
+  "tags": ["rpg", "story", "solo"]
+ },
+ {
+  "slug": "backstreetsback",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "big-fish",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "bit-back-in-time",
+  "pitch": "Explore a raycast maze made of chunky blocks and rewind time when a move goes wrong. The renderer splits its work across web workers for speed.",
+  "tags": ["raycasting", "maze", "rewind", "first-person"]
+ },
+ {
+  "slug": "bounce-back",
+  "pitch": "Throw a boomerang, dash to dodge and clear ten levels of KilledByAPixel's roguelite. A shop, a boss and a speed run mode wait at the end.",
+  "tags": ["boomerang", "roguelite", "arena", "arcade"],
+  "description": "Throw a boomerang that flies back to you, boost to stay safe and work through ten levels of a roguelite by Frank Force. Gems you earn and your best level are saved, there is a shop for items, and winning unlocks a speed run mode."
+ },
+ {
+  "slug": "cant-get-back",
+  "pitch": "Activate the generators in order to climb out of a trippy world that keeps changing and hunting you. Dodge the rotating square enemies and grab medkits.",
+  "tags": ["puzzle", "trippy", "dodging", "power-ups"],
+  "description": "Escape a trippy world that keeps changing and hunting you. Find and activate the generators in order to level up, dodge the rotating red-outlined enemies, and use the medkit, totem and speed power-ups when the going gets rough."
+ },
+ {
+  "slug": "cube-wars",
+  "pitch": "Shoot waves of cube enemies in a top-down arena, in the spirit of the Boxhead zombie games. Move, aim and clear each wave before the next.",
+  "tags": ["shooter", "waves", "arena", "twin-stick"]
+ },
+ {
+  "slug": "do-not-look-back",
+  "pitch": "A WebXR shoot-out built for js13kGames 2019, where the theme was back. It plays in the browser and in a headset.",
+  "tags": ["webxr", "western", "shooter"]
+ },
+ {
+  "slug": "fall-back-hero",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fat-kids-on-trampoline",
+  "pitch": "Bounce a kid from one trampoline to the next and see how high the climb goes. A little side-view platformer made for the js13k jam.",
+  "tags": ["bounce", "platformer", "jumping"]
+ },
+ {
+  "slug": "fight-back",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fillabyrinth",
+  "pitch": "Colour in the cells of a labyrinth until the grid is full. The author calls it a game about birth, death and everything in between.",
+  "tags": ["puzzle", "grid", "colour"]
+ },
+ {
+  "slug": "find-the-changed-back",
+  "pitch": "Enter a VR room and watch the spheres. One changes colour for ten seconds, so pick it out and take the true or false answer.",
+  "tags": ["vr", "observation", "puzzle"],
+  "description": "A WebXR memory test for js13kGames 2019. Step into VR, start the round, and watch the spheres: one changes colour for ten seconds before you pick it out and the game tells you true or false. The changed sphere is picked at random each round."
+ },
+ {
+  "slug": "flappy-bird-ai",
+  "pitch": "Fly a bird through the pipes, or sit back and watch a neural network learn the game. The bird's brain runs on a genetic algorithm.",
+  "tags": ["flappy", "ai", "arcade", "one-button"]
+ },
+ {
+  "slug": "fortify",
+  "pitch": "Build walls and blocks around a teddy bear to keep it safe from harm. Made for the 2019 Global Game Jam, where the theme was what home means to you.",
+  "tags": ["puzzle", "defence", "blocks", "teddy"]
+ },
+ {
+  "slug": "fractured-flicks",
+  "pitch": "Put a video back together as a jigsaw puzzle: tap a piece to turn it, then drag it into place. The picture you rebuild keeps moving.",
+  "tags": ["jigsaw", "puzzle", "video", "open source"]
+ },
+ {
+  "slug": "generic-space-shooter",
+  "pitch": "Shoot your way up a scrolling space level in a top-down shooter. The author wrote it for a university assignment in 2014, canvas and engine included.",
+  "tags": ["shooter", "space", "scrolling", "arcade", "open source"]
+ },
+ {
+  "slug": "get-back-up",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "go-back-and-do-it-again",
+  "pitch": "A WebXR corridor that runs on desktop, phone, tablet or headset. It was built to test how far the WebXR API had come in 2019.",
+  "tags": ["webxr", "first-person", "corridor"]
+ },
+ {
+  "slug": "isocity",
+  "pitch": "Place roads, houses and trees on an isometric grid until your tiny town looks right. There is no budget, no goal and no simulation, just building.",
+  "tags": ["city-builder", "isometric", "sandbox"]
+ }
+]

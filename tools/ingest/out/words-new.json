@@ -1,254 +1,132 @@
 [
  {
-  "slug": "starshmup",
-  "pitch": "A minimalistic 2D shoot 'em up in space. A 2021 js13kGames entry by Alfi Sumadi, open source under MIT.",
-  "tags": [
-   "shooter",
-   "space",
-   "arcade"
-  ]
+  "slug": "convo-irl",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "stella-proelium",
-  "pitch": "Your home planet has been taken over and is being held hostage. A 2021 js13kGames action entry by Jared York.",
-  "tags": [
-   "action",
-   "space",
-   "sci-fi"
-  ]
+  "slug": "domination",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "subspace-zero",
-  "pitch": "Fly a ship through a generated space arena and fight bots or other players. An isometric shooter with hand drawn pixel art, made for js13kGames 2021.",
-  "tags": [
-   "isometric",
-   "shooter",
-   "space",
-   "pixel"
-  ],
-  "description": "An isometric space shooter for js13kGames 2021. You drop into a generated arena and fight bots or other players, with pixel art drawn for the entry."
+  "slug": "eaaito",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "taileater",
-  "pitch": "Eat your own tail in the right order to clear each board. A grid puzzle written in Rust with the Bevy engine.",
-  "tags": [
-   "puzzle",
-   "grid",
-   "snake",
-   "rust"
-  ]
+  "slug": "faraday-cage-rampage",
+  "pitch": "Play a hermit who wants every phone mast offline. Zap drones with the charge on your tin foil hat, then gather 10 scraps and cage each antenna.",
+  "tags": ["bullet-hell", "hermit", "antennas", "top-down"],
+  "description": "A bullet hell game about a hermit who takes telecommunication antennas offline. Charge your tin foil hat by destroying drones, collect ten scraps and build a faraday cage around each mast. All the art was drawn pixel by pixel in a text editor."
  },
  {
-  "slug": "tether",
-  "pitch": "Swing a ball on a tether to wreck the enemies in each level. Let an enemy touch your ball and you are gone. Built for phones as a web app.",
-  "tags": [
-   "destruction",
-   "physics",
-   "arcade",
-   "mobile"
-  ]
+  "slug": "fknight",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "tir",
-  "pitch": "Fly a probe across a randomly generated star map and scan what you find. A slow, quiet journey to spread the memory of a lost Earth.",
-  "tags": [
-   "space",
-   "exploration",
-   "probe",
-   "atmospheric"
-  ],
-  "description": "A js13kGames 2021 entry about patience and loneliness. You steer a probe across a randomly generated map, scanning celestial bodies; crossing it takes hours without upgrades."
+  "slug": "friendly-alien",
+  "pitch": "Fly a friendly alien through an asteroid field to reach the satellite. A short run made for the 2018 theme offline.",
+  "tags": ["asteroids", "alien", "space", "dodging"],
+  "description": "You are an alien who has to reach the satellite, with asteroids in the way. Made for js13kGames 2018, whose theme was offline, with Kontra.js for the game loop and sprites."
  },
  {
-  "slug": "traveler-of-the-light",
-  "pitch": "Carry a lantern through dark ruins and keep your light alive. A short demo of an atmospheric platformer, released with its full source.",
-  "tags": [
-   "atmospheric",
-   "lantern",
-   "adventure",
-   "demo"
-  ]
+  "slug": "gib",
+  "pitch": "Start a tiny Metroidvania with none of Gib's abilities online: no jump, no shot. Collect the items that switch each one back on, then drill the bricks.",
+  "tags": ["metroidvania", "platformer", "abilities", "exploration"],
+  "description": "Gib's systems went offline, so he starts with no jump, no shot and no way through. Collect the items that bring each ability back online, watch for hazards, and drill through bricks when you push against them."
  },
  {
-  "slug": "two-ships-passing-in-the-night",
-  "pitch": "Pilot a small ship past a dark hull in the night. A js13kGames 2021 entry with a thin marker to steer by.",
-  "tags": [
-   "space",
-   "flight",
-   "stealth",
-   "dark"
-  ]
+  "slug": "goblin-tower-13k",
+  "pitch": "Jump a goblin sorcerer as high as you can up a tower, Icy Tower style. Each stretch of the climb crosses another world, from fire to dragon.",
+  "tags": ["platformer", "climbing", "pixel", "goblins"],
+  "description": "An Icy Tower and Xjump clone with 8 bit pixel art, where the goal is simply to get as high as possible. The goblin sorcerer climbs through the worlds of fire, water, earth, life, death and dragon, meeting characters from the Steem Monsters card game."
  },
  {
-  "slug": "vaid",
-  "pitch": "Move forward with W and turn with A and D. A js13kGames 2021 entry that builds its level with a modified world generator.",
-  "tags": [
-   "3d",
-   "exploration",
-   "procedural"
-  ]
+  "slug": "hans-fixes-the-internet",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "vegananagame",
-  "pitch": "Run and jump as a vegan banana, eating fruit to raise your score. Purple mushrooms poison you and every missed fruit costs points.",
-  "tags": [
-   "platformer",
-   "banana",
-   "fruit",
-   "score",
-   "mobile"
-  ]
+  "slug": "horse-racing-game-javascript",
+  "pitch": "Back a horse, then watch the field run the dirt track. Each runner has its own attributes, so the same race does not play out twice.",
+  "tags": ["racing", "horses", "betting", "simulation"]
  },
  {
-  "slug": "yknytt",
-  "pitch": "Explore levels made for Knytt Stories in an open source rebuild of the game. Jump and climb your way through, in the browser or as a download.",
-  "tags": [
-   "knytt",
-   "platformer",
-   "exploration"
-  ]
+  "slug": "hoverla",
+  "pitch": "Climb one mountain to the peak using only your mouse or a finger. No friends, no signal and no help: just you and the mountain.",
+  "tags": ["climbing", "adventure", "mountain", "mouse-only"]
  },
  {
-  "slug": "youre-the-os",
-  "pitch": "Manage processes, memory and I/O as the operating system of a computer. Leave a process idle too long and the impatient user reboots you.",
-  "tags": [
-   "puzzle",
-   "systems",
-   "processes",
-   "operating-system"
-  ]
+  "slug": "invoke-the-code",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "zigzagoon-overdrive-tower-defense",
-  "pitch": "Build towers and hold the line against waves of enemies. A js13kGames 2021 tower defence entry by Alexey Kalmakov.",
-  "tags": [
-   "tower-defence",
-   "strategy",
-   "waves"
-  ]
+  "slug": "keep-online",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "a0a",
-  "pitch": "An arena shooter drawn from above, with a gun and a dash. A js13kGames 2020 entry that fits in a few kilobytes.",
-  "tags": [
-   "arena",
-   "shooter",
-   "top-down",
-   "dash"
-  ]
+  "slug": "keep-them-off-the-line",
+  "pitch": "Keep zombies off the red line in a defence game built for VR. Each wave places them somewhere new, so you cannot hold one spot and wait.",
+  "tags": ["vr", "defence", "zombies", "waves"]
  },
  {
-  "slug": "adoom",
-  "pitch": "Walk the streets of Amsterdam with a gun in a WebGL clone of Amsterdoom. The levels follow the original Davilex shooter.",
-  "tags": [
-   "fps",
-   "webgl",
-   "remake",
-   "shooter",
-   "amsterdam"
-  ]
+  "slug": "kristal-quest",
+  "pitch": "Marooned on a planet, collect the crystals that power your ship while hostile life forms patrol. A Phaser 3 demo with 99 levels of slimes and ledges.",
+  "tags": ["platformer", "crystals", "aliens", "levels"]
  },
  {
-  "slug": "and-then-it-was-gone",
-  "pitch": "Jump across platforms that crumble behind you and reach the pillars that hold. A 2D platformer with two levels and a short outro.",
-  "tags": [
-   "platformer",
-   "jumping",
-   "checkpoints",
-   "404"
-  ],
-  "description": "A js13kGames 2020 entry on the theme 404. The ground you touch crumbles behind you, and only the sturdy pillars are safe to return to."
+  "slug": "lasergrid",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "another-day-at-the-website-factory",
-  "pitch": "Run and jump through a factory that builds web pages, past HTML crates and robot workers. A js13kGames 2020 platformer.",
-  "tags": [
-   "platformer",
-   "factory",
-   "robots",
-   "404"
-  ]
+  "slug": "ld42-game",
+  "pitch": "Shove your rival into the abyss before the floor runs out. An arena brawler made in 48 hours for Ludum Dare 42.",
+  "tags": ["arena", "brawler", "pushing", "platform"]
  },
  {
-  "slug": "area-404-signal-not-found",
-  "pitch": "Walk through a dark room and find the signal. A js13kGames 2020 entry built with three.js and made with WebXR in mind.",
-  "tags": [
-   "exploration",
-   "signal",
-   "three.js",
-   "webxr"
-  ]
+  "slug": "linkup",
+  "pitch": "Clear a full board of tiles by joining two of the same with a path of three turns or fewer. A Chinese link-up board, also called lianliankan.",
+  "tags": ["puzzle", "tiles", "matching", "lianliankan"]
  },
  {
-  "slug": "big2small",
-  "pitch": "Shrink and grow your way through puzzles on a top-down adventure map. A homebrew Game Boy and Game Boy Color game, played here in an emulator.",
-  "tags": [
-   "puzzle",
-   "gameboy",
-   "homebrew",
-   "adventure"
-  ]
+  "slug": "network-hell",
+  "pitch": "Play a web request trying to reach the outside world by climbing the OSI stack. Pick up packets on the way, and finish fast to keep your multiplier.",
+  "tags": ["maze", "networking", "packets", "speedrun"]
  },
  {
-  "slug": "bolos-the-dog",
-  "pitch": "Guide Bolos the dog across a green field and get to the far edge. A js13kGames 2020 entry by Artur Augusto.",
-  "tags": [
-   "dog",
-   "field",
-   "arcade"
-  ]
+  "slug": "off-line",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "bubbleverse",
-  "pitch": "Grow bubbles in a tiny universe, collect them for cash and buy upgrades. An incremental game still in development, with a small galaxy to fill.",
-  "tags": [
-   "incremental",
-   "idle",
-   "bubbles",
-   "space"
-  ],
-  "description": "Bubbleverse grows bubbles in a tiny universe for you to collect and sell. The cash buys upgrades, and the author plans to take it further into idle game ground."
+  "slug": "offline-paradise",
+  "pitch": "Jump a platformer through a world that went grey and dangerous after it went offline. The repo also ships the level editor the author used to build it.",
+  "tags": ["platformer", "level-editor", "monochrome", "exploration"]
  },
  {
-  "slug": "cardice",
-  "pitch": "A roguelike deck building game made for js13kGames 2020 by Jonathan Vallet. Open source, and small enough to fit in thirteen kilobytes.",
-  "tags": [
-   "roguelike",
-   "deck-building",
-   "cards"
-  ]
+  "slug": "offline-race",
+  "pitch": "Race a rival to be the first back online. A multiplayer entry about two people fighting over one connection.",
+  "tags": ["racing", "multiplayer", "versus", "connection"],
+  "description": "A multiplayer race where the prize is a working connection. One of the js13kGames 2018 entries on the theme offline."
  },
  {
-  "slug": "dark-light",
-  "pitch": "Venture into a dark dungeon with a lamp to rescue your captured lover. Four generated floors of stealth survival, with shops and upgrades to find.",
-  "tags": [
-   "roguelike",
-   "stealth",
-   "dungeon",
-   "third-person",
-   "survival"
-  ],
-  "description": "A stealth dungeon crawler made in plain JavaScript for js13kGames 2020. You carry a lamp through four generated floors of enemies, hidden shops and upgrades to rescue your lover."
+  "slug": "phaser3-simple-rpg",
+  "pitch": "Walk a Tiled map as a small character in a Phaser 3 and TypeScript demo. The author built it as a learning exercise, so the code is as much the point.",
+  "tags": ["rpg", "tilemap", "phaser", "learning"]
  },
  {
-  "slug": "darkstone",
-  "pitch": "Play Darkstone in the browser through a WebGL reimplementation of the action role-playing game. The author keeps a live build on GitHub Pages.",
-  "tags": [
-   "rpg",
-   "webgl",
-   "dungeon",
-   "remake"
-  ]
+  "slug": "pillar-valley",
+  "pitch": "No description from the author yet.",
+  "tags": []
  },
  {
-  "slug": "dewdrop-farm",
-  "pitch": "Buy seeds, till the soil, water the crops and sell the harvest for profit. Seasons pass, tools improve and a cow needs feeding on your farm.",
-  "tags": [
-   "farming",
-   "economy",
-   "seasons",
-   "animals"
-  ],
-  "description": "A farm game built for js13kGames 2020. Buy seeds, till and water the plots, harvest and sell, then spend the profit on tools, a cow and a bigger farm."
+  "slug": "platformgame",
+  "pitch": "Play the Wizard, protector of Christchurch, as earthquakes tear the city open. Fight through liquefaction, dodge zombies and collect coins for lives.",
+  "tags": ["platformer", "earthquakes", "zombies", "coins"]
  }
 ]

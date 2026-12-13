@@ -204,16 +204,15 @@
   "slug": "a0a",
   "title": "A0A",
   "repo": "https://github.com/js13kGames/a0a",
-  "pitch": "A top-down arena shooter in a few kilobytes.",
+  "pitch": "An arena shooter drawn from above, with a gun and a dash. A js13kGames 2020 entry that fits in a few kilobytes.",
   "description": "Made for js13k 2020, A0A drops you into a room of enemies with a dash and a gun. Short rounds, tight controls, a small canvas.",
   "tags": [
    "arena",
    "shooter",
-   "top down",
-   "js13k"
+   "top-down",
+   "dash"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -238,7 +237,7 @@
   "slug": "absorbed",
   "title": "Absorbed",
   "repo": "https://github.com/js13kGames/absorbed",
-  "pitch": "Absorb glowing rings while drifting through deep space.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames 2021 space game: steer a small craft through rings and orbs in a starfield.",
   "tags": [
    "space",
@@ -328,22 +327,6 @@
    "js13k",
    "2014",
    "solo"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "adoom",
-  "title": "Amsterdoom Web",
-  "repo": "https://github.com/Game3DEE/adoom",
-  "pitch": "Shoot your way through a WebGL remake of Amsterdoom.",
-  "description": "A browser remake of Davilex Games' Amsterdoom, rebuilt in WebGL with the original levels as the model.",
-  "tags": [
-   "shooter",
-   "webgl",
-   "remake",
-   "first-person"
   ],
   "why": [
    "short pitch"
@@ -466,23 +449,6 @@
   ]
  },
  {
-  "slug": "airspace-alpha-zulu",
-  "title": "airspace-alpha-zulu",
-  "repo": "https://github.com/js13kGames/airspace-alpha-zulu",
-  "pitch": "airspace-alpha-zulu is a 13 kB js13kGames 2021 entry by @picosonic.",
-  "description": "A 13 kB js13kGames 2021 entry by @picosonic. It opens on a menu; press the start control to play.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2021",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
-  ]
- },
- {
   "slug": "alien-spaceship",
   "title": "Alien Spaceship",
   "repo": "https://github.com/js13kGames/alien-spaceship",
@@ -601,23 +567,6 @@
   ]
  },
  {
-  "slug": "and-then-it-was-gone",
-  "title": "and-then-it-was-gone",
-  "repo": "https://github.com/js13kGames/and-then-it-was-gone",
-  "pitch": "and-then-it-was-gone is a 13 kB js13kGames 2020 entry by @sebadorn.",
-  "description": "A 13 kB js13kGames 2020 entry by @sebadorn. It opens on a menu; press the start control to play.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2020",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
-  ]
- },
- {
   "slug": "angband",
   "title": "Angband",
   "repo": "https://github.com/angband/angband",
@@ -665,22 +614,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "another-day-at-the-website-factory",
-  "title": "Another Day at the Website Factory",
-  "repo": "https://github.com/js13kGames/another-day-at-the-website-factory",
-  "pitch": "Run and jump through a factory that builds web pages.",
-  "description": "A js13kGames 2020 game set inside a website factory, with HTML crates and robot workers.",
-  "tags": [
-   "factory",
-   "web",
-   "robots",
-   "jam"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -762,23 +695,6 @@
   ],
   "why": [
    "short pitch"
-  ]
- },
- {
-  "slug": "area-404-signal-not-found",
-  "title": "area-404-signal-not-found",
-  "repo": "https://github.com/js13kGames/area-404-signal-not-found",
-  "pitch": "Walk a dark room and find the signal.",
-  "description": "A 13 kB js13kGames 2020 entry by @rhmoller. It runs in the browser from the jam play page.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2020",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
   ]
  },
  {
@@ -903,7 +819,7 @@
   "slug": "astroach",
   "title": "Astroach",
   "repo": "https://github.com/Shubidumdu/astroach-13kjs",
-  "pitch": "“Astroach” is a speedy action game in which you fight on 4x4 tiles",
+  "pitch": "No description from the author yet.",
   "description": "“Astroach” is a speedy action game in which you fight on 4x4 tiles. js13kGames 2021, by Won Gyo Seo. Open source under ISC.",
   "tags": [
    "action",
@@ -1378,22 +1294,6 @@
   ]
  },
  {
-  "slug": "baixada-game-jam-game",
-  "title": "Baixada Game Jam Game",
-  "repo": "https://github.com/Andre-LA/baixada-game-jam-game",
-  "pitch": "Game made for Baixada Game Jam, written in Nelua using Raylib",
-  "description": "Game made for Baixada Game Jam, written in Nelua using Raylib. Open source under MPL-2.0, with a browser build from its own repository.",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
-  ]
- },
- {
   "slug": "barbenheim-13",
   "title": "Barbenheim 13",
   "repo": "https://github.com/js13kGames/barbenheim-13",
@@ -1583,22 +1483,6 @@
    "action",
    "short",
    "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "big2small",
-  "title": "Big 2 Small",
-  "repo": "https://github.com/mdsteele/big2small",
-  "pitch": "Shrink and grow through a Game Boy puzzle adventure.",
-  "description": "A Game Boy puzzle game with a top-down adventure map, played in the browser through an emulator.",
-  "tags": [
-   "gameboy",
-   "retro",
-   "adventure",
-   "emulator"
   ],
   "why": [
    "short pitch"
@@ -1807,22 +1691,6 @@
   ]
  },
  {
-  "slug": "black-hole-square",
-  "title": "Black Hole Square",
-  "repo": "https://github.com/Quinten/black-hole-square",
-  "pitch": "Move a square around a black hole that pulls it in.",
-  "description": "A puzzle game made for js13k 2021. Gravity is the obstacle: steer the square past the hole without falling in.",
-  "tags": [
-   "gravity",
-   "puzzle",
-   "minimal",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "blackcathacker",
   "title": "Blackcathacker",
   "repo": "https://github.com/js13kGames/blackcathacker",
@@ -1894,7 +1762,7 @@
   "slug": "blinker",
   "title": "Blinker",
   "repo": "https://github.com/ClassicalJo/blinker13",
-  "pitch": "You are lost in space!",
+  "pitch": "No description from the author yet.",
   "description": "You are lost in space!. js13kGames 2021, by Jose Barrientos. Open source under ISC.",
   "tags": [
    "action",
@@ -1980,23 +1848,6 @@
    "bounce",
    "js13k",
    "arcade"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "bolos-the-dog",
-  "title": "Bolos The Dog",
-  "repo": "https://github.com/js13kGames/bolos-the-dog",
-  "pitch": "Guide Bolos around the field, dodge what moves and reach the edge.",
-  "description": "A js13kGames 2020 entry by @arturaugusto. A green field with sprites, and a sound and stand control bar on top.",
-  "tags": [
-   "dog",
-   "field",
-   "js13k",
-   "2020",
-   "solo"
   ],
   "why": [
    "short pitch"
@@ -2202,22 +2053,6 @@
   ]
  },
  {
-  "slug": "bubbleverse",
-  "title": "Bubbleverse",
-  "repo": "https://github.com/fionnfuchs/bubbleverse",
-  "pitch": "Pop bubbles in a world of tiny planets.",
-  "description": "A colourful arcade game about bouncing around small round worlds. Aim, pop and climb to the next bubble.",
-  "tags": [
-   "arcade",
-   "colourful",
-   "physics",
-   "indie"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "buggytar",
   "title": "Buggytar",
   "repo": "https://github.com/js13kGames/buggytar",
@@ -2419,32 +2254,15 @@
   "slug": "cardice",
   "title": "Cardice",
   "repo": "https://github.com/jonathan-vallet/js13k-2020",
-  "pitch": "Cardice is a roguelike deck building game",
+  "pitch": "A roguelike deck building game made for js13kGames 2020 by Jonathan Vallet. Open source, and small enough to fit in thirteen kilobytes.",
   "description": "Cardice is a roguelike deck building game. js13kGames 2020, by Jonathan Vallet. Open source under ISC.",
   "tags": [
-   "simulation",
-   "long",
-   "js13k"
+   "roguelike",
+   "deck-building",
+   "cards"
   ],
   "why": [
-   "short pitch",
    "formula description"
-  ]
- },
- {
-  "slug": "cards-n-castles",
-  "title": "Cards N Castles",
-  "repo": "https://github.com/samuelbigos/cards_n_castles",
-  "pitch": "Medieval strategy autobattling deckbuilder",
-  "description": "Medieval strategy autobattling deckbuilder. Open source under MIT, with a browser build from its own repository.",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
   ]
  },
  {
@@ -2479,22 +2297,6 @@
   ],
   "why": [
    "formula description"
-  ]
- },
- {
-  "slug": "cat-goric-escape-from-the-warp-chamber",
-  "title": "Cat Goric: Escape from the Warp Chamber",
-  "repo": "https://github.com/js13kGames/cat-goric-escape-from-the-warp-chamber",
-  "pitch": "Leap a cat across green platforms to escape the warp chamber.",
-  "description": "A js13kGames 2021 platformer: jump between floating platforms and collect gems.",
-  "tags": [
-   "cat",
-   "platforms",
-   "gems",
-   "jam"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -3224,23 +3026,6 @@
   ]
  },
  {
-  "slug": "crater-space",
-  "title": "crater-space",
-  "repo": "https://github.com/js13kGames/crater-space",
-  "pitch": "crater-space is a 13 kB js13kGames 2021 entry by @picosonic.",
-  "description": "A 13 kB js13kGames 2021 entry by @picosonic. It opens on a menu; press the start control to play.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2021",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
-  ]
- },
- {
   "slug": "cryonics-inc",
   "title": "cryonics-inc",
   "repo": "https://github.com/js13kGames/cryonics-inc",
@@ -3284,22 +3069,6 @@
    "logic",
    "functions",
    "minimal"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "cuboidaldrift",
-  "title": "Cuboidal Drift",
-  "repo": "https://github.com/virejdasani/CuboidalDrift",
-  "pitch": "Drift a cube through narrow 3D tracks without touching the walls.",
-  "description": "A casual 3D game made with Unity where you steer a cube along floating courses.",
-  "tags": [
-   "unity",
-   "3d",
-   "drifting",
-   "casual"
   ],
   "why": [
    "short pitch"
@@ -3356,22 +3125,6 @@
   ]
  },
  {
-  "slug": "dark-light",
-  "title": "Dark Light",
-  "repo": "https://github.com/js13kGames/dark-light",
-  "pitch": "Move between light and dark to stay alive.",
-  "description": "A js13k 2020 entry where switching states changes the level. What blocks you in one world opens in the other.",
-  "tags": [
-   "light",
-   "puzzle",
-   "platformer",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "darkened-path",
   "title": "Darkened Path",
   "repo": "https://github.com/js13kGames/darkened-path",
@@ -3403,22 +3156,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "darkstone",
-  "title": "Darkstone Web",
-  "repo": "https://github.com/Game3DEE/darkstone",
-  "pitch": "Explore a dark fantasy world in a WebGL rebuild of Darkstone.",
-  "description": "An online reimplementation of the action role-playing game Darkstone, drawn with WebGL in the browser.",
-  "tags": [
-   "rpg",
-   "webgl",
-   "dungeon",
-   "remake"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -3506,23 +3243,6 @@
   ]
  },
  {
-  "slug": "deathclick",
-  "title": "deathclick",
-  "repo": "https://github.com/js13kGames/deathclick",
-  "pitch": "deathclick is a 13 kB js13kGames 2022 entry by @rntcursos.",
-  "description": "A 13 kB js13kGames 2022 entry by @rntcursos. It opens on a menu; press the start control to play.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2022",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
-  ]
- },
- {
   "slug": "deathkeeper",
   "title": "deathkeeper",
   "repo": "https://github.com/js13kGames/deathkeeper",
@@ -3537,22 +3257,6 @@
   "why": [
    "short pitch",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "deaths-apprentice",
-  "title": "Death's Apprentice",
-  "repo": "https://github.com/js13kGames/deaths-apprentice",
-  "pitch": "Sneak through a dark dungeon as Death's apprentice.",
-  "description": "A js13kGames 2022 entry by @DerBenniBanni. A dark first-person dungeon with a small figure and a hint line.",
-  "tags": [
-   "dungeon",
-   "dark",
-   "first-person",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -3623,39 +3327,6 @@
   ]
  },
  {
-  "slug": "deserter",
-  "title": "deserter",
-  "repo": "https://github.com/js13kGames/deserter",
-  "pitch": "deserter is a 13 kB js13kGames 2022 entry by @urhprimozic.",
-  "description": "A 13 kB js13kGames 2022 entry by @urhprimozic. It opens on a menu; press the start control to play.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2022",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
-  ]
- },
- {
-  "slug": "desirepath",
-  "title": "Desire Path",
-  "repo": "https://github.com/jerrychan7/desire_path",
-  "pitch": "Guide a cube up a narrow path past spikes, saws and lasers.",
-  "description": "A 3D obstacle game where you climb as high as you can along a path full of traps and moving hazards.",
-  "tags": [
-   "3d",
-   "obstacles",
-   "climb",
-   "precision"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "desrever1",
   "title": "Desrever",
   "repo": "https://github.com/js13kGames/desrever1",
@@ -3684,22 +3355,6 @@
   ],
   "why": [
    "stock-only tags"
-  ]
- },
- {
-  "slug": "dewdrop-farm",
-  "title": "Dewdrop Farm",
-  "repo": "https://github.com/js13kGames/dewdrop-farm",
-  "pitch": "Plant, buy and sell crops on a small green farm.",
-  "description": "A js13kGames 2020 entry by @onefrankguy. Farm plots with buy, sell and info buttons.",
-  "tags": [
-   "farming",
-   "economy",
-   "pixel",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -3818,16 +3473,15 @@
   "slug": "doctor-strange",
   "title": "Doctor Strange",
   "repo": "https://github.com/RedEdge967/Doctor-Strange",
-  "pitch": "Play a tiny Doctor Strange figure and fight monsters across levels.",
+  "pitch": "Fight through five levels as five versions of Doctor Strange, from Defender to Zombie. A GDevelop platformer that also installs on desktop and Android.",
   "description": "A small platformer starring a Doctor Strange mini figure, made with Liluo and playable in the browser.",
   "tags": [
-   "liluo",
-   "mini",
-   "fighting",
-   "browser"
+   "platformer",
+   "superhero",
+   "levels",
+   "gdevelop"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -3846,38 +3500,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "dodging-fish",
-  "title": "Dodging Fish",
-  "repo": "https://github.com/yudinikita/dodging-fish",
-  "pitch": "Tap to keep the fish swimming and dodge the spikes.",
-  "description": "A Phaser arcade game: tap to swim and stay clear of the spikes for as long as you can.",
-  "tags": [
-   "arcade",
-   "one-button",
-   "phaser",
-   "fish"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "dodos-escaping-from-extinction",
-  "title": "Dodos Escaping from Extinction",
-  "repo": "https://github.com/js13kGames/dodos-escaping-from-extinction",
-  "pitch": "Guide dodos to safety before the timer ends.",
-  "description": "A timed rescue game on a green field with platforms and a saved-and-retry counter.",
-  "tags": [
-   "timed",
-   "rescue",
-   "platform",
-   "animals"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -3909,23 +3531,6 @@
   ],
   "why": [
    "short pitch"
-  ]
- },
- {
-  "slug": "dont-die-to-ghosts",
-  "title": "dont-die-to-ghosts",
-  "repo": "https://github.com/js13kGames/dont-die-to-ghosts",
-  "pitch": "dont-die-to-ghosts is a 13 kB js13kGames 2022 entry by @Antix-Development.",
-  "description": "A 13 kB js13kGames 2022 entry by @Antix-Development. It opens on a menu; press the start control to play.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2022",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
   ]
  },
  {
@@ -4375,22 +3980,6 @@
   ]
  },
  {
-  "slug": "elephant",
-  "title": "Elephant in the Room",
-  "repo": "https://github.com/ekaktusz/elephant",
-  "pitch": "Solve a small PICO-8 puzzle about what nobody mentions.",
-  "description": "A tiny puzzle game made in PICO-8 for the GitHub Game Off 2022 jam. Short, hand-made and built around one idea.",
-  "tags": [
-   "pico-8",
-   "puzzle",
-   "jam",
-   "short"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "elevatorsaga",
   "title": "Elevator Saga",
   "repo": "https://github.com/magwo/elevatorsaga",
@@ -4488,22 +4077,6 @@
   ]
  },
  {
-  "slug": "energy-drink",
-  "title": "Energy Drink",
-  "repo": "https://github.com/js13kGames/energy-drink",
-  "pitch": "Steer through a pipe maze and collect the letters that float in it.",
-  "description": "A dot-maze game with insects and letter pickups on a pipe-grid level.",
-  "tags": [
-   "maze",
-   "collect",
-   "insects",
-   "arcade"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "enmeshed",
   "title": "Enmeshed",
   "repo": "https://github.com/js13kGames/enmeshed",
@@ -4572,22 +4145,6 @@
   ]
  },
  {
-  "slug": "escape-from-death-hole",
-  "title": "Escape from Death Hole",
-  "repo": "https://github.com/js13kGames/escape-from-death-hole",
-  "pitch": "Get out of a hole that wants to keep you.",
-  "description": "A js13kGames 2022 entry by Santi Herranz, played in the browser and fitted into thirteen kilobytes.",
-  "tags": [
-   "escape",
-   "js13k",
-   "arcade",
-   "pixel"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "escape-from-flip-city",
   "title": "Escape from Flip City",
   "repo": "https://github.com/gamealchemist/Escape",
@@ -4606,7 +4163,7 @@
   "slug": "escape-or-die",
   "title": "escape-or-die",
   "repo": "https://github.com/js13kGames/escape-or-die",
-  "pitch": "escape-or-die is a 13 kB js13kGames 2022 entry by @hjplumtree and @ryusiin.",
+  "pitch": "No description from the author yet.",
   "description": "A 13 kB js13kGames 2022 entry by @hjplumtree and @ryusiin. It opens on a menu; press the start control to play.",
   "tags": [
    "js13k",
@@ -4847,7 +4404,7 @@
   "slug": "fall-down",
   "title": "Fall Down",
   "repo": "https://github.com/js13kGames/fall-down",
-  "pitch": "Keep the meter up as the score climbs.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames 2022 entry by @WMAR-9. Bars, a score counter and a meter fill the screen.",
   "tags": [
    "arcade",
@@ -4907,22 +4464,6 @@
   "why": [
    "short pitch",
    "formula description"
-  ]
- },
- {
-  "slug": "far-from-ground-control",
-  "title": "Far From Ground Control",
-  "repo": "https://github.com/js13kGames/far-from-ground-control",
-  "pitch": "Keep the red sphere in play and beat the high score.",
-  "description": "A js13kGames 2021 entry by @fizba. A red polygonal sphere on black with a high-score counter.",
-  "tags": [
-   "arcade",
-   "sphere",
-   "score",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -5024,22 +4565,6 @@
   ]
  },
  {
-  "slug": "fifteen-puzzle-maker",
-  "title": "Fifteen Puzzle Maker",
-  "repo": "https://github.com/Kirilllive/Fifteen_puzzle_maker",
-  "pitch": "Turn any picture into a sliding puzzle.",
-  "description": "The classic fifteen puzzle with a twist: give it a picture and the page cuts it into squares and shuffles them. Then slide the tiles back into order.",
-  "tags": [
-   "sliding puzzle",
-   "pictures",
-   "classic",
-   "casual"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "fight-back",
   "title": "Fight Back",
   "repo": "https://github.com/js13kGames/fight-back",
@@ -5077,7 +4602,7 @@
   "slug": "fill-in-4",
   "title": "Fill in 4",
   "repo": "https://github.com/js13kGames/fill-in-4",
-  "pitch": "Fill the grid with coloured blocks and press Validate.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames entry by @ringanta. A white board with yellow and blue blocks and validate and clear buttons.",
   "tags": [
    "blocks",
@@ -5194,7 +4719,7 @@
   "slug": "fireball-minigame",
   "title": "Fireball Minigame",
   "repo": "https://github.com/valsan-azerty-boi/fireball-minigame",
-  "pitch": "A little game made with Three.js (old student project, 2018)",
+  "pitch": "No description from the author yet.",
   "description": "A little game made with Three.js (old student project, 2018). Open source under Unlicense, with a browser build from its own repository.",
   "tags": [
    "three",
@@ -5203,23 +4728,6 @@
   ],
   "why": [
    "short pitch"
-  ]
- },
- {
-  "slug": "first-contact",
-  "title": "first-contact",
-  "repo": "https://github.com/js13kGames/first-contact",
-  "pitch": "first-contact is a 13 kB js13kGames 2021 entry by @mvasilkov.",
-  "description": "A 13 kB js13kGames 2021 entry by @mvasilkov. It opens on a menu; press the start control to play.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2021",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
   ]
  },
  {
@@ -5254,22 +4762,6 @@
   "why": [
    "short pitch",
    "formula description"
-  ]
- },
- {
-  "slug": "flamesimpleplatformer",
-  "title": "Square Boy",
-  "repo": "https://github.com/ufrshubham/flame_simple_platformer",
-  "pitch": "Guide a square hero across side-scrolling platform stages.",
-  "description": "A small 2D platformer made with the Flame engine for Flutter, shipped as a playable demo.",
-  "tags": [
-   "flame",
-   "flutter",
-   "2d",
-   "demo"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -5314,22 +4806,6 @@
    "action",
    "short",
    "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "flappybrid",
-  "title": "Flappy Brid",
-  "repo": "https://github.com/DSDmark/FlappyBrid",
-  "pitch": "Tap to keep the bird flying between the pipes.",
-  "description": "A Flappy Bird clone made for learning. One button, a bird and a row of green pipes that never gets easier.",
-  "tags": [
-   "flappy",
-   "one button",
-   "arcade",
-   "clone"
   ],
   "why": [
    "short pitch"
@@ -5387,7 +4863,7 @@
   "slug": "floor-thirteen",
   "title": "floor-thirteen",
   "repo": "https://github.com/js13kGames/floor-thirteen",
-  "pitch": "floor-thirteen is a 13 kB js13kGames 2022 entry by @ooflorent.",
+  "pitch": "No description from the author yet.",
   "description": "A 13 kB js13kGames 2022 entry by @ooflorent. It opens on a menu; press the start control to play.",
   "tags": [
    "js13k",
@@ -5538,38 +5014,6 @@
    "js13k",
    "jam",
    "2020",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
-  ]
- },
- {
-  "slug": "fps2",
-  "title": "FPS2",
-  "repo": "https://github.com/Parking-Master/FPS2",
-  "pitch": "A lightweight multiplayer shooter in plain JavaScript.",
-  "description": "A small multiplayer first-person shooter written in native JavaScript with no engine. Join a match in the browser and shoot it out with other players.",
-  "tags": [
-   "fps",
-   "multiplayer",
-   "javascript",
-   "arena"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "fractal-visuals-prototype",
-  "title": "Fractal Visuals Prototype",
-  "repo": "https://github.com/Christopher-Hayes/fractal_visuals_prototype",
-  "pitch": "BabylonJS prototype to quickly visualize and verify data from a research project",
-  "description": "BabylonJS prototype to quickly visualize and verify data from a research project. Open source under GPL-3.0-only, with a browser build from its own repository.",
-  "tags": [
-   "jam",
-   "open source",
    "browser"
   ],
   "why": [
@@ -5888,22 +5332,6 @@
   ]
  },
  {
-  "slug": "giant-leap",
-  "title": "Giant Leap",
-  "repo": "https://github.com/js13kGames/giant-leap",
-  "pitch": "Guide a rocket off the launch tower and land it on the next planet.",
-  "description": "A js13kGames 2021 entry by WMAR-9: a vertical launch and landing game built in one 13 kB file.",
-  "tags": [
-   "rocket",
-   "launch",
-   "space",
-   "arcade"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "gib",
   "title": "Gib",
   "repo": "https://github.com/js13kGames/gib",
@@ -6197,22 +5625,6 @@
   ]
  },
  {
-  "slug": "google-chrome-dino",
-  "title": "Chrome Dino",
-  "repo": "https://github.com/KarthikNedunchezhiyan/google-chrome-dino",
-  "pitch": "Jump the cacti and duck the birds.",
-  "description": "A recreation of the Chrome offline dinosaur runner with the same monochrome look. One button, an endless desert and a score to beat.",
-  "tags": [
-   "runner",
-   "endless",
-   "one button",
-   "retro"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "grainearsopposite",
   "title": "GrainEarsOpposite",
   "repo": "https://github.com/pavel-b-kr12/GrainEarsOpposite",
@@ -6261,26 +5673,10 @@
   ]
  },
  {
-  "slug": "gravity-shift",
-  "title": "Gravity Shift",
-  "repo": "https://github.com/UbeJelly/Gravity-Shift",
-  "pitch": "Flip gravity to cross the level.",
-  "description": "A small puzzle platformer where the floor and the ceiling swap roles. Learn the pattern, then run it fast.",
-  "tags": [
-   "gravity",
-   "puzzle",
-   "platformer",
-   "indie"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "green-vs-parking-space",
   "title": "Green vs Parking Space",
   "repo": "https://github.com/js13kGames/green-vs-parking-space",
-  "pitch": "Hop the platforms and keep the green space free of cars.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames 2021 entry by tkjantti and sz1521: a small side-view platformer about green space.",
   "tags": [
    "platformer",
@@ -6342,22 +5738,6 @@
   ]
  },
  {
-  "slug": "guessergame",
-  "title": "Guesser",
-  "repo": "https://github.com/LucasVieiraS/GuesserGame",
-  "pitch": "Guess the five-letter word in six tries, with your streak kept in the browser.",
-  "description": "A Wordle-style letter-guessing game where each guess colours in the letters you placed correctly. Scores are saved in localStorage.",
-  "tags": [
-   "word-game",
-   "wordle-like",
-   "daily",
-   "localstorage"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "guitar-bro",
   "title": "Guitar Bro",
   "repo": "https://github.com/makaroni4/guitar_bro",
@@ -6410,16 +5790,15 @@
   "slug": "hangman",
   "title": "Hangman",
   "repo": "https://github.com/bensondavis/hangman",
-  "pitch": "Guess the hidden word letter by letter before the gallows fill.",
+  "pitch": "Guess letters to fill in a hidden word before the hangman is drawn piece by piece. One letter starts revealed to give you a way in.",
   "description": "A Hangman word game built in React. Pick letters from the on-screen keyboard, reveal the phrase, and lose after six wrong guesses.",
   "tags": [
-   "word",
    "hangman",
+   "word",
    "guessing",
-   "react"
+   "keyboard"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -6503,22 +5882,6 @@
   ]
  },
  {
-  "slug": "hels-trial",
-  "title": "Hel's Trial",
-  "repo": "https://github.com/js13kGames/hels-trial",
-  "pitch": "Fight through a dungeon as a small hero.",
-  "description": "A js13kGames 2022 entry by @sebadorn. A dungeon room with a character, enemies and a HUD.",
-  "tags": [
-   "dungeon",
-   "roguelike",
-   "pixel",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "hero-academy",
   "title": "Action Hero Academy",
   "repo": "https://github.com/js13kGames/action-hero-academy-shooting-range",
@@ -6529,22 +5892,6 @@
    "score attack",
    "arcade",
    "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "hexapipes",
-  "title": "Hexapipes",
-  "repo": "https://github.com/gereleth/hexapipes",
-  "pitch": "Lay hexagonal pipes to join every pair of coloured ends.",
-  "description": "A hexagonal take on the pipe-connection puzzle: rotate tiles until every matching pair of terminals is linked and the board is full.",
-  "tags": [
-   "puzzle",
-   "hexagonal",
-   "logic",
-   "browser"
   ],
   "why": [
    "short pitch"
@@ -6745,38 +6092,6 @@
   ]
  },
  {
-  "slug": "humwin-darbold",
-  "title": "Humwin & Darbold",
-  "repo": "https://github.com/js13kGames/humwin-darbold",
-  "pitch": "Walk two small characters through a purple world of palm trees.",
-  "description": "A js13kGames 2021 entry by Markus Fisch. You move a little figure across a purple landscape and meet the other character.",
-  "tags": [
-   "js13k",
-   "walking",
-   "pixel",
-   "explore"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "humwinanddarbold",
-  "title": "Humwin and Darbold",
-  "repo": "https://github.com/markusfisch/HumwinAndDarbold",
-  "pitch": "An action adventure in thirteen kilobytes.",
-  "description": "A two-character action adventure made for js13kGames 2021 and played in the browser.",
-  "tags": [
-   "adventure",
-   "js13k",
-   "pixel",
-   "small"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "huntharvest",
   "title": "Huntharvest",
   "repo": "https://github.com/js13kGames/huntharvest",
@@ -6791,22 +6106,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "hyperbullet",
-  "title": "HyperBullet",
-  "repo": "https://github.com/paladin-t/HyperBullet",
-  "pitch": "Survive wave after wave in a top-down bullet arena.",
-  "description": "A top-down action game built with Bitty Engine. Push through approaching enemies and hold the line as long as you can.",
-  "tags": [
-   "shooter",
-   "top-down",
-   "bullet-hell",
-   "arcade"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -6829,7 +6128,7 @@
   "slug": "hyperspace",
   "title": "hyperspace",
   "repo": "https://github.com/js13kGames/hyperspace",
-  "pitch": "hyperspace is a 13 kB js13kGames 2021 entry by @lpagg.",
+  "pitch": "No description from the author yet.",
   "description": "A 13 kB js13kGames 2021 entry by @lpagg. It opens on a menu; press the start control to play.",
   "tags": [
    "js13k",
@@ -6896,17 +6195,17 @@
   "slug": "infernal-sigil",
   "title": "Infernal Sigil",
   "repo": "https://github.com/arikwex/infernal-sigil",
-  "pitch": "Play Infernal Sigil in your browser, straight from its open-source repository.",
+  "pitch": "Explore the underworld as a demon king stripped of his powers and win them back. A mini Metroidvania squeezed into thirteen kilobytes.",
   "description": "Play Infernal Sigil in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
   "tags": [
-   "jam",
-   "open source",
-   "browser"
+   "metroidvania",
+   "exploration",
+   "platformer",
+   "underworld",
+   "open source"
   ],
   "why": [
-   "short pitch",
-   "formula description",
-   "stock-only tags"
+   "formula description"
   ]
  },
  {
@@ -6958,22 +6257,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "invaders",
-  "title": "Andromeda Invaders",
-  "repo": "https://github.com/susam/invaders",
-  "pitch": "A modern take on Space Invaders.",
-  "description": "Shoot waves of invaders while they close in. Written in plain JavaScript, with a score to beat.",
-  "tags": [
-   "space",
-   "shooter",
-   "arcade",
-   "classic"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -7113,16 +6396,15 @@
   "slug": "javascript-aces-up-solitaire",
   "title": "Aces Up Solitaire",
   "repo": "https://github.com/milsaware/Javascript-Aces-Up-Solitaire",
-  "pitch": "Clear the four suits down to the aces in this patience variant.",
+  "pitch": "Drag cards to clear each suit down to its ace, then press D to deal a new hand. A patience game drawn in JavaScript and CSS with no images at all.",
   "description": "A full game of Aces Up Solitaire in JavaScript and CSS, with no images at all.",
   "tags": [
-   "cards",
    "solitaire",
-   "patience",
-   "vanilla"
+   "cards",
+   "drag-and-drop",
+   "patience"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -7130,7 +6412,7 @@
   "slug": "javascript-clock-patience-solitaire",
   "title": "Clock Patience",
   "repo": "https://github.com/milsaware/Javascript-Clock-Patience-Solitaire",
-  "pitch": "Lay cards round the clock face and hope the last one is a king.",
+  "pitch": "Deal the deck face down in thirteen piles round a clock face, then turn a card and follow the chain from pile to pile. Drag and drop with the mouse.",
   "description": "Clock Patience solitaire built with vanilla JavaScript and CSS, with no images.",
   "tags": [
    "cards",
@@ -7139,7 +6421,6 @@
    "clock"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -7164,49 +6445,29 @@
   "slug": "javascript-golf-solitaire",
   "title": "Golf Solitaire",
   "repo": "https://github.com/milsaware/Javascript-Golf-Solitaire",
-  "pitch": "Clear the table by playing cards one rank above or below.",
+  "pitch": "Drag the cards you can play, then press D for a new hand when the table stalls. Golf Solitaire built with plain JavaScript and CSS.",
   "description": "Golf Solitaire written in plain JavaScript and CSS, with no images.",
   "tags": [
    "cards",
    "solitaire",
-   "golf",
-   "vanilla"
+   "golf"
   ],
   "why": [
-   "short pitch",
    "formula description"
-  ]
- },
- {
-  "slug": "javascript-roulette",
-  "title": "JavaScript Roulette",
-  "repo": "https://github.com/milsaware/javascript-roulette",
-  "pitch": "Place even, red, black or odd bets and spin the wheel.",
-  "description": "A browser roulette table with a starting balance, bet buttons and a spin result.",
-  "tags": [
-   "roulette",
-   "casino",
-   "betting",
-   "chance"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
   "slug": "javascript-solitaire",
   "title": "Solitaire",
   "repo": "https://github.com/milsaware/Javascript-Solitaire",
-  "pitch": "The classic single-player card game, built to play in the tab.",
+  "pitch": "Play a full game of Klondike with the mouse: drag cards between piles and build the suits up. The cards are drawn in CSS, with no image files.",
   "description": "A solitaire game in JavaScript and CSS with drawn cards and no image files.",
   "tags": [
    "cards",
    "solitaire",
-   "classic",
-   "vanilla"
+   "klondike"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -7293,21 +6554,6 @@
   ]
  },
  {
-  "slug": "join-the-cubes",
-  "title": "Join the cubes",
-  "repo": "https://github.com/FoggyMist/js13k_GITHUB",
-  "pitch": "Objectives: Connect all lighter blocks of the same color using darker blocks",
-  "description": "Objectives: Connect all lighter blocks of the same color using darker blocks. js13kGames 2021, by FoggyMist. Open source under MIT.",
-  "tags": [
-   "puzzle",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "js-15-puzzle",
   "title": "Fifteen Puzzle",
   "repo": "https://github.com/richterich/js-15-puzzle",
@@ -7361,33 +6607,16 @@
   "slug": "js13k-2021",
   "title": "Blob",
   "repo": "https://github.com/Platane/js13k-2021",
-  "pitch": "Watch a pretty blob simulation drift about.",
+  "pitch": "Watch soft coloured blobs drift and merge in a WebGL2 world. The author calls it a simulation with no gameplay, made for the 2021 competition.",
   "description": "A js13kGames 2021 entry that is more simulation than game: a soft blob world drawn in the browser.",
   "tags": [
    "simulation",
-   "blob",
-   "js13k",
+   "blobs",
+   "webgl",
    "toy"
   ],
   "why": [
-   "short pitch",
    "formula description"
-  ]
- },
- {
-  "slug": "js13k-2022-death",
-  "title": "JS13K 2022: Death",
-  "repo": "https://github.com/sebadorn/js13k-2022-death",
-  "pitch": "A tiny game on the 2022 theme, death.",
-  "description": "A js13kGames 2022 competition entry built to the thirteen kilobyte limit, placed thirty-eighth of 151.",
-  "tags": [
-   "js13k",
-   "jam",
-   "small",
-   "arcade"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -7439,38 +6668,6 @@
   ]
  },
  {
-  "slug": "js13k-callisto",
-  "title": "The Adventures of Captain Callisto",
-  "repo": "https://github.com/codyebberson/js13k-callisto",
-  "pitch": "Fly a small captain through a thirteen kilobyte space trip.",
-  "description": "A js13kGames 2021 entry about Captain Callisto, written to the competition size limit for the browser.",
-  "tags": [
-   "js13k",
-   "space",
-   "arcade",
-   "small"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "js13k-death",
-  "title": "Death Game",
-  "repo": "https://github.com/lcapps-luke/js13k-death",
-  "pitch": "A thirteen kilobyte game about dying.",
-  "description": "A js13kGames 2022 entry on the theme of death, built to the competition size limit.",
-  "tags": [
-   "js13k",
-   "death",
-   "arcade",
-   "small"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "js13k-glitch",
   "title": "Glitchformer",
   "repo": "https://github.com/lcapps-luke/js13k-glitch",
@@ -7481,22 +6678,6 @@
    "glitch",
    "jam",
    "small"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "js13k-space",
-  "title": "Solar Defence",
-  "repo": "https://github.com/lcapps-luke/js13k-space",
-  "pitch": "Hold the line against what comes out of the dark.",
-  "description": "A js13kGames 2021 space entry, built to the thirteen kilobyte limit and played in the browser.",
-  "tags": [
-   "space",
-   "defence",
-   "js13k",
-   "arcade"
   ],
   "why": [
    "short pitch"
@@ -7556,7 +6737,7 @@
   "slug": "js13kgames2021inascent",
   "title": "in ASCENT",
   "repo": "https://github.com/foumart/JS.13kGames.2021_inAscent",
-  "pitch": "Explore space in a turn on the 2021 theme.",
+  "pitch": "No description from the author yet.",
   "description": "A space exploration simulation made for js13kGames 2021, with the whole game in thirteen kilobytes.",
   "tags": [
    "space",
@@ -7626,22 +6807,6 @@
    "survival",
    "action",
    "indie"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "junojs",
-  "title": "JunoJS",
-  "repo": "https://github.com/js13kGames/junojs",
-  "pitch": "Fly through a field of white blocks and survive the space run.",
-  "description": "A js13kGames entry by seemerlin: a dark space game with white obstacles and a dotted flight line.",
-  "tags": [
-   "space",
-   "shooter",
-   "blocks",
-   "jam"
   ],
   "why": [
    "short pitch"
@@ -8174,21 +7339,6 @@
   ]
  },
  {
-  "slug": "life-and-death",
-  "title": "life-and-death",
-  "repo": "https://github.com/aydinugur/life-and-death",
-  "pitch": "Will you survive or just let yourself go with the flow!",
-  "description": "Will you survive or just let yourself go with the flow!. js13kGames 2022, by aydinugur. Open source under ISC.",
-  "tags": [
-   "puzzle",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "lil-square-of-eight",
   "title": "Lil Square of Eight",
   "repo": "https://github.com/diteix/lil-square-of-eight",
@@ -8249,22 +7399,6 @@
   "why": [
    "short pitch",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "little-spy",
-  "title": "Little Spy",
-  "repo": "https://github.com/wimpysworld/little-spy",
-  "pitch": "Airdrop into a stronghold, grab the stolen tech and fight your way out.",
-  "description": "A top-down stealth action game: infiltrate an enemy base, recover intelligence and escape.",
-  "tags": [
-   "stealth",
-   "top-down",
-   "shooter",
-   "jam"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -8918,21 +8052,6 @@
   ]
  },
  {
-  "slug": "mavi",
-  "title": "Mavi",
-  "repo": "https://github.com/eguneys/mavi-js2022",
-  "pitch": "Rhythm avoidance game, try to avoid cylinders",
-  "description": "Rhythm avoidance game, try to avoid cylinders. js13kGames 2022, by Emre Guneyler. Open source under MIT.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "mawlight",
   "title": "Mawlight",
   "repo": "https://github.com/js13kGames/mawlight",
@@ -8947,21 +8066,6 @@
   ],
   "why": [
    "formula description"
-  ]
- },
- {
-  "slug": "max-damage-crisis-mode",
-  "title": "Max Damage: Crisis Mode",
-  "repo": "https://github.com/roblouie/max-damage-crisis-mode",
-  "pitch": "GAMEPLAY: Land on three or more enemies of the same color to trigger your planted bombs",
-  "description": "GAMEPLAY: Land on three or more enemies of the same color to trigger your planted bombs. js13kGames 2021, by Rob Louie. Open source under ISC.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -9077,38 +8181,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "meh-mory",
-  "title": "Meh-mory",
-  "repo": "https://github.com/JohanForngren/Meh-mory",
-  "pitch": "Flip cards and match the pairs before the run ends.",
-  "description": "A small memory match game with two players, built in Unity and exported to WebGL.",
-  "tags": [
-   "memory",
-   "cards",
-   "matching",
-   "unity"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "meldingmadness",
-  "title": "Melding Madness",
-  "repo": "https://github.com/Gevrai/MeldingMadness",
-  "pitch": "Match and meld with a second player in a Unity game.",
-  "description": "A first multiplayer game made in Unity and exported to the browser, played round by round.",
-  "tags": [
-   "unity",
-   "multiplayer",
-   "match",
-   "casual"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -9244,22 +8316,6 @@
   ]
  },
  {
-  "slug": "milehigh",
-  "title": "MileHigh",
-  "repo": "https://github.com/js13kGames/milehigh",
-  "pitch": "Climb a tiled tower and keep your score rising.",
-  "description": "A js13kGames entry by Brian Gershon and others. A side-scrolling tile level with a score counter in the corner.",
-  "tags": [
-   "js13k",
-   "platformer",
-   "tiles",
-   "score"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "mimstris",
   "title": "Mimstris",
   "repo": "https://github.com/mimshwright/mimstris",
@@ -9319,21 +8375,6 @@
    "builder",
    "night",
    "jam"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "miniraid-melon",
-  "title": "MiniRAID Melon",
-  "repo": "https://github.com/Fairy-Neko/miniRAID_melon",
-  "pitch": "A WebGL 2D RPG game based on MelonJS !",
-  "description": "A WebGL 2D RPG game based on MelonJS !. Open source under MIT, with a browser build from its own repository.",
-  "tags": [
-   "melonjs",
-   "open source",
-   "browser"
   ],
   "why": [
    "short pitch"
@@ -9438,22 +8479,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "mk48",
-  "title": "Mk48.io",
-  "repo": "https://github.com/SoftbearStudios/mk48",
-  "pitch": "Captain a warship and sink rivals in real-time multiplayer naval battles.",
-  "description": "A browser ship-combat game where you steer a vessel, fire broadsides and outmanoeuvre other players in open water.",
-  "tags": [
-   "naval",
-   "multiplayer",
-   "real-time",
-   "ships"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -9605,22 +8630,6 @@
   ]
  },
  {
-  "slug": "moon-dragoon",
-  "title": "Moon Dragoon",
-  "repo": "https://github.com/KOBUGE-Games/moon-dragoon",
-  "pitch": "2D sidescrolling shooter",
-  "description": "2D sidescrolling shooter. Open source under MIT, with a browser build from its own repository.",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
-  ]
- },
- {
   "slug": "moonsbox",
   "title": "Moonsbox",
   "repo": "https://github.com/KlasterK/moonsbox",
@@ -9723,7 +8732,7 @@
   "slug": "necromancers-dungeon",
   "title": "Necromancer's Dungeon",
   "repo": "https://github.com/js13kGames/necromancers-dungeon",
-  "pitch": "Move a party through a tiled dungeon full of foes.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames 2022 entry by Svntax. A grid dungeon with characters, monsters and treasure on each screen.",
   "tags": [
    "js13k",
@@ -9739,7 +8748,7 @@
   "slug": "necrotic-commander",
   "title": "necrotic-commander",
   "repo": "https://github.com/js13kGames/necrotic-commander",
-  "pitch": "necrotic-commander is a 13 kB js13kGames 2022 entry by @d-jeffery.",
+  "pitch": "No description from the author yet.",
   "description": "A 13 kB js13kGames 2022 entry by @d-jeffery. It opens on a menu; press the start control to play.",
   "tags": [
    "js13k",
@@ -10022,7 +9031,7 @@
   "slug": "norman-the-necromancer",
   "title": "Norman the Necromancer",
   "repo": "https://github.com/danprince/norman-the-necromancer",
-  "pitch": "Raise the dead as a small, tired necromancer.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames 2022 entry about Norman, a necromancer working through the theme of death.",
   "tags": [
    "necromancer",
@@ -10216,22 +9225,6 @@
   ]
  },
  {
-  "slug": "oh-my-blob",
-  "title": "Oh My Blob",
-  "repo": "https://github.com/iaoth/ohmyblob",
-  "pitch": "Squish a blob through a series of gaps.",
-  "description": "A small puzzle game about a shape that can stretch and squeeze. Fit it through the hole, then do it again with less room.",
-  "tags": [
-   "physics",
-   "blob",
-   "puzzle",
-   "indie"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "oh-no-all-the-textures-are-404",
   "title": "oh no All The Textures Are 404",
   "repo": "https://github.com/js13kGames/oh-no-all-the-textures-are-404",
@@ -10297,22 +9290,6 @@
   "why": [
    "short pitch",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "one-punch-1000-demons",
-  "title": "One Punch 1000 Demons",
-  "repo": "https://github.com/js13kGames/one-punch-1000-demons",
-  "pitch": "Punch your way through a thousand demons.",
-  "description": "A js13kGames 2021 entry by Smiley405. A side-view arena where you fight demons and watch a kill counter climb.",
-  "tags": [
-   "js13k",
-   "fighting",
-   "arena",
-   "counter"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -10464,7 +9441,7 @@
   "slug": "orbit-jump",
   "title": "Orbit Jump",
   "repo": "https://github.com/js13kGames/orbit-jump",
-  "pitch": "Hop a small ship around bumpers and gear traps on a neon track.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames 2021 entry by @anasrar. The ship moves along a pink track lined with bumpers and gears, and one wrong hop ends the run.",
   "tags": [
    "js13k",
@@ -10497,7 +9474,7 @@
   "slug": "origin",
   "title": "origin",
   "repo": "https://github.com/js13kGames/origin",
-  "pitch": "origin is a 13 kB js13kGames 2022 entry by @EvanHahn.",
+  "pitch": "No description from the author yet.",
   "description": "A 13 kB js13kGames 2022 entry by @EvanHahn. It opens on a menu; press the start control to play.",
   "tags": [
    "js13k",
@@ -10579,7 +9556,7 @@
   "slug": "packabunchas",
   "title": "packabunchas",
   "repo": "https://github.com/js13kGames/packabunchas",
-  "pitch": "packabunchas is a 13 kB js13kGames 2021 entry by @MattiaFortunati.",
+  "pitch": "No description from the author yet.",
   "description": "A 13 kB js13kGames 2021 entry by @MattiaFortunati. It opens on a menu; press the start control to play.",
   "tags": [
    "js13k",
@@ -10659,22 +9636,6 @@
   ]
  },
  {
-  "slug": "pathfinding-race",
-  "title": "Pathfinding Race",
-  "repo": "https://github.com/vik-ma/pathfinding-race",
-  "pitch": "Race a search algorithm across a maze to the goal.",
-  "description": "A maze where several pathfinding algorithms run at once, so you can watch breadth-first search compete with A*.",
-  "tags": [
-   "maze",
-   "algorithms",
-   "visualisation",
-   "grid"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "pawfect-stack-oracle-of-chaos",
   "title": "Pawfect Stack Oracle OF Chaos",
   "repo": "https://github.com/js13kGames/pawfect-stack-oracle-of-chaos",
@@ -10723,22 +9684,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "penguin-platformer",
-  "title": "Penguin Platform",
-  "repo": "https://github.com/wojciech-graj/penguin-platformer",
-  "pitch": "Hop a low-poly penguin across PS1-styled 3D platform stages.",
-  "description": "A short 3D platformer with PlayStation-era visuals, built in Godot and hosted on itch.io.",
-  "tags": [
-   "godot",
-   "3d",
-   "low-poly",
-   "retro"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -10886,22 +9831,6 @@
   ]
  },
  {
-  "slug": "pip-web",
-  "title": "Pip",
-  "repo": "https://github.com/playpip/pip-web",
-  "pitch": "A puzzle platformer about a small robot.",
-  "description": "Guide a little robot through rooms of switches and moving parts. A calm, hand-made puzzle game that runs in the browser.",
-  "tags": [
-   "robot",
-   "puzzle",
-   "platformer",
-   "indie"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "pirates-of-the-glitchy-sea",
   "title": "Pirates of the Glitchy Sea",
   "repo": "https://github.com/js13kGames/pirates-of-the-glitchy-sea",
@@ -10945,54 +9874,6 @@
    "classic",
    "level editor",
    "retro"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "planet-b",
-  "title": "Planet B",
-  "repo": "https://github.com/js13kGames/planet-b",
-  "pitch": "Grow a colony on a red planet and keep food, metal and minerals up.",
-  "description": "A js13kGames 2022 entry by @lopis. The planet view has a resource panel for food, metal and minerals, and you build on the surface to keep the colony alive.",
-  "tags": [
-   "js13k",
-   "colony",
-   "resources",
-   "space",
-   "management"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "planet-express",
-  "title": "Planet Express",
-  "repo": "https://github.com/gitInLoserWereGoingShopping/planet-express",
-  "pitch": "Fly a Futurama-themed ship through waves of enemies.",
-  "description": "\"Good news everyone!\" 2D futurama-infused space shooter as part of Mintbean's hackathon hiring event! Fend off enemies as you traverse space picking up crew members along the way, score as many points",
-  "tags": [
-   "browser",
-   "open source",
-   "arcade"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "platformer-game",
-  "title": "Dino Spanion",
-  "repo": "https://github.com/AKAspanion/platformer-game",
-  "pitch": "Leap a dinosaur runner across an endless 2D platform track.",
-  "description": "A browser platformer with procedurally arranged obstacles and an AI-generated level layout.",
-  "tags": [
-   "2d",
-   "runner",
-   "dinosaur",
-   "browser"
   ],
   "why": [
    "short pitch"
@@ -11149,22 +10030,6 @@
   ]
  },
  {
-  "slug": "progress-knight",
-  "title": "Progress Knight",
-  "repo": "https://github.com/ihtasham42/progress-knight",
-  "pitch": "An idle game about a life of work.",
-  "description": "Take a job, study, age and retire, then start again with what you learned. A compact incremental about careers and lifetimes.",
-  "tags": [
-   "incremental",
-   "career",
-   "prestige",
-   "numbers"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "project-ascent",
   "title": "Project Ascent",
   "repo": "https://github.com/p4inz-code/project-ascent",
@@ -11224,22 +10089,6 @@
    "js13k",
    "speed",
    "minimal"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "protect-the-base",
-  "title": "Protect The Base",
-  "repo": "https://github.com/js13kGames/protect-the-base",
-  "pitch": "Guard a brick base from incoming shots.",
-  "description": "A js13kGames entry by Zhc1289. A white field with a brick wall and a projectile you must keep away.",
-  "tags": [
-   "js13k",
-   "defence",
-   "minimal",
-   "arcade"
   ],
   "why": [
    "short pitch"
@@ -11329,22 +10178,6 @@
   ]
  },
  {
-  "slug": "puztile",
-  "title": "Puztile",
-  "repo": "https://github.com/ms-fadaei/puztile",
-  "pitch": "Slide the tiles back into order.",
-  "description": "A tile puzzle game with a clean look, playable in the browser.",
-  "tags": [
-   "tiles",
-   "sliding",
-   "puzzle",
-   "casual"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "puzzle-black-cat-combat",
   "title": "Puzzle Black Cat Combat",
   "repo": "https://github.com/js13kGames/puzzle-black-cat-combat",
@@ -11422,22 +10255,6 @@
    "cards",
    "multiplayer",
    "humour"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "q1k3",
-  "title": "Q1K3",
-  "repo": "https://github.com/phoboslab/q1k3",
-  "pitch": "A whole Quake-style FPS in 13 kilobytes.",
-  "description": "Two levels of fast, low-poly shooting packed into a tiny web build. Built for a size-coding competition, plays like a full game.",
-  "tags": [
-   "fps",
-   "tiny",
-   "retro",
-   "single player"
   ],
   "why": [
    "short pitch"
@@ -11657,22 +10474,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "rainline",
-  "title": "Rainline",
-  "repo": "https://github.com/marginsystems/rainline",
-  "pitch": "Drift a bike down a rainy road.",
-  "description": "A small racing game about speed, drifting and not hitting the wall. One track, one bike, a score attack.",
-  "tags": [
-   "drifting",
-   "bike",
-   "3d",
-   "score attack"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -11986,22 +10787,6 @@
   ]
  },
  {
-  "slug": "rick-survival",
-  "title": "Rick Survival",
-  "repo": "https://github.com/yudinikita/rick-survival",
-  "pitch": "Survive waves of enemies and level up your character.",
-  "description": "An action roguelike survival game with role-playing upgrades, made with Phaser 3 and TypeScript.",
-  "tags": [
-   "survival",
-   "roguelike",
-   "phaser",
-   "upgrades"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "riffusion-app-hobby",
   "title": "Riffusion App Hobby",
   "repo": "https://github.com/riffusion/riffusion-app-hobby",
@@ -12151,38 +10936,6 @@
   ]
  },
  {
-  "slug": "roboden",
-  "title": "Roboden",
-  "repo": "https://github.com/quasilyte/roboden-game",
-  "pitch": "A real-time strategy game with robots that breed.",
-  "description": "Build a base, connect drones with colonizer units and push out against the enemy. Small maps and short matches, made for quick sessions.",
-  "tags": [
-   "rts",
-   "robots",
-   "base building",
-   "pixel"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "rock-paper-scissors",
-  "title": "Rock Paper Scissors",
-  "repo": "https://github.com/Amey-Thakur/ROCK-PAPER-SCISSORS",
-  "pitch": "Pick your weapon and take the machine on at roshambo.",
-  "description": "Classic rock-paper-scissors with a weapon chooser, a running score and round-by-round play in the browser.",
-  "tags": [
-   "classic",
-   "luck",
-   "quick",
-   "score"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "rock-raiders-remake",
   "title": "rock-raiders-remake",
   "repo": "https://github.com/rystills/rock-raiders-remake.git",
@@ -12317,22 +11070,6 @@
   ]
  },
  {
-  "slug": "rpg",
-  "title": "Stephino RPG",
-  "repo": "https://github.com/markjivko/rpg",
-  "pitch": "Level up a hero and fight monsters inside a WordPress page.",
-  "description": "A small role-playing game for WordPress where you gain levels and fight battles in the browser.",
-  "tags": [
-   "rpg",
-   "levels",
-   "battles",
-   "wordpress"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "rsc-server",
   "title": "Rsc Server",
   "repo": "https://github.com/2003scape/rsc-server",
@@ -12352,33 +11089,16 @@
   "slug": "rubiks-cube",
   "title": "Rubik Cube",
   "repo": "https://github.com/pengfeiw/rubiks-cube",
-  "pitch": "Turn a 3D Rubik cube face by face until each side is one colour.",
+  "pitch": "Turn a 3D Rubik cube face by face until every side is one colour. You can pick the size, from 2 by 2 up to 10 by 10, and the whole cube is drawn in Three.js.",
   "description": "A three-dimensional Rubik cube you drag and turn in the browser, with every face in full colour.",
   "tags": [
    "puzzle",
-   "cube",
+   "rubiks-cube",
    "3d",
-   "mouse"
+   "three.js"
   ],
   "why": [
-   "short pitch",
    "formula description"
-  ]
- },
- {
-  "slug": "ruggrogue",
-  "title": "RuggRogue",
-  "repo": "https://github.com/tung/ruggrogue",
-  "pitch": "Descend a small dungeon written in Rust and run in the browser.",
-  "description": "A simple web-playable roguelike made with Rust and SDL, ported to the browser with Emscripten.",
-  "tags": [
-   "roguelike",
-   "rust",
-   "dungeon",
-   "emscripten"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -12419,7 +11139,7 @@
   "slug": "run-run-run",
   "title": "Run, Run... RUN!",
   "repo": "https://github.com/js13kGames/run-run-run",
-  "pitch": "Run a small green figure across a blank level.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames entry by Sgq995. A side-view level with a green character and platforms to cross.",
   "tags": [
    "js13k",
@@ -12445,37 +11165,6 @@
   "why": [
    "short pitch",
    "formula description",
-   "stock-only tags"
-  ]
- },
- {
-  "slug": "s2online-kpop-arcades2",
-  "title": "S2online Kpop ArcadeS2",
-  "repo": "https://github.com/Aiyumi3/S2online_kpop_arcadeS2",
-  "pitch": "https://aiyumi3.github.io/S2online_kpop_arcadeS2/ online web-game Dino Mark (NCT) Catches Watermelons 🍉🍉🍉",
-  "description": "https://aiyumi3.github.io/S2online_kpop_arcadeS2/ online web-game Dino Mark (NCT) Catches Watermelons 🍉🍉🍉. Open source under Apache-2.0, with a browser build from its own repository.",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "why": [
-   "stock-only tags"
-  ]
- },
- {
-  "slug": "sadracer",
-  "title": "SadRacer",
-  "repo": "https://github.com/Coestar/sadRacer",
-  "pitch": "Building an old-school pseudo 3D racer as a stream theme",
-  "description": "Building an old-school pseudo 3D racer as a stream theme. Open source under CC0-1.0, with a browser build from its own repository.",
-  "tags": [
-   "jam",
-   "open source",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
    "stock-only tags"
   ]
  },
@@ -12511,22 +11200,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "sandboxels",
-  "title": "Sandboxels",
-  "repo": "https://github.com/R74nCom/sandboxels",
-  "pitch": "A pixel sandbox with hundreds of elements.",
-  "description": "Drop sand, water, acid, fire and a hundred other elements and watch them react. A browser toy with a huge element list.",
-  "tags": [
-   "falling sand",
-   "elements",
-   "physics",
-   "experiment"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -12897,7 +11570,7 @@
   "slug": "shapeblocks",
   "title": "ShapeBlocks",
   "repo": "https://github.com/js13kGames/shapeblocks",
-  "pitch": "Cut the shapes on the paper field into matching pieces.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames entry by @mitermayer. Geometric blocks sit on a patterned paper background, and the screen is the board you work on.",
   "tags": [
    "js13k",
@@ -13014,15 +11687,15 @@
   "slug": "shuttledeck",
   "title": "SHUTTLEDECK",
   "repo": "https://github.com/arikwex/space-js13k2021",
-  "pitch": "🚀🃏 SHUTTLEDECK 🃏🚀 is a game inspired by infinite-runners merged with deck-builders",
+  "pitch": "Fly a space courier from planet to planet, collected minerals for ship upgrades and build a deck of abilities. An endless runner crossed with a deck-builder.",
   "description": "🚀🃏 SHUTTLEDECK 🃏🚀 is a game inspired by infinite-runners merged with deck-builders. js13kGames 2021, by Ariel Wexler. Open source under ISC.",
   "tags": [
-   "platformer",
-   "short",
-   "js13k"
+   "deck-building",
+   "endless-runner",
+   "space",
+   "upgrades"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -13109,23 +11782,6 @@
   ]
  },
  {
-  "slug": "skeleathon",
-  "title": "Skeleathon",
-  "repo": "https://github.com/js13kGames/skeleathon",
-  "pitch": "Fight skeletons on a dark arena floor and last the round.",
-  "description": "A js13kGames 2022 entry by @ekros. A dark space arena with platforms and small fighters, played from above.",
-  "tags": [
-   "js13k",
-   "arena",
-   "skeletons",
-   "top-down",
-   "combat"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "skifree-js",
   "title": "skifree.js",
   "repo": "https://github.com/basicallydan/skifree.js.git",
@@ -13140,22 +11796,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "skull-ocean",
-  "title": "Skull Ocean",
-  "repo": "https://github.com/js13kGames/skull-ocean",
-  "pitch": "Sail an ocean of skulls and stay afloat.",
-  "description": "A js13kGames 2022 entry by @Platane with a rendered field of skulls to cross.",
-  "tags": [
-   "js13k",
-   "ocean",
-   "arcade",
-   "survival"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -13315,22 +11955,6 @@
    "ascii",
    "survival",
    "science-fiction"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "solaris",
-  "title": "Solaris",
-  "repo": "https://github.com/solaris-games/solaris",
-  "pitch": "A slow, browser-first space strategy game.",
-  "description": "Claim stars, build fleets and fight for territory in games that run for days. Everything happens in the browser, so you check in when you like.",
-  "tags": [
-   "space",
-   "multiplayer",
-   "4x",
-   "persistent"
   ],
   "why": [
    "short pitch"
@@ -13503,25 +12127,10 @@
   ]
  },
  {
-  "slug": "space-jam",
-  "title": "SPACE JAM",
-  "repo": "https://github.com/mracette/space-jam",
-  "pitch": "You are the first to reach the planet Mixolydia, where the only resource is sound",
-  "description": "You are the first to reach the planet Mixolydia, where the only resource is sound. js13kGames 2021, by Mark Racette. Open source under ISC.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "space-refuel-service",
   "title": "Space refuel service",
   "repo": "https://github.com/rottencandy/js13k2021",
-  "pitch": "An abstract puzzle game",
+  "pitch": "No description from the author yet.",
   "description": "An abstract puzzle game. js13kGames 2021, by Mohammed Saud. Open source under MIT.",
   "tags": [
    "action",
@@ -13616,15 +12225,15 @@
   "slug": "space4",
   "title": "Space4",
   "repo": "https://github.com/Jorger/Space4",
-  "pitch": "In Space4 you must complete four meteorites to win",
+  "pitch": "Race other players to collect four meteorites and win. A small space game that keeps its whole build, server code and all, under 13 kilobytes.",
   "description": "In Space4 you must complete four meteorites to win. js13kGames 2021, by Jorge Rubiano. Open source under MIT.",
   "tags": [
-   "action",
-   "short",
-   "js13k"
+   "multiplayer",
+   "space",
+   "real-time",
+   "collecting"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -13693,22 +12302,6 @@
   ]
  },
  {
-  "slug": "spaceminer",
-  "title": "SpaceMiner",
-  "repo": "https://github.com/mrbid/SpaceMiner",
-  "pitch": "Drift through an asteroid field and work the ore.",
-  "description": "A 3D space mining game set among drifting asteroids. Move your miner, break rock and keep the hold full.",
-  "tags": [
-   "space",
-   "mining",
-   "3d",
-   "asteroids"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "spacepi",
   "title": "Spacepi",
   "repo": "https://github.com/js13kGames/spacepi",
@@ -13729,23 +12322,8 @@
   "slug": "spaces-in-space",
   "title": "Spaces in space",
   "repo": "https://github.com/Mik39sch/js13kgames2021",
-  "pitch": "A spaceship collects stars in outer space",
+  "pitch": "No description from the author yet.",
   "description": "A spaceship collects stars in outer space. js13kGames 2021, by Mik39sch. Open source under ISC.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "spaceship-resurrection",
-  "title": "Spaceship Resurrection",
-  "repo": "https://github.com/thbrown/spaceship-resurrection",
-  "pitch": "Your ship has crashed!",
-  "description": "Your ship has crashed!. js13kGames 2022, by Thomas Brown. Open source under ISC.",
   "tags": [
    "action",
    "short",
@@ -13776,16 +12354,15 @@
   "slug": "spacetaxi",
   "title": "Space Taxi",
   "repo": "https://github.com/js13kGames/spacetaxi",
-  "pitch": "Pilot a starship taxi and pick up customers across planets.",
+  "pitch": "Fly a taxi between planets, pick up customers and land your ship without crashing. A small space taxi game from the 2021 13 kB competition.",
   "description": "A js13kGames 2021 game by @DerBenniBanni: fly between planets, collect red customers and avoid crashing your ship.",
   "tags": [
    "space",
+   "taxi",
    "arcade",
-   "js13k",
    "flight"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -13806,22 +12383,6 @@
   ]
  },
  {
-  "slug": "spacing-guild",
-  "title": "Spacing Guild",
-  "repo": "https://github.com/js13kGames/spacing-guild",
-  "pitch": "Aim at the target ring and hold the line.",
-  "description": "A js13kGames 2021 entry by @robertocapuano with a single target to hit.",
-  "tags": [
-   "js13k",
-   "aim",
-   "target",
-   "minimal"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "spare-me",
   "title": "Spare Me",
   "repo": "https://github.com/js13kGames/spare-me",
@@ -13836,22 +12397,6 @@
   "why": [
    "short pitch",
    "formula description"
-  ]
- },
- {
-  "slug": "spatial-poker",
-  "title": "Spatial Poker",
-  "repo": "https://github.com/js13kGames/spatial-poker",
-  "pitch": "Sort a dealt hand of cards into runs against the clock.",
-  "description": "A js13kGames 2021 puzzle game by @davesides3 that plays cards as a spatial board, not a betting table.",
-  "tags": [
-   "cards",
-   "poker",
-   "js13k",
-   "puzzle"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -14035,21 +12580,6 @@
   ]
  },
  {
-  "slug": "starshmup",
-  "title": "Starshmup",
-  "repo": "https://github.com/alfi-s/starshmup",
-  "pitch": "A minimalistic 2D shoot ’em up in space",
-  "description": "A minimalistic 2D shoot ’em up in space. js13kGames 2021, by Alfi Sumadi. Open source under MIT.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "stay-safe",
   "title": "Stay Safe",
   "repo": "https://github.com/js13kGames/stay-safe",
@@ -14081,21 +12611,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "stella-proelium",
-  "title": "Stella Proelium",
-  "repo": "https://github.com/jaredyork/stella-proelium",
-  "pitch": "Your home planet has been taken over and is being held hostage",
-  "description": "Your home planet has been taken over and is being held hostage. js13kGames 2021, by Jared York. Open source under MIT.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -14166,22 +12681,6 @@
   ]
  },
  {
-  "slug": "stranger-things-jump-the-game",
-  "title": "Stranger Things Jump",
-  "repo": "https://github.com/lzaquine/Stranger-Things-Jump-The-Game",
-  "pitch": "Jump the obstacles in a Stranger Things take on the dino game.",
-  "description": "A jump game based on the hidden Chrome dinosaur game, restyled after the TV show Stranger Things.",
-  "tags": [
-   "runner",
-   "jump",
-   "fan game",
-   "retro"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "strider",
   "title": "Strider",
   "repo": "https://github.com/kenamick/strider",
@@ -14240,21 +12739,6 @@
    "godot-web-export",
    "open source",
    "browser"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "subspace-zero",
-  "title": "SubSpace-Zero",
-  "repo": "https://github.com/AD-Edge/SubSpace-Zero",
-  "pitch": "Drop into Subspace and battle other bots and players",
-  "description": "Drop into Subspace and battle other bots and players. js13kGames 2021, by Alex Delderfield. Open source under MIT.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
   ],
   "why": [
    "short pitch"
@@ -14488,21 +12972,6 @@
   ]
  },
  {
-  "slug": "survivors",
-  "title": "Survivors",
-  "repo": "https://github.com/superman2211/survivors",
-  "pitch": "A action game from js13kGames 2022",
-  "description": "FIGHT! KILL ALL ZOMBIES!!! Desktop: Use WASD for moving, mouse for rotation. Mobile: Use left joystick for moving, right joystick. js13kGames 2022, by Clark Kent. Open source under MIT.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "sussy-bird",
   "title": "Sussy Bird",
   "repo": "https://github.com/AmanRai8/sussy_bird",
@@ -14534,22 +13003,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "swimming-with-sharks",
-  "title": "Swimming With Sharks",
-  "repo": "https://github.com/js13kGames/swimming-with-sharks",
-  "pitch": "Swim through blue water and keep away from the sharks.",
-  "description": "A js13kGames 2022 entry by @markusfisch with a swimmer in open water.",
-  "tags": [
-   "js13k",
-   "water",
-   "sharks",
-   "survival"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -14612,22 +13065,6 @@
    "wordplay",
    "narrative",
    "browser"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "taileater",
-  "title": "Tail Eater",
-  "repo": "https://github.com/szunami/taileater",
-  "pitch": "Eat your own tail in the right order to clear each puzzle board.",
-  "description": "A grid puzzle where the goal is to consume your tail without trapping yourself.",
-  "tags": [
-   "grid",
-   "snake",
-   "logic",
-   "jam"
   ],
   "why": [
    "short pitch"
@@ -14741,22 +13178,6 @@
    "planet",
    "idle",
    "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "tether",
-  "title": "tether!",
-  "repo": "https://github.com/rayhanadev/tether",
-  "pitch": "Pull things apart in a game of pure destruction.",
-  "description": "A small browser game about breaking things. Grab, pull and watch the pieces come apart.",
-  "tags": [
-   "destruction",
-   "physics",
-   "arcade",
-   "short"
   ],
   "why": [
    "short pitch"
@@ -15026,22 +13447,6 @@
   ]
  },
  {
-  "slug": "the-high-cost-of-life",
-  "title": "The High Cost Of Life",
-  "repo": "https://github.com/js13kGames/the-high-cost-of-life",
-  "pitch": "Climb a chain and keep your balance as the level shifts.",
-  "description": "A js13kGames 2022 entry by @robertocapuano with a vertical field to climb.",
-  "tags": [
-   "js13k",
-   "climb",
-   "chain",
-   "balance"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "the-horde-the-horde-the-horde",
   "title": "The Horde The Horde The Horde",
   "repo": "https://github.com/js13kGames/the-horde-the-horde-the-horde",
@@ -15079,15 +13484,15 @@
   "slug": "the-last-tear",
   "title": "The Last Tear",
   "repo": "https://github.com/corpille/the-last-tear",
-  "pitch": "The Last Tear is a short story game",
+  "pitch": "Walk Puddle to the grave of Deave, his best friend, who died in a flight accident. A short story game where you move, jump and press E to talk.",
   "description": "The Last Tear is a short story game. js13kGames 2022, by Corentin Pillet. Open source under ISC.",
   "tags": [
-   "rpg",
-   "long",
-   "js13k"
+   "story",
+   "grief",
+   "adventure",
+   "dialogue"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -15261,7 +13666,7 @@
   "slug": "the-unlucky-king",
   "title": "The Unlucky King",
   "repo": "https://github.com/js13kGames/the-unlucky-king",
-  "pitch": "Guide a small king across a brick level to the flag.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames entry by @Iftahh with a side-view level and a goal to reach.",
   "tags": [
    "js13k",
@@ -15587,22 +13992,6 @@
   ]
  },
  {
-  "slug": "tir",
-  "title": "Tir",
-  "repo": "https://github.com/js13kGames/tir",
-  "pitch": "Cross a night sky with a moon in view.",
-  "description": "A js13kGames 2021 entry by @vivianeasley with a dark field and a single light.",
-  "tags": [
-   "js13k",
-   "night",
-   "space",
-   "minimal"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "toadallyawesome",
   "title": "ToadallyAwesome",
   "repo": "https://github.com/JeremyMorgan/ToadallyAwesome",
@@ -15711,22 +14100,6 @@
    "puzzle",
    "short",
    "indie"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "traveler-of-the-light",
-  "title": "Traveler of the Light",
-  "repo": "https://github.com/pamisu-m/traveler-of-the-light",
-  "pitch": "Carry a lantern through dark ruins and keep the light alive.",
-  "description": "A short demo of an atmospheric adventure game, released with its source code.",
-  "tags": [
-   "demo",
-   "atmospheric",
-   "lantern",
-   "adventure"
   ],
   "why": [
    "short pitch"
@@ -15948,7 +14321,7 @@
   "slug": "tuts-tomb",
   "title": "Tut's Tomb",
   "repo": "https://github.com/js13kGames/tuts-tomb",
-  "pitch": "Cross a tomb floor and dodge the mummy that guards it.",
+  "pitch": "No description from the author yet.",
   "description": "A js13kGames 2022 game by @BoldBigflank set in a brown tomb with a sarcophagus in view.",
   "tags": [
    "tomb",
@@ -15981,16 +14354,15 @@
   "slug": "two-ships-passing-in-the-night",
   "title": "Two Ships Passing in the Night",
   "repo": "https://github.com/js13kGames/two-ships-passing-in-the-night",
-  "pitch": "Fly a white craft past a dark hull in close quarters.",
+  "pitch": "Pilot a small ship past a dark hull in the night. A js13kGames 2021 entry with a thin marker to steer by.",
   "description": "A js13kGames 2021 game by @razh with a ship, a shadowed structure and a small marker to steer by.",
   "tags": [
    "space",
-   "js13k",
    "flight",
+   "stealth",
    "dark"
   ],
   "why": [
-   "short pitch",
    "formula description"
   ]
  },
@@ -16071,22 +14443,6 @@
    "angband",
    "dungeon",
    "classic"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "under-the-crypt",
-  "title": "Under the Crypt",
-  "repo": "https://github.com/js13kGames/under-the-crypt",
-  "pitch": "Walk a tiled crypt floor with a lone character sprite.",
-  "description": "A js13kGames entry by @veu: a top-down tiled room with a character in the middle of it.",
-  "tags": [
-   "dungeon",
-   "js13k",
-   "tiles",
-   "explore"
   ],
   "why": [
    "short pitch"
@@ -16381,37 +14737,6 @@
   ]
  },
  {
-  "slug": "vaid",
-  "title": "VÅiD",
-  "repo": "https://github.com/stefanforsberg/js13k2021",
-  "pitch": "Move forward with [W], turn with [A] and [D]",
-  "description": "Move forward with [W], turn with [A] and [D]. js13kGames 2021, by Stefan Forsberg. Open source under ISC.",
-  "tags": [
-   "action",
-   "short",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "vegananagame",
-  "title": "Veganana",
-  "repo": "https://github.com/elifyener/VegananaGame",
-  "pitch": "Eat falling fruit as a vegan banana and chase the high score.",
-  "description": "A simple arcade game where a banana-shaped character collects fruit to climb the leaderboard.",
-  "tags": [
-   "arcade",
-   "fruit",
-   "score",
-   "jam"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "vendredi",
   "title": "Vendredi",
   "repo": "https://github.com/js13kGames/vendredi",
@@ -16491,23 +14816,6 @@
   ],
   "why": [
    "short pitch"
-  ]
- },
- {
-  "slug": "volcano-drop",
-  "title": "volcano-drop",
-  "repo": "https://github.com/js13kGames/volcano-drop",
-  "pitch": "volcano-drop is a 13 kB js13kGames 2022 entry by @justinmeiners and Robert Williams.",
-  "description": "A 13 kB js13kGames 2022 entry by @justinmeiners and Robert Williams. It opens on a menu; press the start control to play.",
-  "tags": [
-   "js13k",
-   "jam",
-   "2022",
-   "browser"
-  ],
-  "why": [
-   "short pitch",
-   "stock-only tags"
   ]
  },
  {
@@ -17022,7 +15330,7 @@
   "slug": "wonder-wanderer-3",
   "title": "wonder-wanderer-3",
   "repo": "https://github.com/js13kGames/wonder-wanderer-3",
-  "pitch": "wonder-wanderer-3 is a 13 kB js13kGames 2022 entry by @michaelprimo.",
+  "pitch": "No description from the author yet.",
   "description": "A 13 kB js13kGames 2022 entry by @michaelprimo. It opens on a menu; press the start control to play.",
   "tags": [
    "js13k",
@@ -17063,22 +15371,6 @@
    "spelling",
    "daily",
    "puzzle"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
-  "slug": "word-target",
-  "title": "Word Target",
-  "repo": "https://github.com/NARUDESIGNS/word-target",
-  "pitch": "Spell a word whose letters score exactly the target number.",
-  "description": "A React word game that sets a target score each round: drag letter tiles into the word bar until their point values add up to it, then submit.",
-  "tags": [
-   "word",
-   "spelling",
-   "maths",
-   "drag"
   ],
   "why": [
    "short pitch"
@@ -17183,22 +15475,6 @@
   ]
  },
  {
-  "slug": "yknytt",
-  "title": "YKnytt",
-  "repo": "https://github.com/youkaicountry/yknytt",
-  "pitch": "A tiny metroidvania about a small robot.",
-  "description": "Explore a compact map, find upgrades and open the way forward. Built in the spirit of Knytt, with a soft pixel look.",
-  "tags": [
-   "metroidvania",
-   "exploration",
-   "pixel",
-   "indie"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "you-have-to-get-off-line",
   "title": "You Have To Get Off Line",
   "repo": "https://github.com/js13kGames/you-have-to-get-off-line",
@@ -17216,22 +15492,6 @@
   ]
  },
  {
-  "slug": "youre-the-os",
-  "title": "You're the OS!",
-  "repo": "https://github.com/plbrault/youre-the-os",
-  "pitch": "You are the operating system. Keep the machine alive.",
-  "description": "A puzzle game where every process is a card and memory is the board. Allocate resources, kill the right programs and survive the user.",
-  "tags": [
-   "systems",
-   "processes",
-   "puzzle",
-   "humour"
-  ],
-  "why": [
-   "short pitch"
-  ]
- },
- {
   "slug": "youve-bot-mail",
   "title": "Youve Bot Mail",
   "repo": "https://github.com/js13kGames/youve-bot-mail",
@@ -17246,22 +15506,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "yoyo-haku-pool",
-  "title": "YoYo Haku Pool",
-  "repo": "https://github.com/js13kGames/yoyo-haku-pool",
-  "pitch": "Bounce around a walled pool and keep the ball in play.",
-  "description": "A js13kGames 2022 entry by @felladrin with a green pool and red walls.",
-  "tags": [
-   "js13k",
-   "pool",
-   "ball",
-   "walls"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {
@@ -17295,21 +15539,6 @@
    "short pitch",
    "formula description",
    "stock-only tags"
-  ]
- },
- {
-  "slug": "zigzagoon-overdrive-tower-defense",
-  "title": "Zigzagoon Overdrive: Tower defense",
-  "repo": "https://github.com/rndD/js13k_2021",
-  "pitch": "It’s tower defense building game",
-  "description": "It’s tower defense building game. js13kGames 2021, by Alexey Kalmakov. Open source under MIT.",
-  "tags": [
-   "strategy",
-   "long",
-   "js13k"
-  ],
-  "why": [
-   "short pitch"
   ]
  },
  {

@@ -1,0 +1,471 @@
+[
+ {
+  "slug": "convo-irl",
+  "title": "Convo Irl",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Convo IRL — a js13kGames 2018 game by @mtmckenna.",
+  "description": "Convo Irl is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Convo IRL - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13kgames-parcel-starter This repo uses Parcel to build and zip games created for js13kgames. • Requirements • The commands assume Yarn is installed. • Commands •  yarn run serve  • Start the Parcel build server at http://localhost:1234 . •  yarn run build  • Build, minify, and inline the game to ./dist/inlined/index.html . •  yarn run party  • Build, minify, inline, and zip the game to ./dist/zipped/game.zip . This command finishes with a log message that says if the zip file is under 13k."
+ },
+ {
+  "slug": "domination",
+  "title": "Domination",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "territory",
+   "two-player",
+   "board",
+   "score"
+  ],
+  "pitch": "Paint more of the board than your rival before the match ends.",
+  "description": "A two-player territory game on a colour grid, scored as a percentage for each side.",
+  "pageTitle": "Domination - js13kGames 2018",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "eaaito",
+  "title": "EAAITO",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "grid",
+   "minimal",
+   "abstract",
+   "js13k"
+  ],
+  "pitch": "Move a purple dot across a checkered board.",
+  "description": "A js13kGames 2018 entry by @inlbe. A checkered field with a single purple token.",
+  "pageTitle": "EAAITO - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "EAAITO"
+ },
+ {
+  "slug": "faraday-cage-rampage",
+  "title": "Faraday Cage Rampage",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "handheld",
+   "timer",
+   "arcade",
+   "retro"
+  ],
+  "pitch": "Bounce around a handheld gadget and hit the targets before the clock runs out.",
+  "description": "An arcade game drawn like a grey hand-held, with a timer and on-screen controls.",
+  "pageTitle": "Faraday cage Rampage - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Faraday cage Rampage •   • js13KGames entry for 2018. Theme: Offline • A bullet hell game about a hermit disrupting telecommunication system antennas. • Destroy drones with the energy you accumulate on your Tin Foil Hat, collect 10 scraps to build faraday cages around each antenna and get 'em all offline! • All art work was done pixel by pixel using a text-editor, mapping each character to a color. Some tile details and animations are generated randomly. • The look and feel and play experience where inspired by games like Nuclear Throne and Battle City, with arcade elements. • It's the first full game I have ever made. It was fun to learn lots of new stuff. If I had more time and game-size, I would do: •  Special attack and defence, like \"dash\" and \"blast all enemies\"  More story details  Other types of terrains  Better auto adjust screen size (tried simple things, but it was interfering"
+ },
+ {
+  "slug": "fknight",
+  "title": "Fknight",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2018,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "rpg"
+  ],
+  "pitch": "FKnight — a js13kGames 2018 game by @daxartio.",
+  "description": "Fknight is a rpg entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "FKnight - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Runner13k • Demo • License • Runner13k is released under GNU GPL v3. • Copyright (C) 2018 Akhtarov Danil • This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. • This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details. • You should have received a copy of the GNU General Public License along with this program. If not, see . • Kontra.js •  kontra.js is released under MIT License. • Copyright (c) 2015 Steven Lambert. • TinyMusic •  TinyMusic is released under • MIT License. • Get started •   •   •"
+ },
+ {
+  "slug": "friendly-alien",
+  "title": "Friendly Alien",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "You are a friendly alien who helps human",
+  "description": "You are a friendly alien who helps human. js13kGames 2018, by Duke Tran. Open source under MIT.",
+  "pageTitle": "Friendly Alien - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Friendly Alien - JS13k 2018  ============= My submission for the Js13kGames 2018. The theme is 'offline' • Description --------- You are an alien. Navigate through the asteroids to reach the satelite. • Tools ----- Kontra.js for the game loop, sprite, and animation • Gulp for building the game. • Credit ------- The alien and asteroids are created by Kenny Also my friends Cuong Nguyen and Hieu Vu for help with the game."
+ },
+ {
+  "slug": "gib",
+  "title": "Gib",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Gib — a js13kGames 2018 game by @attilahorvath.",
+  "description": "Gib is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Gib - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Gib A tiny Metroidvania. • Oh no, Gib’s systems went offline! Help him regain his abilities by collecting items to bring them back online. But watch out for hazards along the way! • Launch dev build • Originally created for the js13kGames competition in 2018. The theme was 'offline'. • Launch compo version • Controls (none of them are available at the start) - Arrows / WASD / Gamepad analog stick - Move - X / K / Gamepad A button - Jump - Z / J / Gamepad B button - Shoot / Drill when pushing against bricks • Compatibility The game has been tested successfully in the current versions of Chrome, Firefox, Opera, Safari and Edge on Linux, Windows and macOS. • For gamepad compatibility, the PowerA Nintendo Switch Wired Controller and THEC64 Mini Joystick was tested. • Development Install dependencies: •   • Build the bundle: •   • Or watch for changes and automatically rebuild: •   • Serving "
+ },
+ {
+  "slug": "goblin-tower-13k",
+  "title": "Goblin Tower 13k",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "strategy"
+  ],
+  "pitch": "Goblin Tower 13k — a js13kGames 2018 game by @mys.",
+  "description": "Goblin Tower 13k is a strategy entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Goblin Tower 13k - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Goblin Tower 13k • Goblin Tower 13k (aka) Icy Tower / Xjump game clone. 8-bit pixel art HTML5 platform game set in a tower, where the player's goal is to jump as high as possible. • https://mys.github.io/goblin-tower-13k/ •  zipped size: 13KB (13312 bytes)  • Game jams • The game competes in 2 contests: • 1. Steem Monsters Game Jam •  Main character is Goblin (Sorcerer) from Steem Monsters universe. He is jumping up through each of Splinter's world (Fire, Water, Earth, Life, Death and Dragon). On his tour, player discover many characters and places from the card game. •  https://steemit.com/steemmonsters/@steemmonsters/steem-monsters-usd1-000-game-jam-invitational-in-collaboration-with-utopian-io-steemgg-and-blocktrades •  https://itch.io/jam/steem-monsters-1000-invitational • 2. Js13kGames •  Minigame takes part in HTML5 Game Developers competition - Js13kGames, where compressed file si"
+ },
+ {
+  "slug": "hans-fixes-the-internet",
+  "title": "Hans Fixes the Internet",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Hans the Giants’ internet has broken Help the man from the ISP get to Hans’ giant house",
+  "description": "Hans the Giants’ internet has broken Help the man from the ISP get to Hans’ giant house. js13kGames 2018, by madmarcel. Open source under MIT.",
+  "pageTitle": "Hans Fixes the Internet - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13k-base Boilerplate template for making very small games • Usage Run npm install  • - npm start   - builds files from ./src/index.js as an entry point  - places files into ./build   - serves ./build   - watches ./src for specific file types • - npm test (doesn't actually run tests)  - builds minified files from ./src/index.js as an entry point  - places files into ./build   - builds a single html file and moves assets into ./compile   - serves ./compile   - watches ./src for specific file types • - npm run package   - builds minified files from ./src/index.js as an entry point  - places files into ./build   - builds a single html file and moves assets into ./compile   - zips ./compile into a ./releases"
+ },
+ {
+  "slug": "horse-racing-game-javascript",
+  "title": "Horse Racing",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "racing",
+   "horses",
+   "arcade",
+   "fast"
+  ],
+  "pitch": "Pick a horse and watch the race unfold on a dirt track.",
+  "description": "A small browser horse-racing game: choose a runner, then follow the field to the finish line.",
+  "pageTitle": "Horse Racing",
+  "metaDesc": "",
+  "readme": "Horse Racing Game (JavaScript)  • To test or play the game feel free to use my GitHub's: Live Demo • Table of Contents - About The Project - Technical Stack - Features - Usage - License • About The Project • This project is designed to emulate the experience of horse racing. It is a simple yet captivating game where players can bet on the horses and watch the race. Each horse has unique attributes that affect its performance in the race, making the game unpredictable and exciting. The game is designed to be intuitive and user-friendly, making it accessible to players of all ages and experience levels. • Technical Stack • The game is built using the following technologies: • - HTML: The structure of the web page. - CSS: Styling the web page. - JavaScript: The core functionality of the game. - GitHub Pages: Hosting the game online. • Features • - Horse selection: Choose the horse to bet on"
+ },
+ {
+  "slug": "hoverla",
+  "title": "[Hoverla]",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "A action game from js13kGames 2018",
+  "description": "No friends. No smartphones. No Internet. No one helps you. Just you and the mountain. Could you reach the peak? You can use only y. js13kGames 2018, by Viktor Uhryn. Open source under ISC.",
+  "pageTitle": "[Hoverla] - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Hoverla • Little action adventure game for JS13kGames... • No friends. No smartphones. No Internet. No one helps you. Just you and the mountain. Could you reach the peak? You can use only your mouse or touchscreen. Good Luck!"
+ },
+ {
+  "slug": "invoke-the-code",
+  "title": "Invoke the Code",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "arcade",
+   "orbs",
+   "reflex"
+  ],
+  "pitch": "Line up glowing orbs in a dark arena.",
+  "description": "A js13kGames 2018 entry by Candelibas. Small coloured orbs move across a dark field while you steer your own.",
+  "pageTitle": "Invoke the Code! - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "invokethecode A spell casting game made with Kontra.js for JS13K Jam"
+ },
+ {
+  "slug": "keep-online",
+  "title": "Keep online",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Destroy the enemy, keep online",
+  "description": "Destroy the enemy, keep online. js13kGames 2018, by langq235. Open source under MIT.",
+  "pageTitle": "Keep online - js13kGames 2018",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "keep-them-off-the-line",
+  "title": "Keep Them Off the Line",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2018,
+  "licence": "MPL-2.0",
+  "tags": [
+   "js13k",
+   "defence",
+   "waves",
+   "minimal"
+  ],
+  "pitch": "Hold a green line against waves of incoming shapes.",
+  "description": "A js13kGames 2018 entry by Gabboraron. You defend a line on a green field from shapes that push toward it.",
+  "pageTitle": "Keep them OFF the LINE - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Keep them OFF the LINE - JS13K2018 • This is a vr game for JS13K competition in 2018. • The player should keep the zombies off the red line. The position of the zombies is randomized in each wave. • Further development opportunities • You can attach sound to zombies, or for click event , but then the size will be much bigger than 13Kb zipped."
+ },
+ {
+  "slug": "kristal-quest",
+  "title": "Kristal Quest",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "pixel",
+   "lava",
+   "side-scroller"
+  ],
+  "pitch": "Jump across floating platforms above a lake of lava.",
+  "description": "A small pixel platformer: hop green ledges, dodge the drop and avoid the lava below.",
+  "pageTitle": "Kristal Quest",
+  "metaDesc": "A Phaser 3 game demo",
+  "readme": "• Kristal Quest ============= •  Marooned! You must collect crystals to power your spaceship while avoiding hostile life forms. • A Phaser 3 demo made with brunch-phaser. • Controls -------- • - cursor keys - D toggle physics debug - F start full screen (if available) - Q quit (to menu) • Features -------- • - 99 levels - advanced slime AI - arcade physics - bitmap text - fruit - game data registry - grid alignment - load progress - particles - scene data passing - scene switching - tiling sprite - timer events - tweens"
+ },
+ {
+  "slug": "lasergrid",
+  "title": "Lasergrid",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "laser",
+   "grid",
+   "reflex",
+   "jam"
+  ],
+  "pitch": "Guide a laser through a dark grid of blocks without touching them.",
+  "description": "A js13kGames 2018 entry by sorskoot: a dark arena of white blocks with a laser line to guide.",
+  "pageTitle": "Lasergrid - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "JS13kGames Offline Repo for the 2018 js13k games compo"
+ },
+ {
+  "slug": "ld42-game",
+  "title": "No More Space",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "game-jam",
+   "shooter",
+   "ld42",
+   "phaser"
+  ],
+  "pitch": "Destroy everything before the screen runs out of room.",
+  "description": "A Ludum Dare 42 entry built on Phaser CE. The theme was running out of space, so keep clearing the field.",
+  "pageTitle": "Dash Brawler by Artsiom Trubchyk",
+  "metaDesc": "",
+  "readme": "Dash Brawler •   •  A game made over 48 hours during the 42th Ludum Dare.  • This is an arena brawler game, the only way to win is to push your opponent into the abyss. Destroy everything until there's no more space!​ •   •  COMPO version tagged as \"ld42-compo-release\". • Created with •  Phaser JS Boilerplate • Build instructions • Requires NodeJS, NPM or Yarn. •  $ yarn install  $ grunt"
+ },
+ {
+  "slug": "linkup",
+  "title": "Linkup",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "browser",
+   "open source",
+   "arcade"
+  ],
+  "pitch": "Match pairs of tiles on a Chinese link-up board.",
+  "description": "A Chinese link-up (lianliankan) board: join two matching tiles with a path of at most three turns.",
+  "pageTitle": "连连看",
+  "metaDesc": "",
+  "readme": "在线玩：https://gd4ark.github.io/linkup • 游戏截图： •   • 如对您有帮助，欢迎Star！😋"
+ },
+ {
+  "slug": "network-hell",
+  "title": "Network Hell",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "maze",
+   "minimal",
+   "black-and-white",
+   "jam"
+  ],
+  "pitch": "Find the way out of a white maze drawn on a black field.",
+  "description": "A js13kGames 2018 entry by zackurben: a maze game with a white corridor on a black field.",
+  "pageTitle": "Network Hell - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "NETWORK HELL • In Network Hell, you play the role of a request traveling back up the OSI Stack to try and connect to the outside world. Move quickly and pickup packets along the way to provide data to your consumer with the least response time. • This is a submission for JS13kGames! •   • Objective Make your way to the end of the maze as fast as possible. You may pick up objectives on your way. Finishing the level earlier will yield a higher score multiplier. • Controls  Desktop: Use w a s d or arrow keys •  Mobile: Use gyroscope (works best with screen orientation locked to portrait) • Team  Zack Urben: GitHub, Twitter •  Jonathan Darling: GitHub • Tech Details • This is an open source project under the MIT license, see LICENSE.md for additional information. • Usage   • Development   • Included Scripts • dev-server  npm run dev-server  •  Start the webpack dev server and watch for any f"
+ },
+ {
+  "slug": "off-line",
+  "title": "Off Line",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Off Line — a js13kGames 2018 game by @gllms.",
+  "description": "Off Line is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Off Line - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Off Line • A game made for the JS13kGames coding competition. • License • Licensed under the MIT License."
+ },
+ {
+  "slug": "offline-paradise",
+  "title": "Offline Paradise",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "The world, a paradise, has gone offline; everything has become grey and dangerous",
+  "description": "The world, a paradise, has gone offline; everything has become grey and dangerous. js13kGames 2018, by Pim Schreurs. Open source under ISC.",
+  "pageTitle": "Offline Paradise - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Offline Paradise - A js13kGames submission • This is a simple platformer created for the js13kGames competition of 2018. The theme was \"offline\". • About the code • If you want to modify the code, just start by running •   • Creating levels • There is also a level editor! To make your own levels, just run •   • How to use it is far from trivial, so here is a little manual: • - Left click to draw or edit the properties of objects - Right click to erase - Use the number keys 1 until 8 to change what thing to draw or edit - Press space to play the level - Press Ctrl-C to copy the level's JSON to the clipboard - To save the level, add the copied JSON to assets/levels.json  - To load a level, press 0 and then the index of the level in assets/levels.json"
+ },
+ {
+  "slug": "offline-race",
+  "title": "Offline Race",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Offline Race is an online game where you have to defeat to your rival in a race to get connection",
+  "description": "Offline Race is an online game where you have to defeat to your rival in a race to get connection. js13kGames 2018, by Leandro del Olmo. Open source under MIT.",
+  "pageTitle": "Offline Race - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Offline Race • An multiplayer online game where you have to win a race to get connected."
+ },
+ {
+  "slug": "phaser3-simple-rpg",
+  "title": "Simple RPG",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "phaser",
+   "rpg",
+   "tilemap",
+   "typescript",
+   "knight"
+  ],
+  "pitch": "Walk a tiled dungeon as a knight and talk to the villagers you meet.",
+  "description": "A small Phaser 3 role-playing demo with a Tiled map, a playable character and NPC dialogue.",
+  "pageTitle": "Phaser3 Simple RPG",
+  "metaDesc": "",
+  "readme": "phaser3-simple-rpg •   • Presentation • This is just an ambition free project that I developed as an exercice with Typescript and Phaser. • Some things are out-to-date and some patterns I hadn't the knowledge of would greatly improve the readability now! • Also, it needs some upgrades in the dependencies (the Phaser version here is becoming old!) • Prerequisites • - Node 10 - yarn - A recent browser (Chrome 67) - Tiled for map edition • Installation •   • That's it 😊 • Credits • Assets by ansimuz"
+ },
+ {
+  "slug": "pillar-valley",
+  "title": "Pillar Valley",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "3d",
+   "expo",
+   "casual",
+   "experiment"
+  ],
+  "pitch": "A small 3D game built with Expo and three.js.",
+  "description": "A cross-platform video game built with Expo and three.js that runs in the browser.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Welcome to Pillar Valley 👋  •                       • Play •   • App Stores •   •   • - App Clip URL • Stack 🥞 • - Expo - THREE.js - GSAP"
+ },
+ {
+  "slug": "platformgame",
+  "title": "Phaser Platform Game",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "phaser",
+   "jumping",
+   "levels"
+  ],
+  "pitch": "Run and jump across a Phaser platform level.",
+  "description": "A small platform game made with Phaser 3, with a scrolling level to cross.",
+  "pageTitle": "Game Development Assignment",
+  "metaDesc": "",
+  "readme": "PhaserJS 3 Platform Game • About the game •  - You play as \"The Wizard\". A protector of Christchurch, NZ, during the Earthquakes.  - You must battle your way through the world of liquefaction and avoid the nasty underworld zombies  - Collect the coins for extra points and more lives • Tech •  Phaser 3 - An open source HTML5 game framework that offers WebGL and Canvas rendering across desktop and mobile web browsers.  Code Sandbox - The online code editor for Web • Play • Play Current Version: https://ncpleslie.github.io/PlatformGame/ •  Iteration Play the game   ------ ------   Iteration 1 https://codepen.io/ncpleslie/project/editor/DKrmbe   Iteration 2 https://codesandbox.io/s/q8l58q4v8q   Iteration 3 https://codesandbox.io/s/o92v3xy5r9   Iteration 4 https://codesandbox.io/s/6486xq6q43   Iteration 5 https://codesandbox.io/s/o9wvznpjny   Iteration 6 https://codesandbox.io/s/ooyzxr5mxq  •"
+ }
+]

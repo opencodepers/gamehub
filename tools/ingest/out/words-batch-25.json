@@ -1,0 +1,473 @@
+[
+ {
+  "slug": "dive-and-pick",
+  "title": "dive-and-pick",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "Steer the dot down the tunnel and pick up what you find.",
+  "description": "A 13 kB js13kGames 2020 entry by @lpagg. It runs in the browser from the jam play page.",
+  "pageTitle": "Dive and Pick - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Dive-and-Pick Js13kGames 2020 submission"
+ },
+ {
+  "slug": "doodle-jump",
+  "title": "Doodle Jump",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "climb",
+   "arcade",
+   "endless"
+  ],
+  "pitch": "Bounce up a column of platforms and never stop climbing.",
+  "description": "A clone of Doodle Jump in JavaScript: hop from platform to platform and keep going up.",
+  "pageTitle": "Doodle Jump",
+  "metaDesc": "",
+  "readme": "• Doodle Jump •  English 中文  •  Play Online  •   •   •   • --- •   English • A browser-based Doodle Jump arcade game featuring hand-drawn notebook art, four playable themes with 3D parallax backgrounds, classic power-ups, monsters, UFOs, and full desktop & mobile controls. • Themes Switch freely between 4 themes from the Start Menu — each with its own atmosphere, costumed Doodler, platforms, enemies, and unique black-hole/vortex hazard: - Classic : Iconic cream graph-paper notebook, original Doodler, classic monsters, and colorful platforms. - Space : Clean midnight-navy starry grid with multi-layer 3D parallax planets & satellites, NASA-style Astronaut Doodler, sci-fi platforms, glowing cyan plasma shots, cosmic black hole, and space aliens. - Ocean : Underwater coral canyon with swaying sunbeams and 3D parallax sea life, brass diving-suit Doodler, bubble & stone platforms, underwater w"
+ },
+ {
+  "slug": "dungeonsanddirectories",
+  "title": "Dungeons and Directories",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "text-adventure",
+   "filesystem",
+   "experimental",
+   "click-to-play"
+  ],
+  "pitch": "Play a text adventure that lives inside your file browser.",
+  "description": "A text adventure laid out as folders and files: you read each room as a directory and choose your next step from what is inside it.",
+  "pageTitle": "Dungeons and Directories",
+  "metaDesc": "Dungeons and Directories is a short text adventure game that you play in your file browser.",
+  "readme": "• Dungeons and Directories is a short text adventure game that you play in your file browser.  • - How it was made - Website"
+ },
+ {
+  "slug": "edge-not-found",
+  "title": "Edge Not Found",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Edge Not Found is a Sokoban-style puzzle game set on an infinitely repeating grid",
+  "description": "Edge Not Found is a Sokoban-style puzzle game set on an infinitely repeating grid. js13kGames 2020, by Tom Hermans. Open source under MIT.",
+  "pageTitle": "Edge Not Found - js13kGames 2020",
+  "metaDesc": "A Sokoban-style puzzle game set on an infinitely repeating grid. Push the boxes to the targets in 20+ tricky puzzles. By Tom Hermans (@Auroriax) for js13k 2020.",
+  "readme": "Edge Not Found is a Sokoban-style puzzle game set on an infinitely repeating grid. There are 20+ puzzles and they can get pretty tricky. Tested in Firefox and Chrome. My submission for js13k 2020. You can play it on js13kgames or itch.io. To build the game, start a web server in the root folder of this project and open index.html, or use Web2Exe to make desktop builds. • It uses rough by Preet Shihn for rendering (under the MIT License) and ZzFX by Frank Force for audio effects (also under the MIT License). The rest of the project is under the Charity License, which is fairly permissive but prohibits commercial exploitation. •   • Postmortem • So I participated in js13k again this year, this time sticking to my cards better and decided to make an eye- as much as a brain-bending puzzle game called Edge Not Found. After working for almost a year in TypeScript (and Canvas) for my job, I fee"
+ },
+ {
+  "slug": "employee-not-found",
+  "title": "Employee Not Found",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Deliver mail as a mail delivery office robot!",
+  "description": "Deliver mail as a mail delivery office robot!. js13kGames 2020, by jayther. Open source under MIT.",
+  "pageTitle": "Employee Not Found - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Employee not Found ================== • An entry for JS13KGames 2020, with the theme \"404\". • Technical Info • - Custom game engine with basic DisplayObject-style scene graph and essential rendering components. - The blue top-down robot graphic from https://kenney.nl/ - gulp.js build system with modules. - Mustache (via gulp-mustache) for template string replacements during build - Normal web JavaScript, concatenating JavaScript files into one (via gulp-concat). - UglifyJS (via gulp-uglify) for minifying JS, with name-mangling option enabled. - gulp-htmlmin for minifying HTML. - gulp-sass for variables and minifying CSS - gzip (via gulp-zip) for compressing. - express for local testing. • Setup •  npm install  • Build (no minify) •  npm run gulp build  • or, with gulp globally installed: •  gulp build  • or, in VSCode, gulp build is the default build task: •  Ctrl+Shift+B  • This generat"
+ },
+ {
+  "slug": "every-alien-loves-404",
+  "title": "Every Alien Loves 404",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "===== Game Background ===== You are an alien visiting the Earth",
+  "description": "===== Game Background ===== You are an alien visiting the Earth. js13kGames 2020, by Wenli Zhang. Open source under ISC.",
+  "pageTitle": "Every Alien Loves 404 - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "EVERY ALIEN LOVES 404 •   • This is @devyumao and @Ovilia's entry for Js13kGames 2020. This year's theme is 404 . •  PLAY!  • Game Background • You are an alien visiting the Earth. Your goal is to find 10 DNA samples. • But on the way to do that, humans may witness your flying saucer. They may tweet about what they see and the public pressure will terminate your agreement with some governments that secretly allow you to collect these DNA samples. So, you need to make the most influential tweets to be 404 as long as collecting DNA samples. • Controls •  A / S / D / W to move around. • Hold SPACE then release to collect DNA samples or make tweets 404."
+ },
+ {
+  "slug": "factorish",
+  "title": "Factorish",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "factory",
+   "automation",
+   "belts",
+   "simulation"
+  ],
+  "pitch": "A tiny factory game about belts and ore.",
+  "description": "Mine ore, lay belts and feed the machines that make more machines. A small Factorio-style sandbox that runs in a few files.",
+  "pageTitle": "Conveyor",
+  "metaDesc": "",
+  "readme": "FactorishJS =========== • Factorio-style base building game with HTML5+JavaScript • Try it now! https://msakuta.github.io/FactorishJS/FactorishJS.html •   • Features -------- • This project is a demonstration that how plain HTML5 and JavaScript can be used to create a game with complexity like the great game Factorio. • Note that there is a fork of this project called FactorishWasm, which uses HTML canvas and WebAssembly via Rust. It is more easy to develop in larger scale for me, so it has more features than this one. • How to play ----------- • If you have played Factorio, it should be straightforward. It is similar to Factorio's god mode, where there is no physical player but you can manipulate buildings directly. •  Cursor •   • This indicates a tile under the mouse cursor. •  Harvesting • Right clicking on a building or ore harvests it. If it was an ore deposit, it takes some time t"
+ },
+ {
+  "slug": "find-all-pages",
+  "title": "find-all-pages",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "Follow the arrows and find every page in the grid.",
+  "description": "A 13 kB js13kGames 2020 entry by @stackshub. It runs in the browser from the jam play page.",
+  "pageTitle": "Find All Pages - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Find All Pages • Simple maze game • Controls • Mouse, Touch, Key •  Key Control   -------------------- -------------   R Readme   M Mute On / Off   Space, Enter Start / Next   Q Quit   S Shuffle   w, a, s, d, Arrow Move   r, Escape Retry   z, Backspace, Delete Undo"
+ },
+ {
+  "slug": "flour-oh-flour",
+  "title": "Flour Oh Flour",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "farming",
+   "js13k",
+   "cozy",
+   "wheat"
+  ],
+  "pitch": "Reap wheat, mill flour and live the farm life.",
+  "description": "A small farm game made for the 2020 js13kGames competition: harvest wheat, gather flour and keep the farm running.",
+  "pageTitle": "🌾 Flour Oh! Flour",
+  "metaDesc": "Reap wheat, Gather flour, Enjoy the farm life in this game made for the 2020 js13kGames.com competition.",
+  "readme": "Flour Oh! Flour •   •  Reap wheat, Gather flour, Enjoy the farm life in this game made for the 2020 js13kGames.com competition. •   • 🌾 play!  • 🏆 or go to the js13k entry page • License • MIT"
+ },
+ {
+  "slug": "flow-of-four",
+  "title": "Flow of Four",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "Unlicense",
+  "tags": [
+   "night",
+   "character",
+   "moody",
+   "js13k"
+  ],
+  "pitch": "Guide a purple figure through a night scene.",
+  "description": "A js13kGames 2020 entry by @SubZtep. A dark scene with a purple character and a small HUD.",
+  "pageTitle": "Flow of Four - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Flow of Four :eye: • Js13kGames • #4o4 • 2020. •  Release in this branch is a work in progress, I'm going to continue in a separated branch.  Keep this for the gamejam, there are a few seconds of fun, if you are interested in an earlier (and better)  stage click here to run • --- • Game Controls • Left joystick for all directions is moving. • Right joystick only for x angles rotate. • Grab and Trigger for the birds (depends). • What Without RIG • Tested only with Oculus Rift and its Touch Controller . Certainly PC, GTX 1070 and on Chrome , but it was okay on Firefox as well with quite a bit performance differences. Maybe runs on different platforms, not sure, nevertheless it's not intended to run in a non-virtual environment. • Without working VR headset • Find quickly the NoVR button on the bottom-left corner right after page-load to able to visit scenes without ~~interactive~~ experien"
+ },
+ {
+  "slug": "fx404seconds",
+  "title": "fx404seconds",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "Unlicense",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "fx404seconds is a 13 kB js13kGames 2020 entry by @DarknessFX.",
+  "description": "A 13 kB js13kGames 2020 entry by @DarknessFX. It opens on a menu; press the start control to play.",
+  "pageTitle": "FX404Seconds - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "FX404Seconds Source • js13K GameJam Source code."
+ },
+ {
+  "slug": "go-go-programming-dystopia",
+  "title": "Go Go Programming Dystopia",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "dungeon",
+   "top-down",
+   "energy",
+   "jam"
+  ],
+  "pitch": "Explore a tiled dungeon, collect energy and keep running.",
+  "description": "A js13kGames 2020 entry by adrian-rivarola: a top-down dungeon with an energy counter in the corner.",
+  "pageTitle": "Go Go Programming Dystopia - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13k"
+ },
+ {
+  "slug": "highway-404",
+  "title": "Highway 404",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "driving",
+   "arcade",
+   "road",
+   "js13k"
+  ],
+  "pitch": "Steer a car down a highway and collect teapots.",
+  "description": "A js13kGames 2020 entry by @herebefrogs. A road with a car, teapots and steering prompts.",
+  "pageTitle": "Highway 404 - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Highway 404 ==================== • My game entry for JS13K Games 2020 on the theme \"404\". • Getting Started --------------- •   • Special Thanks & Credits ------------------------ - Eoin McGrath for his original build script - Peters and flo- for their pixel font from Glitch Hunter - Ryan Malm for sharing his Twitter message code - Maxime Euziere for his switch/case approach to handling game screens in update/render/input handlers - Florent Cailhol for suggesting Terser in place of UglifyJS - Frank Force and Keith Clark for their über smoll sound & music players, ZzFX and ZzFX Music respectively - play tester extraordinaire Di Liu, Nael El Shawwa & Cory Borg for their candid feedback - Matt Deslaurier for canvas-sketch-util's lerp functions"
+ },
+ {
+  "slug": "js-15-puzzle",
+  "title": "Fifteen Puzzle",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "sliding",
+   "puzzle",
+   "classic",
+   "numbers"
+  ],
+  "pitch": "Slide the numbered tiles back into order.",
+  "description": "The classic fifteen puzzle with sliding tiles, written in JavaScript.",
+  "pageTitle": "Fifteen Puzzle Game",
+  "metaDesc": "",
+  "readme": "Fifteen Puzzle •   • A simple html5 puzzle game made with HTML, CSS, and JavaScript. It uses Phaser JS as a game framework."
+ },
+ {
+  "slug": "js13k-2020-404",
+  "title": "JS13K 2020: 404",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "small",
+   "minimal"
+  ],
+  "pitch": "A tiny game built on the 2020 theme, a missing page.",
+  "description": "A js13kGames 2020 entry that takes the 404 theme and fits the whole game into thirteen kilobytes.",
+  "pageTitle": "js13k 2020 – And then it was gone.",
+  "metaDesc": "",
+  "readme": "js13k 2020: And then it was gone. •   • Entry for the js13k competition of 2020.  Theme: 404 (Not Found) • Description • A 2D platformer. Make quick decisions where to jump next while the ground you touched before crumbles behind you. Only the sturdy pillars are save and are a point to return to should you fall. • Contains two levels and a short outro. • Controls • Keyboard •  WASD / ZQSD / Arrow keys to move  Space to jump  Backspace to reset to last check point  Escape to pause/unpause • Gamepad •  D-Pad or sticks to move  X (DualShock) / A (Xbox) to jump  Triangle (DualShock) / Y (Xbox) to reset to last check point  Options (DualShock) / Start (Xbox) to pause/unpause"
+ },
+ {
+  "slug": "keepem-404",
+  "title": "keepem-404",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "keepem-404 is a 13 kB js13kGames 2020 entry by @sorskoot.",
+  "description": "A 13 kB js13kGames 2020 entry by @sorskoot. It opens on a menu; press the start control to play.",
+  "pageTitle": "Keep&#39;em 404 - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13kgames 2020 Repository for our js13Kgames entry for 2020"
+ },
+ {
+  "slug": "logic-shooter",
+  "title": "Logic Shooter",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Logic Shooter is a game which you have to destroy the error that doesn’t allow the page to be found",
+  "description": "Logic Shooter is a game which you have to destroy the error that doesn’t allow the page to be found. js13kGames 2020, by Jorge Trad. Open source under ISC.",
+  "pageTitle": "Logic Shooter - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "LogicShooter • Description • Logic Shooter is a game which you have to destroy the error that doesn’t allow the page to be found. • Instructions  • The only way to defeat the error is by supplying the logic gates inputs with energy. This can be done by pressing the buttons in the bottom left, and if you want to change the position of the logic gates, you can rotate them by pressing the buttons in the bottom right. You can also press the a, s, left arrow and right arrow keys to perform the same actions. The one on the left is an And Logic Gate. Its TWO inputs must be supplied with energy in order to shoot the error. The one on the top is an Or Logic Gate. Just ONE of its inputs needs to be supplied with energy in order to shoot the error. Lastly, keep in mind that you lose energy every time an input is activated. You also need to mind the timer to avoid running out of time. Good luck!! c:"
+ },
+ {
+  "slug": "minipunk",
+  "title": "Minipunk",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "city",
+   "builder",
+   "night",
+   "jam"
+  ],
+  "pitch": "Build a small night city, tile by tile, on a dark map.",
+  "description": "A js13kGames 2020 entry by codyebberson: a tiny city builder with glowing tiles on a dark map.",
+  "pageTitle": "MINIPUNK - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "minipunk ======== • A short 3D action game for the 2020 js13kGames Competition. • The evil 404 Megacorp threatens to take over the internet. You must stop them! • Controls: WASD - move Left click - attack Right click - zoom Spacebar - jump Tip: Try zoom + attack •     • Tested on Chrome, Firefox, and Edge on Mac and Windows. • Development • The source is all vanilla JavaScript which can be run directly by the browser. • Use a simple static HTTP server (i.e., Python http.server or NPM http-server) to serve the directory. • Open index.html in your browser, such as http://localhost:8000/index.html  • Building • Requirements:  wget (to download Google Closure Compiler)  Java 7+ (to execute Google Closure Compiler)  Efficient-Compression-Tool • Run: •   • Which does the following:  Produces a self contained index file at dist/index.html   Produces a ready-to-go zip file at public.zip  • To te"
+ },
+ {
+  "slug": "oceanpop",
+  "title": "Oceanpop",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "match 3",
+   "relaxing",
+   "puzzle",
+   "casual"
+  ],
+  "pitch": "Match three sea creatures with a twist.",
+  "description": "A relaxing match-three puzzle game with a twist, playable in the browser.",
+  "pageTitle": "OceanPop | A relaxing match 3 puzzle game with a twist",
+  "metaDesc": "A relaxing match 3 puzzle game with a twist",
+  "readme": "• Summary • Dive into the relaxing world of OceanPop and experience waves of match-3 gameplay with the three modes available!  • Don‘t get crushed by the tides before completing the 35 levels in regular mode , feel the rush of the currents in challenge mode or just go with the flow of the ocean breeze in relaxed mode ! • How to Play • In OceanPop the goal is to reach the target score before running out of moves. Earn points by lining up 3 or more shells of the same type. This is done by moving one shell as far horizontally or vertically as the user would like, but it can only be placed if it creates a match. Each time this is done, a move is used. • Shells •   • There are a couple of different shells to match. From the left, the first 5 all give points. The more matches in one turn the more points. The other 2 have a different effect, though: • - Don't match the sea urchin , it will cost"
+ },
+ {
+  "slug": "paratrooper",
+  "title": "Paratrooper",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "dos",
+   "turret",
+   "retro",
+   "remake"
+  ],
+  "pitch": "Defend the ground from falling paratroopers.",
+  "description": "A remake of the old DOS game: rotate your turret and shoot the planes and paratroopers before they land. Simple, quick and addictive.",
+  "pageTitle": "Paratrooper",
+  "metaDesc": "",
+  "readme": "Paratrooper • A browser remake of the classic 1982 arcade game Paratrooper , inspired by denix666/paratrooper. Single HTML file, vanilla JavaScript, HTML5 Canvas — no build step, no dependencies. •  ▶ Play online  •   • Run • Play it directly at , or open  index.html locally in any modern browser — that's it, no build step. •   • If your browser blocks audio until you interact, the first key press unlocks sound. • How to play • You command an anti-aircraft gun at the center of the screen. Helicopters fly across the sky from both sides and drop paratroopers. Shoot the helicopters, or shoot the paratroopers (or their parachutes — they die from the fall if the chute opens too low). • Survivors who land safely walk toward your bunker and start stacking against its walls. If four pile up on either side, the top one climbs over the gun and it's game over.  • Controls • Keyboard •  Key Action  "
+ },
+ {
+  "slug": "pig-game",
+  "title": "Pig Game",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "dice",
+   "board",
+   "party",
+   "classic"
+  ],
+  "pitch": "Roll the dice, bank the score, or push your luck.",
+  "description": "A browser version of the classic Pig dice game, played between friends and family.",
+  "pageTitle": "Pig Game",
+  "metaDesc": "",
+  "readme": "Pig-game • Pig-game(ludo) is a classic board game played between friends and family. Play the dice game of kings! Recall your childhood! • GAME RULES: • - The game has 2 (default) to 4 players, playing in rounds - In each turn, a player rolls a dice as many times as he wishes. Each result get added to his ROUND score - BUT, if the player rolls a 1, all his ROUND score gets lost. After that, it's the next player's turn - The player can choose to 'Hold', which means that his ROUND score gets added to his GLOBAL score. After that, it's the next player's turn - The first player to reach 100 points on GLOBAL score wins the game. • How to win: The player with the greater value on the side of the dice wins. • Set number of players: Add players=DESIRED PLAYER NUMBER parameter to the end of the URL. • Example: https://gouri-panda.github.io/Pig-game/?players=4 • Set Up: This project can be tested "
+ },
+ {
+  "slug": "quadrilactic",
+  "title": "Quadrilactic",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "Apache-2.0",
+  "tags": [
+   "grid",
+   "logic",
+   "minimal",
+   "puzzle"
+  ],
+  "pitch": "Four sides, one grid, a lot of thinking.",
+  "description": "A grid puzzle built around quadrilaterals and placement. Each level adds a rule, and the board stays small.",
+  "pageTitle": "Quadrilactic by bencoveney",
+  "metaDesc": "",
+  "readme": "Quadrilactic • A simple HTML5 canvas game built using typescript. • http://bencoveney.github.io/Quadrilactic/ • Todo List • - Tidy up codebase  - Refactor  - Linting  - Component Entity System - Pickups - Make the title screen more exciting - Prompt for player to start jumping - Screenshake on bounce - More particles (eg on bounce) - Save volume setting to storage • Bugs • - At very high heights, the platform will be too far below and you will drop off the bottom before it reaches you. - Sometimes there is some weirdness that can happen due to assumed anomalous deltatime eg crazy skew. • Credits • Background music from Section 31 • UI sounds from Little Robot Sound Factory • Sound effects made using BFXR"
+ },
+ {
+  "slug": "red-billion",
+  "title": "Red Billion",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "small",
+   "arcade"
+  ],
+  "pitch": "A small red world, a billion things to do in it.",
+  "description": "A js13kGames 2020 game with the whole world inside thirteen kilobytes of code.",
+  "pageTitle": "Red Billion",
+  "metaDesc": "",
+  "readme": "Red Billion =========== • Developed for js13kgames 2020. • Play online • License ------- • GNU General Public License Version 3. See file LICENSE . • Contributing ------------ • Not currently accepting contributions."
+ },
+ {
+  "slug": "roar",
+  "title": "roar",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "ISC",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "roar is a 13 kB js13kGames 2020 entry by @michalbe and @stasm.",
+  "description": "A 13 kB js13kGames 2020 entry by @michalbe and @stasm. It opens on a menu; press the start control to play.",
+  "pageTitle": "ROAR - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "ROAR • A WebXR submission to js13kGames 2020, based on Goodluck. • Changes compared to upstream Goodluck • - Assume WebGL2 and WebP support. • - AABB colliders do not take the scale and rotation into account. Their size is always defined in world units. • - Remove LightDirectional . • - (Only on the release branch) Remove RenderKind and RenderPhase and use Render.Material to distinguish between rendering phases."
+ },
+ {
+  "slug": "server-rider-vr",
+  "title": "Server Rider VR",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "first-person",
+   "vr",
+   "arcade"
+  ],
+  "pitch": "Ride through a server room in first person and keep the data flowing.",
+  "description": "A js13kGames 2020 entry by @vaneenige, played in a first-person view inside a machine.",
+  "pageTitle": "Server Rider VR - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "About Server rider VR is a VR game created for js13k 2020 • Attribution The music is licensed under CC BY 4.0 https://opengameart.org/content/50-midi-tunes • dat.gui which is used by the tinysequencer.js editor is licensed under the Apache license."
+ }
+]

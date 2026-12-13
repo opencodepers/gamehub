@@ -1,0 +1,132 @@
+[
+ {
+  "slug": "convo-irl",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "domination",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "eaaito",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "faraday-cage-rampage",
+  "pitch": "Play a hermit who wants every phone mast offline. Zap drones with the charge on your tin foil hat, then gather 10 scraps and cage each antenna.",
+  "tags": ["bullet-hell", "hermit", "antennas", "top-down"],
+  "description": "A bullet hell game about a hermit who takes telecommunication antennas offline. Charge your tin foil hat by destroying drones, collect ten scraps and build a faraday cage around each mast. All the art was drawn pixel by pixel in a text editor."
+ },
+ {
+  "slug": "fknight",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "friendly-alien",
+  "pitch": "Fly a friendly alien through an asteroid field to reach the satellite. A short run made for the 2018 theme offline.",
+  "tags": ["asteroids", "alien", "space", "dodging"],
+  "description": "You are an alien who has to reach the satellite, with asteroids in the way. Made for js13kGames 2018, whose theme was offline, with Kontra.js for the game loop and sprites."
+ },
+ {
+  "slug": "gib",
+  "pitch": "Start a tiny Metroidvania with none of Gib's abilities online: no jump, no shot. Collect the items that switch each one back on, then drill the bricks.",
+  "tags": ["metroidvania", "platformer", "abilities", "exploration"],
+  "description": "Gib's systems went offline, so he starts with no jump, no shot and no way through. Collect the items that bring each ability back online, watch for hazards, and drill through bricks when you push against them."
+ },
+ {
+  "slug": "goblin-tower-13k",
+  "pitch": "Jump a goblin sorcerer as high as you can up a tower, Icy Tower style. Each stretch of the climb crosses another world, from fire to dragon.",
+  "tags": ["platformer", "climbing", "pixel", "goblins"],
+  "description": "An Icy Tower and Xjump clone with 8 bit pixel art, where the goal is simply to get as high as possible. The goblin sorcerer climbs through the worlds of fire, water, earth, life, death and dragon, meeting characters from the Steem Monsters card game."
+ },
+ {
+  "slug": "hans-fixes-the-internet",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "horse-racing-game-javascript",
+  "pitch": "Back a horse, then watch the field run the dirt track. Each runner has its own attributes, so the same race does not play out twice.",
+  "tags": ["racing", "horses", "betting", "simulation"]
+ },
+ {
+  "slug": "hoverla",
+  "pitch": "Climb one mountain to the peak using only your mouse or a finger. No friends, no signal and no help: just you and the mountain.",
+  "tags": ["climbing", "adventure", "mountain", "mouse-only"]
+ },
+ {
+  "slug": "invoke-the-code",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "keep-online",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "keep-them-off-the-line",
+  "pitch": "Keep zombies off the red line in a defence game built for VR. Each wave places them somewhere new, so you cannot hold one spot and wait.",
+  "tags": ["vr", "defence", "zombies", "waves"]
+ },
+ {
+  "slug": "kristal-quest",
+  "pitch": "Marooned on a planet, collect the crystals that power your ship while hostile life forms patrol. A Phaser 3 demo with 99 levels of slimes and ledges.",
+  "tags": ["platformer", "crystals", "aliens", "levels"]
+ },
+ {
+  "slug": "lasergrid",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "ld42-game",
+  "pitch": "Shove your rival into the abyss before the floor runs out. An arena brawler made in 48 hours for Ludum Dare 42.",
+  "tags": ["arena", "brawler", "pushing", "platform"]
+ },
+ {
+  "slug": "linkup",
+  "pitch": "Clear a full board of tiles by joining two of the same with a path of three turns or fewer. A Chinese link-up board, also called lianliankan.",
+  "tags": ["puzzle", "tiles", "matching", "lianliankan"]
+ },
+ {
+  "slug": "network-hell",
+  "pitch": "Play a web request trying to reach the outside world by climbing the OSI stack. Pick up packets on the way, and finish fast to keep your multiplier.",
+  "tags": ["maze", "networking", "packets", "speedrun"]
+ },
+ {
+  "slug": "off-line",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "offline-paradise",
+  "pitch": "Jump a platformer through a world that went grey and dangerous after it went offline. The repo also ships the level editor the author used to build it.",
+  "tags": ["platformer", "level-editor", "monochrome", "exploration"]
+ },
+ {
+  "slug": "offline-race",
+  "pitch": "Race a rival to be the first back online. A multiplayer entry about two people fighting over one connection.",
+  "tags": ["racing", "multiplayer", "versus", "connection"],
+  "description": "A multiplayer race where the prize is a working connection. One of the js13kGames 2018 entries on the theme offline."
+ },
+ {
+  "slug": "phaser3-simple-rpg",
+  "pitch": "Walk a Tiled map as a small character in a Phaser 3 and TypeScript demo. The author built it as a learning exercise, so the code is as much the point.",
+  "tags": ["rpg", "tilemap", "phaser", "learning"]
+ },
+ {
+  "slug": "pillar-valley",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "platformgame",
+  "pitch": "Play the Wizard, protector of Christchurch, as earthquakes tear the city open. Fight through liquefaction, dodge zombies and collect coins for lives.",
+  "tags": ["platformer", "earthquakes", "zombies", "coins"]
+ }
+]

@@ -1,0 +1,473 @@
+[
+ {
+  "slug": "shooty-alien-game",
+  "title": "Shooty Alien Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Small game where you shoot aliens!",
+  "description": "Small game where you shoot aliens!. js13kGames 2020, by Niki Gawlik. Open source under ISC.",
+  "pageTitle": "Shooty Alien Game - js13kGames 2020",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "solitairelib",
+  "title": "Solitaire Lib",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "cards",
+   "solitaire",
+   "touch",
+   "classic"
+  ],
+  "pitch": "Play a set of solitaire games with mouse or touch.",
+  "description": "A set of solitaire card games in the browser that works with a mouse or a finger on a phone.",
+  "pageTitle": "Solitaire",
+  "metaDesc": "",
+  "readme": "SolitaireLib • Various solitaire games implemented in HTML. • Play Now • - Solitaire - Pyramid Solitaire • Rule Variations • - Solitaire  - see all stocks  - draw 1, 1 stock  - draw 1, 3 stocks  - draw 3, unlimited stocks  - draw 3, 1 stock  - draw 3, 3 stocks - Pyramid Solitaire  - 1 stock  - 3 stocks  - 5 stocks • Attributions • SVG Playing Cards • SVG playing card sets bridge3-plain-super-qr and bridge3-wider-modern-qr are from https://www.me.uk/cards/ • I have made some modifications and additions too."
+ },
+ {
+  "slug": "soul-not-found",
+  "title": "Soul Not Found",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "stage",
+   "health",
+   "arcade"
+  ],
+  "pitch": "Fight through stages and keep your hearts.",
+  "description": "A js13kGames 2020 entry by @MartinTale with staged rooms and a health bar.",
+  "pageTitle": "Soul Not Found - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Soul Not Found is an idle incremental game made for js13kGames game jam. • Description •  Necromancer who has just lost the great war is ready to rebuild his armies and fight his way back to the top. In the process, he finds his conscience and is changing his way of life as a righteous necromancer together with his willing dead . • Features • - 6 undead units; - 10+ unique skills; - 75+ trophies/achievements; - Prestige mechanic; - Idle and Offline progression; - Premium theme using Web Monetization; • Credits • - Cash, crowned skull, swords emblem, padlock, bookmarklet, trophy, haunting, grim reaper, evil bat icon by Lorc under CC BY 3.0; - Yin yang, mummy head and vampire dracula icon by Delapouite under CC BY 3.0; - Death skull icon by sbed under CC BY 3.0; - Thanks to Decade Jam for helping me playtest the game; - Thanks to Florent Cailhol and Randy Tayler for helping me compress the"
+ },
+ {
+  "slug": "soyuz-404",
+  "title": "Soyuz 404",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "Unlicense",
+  "tags": [
+   "js13k",
+   "space",
+   "satellite",
+   "map"
+  ],
+  "pitch": "Pilot a satellite over a map and complete the mission.",
+  "description": "A js13kGames 2020 entry by @markusfisch about a lost spacecraft.",
+  "pageTitle": "Soyuz 404 - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Soyuz 404 •   • A space adventure in 13 kilobytes for [js13kGames][js13kgames] 2020. The theme was \"404\". • Play it [here][play]. • Works on your phone, too. Just keep the finger on the screen to explore a scene. Lifting the finger over something does use that something. • Build Requirements • [esbuild][esbuild] is used for minification. You can get it with npm : •  $ npm install --global esbuild"
+ },
+ {
+  "slug": "space-truckers",
+  "title": "Space Truckers",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "driving",
+   "cargo",
+   "3d",
+   "truck"
+  ],
+  "pitch": "Drive a cargo hauler along a space track and keep the load.",
+  "description": "A three.js driving scene where you steer a big cargo rig over a looping track with a speedometer and map in view.",
+  "pageTitle": "Space-Truckers: The Video Game!",
+  "metaDesc": "",
+  "readme": "Space-Truckers: The Video Game • - Space-Truckers: The Video Game  - About the game  - How to Play  - Menus  - Route Planning  - Driving  - Building the Application from Source  - Concepts  - Getting Help and Providing Feedback  - Conceptual sketches •  A game of getting stuff from Point A to Point B... IN SPAAAACCE!  • Space-Truckers is an OSS project intended to demonstrate key concepts of integrating the BabylonJS WebGL/WebGPU framework into a web-based interactive application.  •   • About the game • Gameplay in Space-Truckers is divided into three distinct phases: planning, driving, and scoring. • In the planning phase, your simulated cargo container (a.k.a. your trailer) starts in orbit around one of the system's planets. The overall goal is to plan a course that will take the cargo pod to its' destination - or at least close enough to intersect the destination planet's retrieval s"
+ },
+ {
+  "slug": "stolen-sword",
+  "title": "Stolen Sword",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "one button",
+   "platformer",
+   "js13k",
+   "pixel"
+  ],
+  "pitch": "Take the sword back with one finger and a lot of jumping.",
+  "description": "A one-finger action platformer made for js13kGames 2020: tap to run and jump through short levels to recover a stolen sword.",
+  "pageTitle": "Stolen Sword",
+  "metaDesc": "",
+  "readme": "• This project has evolved from a js13k entry into a full-fledged mobile game. • - iOS: https://apps.apple.com/app/wild-wind/id6470183891 - Android: https://play.google.com/store/apps/details?id=com.chiaogu.WildWind - Trailer: https://www.youtube.com/watch?v=HI39DjXTJdM •       • Stolen Sword A one finger action platform game for js13k 2020. •"
+ },
+ {
+  "slug": "synergism",
+  "title": "Synergism",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "incremental",
+   "prestige",
+   "long",
+   "numbers"
+  ],
+  "pitch": "An incremental game that keeps unfolding.",
+  "description": "Start with coins and a button, then unlock prestige layers, challenges and automations. One of the deeper idle games, and it saves in the browser.",
+  "pageTitle": "Synergism",
+  "metaDesc": "The greatest idle game of all time. This is the best idle game ever.",
+  "readme": "Synergism - the game • Contributing Before running any of these commands below, make sure to have installed: • NodeJS = 24.0.0 - https://nodejs.org/en/ git - https://git-scm.com/downloads • Recommended Software • VSCode - https://code.visualstudio.com/Download • --- 1. Fork this repository at https://github.com/Pseudo-Corp/SynergismOfficial/fork 2. Clone the repository you forked with git clone https://github.com/ /SynergismOfficial (make sure to change with your own GitHub username). 3. cd SynergismOfficial 4. Install the project dependencies, running npm install (or make install - If you intend to use make from here and on, make sure it is installed first) 5. Switch to a new branch with git checkout -b \"my-branch-name\"  6. Run node --run dev (or make dev ) 7. Make your desired changes and test them. 8. Typecheck all your TypeScript files by running node --run check:tsc (or make check )"
+ },
+ {
+  "slug": "the-colorful-journey",
+  "title": "The Colorful Journey",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Colors have disappeared from the world of robots!",
+  "description": "Colors have disappeared from the world of robots!. js13kGames 2020, by Dohee Kang. Open source under ISC.",
+  "pageTitle": "The Colorful Journey - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "The Colorful Journey"
+ },
+ {
+  "slug": "the-last-spartan",
+  "title": "The Last Spartan",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "melee",
+   "maze",
+   "js13k",
+   "myth"
+  ],
+  "pitch": "Fight through a Greek-key maze with sword and shield.",
+  "description": "A js13kGames 2020 game by @ferronsays with a melee control set shown in the HUD: attack, block, charge.",
+  "pageTitle": "The Last Spartan - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "• The Last Spartan • Arcade hack n' slash survival game set in ancient Sparta, 404 B.C. An entry for the 2020 js13kgames competition -- themed \"404.\" • Description • Cut your enemies to pieces and defend your homeland! Can you, the last Spartan Hoplite of your battalion, earn an honorable death across thousands of procedurally generated battlefields? • No retreat. No surrender. No way out alive. Kill as many Athenians as you can before you meet the same fate. Then try again. •   • Controls •  For QWERTY keyboards  • - Move - W, A, S, D - Attack - J or Left Mouse Button (LMB) - Block - K or Right Mouse Button (RMB) - Jump - Space - Spartan Charge - K + J / RMB + LMB - Ground Pound - Space + J / Space + LMB - Pause - P • Otherwise, follow the onscreen prompts. • Rest from battle to regain your health and stamina. Health and stamina are represented onscreen by the red and blue bars, respect"
+ },
+ {
+  "slug": "the-waffle",
+  "title": "The Waffle",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "escape",
+   "js13k",
+   "puzzle",
+   "dark"
+  ],
+  "pitch": "Find the way out of a dark room of coloured blocks.",
+  "description": "A js13kGames 2020 game by @tkjantti and @sz1521 that opens on a dim room with a way-out marker.",
+  "pageTitle": "The Waffle - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13kgames 2020 • An entry to the js13kGames 2020 competition. • Authors • - Tero Jäntti - Sami Heikkinen • License • MIT License."
+ },
+ {
+  "slug": "time-of-enjoy",
+  "title": "Time of enjoy",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Use an arrows on keybord to control the game: left, right, down and up",
+  "description": "Use an arrows on keybord to control the game: left, right, down and up. js13kGames 2020, by Alexander. Open source under ISC.",
+  "pageTitle": "Time of enjoy - js13kGames 2020",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "tiny-rogue",
+  "title": "Tiny Rogue",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "roguelike",
+   "unity",
+   "dungeon",
+   "generated"
+  ],
+  "pitch": "Explore a small generated dungeon made for the web.",
+  "description": "A roguelike prototype built with Unity Project Tiny, with dungeons generated by binary space partitioning.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Tiny Rogue • Tiny Rogue is a roguelike gameplay prototype made with Unity Project Tiny for mobile and web. The dungeon is procedurally generated with binary space partitioning (BSP). There is another dedicated dungeon generator project made with Unity ECS/DOTS. •   •   •"
+ },
+ {
+  "slug": "triangle-man-escape",
+  "title": "Triangle Man: Escape",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2020,
+  "licence": "ISC",
+  "tags": [
+   "rpg",
+   "long",
+   "js13k"
+  ],
+  "pitch": "Another little story of triangle man!",
+  "description": "Another little story of triangle man!. js13kGames 2020, by Viktor Uhryn. Open source under ISC.",
+  "pageTitle": "Triangle Man: Escape - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Triangle-man: Escape • Link to play: https://js13kgames.com/entries/triangle-man-escape • Small game created for js13k  • Another little story of triangle man! Can you try to get out of cave? It isn't that easy as you think.  • Controls: •  ArrowLeft , A - Move left; •  ArrowRight , D - Move right; •  ArrowUp , W - Jump; •  ArrowDown , S - While jumping you hit the ground and damage enemies around (It works only if you have enough stamina);  •  Space , Enter - Fight; •  1 , 2 , 3 , 4 - Switch between graphics quality; •  M - Mute;"
+ },
+ {
+  "slug": "tux-racer",
+  "title": "Tux Racer JS",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "racing",
+   "penguin",
+   "snow",
+   "classic"
+  ],
+  "pitch": "Slide a penguin down a snowy hill.",
+  "description": "A browser remake of Tux Racer: steer down the slope, grab the fish and beat the clock. Built with plain JavaScript and canvas.",
+  "pageTitle": "TuxRacer.js by 0x00EB",
+  "metaDesc": "",
+  "readme": "TuxRacer.js • You can play Tux Racer directly in your browser here: Play TuxRacer.JS •   • TuxRacer.js is a port / rewrite of Extreme Tux Racer , which itself is based on the original Tux Racer game. This project allows you to enjoy Tux Racer directly in your web browser, supporting all major desktop and mobile browsers. •  Note: This project is in an early development stage and far from complete. However, some courses are already functional enough to provide a fun experience (at least for me!). • --- • How to Run TuxRacer.JS • Prerequisites - A recent version of Node.js (I'm using v22, but other versions may work as well) • Steps 1. Clone or download the repository:   2. Install dependencies:   3. Start the development server:   4. Open the URL provided in the terminal output in your web browser. 5. Enjoy! • --- • How to Play • Controls - Desktop: Use either the keyboard (WASD or arrow "
+ },
+ {
+  "slug": "unscramble",
+  "title": "Unscramble",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "word-game",
+   "anagram",
+   "react",
+   "timed"
+  ],
+  "pitch": "Work out the hidden word from its shuffled letters before the clock runs out.",
+  "description": "A React word game: each round shows a scrambled word and you type the original to score.",
+  "pageTitle": "Unscramble",
+  "metaDesc": "A React based fun word game where you need to figure out the actual word from it",
+  "readme": "Unscramble - A React based word game where you need to figure out the actual word from it's scrambled form. 🧩 • Unscramble is a fun game based on word scrambles. You are presented with a scrambled word and you need to decipher the original word from it. The game is loaded with multiple categories in order to make the choice of the word interesting. It is a really creative way of mental exercise and will definitely boost your vocabulary. • Game Modes and Levels 📋  There are 2 game modes and 10 levels as follows. •  Easy - For someone who is just starting out and wants to direct all their focus and attention in finding the word, without the distraction of a timer.  • AND •  Hard - For someone who is a pro at this game and wants to topple the previous high score within a prescribed time limit. Gear up for this thrilling adventure and test your potential.  •   • Each level comprises of 25 "
+ },
+ {
+  "slug": "vote-by-mail-funding-not-found",
+  "title": "vote-by-mail-funding-not-found",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "vote-by-mail-funding-not-found is a 13 kB js13kGames 2020 entry by @mtmckenna.",
+  "description": "A 13 kB js13kGames 2020 entry by @mtmckenna. It opens on a menu; press the start control to play.",
+  "pageTitle": "Vote by Mail: Funding Not Found - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Purpose • The purpose of this project is to help make building JS13k projects easier for folks who are familiar with the JavaScript ecosystem but don't want to go through the hassle of setting up a JS13k-specific build environment. The bulk of this project is a Webpack config that does the following:  • - Transpiles TypeScript (if any) - Minifies the resulting JavaScript - Inlines the JavaScript into an index.html file (in production) - Zips the index.html file - Checks that the zip file is under 13k - Runs webpack-bundle-analyzer  • Requirements • The commands assume Yarn is installed. • Commands •  yarn install  • Installs dependencies. •  yarn start  • Starts webpack-dev-server at http://0.0.0.0:8080 . You should be able to access the server on your mobile device from your home network by going to your computer's IP address (e.g. http://192.168.0.2:8080 ). •  yarn build  • Builds, min"
+ },
+ {
+  "slug": "winwin",
+  "title": "WinWin",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "board",
+   "match",
+   "tiles"
+  ],
+  "pitch": "Match the diamonds on a dark board.",
+  "description": "A js13kGames 2020 entry by @foumart with a board of blue and red tiles.",
+  "pageTitle": "WinWin - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "JS.13kGames.2020 WinWin"
+ },
+ {
+  "slug": "a-ship-in-time",
+  "title": "A ship in time",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "A action game from js13kGames 2019",
+  "description": "Oh no ! Your ship is trapped in a parallel dimension, where it is going back in time ! Instead of gaining upgrade and becoming mor. js13kGames 2019, by dodormeur. Open source under MIT.",
+  "pageTitle": "A ship in time - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "js13k-toolkit A simple little tool for developing a JS game while keeping it under 13kb zipped • Run gulp init to create a simple folder structure. • Run gulp watch --silent (silent optional) to have gulp continuously build your project and check it's compressed zip file size. A warning will be printed if you exceed 13312 bytes (13kb) to ensure you're under the limit for the js13kgames competition. • Feel free to edit the gulpfile to suit your specific needs."
+ },
+ {
+  "slug": "action-hero-academy-shooting-range",
+  "title": "Action Hero Academy Shooting Range",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "shooting",
+   "js13k",
+   "target",
+   "arcade"
+  ],
+  "pitch": "Practise your aim at the hero academy range.",
+  "description": "A js13kGames 2019 shooting range game by Chris Hallberg, built to the thirteen kilobyte limit.",
+  "pageTitle": "Action Hero Academy Shooting Range | js13kGames 2019",
+  "metaDesc": "",
+  "readme": "VR Backwards Shooting Range •  js13k 2019 entry • Thank You • - js13k, of course - Mozilla's AFrame - Three.js for your tutorials - Boris Smus for WebAudioAPI.com which provided the gun sound effect in the game - The Villanova Commons TechZone for letting me borrow their Oculus Quest... a lot... - and my wife for getting me a DK1 all those years ago 💜. • Plan • 1. Finish before deadline 1. Release and tag submitted version 1. Expand documentation • Premise • Coming soon • TIL • WebVR on Oculus Quest • 1. Install Firefox Reality 1. Go to URL 1. Bookmark • To refresh page from fullscreen (annoying) • 1. Oculus Home 1. Resume Firefox 1. Hit refresh 1. Return to fullscreen • Oculus Quest Debugging • I couldn't find any official way to get debugging info from the Oculus Quest since it only connects over Wi-Fi (if at all) and the SteamVR logs don't pick up anything. • So I dropped a text elem"
+ },
+ {
+  "slug": "ai-begone",
+  "title": "AI, Begone!",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "robots",
+   "one button",
+   "js13k"
+  ],
+  "pitch": "Swipe the robots away before they reach you.",
+  "description": "A js13k 2019 entry about clearing waves of machines with a well-timed swing. Fast, small and built around one verb.",
+  "pageTitle": "AI, Begone! - js13kGames 2019",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "back-in-dino",
+  "title": "Back in Dino",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2019,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "platformer",
+   "dinosaur",
+   "js13k",
+   "2019",
+   "solo"
+  ],
+  "pitch": "Jump the little explorer along a green prehistoric platform run.",
+  "description": "A js13kGames 2019 entry by @nvignola. Ground, ledges and a character that has to keep moving right.",
+  "pageTitle": "Back in Dino - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Back in Dino •   • js13K 2019 entry - Desktop • --- • Dino is stucked in time. He can't walk back in the past... he can just moonwalk. He can't go in the future. The only thing left for him is to enjoy the present also if is not that easy, specially when some weird circles try to catch him. Help Dino to stay alive and enjoy the present time. •  Help Dino to stay alive and enjoy the present time.  • Commands: • - Arrow right ' ' to move right - Arrow left '<' to move left - Arrow up '^' to jump"
+ },
+ {
+  "slug": "back-to-bathroom",
+  "title": "Back to Bathroom",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2019,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "puzzle",
+   "room",
+   "js13k",
+   "2019",
+   "solo"
+  ],
+  "pitch": "Find your way back through the room with only what you can carry.",
+  "description": "A js13kGames 2019 entry by @perdugames. A single small room seen from the side, with the character and the furniture.",
+  "pageTitle": "Back to Bathroom - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Back to Bathroom •   • You are in bathroom and see that all you do over there go back for you. But you are hungry, if not eat then you die. Yet you can eat bread that falls, but the more you eat the more shit comes back to you. •"
+ },
+ {
+  "slug": "back-to-earth",
+  "title": "Back to Earth",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "DESTROY OR BE DESTROYED!",
+  "description": "DESTROY OR BE DESTROYED!. js13kGames 2019, by Matthew Diamant. Open source under ISC.",
+  "pageTitle": "Back to Earth - js13kGames 2019",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "back-to-exploration",
+  "title": "Back to Exploration",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "exploration",
+   "minimal",
+   "js13k",
+   "short"
+  ],
+  "pitch": "A tiny game about heading back out into the unknown.",
+  "description": "A js13k 2019 entry built on the theme of going back. Explore a small map, find what you left behind and return.",
+  "pageTitle": "back to exploration - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Back to exploration Darwin’s Theory of Evolution inspired game made for js13kGames context."
+ },
+ {
+  "slug": "back-to-game",
+  "title": "Back to Game",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "minimal",
+   "js13k",
+   "short"
+  ],
+  "pitch": "Ride the elevator back down to the game.",
+  "description": "A js13k 2019 entry with a small puzzle loop: get from the office back to the game. Under a kilobyte of code, a few minutes of play.",
+  "pageTitle": "Back to Game - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Back to Game • Game developed for js13kGames 2019 JavaScript Game Coding Competition . • The objective is to develop a HTML + CSS + JS game with 13kb or less. •  Original repository can be found on Gitlab .  • About •  In a world ruled by digital games, one of them travel to past and try to corrupt classic digital games. •  You are the only hope for gaming world. •  Go back to past and destroy the evil! • Available Games •  Pacman : run from Pacman until you have enough power. •   •  Pong : get away from the field or die trying. Be carefull with the boss bars. •   •  Tic Tac Toe : enforce the game match to draw and avoid the boss winning as player X and player 0. •   •  Chess : eat pieces from both sides and avoid your enemies. •   • Screenshots •  Introduction  •   •  Name Choose  •   •  Game Over  •   • Versions • v1.0 •  Started project. •  Added basic Tic Tac Toe game. •  Added start"
+ }
+]

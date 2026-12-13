@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "johnny-smiter-episode-zero",
+  "pitch": "Play the huntsman who first fought the evils of the 13th Realm. Enemies come out of the darkness, so watch your back.",
+  "tags": ["action", "fantasy", "huntsman", "vr"]
+ },
+ {
+  "slug": "juego-memorama-js-html5",
+  "pitch": "Flip two cards at a time and match every pair before your attempts run out. The images and the number of tries are yours to change in the code.",
+  "tags": ["memory", "cards", "matching", "responsive"]
+ },
+ {
+  "slug": "kaetram-open",
+  "pitch": "Walk a pixel world with other players, take quests and train skills in a 2D MMORPG built on BrowserQuest. The author no longer maintains this open version.",
+  "tags": ["mmorpg", "multiplayer", "quests", "2d", "pixel"]
+ },
+ {
+  "slug": "keepyoursheep",
+  "pitch": "Read the marks on each sheep and keep the flock together in an arcade game about spotting symbols. Made for GitHub Game Off 2019.",
+  "tags": ["arcade", "sheep", "symbols", "matching"]
+ },
+ {
+  "slug": "librecraft",
+  "pitch": "Walk a voxel world in the browser, in a 13 kB take on the block-building idea. The project calls itself a free version of the famous voxel game.",
+  "tags": ["voxel", "sandbox", "blocks", "building"]
+ },
+ {
+  "slug": "linjat",
+  "pitch": "Fill a grid of lines under rules close to Sudoku and nonograms, with hand-made levels to work through. It began as an experiment in generating puzzles.",
+  "tags": ["puzzle", "logic", "grid", "nonogram"]
+ },
+ {
+  "slug": "llama-adventure",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "lost-robot",
+  "pitch": "Steer a lost robot back to base using its radar view and the modules you switch on. Its mapping module is offline, so the way home is up to you.",
+  "tags": ["radar", "robot", "navigation", "sci-fi"]
+ },
+ {
+  "slug": "material-snake",
+  "pitch": "Eat, grow and keep the snake away from its own tail in a TypeScript remake of Snake with a Material Design look. Arrow keys steer.",
+  "tags": ["snake", "arcade", "classic", "material-design"]
+ },
+ {
+  "slug": "medievalwar",
+  "pitch": "Move units on a grid, pick a target and read the hit chance before you attack in a Fire Emblem style strategy game. Each side takes its turn as a whole.",
+  "tags": ["turn-based", "tactics", "grid", "medieval"]
+ },
+ {
+  "slug": "opengolf",
+  "pitch": "Sink a golf ball across 3D greens where the slopes and the physics decide the roll. A level editor lets you shape a hole and play it at once.",
+  "tags": ["golf", "3d", "physics", "level-editor"]
+ },
+ {
+  "slug": "pew-pew",
+  "pitch": "Play Koko, who raises a barrier that soaks up bullets and fires the energy back. Arrows move, Z holds the barrier and X fires.",
+  "tags": ["shooter", "arcade", "retro", "energy"]
+ },
+ {
+  "slug": "phaser-catch-the-cat",
+  "pitch": "Click a dot to close a hex and the cat takes one step. Fence it in before it reaches the edge, in a board game close to Chat Noir.",
+  "tags": ["hex", "cat", "logic", "board"]
+ },
+ {
+  "slug": "play-back",
+  "pitch": "Solve a puzzle platformer with tapes: robots and platforms answer only to sounds of their own colour. Record, rewind and play tapes to get back to the castle.",
+  "tags": ["puzzle", "platformer", "music", "tapes"]
+ },
+ {
+  "slug": "playstrategy",
+  "pitch": "Play chess, shogi, draughts, Go and reversi on one free site, live or by correspondence. Tournaments, puzzles and computer analysis sit next to every board.",
+  "tags": ["chess", "board", "multiplayer", "tournaments"]
+ },
+ {
+  "slug": "projection",
+  "pitch": "Turn a cube of coloured tiles until the shape matches the projection shown behind it. A small 3D puzzle where the outline is the only clue.",
+  "tags": ["3d", "puzzle", "blocks", "rotate"]
+ },
+ {
+  "slug": "push-back",
+  "pitch": "Create currents to carry stranded boats back to the mainland. The water runs on a fluid dynamics simulation written for a js13k entry.",
+  "tags": ["puzzle", "boats", "physics", "fluid"]
+ },
+ {
+  "slug": "put-back-the-toys",
+  "pitch": "Put the toys back in the box, the pieces back together and each item back in its place. A short A-Frame puzzle built on the js13k theme BACK.",
+  "tags": ["puzzle", "tidying", "vr", "toys"]
+ },
+ {
+  "slug": "puzzle-from-hell",
+  "pitch": "Drag loose jigsaw pieces back into the frame until the picture is whole. A small js13k puzzle with the pieces scattered around the board.",
+  "tags": ["jigsaw", "puzzle", "dragging", "pieces"]
+ },
+ {
+  "slug": "react-roguelike",
+  "pitch": "Take a turn-based run through a generated dungeon, with a map, items and dice rolls, drawn by React. A level editor comes with it.",
+  "tags": ["roguelike", "dungeon", "turn-based", "level-editor"]
+ },
+ {
+  "slug": "regresso",
+  "pitch": "Keep a shipwrecked crew fed while you gather what you need to rebuild the caravel and sail home. A clicker of five to ten minutes, scored on time and deaths.",
+  "tags": ["clicker", "survival", "shipwreck", "management"]
+ },
+ {
+  "slug": "repeewsenim",
+  "pitch": "Play Minesweeper backwards: the bombs are already on the grid and you fill in the number each empty cell should show.",
+  "tags": ["minesweeper", "puzzle", "logic", "numbers"]
+ },
+ {
+  "slug": "return-to-the-moon",
+  "pitch": "Bring a lander down on the moon without breaking it, in a 13 kB remake of the lunar lander arcade game. Gravity does the rest.",
+  "tags": ["lunar-lander", "arcade", "moon", "gravity"]
+ },
+ {
+  "slug": "royalur-net",
+  "pitch": "Play the Royal Game of Ur, a dice and race board game from ancient Mesopotamia, against a friend or the computer. This open version is kept as an archive.",
+  "tags": ["board", "ancient", "dice", "multiplayer"]
+ },
+ {
+  "slug": "saptcha",
+  "pitch": "Match the faces to the animal the prompt names, the way a captcha asks you to. Right picks earn points, wrong ones cost them, and new animals unlock.",
+  "tags": ["captcha", "faces", "matching", "score"]
+ }
+]

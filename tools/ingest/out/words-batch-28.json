@@ -1,0 +1,476 @@
+[
+ {
+  "slug": "johnny-smiter-episode-zero",
+  "title": "Johnny Smiter Episode Zero",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Johnny Smiter: Episode Zero — a js13kGames 2019 game by @supereggbert.",
+  "description": "Johnny Smiter Episode Zero is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Johnny Smiter: Episode Zero - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Johnny Smiter Episdoe 0  js13kgames entry for 2019  https://2019.js13kgames.com • Code Used: https://aframe.io https://threejs.org https://sb.bitsnbites.eu • About the Game Johnny Smiter Episode Zero is a prequel in the Johnny Smiter series. It takes things back to the beginning, telling the origin story of the 13th Knight. You are a lowly huntsman in this episode, battling the evils of the 13th Realm for the first time. Remember to always watch your back as evil will emerge from the darkness, hungry for your blood. • WARNINGS:  This game is not suitable for arachnophobes. Parental Guidance is recommend for under 13s due to the high level of gore. •  Best experienced in room scale"
+ },
+ {
+  "slug": "juego-memorama-js-html5",
+  "title": "Memorama",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "memory",
+   "cards",
+   "matching",
+   "casual"
+  ],
+  "pitch": "Flip the cards and match every pair.",
+  "description": "A memory card game in JavaScript with a limited number of attempts, image preloading and a win or lose indicator. It is fully responsive.",
+  "pageTitle": "Juego de Memorama en JavaScript - Tutorial | Parzibyte",
+  "metaDesc": "",
+  "readme": "juego-memorama-js-html5  Juego de memorama en JavaScript con máximo número de intentos, precarga de imágenes, indicador de victoria o fracaso y totalmente responsivo • Memorama con JavaScript Tutorial: https://parzibyte.me/blog/2019/08/06/juego-memorama-javascript-tutorial/ • Vídeo de YouTube: https://www.youtube.com/watch?v=HuItccEDgyU • Demo: https://parzibyte.github.io/juego-memorama-js-html5/ •   • Memorama programado en JavaScript – Tutorial de juego • Este juego de memorama en JS que vengo a presentar tiene las siguientes características: • - Totalmente responsivo, es decir, se adapta a cualquier pantalla - Las imágenes se pueden cambiar - Intentos máximos modificables - Alerta para cuando ganas y cuando pierdes - Código fuente modificable • Nota: otro videojuego que desarrollé con JavaScript fue el de snake ."
+ },
+ {
+  "slug": "kaetram-open",
+  "title": "Kaetram",
+  "genre": "RPG",
+  "players": "multi",
+  "year": 2019,
+  "licence": "MPL-2.0",
+  "tags": [
+   "mmorpg",
+   "multiplayer",
+   "quests",
+   "2d",
+   "pixel"
+  ],
+  "pitch": "Explore a 2D online world with quests and other players.",
+  "description": "Kaetram is an open-source 2D HTML5 MMORPG built on BrowserQuest, with quests, skills and a shared world.",
+  "pageTitle": "Kaetram: a free 2D pixel art MMORPG",
+  "metaDesc": "Kaetram is a free pixel art MMORPG on Steam, iOS, and Android. Fight 17 bosses with friends, train 21 skills, build a house, and trade with other players.",
+  "readme": "NOTE: KAETRAM OPEN-SOURCE HAS NOT BEEN UPDATED FOR YEARS. KAETRAM IS NO LONGER OPEN-SOURCE. PLEASE DO NOT JOIN THE DISCORD ASKING FOR OPEN-SOURCE SUPPORT. FEEL FREE TO CHECK US OUT IF YOU'D LIKE TO SEE HOW THE GAME EVOLVED THOUGH. I WILL NOT BE HELPING ANYONE WITH THIS VERSION, YOU ARE ENTIRELY ON YOUR OWN. • Kaetram •   [ ][license]       [ ][issues] •       [ ][discord]       • Kaetram is an open-source 2D MMORPG that expands on the original idea created by Little Workshop's BrowserQuest (BQ). We aim to provide a collaborative gaming experience as well as a game-engine for those interested in creating their own version. The game is still in early development stages and all help, suggestions, and bug reports are welcome. All of the assets are licensed under CC-BY-SA3.0 and we aim to hold onto the original BQ assets as well as expand upon them. The entire code-base has been re-written fr"
+ },
+ {
+  "slug": "keepyoursheep",
+  "title": "Keep Your Sheep",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "symbols",
+   "sheep",
+   "matching"
+  ],
+  "pitch": "Herd a flock of sheep by matching the symbols on them.",
+  "description": "An arcade game about symbol recognition: keep the flock together by reading the marks on each sheep.",
+  "pageTitle": "Keep your sheep by vmikhav",
+  "metaDesc": "",
+  "readme": "Keep your sheep An arcade game with symbol recognition GitHub Game Off 2019 submission • License This software is licensed under the MIT © vmikhav"
+ },
+ {
+  "slug": "librecraft",
+  "title": "LibreCraft",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "LibreCraft is the liberation of the famous voxel game for all browsers",
+  "description": "LibreCraft is the liberation of the famous voxel game for all browsers. js13kGames 2019, by Indigo McDonald. Open source under ISC.",
+  "pageTitle": "LibreCraft - js13kGames 2019",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "linjat",
+  "title": "Linjat",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "minimal",
+   "logic",
+   "browser"
+  ],
+  "pitch": "A quiet puzzle game with hand-made levels.",
+  "description": "A small puzzle game that runs in the browser, with hand-made levels and a calm look.",
+  "pageTitle": "Linjat - a puzzle game",
+  "metaDesc": "A puzzle game in the style of Sudoku or Picross.",
+  "readme": "Linjat • A puzzle game, which started as a substrate for experimenting with procedural puzzle generation but ended up kind of fun to play. • Playable version at https://linjat.snellman.net/ •"
+ },
+ {
+  "slug": "llama-adventure",
+  "title": "Llama Adventure",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "rpg"
+  ],
+  "pitch": "Llama Adventure — a js13kGames 2019 game by @thiagorb.",
+  "description": "Llama Adventure is a rpg entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Llama Adventure - js13kGames 2019",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "lost-robot",
+  "title": "Lost Robot",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "radar",
+   "robot",
+   "navigation",
+   "jam"
+  ],
+  "pitch": "Read the radar and steer the robot back to its base.",
+  "description": "A js13kGames 2019 entry by Rayne: a radar view with a module list for the robot you guide.",
+  "pageTitle": "LOST ROBOT - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "LOST ROBOT •  If I'd written the mapping module, it wouldn't be offline! • Well, Jörg didn't write the module and as a result we now have a robot that doesn't know the way back anymore because the mapping module is offline. Fortunately, the remote interface is working as expected. •   • System Requirements • - Chrome, Edge or Firefox with ES6 support • - Keyboard (there are no touch controls) • Build App •   • More details will be available later. • Build Maps • Workflow documentation and svg2map software will be added later."
+ },
+ {
+  "slug": "material-snake",
+  "title": "Material Snake",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "snake",
+   "classic",
+   "typescript",
+   "arcade"
+  ],
+  "pitch": "Eat, grow and do not bite yourself.",
+  "description": "A TypeScript take on Snake with a Material Design look. Steer with the arrow keys and keep the snake away from its own tail.",
+  "pageTitle": "Material Snake | by Atanas Atanasov",
+  "metaDesc": "",
+  "readme": "• Material snake •  A TypeScript implementation of the popular game. • Visitor stats •         • Code stats •           • Play • HERE • License • MIT • --- •    Connect with me:   •   •          &nbsp;        &nbsp;        &nbsp;        &nbsp;        &nbsp;        &nbsp;        &nbsp;        &nbsp;        &nbsp;  <a href=\"https://codepen.io/scriptex"
+ },
+ {
+  "slug": "medievalwar",
+  "title": "Medieval War",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "turn-based",
+   "medieval",
+   "grid",
+   "phaser"
+  ],
+  "pitch": "Move medieval units on a grid and beat the other army.",
+  "description": "A turn-based strategy game made with Phaser 3, played on a small grid battlefield.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "What is this game • Medieval War is a turn-based strategy game I created in my free time for education purposes, inspired by Fire Emblem series. This game is built in JavaScript using the Phaser 3 Framework. •   • Components The game can be broken down into components list as below. 1. Core gameplay  1. Map  1. Map data and loading - still need some code refactoring, especially with level class  2. Cursor  3. Control  Interaction (Select, Cancel etc)  Movement  4. Context menu  List action  Interaction  5. Camera  2. Unit  1. Initialize units  2. Turn system  3. Movement  Movable location - Need more testing and code refactoring  Path finding - Need more testing and code refactoring  Actions - In progress  3. Attack enemy unit - In progress  Detect enemy unit  Select the unit to attack by moving cursor  Show damage, hit rate etc calculation  If user choose to attack, update unit status a"
+ },
+ {
+  "slug": "opengolf",
+  "title": "Open Golf",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "golf",
+   "3d",
+   "physics",
+   "casual"
+  ],
+  "pitch": "Mini golf with physics and 3D greens.",
+  "description": "Drag to aim, release to putt, and fight the terrain. A WebGL mini golf game with a level editor.",
+  "pageTitle": "Open Golf",
+  "metaDesc": "",
+  "readme": "Open Golf A cross-platform minigolf game written in C.  • Platforms - HTML: https://mgerdes.github.io/minigolf.html (Works best in Chrome) - iOS: https://apps.apple.com/us/app/open-golf/id1615224465 - Android: https://play.google.com/store/apps/details?id=me.mgerdes.open golf - Windows - Linux • Info   - Used the Sokol libraries to create a cross platform application with 3D graphics and audio. - Wrote the Physics code to handle collision detection and collision response for the golf ball. - Used ImGui to create in games tools for fast iteration. Also created an in game-editor that can be used to modify the terrain of a hole and then quickly play to get fast feedback. The game-editor can also run scripts to generate the points and faces of more interesting models.   - Used the library Lightmapper to generate lightmaps for the terrain and also xatlas to generate lightmap UVs. These lightm"
+ },
+ {
+  "slug": "pew-pew",
+  "title": "Pew-Pew",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "shooter",
+   "js13k",
+   "arcade",
+   "retro"
+  ],
+  "pitch": "Shoot in eight directions in a game under thirteen kilobytes.",
+  "description": "A two-dimensional shooter squeezed under the 13 kilobyte js13kGames limit, played in the browser.",
+  "pageTitle": "Pew Pew!",
+  "metaDesc": "",
+  "readme": "Pew-Pew •   • [![GitHub release][release badge]][release link] • Table of Contents • - Pew-Pew  - Table of Contents  - Description  - Play Game  - Links  - Controls  - Development  - Docs  - Gulp Commands  - Size  - Build From Source  - Contributing  - Workflow  - Code Style (JavaScript)  - Changelog  - License • Description • Meet Koko! Your average girl with the power to make a barrier around her and absorb bullet's energy when it hits the barrier. She can also use the adsorbed energy to fire back at the enemies. • Play Game • Links • - Web (Hosted in GitHub pages). - Download zip of the latest release. - Build from source. • Controls •  Button Description   ---------- ------------------   Space Start / Play Again   Arrow Keys Movement   z Barrier   x Pew  • Development • Docs • Click here to see docs. • Gulp Commands • - gulp watch   1. Watch files for changes.  2. Shows lint errors a"
+ },
+ {
+  "slug": "phaser-catch-the-cat",
+  "title": "Catch the Cat",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "hex",
+   "cat",
+   "phaser",
+   "logic"
+  ],
+  "pitch": "Block the hexes before the cat gets away.",
+  "description": "An HTML5 puzzle game built with Phaser 3 where you close off a hex board to trap the cat.",
+  "pageTitle": "Catch The Cat",
+  "metaDesc": "",
+  "readme": "捉住小猫 • 开始游戏   • 游戏玩法 •  点击小圆点，围住小猫。  你点击一次，小猫走一次。  直到你把小猫围住（赢），或者小猫走到边界并逃跑（输）。 • 部署 • 首先引入游戏框架 phaser.min.js  •   • 然后引入游戏代码 catch-the-cat.js  •   • 然后在指定的 div 中新建一个游戏的 canvas，并开始游戏 •   • 参数列表： •  参数 值 说明   :---: :---: :---------   w 11 横向格子数   h 11 竖向格子数   r 20 圆半径像素  • 非必选参数： •  参数 值 说明   :-------------: :--------------------- :----------------------------------   backgroundColor 0xeeeeee 背景颜色   parent catch-the-cat 父元素的 id 或 DOM 对象   statusBarAlign center 状态栏左对齐 left 或居中 center   credit github.com/ganlvtech 右下角的备注信息  • 自己编写算法 • 参考 src/solvers/ 中提供的例子编写算法，并使用下列代码替换。 •   • 这个 solver 的返回值即为猫要往哪个方向走一步，如果撞墙则算玩家获胜 •  值 说明   :--- :----------------------   -1 猫主动弃权   0 左   1 左上   2 右上   3 右   4 右下   5 左下  • 猫站在星号的位置，数字代表每个方向的编号 •   • 例如 •   • 即：一直向左走，直到撞墙。 • 说明 •  游戏的思路和小猫的图片来源于 www.gamedesign.jp，原来的游戏名叫 Chat Noir，我只是尝试用 javascript 重写一遍。 • License • MIT License"
+ },
+ {
+  "slug": "play-back",
+  "title": "Play Back",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Oh no, you’ve been kicked out of the castle!",
+  "description": "Oh no, you’ve been kicked out of the castle!. js13kGames 2019, by Chris Glover. Open source under ISC.",
+  "pageTitle": "Play Back - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Oh no, you've been kicked out of the castle! Solve puzzles and make your way back to your rightful home.  • Play it here • Puzzle-platformer game with an audio mechanic. Robots and platforms will only respond to sounds from tapes of the same color. Platforms with dark arrows on them will remember their position after saving, so you don't need to worry about losing too much progress if you die.  • Controls (when it says \"hold\" make sure you hold down the key) • Hold Left/Right Arrows or A/D = Move Left/Right Space or J = Jump Hold Down Arrow or S = Stop Grabbing Up Arrow or W = Climb up (while grabbing) G = Get/Pick up B = Drop (Brop?) I = Insert tape K = Eje(k)t tape Hold P = Play Hold R = Record Hold [ = Rewind Hold ] = Fast Forward T = Throw Enter = Shoot gun (should you find one)"
+ },
+ {
+  "slug": "playstrategy",
+  "title": "PlayStrategy",
+  "genre": "Board & Cards",
+  "players": "multi",
+  "year": 2019,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "chess",
+   "shogi",
+   "draughts",
+   "multiplayer",
+   "board"
+  ],
+  "pitch": "Chess, draughts, Go and more in one place.",
+  "description": "A Lichess-style site for strategy games: chess, shogi, xiangqi, draughts, Go and reversi. Free, no ads and open source.",
+  "pageTitle": "Play board games online free — Chess, Draughts, Go, Backgammon • playstrategy.org",
+  "metaDesc": "Play board games online for free: Chess, Draughts (Checkers), Go, Backgammon, Othello, Mancala, Abalone and more. The official online platform of the Mind Sports Olympiad. Free, open source, play live or by correspondence, learn variants, tournaments, puzzles, studies and analysis for every game.",
+  "readme": "playstrategy.org •     •   • Lila (li[chess in sca]la) is a free online chess game server focused on realtime gameplay and ease of use. • It features a search engine, computer analysis distributed with fishnet, tournaments, simuls, forums, teams, and a shared analysis board. The UI is available in more than 130 languages. • Playstrategy is written in Scala 2.13, and relies on the Play 2.8 framework. scalatags is used for templating. Pure chess logic is contained in the strategygames submodule. The server is fully asynchronous, making heavy use of Scala Futures and Akka streams. WebSocket connections are handled by a separate server that communicates using redis. Playstrategy talks to Stockfish deployed in an AI cluster of donated servers. It uses MongoDB to store games. HTTP requests and WebSocket connections can be proxied by nginx. The web client is written in TypeScript and snabbdom, "
+ },
+ {
+  "slug": "projection",
+  "title": "Projection",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "3d",
+   "blocks",
+   "rotate"
+  ],
+  "pitch": "Turn a 3D block puzzle until the shape fits.",
+  "description": "A js13kGames 2019 entry by Rojul. A cube of coloured tiles that you rotate to match a target.",
+  "pageTitle": "Projection - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Projection • This is my entry for js13kGames 2019. • Create a pattern of cubes that matches the projection in the back."
+ },
+ {
+  "slug": "push-back",
+  "title": "Push Back",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "In Push Back you create currents to help the stranded boats get back to the mainland",
+  "description": "In Push Back you create currents to help the stranded boats get back to the mainland. js13kGames 2019, by Erik Sombroek. Open source under MIT.",
+  "pageTitle": "Push Back - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "js13k-pushback Fluid Dynamics game for the JS13K Game Jam https://js13kgames.com • Playable here: https://happy-khorana-8c6db0.netlify.com/"
+ },
+ {
+  "slug": "put-back-the-toys",
+  "title": "Put BACK the Toys",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "tidying",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Tidy the room before anyone notices.",
+  "description": "A js13k 2019 entry about putting everything back where it belongs. A small puzzle about order, in a very short time.",
+  "pageTitle": "Put BACK the toys - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "• Theme: BACK •  Put toys BACK into the toy box.  Put the pieces BACK together!  Place the items BACK in the right spot. •   • Prerequisites • - You need node installed. • Building & Zipping •   • Start server •   • This will setup a server listening at http://localhost:8080/ . • JS13K A-Frame Boilerplate • This project started as a boilerplate based on A-Frame and Webpack for the js13k competition. • License • This project is licensed under the MIT License - see the LICENSE file for details • References •  This project is based on https://github.com/sz-piotr/js13k-webpack-starter by Piotr Szlachciak."
+ },
+ {
+  "slug": "puzzle-from-hell",
+  "title": "Puzzle From Hell",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "Apache-2.0",
+  "tags": [
+   "js13k",
+   "jigsaw",
+   "dragging",
+   "relaxing",
+   "pieces"
+  ],
+  "pitch": "Fit scattered jigsaw pieces back into the frame.",
+  "description": "A js13kGames 2019 entry by @fed135. The board is a jigsaw with loose pieces around it, and the frame shows where each one belongs.",
+  "pageTitle": "Puzzle from hell - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "js13k 2019 Puzzle from hell, my submission for js13k 2019"
+ },
+ {
+  "slug": "react-roguelike",
+  "title": "React Roguelike",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "roguelike",
+   "react",
+   "dungeon",
+   "turn-based"
+  ],
+  "pitch": "Step through a small dungeon rendered with React.",
+  "description": "A roguelike built with React and TypeScript, with a map, items and turn-based movement.",
+  "pageTitle": "React Roguelike",
+  "metaDesc": "A roguelike game built with React and TypeScript.",
+  "readme": "React Roguelike  •  A roguelike game built with React and TypeScript.   Demo: https://react-roguelike-demo.netlify.app  •  See alo: level editor    •   •   • How to play • Go to https://react-roguelike-demo.netlify.app to start a new game. • The level editor is available here. • Built with • - react - a JavaScript library for building user interfaces - typescript - a typed superset of JavaScript that compiles to plain JavaScript - konva.js - HTML5 2d canvas js library - react-konva - declarative canvas components for React - use-immer - a hook to use immer as a React hook to manipulate state - styled-components - a convenient way to style components with CSS - use-sound - a React Hook for Sound Effects - seedrandom - seeded random number generator for JavaScript - fontfaceobserver - a fast and simple web font loader - RPG Dice Roller - easy advanced dice rolling • Contributing • You are "
+ },
+ {
+  "slug": "regresso",
+  "title": "Regresso",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Your ship wrecked in an unknown land",
+  "description": "Your ship wrecked in an unknown land. js13kGames 2019, by João Lopes. Open source under MIT.",
+  "pageTitle": "Regresso - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Regresso • My entry for the 2019 edition os JS13k game jam. • About  • Regresso is a clicker game where you have a series of actions and tasks. Gameplay is about 5-10 minutes if you don't screw up. • The Game • Your ship wrecked in an unkown land. Keep your crew well fed while you strugle your way through finding the resources to rebuild the caravel and get back to the sea. As the game progresses, you will find different actions are available to you. Try to reach the goal as fast as possible and with the least deaths for the best score. \\n Coil users have a headstart of food, as well as a little help from god. • Installing • If you wish to run this game locally •"
+ },
+ {
+  "slug": "repeewsenim",
+  "title": "Repeewsenim",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "“Repeewsenim” is derived from the classic game of Minesweeper",
+  "description": "“Repeewsenim” is derived from the classic game of Minesweeper. js13kGames 2019, by Kushagra Gour. Open source under MIT.",
+  "pageTitle": "Repeewsenim - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "REPEEWSENIM • This is my game entry for the js13kGames compo 2019 - https://js13kgames.com/games/repeewsenim/index.html • Gameplay •  Repeewsenim is derived from the classic game of Minesweeper. The twist here is that you need to play it backwards, in reverse. You know where the bombs are, and need to put correct numbers on the tiles. • If you know how to play Minesweeper: • You need to play Minesweeper backwards. You know where the bombs and you need to put correct number on each tile. • If you don't know how to play Minesweeper: • A grid will show up with bombs placed in random cells. Your task is to assign correct number to each cell which does not have a bomb. • A cell's number is the count of bombs that are placed around it i.e. the (at most) eight cells surrounding it. So if there is just one bomb around a cell, its number should be 1 and so on...If there is no bomb around a cell, "
+ },
+ {
+  "slug": "return-to-the-moon",
+  "title": "Return To The Moon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Return to the Moon — a js13kGames 2019 game by @Lukenickerson.",
+  "description": "Return To The Moon is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Return to the Moon - js13kGames 2019",
+  "metaDesc": "game for js13k 2019",
+  "readme": "Return to the Moon A lunar-lander clone game for js13k • JS13k? •  JS13k Rules: Make a game with a package size less than 13k (13,312 bytes)  See all the entries for the competition at http://2019.js13kgames.com/ • Version 1.0 Submission for js13k 2019 • Made for js13k competition 2019 over the course of several evenings. • Play Now •  v1.0 (13k) on deathraygames.com •   • Size •  Source: 17.3 KB (17,790 bytes)  - scripts 14.9 KB  - styles <1 KB (692 bytes)  - index.html 1.73 KB  didn't minify   Zipped: 7.35 KB (7,529 bytes) • Credits •  Developed by Luke Nickerson"
+ },
+ {
+  "slug": "royalur-net",
+  "title": "Royal Game of Ur",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "board",
+   "ancient",
+   "dice",
+   "multiplayer"
+  ],
+  "pitch": "Play the 4,500-year-old Royal Game of Ur online.",
+  "description": "The ancient dice and race board game, rebuilt for the browser with online play and a computer opponent.",
+  "pageTitle": "RoyalUr.net - Play the Royal Game of Ur",
+  "metaDesc": "The Royal Game of Ur has captivated players for over 4500 years. Have fun playing with friends, challenging the computer, and keeping history alive!",
+  "readme": "This is an archive of an old version of the website. We have since rewritten the website from the ground up using more modern technologies. However, we will keep this repository up for any who are interested! The new version of the website is no longer open-source. • ----- • 🎲 RoyalUr.net A website for playing the ancient Mesopotamian board game, The Royal Game of Ur! •       • This repository holds the client code for RoyalUr.net. The server code for RoyalUr.net can be found in the RoyalUrServer repository. • RoyalUr.net was created based upon the ancient Sumerian board game, The Royal Game of Ur, in the British Museum. The original board game can be dated to 2600 BC, and was discovered in a royal tomb in the city-state of Ur in ancient Mesopotamia. Learn more about the game on Wikipedia, or watch a fun match between Tom Scott and Irving Finkel on YouTube! • How much of the game is luc"
+ },
+ {
+  "slug": "saptcha",
+  "title": "Saptcha",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "captcha",
+   "grid",
+   "timed",
+   "faces"
+  ],
+  "pitch": "Spot the right faces in a captcha grid before the timer runs out.",
+  "description": "A js13kGames 2019 entry by @KonradLinkowski. A grid of drawn faces, a prompt telling you which one to pick, and a clock.",
+  "pageTitle": "Saptcha - js13kGames 2019",
+  "metaDesc": "Slightly Automated Public Turing test to tell Computers and Humans Apart. Game made for js13k competition. PWA and web monetization features.",
+  "readme": "Saptcha  Slightly Automated Public Turing test to tell Computers and Humans Apart  • Description A game made for Js13kGames competition. • Intro Imagine that you are at the back of the Captcha system. The programmers didn't have time to code a real artificial intelligence so now you have to match the pictures with the given name to help websites test if the user is a Human or a malicious Robot. • How to play Select all images that look like the animal given by the name and than click verify. For each correct answer you earn points and you lose points for each mistake. Earn points to unlock new types of animals. •  Play online.  • Screenshots ![Unselected tiles][unselected] ![Selected tiles][selected] ![With some score][score] • Licence Saptcha is MIT licensed."
+ }
+]

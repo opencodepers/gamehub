@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "scroll-run",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "slaytheweb",
+  "pitch": "Fight up a card crawl with one life and a deck you build as you go. A browser take on Slay the Spire, with every card and floor on one page.",
+  "tags": ["deckbuilder", "cards", "roguelike", "single-player"]
+ },
+ {
+  "slug": "softly-roguelike",
+  "pitch": "Survive a Lovecraftian science fiction world in a turn-based ASCII roguelike. Grid maps are generated for each run, and the game is still in development.",
+  "tags": ["roguelike", "ascii", "turn-based", "survival", "science-fiction"]
+ },
+ {
+  "slug": "space-wizard-toast-spinning",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "super-bunny-strikes-back",
+  "pitch": "Hop Kitty across scrolling platforms through dark forests and snowy meadows to find Bunny. Grab the power-up to become Super Bunny, then clear the stage.",
+  "tags": ["platformer", "retro", "score", "boss"]
+ },
+ {
+  "slug": "tanky-mc-tankface",
+  "pitch": "Drive a tank as far as you can against enemy turrets and gather items on the way. The items only apply after you are destroyed and start again.",
+  "tags": ["tank", "arena", "arcade", "highscore"]
+ },
+ {
+  "slug": "the-back-up-of-you",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "time-runner",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "towerhanoi",
+  "pitch": "Move a stack of discs one at a time until they all sit on the last peg. A bigger disc may never rest on a smaller one, and the tower holds up to eight.",
+  "tags": ["puzzle", "logic", "discs", "classic"]
+ },
+ {
+  "slug": "troposphere",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "turtleback",
+  "pitch": "Oh no, the turtle is on its back. Help it get right-side up again in this tiny jam entry, before it gives up.",
+  "tags": ["turtle", "flipping", "arcade"]
+ },
+ {
+  "slug": "voidcall",
+  "pitch": "Play a short, dark first person shooter with a shotgun and not much light. Made by the maker of Q1K3 to fit in thirteen kilobytes.",
+  "tags": ["fps", "dark", "shotgun", "horror"]
+ },
+ {
+  "slug": "watchmyback",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "xx142-b2exe",
+  "pitch": "Break into an alien network as a virus that is deleted after 13 seconds. Each run leaves a backtrace you use to get deeper on the next try.",
+  "tags": ["hacking", "virus", "time-limit", "science-fiction"]
+ },
+ {
+  "slug": "a-trivia-game",
+  "pitch": "Answer a run of questions from the Open Trivia DB and see how many you get right. A small quiz built with plain JavaScript and CSS for Game Off 2018.",
+  "tags": ["quiz", "trivia", "casual", "questions"]
+ },
+ {
+  "slug": "alien-war-begins",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "arithmetic-hunt",
+  "pitch": "Move a circle with the mouse to hit the expression that adds up and avoid the wrong ones. You get 15 seconds for each, and the sums get harder.",
+  "tags": ["maths", "arcade", "mouse", "timed"]
+ },
+ {
+  "slug": "astro-link",
+  "pitch": "Link asteroids together to destroy them before your power runs out. A sparse space field you can look around, built for a headset and a phone.",
+  "tags": ["vr", "asteroids", "linking", "space"]
+ },
+ {
+  "slug": "beerplop",
+  "pitch": "Start with one kettle and grow a brewery until the beer bottles itself. Research new recipes and automate each step while the numbers climb.",
+  "tags": ["incremental", "brewery", "automation", "management"]
+ },
+ {
+  "slug": "bittrip-js13kgame",
+  "pitch": "Keep your bit online as long as you can, ducking and diving through a hazardous net. Two arrow keys and a track that never stops.",
+  "tags": ["endless-runner", "dodging", "arcade", "retro"]
+ },
+ {
+  "slug": "bullethell",
+  "pitch": "Dodge a screen of bullets, fire back and slow time when the pattern gets too tight. Bombs clear the screen, and the readme lists every key.",
+  "tags": ["bullet-hell", "shooter", "slow-motion", "arcade"]
+ },
+ {
+  "slug": "cable-in-forest",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "captain-katamov",
+  "pitch": "Take users offline before a virus infects them by tracing the wiring through the ship. A schematic puzzle from the mobile.de team, made in 2018.",
+  "tags": ["pipes", "puzzle", "virus", "schematic"]
+ },
+ {
+  "slug": "catch-the-signal",
+  "pitch": "Move left and right through an area of bad reception until the signal comes through. Stay in buffering too long and the attempt is lost.",
+  "tags": ["signal", "network", "timing"]
+ },
+ {
+  "slug": "chinesechessonline",
+  "pitch": "Play xiangqi on a canvas board against another player, with move records and live chat. The board fits any screen, down to a watch.",
+  "tags": ["xiangqi", "chess", "multiplayer", "board"]
+ }
+]

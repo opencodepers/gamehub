@@ -1,0 +1,136 @@
+[
+ {
+  "slug": "shooty-alien-game",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "solitairelib",
+  "pitch": "Play Klondike or Pyramid solitaire with a mouse or a finger on a phone. Klondike offers draw one and draw three, and Pyramid up to five stock piles.",
+  "tags": ["solitaire", "cards", "klondike", "pyramid", "touch"],
+  "description": "A small collection of solitaire card games in the browser. Klondike comes with draw one and draw three stock variants, and Pyramid can be played with one, three or five stock piles."
+ },
+ {
+  "slug": "soul-not-found",
+  "pitch": "Rebuild a necromancer's army after a lost war and keep growing it while you are away. Six undead units, ten skills, prestige and more than 75 trophies.",
+  "tags": ["idle", "incremental", "necromancy", "prestige"],
+  "description": "An idle game about a necromancer who lost the great war and starts again from nothing. It has six undead units, more than ten skills, 75 trophies, a prestige layer and offline progress."
+ },
+ {
+  "slug": "soyuz-404",
+  "pitch": "Explore a lost spacecraft scene by scene by holding a finger on the screen. Lift the finger over an object to use it, and the whole adventure fits in 13 kB.",
+  "tags": ["space", "adventure", "point-and-click", "touch"]
+ },
+ {
+  "slug": "space-truckers",
+  "pitch": "Plan a route for a cargo pod around a planet, then drive the rig to the drop point and score the run. Three phases: planning, driving and scoring.",
+  "tags": ["space", "driving", "cargo", "3d"],
+  "description": "A cargo run in three phases: plan a course for a pod in orbit, drive the rig along it, then score the delivery. Built with Babylon.js as a demonstration of a web 3D application."
+ },
+ {
+  "slug": "stolen-sword",
+  "pitch": "Tap to run and jump through short levels as a small hero who wants a stolen sword back. The one-finger control works on a phone as well as a keyboard.",
+  "tags": ["platformer", "one-button", "pixel", "mobile"]
+ },
+ {
+  "slug": "synergism",
+  "pitch": "Start with coins and a button, then work through prestige layers, challenges and automations. A deep idle game that keeps its save in the browser.",
+  "tags": ["idle", "incremental", "prestige", "automation"]
+ },
+ {
+  "slug": "the-colorful-journey",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "the-last-spartan",
+  "pitch": "Cut through Athenians as the last Spartan hoplite, then rest to refill your health and stamina. Each of the battlefields is generated for the run.",
+  "tags": ["hack-and-slash", "survival", "greek", "procedural"],
+  "description": "An arena hack and slash set in Sparta in 404 B.C. You attack, block and charge across procedurally generated battlefields, and you rest between fights to recover health and stamina."
+ },
+ {
+  "slug": "the-waffle",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "time-of-enjoy",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "tiny-rogue",
+  "pitch": "Walk a small roguelike dungeon that is split into rooms as it is generated. It is a gameplay prototype built with Unity Project Tiny for phones and the web.",
+  "tags": ["roguelike", "dungeon", "procedural", "unity"]
+ },
+ {
+  "slug": "triangle-man-escape",
+  "pitch": "Get Triangle Man out of a cave by jumping, fighting and slamming the ground to hit enemies. The slam costs stamina, so it only works when you have some.",
+  "tags": ["platformer", "escape", "cave", "stamina"]
+ },
+ {
+  "slug": "tux-racer",
+  "pitch": "Slide a penguin down snowy courses in a browser rewrite of Tux Racer, on a keyboard or a touch screen. Some courses work; the rest of the port is still coming.",
+  "tags": ["racing", "penguin", "snow", "classic"],
+  "description": "A port and rewrite of Extreme Tux Racer, which itself follows the original Tux Racer. It runs in desktop and mobile browsers, and some courses are complete while the port continues."
+ },
+ {
+  "slug": "unscramble",
+  "pitch": "Type the word behind a set of scrambled letters, across 10 levels and several categories. Easy mode has no clock, and hard mode scores against a timer.",
+  "tags": ["word", "anagram", "puzzle", "timed"],
+  "description": "A word game where each round shows a scramble and you type the original word. Ten levels come in two modes: easy without a clock, and hard against a timer for a high score."
+ },
+ {
+  "slug": "vote-by-mail-funding-not-found",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "winwin",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "a-ship-in-time",
+  "pitch": "Your ship is stuck in a parallel dimension where it travels backwards in time. Fly it through the mess and try to get home.",
+  "tags": ["space", "shooter", "time", "arcade"]
+ },
+ {
+  "slug": "action-hero-academy-shooting-range",
+  "pitch": "Shoot targets behind you in a VR range built for the Oculus Quest with A-Frame and Three.js. It was made for js13kGames 2019 inside the 13 kB limit.",
+  "tags": ["vr", "shooting", "targets", "webxr"]
+ },
+ {
+  "slug": "ai-begone",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "back-in-dino",
+  "pitch": "Help Dino moonwalk through the present, because he cannot go back or forward in time. Move and jump with the arrow keys while strange circles try to catch him.",
+  "tags": ["platformer", "dinosaur", "time", "chase"],
+  "description": "Dino is stuck in the present: he can only moonwalk, never walk back into the past or on into the future. Arrow keys move him and make him jump, and circles chase him as he goes."
+ },
+ {
+  "slug": "back-to-bathroom",
+  "pitch": "Eat the bread that falls in the bathroom or you die of hunger, then deal with what every loaf does to you on the way back. A single room, played from the side.",
+  "tags": ["survival", "humour", "one-room"],
+  "description": "You are in a bathroom and everything you do there comes back to you. Bread falls and you must eat or starve, but each loaf returns in its own unpleasant way."
+ },
+ {
+  "slug": "back-to-earth",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "back-to-exploration",
+  "pitch": "Explore a small world built on Darwin's theory of evolution. The author made it for js13kGames 2019 on the theme of going back.",
+  "tags": ["exploration", "evolution", "darwin"]
+ },
+ {
+  "slug": "back-to-game",
+  "pitch": "Break into old arcade games and wreck them: run from Pac-Man, dodge Pong balls, force a Tic Tac Toe draw and eat chess pieces from both sides.",
+  "tags": ["arcade", "retro", "puzzle", "boss-fight"],
+  "description": "A small game where a character travels back in time to corrupt the classics. Each level has its own rule: survive Pac-Man until you have power, leave the Pong field, force a draw at Tic Tac Toe, or eat chess pieces from both colours."
+ }
+]

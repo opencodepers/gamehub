@@ -376,7 +376,6 @@ Games: 1434.
 | Do Not Look Back! | MIT | [js13kGames/do-not-look-back](https://github.com/js13kGames/do-not-look-back) |
 | Doctor Strange | MIT | [RedEdge967/Doctor-Strange](https://github.com/RedEdge967/Doctor-Strange) |
 | Dodge That Shit | MIT | [js13kGames/dodge-that-shit](https://github.com/js13kGames/dodge-that-shit) |
-| Dodgeball | Unlicense | [tahlilma/dodgeball](https://github.com/tahlilma/dodgeball) |
 | Dodging Fish | MIT | [yudinikita/dodging-fish](https://github.com/yudinikita/dodging-fish) |
 | Dodos Escaping from Extinction | GPL-3.0-only | [js13kGames/dodos-escaping-from-extinction](https://github.com/js13kGames/dodos-escaping-from-extinction) |
 | Dog Squad | MIT | [imshota1009/dog-squad](https://github.com/imshota1009/dog-squad) |
@@ -598,7 +597,6 @@ Games: 1434.
 | HTML Game EarthDefense | BSD-3-Clause | [MDecker-MobileComputing/HTML_Game_EarthDefense](https://github.com/MDecker-MobileComputing/HTML_Game_EarthDefense) |
 | HTML5 Platformer | MIT | [ZeroDayArcade/HTML5_Platformer](https://github.com/ZeroDayArcade/HTML5_Platformer) |
 | Hue Nicorn | MIT | [js13kGames/hue-nicorn](https://github.com/js13kGames/hue-nicorn) |
-| Humwin & Darbold | Unlicense | [js13kGames/humwin-darbold](https://github.com/js13kGames/humwin-darbold) |
 | Humwin and Darbold | Unlicense | [markusfisch/HumwinAndDarbold](https://github.com/markusfisch/HumwinAndDarbold) |
 | Hunt for the Shadow Rider | GPL-3.0-only | [alexhuntley/Hunt-for-the-Shadow-Rider](https://github.com/alexhuntley/Hunt-for-the-Shadow-Rider) |
 | Huntharvest | MIT | [js13kGames/huntharvest](https://github.com/js13kGames/huntharvest) |

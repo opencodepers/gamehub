@@ -1,0 +1,475 @@
+[
+ {
+  "slug": "scroll-run",
+  "title": "Scroll Run",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "runner",
+   "js13k",
+   "score",
+   "one-button"
+  ],
+  "pitch": "Run and scroll through a red track, banking points at each checkpoint.",
+  "description": "A js13kGames 2019 runner by @bartaz. Keep moving and collect score as the track scrolls past.",
+  "pageTitle": "Scroll Run - js13kGames 2019",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "slaytheweb",
+  "title": "Slay the Web",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2019,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "deckbuilder",
+   "cards",
+   "roguelike",
+   "crawl"
+  ],
+  "pitch": "Build a deck and climb a card crawl with one life.",
+  "description": "A single-player deck-building card crawl for the browser, modelled on Slay the Spire: pick cards, fight floors, survive.",
+  "pageTitle": "Slay the Web",
+  "metaDesc": "A video card game for the web",
+  "readme": "Slay the Web • A single player deck-building roguelike video card game for the web based on Slay The Spire,  a fantastic video game designed by MegaCrit. • Play on slaytheweb.cards • Chat on #slaytheweb:matrix.org •   • Background • After many runs in the Spire, I got into the theory behind the game. Inspired by the STS modding community, I thought it'd be fun and a great learning experience to try and implement the core logic of the game in JavaScript for the web. And that is what Slay the Web is: a kind of stable, UI agnostic game engine with an example UI for the web. • Updates • See the CHANGELOG.md file. • Development • TLDR; • 1. Clone the repository 2. Run npm install followed by npm run dev to open a local development server. • Documentation • If you're interested in contributing to the game or merely curious how it works: • - The documentation • Or browse the code. Especially th"
+ },
+ {
+  "slug": "softly-roguelike",
+  "title": "Softly Into the Night",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2019,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "roguelike",
+   "ascii",
+   "survival",
+   "science-fiction"
+  ],
+  "pitch": "Survive a dystopian world in a turn-based ASCII roguelike.",
+  "description": "A science-fiction survival roguelike with an ASCII interface, an entity component system and procedurally generated levels.",
+  "pageTitle": "Hire me! Resume by Jane Wharton",
+  "metaDesc": "Resume and portfolio website / eportfolio. Passionate and creative video game designer, skilled software developer, website builder.",
+  "readme": "Softly-Roguelike •  Introduction  • Softly Into the Night: a sci-fi, dystopian roguelike with Lovecraftian, survival, and RPG elements, built from the ground up using Python 3/tcod/esper. Turn-based, grid-based, procedurally-generated, ASCII UI, w/ versatile Entity Component System. Currently in development by Jane Wharton.  • Repository includes some of my modules that may be useful for roguelike devs, such as OrangIO, a user-interface system built on TCOD that supports complex key bindings, text input, dialogue boxes, menus, and more. That said, I cannot guarantee the utility of any of the software presented here; it is shared solely for the purposes of education and recreation.  •  Developer  • Jane Wharton • Email: eyecube1@protonmail.com • Website: https://eyecube.github.io/index.html • -- includes portfolio, resume, and developer blog •  How to play  • NOTE: this game is a WIP (Wor"
+ },
+ {
+  "slug": "space-wizard-toast-spinning",
+  "title": "Space Wizard Toast Spinning",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Click or point and drag to cast magick on a spinning slice of toast!",
+  "description": "Click or point and drag to cast magick on a spinning slice of toast!. js13kGames 2019, by fatfisz. Open source under MIT.",
+  "pageTitle": "Space Wizard Toast Spinning - js13kGames 2019",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "super-bunny-strikes-back",
+  "title": "Super Bunny Strikes Back",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2019,
+  "licence": "BSD-2-Clause",
+  "tags": [
+   "platformer",
+   "js13k",
+   "retro",
+   "score"
+  ],
+  "pitch": "Leap a bunny through a platform level and rack up score.",
+  "description": "A js13kGames 2019 platformer by @foumart with a level, a score readout and bunnies to collect.",
+  "pageTitle": "Super Bunny Strikes Back! - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "JS13K games competition 2019, theme: BACK • Super Bunny Strikes Back! • Take Kitty on a quest to find Bunny lost! Journey through dark forests and snowy meadows, pass through a great waterfall to finally reach the steppes and confront the Lion King! Clear the game to unlock Super Bunny and then hop with him at increased difficulty! •     • Player starts hopping from the left side of the screen to the right on scrolling platforms. The goal is to avoid the creatures that appear on the platforms and reach the power-up on the right side of the screen. Taking the power-up turns the player into Super Kitty/Bunny, at which point he must dispatch all creatures to clear the stage and proceed to the next one. • Controls: [Arrow Keys] [A] [D] Movement • Shortcuts: [R] Restart game, [F] Fullscreen, [S] Sound, [P] Pause •   • The game is a Progressive Web App and can be installed on desktop PC or mob"
+ },
+ {
+  "slug": "tanky-mc-tankface",
+  "title": "Tanky McTankface",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "tank",
+   "arena",
+   "js13k",
+   "arcade"
+  ],
+  "pitch": "Drive a tank and clear the arena before it clears you.",
+  "description": "A js13kGames 2019 tank game written in TypeScript, placed sixtieth of 217 entries.",
+  "pageTitle": "Tanky McTankface | js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Tanky McTankface • Tanky McTankface is a js13k game for the 2019 edition of the contest. The zipped game including all dependencies must at most 13kb in size. The deadline is 13:00 CEST, 13th September 2019. • You take control of the tank and try to go as far as you can while fighting enemy turrets. You gather items along the way, but they are no applied instantly. Only when you are destroyed and start back at the beginning, the items will be applied and you will become more powerful. Compare Highscores to see how well you did. • Latest version • Play • Download ZIP • Notes •  mostly tested with 1080p monitor. Some scaling will be performed, but experience will be best on 1080p  enemies will sometimes not be very smart, but it was a design decision. some will shoot upper curve, some directly  enemy inaccuracy is random and will overall decrease with progress • Setup for development • Fir"
+ },
+ {
+  "slug": "the-back-up-of-you",
+  "title": "The Back Up Of You",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "The Back-up of YOU — a js13kGames 2019 game by @kurazu.",
+  "description": "The Back Up Of You is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "The Back-up of YOU - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "js13kgames19"
+ },
+ {
+  "slug": "time-runner",
+  "title": "Time Runner",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2019,
+  "licence": "ISC",
+  "tags": [
+   "platformer",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Time Runner is a game where you have to use your agility to stay on the path",
+  "description": "Time Runner is a game where you have to use your agility to stay on the path. js13kGames 2019, by Marek Łabuz. Open source under ISC.",
+  "pageTitle": "Time Runner - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Game \"Time Runner\" created for Js13kGames 2019 (https://js13kgames.com/)"
+ },
+ {
+  "slug": "towerhanoi",
+  "title": "Tower of Hanoi",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "logic",
+   "classic",
+   "phaser"
+  ],
+  "pitch": "Move the stack of discs to the last peg, one disc at a time.",
+  "description": "The Tower of Hanoi puzzle in JavaScript with Phaser, where a bigger disc may never sit on a smaller one.",
+  "pageTitle": "Towers of Hanoi",
+  "metaDesc": "",
+  "readme": "• Tower of Hanoi • This is a small simulator of the Towers of Hanoi using Phaser 3, it fits up to 8 discs although you can customize it by changing the speed of game • Technologies :fire: • - It's a new version migrated to the modern Phaser 3 - Vite - as a template - TypeScript - to improve the development experience • Run it! :rocket: • From the root folder of the project you can fallow these commands: • - First of all, install all dependencies: •   • - Run the development server: •   • Other commands: • - Make a build ready for deploy: •   • - Preview your build: •   • Demo • - Simple demostration in YouTube - Or play it just right here! • References :books: • - Phaser Vite Template - Phaser 3 Games Demo"
+ },
+ {
+  "slug": "troposphere",
+  "title": "Troposphere",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "js13k",
+   "climb",
+   "minimal"
+  ],
+  "pitch": "Climb a blue room of platforms and reach the top.",
+  "description": "A js13kGames 2019 game by @tkjantti and @sz1521 built around jumping between platforms.",
+  "pageTitle": "Troposphere - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "js13kgames 2019 • An entry to the JS13kGames 2019 competition. • Authors • - Sami Heikkinen - Tero Jäntti • License • MIT License."
+ },
+ {
+  "slug": "turtleback",
+  "title": "Turtleback",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Oh no the turtle is on its back!",
+  "description": "Oh no the turtle is on its back!. js13kGames 2019, by jayther. Open source under MIT.",
+  "pageTitle": "Turtleback - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "JS13k 2019 - Turtle Back ======================== • Oh no, Turtle is on its back! Help it get right-side up! • Playable at games.jayther.com/js13k2019/. • Game created for the 2019 js13k games competition. • Files: 3 ( index.html , b.js , c.css ) • unminified: 82.5 KB • minified: 33.1 KB • gzipped: 10.25 KB  • Dev • Setup: • 1. Clone repo 2. npm install to install dev stuff. 3. (optional) npm install -g gulp to install gulp globally. • Commands: •  gulp build-dev to build files for local dev. This produces concatenated files, but not minified.  gulp dev to run game on localhost:8080 on a lightweight server with non-minified files. This runs gulp build-dev before starting the server. Ctrl+C to stop the server.  gulp build to build files for prod. This produces minified files.  gulp prod to run game on localhost:8080 with minified files. This runs gulp build before starting the server. Ctr"
+ },
+ {
+  "slug": "voidcall",
+  "title": "VOIDCALL",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "fps",
+   "dark",
+   "tiny",
+   "js13k"
+  ],
+  "pitch": "A tiny first-person shooter in the dark.",
+  "description": "A js13k 2019 entry by the maker of Q1K3: a short, moody shooter with a shotgun and a lot of void. Made to fit in thirteen kilobytes.",
+  "pageTitle": "VOIDCALL - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "VOIDCALL - A JS13k GAME • My entry for the 2019 js13k competition. • Play here: https://phoboslab.org/voidcall/ • Detailed technical Post Mortem: https://phoboslab.org/log/2019/09/voidcall-making-of • MIT Licensed • Please be aware that this projects makes use of the Sonant-X library (albeit heavily modified) which is published under the zlib license."
+ },
+ {
+  "slug": "watchmyback",
+  "title": "Watch My Back",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "co-op",
+   "defence",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "Cover your partner while they work.",
+  "description": "A js13k 2019 entry about keeping someone else alive. Timing and positioning matter more than shooting.",
+  "pageTitle": "watchmyback - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "watchmyback B422 2019 13kjs game entry"
+ },
+ {
+  "slug": "xx142-b2exe",
+  "title": "xx142-b2.exe",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "tunnel",
+   "js13k",
+   "reflex",
+   "neon"
+  ],
+  "pitch": "Pilot a red craft down a glowing blue tunnel.",
+  "description": "A js13kGames 2019 game by @bencoder and @SalvatorePreviti with a tube-shaped track and a moving core.",
+  "pageTitle": "xx142-b2.exe - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "• Hello, xx142-b2.exe • This is the year 2413, humanity is enslaved by an alien race for more than two centuries already. • You are an AI weaponized virus built to infiltrate the alien network and deactivate all power generators and weapon systems. • The alien antivirus will detect and delete you after 13 seconds. • But remember: a file is never really deleted. Use the execution backtrace from your previous attempts to break in and destroy the main memory core. • --- • Controls: • WASD / Arrows - movement • Backspace - kill -9 xx142-b2.exe • --- • - Ben Clark and Salvatore Previti • Fist place in the Overall/Desktop category for js13k 2019 - https://2019.js13kgames.com/#in - https://github.blog/2019-10-08-js13k-2019-highlights/ Thanks to js13k organisers and thanks for voting xx142-b2.exe! • MIT license. Copyright (c) 2019 Ben Clark, Salvatore Previti • This game runs in the latest versi"
+ },
+ {
+  "slug": "a-trivia-game",
+  "title": "A Trivia Game",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "quiz",
+   "trivia",
+   "casual",
+   "short"
+  ],
+  "pitch": "Answer trivia questions before the round ends.",
+  "description": "A small quiz game that asks a run of trivia questions and scores your answers. Made as a browser minigame with plain web tech.",
+  "pageTitle": "A Trivia Game",
+  "metaDesc": "A minigame where you answer questions from the Open Trivia DB. How many can you guess right?",
+  "readme": "A Trivia Game • It started out as an exercise about CSS 3D transforms, but I got excited and expanded it a bit, then it became a minigame where you answer questions from the Open Trivia DB. I submitted it to the Game Off 2018. Made using only vanilla JavaScript and lots of CSS. • Running the development server • Clone the repository and then run: •   • To watch for changes in the CSS: •"
+ },
+ {
+  "slug": "alien-war-begins",
+  "title": "Alien War Begins",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Alien War begins — a js13kGames 2018 game by @shashanktmk007.",
+  "description": "Alien War Begins is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Alien War begins - js13kGames 2018",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "arithmetic-hunt",
+  "title": "Arithmetic Hunt",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Arithmetic Hunt — a js13kGames 2018 game by @serglider.",
+  "description": "Arithmetic Hunt is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Arithmetic Hunt - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "# Arithmetic Hunt  The game is an entry for the 2018 Js13kGames coding competition.    ### Rules   - Move your circle by mouse in order to hit the right expressions and to avoid the incorrect ones. - Think fast! You have 15 seconds to find next correct expression. - Small balls are neither dangerous nor count as correct ones. - As the games goes, the expressions become a bit more complicated and their number increases. - To show / hide help (while the game is over) use  - To start / restart the game hit . •  Good luck!  • Installation • 1. Clone the repo 2.  3.  4. Enjoy • License • The MIT License (MIT) • Copyright (c) 2018 Sergey Chernykh"
+ },
+ {
+  "slug": "astro-link",
+  "title": "Astro Link",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "connect",
+   "js13k",
+   "2018",
+   "solo"
+  ],
+  "pitch": "Link the small bodies across the dark field without losing the chain.",
+  "description": "A js13kGames 2018 entry by @stuckie. A sparse space field where the pieces you can reach are the puzzle.",
+  "pageTitle": "astro-link - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "-link  A JS13k 2018 entry • Sadly, this is incomplete and suffered from being restarted a few times throughout the month. There's no sound. I wrestled with sound a bit but became ill in the final week and couldn't get it sorted in time. However, it does feel nice enough to just scoot about and link up asteroids to destroy them, before running out of power. • I also haven't tested this in an actual VR headset, but have verified it working on my phone browser and desktop browser at least. If you do use a headset, you'll basically need to stand to look in all directions. The warp points are always high in space, but the asteroids are mostly around the same level, so there shouldn't be too much neck strain. The idea was to have the power points and warp points to emit a sound periodically so you could zone in on them, instead you'll have to make do with a blue line marker when you get close."
+ },
+ {
+  "slug": "beerplop",
+  "title": "Beerplop",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "incremental",
+   "brewing",
+   "management",
+   "numbers"
+  ],
+  "pitch": "Brew beer, then brew more beer, faster.",
+  "description": "An incremental game about a brewery that grows from one kettle to a factory. Research new beer, automate the bottling and watch the numbers climb.",
+  "pageTitle": "Beerplop",
+  "metaDesc": "Beerplop is a clicking game made with a lot of beer. It may contain some glorification of beer. If you get drunk by playing this game we pay some respect to you. Have fun, train your finger and cheers!",
+  "readme": "•     • Beerplop • Repository for the incremental game Beerplop. • If you encounter a bug, have a feature request or an idea for an improvement just open an issue or start contributing to Beerplop. • Some links: • - Beerplop game - Beerplop wiki • Happy coding, Cheers! • Development • To have a running Beerplop instance ready to develop execute the following steps: •  clone the repository  switch to the root directory of the project  run docker-compose up --build (installation: https://docs.docker.com/compose/install/) • During the first start up some containers may throw errors because not all required dependencies are yet available. They will continue to restart until the containers which install the dependencies are finished (beerplop-grunt, beerplop-composer). To check if everything is finished switch to a second terminal and execute docker ps . You should see six running containers "
+ },
+ {
+  "slug": "bittrip-js13kgame",
+  "title": "BitTrip",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "endless runner",
+   "js13k",
+   "arcade",
+   "one button"
+  ],
+  "pitch": "Run the endless track and jump the holes.",
+  "description": "A tiny endless runner written for the 2018 js13kGames competition: stay on the track for as long as you can.",
+  "pageTitle": "BitTrip | js13kGames 2018",
+  "metaDesc": "",
+  "readme": "BitTrip (Js13kGame 2018) 🎮 BitTrip is a tiny endless runner style game written in JavaScript for the 2018 Js13kGame Competition. The objective is simple. Keep your bit online for as long as possible, ducking and diving through the hazardous net! Simply use your up and down arrow keys to keep online. • It's tiny too, relying only on canvas drawn elements, generated SFX and vanilla JavaScript, the entire game comes in under 2kb zipped & minified!  • You can play the game here! •"
+ },
+ {
+  "slug": "bullethell",
+  "title": "Bullet Hell",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "bullet hell",
+   "shooter",
+   "canvas",
+   "arcade"
+  ],
+  "pitch": "Dodge a screen full of bullets and shoot back.",
+  "description": "A bullet hell shooter written with HTML5 canvas and JavaScript. Waves of projectiles fill the screen and you thread between them.",
+  "pageTitle": "Bullet Hell",
+  "metaDesc": "",
+  "readme": "bullethell A bullet hell game in HTML5 and JS, using the p5.js library. You can play it here. • Arrow Key Controls  Arrow keys to move.  Z to fire.  X to slow down time.  C to use a bomb to clear the screen of bullets.  P to pause. • WASD Controls  WASD to move.  B to fire.  N to slow down time.  M to use a bomb to clear the screen of bullets.  P to pause. • Debugging controls  F to toggle FPS display.  G to toggle low graphics settings for slower computers.  H to toggle displaying hitboxes.  T to toggle black background.  Y to toggle rendering stars."
+ },
+ {
+  "slug": "cable-in-forest",
+  "title": "Cable in forest",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Route the cable over forest",
+  "description": "Route the cable over forest. js13kGames 2018, by Eprincev Egor. Open source under ISC.",
+  "pageTitle": "Cable in forest - js13kGames 2018",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "captain-katamov",
+  "title": "Captain Katamov",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "pipes",
+   "ship",
+   "js13k",
+   "2018",
+   "solo"
+  ],
+  "pitch": "Trace the wiring through the ship and get the captain back home.",
+  "description": "A js13kGames 2018 entry by @pahund, @uwelo, @fleidloff and @krzysu. A schematic level of pipes with an arrow that marks your place.",
+  "pageTitle": "Captain Katamov - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Captain Katamov •  Make your users go offline before the evil virus infects them!  • Entry for js13kGames competition 2018. • Play it now! •   • Dev Team • Created by developers at mobile.de (part of the eBay Classifieds Group): •  Patrick Hund (game idea and design; development)  Uwe Loydl (development)  Frederik Leidloff (development)  Kris Urbas (development)  Mike Krüger (QA) • Acknowledgements • This game uses code from the following projects: •  Kontra.js – lightweight JavaScript gaming micro-library, created by  Stephen Lambert  jsfxr synth port to JavaScript created for js13kGames by  Markus Neubrand  Dijkstra pathfinding JavaScript implementation by  Andrew Hayward   License • MIT licensed • Copyright © 2018 mobile.de GmbH"
+ },
+ {
+  "slug": "catch-the-signal",
+  "title": "Catch the Signal",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "signal",
+   "pointer",
+   "search",
+   "jam"
+  ],
+  "pitch": "Move the cursor over a green field to catch a hidden signal.",
+  "description": "A js13kGames 2018 game about finding a signal by moving the pointer across the world.",
+  "pageTitle": "Catch the Signal - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Catch-the-Signal Gameboard: 1. You are travelling in area of rare network. So you have to struggle a bit to catch the signal. • How to play: 1. Press left and right key to move in that direction in the area to move into the network zone. 2. You lose if you get into buffering state for 2 mins • Test: 1. gameboard with grid and without grid 2. antennas with multiple canvas or redrawing all the time • To Do: • 1. Limit the game board to a specific size that will be available on all types of devices, make it mobile friendly 2. load next videos after one is finished or keep contractig loading line after half race crossing 3. add gulpfile - compressed and concanated files 4. upload files to github 5. add progress not on movements but on timeout 6. get antennas at random events 7. make antennas look better 8. create own player character or smart phone and design better 9. travel feel - trees mo"
+ },
+ {
+  "slug": "chinesechessonline",
+  "title": "Chinese Chess Online",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "xiangqi",
+   "chess",
+   "multiplayer",
+   "board"
+  ],
+  "pitch": "Play xiangqi on a canvas board with other people.",
+  "description": "A canvas version of Chinese chess with a responsive board, move records and online play. It also supports live chat during a game.",
+  "pageTitle": "中国象棋 online",
+  "metaDesc": "",
+  "readme": "在线地址 : github-pages: https://frei-x.github.io/ChineseChessOnline/ gitee-pages: http://stringify.gitee.io/chinesechessonline/ • ChineseChessOnline • 中国象棋 online • 主要功能 • 1. canvas 响应式设计 适配全分辨率 , 即使是是手表. (如果您手动修改屏幕,刷新即可) 2. 前端棋子走法规则检测 + 后端防作弊棋子规则检测 3. 多人房间功能 ，房间列表实时更新，每个房间两人对弈实时同步 4. 落子 起子、绝杀的声音系统 5. 绝杀检测 6. 棋谱记录功能（记录所有回合走法） 7. 实时聊天功能 8. 用户信息系统  感谢您的 star!"
+ }
+]

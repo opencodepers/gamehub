@@ -1,0 +1,232 @@
+[
+ {
+  "slug": "dive-and-pick",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "doodle-jump",
+  "pitch": "Hop from platform to platform up a notebook page and keep climbing so the screen never catches you. Four themes, power-ups, monsters and UFOs.",
+  "tags": [
+   "platformer",
+   "endless",
+   "jumping",
+   "high-score"
+  ]
+ },
+ {
+  "slug": "dungeonsanddirectories",
+  "pitch": "Walk through a short text adventure that is laid out as folders and files. Each room is a directory, and the things inside are what you can touch.",
+  "tags": [
+   "text-adventure",
+   "filesystem",
+   "exploration",
+   "experimental"
+  ]
+ },
+ {
+  "slug": "edge-not-found",
+  "pitch": "Push boxes around a grid that repeats without edges, so a step off one side brings you back on the other. More than twenty puzzles, made for js13k 2020.",
+  "tags": [
+   "puzzle",
+   "sokoban",
+   "grid",
+   "wrapping"
+  ]
+ },
+ {
+  "slug": "employee-not-found",
+  "pitch": "Carry mail through an office as a small blue delivery robot. It was made for js13k 2020, whose theme was 404, so the errand keeps going missing.",
+  "tags": [
+   "delivery",
+   "robot",
+   "top-down",
+   "arcade"
+  ],
+  "description": "A js13kGames 2020 entry by jayther, built on the theme 404. You are a small blue robot carrying mail through a top-down office, on a custom scene-graph engine with art from Kenney."
+ },
+ {
+  "slug": "every-alien-loves-404",
+  "pitch": "Fly a saucer over Earth and collect ten DNA samples before the tweets about you go viral. Hold space to grab a sample or to make the loudest post disappear.",
+  "tags": [
+   "aliens",
+   "arcade",
+   "top-down",
+   "404"
+  ],
+  "description": "A js13kGames 2020 entry by Wenli Zhang and Devyumao on the theme 404. Humans who see your saucer tweet about it, so you collect DNA samples and silence the posts that spread."
+ },
+ {
+  "slug": "factorish",
+  "pitch": "Mine ore, lay belts and build the machines that make more machines, without a character to walk around. A small Factorio-style sandbox in plain JavaScript.",
+  "tags": [
+   "factory",
+   "automation",
+   "belts",
+   "sandbox"
+  ]
+ },
+ {
+  "slug": "find-all-pages",
+  "pitch": "Find every page hidden in a small maze, with the arrow keys or a finger on a phone. Shuffle the maze or take a move back when you get stuck.",
+  "tags": [
+   "maze",
+   "grid",
+   "exploration",
+   "puzzle"
+  ]
+ },
+ {
+  "slug": "flour-oh-flour",
+  "pitch": "Reap wheat and turn it into flour on a small farm, then keep the harvest coming. A cosy farming game made for js13k 2020.",
+  "tags": [
+   "farming",
+   "wheat",
+   "cosy",
+   "harvest"
+  ]
+ },
+ {
+  "slug": "flow-of-four",
+  "pitch": "Move with the left joystick and turn your view with the right one in a dark scene full of birds. A VR experiment from js13k 2020, tested on an Oculus Rift.",
+  "tags": [
+   "vr",
+   "first-person",
+   "motion-controls",
+   "experimental"
+  ]
+ },
+ {
+  "slug": "fx404seconds",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "go-go-programming-dystopia",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "highway-404",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "js-15-puzzle",
+  "pitch": "Slide the numbered tiles around a four by four board until they read 1 to 15 in order. The classic puzzle, rebuilt as a small Phaser page.",
+  "tags": [
+   "sliding",
+   "puzzle",
+   "numbers",
+   "classic"
+  ]
+ },
+ {
+  "slug": "js13k-2020-404",
+  "pitch": "Jump across a platformer where every ledge you touch crumbles behind you, and only the pillars hold. Two levels and a short outro, made for js13k 2020.",
+  "tags": [
+   "platformer",
+   "crumbling",
+   "jumping",
+   "404"
+  ]
+ },
+ {
+  "slug": "keepem-404",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "logic-shooter",
+  "pitch": "Power the AND and OR gates with the buttons at the bottom of the screen to fire at an error page. The gates rotate, and every input you switch on costs energy.",
+  "tags": [
+   "logic",
+   "puzzle",
+   "gates",
+   "shooter"
+  ],
+  "description": "A js13kGames 2020 entry by Jorge Trad on the theme 404. The error page can only be shot once the logic gates are fed energy, and each input you switch on drains it."
+ },
+ {
+  "slug": "minipunk",
+  "pitch": "Fight the 404 Megacorp in a small 3D city as it tries to take over the internet. Move with WASD, jump and attack with the mouse, and try zoom plus attack.",
+  "tags": [
+   "3d",
+   "action",
+   "city",
+   "cyberpunk"
+  ]
+ },
+ {
+  "slug": "oceanpop",
+  "pitch": "Match three or more shells to reach the target score before your moves run out. Thirty-five levels in regular mode, plus a timed challenge and a relaxed one.",
+  "tags": [
+   "match-3",
+   "ocean",
+   "levels",
+   "casual"
+  ]
+ },
+ {
+  "slug": "paratrooper",
+  "pitch": "Turn an anti-aircraft gun in the middle of the screen and shoot the helicopters and paratroopers before they land. Four that stack on your bunker end the game.",
+  "tags": [
+   "turret",
+   "arcade",
+   "retro",
+   "remake"
+  ]
+ },
+ {
+  "slug": "pig-game",
+  "pitch": "Roll a die and bank your round score before a one wipes it out. Two to four players take turns, and the first to a hundred points wins.",
+  "tags": [
+   "dice",
+   "push-your-luck",
+   "two-player",
+   "party"
+  ]
+ },
+ {
+  "slug": "quadrilactic",
+  "pitch": "Bounce and jump through space as a four-sided polygon and keep off the edges. A small platformer built around the simplest shape there is.",
+  "tags": [
+   "platformer",
+   "bouncing",
+   "polygon",
+   "arcade"
+  ],
+  "description": "A browser platformer by bencoveney, written in TypeScript on a canvas. You play a quadrilateral that bounces and jumps through space, with music from Section 31."
+ },
+ {
+  "slug": "red-billion",
+  "pitch": "Drive a tank across a red world to recover 404 fragments of a shattered recipe. Going faster earns more points, so keep drifting and hold the speed.",
+  "tags": [
+   "tank",
+   "driving",
+   "arcade",
+   "drifting"
+  ],
+  "description": "A js13kGames 2020 entry by Costava on the theme 404. The recipe is in pieces, and a tank with loose handling is what you drive to find them; speed adds points."
+ },
+ {
+  "slug": "roar",
+  "pitch": "A WebXR entry for js13k 2020, built on the Goodluck engine. It opens on a start menu, so press the start control before you look around.",
+  "tags": [
+   "vr",
+   "webxr",
+   "experimental",
+   "first-person"
+  ]
+ },
+ {
+  "slug": "server-rider-vr",
+  "pitch": "Ride through a computer in first person in a VR game made for js13k 2020. It runs in the browser and is built for a headset.",
+  "tags": [
+   "vr",
+   "first-person",
+   "tunnel",
+   "arcade"
+  ]
+ }
+]
