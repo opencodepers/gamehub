@@ -3,6 +3,7 @@ import { HeartButton } from '../components/HeartButton';
 import { GameTile } from '../components/GameTile';
 import { ShareRow } from '../components/ShareRow';
 import { gameBySlug, shotUrl } from '../lib/catalogue';
+import { collectionGames, collectionsForGame } from '../lib/collections';
 import { controlsFor, sessionLength, similarByTags } from '../lib/discover';
 import { genreSlug } from '../lib/filters';
 import { href } from '../lib/router';
@@ -44,6 +45,7 @@ export function PlayPage({ slug }: { slug: string }) {
   const screenshot = screenStatus(game.slug) !== 'menu';
   const repoPath = game.repo.replace(/^https:\/\/github\.com\//, '');
   const similar = similarByTags(game, 4);
+  const memberships = collectionsForGame(game);
 
   const enterFullscreen = () => {
     const node = stage.current;
@@ -172,6 +174,22 @@ export function PlayPage({ slug }: { slug: string }) {
           </p>
         </aside>
       </div>
+
+      {memberships.length > 0 && (
+        <section className="game-collections" aria-labelledby="game-collections-title">
+          <h2 className="game-section-title" id="game-collections-title">
+            In these collections
+          </h2>
+          <div className="tag-cloud">
+            {memberships.map((collection) => (
+              <a key={collection.slug} className="chip" href={href(`/collection/${collection.slug}`)}>
+                {collection.title}
+                <span className="count">{collectionGames(collection).length}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
 
       {similar.length > 0 && (
         <section className="more-like" aria-labelledby="more-like-title">

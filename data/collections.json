@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "cozy-no-timer",
+    "title": "Cozy, no timer",
+    "why": "Games tagged cozy, relaxing or calm, where the pace is yours.",
+    "rule": { "anyTags": ["cozy", "relaxing", "wholesome", "calm", "gardening", "farming", "fishing"] }
+  },
+  {
+    "slug": "two-player-one-keyboard",
+    "title": "Two players, one keyboard",
+    "why": "Tagged co-op, two-player or local multiplayer: one machine, two people.",
+    "rule": {
+      "anyTags": ["two-player", "two-players", "local-multiplayer", "local-co-op", "co-op", "multiplayer"]
+    }
+  },
+  {
+    "slug": "dungeon-crawls",
+    "title": "Dungeons, one run at a time",
+    "why": "Tagged dungeon, roguelike or roguelite: one run, then the next.",
+    "rule": { "anyTags": ["dungeon", "roguelike", "roguelite"] }
+  },
+  {
+    "slug": "tower-defence",
+    "title": "Tower defence",
+    "why": "Tagged tower-defence: build the line, then hold it.",
+    "rule": { "anyTags": ["tower-defence", "towers"] }
+  },
+  {
+    "slug": "build-and-manage",
+    "title": "Build and manage",
+    "why": "Tagged building, management or tycoon: something to run and grow.",
+    "rule": {
+      "anyTags": [
+        "building",
+        "management",
+        "city-builder",
+        "city-building",
+        "base-building",
+        "base building",
+        "tycoon",
+        "colony",
+        "factory",
+        "economy",
+        "resource-management",
+        "park-management",
+        "logistics"
+      ]
+    }
+  },
+  {
+    "slug": "before-2015",
+    "title": "Made before 2015",
+    "why": "First released before 2015, and still playable today.",
+    "rule": { "yearBefore": 2015 }
+  },
+  {
+    "slug": "thirteen-kilobyte-jam",
+    "title": "Built for a 13 KB jam",
+    "why": "js13kGames entries, each written to fit a 13 KB zip file.",
+    "rule": { "anyTags": ["js13k"] }
+  },
+  {
+    "slug": "one-button",
+    "title": "One button, or a tap",
+    "why": "Tagged one-button: the whole game is in a single press.",
+    "rule": { "anyTags": ["one-button", "one button"] }
+  },
+  {
+    "slug": "in-space",
+    "title": "Out in space",
+    "why": "Games tagged space: stations, orbits and open sky.",
+    "rule": { "anyTags": ["space"] }
+  },
+  {
+    "slug": "board-and-card-tables",
+    "title": "Board and card tables",
+    "why": "The Board & Cards genre: chess, dice, decks and tables.",
+    "rule": { "genres": ["Board & Cards"] }
+  },
+  {
+    "slug": "pixel-art",
+    "title": "Pixel art",
+    "why": "Tagged pixel or pixel-art: small squares, sharp edges.",
+    "rule": { "anyTags": ["pixel", "pixel-art", "8-bit"] }
+  }
+]

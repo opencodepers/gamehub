@@ -25,8 +25,10 @@ export function genreSlug(name) {
 const escapeXml = (value) =>
   value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-export function buildSeo({ gamesFile = 'data/games.json', outDir = 'dist' } = {}) {
+export function buildSeo({ gamesFile = 'data/games.json', collectionsFile = 'data/collections.json', outDir = 'dist' } = {}) {
   const games = JSON.parse(readFileSync(gamesFile, 'utf8'));
+  // The same file the app reads, so a new collection is in the sitemap at once.
+  const collections = JSON.parse(readFileSync(collectionsFile, 'utf8'));
   const latest = games.reduce((max, game) => (game.added > max ? game.added : max), '1970-01-01');
   const genres = [...new Set(games.map((game) => game.genre))];
 
@@ -38,6 +40,7 @@ export function buildSeo({ gamesFile = 'data/games.json', outDir = 'dist' } = {}
     { path: 'about', lastmod: latest, priority: '0.3' },
     { path: 'suggest', lastmod: latest, priority: '0.3' },
     ...genres.map((genre) => ({ path: `genre/${genreSlug(genre)}`, lastmod: latest, priority: '0.7' })),
+    ...collections.map((collection) => ({ path: `collection/${collection.slug}`, lastmod: latest, priority: '0.7' })),
     ...games.map((game) => ({ path: `game/${game.slug}`, lastmod: game.added, priority: '0.8' })),
   ];
 
@@ -56,10 +59,12 @@ export function buildSeo({ gamesFile = 'data/games.json', outDir = 'dist' } = {}
   writeFileSync(join(outDir, 'sitemap.xml'), sitemap);
   writeFileSync(join(outDir, 'robots.txt'), robots);
 
-  return { games: games.length, genres: genres.length, urls: urls.length };
+  return { games: games.length, genres: genres.length, collections: collections.length, urls: urls.length };
 }
 
 if (process.argv[1] && basename(process.argv[1]) === 'build-seo.mjs') {
   const result = buildSeo();
-  console.log(`sitemap: ${result.urls} urls (${result.games} games, ${result.genres} genres)`);
+  console.log(
+    `sitemap: ${result.urls} urls (${result.games} games, ${result.genres} genres, ${result.collections} collections)`,
+  );
 }

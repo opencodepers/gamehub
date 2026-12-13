@@ -1,4 +1,5 @@
 import { gameBySlug } from './catalogue';
+import { collectionBySlug } from './collections';
 import type { Route } from './router';
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from './site';
 import type { Game } from '../types';
@@ -90,6 +91,16 @@ export function pageMeta(route: Route): PageMeta {
       );
     case 'genres':
       return plain(`Genres — ${SITE_NAME}`, 'Browse the catalogue by genre.', '/genres');
+    case 'collection': {
+      const collection = route.slug ? collectionBySlug(route.slug) : undefined;
+      if (!collection) return plain(`Collection not found — ${SITE_NAME}`, SITE_DESCRIPTION, '/');
+      return {
+        title: `${collection.title} — ${SITE_NAME} collection`,
+        description: collection.why,
+        image: DEFAULT_IMAGE,
+        url: `${SITE_URL}/collection/${collection.slug}`,
+      };
+    }
     case 'genre':
       return plain(
         `${route.slug ?? 'genres'} games — ${SITE_NAME}`,

@@ -1111,3 +1111,58 @@ body {
     gap: 2px;
   }
 }
+
+/* Editorial collections --------------------------------------------------- */
+
+.collections-section {
+  margin-bottom: var(--s-8);
+}
+
+.collections {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-6);
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--s-3);
+}
+
+@media (max-width: 1200px) {
+  .collection-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .collection-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.collection-rule {
+  max-width: 78ch;
+  margin: 0 0 var(--s-4);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.collection-rule .label {
+  display: inline-block;
+  margin-right: var(--s-2);
+}
+
+.game-collections {
+  margin-top: var(--s-7);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--line);
+}

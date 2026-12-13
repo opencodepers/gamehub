@@ -4,6 +4,7 @@ import { ShortcutsDialog } from './components/ShortcutsDialog';
 import { Tabs } from './components/Tabs';
 import { TopBar } from './components/TopBar';
 import { AboutPage } from './pages/AboutPage';
+import { CollectionDetailPage } from './pages/CollectionDetailPage';
 import { CollectionPage } from './pages/CollectionPage';
 import { GamesPage } from './pages/GamesPage';
 import { GenrePage } from './pages/GenrePage';
@@ -28,6 +29,8 @@ function Page({ route }: { route: Route }) {
       return <GenresPage />;
     case 'genre':
       return <GenrePage slug={route.slug ?? ''} />;
+    case 'collection':
+      return <CollectionDetailPage slug={route.slug ?? ''} />;
     case 'about':
       return <AboutPage />;
     case 'suggest':

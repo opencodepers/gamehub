@@ -7,6 +7,7 @@ export type RouteName =
   | 'new'
   | 'genres'
   | 'genre'
+  | 'collection'
   | 'about'
   | 'suggest'
   | 'library'
@@ -38,6 +39,12 @@ function matchPath(path: string): Match {
     case 'genre':
       if (second) return { name: 'genre', slug: decodeURIComponent(second), path };
       return { name: 'genres', path: 'genres' };
+    case 'collection':
+      if (second) return { name: 'collection', slug: decodeURIComponent(second), path };
+      return { name: 'notfound', path };
+    // Collections live under /collection, so an old /collections link still works.
+    case 'collections':
+      return { name: 'discover', path: '/' };
     case 'about':
       return { name: 'about', path };
     case 'suggest':

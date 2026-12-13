@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
+import { CollectionRows } from '../components/CollectionRows';
 import { FilterBar } from '../components/FilterBar';
 import { GameGrid } from '../components/GameGrid';
 import { GameRow } from '../components/GameRow';
 import { HomeSearch } from '../components/HomeSearch';
 import { useCollection } from '../collection';
 import { games, randomGame } from '../lib/catalogue';
+import { collections } from '../lib/collections';
 import { CHIPS, curatedRows, gamesForChip } from '../lib/discover';
 import { emptyFilters, filterGames, type FilterState } from '../lib/filters';
 import { navigate } from '../lib/router';
@@ -70,6 +72,20 @@ export function HomePage() {
             </button>
           ))}
         </div>
+      </section>
+
+      <section className="collections-section" aria-labelledby="collections-title">
+        <div className="catalogue-head">
+          <div>
+            <h2 className="page-title" id="collections-title">
+              Collections
+            </h2>
+            <p className="page-sub">
+              {collections.length} ways into the catalogue. Each one is a rule over the data, so it fills itself.
+            </p>
+          </div>
+        </div>
+        <CollectionRows />
       </section>
 
       <div className="rows">
