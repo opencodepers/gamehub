@@ -9,7 +9,7 @@ A catalogue of **2,000 free, open-source games that run in a browser**. No accou
 ## What is in it
 
 - **2,000 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
-- **1,138 of them have a real screenshot** of the play field. The other 862 cards are drawn tiles, and the reason for each one is recorded in `data/screens.json`.
+- **1,145 of them have a real screenshot** of the play field. The other 855 cards are drawn tiles, and the reason for each one is recorded in `data/screens.json`.
 - **Search, filters, collections, a Library and a Wishlist.** The URL keeps the search, the filters and the sort, so a link can be shared.
 - **A page per game** with the pitch, the facts, the licence, the source and four games with similar tags.
 
