@@ -67,6 +67,12 @@ const TAG_WORDS = [
 
 const SKIP = /(portfolio|resume|curriculum|blog|documentation|\bdocs\b|\bwiki|tutorial|\bengine\b|framework|library|plugin|sdk|boilerplate|template|starter kit|asset pack)/i;
 
+const NOT_A_GAME =
+  /(\bgenerator\b|\bgenerates?\b|\bprocedural (music|sound|level)\b|\braspberry\b|\barduino\b|\bboilerplate\b|\btemplate\b|\bviewport\b|\bexperiment\b|\bproof of concept\b|\bdevlog\b|\bsource code for\b)/i;
+
+// A title that says how the page was made is not a game name.
+const MAKING_OF = /\b(created|built|made|written|coded)\s+(using|with|in)\b|\busing (html|css|javascript|three\.js|phaser)\b/i;
+
 // A catalogue entry has to be a game. These words have to appear somewhere in
 // the title or the description the page gives, or the row is a library, a
 // renderer or a demo that happens to run a canvas.
@@ -278,7 +284,15 @@ for (const row of ranked) {
     rejects.push({ slug: row.slug, why: 'no slug' });
     continue;
   }
-  if (SKIP.test(`${title} ${blurb}`) || !GAME_WORD.test(`${title} ${blurb}`)) {
+  if (
+    SKIP.test(`${title} ${blurb}`) ||
+    !GAME_WORD.test(`${title} ${blurb}`) ||
+    // Tools, hardware builds and pages that describe how they were made are not
+    // games, however good the canvas inside them is.
+    NOT_A_GAME.test(`${title} ${blurb}`) ||
+    MAKING_OF.test(title) ||
+    title.length > 52
+  ) {
     rejects.push({ slug, why: 'not a game page' });
     continue;
   }
