@@ -1,8 +1,13 @@
 # GameHub
 
+[![Release](https://img.shields.io/github/v/release/opencodepers/gamehub?label=release)](https://github.com/opencodepers/gamehub/releases/latest)
+[![Deploy](https://github.com/opencodepers/gamehub/actions/workflows/deploy.yml/badge.svg)](https://github.com/opencodepers/gamehub/actions/workflows/deploy.yml)
+
 A catalogue of **1,877 free, open-source games that run in a browser**. No account, no ads, no store pages. Every entry links to a real web build and to the public repository it comes from.
 
 **Play it: <https://opencodepers.github.io/gamehub/>**
+
+**Download:** [the site as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.0.0-site.zip) for any static host, or [the catalogue data as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.0.0-catalogue.zip) to reuse the games list. The [release notes](https://github.com/opencodepers/gamehub/releases/latest) say what changed.
 
 ![The Discover page: 1,877 games, one tab](docs/screens/discover-1440.png)
 
@@ -115,6 +120,8 @@ The longer route is the pipeline itself: `tools/ingest/harvest-*.mjs`, then `ver
 | `tools/site/` | `build-seo.mjs`, which writes the sitemap and robots file during the build. |
 | `tools/check/` | `links.mjs`, which re-checks every play URL and writes `data/links.json`. |
 | `docs/` | Screenshots for this page, and the repository map. |
+| `.github/workflows/` | `deploy.yml` publishes the site to Pages; `release.yml` builds it on a `v*` tag and attaches the site zip and the catalogue zip to the release. |
+| `CHANGELOG.md` | Every released version, in Keep a Changelog format. The release workflow takes its notes from the top section. |
 
 `docs/REPO-MAP.md` lists every ingest script in one line, and shows how a game moves from a source to a card.
 

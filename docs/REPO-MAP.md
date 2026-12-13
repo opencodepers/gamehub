@@ -13,6 +13,8 @@ Where everything lives, what each script does, and how one game gets from a sour
 | Pipeline scratch files | `tools/ingest/out/` | `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
+| Release notes | `CHANGELOG.md` | Keep a Changelog format, one section per version. The release workflow copies the top section into the GitHub Release. |
+| Workflows | `.github/workflows/` | `deploy.yml` builds and publishes Pages on every push to `main`; `release.yml` builds on a `v*` tag and attaches `gamehub-<tag>-site.zip` and `gamehub-<tag>-catalogue.zip` to the release. |
 
 The app reads the data at build time: `src/lib/catalogue.ts` imports `data/games.json`, and `src/lib/screens.ts` imports `data/screens.json`. Nothing is fetched from a server, and there is no backend.
 

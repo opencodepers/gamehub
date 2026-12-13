@@ -1,0 +1,55 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
+      # The notes for this tag are the top section of CHANGELOG.md.
+      - name: Take the release notes from the changelog
+        run: node -e "
+          const fs = require('node:fs');
+          const version = process.env.GITHUB_REF_NAME.replace(/^v/, '');
+          const text = fs.readFileSync('CHANGELOG.md', 'utf8');
+          const start = text.indexOf('## [' + version + ']');
+          if (start < 0) throw new Error('no changelog section for ' + version);
+          const rest = text.slice(start);
+          const end = rest.slice(1).search(/\n## \[/);
+          fs.writeFileSync('release-notes.md', (end < 0 ? rest : rest.slice(0, end + 1)).trim() + '\n');
+          "
+
+      - name: Zip the site
+        run: cd dist && zip -qr "../gamehub-${GITHUB_REF_NAME}-site.zip" .
+
+      - name: Zip the catalogue data
+        run: |
+          zip -qj "gamehub-${GITHUB_REF_NAME}-catalogue.zip" \
+            data/games.json data/screens.json data/frames.json data/links.json \
+            data/meta.json data/collections.json data/first-slice.json \
+            public/catalogue.json CREDITS.md
+
+      - name: Publish the release
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: release-notes.md
+          files: |
+            gamehub-${{ github.ref_name }}-site.zip
+            gamehub-${{ github.ref_name }}-catalogue.zip
+          fail_on_unmatched_files: true
