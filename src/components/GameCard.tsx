@@ -1,7 +1,7 @@
 import { useCollection } from '../collection';
 import { shotUrl } from '../lib/catalogue';
 import { genreSlug } from '../lib/filters';
-import { drawnLook, marksvg } from '../lib/drawnTile';
+import { drawnLook, motifFor, motifSvg } from '../lib/drawnTile';
 import { href } from '../lib/router';
 import { screenStatus } from '../lib/screens';
 import type { Game } from '../types';
@@ -15,6 +15,8 @@ export function GameCard({ game }: { game: Game }) {
   const status = screenStatus(game.slug);
   const fallback = status === 'menu';
   const look = fallback ? drawnLook(game.slug) : null;
+  // Long titles get smaller type on the drawn tile, so three lines hold them.
+  const longTitle = game.title.length > 26;
 
   return (
     <article className="card">
@@ -24,15 +26,17 @@ export function GameCard({ game }: { game: Game }) {
             <span
               className="drawn-tile"
               style={{ backgroundImage: `linear-gradient(135deg, ${look.from}, ${look.to})` }}
+              data-long={longTitle ? 'true' : undefined}
             >
               <svg
-                className="drawn-mark"
+                className="drawn-motif"
                 viewBox="0 0 236 133"
                 preserveAspectRatio="xMidYMid slice"
                 aria-hidden="true"
-                dangerouslySetInnerHTML={{ __html: marksvg(look.mark) }}
+                dangerouslySetInnerHTML={{ __html: motifSvg(motifFor(game.tags, game.genre)) }}
               />
-              <span className="drawn-label">no screenshot</span>
+              <span className="drawn-genre">{game.genre}</span>
+              <span className="drawn-name">{game.title}</span>
             </span>
           ) : (
             <img
@@ -53,23 +57,13 @@ export function GameCard({ game }: { game: Game }) {
         <HeartButton slug={game.slug} title={game.title} className="icon-btn card-heart" />
       </div>
       <div className="card-body">
-        <a className="card-title" href={to}>
+        <a className="card-title" href={to} title={game.title}>
           {game.title}
         </a>
-        <div className="card-meta">
-          <a className="card-genre" href={href(`/genre/${genreSlug(game.genre)}`)}>
-            {game.genre}
-          </a>
-          <span className="marks">
-            <span className="mark">open source</span>
-            <span
-              className={game.embed ? 'mark mark-embed' : 'mark'}
-              title={game.embed ? 'Plays in this tab' : 'Opens in a new tab'}
-            >
-              browser
-            </span>
-          </span>
-        </div>
+        <a className="card-genre" href={href(`/genre/${genreSlug(game.genre)}`)}>
+          {game.genre}
+        </a>
+        <span className="card-year">{game.year}</span>
       </div>
     </article>
   );

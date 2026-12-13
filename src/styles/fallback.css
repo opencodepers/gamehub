@@ -1,9 +1,8 @@
-/* Fallback tile -----------------------------------------------------------
-   Some games open on a menu, so their best shot is not gameplay. The card
-   shows a drawn tile instead: a soft two-tone gradient and one large
-   geometric mark, both seeded from the slug, with a quiet label in the
-   corner. The name and genre sit in the card body below, where the real
-   cards put them too, so nothing is said twice. */
+/* Fallback tile ----------------------------------------------------------
+   Some games open on a menu, so their best shot is not gameplay. Those cards
+   get a drawn poster: a soft gradient seeded from the slug, a motif taken from
+   the game's tags, the genre in small caps and the name in large type.
+   Nothing on the tile refers to a missing picture. */
 
 .thumb-fallback {
   background: var(--bg-color-backdrop);
@@ -12,30 +11,58 @@
 .drawn-tile {
   position: absolute;
   inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 2px;
+  padding: var(--core-3);
   overflow: hidden;
-  border-bottom: 1px solid var(--border-color-subtle);
 }
 
-.drawn-mark {
+.drawn-motif {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  color: rgba(255, 255, 255, 0.075);
+  color: rgba(255, 255, 255, 0.12);
+  pointer-events: none;
   transition: color 160ms ease;
 }
 
-.drawn-label {
-  position: absolute;
-  left: var(--core-3);
-  bottom: var(--core-3);
-  font-size: var(--type-size-11);
-  line-height: 1;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.34);
+.card:hover .drawn-motif {
+  color: rgba(255, 255, 255, 0.18);
 }
 
-.card:hover .drawn-mark {
-  color: rgba(255, 255, 255, 0.11);
+.drawn-genre {
+  position: relative;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.drawn-name {
+  position: relative;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font-size: clamp(13px, 9cqi, 26px);
+  line-height: 1.05;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: #fff;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* A long name gets a size down and one more line, so it still reads whole. */
+.drawn-tile[data-long='true'] .drawn-name {
+  font-size: clamp(12px, 7.4cqi, 20px);
+  -webkit-line-clamp: 4;
 }

@@ -1,24 +1,20 @@
 /**
  * The drawn card tile, for games whose page never gives us a play field.
  *
- * Every tile is seeded from the slug, so it never changes for a game and two
- * games next to each other rarely look the same. The palette stays low and
- * quiet: a soft two-tone gradient and one large geometric mark at about seven
- * percent white, so the card reads as designed, not as a missing picture.
- *
- * tools/ingest/drawn-sheet.mjs repeats the hash and the three marks to build the
- * review sheet. Keep the numbers here and there in step.
+ * The tile is a small poster, not a missing picture: a soft two-tone gradient
+ * seeded from the slug, a motif chosen from the game's own tags, then the genre
+ * in small caps and the name in large type. Nothing on it says the screenshot
+ * is missing, and it carries the same words the real cards carry below.
  */
-
-export type Mark = 'rings' | 'grid' | 'arcs';
 
 export interface DrawnLook {
   hue: number;
-  mark: Mark;
   /** Gradient stop colours, dark and a little coloured. */
   from: string;
   to: string;
 }
+
+export type Motif = 'orbit' | 'blocks' | 'crosshair' | 'steps' | 'lanes' | 'bars' | 'arches' | 'chequer' | 'grid';
 
 /** FNV-1a, 32 bit: small, stable, and good enough for a hue. */
 function hash(slug: string): number {
@@ -31,40 +27,133 @@ function hash(slug: string): number {
 }
 
 export function drawnLook(slug: string): DrawnLook {
-  const seed = hash(slug);
-  const hue = seed % 360;
-  const marks: Mark[] = ['rings', 'grid', 'arcs'];
+  const hue = hash(slug) % 360;
   return {
     hue,
-    mark: marks[(seed >>> 9) % marks.length],
     from: `hsl(${hue} 22% 17%)`,
     to: `hsl(${(hue + 34) % 360} 26% 9%)`,
   };
 }
 
+/** Tags that carry a picture with them, most specific first. */
+const MOTIF_TAGS: [Motif, string[]][] = [
+  ['orbit', ['space', 'space-station', 'spaceship', 'orbit', 'sci-fi', 'science-fiction']],
+  ['crosshair', ['shooter', 'fps', 'shmup', 'bullet-hell', 'bullet hell', 'waves', 'arena', 'twin-stick']],
+  ['steps', ['platformer', 'jumping', 'jump', 'runner', 'climbing', 'levels']],
+  ['lanes', ['racing', 'driving', 'rally', 'kart', 'cars', 'speed']],
+  ['bars', ['music', 'rhythm', 'audio', 'sound', 'synthwave']],
+  ['arches', ['horror', 'dungeon', 'roguelike', 'roguelite', 'catacombs', 'cave', 'dark']],
+  ['chequer', ['board', 'cards', 'card-game', 'chess', 'dice', 'turn-based', 'strategy']],
+  ['blocks', ['puzzle', 'logic', 'maze', 'grid', 'tiles', 'match', 'blocks']],
+];
+
+/** A motif for a game's tags, then for its genre, then a plain grid. */
+export function motifFor(tags: string[], genre: string): Motif {
+  const lower = tags.map((tag) => tag.toLowerCase());
+  for (const [motif, names] of MOTIF_TAGS) {
+    if (lower.some((tag) => names.includes(tag))) return motif;
+  }
+  switch (genre) {
+    case 'Puzzle':
+      return 'blocks';
+    case 'Action':
+      return 'crosshair';
+    case 'Platformer':
+      return 'steps';
+    case 'Strategy':
+    case 'Board & Cards':
+      return 'chequer';
+    case 'RPG':
+      return 'arches';
+    case 'Simulation':
+      return 'lanes';
+    default:
+      return 'grid';
+  }
+}
+
 /**
- * One mark, drawn in a 236 x 133 box so it scales with the card. All geometry
- * is fixed; only the hue and the chosen shape change.
+ * One motif, drawn in a 236 x 133 box so it scales with the card. All geometry
+ * is fixed; only the shape changes.
  */
-export function marksvg(mark: Mark): string {
-  if (mark === 'rings') {
-    const rings = [26, 44, 62, 80, 98, 116];
-    return rings
-      .map((r) => `<circle cx="168" cy="62" r="${r}" fill="none" stroke="currentColor" stroke-width="1.25" />`)
+export function motifSvg(motif: Motif): string {
+  if (motif === 'orbit') {
+    return `
+      <g fill="none" stroke="currentColor" stroke-width="1.1">
+        <circle cx="118" cy="66" r="26" />
+        <ellipse cx="118" cy="66" rx="80" ry="34" />
+        <ellipse cx="118" cy="66" rx="80" ry="34" transform="rotate(-26 118 66)" opacity="0.7" />
+      </g>
+      <g fill="currentColor">
+        <circle cx="196" cy="49" r="2.6" />
+        <circle cx="52" cy="86" r="1.8" />
+        <circle cx="86" cy="24" r="1.4" />
+      </g>`;
+  }
+  if (motif === 'blocks') {
+    return `
+      <g fill="none" stroke="currentColor" stroke-width="1.1">
+        <rect x="86" y="34" width="64" height="64" rx="6" />
+        <rect x="70" y="18" width="96" height="96" rx="8" opacity="0.45" />
+        <rect x="102" y="50" width="32" height="32" rx="3" opacity="0.85" />
+      </g>`;
+  }
+  if (motif === 'crosshair') {
+    return `
+      <g fill="none" stroke="currentColor" stroke-width="1.1">
+        <circle cx="118" cy="66" r="34" />
+        <circle cx="118" cy="66" r="11" />
+        <line x1="118" y1="8" x2="118" y2="26" />
+        <line x1="118" y1="106" x2="118" y2="124" />
+        <line x1="60" y1="66" x2="78" y2="66" />
+        <line x1="158" y1="66" x2="176" y2="66" />
+      </g>`;
+  }
+  if (motif === 'steps') {
+    return `
+      <g fill="none" stroke="currentColor" stroke-width="1.1">
+        <path d="M20 104h36V82h36V60h36V38h36" />
+        <path d="M20 122h36v-8h36v-8h36v-8h36" opacity="0.4" />
+      </g>`;
+  }
+  if (motif === 'lanes') {
+    return `
+      <g fill="none" stroke="currentColor" stroke-width="1.1">
+        <path d="M118 133 92 22" />
+        <path d="M118 133 144 22" />
+        <path d="M118 133 118 16" opacity="0.5" />
+        <line x1="28" y1="58" x2="208" y2="58" opacity="0.35" />
+        <line x1="48" y1="34" x2="188" y2="34" opacity="0.2" />
+      </g>`;
+  }
+  if (motif === 'bars') {
+    const heights = [16, 34, 52, 70, 52, 34, 22, 12];
+    const bars = heights
+      .map((h, i) => `<line x1="${70 + i * 14}" y1="${66 - h / 2}" x2="${70 + i * 14}" y2="${66 + h / 2}" />`)
       .join('');
+    return `<g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity="0.9">${bars}</g>`;
   }
-  if (mark === 'grid') {
-    const lines: string[] = [];
-    for (let x = 20; x <= 236; x += 24) lines.push(`<line x1="${x}" y1="0" x2="${x}" y2="133" />`);
-    for (let y = 12; y <= 133; y += 24) lines.push(`<line x1="0" y1="${y}" x2="236" y2="${y}" />`);
-    return `<g stroke="currentColor" stroke-width="1">${lines.join('')}</g>`;
+  if (motif === 'arches') {
+    return `
+      <g fill="none" stroke="currentColor" stroke-width="1.1">
+        <path d="M74 133V70a44 44 0 0 1 88 0v63" />
+        <path d="M94 133V74a24 24 0 0 1 48 0v59" opacity="0.55" />
+        <path d="M118 133v-38" opacity="0.35" />
+      </g>`;
   }
-  return `
-    <g fill="none" stroke="currentColor" stroke-width="1.25">
-      <path d="M-10 133 A 120 120 0 0 1 110 13" />
-      <path d="M18 133 A 90 90 0 0 1 108 43" />
-      <path d="M46 133 A 60 60 0 0 1 106 73" />
-      <path d="M74 133 A 32 32 0 0 1 106 101" />
-      <path d="M236 20 A 150 150 0 0 1 96 133" opacity="0.6" />
-    </g>`;
+  if (motif === 'chequer') {
+    const cells: string[] = [];
+    for (let row = 0; row < 4; row += 1) {
+      for (let col = 0; col < 8; col += 1) {
+        if ((row + col) % 2 === 0) {
+          cells.push(`<rect x="${46 + col * 24}" y="${22 + row * 24}" width="24" height="24" />`);
+        }
+      }
+    }
+    return `<g fill="currentColor" opacity="0.5">${cells.join('')}</g>`;
+  }
+  const lines: string[] = [];
+  for (let x = 20; x <= 236; x += 24) lines.push(`<line x1="${x}" y1="0" x2="${x}" y2="133" />`);
+  for (let y = 12; y <= 133; y += 24) lines.push(`<line x1="0" y1="${y}" x2="236" y2="${y}" />`);
+  return `<g stroke="currentColor" stroke-width="1" opacity="0.8">${lines.join('')}</g>`;
 }

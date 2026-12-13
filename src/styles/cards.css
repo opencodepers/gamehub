@@ -32,6 +32,8 @@
   aspect-ratio: 16 / 9;
   background: var(--bg-color-hover);
   overflow: hidden;
+  /* The drawn tile sizes its name against this box. */
+  container-type: inline-size;
 }
 
 .thumb img {
@@ -74,38 +76,18 @@
   font-size: var(--type-size-12);
   line-height: var(--type-height-16);
   color: var(--type-color-subtle);
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: normal;
 }
 
-.marks {
-  display: flex;
-  gap: var(--core-1);
-  flex: none;
+.card-genre:hover {
+  color: var(--text);
 }
 
-.mark {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--core-1);
+.card-year {
   font-size: var(--type-size-12);
   line-height: var(--type-height-16);
   color: var(--type-color-subtle);
-  white-space: nowrap;
-}
-
-.mark::before {
-  content: '';
-  width: var(--core-1);
-  height: var(--core-1);
-  border-radius: var(--border-radius-circle);
-  background: var(--neutral-400);
-}
-
-.mark-embed::before {
-  background: var(--green-600);
+  opacity: 0.7;
 }
 
 /* Played badge */
@@ -206,7 +188,6 @@
 }
 
 .card-title {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
