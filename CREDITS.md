@@ -504,7 +504,6 @@ Games: 1434.
 | fourfold | MIT | [js13kGames/fourfold](https://github.com/js13kGames/fourfold) |
 | FPS2 | MIT | [Parking-Master/FPS2](https://github.com/Parking-Master/FPS2) |
 | FPV Drone Sim | MIT | [AndriiShramko/ShramkoGSFPV](https://github.com/AndriiShramko/ShramkoGSFPV) |
-| Fractal Visuals Prototype | GPL-3.0-only | [Christopher-Hayes/fractal_visuals_prototype](https://github.com/Christopher-Hayes/fractal_visuals_prototype) |
 | Fractured Flicks | BSD-2-Clause | [mstop4/fractured-flicks](https://github.com/mstop4/fractured-flicks) |
 | Frantic Run | MPL-2.0 | [hassankhan2608/Frantic-run](https://github.com/hassankhan2608/Frantic-run) |
 | Freeciv | GPL-2.0-only | [freeciv/freeciv-web](https://github.com/freeciv/freeciv-web) |

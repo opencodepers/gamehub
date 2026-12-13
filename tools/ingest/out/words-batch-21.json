@@ -1,0 +1,472 @@
+[
+ {
+  "slug": "run-run-run",
+  "title": "Run, Run... RUN!",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "runner",
+   "minimal",
+   "platformer"
+  ],
+  "pitch": "Run a small green figure across a blank level.",
+  "description": "A js13kGames entry by Sgq995. A side-view level with a green character and platforms to cross.",
+  "pageTitle": "Run, Run... RUN! - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Run-Run-RUN This is an HTML5/Javascript game made for js13k game development competition. • Installation • About The project is made using nodejs to build the ES2015+ using babel and gulp for task automatization as well. • The project structure: - src : Javascript files. - public : Output directory. • License MIT"
+ },
+ {
+  "slug": "s2online-kpop-arcades2",
+  "title": "S2online Kpop ArcadeS2",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "https://aiyumi3.github.io/S2online_kpop_arcadeS2/ online web-game Dino Mark (NCT) Catches Watermelons 🍉🍉🍉",
+  "description": "https://aiyumi3.github.io/S2online_kpop_arcadeS2/ online web-game Dino Mark (NCT) Catches Watermelons 🍉🍉🍉. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "🍉 Mark catches watermelons 🍉",
+  "metaDesc": "kpop platformer web-game on phaser",
+  "readme": "S2online kpop arcadeS2 online web-game Dino Mark (NCT) Catches Watermelons • play by using  •"
+ },
+ {
+  "slug": "sadracer",
+  "title": "SadRacer",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2022,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Building an old-school pseudo 3D racer as a stream theme",
+  "description": "Building an old-school pseudo 3D racer as a stream theme. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "Twitch",
+  "metaDesc": "Twitch is the world&#39;s leading video platform and community for gamers.",
+  "readme": "SAD Racer • An on-stream project to build an old-school pseudo 3D racer as a stream theme. • Some initial notes • Initital state of the code is a bit disasterous as this is still mostly a guide-following prototype. Please forgive me. • Feel free to clone/fork/etc. however you like, but I'm not sure yet on whether I'll be accepting PRs. One of the objectives of this project for me is to learn, so I want to avoid taking completed stuff whole-cloth without understanding it myself. • Installation/running • Nothing fancy here - everything you need is included. Just open index.html in any browser and you should be off to the races, so to speak."
+ },
+ {
+  "slug": "shapeblocks",
+  "title": "ShapeBlocks",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "shapes",
+   "geometry",
+   "minimal",
+   "browser"
+  ],
+  "pitch": "Cut the shapes on the paper field into matching pieces.",
+  "description": "A js13kGames entry by @mitermayer. Geometric blocks sit on a patterned paper background, and the screen is the board you work on.",
+  "pageTitle": "ShapeBlocks - js13kGames 2012",
+  "metaDesc": "",
+  "readme": "ShapeBlocks • - Thats my game entry for the competition http://js13kgames.com/. I only had a day and a half to do it so i couldnt have time to work on the user interface. I used Grunt to build the source files JShint for linting and Uglify for minification."
+ },
+ {
+  "slug": "skeleathon",
+  "title": "Skeleathon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "arena",
+   "skeletons",
+   "top-down",
+   "combat"
+  ],
+  "pitch": "Fight skeletons on a dark arena floor and last the round.",
+  "description": "A js13kGames 2022 entry by @ekros. A dark space arena with platforms and small fighters, played from above.",
+  "pageTitle": "Skeleathon - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Skeleathon • A survival game where you kill enemies and build your skeleton army. Created for the js13kgames 2022 competition. • Instructions Use arrows to move and jump. Use F to fire your deadly magic. Use R near a grave to raise a skeleton. The game never ends... how many waves are you able to survive?"
+ },
+ {
+  "slug": "skull-ocean",
+  "title": "Skull Ocean",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "ocean",
+   "arcade",
+   "survival"
+  ],
+  "pitch": "Sail an ocean of skulls and stay afloat.",
+  "description": "A js13kGames 2022 entry by @Platane with a rendered field of skulls to cross.",
+  "pageTitle": "Skull Ocean - js13kGames 2022",
+  "metaDesc": "A grim wave simulation. It was made for the 2022 js13kGames.com competition.",
+  "readme": "Skull Ocean •   •  A grim wave simulation •   • 💀💀🌊 • game • TODO • - [x] [phy] quad tree to speed up collision detection - [ ] [phy] rotation impulse on contact - [ ] [phy] run in worker - [ ] [phy] round world instead of squared - [ ] [rendering] sky box - [ ] [rendering] surfer - [ ] [rendering] depth effect - [ ] [phy] waves - [ ] [phy] wave riding - [ ] [gameplay] controls - [ ] ~~[phy] move the physic world as the surfer moves (is that even possible ?)~~"
+ },
+ {
+  "slug": "solaris",
+  "title": "Solaris",
+  "genre": "Strategy",
+  "players": "multi",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "space",
+   "multiplayer",
+   "4x",
+   "persistent"
+  ],
+  "pitch": "A slow, browser-first space strategy game.",
+  "description": "Claim stars, build fleets and fight for territory in games that run for days. Everything happens in the browser, so you check in when you like.",
+  "pageTitle": "Solaris",
+  "metaDesc": "Solaris: A space strategy game filled with conquest, betrayal and subterfuge.",
+  "readme": "Solaris • Solaris is a slow-burn browser game heavily inspired by Neptune's Pride and Subterfuge. •   • - Build economic, industrial and scientific infrastructure to improve your empire. - Build carriers to travel to new stars or to fight your enemies. - Research new technologies to gain an edge over your opponents. - Hire specialists which grant special abilities to stars and carriers like increased weapons and speed. - Set up trade with your allies to get ahead of the curve. - Play games with up to 64 players at a time. - Participate in group chats with your allies to discuss strategy. - Fight other players and capture stars to win the game. - Games last around 2-3 weeks, and you don't need to commit a lot of time to play! - Play on any device that has a web browser. - It's completely free! • Visit solaris.games to play now! • Running Solaris • Solaris requires at minimum NodeJS 24 and"
+ },
+ {
+  "slug": "spaceminer",
+  "title": "SpaceMiner",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "mining",
+   "3d",
+   "asteroids"
+  ],
+  "pitch": "Drift through an asteroid field and work the ore.",
+  "description": "A 3D space mining game set among drifting asteroids. Move your miner, break rock and keep the hold full.",
+  "pageTitle": "SpaceMiner",
+  "metaDesc": "",
+  "readme": "⚠️ This has been superceeded by the latest version here. • spaceminer A 3D space mining game. •   • You just float around and collect space rocks. • So asteroids have 5 elements: - [orange, top left] Break (this allows you to collect/break asteroids, without this, you are essentially dead)  - [green, top right] Shield (getting too close to asteroids damages your shield, with no shield the damage goes straight to your fuel tank)  - [purple, bottom left] Stop (asteroids generally don't move that fast but if you want to stop all the ones near you, this will do just that)  - [dark, bottom right] Repel (allows you to push asteroids away from you)  - [aqua, back of player] Fuel (allows you to move around, without this, you are essentially dead)  • The quantity of each element is represented by coloured cubic segments on the spaceman. You can see roughly what each asteroid has by the colour tin"
+ },
+ {
+  "slug": "spaceship-resurrection",
+  "title": "Spaceship Resurrection",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Your ship has crashed!",
+  "description": "Your ship has crashed!. js13kGames 2022, by Thomas Brown. Open source under ISC.",
+  "pageTitle": "Spaceship Resurrection - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Spaceship Resurrection • JS13k game about a ship that crashes and needs to be rebuilt to save the crew. • Play the original here: https://dev.js13kgames.com/games/spaceship-resurrection (placed 49th out of 151 entries) • In the updated version (post competition) I added some help text, fixed some button alignment issues, and, most importantly, re-designed most of the levels. The original game was much too difficult after level 1. I would have liked to have made these changes before the competition but I ran out of time! • Play the updated version here: https://thbrown.github.io/spaceship-resurrection/ • Prerequisites • 1. install node 2. install npm • To run •  npm install   npm run build-dev  • Then open ./dist/index.html in your browser • Other Scripts •   • Notes • Remove decimals from SVGs (OSX) •   • modified from https://stackoverflow.com/questions/47721459/trim-decimal-places-from"
+ },
+ {
+  "slug": "stranger-things-jump-the-game",
+  "title": "Stranger Things Jump",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "runner",
+   "jump",
+   "fan game",
+   "retro"
+  ],
+  "pitch": "Jump the obstacles in a Stranger Things take on the dino game.",
+  "description": "A jump game based on the hidden Chrome dinosaur game, restyled after the TV show Stranger Things.",
+  "pageTitle": "Stranger Things",
+  "metaDesc": "",
+  "readme": "Stranger Things Jump!   A game based in the hidden Google Chrome Dinosaur Game and the TV show Stranger Things.               Introduction:     The Dinosaur Game , also known as the T-Rex Game , Steve the Jumping Dinosaur , or Dino Runner and initially codenamed Project Bolan , is a built-in browser game in the Google Chrome Web Browser. The game was created by Sebastien Gabriel in 2014, and can be accessed by hitting the space bar when in offline mode on Google Chrome.   Stranger Things is an American science fiction horror drama TV show created by the Duffer Brothers that is streaming on Netflix . The brothers serve as showrunners and are executive producers along with Shawn Levy and Dan Cohen . Set in the 1980s primarily in the fictional town of Hawkins, Indiana, the TV show centers around numerous supernatural events occurring around the town, specifically around their connection to "
+ },
+ {
+  "slug": "survivors",
+  "title": "Survivors",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "A action game from js13kGames 2022",
+  "description": "FIGHT! KILL ALL ZOMBIES!!! Desktop: Use WASD for moving, mouse for rotation. Mobile: Use left joystick for moving, right joystick. js13kGames 2022, by Clark Kent. Open source under MIT.",
+  "pageTitle": "Survivors - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Survivors Game for js13kgames competition 2022 • PLAY on js13kgames! • PLAY LAST VERSION on GitHub! • Development Install   • Build release build   • Build final build with roadroller    • Build debug build   • Tools jsfxr editor https://sfxr.me/"
+ },
+ {
+  "slug": "swimming-with-sharks",
+  "title": "Swimming With Sharks",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "Unlicense",
+  "tags": [
+   "js13k",
+   "water",
+   "sharks",
+   "survival"
+  ],
+  "pitch": "Swim through blue water and keep away from the sharks.",
+  "description": "A js13kGames 2022 entry by @markusfisch with a swimmer in open water.",
+  "pageTitle": "Swimming With Sharks - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Swimming With Sharks •   • A short murder mystery adventure in 13 kilobytes for [js13kGames][js13kgames] 2022. The theme was \"Death\". • Play it [here][play]. Works on your phone, too. • Build Requirements • [esbuild][esbuild] is used for minification. You can get it with npm : •  $ npm install --global esbuild"
+ },
+ {
+  "slug": "the-high-cost-of-life",
+  "title": "The High Cost Of Life",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "climb",
+   "chain",
+   "balance"
+  ],
+  "pitch": "Climb a chain and keep your balance as the level shifts.",
+  "description": "A js13kGames 2022 entry by @robertocapuano with a vertical field to climb.",
+  "pageTitle": "The High Cost Of Life - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "The High Cost of Life Feed the creature and keep a balance between life and death. • The objective of the game is to feed a multicellular creature.  • Cells eat particles.  • The flow of particles is regulated by moving the generator and the receptor.  • If the creature does not feed it gets nervous and tries to capture the particles so as not to die. •"
+ },
+ {
+  "slug": "the-last-tear",
+  "title": "The Last Tear",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2022,
+  "licence": "ISC",
+  "tags": [
+   "rpg",
+   "long",
+   "js13k"
+  ],
+  "pitch": "The Last Tear is a short story game",
+  "description": "The Last Tear is a short story game. js13kGames 2022, by Corentin Pillet. Open source under ISC.",
+  "pageTitle": "The Last Tear - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "The Last Tear •   • The Last Tear is a short story game realised by myself for the js13kgame challenge of 2022. • Synopsis • Puddle has been through a tough time these days. He has recently lost his best friend Deave in a flight accident. After a few days of crying and mourning, he goes to his friend's grave to say goodbye to him one last time... • Controls • To move use the arrow keys, to interact use the E key, to jump use SPACE key. • Thanks • A big thank you to the Creeps au Sucre team for the support, playtesting and corrections of the dialogs! • Development • To play with the code check the INSTALL.md file."
+ },
+ {
+  "slug": "the-unlucky-king",
+  "title": "The Unlucky King",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "king",
+   "level",
+   "side-view"
+  ],
+  "pitch": "Guide a small king across a brick level to the flag.",
+  "description": "A js13kGames entry by @Iftahh with a side-view level and a goal to reach.",
+  "pageTitle": "The Unlucky King - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "The Unlucky King ==== • platform game under 13kb total size (for js13 contest) • all further progress will be on the gh-pages"
+ },
+ {
+  "slug": "tuts-tomb",
+  "title": "Tut's Tomb",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "tomb",
+   "mummy",
+   "js13k",
+   "dodge"
+  ],
+  "pitch": "Cross a tomb floor and dodge the mummy that guards it.",
+  "description": "A js13kGames 2022 game by @BoldBigflank set in a brown tomb with a sarcophagus in view.",
+  "pageTitle": "Tut&#39;s Tomb - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "js13k-typescript-starter JS13K Starter Kit • A JS13K Game starter kit with TypeScript and Webpack using:  TypeScript  Webpack  Google Closure Compiler for minification  Roadroller for code compression  ECT for Zipping • Quick Start • Install dependencies: npm install  • Run Server: npm run serve  • Build: npm run build  • Starter Kit Build Features •  Note: This starter was designed with minimal css in mind, so as it stands it just uses styles in a style tag in index.html  • While developing, simply use npm run serve to start a server and get hot module reloading. • For building, npm run build leverages the included custom plugin webpack-super-minify , which:  Minifies your html file and the embedded css  Stips this from your html and instead prepends your transpiled js code with a document.write call that writes your html and css from JS  Runs google closure compiler on your code  Runs "
+ },
+ {
+  "slug": "under-the-crypt",
+  "title": "Under the Crypt",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "dungeon",
+   "js13k",
+   "tiles",
+   "explore"
+  ],
+  "pitch": "Walk a tiled crypt floor with a lone character sprite.",
+  "description": "A js13kGames entry by @veu: a top-down tiled room with a character in the middle of it.",
+  "pageTitle": "Under the Crypt - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "Under the Crypt ======== • Entry for Js13kGames 2013. • In this dungeon crawling tower defense game you play a paranormal researcher tasked with ridding an old crypt of its supernatural inhabitants. Try to survive as long as possible while defeating wave after wave of enemies. Because you will die a lot, you can choose between hard mode (permadeath) and normal mode. • The game is playable on both PCs and mobile devices and has been tested in recent Chrome and Firefox (both on GNU/Linux, Windows, and Android), Safari (iOS), IE 11 preview (Windows), and Silk (Android). It is recommended to switch off fullscreen in Firefox and IE due to rendering glitches. • Thanks to @UlrikeErdmann, Tyber Zann, and everyone else for testing and tips and to @Siorki for the awesome regPack. • The code is licensed under GPLv3. All assets are CC-BY. Run the compile.sh to build the compressed version using clos"
+ },
+ {
+  "slug": "volcano-drop",
+  "title": "volcano-drop",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "volcano-drop is a 13 kB js13kGames 2022 entry by @justinmeiners and Robert Williams.",
+  "description": "A 13 kB js13kGames 2022 entry by @justinmeiners and Robert Williams. It opens on a menu; press the start control to play.",
+  "pageTitle": "Volcano Drop - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "js13k-2022-volcano-drop • 3D video game in 13Kb (no WebGL!). • Created by Justin Meiners and Robert Williams. • License • GPL for code. All rights reserved for game assets."
+ },
+ {
+  "slug": "wonder-wanderer-3",
+  "title": "wonder-wanderer-3",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "wonder-wanderer-3 is a 13 kB js13kGames 2022 entry by @michaelprimo.",
+  "description": "A 13 kB js13kGames 2022 entry by @michaelprimo. It opens on a menu; press the start control to play.",
+  "pageTitle": "Wonder Wanderer 3 - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "WonderWanderer3  The JS13K version of the game source."
+ },
+ {
+  "slug": "word-target",
+  "title": "Word Target",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "word",
+   "spelling",
+   "maths",
+   "drag"
+  ],
+  "pitch": "Spell a word whose letters score exactly the target number.",
+  "description": "A React word game that sets a target score each round: drag letter tiles into the word bar until their point values add up to it, then submit.",
+  "pageTitle": "Word Target",
+  "metaDesc": "Word target game created using create-react-app",
+  "readme": "• Word Target This game is almost similar to the way you spell words on Scrabble.  It provides you with letters also called Tiles. Each tile has a point.  The game gives you a target and the length of characters of the word it expects you to spell.  It uses Free Dictionary API (S/O to @meetDeveloper) to validate the word you spell and determine whether or not it is accepted.  • Contributing to this project You are very welcome to contribute to this project. Please create a different branch for your contribution describing the feature or bug you want to fix, for example fixes-tile-error and then create a PR. Thank you! • Installation Please run the following commands   Install dependencies •  npm install   Launch localhost to preview application •  npm run start   Compile code for production deployment •  npm run build  • Appreciation Thank you for your time. If you come across any bug, p"
+ },
+ {
+  "slug": "yoyo-haku-pool",
+  "title": "YoYo Haku Pool",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "pool",
+   "ball",
+   "walls"
+  ],
+  "pitch": "Bounce around a walled pool and keep the ball in play.",
+  "description": "A js13kGames 2022 entry by @felladrin with a green pool and red walls.",
+  "pageTitle": "YoYo Haku Pool - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "YoYo Haku Pool - A game for JS13K 2022 • YoYo Haku Pool puts you in control of a yoyo on a multiplayer pool table! •   • The goal is to keep the highest score as long as possible. • Click or touch the table to pull your yoyo. • Each ball has a value, and you should use yoyo maneuvers to bring them into the corner pockets. • If you push another yoyo into a corner pocket, you get part of their score, implying that you also lose part of your score if you end up in a corner pocket. • When the table is clean, balls are brought back to the table. Tip: Focus on pocketing the balls with high value first. • There are several tables in the room, and you can communicate with players from other tables through the chat area. • You can also run the following commands there: •  Command: /nick   Effect: Changes your nickname. •  Command: /newtable   Effect: Starts a new game on an empty table. •  Comman"
+ },
+ {
+  "slug": "absorbed",
+  "title": "Absorbed",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "arcade",
+   "rings",
+   "jam"
+  ],
+  "pitch": "Absorb glowing rings while drifting through deep space.",
+  "description": "A js13kGames 2021 space game: steer a small craft through rings and orbs in a starfield.",
+  "pageTitle": "Absorbed - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Purpose • The purpose of this project is to help make building JS13k projects easier for folks who are familiar with the JavaScript ecosystem but don't want to go through the hassle of setting up a JS13k-specific build environment. The bulk of this project is a Webpack config that does the following:  • - Transpiles TypeScript (if any) - Minifies the resulting JavaScript - Inlines the JavaScript into an index.html file (in production) - Zips the index.html file - Checks that the zip file is under 13k - Runs webpack-bundle-analyzer  • Requirements • The commands assume Yarn is installed. • Commands •  yarn install  • Installs dependencies. •  yarn start  • Starts webpack-dev-server at http://0.0.0.0:8080 . You should be able to access the server on your mobile device from your home network by going to your computer's IP address (e.g. http://192.168.0.2:8080 ). •  yarn build  • Builds, min"
+ },
+ {
+  "slug": "airspace-alpha-zulu",
+  "title": "airspace-alpha-zulu",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "airspace-alpha-zulu is a 13 kB js13kGames 2021 entry by @picosonic.",
+  "description": "A 13 kB js13kGames 2021 entry by @picosonic. It opens on a menu; press the start control to play.",
+  "pageTitle": "Airspace Alpha Zulu - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k-2021 JS13KGames entry for 2021, theme is \" SPACE \". • Airspace Alpha Zulu • You are a test pilot in the navy and are out on operations testing an experimental new jet, callsign Alpha Zulu. Your task is to launch from the aircraft carrier, fly around and then safely land back on the carrier. Use cursor keys/WASD/gamepad to fly, Q/E lateral adjustments, PageUp/PageDown throttle. Speed is shown on the HUD on the left in knots, altitude on the right in feet, compass at the top. Slow to about 60 knots, then make your landing approach. Good luck. • Stuff I managed to add • Tools used  Ubuntu OS  vim text editor (also gedit a bit)  Visual Studio Code  meld visual diff/merge  MeshLab 3D model viewer  YUI Compressor JS/CSS compressor  Google closure compiler JS minifier  advzip (uses 7-Zip deflate to compress further) • Stuff I'd have done with more time - [ ] Intro and cutscene animation s"
+ },
+ {
+  "slug": "astroach",
+  "title": "Astroach",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "“Astroach” is a speedy action game in which you fight on 4x4 tiles",
+  "description": "“Astroach” is a speedy action game in which you fight on 4x4 tiles. js13kGames 2021, by Won Gyo Seo. Open source under ISC.",
+  "pageTitle": "Astroach - js13kGames 2021",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "baixada-game-jam-game",
+  "title": "Baixada Game Jam Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Game made for Baixada Game Jam, written in Nelua using Raylib",
+  "description": "Game made for Baixada Game Jam, written in Nelua using Raylib. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "Castle Escape",
+  "metaDesc": "",
+  "readme": "Castle Escape Game originally made for [Baixada Game Jam][BGJ-website], written in [Nelua][nelua-website] using [Raylib][raylib-website] •   • Play • [JAM version on itch.io][itch-io-page]  [post-JAM version on github][github-page] • Creators •  [André Luiz Alvares][andre la-github]: programmer  [Leonardo Santos][leonardo-github]: pixel artist • Special Thanks! •  [Eduardo Bart][edubart-github]: Helped us with the web building • Dependencies •  [Nelua][nelua-install]  [Raylib][raylib-install] • This project also uses these bundled libraries:  [Raylib-nelua][raylib-nelua-repo-mirror]  [Rotor-nelua][rotor-nelua-repo-mirror] • Build and run • With default settings:  $ nelua -r main.nelua  • Options:  DEFAULT LANG: string : either \"en-US\" or \"pt-BR\" (default is \"en-US\")  WIN WIDTH: number : any number (default is 800)  WIN HEIGHT: number : any number (default is 600)  WIN TITLE: string : any"
+ }
+]

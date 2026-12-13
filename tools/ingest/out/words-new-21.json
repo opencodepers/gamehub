@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "run-run-run",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "s2online-kpop-arcades2",
+  "pitch": "Help Mark from NCT catch watermelons in this K-pop fan game. The author built it as a small platformer for the S2online arcade.",
+  "tags": ["kpop", "platformer", "catching", "fan-game", "open source"],
+  "description": "A K-pop fan game where Mark from NCT catches watermelons. Made with Phaser for the S2online arcade and open source under Apache-2.0."
+ },
+ {
+  "slug": "sadracer",
+  "pitch": "Drive an old-school pseudo 3D racer that its author built live on Twitch as a stream theme. The code is a beginner prototype, and the author says so.",
+  "tags": ["racing", "pseudo-3d", "prototype", "twitch", "open source"]
+ },
+ {
+  "slug": "shapeblocks",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "skeleathon",
+  "pitch": "Fire magic at skeletons, then stand by a grave and press R to raise one for your own army. The waves never end, so the score is how long you last.",
+  "tags": ["survival", "necromancy", "arena", "waves", "skeletons"]
+ },
+ {
+  "slug": "skull-ocean",
+  "pitch": "Ride a simulated sea of skulls in a physics demo made for js13kGames 2022. The surfer, the waves and the controls are still on the author's to-do list.",
+  "tags": ["physics", "simulation", "skulls", "ocean"]
+ },
+ {
+  "slug": "solaris",
+  "pitch": "Build fleets, claim stars and trade with allies in a slow space game that runs for two or three weeks. Up to 64 players share a map and check in when they like.",
+  "tags": ["4x", "space", "multiplayer", "persistent", "strategy"]
+ },
+ {
+  "slug": "spaceminer",
+  "pitch": "Float a mining craft through an asteroid field and break rock for ore. Five controls decide what happens next: break, shield, stop, repel and fuel.",
+  "tags": ["space", "mining", "3d", "asteroids"]
+ },
+ {
+  "slug": "spaceship-resurrection",
+  "pitch": "Your ship has crashed, so rebuild it piece by piece to save the crew. The author remade most levels after the jam because the first ones were too hard.",
+  "tags": ["space", "adventure", "rebuilding", "levels"]
+ },
+ {
+  "slug": "stranger-things-jump-the-game",
+  "pitch": "Jump the obstacles in a restyled Chrome dinosaur game, set in the world of Stranger Things. The author calls it a fan tribute to the show and the browser game.",
+  "tags": ["endless-runner", "jumping", "fan-game", "tv"]
+ },
+ {
+  "slug": "survivors",
+  "pitch": "Fight zombies with WASD to move and the mouse to aim. On a phone you get two joysticks instead, and the goal is to kill them all.",
+  "tags": ["zombies", "twin-stick", "survival", "waves"]
+ },
+ {
+  "slug": "swimming-with-sharks",
+  "pitch": "Play a short murder mystery that fits in 13 kilobytes, written for the js13kGames theme of Death. It runs on a phone as well as on a desktop.",
+  "tags": ["mystery", "adventure", "sharks", "story"]
+ },
+ {
+  "slug": "the-high-cost-of-life",
+  "pitch": "Feed a multicellular creature by steering particles into its cells. Move the generator and the receptor to keep the flow balanced before it starts hunting.",
+  "tags": ["cells", "feeding", "balance", "simulation"]
+ },
+ {
+  "slug": "the-last-tear",
+  "pitch": "Walk Puddle to the grave of Deave, his best friend, who died in a flight accident. A short story game where you move, jump and press E to talk.",
+  "tags": ["story", "grief", "adventure", "dialogue"]
+ },
+ {
+  "slug": "the-unlucky-king",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "tuts-tomb",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "under-the-crypt",
+  "pitch": "Play a paranormal researcher clearing a crypt of its ghosts while waves of them come at you. Hard mode kills you for good, normal mode lets you try again.",
+  "tags": ["tower-defence", "dungeon", "waves", "ghosts"]
+ },
+ {
+  "slug": "volcano-drop",
+  "pitch": "A 3D game in 13 kilobytes with no WebGL at all. Justin Meiners and Robert Williams built it for js13kGames 2022.",
+  "tags": ["3d", "arcade", "demoscene"]
+ },
+ {
+  "slug": "wonder-wanderer-3",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "word-target",
+  "pitch": "Get a target score and a word length, then drag letter tiles into the bar until the points add up. A dictionary API checks that the word is real.",
+  "tags": ["word", "spelling", "tiles", "dictionary"]
+ },
+ {
+  "slug": "yoyo-haku-pool",
+  "pitch": "Pull a yoyo across a pool table and flick the balls into the corner pockets. Push another player's yoyo in and you take part of their score.",
+  "tags": ["pool", "yoyo", "multiplayer", "physics"]
+ },
+ {
+  "slug": "absorbed",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "airspace-alpha-zulu",
+  "pitch": "Fly an experimental navy jet off an aircraft carrier, then bring it back and land. The HUD shows knots, feet and a compass, and you must slow to 60 knots.",
+  "tags": ["flight", "simulation", "jet", "landing"]
+ },
+ {
+  "slug": "astroach",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "baixada-game-jam-game",
+  "pitch": "Escape a castle in a small game first made for the Baixada Game Jam, written in Nelua with Raylib. It has a jam build on itch.io and a later build on GitHub.",
+  "tags": ["castle", "escape", "pixel-art", "open source"]
+ }
+]

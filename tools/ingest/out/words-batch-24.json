@@ -1,0 +1,472 @@
+[
+ {
+  "slug": "starshmup",
+  "title": "Starshmup",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "A minimalistic 2D shoot ’em up in space",
+  "description": "A minimalistic 2D shoot ’em up in space. js13kGames 2021, by Alfi Sumadi. Open source under MIT.",
+  "pageTitle": "Starshmup - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k • Submission for the 2021 JS13K contest."
+ },
+ {
+  "slug": "stella-proelium",
+  "title": "Stella Proelium",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Your home planet has been taken over and is being held hostage",
+  "description": "Your home planet has been taken over and is being held hostage. js13kGames 2021, by Jared York. Open source under MIT.",
+  "pageTitle": "Stella Proelium - js13kGames 2021",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "subspace-zero",
+  "title": "SubSpace-Zero",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Drop into Subspace and battle other bots and players",
+  "description": "Drop into Subspace and battle other bots and players. js13kGames 2021, by Alex Delderfield. Open source under MIT.",
+  "pageTitle": "SubSpace Zero - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k 2021 Repository for my 2021 #js13k game entry - SUBSPACE ZERO •    :--:   [Title Art Demo/GIF]  • POST MORTEM • Inspiration/Idea  Generally every gamejam I participate in I try to focus on a certain idea or feature thats been bouncing around my head.  Seeing this years JS13K coming up it reminded me of what I attempted last year in my first js13k - which was a pixel art isometric game that would generate its own pixel art from super-compressed data files. Safe to say I didnt get very far with that idea and quit the jam early. But I did at least get enough of that idea working in javascript to know it was possible.  So then JS13K came along again, and the idea started buzzing around in my head, until I decided I'd take another stab at it.  And this year, even though I didnt finish a game worthy of submitting to a judged category - I did at least get this generated pixelart process w"
+ },
+ {
+  "slug": "taileater",
+  "title": "Tail Eater",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "Apache-2.0",
+  "tags": [
+   "grid",
+   "snake",
+   "logic",
+   "jam"
+  ],
+  "pitch": "Eat your own tail in the right order to clear each puzzle board.",
+  "description": "A grid puzzle where the goal is to consume your tail without trapping yourself.",
+  "pageTitle": "taileater by szunami",
+  "metaDesc": "eat your own tail to win!",
+  "readme": "taileater •   • taileater is a puzzle game available for free here: https://szunami.itch.io/taileater • This project is built using Rust and Bevy. Assets were built with aseprite. • I do not anticipate doing much further development work on this project. I am open sourcing it in the off chance that is helpful to someone else someday!"
+ },
+ {
+  "slug": "tether",
+  "title": "tether!",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "destruction",
+   "physics",
+   "arcade",
+   "short"
+  ],
+  "pitch": "Pull things apart in a game of pure destruction.",
+  "description": "A small browser game about breaking things. Grab, pull and watch the pieces come apart.",
+  "pageTitle": "tether!",
+  "metaDesc": "Awesomely addictive, swing around your tether, destroy your enemies, and cause sheer destruction. Play it for free today!",
+  "readme": "tether! Swing Around a Ball of Destruction! •   • PLAY IT FULLSCREEN NOW! • --- •  tether! is game where you wreck as many enemies as possible using your tether, however if an enemy touches your ball then you get obliterated ! This game has full mobile and offline support, designed as a progressive web application! This is my group's end-of-the-year project for our CS class. • How to Play  Click (or tap) on the ball and drag it around! Use the motion of the ball and tether to destroy each of the enemies , the Drifter , the Eye , and the scariest of all... the Twitchy . • Features - Fast Load Times - Polished, Unique Graphics (no third party libs) - Vibin' Background Music - Full Mobile Support  - Offline Support  - Custom Made Everything - Progressive Web Application • Tips The first few levels are tutorials, after a few rounds with each character you'll enter an endless wave so be prepa"
+ },
+ {
+  "slug": "tir",
+  "title": "Tir",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "night",
+   "space",
+   "minimal"
+  ],
+  "pitch": "Cross a night sky with a moon in view.",
+  "description": "A js13kGames 2021 entry by @vivianeasley with a dark field and a single light.",
+  "pageTitle": "Tir - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "• Tir • PLAY • My entry for jsk13 2021. Explore the vastness of space as a probe trying to spread the knowledge of a lost earth. A game about patience, and loneliness. • About Made to be self contained in a SVG and then embedded via an object tag ('Why not canvas' you ask? I was curious). The game randomly generates a map at start. I believe traveling from one side of the map to the other takes about 7-ish hours without ship upgrades. There are special things to find and generic celestial bodies. Arrow keys control movement and scanning/communicating with objects. I think I could have gotten this much smaller without a ton of work but it was already under 13k so 🤷‍♀️. For music Tir includes a thoroughly mangled version of TinyMusic. An absolutely phenomenal music player! The music itself is randomly generated. Arrow keys control ship movement, and 'M' toggles music. • Story The earth ha"
+ },
+ {
+  "slug": "traveler-of-the-light",
+  "title": "Traveler of the Light",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "demo",
+   "atmospheric",
+   "lantern",
+   "adventure"
+  ],
+  "pitch": "Carry a lantern through dark ruins and keep the light alive.",
+  "description": "A short demo of an atmospheric adventure game, released with its source code.",
+  "pageTitle": "Traveler of the Light by Pamisu",
+  "metaDesc": "Seek your light in this dark world",
+  "readme": "Traveler of the Light Source code of game demo Traveler of the Light. • Screenshots           • Credits Graphics: Adve by Egor Dorichev • Music: FREE Music For Puzzle Games by Aural Space • Sound Effects: Sound FX - Retro Pack by Zero Rare (Levi Moore) • Font: m3x6 by Daniel Linssen"
+ },
+ {
+  "slug": "two-ships-passing-in-the-night",
+  "title": "Two Ships Passing in the Night",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "js13k",
+   "flight",
+   "dark"
+  ],
+  "pitch": "Fly a white craft past a dark hull in close quarters.",
+  "description": "A js13kGames 2021 game by @razh with a ship, a shadowed structure and a small marker to steer by.",
+  "pageTitle": "Two Ships Passing In The Night - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k-2021 https://razh.github.io/js13k-2021"
+ },
+ {
+  "slug": "vaid",
+  "title": "VÅiD",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Move forward with [W], turn with [A] and [D]",
+  "description": "Move forward with [W], turn with [A] and [D]. js13kGames 2021, by Stefan Forsberg. Open source under ISC.",
+  "pageTitle": "VÅiD - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Entry in js13k2021. • Uses slightly modified world generator from https://github.com/whostolemyhat/level-generator/blob/master/js/generator.js. • Uses slightly modified cameras control from https://github.com/robashton/camera. • Music created with soundbox. • Main theme • Title track"
+ },
+ {
+  "slug": "vegananagame",
+  "title": "Veganana",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "fruit",
+   "score",
+   "jam"
+  ],
+  "pitch": "Eat falling fruit as a vegan banana and chase the high score.",
+  "description": "A simple arcade game where a banana-shaped character collects fruit to climb the leaderboard.",
+  "pageTitle": "Veganana by elifyener",
+  "metaDesc": "",
+  "readme": "• Veganana Veganana is an open-source 2D mobile platformer game developed with Unity2D. Our character is a vegan banana. The banana aims to reach the highest score by eating the fruits. But purple mushrooms poison the banana. He should not miss any fruit. Otherwise, the score will decrease. Have fun! • Note: Unity2D version is 2020.3.3f1 •  :sparkles: Getting Started :rocket: Download :camera: Screenshots :movie camera: See the Trailer   --------------- -------- ----------- -----------  • Getting Started • Follow the below instructions to get started with Veganana source code: • 1. Make sure you have all Requirements 2. Download Source Code 3. Open Project in Unity and Enjoy! • Requirements • Make sure you have the below requirements before starting: • - Unity Game Engine - Basic Knowledge about Unity and C# • Download • You can get access to Veganana source code by using one of the foll"
+ },
+ {
+  "slug": "yknytt",
+  "title": "YKnytt",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "metroidvania",
+   "exploration",
+   "pixel",
+   "indie"
+  ],
+  "pitch": "A tiny metroidvania about a small robot.",
+  "description": "Explore a compact map, find upgrades and open the way forward. Built in the spirit of Knytt, with a soft pixel look.",
+  "pageTitle": "YKnytt by YoukaiCountry, up-left",
+  "metaDesc": "A remake of the atmospheric platformer Knytt Stories, originally developed by Nifflas. With over 1200 levels!",
+  "readme": "YKnytt •   • An open source implementation of Knytt Stories in C# using Godot Engine • Download YKnytt v0.7.3 for Android • Download YKnytt v0.7.3 for Windows • Download YKnytt v0.7.3 for macOS • Download YKnytt v0.7.3 for Linux x64 / X11 • Download YKnytt v0.7.3 for Linux ARM64 handhelds Available in PortMaster • Web version: play YKnytt v0.7.3 on itch.io • Screenshots •   •   •   •   •   •   •   •   • Reporting a broken level • If you find a bug in a level, just press \"complain\" on a level info screen. Your latest save will be sent to the server. There is no need to report it in issues, unless it requires some explanation. Results may appear here. • Working directory • /Users/{user}/AppData/Roaming/YKnytt/ for Windows, ~/.local/share/YKnytt/ for Linux • Custom data directory and portable installation • You can specify a custom data directory using the --data command line parameter: •  "
+ },
+ {
+  "slug": "youre-the-os",
+  "title": "You're the OS!",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2021,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "systems",
+   "processes",
+   "puzzle",
+   "humour"
+  ],
+  "pitch": "You are the operating system. Keep the machine alive.",
+  "description": "A puzzle game where every process is a card and memory is the board. Allocate resources, kill the right programs and survive the user.",
+  "pageTitle": "You&#039;re the OS! by plbrault",
+  "metaDesc": "Become a computer operating system and try not to anger the user!",
+  "readme": "You're the OS! • This is a game where you are the operating system of a computer. As such, you have to manage processes, memory and I/O events. Make sure not to leave processes idling for too long, or the user will get really impatient and reboot you! • You can play the game directly in your browser either here or on itch.io. • To play the desktop version, clone this repository and follow the instructions under Running Locally. The desktop version also exposes an API for implementing automated scripts. •   • Running Locally • Prerequisites •  Python 3.14  The project is not guaranteed to work with other versions.  If needed, use pyenv to install the required version without impacting your system globally.  pipenv  An empty .venv directory at the root of the project • Usage •  The main branch can be unstable. For a stable version, checkout a release tag.  •  Install dependencies:  •   •  "
+ },
+ {
+  "slug": "zigzagoon-overdrive-tower-defense",
+  "title": "Zigzagoon Overdrive: Tower defense",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "strategy",
+   "long",
+   "js13k"
+  ],
+  "pitch": "It’s tower defense building game",
+  "description": "It’s tower defense building game. js13kGames 2021, by Alexey Kalmakov. Open source under MIT.",
+  "pageTitle": "Zigzagoon Overdrive: Tower defense - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k 2021 entry • Thanks to:  herebefrogs for cool boilerplate https://github.com/herebefrogs/gamejam-boilerplate"
+ },
+ {
+  "slug": "a0a",
+  "title": "A0A",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "arena",
+   "shooter",
+   "top down",
+   "js13k"
+  ],
+  "pitch": "A top-down arena shooter in a few kilobytes.",
+  "description": "Made for js13k 2020, A0A drops you into a room of enemies with a dash and a gun. Short rounds, tight controls, a small canvas.",
+  "pageTitle": "A0A - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "... • [ ] Intro  - [ ] Logo"
+ },
+ {
+  "slug": "adoom",
+  "title": "Amsterdoom Web",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "shooter",
+   "webgl",
+   "remake",
+   "first-person"
+  ],
+  "pitch": "Shoot your way through a WebGL remake of Amsterdoom.",
+  "description": "A browser remake of Davilex Games' Amsterdoom, rebuilt in WebGL with the original levels as the model.",
+  "pageTitle": "Amsterdoom",
+  "metaDesc": "",
+  "readme": "• About • This is a webGL clone of Amsterdoom, by Davilex Games. • How to use • You can play the current status right here on github."
+ },
+ {
+  "slug": "and-then-it-was-gone",
+  "title": "and-then-it-was-gone",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "and-then-it-was-gone is a 13 kB js13kGames 2020 entry by @sebadorn.",
+  "description": "A 13 kB js13kGames 2020 entry by @sebadorn. It opens on a menu; press the start control to play.",
+  "pageTitle": "And then it was gone - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13k 2020: And then it was gone. •   • Entry for the js13k competition of 2020.  Theme: 404 (Not Found) • Description • A 2D platformer. Make quick decisions where to jump next while the ground you touched before crumbles behind you. Only the sturdy pillars are save and are a point to return to should you fall. • Contains two levels and a short outro. • Controls • Keyboard •  WASD / ZQSD / Arrow keys to move  Space to jump  Backspace to reset to last check point  Escape to pause/unpause • Gamepad •  D-Pad or sticks to move  X (DualShock) / A (Xbox) to jump  Triangle (DualShock) / Y (Xbox) to reset to last check point  Options (DualShock) / Start (Xbox) to pause/unpause"
+ },
+ {
+  "slug": "another-day-at-the-website-factory",
+  "title": "Another Day at the Website Factory",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "factory",
+   "web",
+   "robots",
+   "jam"
+  ],
+  "pitch": "Run and jump through a factory that builds web pages.",
+  "description": "A js13kGames 2020 game set inside a website factory, with HTML crates and robot workers.",
+  "pageTitle": "Another Day at the Website Factory - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13k-2020 4️⃣ 0️⃣ 4️⃣"
+ },
+ {
+  "slug": "area-404-signal-not-found",
+  "title": "area-404-signal-not-found",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "Walk a dark room and find the signal.",
+  "description": "A 13 kB js13kGames 2020 entry by @rhmoller. It runs in the browser from the jam play page.",
+  "pageTitle": "Area 404 - signal not found - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "My game jam entry for JS1K Games 2020 • I expect to create a WebXR entry using three.js • To install and run development server •  npm i  npm start • To build zip filed •  npm run build • To run tests •  npm t • Latest build is live at https://rhmoller.dev/app/js13k-2020/index.html"
+ },
+ {
+  "slug": "big2small",
+  "title": "Big 2 Small",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "gameboy",
+   "retro",
+   "adventure",
+   "emulator"
+  ],
+  "pitch": "Shrink and grow through a Game Boy puzzle adventure.",
+  "description": "A Game Boy puzzle game with a top-down adventure map, played in the browser through an emulator.",
+  "pageTitle": "Big2Small",
+  "metaDesc": "",
+  "readme": "Big2Small • Big2Small is a goofy homebrew puzzle game for the original Game Boy and Game Boy Color. • https://mdsteele.games/big2small/ • Building • To compile, first install RGBDS, then run  make . The ROM file will be placed at ./out/big2small.gb , and from there can be loaded into a Game Boy emulator. • License •  Big2Small is licensed under the GNU GPL, version 3. Big2Small is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. •  Big2Small is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details. • The complete license can be found in the LICENSE file."
+ },
+ {
+  "slug": "bolos-the-dog",
+  "title": "Bolos The Dog",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2020,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "dog",
+   "field",
+   "js13k",
+   "2020",
+   "solo"
+  ],
+  "pitch": "Guide Bolos around the field, dodge what moves and reach the edge.",
+  "description": "A js13kGames 2020 entry by @arturaugusto. A green field with sprites, and a sound and stand control bar on top.",
+  "pageTitle": "Bolos The Dog - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Bolos-The-Dog"
+ },
+ {
+  "slug": "bubbleverse",
+  "title": "Bubbleverse",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "colourful",
+   "physics",
+   "indie"
+  ],
+  "pitch": "Pop bubbles in a world of tiny planets.",
+  "description": "A colourful arcade game about bouncing around small round worlds. Aim, pop and climb to the next bubble.",
+  "pageTitle": "Bubbleverse",
+  "metaDesc": "",
+  "readme": "Bubbleverse (alpha)  Bubbleverse is an incremental game in development. It is still in an early stage.  • Play in your Browser  Link: https://fionnfuchs.github.io/bubbleverse/  I have tested on Chrome and Firefox (68.2.0esr) and it works fine on these.   Warning: There is a known issue with Safari which \"crashes\" the game currently.  • How to play  In Bubbleverse you grow bubbles in a tiny universe and collect them for cash. With the cash you can buy upgrades. Later it will be similar to incremental and idle games. Currently there is not that much to do.   Controls  - Click on bubbles to collect them  - Click the spawn button to spawn new bubbles  - UI should be relatively self explanatory  • Roadmap   Itch.io Beta  - Prestige System  - At least 5 achievements  - Auto Collector  •  Version 1.0  - At least 20 achievements  - Offline progress  - Golden Bubbles (+ Upgrades) - Save file impo"
+ },
+ {
+  "slug": "cardice",
+  "title": "Cardice",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "ISC",
+  "tags": [
+   "simulation",
+   "long",
+   "js13k"
+  ],
+  "pitch": "Cardice is a roguelike deck building game",
+  "description": "Cardice is a roguelike deck building game. js13kGames 2020, by Jonathan Vallet. Open source under ISC.",
+  "pageTitle": "Cardice - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "JS13K 2020 • This repository allow you to quick start your JS13K project to develop, compile, minify and zip you JS13K project. • Uses adfab-gulp-boilerplate to compile sass or less, concat you JS, minify your assets...with additional tasks to zip and improve minification • You can play the game here thanks to the GitHub Pages. • Installing • Run npm install in the project directory to install all needed packages. • Compile game •  gulp to compile your files • Project will be generated in /www folder. • Generate final game • run gulp --production && gulp zip  • Your game.zip file will be generated in /dist folder. • Goal • Create a game mixing \"Slay the Spire\" and \"Dicey dungeons\". A desktop PVE version (and monetization perhaps) to build a deck and choosing a path like Slay the spire A PVP version to build a deck and fight other players • Same system than Slay the spire, except that we "
+ },
+ {
+  "slug": "dark-light",
+  "title": "Dark Light",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "light",
+   "puzzle",
+   "platformer",
+   "js13k"
+  ],
+  "pitch": "Move between light and dark to stay alive.",
+  "description": "A js13k 2020 entry where switching states changes the level. What blocks you in one world opens in the other.",
+  "pageTitle": "Dark Light - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Dark Light • Description This project is a rogue-like survival stealth third person dungeon crawler (that's a long name) made natively in JavaScript for the JS13K competition(2020). Your lover is missing, captured by evil creatures and locked into their lair. You grab your lamp and venture deep into the dark dungeon. You must bring her back at all costs! •  The game features:   4 randomly generated floors  New enemy designs are added on each floor  Hidden shops scattered through the dungeon (grab all the coins you see!)  Multiple upgrades  Vector drawing. Regardless of the resolution, the game will always look sharp! •  Controls:   PC:  Up/Down/Left/Right arrows to move  Z/X to increase or decrease light  Mobile:  Arrows on screen to move  +/- to increase or decrease light • Code To fit everything into 13k, I had to unfortunately reduce every function name to 1 letter. It might be hard t"
+ },
+ {
+  "slug": "darkstone",
+  "title": "Darkstone Web",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "rpg",
+   "webgl",
+   "dungeon",
+   "remake"
+  ],
+  "pitch": "Explore a dark fantasy world in a WebGL rebuild of Darkstone.",
+  "description": "An online reimplementation of the action role-playing game Darkstone, drawn with WebGL in the browser.",
+  "pageTitle": "Darkstone Web",
+  "metaDesc": "",
+  "readme": "darkstone •   • Online reimplementation of Darkstone using WebGL • To see the current state, visit https://game3dee.github.io/darkstone/"
+ },
+ {
+  "slug": "dewdrop-farm",
+  "title": "Dewdrop Farm",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "farming",
+   "economy",
+   "pixel",
+   "js13k"
+  ],
+  "pitch": "Plant, buy and sell crops on a small green farm.",
+  "description": "A js13kGames 2020 entry by @onefrankguy. Farm plots with buy, sell and info buttons.",
+  "pageTitle": "Dewdrop Farm - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Dewdrop Farm # • Welcome to Dewdrop Farm! • Buy some seeds. Till the soil. Plant your crops. Water them daily. Pet the bunny. Harvest your crops. Sell for profit. Rinse and repeat. • Buy new tools. Watch the seasons. Take a break. Exploit the market. Buy a cow. Feed your cow. Shovel cow poop. It's your farm! • --- • If you're playing on desktop, keys 1 through 6 change  the active inventory slot. Keys F arm, B uy,  S ell, and I nfo change the active screen. • [Coil][] subscribers get a bonus to luck! • Inspiration ## • Dewdrop Farm was built for [js13kGames 2020][js13k]. • Graphics ## • Graphics were created in [Aseprite][] and compressed with [ImageOptim][]. Colors came from Adigun A. Polack's [AAP-64][] color palette. • The crops, land, water droplets, fertilizer, wildflower seeds, and dead crops are edits and recolors of work by [josehzz][]. The originals are in the public domain. My "
+ }
+]

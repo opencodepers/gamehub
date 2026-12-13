@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "javascript-clock-patience-solitaire",
+  "pitch": "Deal the deck face down in thirteen piles round a clock face, then turn a card and follow the chain from pile to pile. Drag and drop with the mouse.",
+  "tags": ["cards", "solitaire", "patience", "clock"]
+ },
+ {
+  "slug": "javascript-golf-solitaire",
+  "pitch": "Drag the cards you can play, then press D for a new hand when the table stalls. Golf Solitaire built with plain JavaScript and CSS.",
+  "tags": ["cards", "solitaire", "golf"]
+ },
+ {
+  "slug": "javascript-solitaire",
+  "pitch": "Play a full game of Klondike with the mouse: drag cards between piles and build the suits up. The cards are drawn in CSS, with no image files.",
+  "tags": ["cards", "solitaire", "klondike"]
+ },
+ {
+  "slug": "js13k-2022-death",
+  "pitch": "Lead a dead warrior through Hel's trial in Niflheim and earn a place in Valhalla. A turn-based game: pick a tile, choose an attack, then end the turn.",
+  "tags": ["turn-based", "tiles", "norse", "mythology"],
+  "description": "Your warrior did not fall in battle, so Hel offers one last chance: clear her trial in Niflheim and the soul goes to Valhalla. The game is turn-based, built in LittleJS to the thirteen kilobyte limit."
+ },
+ {
+  "slug": "js13k-death",
+  "pitch": "Clear randomly generated stages that grow longer and harder the further you get. A side-scrolling platform shooter for keyboard, gamepad or touch.",
+  "tags": ["platformer", "shooter", "procedural", "arcade"],
+  "description": "Stages are generated at random and grow longer and harder as you go. Play it with a keyboard, a gamepad or a touchscreen."
+ },
+ {
+  "slug": "junojs",
+  "pitch": "Steer a ship down a space tube with the mouse and shoot what comes at you. An arcade space shooter built for the js13k size limit.",
+  "tags": ["shooter", "space", "arcade", "mouse"]
+ },
+ {
+  "slug": "life-and-death",
+  "pitch": "Move yourself with the arrow keys, W and D, or a swipe, and try to stay alive. A small puzzle that asks whether you go with the flow.",
+  "tags": ["puzzle", "survival", "arcade"],
+  "description": "Press start, then move with the arrow keys, W and D, or a swipe on a phone. The author entered it in js13k 2022, when the theme was death."
+ },
+ {
+  "slug": "mavi",
+  "pitch": "Avoid the cylinders in time with the music, and fire homing bullets at the ones near you. Release the mouse on the beat for a stronger shot.",
+  "tags": ["rhythm", "shooter", "bullets", "music"],
+  "description": "Bullets home in on the nearest cylinder; with none nearby they orbit you, and thirteen of them orbiting will kill you. Hold the left mouse button to fire eight at once."
+ },
+ {
+  "slug": "meh-mory",
+  "pitch": "Flip cards two at a time and match the pairs on the grid. A small memory game made in Unity for the browser, with a two-player mode.",
+  "tags": ["memory", "matching", "cards", "two-player"]
+ },
+ {
+  "slug": "milehigh",
+  "pitch": "Try to get lucky on a plane while everything around you keeps making you unlucky. A short tile level contest entry that keeps a score.",
+  "tags": ["platformer", "scoring", "plane", "arcade"]
+ },
+ {
+  "slug": "miniraid-melon",
+  "pitch": "A small 2D role-playing game built on the melonJS engine, with a browser build from its own repository. The project is abandoned; the team moved to Phaser.",
+  "tags": ["rpg", "2d", "exploration", "open source"],
+  "description": "The repository is left as it was: the team switched the game from melonJS to Phaser 3 and carried on there. The melonJS version still runs and the source stays under the MIT licence."
+ },
+ {
+  "slug": "moon-dragoon",
+  "pitch": "Run and gun across the moon in low gravity, where every jump hangs in the air. A two-week game jam entry built in Godot by two developers.",
+  "tags": ["run-and-gun", "platformer", "moon", "godot", "open source"],
+  "description": "Johannes Danneker and Rémi Verschelde made it in two weeks for Game Off 2020, whose theme was MOONSHOT. It runs on any Godot 3.x release and the code is MIT."
+ },
+ {
+  "slug": "necromancers-dungeon",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "necrotic-commander",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "norman-the-necromancer",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "oh-my-blob",
+  "pitch": "Squeeze your blob through each room while a horde of other blobs crowds in. A turn-based action puzzler first made for PICO-8.",
+  "tags": ["puzzle", "turn-based", "blobs", "pico-8"]
+ },
+ {
+  "slug": "origin",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "pathfinding-race",
+  "pitch": "Pick the search algorithm you think will reach the goal first, then watch the contenders race across a random grid. A game built on a pathfinding visualiser.",
+  "tags": ["pathfinding", "algorithms", "maze", "guessing"]
+ },
+ {
+  "slug": "pip-web",
+  "pitch": "Play Texas Hold'em against the computer or friends, climbing ten winner-take-all tournaments from a 100-chip table to a million-chip main event.",
+  "tags": ["poker", "texas-holdem", "tournaments", "cards"],
+  "description": "The ladder is ten winner-take-all sit-and-go tournaments, from the 100-chip Friends' Garage to the 1,000,000-chip Main Event, and the buy-in is your starting stack. Play money only, and no signup."
+ },
+ {
+  "slug": "planet-b",
+  "pitch": "Leave a dead Earth for Mars and keep a colony alive on food, metal and minerals. You build on the surface and the numbers decide who survives.",
+  "tags": ["colony", "space", "resources", "management"]
+ },
+ {
+  "slug": "protect-the-base",
+  "pitch": "Last-hit creeps for gold while your base stays standing, and use backtrack to push the enemy away. A defence game built on Dota's last-hit rule.",
+  "tags": ["defence", "last-hit", "moba", "arcade"]
+ },
+ {
+  "slug": "puztile",
+  "pitch": "Slide the tiles back into order in a small browser puzzle. The author built it with Vue 3 and Vite and keeps the whole game on one screen.",
+  "tags": ["puzzle", "sliding", "tiles", "vue"]
+ },
+ {
+  "slug": "rick-survival",
+  "pitch": "Survive ever-growing hordes of monsters as Rick Sanchez and level up between runs. Random worlds across eleven dimensions, made with Phaser 3.",
+  "tags": ["roguelike", "survival", "phaser", "rick-and-morty"]
+ },
+ {
+  "slug": "roboden",
+  "pitch": "Build a robot colony and set its priorities instead of giving orders, then watch the drones decide. An indirect-control real-time strategy game.",
+  "tags": ["rts", "robots", "colony", "indirect-control"]
+ },
+ {
+  "slug": "rock-paper-scissors",
+  "pitch": "Pick a weapon and play rock, paper, scissors against the computer, with a score kept across rounds. Two college students built it as a responsive page.",
+  "tags": ["rock-paper-scissors", "luck", "quick", "score"]
+ }
+]

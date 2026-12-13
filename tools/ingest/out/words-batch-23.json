@@ -1,0 +1,471 @@
+[
+ {
+  "slug": "little-spy",
+  "title": "Little Spy",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "stealth",
+   "top-down",
+   "shooter",
+   "jam"
+  ],
+  "pitch": "Airdrop into a stronghold, grab the stolen tech and fight your way out.",
+  "description": "A top-down stealth action game: infiltrate an enemy base, recover intelligence and escape.",
+  "pageTitle": "Little Spy by wimpress",
+  "metaDesc": "Airdrop into an enemy stronghold, recover stolen intelligence and technology. Fight your way out.",
+  "readme": "Little Spy           • Little Spy • Plot •  Airdrop into an enemy stronghold, find and recover stolen intelligence and technology. Fight your way out!  • Objective • Collect as much stolen intelligence and technology as you can and get to the extraction point before the helicopter leaves without you. Earn a higher agent ranking by collecting more items and complete the mission as fast as possible to earn a higher bonus. •    &nbsp; &nbsp; &nbsp;   • Game Mechanics •  Little Spy can run and jump. Holding jump extends the jump height . •  Little Spy is a climber . They can grab walls and slide down them, jump climb up them or wall jump away from them. •  Like all the best spies, Little Spy has a gadget ; a parachute that can stow and deploy itself. •  Little Spy has a killer flying kick , which can be used to dash, attack enemies or double jump. •  Little Spy can use all of these skills in"
+ },
+ {
+  "slug": "max-damage-crisis-mode",
+  "title": "Max Damage: Crisis Mode",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "GAMEPLAY: Land on three or more enemies of the same color to trigger your planted bombs",
+  "description": "GAMEPLAY: Land on three or more enemies of the same color to trigger your planted bombs. js13kGames 2021, by Rob Louie. Open source under ISC.",
+  "pageTitle": "Max Damage: Crisis Mode - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Max Damage: Crisis Mode • This is our entry into the JS13k Games 2021 competition. • You can play the game here: https://js13kgames.com/entries/max-damage-crisis-mode • You can see a video playthrough of the game here: https://www.youtube.com/watch?v=G27VAhcDIYA • The game was made with our JS13K Games Asset Engine available here: https://github.com/roblouie/js13k-asset-engine • Both the game and the asset engine were made in about 28 days during the competition, so the asset engine is a bit rough around the edges.  However, you can run the asset engine (or go to https://roblouie.com/game-engine/#/) and click Choose File in the upper left, load the a.a file included in the game and see all the art, music, and levels for the game, and even edit them to mod the game. Just click \"save assets\" and replace the a.a file with the one you saved and the game will have any changes you make. •"
+ },
+ {
+  "slug": "meldingmadness",
+  "title": "Melding Madness",
+  "genre": "Puzzle",
+  "players": "multi",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "unity",
+   "multiplayer",
+   "match",
+   "casual"
+  ],
+  "pitch": "Match and meld with a second player in a Unity game.",
+  "description": "A first multiplayer game made in Unity and exported to the browser, played round by round.",
+  "pageTitle": "Unity WebGL Player | MeldingMadness",
+  "metaDesc": "",
+  "readme": "• Play WebGL version here MeldingMadness First multiplayer game made with Unity"
+ },
+ {
+  "slug": "mk48",
+  "title": "Mk48.io",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2021,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "naval",
+   "multiplayer",
+   "real-time",
+   "ships"
+  ],
+  "pitch": "Captain a warship and sink rivals in real-time multiplayer naval battles.",
+  "description": "A browser ship-combat game where you steer a vessel, fire broadsides and outmanoeuvre other players in open water.",
+  "pageTitle": "mk48.io - Free Multiplayer Ship Combat Game",
+  "metaDesc": "",
+  "readme": "Mk48.io Game •         •   • Mk48.io is an online multiplayer naval combat game, in which you take command of a ship and sail your way to victory. Watch out for torpedoes! • - Ship Suggestions • Build Instructions • 1. Install rustup (see instructions here) 2. Install gmake and gcc if they are not already installed. 3. Install trunk, Rust Nightly, and the WebAssembly target •   • 4. Build client •   • 5. Build and run server •   • 6. Navigate to https://localhost:8443/ and play! • Developing • If you follow the Building steps, you have a fully functioning game (could be used to host a private server). If your goal is to modify the game, you may want to read more :) • Entity data • Entities (ships, weapons, aircraft, collectibles, obstacles, decoys, etc.) are defined at the bottom of  common/src/entity/ type.rs . • Entity textures • Each entity type must be accompanied by a texture of the"
+ },
+ {
+  "slug": "one-punch-1000-demons",
+  "title": "One Punch 1000 Demons",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "fighting",
+   "arena",
+   "counter"
+  ],
+  "pitch": "Punch your way through a thousand demons.",
+  "description": "A js13kGames 2021 entry by Smiley405. A side-view arena where you fight demons and watch a kill counter climb.",
+  "pageTitle": "One Punch 1000 Demons - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "one-punch-1000-demons •   • My entry for js13kgames 2021. •  Game specific details :  Temperature: One million °C.  Space suit: Banana suit.  Skill: One Punch.  Enemies: Gang of 1000 Demons. •  Story :  ... far far away from our Milky Way galaxy, your space ship is under attack by gang of 1000 Demons.  Your mission is to kill all those 1000 Demons before they destroy your space ship.  Show them your Power of One Punch, like they have never experienced it before. •  Controls :  - Use \"C\" to punch.  - Arrow keys to Move and Jump.  - \"Z\" to start/restart the game."
+ },
+ {
+  "slug": "orbit-jump",
+  "title": "Orbit Jump",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "arcade",
+   "one-button",
+   "neon",
+   "speedrun"
+  ],
+  "pitch": "Hop a small ship around bumpers and gear traps on a neon track.",
+  "description": "A js13kGames 2021 entry by @anasrar. The ship moves along a pink track lined with bumpers and gears, and one wrong hop ends the run.",
+  "pageTitle": "Orbit Jump - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Orbit Jump Simple game for game jam https://js13kgames.com/. • Build With - Parcel v2 (Bundler) - Kontra (Game Library) - ZzFX (Audio) • NPM Command • Development server and hot reload.   • Build build, zip, and check zip size •"
+ },
+ {
+  "slug": "packabunchas",
+  "title": "packabunchas",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "packabunchas is a 13 kB js13kGames 2021 entry by @MattiaFortunati.",
+  "description": "A 13 kB js13kGames 2021 entry by @MattiaFortunati. It opens on a menu; press the start control to play.",
+  "pageTitle": "PACKABUNCHAS - js13kGames 2021",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "penguin-platformer",
+  "title": "Penguin Platform",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "godot",
+   "3d",
+   "low-poly",
+   "retro"
+  ],
+  "pitch": "Hop a low-poly penguin across PS1-styled 3D platform stages.",
+  "description": "A short 3D platformer with PlayStation-era visuals, built in Godot and hosted on itch.io.",
+  "pageTitle": "Penguin&#039;s Platforming Christmas Adventure by wojciech-graj",
+  "metaDesc": "PS1-Style 3D Platforming Christmas Extravaganza",
+  "readme": "Penguin's Platforming Christmas Adventure • A PS1-Style 3D Platforming game created in Godot for the 2021 32Bit Holiday Jam • The game's official page featuring compiled releases can be found here •"
+ },
+ {
+  "slug": "planet-express",
+  "title": "Planet Express",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "browser",
+   "open source",
+   "arcade"
+  ],
+  "pitch": "Fly a Futurama-themed ship through waves of enemies.",
+  "description": "\"Good news everyone!\" 2D futurama-infused space shooter as part of Mintbean's hackathon hiring event! Fend off enemies as you traverse space picking up crew members along the way, score as many points",
+  "pageTitle": "Planet Express",
+  "metaDesc": "",
+  "readme": "• planet-express \"Good news everyone!\" • I've designed a 2D futurama-infused space shooter as part of Mintbean's hackathon hiring event! • Fend off enemies as you traverse space picking up crew members along the way, score as many points as you can! • Ready to play? https://jobbascript.com/ • I want to clone the repo and run it locally instead! requires npm & node  •   •  (change directory into cloned repo) •   •"
+ },
+ {
+  "slug": "platformer-game",
+  "title": "Dino Spanion",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "2d",
+   "runner",
+   "dinosaur",
+   "browser"
+  ],
+  "pitch": "Leap a dinosaur runner across an endless 2D platform track.",
+  "description": "A browser platformer with procedurally arranged obstacles and an AI-generated level layout.",
+  "pageTitle": "Dino's Adventure",
+  "metaDesc": "A pixel styled, platformer adventure game.",
+  "readme": "Dino's Adventure • Dino's Adventure is a platformer game made with a pixel art style.  Goal of this game is to help Dino collect coins and defeat enemies on his way.  Game is made entirly using Vanilla JS , HTML5 Canvas , and  CSS .   Game is also mobile responsive and can be installed on mobile/desktop as a PWA.  •   • Screenshots •  Home Level select   ----------------------------------------------- -------------------------------------------------------     Iceland Desert     Graveyard Factory     Boss: Bat Lord Boss: Mecha Beetle    • Live • The game is live at dino.spanion.in (Firebase Hosting). The Android app ( packages/android , package in.spanion.dino.twa ) is a Trusted Web Activity that opens the same domain; its README covers building and signing a release. The older Play app ( io.github.akaspanion.twa ) opens the same domain from version 1.1; older installs open the previous "
+ },
+ {
+  "slug": "progress-knight",
+  "title": "Progress Knight",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2021,
+  "licence": "Unlicense",
+  "tags": [
+   "incremental",
+   "career",
+   "prestige",
+   "numbers"
+  ],
+  "pitch": "An idle game about a life of work.",
+  "description": "Take a job, study, age and retire, then start again with what you learned. A compact incremental about careers and lifetimes.",
+  "pageTitle": "Progress Knight",
+  "metaDesc": "",
+  "readme": "Progress Knight • Introduction Progress Knight is a text-based incremental game, developed by Ihtasham42, which can be played on your browser. • What is Progress Knight about? Progress Knight is a life-sim incremental based in a fantasy/medieval setting, where you must progress through the career ladder and acquire new skills to become the ultimate being. • You first start off as a beggar, barely being able to feed yourself as the days go by. However, over the years you learn new skills and gain plenty of work experience to enter new high paying jobs while managing your living expenses... • Will you decide to take the easy route of doing simple commoner work? Or will you go through harsh training to climb the ranks within the military? Or maybe will you decide to study hard and enrol in a magic academy, learning life-impacting spells? Your career path is open-ended, the decision is up to"
+ },
+ {
+  "slug": "q1k3",
+  "title": "Q1K3",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "fps",
+   "tiny",
+   "retro",
+   "single player"
+  ],
+  "pitch": "A whole Quake-style FPS in 13 kilobytes.",
+  "description": "Two levels of fast, low-poly shooting packed into a tiny web build. Built for a size-coding competition, plays like a full game.",
+  "pageTitle": "Q1K3",
+  "metaDesc": "",
+  "readme": "Q1K3 - A JS13k GAME • My entry for the 2021 js13k competition. • Play here: https://phoboslab.org/q1k3/ • Making Of: https://phoboslab.org/log/2021/09/q1k3-making-of • Controls - Movement: WASD or Arrow Keys - Attack: Left Mouse Button - Jump: Space or Right Mouse Button - Switch Weapon: Q/E or Mousewheel • Features - 2 Levels - 5 Types of enemies - 3 Weapons - 30 different textures - Music from Andy Lösch: no-fate - Dynamic lighting - Doors(!) - Somewhat robust collision detection, even for fast moving objects - Enemy AI with line of sight checks. No pathfinding, but still does a reasonable job following the player - \"Spacial\" Audio (Stero separation and falloff by distance) - Maps build with TrenchBroom - A map compiler written in C (used during build) • Libs used - Tiny Texture Tumbler for texture generation - A minified fork of Sonant-X for sounds and music - UglifyJS3 to minify the "
+ },
+ {
+  "slug": "rainline",
+  "title": "Rainline",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "drifting",
+   "bike",
+   "3d",
+   "score attack"
+  ],
+  "pitch": "Drift a bike down a rainy road.",
+  "description": "A small racing game about speed, drifting and not hitting the wall. One track, one bike, a score attack.",
+  "pageTitle": "Rainline · Drift a wet coast road in your browser",
+  "metaDesc": "Rainline is a free arcade drifting game that runs in your browser: slide a late-80s coupe along a rainy coast highway, through tunnels and over a bridge, or on a night circuit. Open source, no download.",
+  "readme": "Rainline • An arcade drifting game in the browser, on Three.js and TypeScript. Two tracks in the rain, one car, and a score for every slide. • If you enjoy the game or find the code useful, please star the repository: it helps other players and developers find it. •  Play it: https://rainline.openwebarcade.com • Open source under the MIT licence. Every asset in this repository is CC0, CC BY 4.0, SIL OFL 1.1 or made for the game; see ASSETS.md. • - Coast Highway (the default): a 6.4 km loop of mostly straight road under grey daylight, along a wooded coast, through two tiled tunnels and over a suspension bridge, with light traffic in four lanes. Hit a car and it is shoved on as a wreck; hit a bus and you bounce off it. - Night Circuit : a twisty 2.1 km circuit under a city skyline. - Beaver Run puts a motorcycle on the coast highway. Z bumps left and C bumps right. Impacts can send cars, v"
+ },
+ {
+  "slug": "rpg",
+  "title": "Stephino RPG",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "rpg",
+   "levels",
+   "battles",
+   "wordpress"
+  ],
+  "pitch": "Level up a hero and fight monsters inside a WordPress page.",
+  "description": "A small role-playing game for WordPress where you gain levels and fight battles in the browser.",
+  "pageTitle": "Stephino RPG - Browser-based MMORPG framework",
+  "metaDesc": "A browser-based MMORPG framework to build your next RTS game",
+  "readme": "Strategy Role-Playing Game •           • Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first time ever on WordPress. • Description • RPG is a browser-based multi-player strategy role-playing game. • The main goal is to expand your empire and complete research activities in order to uncover the history of your species. • You can form cities, attack and spy on other players and robots, send resources between cities, complete research activities and use premium modifiers to boost your gameplay. • Create your own platformer mini-games and play games created by others to earn rewards. • Desktop version • We strongly believe in the right to be forgotten so when you're done testing the game just click on the \"Delete Account\" button from the game settings. • A free Desktop Client is available on Steam and GitHub. • Artificial Intelligence • You can play this game by y"
+ },
+ {
+  "slug": "rubiks-cube",
+  "title": "Rubik Cube",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "cube",
+   "3d",
+   "mouse"
+  ],
+  "pitch": "Turn a 3D Rubik cube face by face until each side is one colour.",
+  "description": "A three-dimensional Rubik cube you drag and turn in the browser, with every face in full colour.",
+  "pageTitle": "魔方游戏 online | Rubik cube",
+  "metaDesc": "基于HTML的使用 Threejs 和 TypeScript 制作的3D魔方（rubik cube）游戏",
+  "readme": "Rubik Cube • ThreeJs 制作的魔方游戏，支持自定义魔方阶级（目前界面上只开放 2 - 10 阶魔方）。 • Demo • 试玩地址：Rubiks Cube - 魔方 • 运行项目 • 1. 安装 •   • 2. 运行 •   • 3. 打开浏览器 • 浏览器输入 http://localhost:8000 。 • more • 更多内容请关注 Minicode。"
+ },
+ {
+  "slug": "ruggrogue",
+  "title": "RuggRogue",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "roguelike",
+   "rust",
+   "dungeon",
+   "emscripten"
+  ],
+  "pitch": "Descend a small dungeon written in Rust and run in the browser.",
+  "description": "A simple web-playable roguelike made with Rust and SDL, ported to the browser with Emscripten.",
+  "pageTitle": "RuggRogue by tungtn",
+  "metaDesc": "A simple web-playable roguelike game made with Rust and SDL.",
+  "readme": "RuggRogue • itch.io:  • Website:  • Fight monsters and find loot as you battle your way to the bottom of the dungeon! Play the game in your web browser, or download it for Windows or Linux at GitHub in the Releases section. • RuggRogue is a simple, complete roguelike inspired by the first part of the Rust Roguelike Tutorial. Despite this, it uses SDL2 directly (and Emscripten for the web port), without any game engine or roguelike helper libraries. The source code can be found at GitHub. Roguelike developers may also want to see the RuggRogue Source Code Guide; a 20-odd chapter technical web book about the development, ideas and code architecture of the game. • Features • - Discover new monsters and equipment the deeper you go. - Hunger and regeneration: stay fed and stay healed! - Choose between graphical tiles and ASCII display. - Menu-based UI with hot keys. - Auto-run to quickly foll"
+ },
+ {
+  "slug": "sandboxels",
+  "title": "Sandboxels",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "falling sand",
+   "elements",
+   "physics",
+   "experiment"
+  ],
+  "pitch": "A pixel sandbox with hundreds of elements.",
+  "description": "Drop sand, water, acid, fire and a hundred other elements and watch them react. A browser toy with a huge element list.",
+  "pageTitle": "Sandboxels - Experiment with Pixels",
+  "metaDesc": "Relax or experiment with over 500 materials in this falling sand simulator, featuring heat, chemical reactions, density, burning, explosions.",
+  "readme": "Sandboxels A falling sand simulation game with hundreds of elements, heat simulation, chemical reactions, fire, density, electricity, and more. • Play for free at Sandboxels.R74n.com. • Join the Discord server. •   • Modding  Mods are no longer accepted in this repository. Please go to the new one at R74nCom/Sandboxels-Mods. • Controls  Left Click = Draw pixels  Right Click = Erase pixels  Middle Click = Pick element  Space or P = Pause simulation  Shift + Heat/Cool/Shock = Intensify effect  Shift + Click = Draw line  Scroll or +- or [] = Change cursor size  ←→ = Change category  E = Select by name  I or / = Element info  \\ = Open settings  &gt; = Single step  F or F11 = Fullscreen  1234 = Change view  F1 = Toggle GUI  C or F2 = Capture screenshot • (Alt/Option can be used in place of Shift) • Button Info  Pause = Pause/play the simulation  Step (&gt;) = Run a single frame  Minus (-) = D"
+ },
+ {
+  "slug": "shuttledeck",
+  "title": "SHUTTLEDECK",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2021,
+  "licence": "ISC",
+  "tags": [
+   "platformer",
+   "short",
+   "js13k"
+  ],
+  "pitch": "🚀🃏 SHUTTLEDECK 🃏🚀 is a game inspired by infinite-runners merged with deck-builders",
+  "description": "🚀🃏 SHUTTLEDECK 🃏🚀 is a game inspired by infinite-runners merged with deck-builders. js13kGames 2021, by Ariel Wexler. Open source under ISC.",
+  "pageTitle": "SHUTTLEDECK - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "SHUTTLEDECK (space-js13k2021) Play it online NOW - 🚀🃏 SHUTTLEDECK 🃏🚀 is a game inspired by infinite-runners merged with deck-builders. - It is Desktop & Mobile friendly :) - https://arikwex.github.io/space-js13k2021/ •     • How to play You control the vessel of a Space Courier delivering a very important package. To win, you'll need to successfully reach multiple consecutive planets while avoiding the dangers along the way. Collect minerals to purchase ship upgrades. Encounter quirky characters selling sketchy merchandise. Build your set of abilities and hone your timing and strategy. • Gameplay Tutorial: - Avoid obstacles which damage your shields. Depleting your shields means Game Over. - Tap/Click the cards on the UI to use abilities. - You can only use an ability if you have sufficient energy (bottom right meter) to use it. - The most basic abilities are \"lane changes\" to avoid "
+ },
+ {
+  "slug": "space-jam",
+  "title": "SPACE JAM",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "You are the first to reach the planet Mixolydia, where the only resource is sound",
+  "description": "You are the first to reach the planet Mixolydia, where the only resource is sound. js13kGames 2021, by Mark Racette. Open source under ISC.",
+  "pageTitle": "SPACE JAM - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "SPACE JAM • 2021 entry for JS13K • Space Jam is a strategic rhythm game, built for the browser using ~11kb of (compressed) code, for the game competition JS13k. • Check out the entry at https://js13kgames.com/entries/space-jam •"
+ },
+ {
+  "slug": "space-refuel-service",
+  "title": "Space refuel service",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "An abstract puzzle game",
+  "description": "An abstract puzzle game. js13kGames 2021, by Mohammed Saud. Open source under MIT.",
+  "pageTitle": "Space refuel service - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Build • Install dependencies   • Development mode: (No minification, watch and rebuild when any file changes)   • Produciton build: (Minified and bundled)   Make another pass using Uglify on the resulting files:   • Zip built files (requires zip command)   • Stuff used • esbuild for minification & bundling • glslx for compiling, minifying webGL shaders • Soundbox for audio • License MIT"
+ },
+ {
+  "slug": "space4",
+  "title": "Space4",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "In Space4 you must complete four meteorites to win",
+  "description": "In Space4 you must complete four meteorites to win. js13kGames 2021, by Jorge Rubiano. Open source under MIT.",
+  "pageTitle": "Space4 - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "🚀 Space4 • Space4 es un juego realizado para la edición 2021 de la JS13k, cuyo tema es SPACE. • En está competencia existe la categoría de server, en la cual se entrega un proyecto el cual ya tiene configurado lo necesario para establecer una conexión en tiempo real, en este caso haciedo uso de la popular librería conocida como socket.io,  la idea es que el juego comprimido en un acrhivo .zip no supere los 13KB, para este juego el archivo que contiene todo el juego y que pesa 13 KB, es el denominado dist.zip, los archivos comprimidos está ubicados en la carpeta public,  de la misma forma los archivos no comprimidos del juego se encuetran en la carpeta public uncompressed • 📖 Reglas. •   •  En un turno, un jugador toca una columna para dejar caer un \"meteoro\".  Los jugadores se turnan para colocar meteoros hasta que cada jugador obtenga cuatro de sus meteoros en una fila, columna o diag"
+ },
+ {
+  "slug": "spaces-in-space",
+  "title": "Spaces in space",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "A spaceship collects stars in outer space",
+  "description": "A spaceship collects stars in outer space. js13kGames 2021, by Mik39sch. Open source under ISC.",
+  "pageTitle": "Spaces in space - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13kgames2021"
+ },
+ {
+  "slug": "spacetaxi",
+  "title": "Space Taxi",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "space",
+   "arcade",
+   "js13k",
+   "flight"
+  ],
+  "pitch": "Pilot a starship taxi and pick up customers across planets.",
+  "description": "A js13kGames 2021 game by @DerBenniBanni: fly between planets, collect red customers and avoid crashing your ship.",
+  "pageTitle": "SPACETAXI - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k 2021 spacetaxi Javascript13k-entry for 2021"
+ },
+ {
+  "slug": "spacing-guild",
+  "title": "Spacing Guild",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "aim",
+   "target",
+   "minimal"
+  ],
+  "pitch": "Aim at the target ring and hold the line.",
+  "description": "A js13kGames 2021 entry by @robertocapuano with a single target to hit.",
+  "pageTitle": "Spacing Guild - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Spacing Guild •   • In the year 13K trade between planets is controlled by the Spacing Guild. As a merchant of the Guild your job is to trade with the planets to obtain the maximum profit. • At the start of the game the stellar map will show the systems under your control. •   • To visit a planet just click on it. •   • The planet view shows, on the left side: - Planet details: name, population, economy, climate and tax rate. - Cargo details: credit and capacity. • on the right side: - Trade table: show products/goods quotations. - Product details: show how many products are available to buy/sell and prices. • A positive Delta price indicates an increased price over the guild's trade price, a negative one the opposite. The purchase of an asset is subject to the availability of credit and space in the cargo. • Game progress is saved automatically into browser storage. • Shift click on the"
+ },
+ {
+  "slug": "spatial-poker",
+  "title": "Spatial Poker",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "cards",
+   "poker",
+   "js13k",
+   "puzzle"
+  ],
+  "pitch": "Sort a dealt hand of cards into runs against the clock.",
+  "description": "A js13kGames 2021 puzzle game by @davesides3 that plays cards as a spatial board, not a betting table.",
+  "pageTitle": "Spatial Poker - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Spatial Poker • Copyright (c) David Sides MIT License • Built for the Js13kGames competition. • Thank you to Frank Force for ZzFX, a tiny sound generator. • Inspired by ASCII text Star Trek games from long ago and the broad shoulders of the modern browsers, including unicode playing cards. • Key Learnings - power of grid - with only 13K, leverage the browser environment (e.g. unicode cards) - so much more to learn about CSS! - so much more to learn about JavaScript! - basic programming remains the same as decades ago, but Google, StackOverflow, etc. amazing - tight REPL is essential for productivity and fun! (check out https:/www.glitch.com) - keep it simple - polishing even a simple game takes a lot of time • Would Be Nice - easier - Enter on index.html submits form (out of time - had to move on) - ace on bottom straight - as soon as opponent has full house, chase player - undo last key"
+ }
+]

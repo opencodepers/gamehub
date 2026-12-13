@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "little-spy",
+  "pitch": "Airdrop into a stronghold, take back the stolen intelligence and reach the chopper before it leaves. Climb walls, fight guards and grab loot for a better rank.",
+  "tags": ["stealth", "top-down", "shooter", "climbing", "extraction"]
+ },
+ {
+  "slug": "max-damage-crisis-mode",
+  "pitch": "Land on three or more enemies of the same colour to set off the bombs you planted. A small action entry built on the author's own 13 kB asset engine.",
+  "tags": ["action", "bombs", "colour-matching", "arcade"]
+ },
+ {
+  "slug": "meldingmadness",
+  "pitch": "Play Melding Madness, a matching board for two players in a browser build of a Unity project. The author calls it a first try at a multiplayer game.",
+  "tags": ["matching", "multiplayer", "unity", "puzzle"]
+ },
+ {
+  "slug": "mk48",
+  "pitch": "Take command of a warship and sail into real-time multiplayer battles on open water. Watch for torpedoes from the other players, and steer clear of their guns.",
+  "tags": ["naval", "multiplayer", "real-time", "ships"]
+ },
+ {
+  "slug": "one-punch-1000-demons",
+  "pitch": "Your ship is under attack by a gang of 1000 demons. Punch with C, move and jump with the arrow keys, and clear the whole gang before they break the hull.",
+  "tags": ["action", "demons", "arena", "brawler"]
+ },
+ {
+  "slug": "orbit-jump",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "packabunchas",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "penguin-platformer",
+  "pitch": "Guide a low-poly penguin through PlayStation-style 3D platform stages. A Christmas platformer made in Godot for a 32-bit holiday game jam.",
+  "tags": ["platformer", "3d", "low-poly", "christmas", "penguin"]
+ },
+ {
+  "slug": "planet-express",
+  "pitch": "Fly a Futurama-style ship, shoot down enemies and pick up crew members as you cross space. A 2D space shooter built for a score attack.",
+  "tags": ["shooter", "space", "futurama", "arcade", "open source"]
+ },
+ {
+  "slug": "platformer-game",
+  "pitch": "Help Dino collect coins and beat enemies across pixel art levels, from an Iceland stage to a factory floor. Bosses include the Bat Lord and a Mecha Beetle.",
+  "tags": ["platformer", "pixel-art", "coins", "bosses", "mobile"]
+ },
+ {
+  "slug": "progress-knight",
+  "pitch": "Start as a beggar and climb a medieval career ladder, learning skills and paying living costs as the years go by. A text-based idle game about a whole life.",
+  "tags": ["incremental", "idle", "medieval", "career", "text"]
+ },
+ {
+  "slug": "q1k3",
+  "pitch": "Shoot through two low-poly levels with three weapons and five enemy types in a Quake-style FPS squeezed into 13 kB. Doors and dynamic light included.",
+  "tags": ["fps", "retro", "low-poly", "single-player"]
+ },
+ {
+  "slug": "rainline",
+  "pitch": "Drift one car around two wet coastal tracks and score for every slide. The default track is a 6.4 km loop of tunnels and grey daylight, built in Three.js.",
+  "tags": ["racing", "drifting", "three.js", "score-attack"]
+ },
+ {
+  "slug": "rpg",
+  "pitch": "Found cities and grow an empire on a WordPress page: research your species, move resources and spy on rivals. A browser strategy RPG that runs in a blog.",
+  "tags": ["strategy", "rpg", "multiplayer", "wordpress", "empire"]
+ },
+ {
+  "slug": "rubiks-cube",
+  "pitch": "Turn a 3D Rubik cube face by face until every side is one colour. You can pick the size, from 2 by 2 up to 10 by 10, and the whole cube is drawn in Three.js.",
+  "tags": ["puzzle", "rubiks-cube", "3d", "three.js"]
+ },
+ {
+  "slug": "ruggrogue",
+  "pitch": "Take a lone adventurer down a dungeon, fighting monsters and picking up loot on the way to the bottom. A small, complete roguelike written in Rust.",
+  "tags": ["roguelike", "dungeon", "loot", "rust"]
+ },
+ {
+  "slug": "sandboxels",
+  "pitch": "Drop sand, water, acid and fire into a pixel world and watch them mix, burn and react. Hundreds of elements, with heat, density and electricity to play with.",
+  "tags": ["falling-sand", "simulation", "elements", "sandbox", "chemistry"]
+ },
+ {
+  "slug": "shuttledeck",
+  "pitch": "Fly a space courier from planet to planet, collected minerals for ship upgrades and build a deck of abilities. An endless runner crossed with a deck-builder.",
+  "tags": ["deck-building", "endless-runner", "space", "upgrades"]
+ },
+ {
+  "slug": "space-jam",
+  "pitch": "Land on a planet where sound is the only resource and build your colony with rhythm. A small strategic rhythm game written in about 11 kB of code.",
+  "tags": ["rhythm", "strategy", "space", "music"]
+ },
+ {
+  "slug": "space-refuel-service",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "space4",
+  "pitch": "Race other players to collect four meteorites and win. A small space game that keeps its whole build, server code and all, under 13 kilobytes.",
+  "tags": ["multiplayer", "space", "real-time", "collecting"]
+ },
+ {
+  "slug": "spaces-in-space",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "spacetaxi",
+  "pitch": "Fly a taxi between planets, pick up customers and land your ship without crashing. A small space taxi game from the 2021 13 kB competition.",
+  "tags": ["space", "taxi", "arcade", "flight"]
+ },
+ {
+  "slug": "spacing-guild",
+  "pitch": "Trade goods between planets and make the most profit. Click a system, read its prices, buy low and sell high while tax and climate change the deal.",
+  "tags": ["trading", "space", "economy", "strategy"]
+ },
+ {
+  "slug": "spatial-poker",
+  "pitch": "Lay a poker hand out on a grid and pull it into runs, using unicode playing cards instead of a betting table. A small card puzzle from the 13 kB contest.",
+  "tags": ["cards", "puzzle", "poker", "grid"]
+ }
+]

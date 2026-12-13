@@ -1,130 +1,254 @@
 [
  {
-  "slug": "shikken",
-  "pitch": "Run a zen-like settlement as the shikken of 13th century Japan. Place buildings, gather resources and keep the town going while the Mongols press.",
-  "tags": ["rts", "city-builder", "japan", "medieval", "open source"],
-  "description": "Run a zen-like settlement as the shikken, the supreme leader of 13th century Japan. Place buildings, gather resources and keep the town going while the Mongols demand that Japan submits."
+  "slug": "starshmup",
+  "pitch": "A minimalistic 2D shoot 'em up in space. A 2021 js13kGames entry by Alfi Sumadi, open source under MIT.",
+  "tags": [
+   "shooter",
+   "space",
+   "arcade"
+  ]
  },
  {
-  "slug": "super-mario-phaser",
-  "pitch": "Run and jump a Super Mario Bros level that is built fresh each time you start. The remake keeps the classic blocks and enemies but randomises the layout.",
-  "tags": ["platformer", "mario", "procedural", "retro"]
+  "slug": "stella-proelium",
+  "pitch": "Your home planet has been taken over and is being held hostage. A 2021 js13kGames action entry by Jared York.",
+  "tags": [
+   "action",
+   "space",
+   "sci-fi"
+  ]
  },
  {
-  "slug": "super2023",
-  "pitch": "Start with one block and raise a castle from it, room by room. A small strategy game set in the 13th century where the fortress is your own design.",
-  "tags": ["castle", "building", "medieval", "pixel"]
+  "slug": "subspace-zero",
+  "pitch": "Fly a ship through a generated space arena and fight bots or other players. An isometric shooter with hand drawn pixel art, made for js13kGames 2021.",
+  "tags": [
+   "isometric",
+   "shooter",
+   "space",
+   "pixel"
+  ],
+  "description": "An isometric space shooter for js13kGames 2021. You drop into a generated arena and fight bots or other players, with pixel art drawn for the entry."
  },
  {
-  "slug": "supertux-classic",
-  "pitch": "Play the first SuperTux milestone rebuilt in Godot, with Tux running and jumping through ice levels. It also ships a level editor and custom enemies.",
-  "tags": ["platformer", "penguin", "pixel", "fan-game", "godot"]
+  "slug": "taileater",
+  "pitch": "Eat your own tail in the right order to clear each board. A grid puzzle written in Rust with the Bevy engine.",
+  "tags": [
+   "puzzle",
+   "grid",
+   "snake",
+   "rust"
+  ]
  },
  {
-  "slug": "tessel",
-  "pitch": "Place tiles with matching colours to make shapes and fill the board. You can play nine tilings, from squares to Cairo patterns, with no timer.",
-  "tags": ["tiles", "logic", "relaxing", "tilings"]
+  "slug": "tether",
+  "pitch": "Swing a ball on a tether to wreck the enemies in each level. Let an enemy touch your ball and you are gone. Built for phones as a web app.",
+  "tags": [
+   "destruction",
+   "physics",
+   "arcade",
+   "mobile"
+  ]
  },
  {
-  "slug": "the-qubit-factory",
-  "pitch": "Wire gates and route qubits to build circuits that solve each challenge. The puzzles teach quantum computing inside a story about robots in a factory.",
-  "tags": ["quantum", "circuits", "puzzle", "educational"]
+  "slug": "tir",
+  "pitch": "Fly a probe across a randomly generated star map and scan what you find. A slow, quiet journey to spread the memory of a lost Earth.",
+  "tags": [
+   "space",
+   "exploration",
+   "probe",
+   "atmospheric"
+  ],
+  "description": "A js13kGames 2021 entry about patience and loneliness. You steer a probe across a randomly generated map, scanning celestial bodies; crossing it takes hours without upgrades."
  },
  {
-  "slug": "tide-templars",
-  "pitch": "Steer a Templar ship home through rocks, keeping the hull whole and the crew fed. Fish along the way keep the men ready for the next stretch.",
-  "tags": ["sailing", "medieval", "rocks", "voyage"]
+  "slug": "traveler-of-the-light",
+  "pitch": "Carry a lantern through dark ruins and keep your light alive. A short demo of an atmospheric platformer, released with its full source.",
+  "tags": [
+   "atmospheric",
+   "lantern",
+   "adventure",
+   "demo"
+  ]
  },
  {
-  "slug": "witchcup1276",
-  "pitch": "Race a broomstick around four courses at the 1276 Witch World Cup. Steer with the arrows, dodge the low-flying brooms and jinxes, and finish first.",
-  "tags": ["racing", "witch", "broom", "arcade"]
+  "slug": "two-ships-passing-in-the-night",
+  "pitch": "Pilot a small ship past a dark hull in the night. A js13kGames 2021 entry with a thin marker to steer by.",
+  "tags": [
+   "space",
+   "flight",
+   "stealth",
+   "dark"
+  ]
  },
  {
-  "slug": "adventures-of-red",
-  "pitch": "Kill one enemy and collect twenty coins to finish this small platformer. It was made in four hours in GDevelop and runs in a browser.",
-  "tags": ["platformer", "coins", "jumping", "gdevelop"]
+  "slug": "vaid",
+  "pitch": "Move forward with W and turn with A and D. A js13kGames 2021 entry that builds its level with a modified world generator.",
+  "tags": [
+   "3d",
+   "exploration",
+   "procedural"
+  ]
  },
  {
-  "slug": "afterlife",
-  "pitch": "No description from the author yet.",
-  "tags": []
+  "slug": "vegananagame",
+  "pitch": "Run and jump as a vegan banana, eating fruit to raise your score. Purple mushrooms poison you and every missed fruit costs points.",
+  "tags": [
+   "platformer",
+   "banana",
+   "fruit",
+   "score",
+   "mobile"
+  ]
  },
  {
-  "slug": "asdf",
-  "pitch": "Repeat the growing sequence of four keys, like the Simon toy from 1978. The whole game is played on the keyboard, with no clicking needed.",
-  "tags": ["memory", "simon", "keyboard", "sequence"]
+  "slug": "yknytt",
+  "pitch": "Explore levels made for Knytt Stories in an open source rebuild of the game. Jump and climb your way through, in the browser or as a download.",
+  "tags": [
+   "knytt",
+   "platformer",
+   "exploration"
+  ]
  },
  {
-  "slug": "atasteoftheirownmedicine-gameoff2022",
-  "pitch": "Fight back against enemies while you carry no weapon of your own. A Unity entry for Game Off 2022, played from its itch page.",
-  "tags": ["shooter", "defence", "unarmed", "unity"],
-  "description": "Fight back against enemies while you carry no weapon of your own. The game was made in Unity for Game Off 2022 and runs from its itch page."
+  "slug": "youre-the-os",
+  "pitch": "Manage processes, memory and I/O as the operating system of a computer. Leave a process idle too long and the impatient user reboots you.",
+  "tags": [
+   "puzzle",
+   "systems",
+   "processes",
+   "operating-system"
+  ]
  },
  {
-  "slug": "bee-kind",
-  "pitch": "Guard the hives as BeeKeeper Bunny, collecting pollen and shooting honey at the blue ZomBees. When a hive fills with honey, a new bee is born.",
-  "tags": ["bee", "defence", "honey", "garden"]
+  "slug": "zigzagoon-overdrive-tower-defense",
+  "pitch": "Build towers and hold the line against waves of enemies. A js13kGames 2021 tower defence entry by Alexey Kalmakov.",
+  "tags": [
+   "tower-defence",
+   "strategy",
+   "waves"
+  ]
  },
  {
-  "slug": "bird-commander-2",
-  "pitch": "No description from the author yet.",
-  "tags": []
+  "slug": "a0a",
+  "pitch": "An arena shooter drawn from above, with a gun and a dash. A js13kGames 2020 entry that fits in a few kilobytes.",
+  "tags": [
+   "arena",
+   "shooter",
+   "top-down",
+   "dash"
+  ]
  },
  {
-  "slug": "bit-butcher",
-  "pitch": "Wander a strange world of animals as the only one who knows how to use tools, and butcher your way through. Finishing every achievement wins.",
-  "tags": ["top-down", "survival", "animals", "achievements"]
+  "slug": "adoom",
+  "pitch": "Walk the streets of Amsterdam with a gun in a WebGL clone of Amsterdoom. The levels follow the original Davilex shooter.",
+  "tags": [
+   "fps",
+   "webgl",
+   "remake",
+   "shooter",
+   "amsterdam"
+  ]
  },
  {
-  "slug": "blockquest-remake",
-  "pitch": "Play a C++ remake of the BlockQuest flash game, with its art taken straight from the original SWF. Builds run in the browser.",
-  "tags": ["dungeon", "remake", "c-plus-plus", "pixel"]
+  "slug": "and-then-it-was-gone",
+  "pitch": "Jump across platforms that crumble behind you and reach the pillars that hold. A 2D platformer with two levels and a short outro.",
+  "tags": [
+   "platformer",
+   "jumping",
+   "checkpoints",
+   "404"
+  ],
+  "description": "A js13kGames 2020 entry on the theme 404. The ground you touch crumbles behind you, and only the sturdy pillars are safe to return to."
  },
  {
-  "slug": "breakout-game",
-  "pitch": "Clear a wall of numbered blocks by bouncing the ball into them, one hit off each time. The paddle follows your mouse and each game gives three lives.",
-  "tags": ["breakout", "arcade", "bricks", "mouse"]
+  "slug": "another-day-at-the-website-factory",
+  "pitch": "Run and jump through a factory that builds web pages, past HTML crates and robot workers. A js13kGames 2020 platformer.",
+  "tags": [
+   "platformer",
+   "factory",
+   "robots",
+   "404"
+  ]
  },
  {
-  "slug": "burger-burner-deluxe",
-  "pitch": "Avoid the fires spreading across a top-down kitchen for as long as you can. A remake of an older game by the same author, with a best score to beat.",
-  "tags": ["dodging", "fire", "kitchen", "arcade"]
+  "slug": "area-404-signal-not-found",
+  "pitch": "Walk through a dark room and find the signal. A js13kGames 2020 entry built with three.js and made with WebXR in mind.",
+  "tags": [
+   "exploration",
+   "signal",
+   "three.js",
+   "webxr"
+  ]
  },
  {
-  "slug": "caviardeul",
-  "pitch": "Guess the words of a hidden French Wikipedia article, one word at a time. Every guess reveals its matches, and a new article arrives each day.",
-  "tags": ["words", "guessing", "french", "daily"]
+  "slug": "big2small",
+  "pitch": "Shrink and grow your way through puzzles on a top-down adventure map. A homebrew Game Boy and Game Boy Color game, played here in an emulator.",
+  "tags": [
+   "puzzle",
+   "gameboy",
+   "homebrew",
+   "adventure"
+  ]
  },
  {
-  "slug": "cooking-for-skully",
-  "pitch": "No description from the author yet.",
-  "tags": []
+  "slug": "bolos-the-dog",
+  "pitch": "Guide Bolos the dog across a green field and get to the far edge. A js13kGames 2020 entry by Artur Augusto.",
+  "tags": [
+   "dog",
+   "field",
+   "arcade"
+  ]
  },
  {
-  "slug": "cut-the-string",
-  "pitch": "Steer a catheter through a narrow blood vessel without touching the wall. A serious game built to show the difficulties of minimally invasive surgery.",
-  "tags": ["surgery", "medical", "simulation", "skill"]
+  "slug": "bubbleverse",
+  "pitch": "Grow bubbles in a tiny universe, collect them for cash and buy upgrades. An incremental game still in development, with a small galaxy to fill.",
+  "tags": [
+   "incremental",
+   "idle",
+   "bubbles",
+   "space"
+  ],
+  "description": "Bubbleverse grows bubbles in a tiny universe for you to collect and sell. The cash buys upgrades, and the author plans to take it further into idle game ground."
  },
  {
-  "slug": "dante",
-  "pitch": "No description from the author yet.",
-  "tags": []
+  "slug": "cardice",
+  "pitch": "A roguelike deck building game made for js13kGames 2020 by Jonathan Vallet. Open source, and small enough to fit in thirteen kilobytes.",
+  "tags": [
+   "roguelike",
+   "deck-building",
+   "cards"
+  ]
  },
  {
-  "slug": "dead-again",
-  "pitch": "Hold off waves of zombies, vampires and ghosts with a mouse-aimed weapon. Enemies get stronger the longer you live, and touch controls are there too.",
-  "tags": ["survival", "zombies", "shooter", "waves"],
-  "description": "Hold off waves of zombies, vampires and ghosts with a mouse-aimed weapon. The enemies get stronger the longer you last, and the game also runs on a phone with two thumb sticks."
+  "slug": "dark-light",
+  "pitch": "Venture into a dark dungeon with a lamp to rescue your captured lover. Four generated floors of stealth survival, with shops and upgrades to find.",
+  "tags": [
+   "roguelike",
+   "stealth",
+   "dungeon",
+   "third-person",
+   "survival"
+  ],
+  "description": "A stealth dungeon crawler made in plain JavaScript for js13kGames 2020. You carry a lamp through four generated floors of enemies, hidden shops and upgrades to rescue your lover."
  },
  {
-  "slug": "deadly-affection",
-  "pitch": "Rotate pipes and tiles to aim a death beam from the Necromancer to the Fairy. Hearts along the route add a bonus, and NEAR unlocks extra levels.",
-  "tags": ["puzzle", "pipes", "necromancer", "blockchain"]
+  "slug": "darkstone",
+  "pitch": "Play Darkstone in the browser through a WebGL reimplementation of the action role-playing game. The author keeps a live build on GitHub Pages.",
+  "tags": [
+   "rpg",
+   "webgl",
+   "dungeon",
+   "remake"
+  ]
  },
  {
-  "slug": "death-tournament",
-  "pitch": "Command squads of small units across a dark grid and take the field. A compact real-time strategy game fought square by square.",
-  "tags": ["rts", "units", "grid", "tactics"]
+  "slug": "dewdrop-farm",
+  "pitch": "Buy seeds, till the soil, water the crops and sell the harvest for profit. Seasons pass, tools improve and a cow needs feeding on your farm.",
+  "tags": [
+   "farming",
+   "economy",
+   "seasons",
+   "animals"
+  ],
+  "description": "A farm game built for js13kGames 2020. Buy seeds, till and water the plots, harvest and sell, then spend the profit on tools, a cow and a bigger farm."
  }
 ]

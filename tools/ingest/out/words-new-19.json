@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "deathclick",
+  "pitch": "Click the circles that show a heart to keep your life and build up points. A skull costs you a life, so stay alive as long as you can.",
+  "tags": ["reaction", "clicking", "score", "arcade"]
+ },
+ {
+  "slug": "deaths-apprentice",
+  "pitch": "Crawl through a dark first-person dungeon as Death's apprentice. The repository also carries a level editor for making your own rooms.",
+  "tags": ["first-person", "dungeon", "dark", "level-editor"]
+ },
+ {
+  "slug": "deserter",
+  "pitch": "Run back home as a soldier and ride the recoil of your gun to dodge bullets and bombs. You can shoot the bombs, though it rarely helps.",
+  "tags": ["shooter", "recoil", "soldier", "dodging"],
+  "description": "A js13kGames 2019 entry by @urhprimozic. A soldier runs home, dodging bullets and bombs by riding the recoil of his own gun, with the mouse to aim and a tap on a phone screen to fire."
+ },
+ {
+  "slug": "doctor-strange",
+  "pitch": "Fight through five levels as five versions of Doctor Strange, from Defender to Zombie. A GDevelop platformer that also installs on desktop and Android.",
+  "tags": ["platformer", "superhero", "levels", "gdevelop"]
+ },
+ {
+  "slug": "dodging-fish",
+  "pitch": "Tap to swim and keep a small fish clear of spikes that slide along the walls. Collect the roe as you go and last as long as you can.",
+  "tags": ["arcade", "one-button", "fish", "reaction"]
+ },
+ {
+  "slug": "dodos-escaping-from-extinction",
+  "pitch": "Lead a flock of dodos across the platforms to the exit before the timer runs out. A level loads from the page address, so you can build and share your own.",
+  "tags": ["puzzle", "dodos", "timer", "levels"]
+ },
+ {
+  "slug": "dont-die-to-ghosts",
+  "pitch": "Munch every dot in the maze while the ghosts hunt you, in a side view take on Pac-Man. Clear each level to push your best score higher.",
+  "tags": ["maze", "ghosts", "dots", "arcade"]
+ },
+ {
+  "slug": "elephant",
+  "pitch": "A small PICO-8 puzzle game written in Lua for the GitHub Game Off 2022 jam. Two people built it on their first try with the engine.",
+  "tags": ["puzzle", "pico-8", "lua", "pixel"]
+ },
+ {
+  "slug": "energy-drink",
+  "pitch": "Play a virus that wakes up in a spilled energy drink and has to reach the outside world. Dodge the security measures and take help from friends.",
+  "tags": ["adventure", "virus", "story", "hacker"]
+ },
+ {
+  "slug": "escape-from-death-hole",
+  "pitch": "Fall into the catacombs under a medieval city and find the key out of each of the ten levels. Ghosts turn you into one of them, so use the powerups.",
+  "tags": ["dungeon", "zombies", "keys", "levels", "pixel"]
+ },
+ {
+  "slug": "escape-or-die",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fall-down",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fill-in-4",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fireball-minigame",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "flamesimpleplatformer",
+  "pitch": "Run, jump and fight across side-scrolling levels, collecting coins and watching the health bar. A small platformer built with the Flame engine for Flutter.",
+  "tags": ["platformer", "flutter", "flame", "coins"]
+ },
+ {
+  "slug": "flappybrid",
+  "pitch": "Tap to keep the bird flying through the gaps between green pipes. A Flappy Bird clone the author wrote to work out how the logic goes.",
+  "tags": ["flappy-bird", "one-button", "clone", "arcade"]
+ },
+ {
+  "slug": "floor-thirteen",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fps2",
+  "pitch": "Play a first-person shooter in the browser that uses plain JavaScript and no engine. It adds more customisation than the first FPS and runs lighter.",
+  "tags": ["fps", "multiplayer", "arena", "no-engine"]
+ },
+ {
+  "slug": "guessergame",
+  "pitch": "Guess the five-letter word and watch the letters you placed change colour. Your score stays in the browser between visits.",
+  "tags": ["word", "guessing", "wordle-like", "localstorage"]
+ },
+ {
+  "slug": "hangman",
+  "pitch": "Guess letters to fill in a hidden word before the hangman is drawn piece by piece. One letter starts revealed to give you a way in.",
+  "tags": ["hangman", "word", "guessing", "keyboard"]
+ },
+ {
+  "slug": "hels-trial",
+  "pitch": "Clear a turn-based trial in Niflheim as a warrior's soul hoping for Valhalla. Pick tiles with the mouse, choose one of three attacks and end your turn.",
+  "tags": ["turn-based", "norse", "dungeon", "tactical"]
+ },
+ {
+  "slug": "hexapipes",
+  "pitch": "Rotate tiles on a hexagonal grid until every pair of coloured ends is joined and no space is left. Several grid sizes are on offer.",
+  "tags": ["puzzle", "hexagonal", "pipes", "rotation"]
+ },
+ {
+  "slug": "infernal-sigil",
+  "pitch": "Explore the underworld as a demon king stripped of his powers and win them back. A mini Metroidvania squeezed into thirteen kilobytes.",
+  "tags": ["metroidvania", "exploration", "platformer", "underworld", "open source"]
+ },
+ {
+  "slug": "invaders",
+  "pitch": "Shoot down waves of spaceships that close in on you, with laser pulses and a score to beat. An arcade shooter inspired by Space Invaders but not a copy.",
+  "tags": ["shooter", "arcade", "space", "waves"]
+ },
+ {
+  "slug": "javascript-aces-up-solitaire",
+  "pitch": "Drag cards to clear each suit down to its ace, then press D to deal a new hand. A patience game drawn in JavaScript and CSS with no images at all.",
+  "tags": ["solitaire", "cards", "drag-and-drop", "patience"]
+ }
+]

@@ -1,0 +1,475 @@
+[
+ {
+  "slug": "deathclick",
+  "title": "deathclick",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "deathclick is a 13 kB js13kGames 2022 entry by @rntcursos.",
+  "description": "A 13 kB js13kGames 2022 entry by @rntcursos. It opens on a menu; press the start control to play.",
+  "pageTitle": "DeathClick - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "deathclick Hello and welcome to my game page:  Instructions:  • Click on the circles with the heart icon so you can keep your life and continue to accumulate points But if you click on the circles with a skull, you will lose your life and thus die. Try to stay alive as long as possible and have fun. good game."
+ },
+ {
+  "slug": "deaths-apprentice",
+  "title": "Death's Apprentice",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "dungeon",
+   "dark",
+   "first-person",
+   "js13k"
+  ],
+  "pitch": "Sneak through a dark dungeon as Death's apprentice.",
+  "description": "A js13kGames 2022 entry by @DerBenniBanni. A dark first-person dungeon with a small figure and a hint line.",
+  "pageTitle": "Death&#39;s Apprentice - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "js13k 2022 deaths apprentice JS13kgames entry for 2022 • The game is located in the src-folder. It can be startet without a webserver, just open the index.html in your browser. • The level-editor in the folder \"leveleditor\" needs some kind of webserver to run, as it uses js-modules, i.e. any \"live-preview\"-server in vs-code."
+ },
+ {
+  "slug": "deserter",
+  "title": "deserter",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "Apache-2.0",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "deserter is a 13 kB js13kGames 2022 entry by @urhprimozic.",
+  "description": "A 13 kB js13kGames 2022 entry by @urhprimozic. It opens on a menu; press the start control to play.",
+  "pageTitle": "Deserter - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "enchanced readme cooming soon.  • Deserter • Deserter is a simple browser game made for js13k 2019 competition. Playable on browser and phone.  More about js13k • Free version • Gameplay • You play as an soilder running back home. You can dodge bullets and bombs by the recoil, created when shooting your gun. You can also try to shoot bombs, but it is rather uneffective.  Use you mouse to aim, and left click to shoot. On phone, shoot by tapping the srceen.  • Coil subscribers Coil mode Being [Coil] subscriber enables hidden gamemode with techno background and automatic-canon instead of your slow gun. Makes the game more interesting. (!Contains flashy images!) • Story • In the beginning of september, my friend told me about js13k competition. This was my excuse to learn JavaScript and first published game.  • Theme Theme in 2019 jam was black. My take on that is the idea about returning ba"
+ },
+ {
+  "slug": "doctor-strange",
+  "title": "Doctor Strange",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "liluo",
+   "mini",
+   "fighting",
+   "browser"
+  ],
+  "pitch": "Play a tiny Doctor Strange figure and fight monsters across levels.",
+  "description": "A small platformer starring a Doctor Strange mini figure, made with Liluo and playable in the browser.",
+  "pageTitle": "Doctor Strange : The Game | Play on gd.games",
+  "metaDesc": "A Doctor Strange platformer game with 5 Levels where you fight monsters as,\n- Doctor Strange\n- Defender Strange\n- Sinister Strange\n- Supreme Strange\n- Zombie Doctor Strange\n\nDoctor Strange assets from PeteBits25. share this game with your friends too. this may have some problems with mobile version.",
+  "readme": "Doctor Strange : The Game  •       • - This is a Doctor Strange variants based platformer game made in GDevelop. - This game have 5 levels where you fight monsters as,  - Doctor Strange  - Defender Strange  - Sinister Strange  - Supreme Strange  - Zombie Doctor Strange - Doctor Strange character assets from PeteBits25. - This game be played online same as installing it on your computer. Online version can be played on mobile too. • Released Setups 📦 - [x] windows exe file - [x] Mac archieved file - [x] Linux AppImage  - [x] Android APK  • Running online - Play on Liluo.io or play the game hosted with gh pages. I suggest you to play this game on liluo.io for better experience. you may experience some issues with mobile version. • Installing and Running 📥 - download Doctor Strange x64 windows.exe to install this game on windows (you need a 64 bit pc to run this game)  - After downloading"
+ },
+ {
+  "slug": "dodging-fish",
+  "title": "Dodging Fish",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "one-button",
+   "phaser",
+   "fish"
+  ],
+  "pitch": "Tap to keep the fish swimming and dodge the spikes.",
+  "description": "A Phaser arcade game: tap to swim and stay clear of the spikes for as long as you can.",
+  "pageTitle": "Dodging Fish",
+  "metaDesc": "You need to avoid obstacles, keeping the little fish alive.",
+  "readme": "•  Dodging Fish  •    You need to avoid obstacles, keeping the little fish alive!    Explore Official Website »    •   • Dodging Fish • An arcade game designed for precision and reaction. • The fish is in an enclosed space, with fixed spikes on the bottom and top, and their location on the walls is constantly changing. Use the tap to control the movement of our fish. And see how long you can last in this mode. • In addition, there are fish roe that need to be collected on the level, which adds additional complexity to the gameplay. The game has minimalistic graphics and an extremely challenging gameplay process, which will appeal to people who like challenge and difficulty. •   •   • 🔨 Built with - Phaser3 - Game engine - Vite - Generation tool - PWA - Cross-platform game - i18next - Translate game - Turborepo - Build system - React/Next - Front-end framework for website - TypeScript an"
+ },
+ {
+  "slug": "dodos-escaping-from-extinction",
+  "title": "Dodos Escaping from Extinction",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "timed",
+   "rescue",
+   "platform",
+   "animals"
+  ],
+  "pitch": "Guide dodos to safety before the timer ends.",
+  "description": "A timed rescue game on a green field with platforms and a saved-and-retry counter.",
+  "pageTitle": "Dodos — Escaping from Extinction - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "Dodos — Escaping from Extinction ================================ • A WebGame created to the http://js13kgames.com • You can try it now here: http://js13kgames.com/entries/dodos-escaping-from-extinction • User defined Levels ------------------- • You can create new levels to play adding parameters to the page URL, like this: http://js13kgames.com/games/dodos-escaping-from-extinction/index.html?level=30,5,-50,100 water,500,-10,300,100 exit,650,350,120&name=Try%20it&time=600 • Level parameters •  level - The only mandatory parameter to play your level. That will configure the game area.  The level separates the stage things by pipes ( ). The only two mandatory are the first (dodos config) and an exit .  The dodos config are expressed as: num-of-dodos,minimum-to-save,enter-x,enter-y .  All things are expressed as: type-name,x,y,width,height , except to the exit where width,height are replac"
+ },
+ {
+  "slug": "dont-die-to-ghosts",
+  "title": "dont-die-to-ghosts",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "dont-die-to-ghosts is a 13 kB js13kGames 2022 entry by @Antix-Development.",
+  "description": "A 13 kB js13kGames 2022 entry by @Antix-Development. It opens on a menu; press the start control to play.",
+  "pageTitle": "Don&#39;t Die To Ghosts - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "• Dont Die To Ghosts •   •   • Don't Die To Ghosts is my second submission for the 2022 js13kGames competition, where over a one month period you create a game based on a theme (death for 2022) and then you cram your entire game (code and assets) into a 13Kb zip file and submit it. • You can play Don't Die To Ghosts on its js13k competition page, or download index.html from this repository and open it in your web browser. •   • Introduction • Don't Die To Ghosts is a 2 dimensional side view game inspired by the classic arcade game Pac-Man, written in JavaScript, HTML, and CSS. • The game loosely fits in with the 2022 js13k theme of death in so much as the player will die if they are munched by a ghost. •   • Gameplay • The aim of Don't Die To Ghosts is to complete successive levels (to beat the best score) by munching all the dots (244 of them), munching the bonus fruit (nom nom), and tr"
+ },
+ {
+  "slug": "elephant",
+  "title": "Elephant in the Room",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "pico-8",
+   "puzzle",
+   "jam",
+   "short"
+  ],
+  "pitch": "Solve a small PICO-8 puzzle about what nobody mentions.",
+  "description": "A tiny puzzle game made in PICO-8 for the GitHub Game Off 2022 jam. Short, hand-made and built around one idea.",
+  "pageTitle": "Elephant in the Room by Zahkros, ekaktusz",
+  "metaDesc": "A cute little puzzle game for the GameOff 2022 gamejam.",
+  "readme": "Elephant In The Room     • Small puzzle game created in PICO-8 for Github Game Off 2022.  • This was our the first time with a game jam and with PICO-8 as well. It's written entirely in Lua. Feel free to use our code to your project. • Screenshots        .png)  .png)"
+ },
+ {
+  "slug": "energy-drink",
+  "title": "Energy Drink",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "maze",
+   "collect",
+   "insects",
+   "arcade"
+  ],
+  "pitch": "Steer through a pipe maze and collect the letters that float in it.",
+  "description": "A dot-maze game with insects and letter pickups on a pipe-grid level.",
+  "pageTitle": "Energy Drink - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "energydrinkz13k • Game for js13kcontest • This is a RPG-Run in 13,312 bytes code in Vainilla JavasScript.  • A hacker develops a virus to destroy her company's network after being unfairly fired. She falls asleep after 2 days working non-stop and spills her favourite Energy Drink, which slips in the machine and makes you - the virus - conscient. While using the help of some friends and avoiding the security measures, you must get to the outside world to destroy all communications before the computer dies. • Enjoy It!"
+ },
+ {
+  "slug": "escape-from-death-hole",
+  "title": "Escape from Death Hole",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "escape",
+   "js13k",
+   "arcade",
+   "pixel"
+  ],
+  "pitch": "Get out of a hole that wants to keep you.",
+  "description": "A js13kGames 2022 entry by Santi Herranz, played in the browser and fitted into thirteen kilobytes.",
+  "pageTitle": "Escape from Death Hole | js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Escape from Death Hole • Repository for my submit in js13kgames 2022 competition themed \"Death\" • The game • The player falls down a sewer and needs your help to escape from the dark catacombs of the rich medieval city. • The news of the week is that an accident has occurred underground in the city and some tourists have been trapped. • Avoid un DEATH , if they catch you you will transform into one of them • There are 10 levels to beat and you have to find the key to unlock the mechanism to level up and finally get out. • Controls • - Use WASD or arrow keys to move player - Espace or mouse click to action - Enter to start or retry • Share your Speedrun • Powerups: - Glasses make you see in the dark - Navigator with zombie radar - GrowUp make you immune to zombie bites • Coil members can change player color and get extra powerups • Thumbnail Art DALL-E (https://labs.openai.com) • \"a green"
+ },
+ {
+  "slug": "escape-or-die",
+  "title": "escape-or-die",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "escape-or-die is a 13 kB js13kGames 2022 entry by @hjplumtree and @ryusiin.",
+  "description": "A 13 kB js13kGames 2022 entry by @hjplumtree and @ryusiin. It opens on a menu; press the start control to play.",
+  "pageTitle": "Escape or Die - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "HandI 2022 • To get started •  git clone https://github.com/HAndIBrothers/Handi2022.git  •  cd handi2022  •  npm install  •  npm run dev  • http://localhost:8080/ • Development mode •  npm run dev  • Build •  npm run build  • Check file size(under 13kb) • Use after build  npm run check-file-size  •"
+ },
+ {
+  "slug": "fall-down",
+  "title": "Fall Down",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "arcade",
+   "score",
+   "fast",
+   "js13k"
+  ],
+  "pitch": "Keep the meter up as the score climbs.",
+  "description": "A js13kGames 2022 entry by @WMAR-9. Bars, a score counter and a meter fill the screen.",
+  "pageTitle": "Fall-down - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "2022-js13kgame Fall down • Credits & Thanks Frank Force and Keith Clark for their tiny sound & music players, ZzFX and ZzFX Music respectively!!!Awesome!"
+ },
+ {
+  "slug": "fill-in-4",
+  "title": "Fill in 4",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "Apache-2.0",
+  "tags": [
+   "blocks",
+   "grid",
+   "logic",
+   "js13k"
+  ],
+  "pitch": "Fill the grid with coloured blocks and press Validate.",
+  "description": "A js13kGames entry by @ringanta. A white board with yellow and blue blocks and validate and clear buttons.",
+  "pageTitle": "Fill in 4 - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "JS13KGames ========== • HTML5 and javascript game development competition in just 13 KB"
+ },
+ {
+  "slug": "fireball-minigame",
+  "title": "Fireball Minigame",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "Unlicense",
+  "tags": [
+   "three",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A little game made with Three.js (old student project, 2018)",
+  "description": "A little game made with Three.js (old student project, 2018). Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Fireball - by valsan-azerty-boi",
+  "metaDesc": "Fireball - by valsan-azerty-boi",
+  "readme": "fireball minigame threejs • A little game made with Three.js (old student project, 2018)"
+ },
+ {
+  "slug": "flamesimpleplatformer",
+  "title": "Square Boy",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "flame",
+   "flutter",
+   "2d",
+   "demo"
+  ],
+  "pitch": "Guide a square hero across side-scrolling platform stages.",
+  "description": "A small 2D platformer made with the Flame engine for Flutter, shipped as a playable demo.",
+  "pageTitle": "Square Boy by DevKage",
+  "metaDesc": "Just a square boy doing square things!",
+  "readme": "Flame Simple Platformer • A 2D platformer made using the awesome Flame engine •   • Download/Play • - Itch.io • Build/Run Steps •   • Browse by timeline • - Initial Setup • - Levels using TiledComponent • - Spawn components using Object layer • - Collidable platforms • - Player movement • - Camera movement and level bounds • - Version-up Flame 1.1.0 • - Interactable doors • - Version-up Flame 1.1.1 • - Coins and effects • - Enemy movement and collision • - Hud, score and health • - Version-up Flame 1.2.0 • - Attack enemies • - Adding menus using Overlay • - Sound effects and background music • License • This project is under license from MIT. For more details, see the LICENSE file. • Some assets provided in this repo are not owned by me. For details about their origin, authors and terms of usage, check their individual licenses. •   • Join my Discord if you want to discuss something abou"
+ },
+ {
+  "slug": "flappybrid",
+  "title": "Flappy Brid",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "flappy",
+   "one button",
+   "arcade",
+   "clone"
+  ],
+  "pitch": "Tap to keep the bird flying between the pipes.",
+  "description": "A Flappy Bird clone made for learning. One button, a bird and a row of green pipes that never gets easier.",
+  "pageTitle": "AS੯ames",
+  "metaDesc": "",
+  "readme": "•           • AS੯ames Collection •   • --- •   •   • Purpose •  This game lets you know how logical works in the game. • --- • How to play • 1. Click on green Clone or download button and choose Download ZIP. 2. Find the downloaded zipped file on your pc and extract it. 3. Go to Web-Info folder. Inside you will find a file named index.html . 4. Double click on index.html file and your browser will open (or maybe just a new tab) and the game will start. 5. If for whatever reason your browser does not open, right click on index.html file go down to Open with   and choose your web browser. This will open the browser and launch the game. • Once you are done playing you can close the tab in your browser to quit the game. • --- • Try out Demo:- •  Flappy Brid Demo  •   • Flappy Brid •   •   •  If you have any issues with the game feel free to let me know! •  If you are more interested, check o"
+ },
+ {
+  "slug": "floor-thirteen",
+  "title": "floor-thirteen",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "floor-thirteen is a 13 kB js13kGames 2022 entry by @ooflorent.",
+  "description": "A 13 kB js13kGames 2022 entry by @ooflorent. It opens on a menu; press the start control to play.",
+  "pageTitle": "Floor Thirteen - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "Pixel Wars • A js13kGames competition entry. • Setting up the project •  Pixel Wars is built using Grunt. Before running any task, dependencies must be retrieved using npm . •  npm install • Developping • Two tasks are exposed: • - dev builds debug files. - package ( default ) minifies the game and create the ZIP archive. • Building the game archive • Run grunt to generate the ZIP archive. The archive is located at dist/pixelwars.zip . • License (MIT) •  Copyright (c) 2013 Florent Cailhol •  Permission is hereby granted, free of charge, to any person obtaining a copy  of this software and associated documentation files (the \"Software\"), to deal  in the Software without restriction, including without limitation the rights  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell  copies of the Software, and to permit persons to whom the Software is furnished  to do so, su"
+ },
+ {
+  "slug": "fps2",
+  "title": "FPS2",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "fps",
+   "multiplayer",
+   "javascript",
+   "arena"
+  ],
+  "pitch": "A lightweight multiplayer shooter in plain JavaScript.",
+  "description": "A small multiplayer first-person shooter written in native JavaScript with no engine. Join a match in the browser and shoot it out with other players.",
+  "pageTitle": "FPS2 Multiplayer shooter",
+  "metaDesc": "",
+  "readme": "F-P-S 2  Welcome to FPS2! •  FPS2 is a First-Person-Shooter like the orginal (FPS1). It features a wide variety of customization, in-game experience, and more! Read more to see what the game has.     A big thanks to the 3d modelers for helping create some of the items used in this game. Credits are below. • Ok, it's great. But where do I play it? The game is fully available for everyone to play. The website is hosted with GitHub Pages at:  2 . f p s . w e b r e d i r e c t . o r g  • About Why is FPS 2 better than the original? 1. Performance The original FPS was a fun game with lots of Features & Misc, but when it comes to performance, it's not very good. • FPS 1 - Choppiness: 5/10 - Battery Usage: 9/10 - Data usage: 9/10 • FPS 2 - Choppiness: 2/10 - Battery Usage: 4/10 - Data usage: 3/10 • If you add all of the lists together, times it by 2, then subtract 100 with it, you'll get the to"
+ },
+ {
+  "slug": "guessergame",
+  "title": "Guesser",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "word-game",
+   "wordle-like",
+   "daily",
+   "localstorage"
+  ],
+  "pitch": "Guess the five-letter word in six tries, with your streak kept in the browser.",
+  "description": "A Wordle-style letter-guessing game where each guess colours in the letters you placed correctly. Scores are saved in localStorage.",
+  "pageTitle": "Guesser",
+  "metaDesc": "",
+  "readme": "Guesser Game Guess the 5 letters word, score is saved in LocalStorage. Pure JS. • Demo: - GuesserGame"
+ },
+ {
+  "slug": "hangman",
+  "title": "Hangman",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "word",
+   "hangman",
+   "guessing",
+   "react"
+  ],
+  "pitch": "Guess the hidden word letter by letter before the gallows fill.",
+  "description": "A Hangman word game built in React. Pick letters from the on-screen keyboard, reveal the phrase, and lose after six wrong guesses.",
+  "pageTitle": "Hangman",
+  "metaDesc": "Hangman word game",
+  "readme": "Hangman Hangman is an old school favorite, a word game where the goal is simply to find the missing word or words. • You will be presented with a number of blank spaces representing the missing letters you need to find. • Initially a letter is randomly revealed to help you with the start. • Use the keyboard to guess a letter.   • Every time you guess a letter wrong you loose a life and the hangman begins to appear, piece by piece.   • If your chosen letter exists in the answer, then all places in the answer where that letter appear will be revealed. • You will win the game if you could guess the word with the given number of chances.   • Solve the puzzle before the hangman dies."
+ },
+ {
+  "slug": "hels-trial",
+  "title": "Hel's Trial",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "dungeon",
+   "roguelike",
+   "pixel",
+   "js13k"
+  ],
+  "pitch": "Fight through a dungeon as a small hero.",
+  "description": "A js13kGames 2022 entry by @sebadorn. A dungeon room with a character, enemies and a HUD.",
+  "pageTitle": "Hel&#39;s Trial - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "js13k 2022: Hel's Trial •   • Entry for the js13k competition of 2022.  Theme: DEATH  • Description • Norse goddess Hel presides over Niflheim, the underworld realm where warriors go after death if they did not fall in battle, but died of sickness or old age. One such warrior's soul is granted a chance to ascend to Valhalla after all … if they clear Hel's trial. • A turn-based game. • Controls •  Mouse to select tiles and press buttons  [1]/[2]/[3] to switch between attacks  [E] to end your turn  [Escape] to pause/unpause • Resources •  Game Engine: LittleJS • Best performance in Chromium-based browsers."
+ },
+ {
+  "slug": "hexapipes",
+  "title": "Hexapipes",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "hexagonal",
+   "logic",
+   "browser"
+  ],
+  "pitch": "Lay hexagonal pipes to join every pair of coloured ends.",
+  "description": "A hexagonal take on the pipe-connection puzzle: rotate tiles until every matching pair of terminals is linked and the board is full.",
+  "pageTitle": "5x5\n\t\tHexagonal  Pipes Puzzle",
+  "metaDesc": "Rotate tiles to connect all the pipes into a single network.",
+  "readme": "Hexapipes • This is a site for playing pipes puzzles on various grids. • Made with Svelte Kit, currently deployed at hexapipes.vercel.app. •"
+ },
+ {
+  "slug": "infernal-sigil",
+  "title": "Infernal Sigil",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play Infernal Sigil in your browser, straight from its open-source repository.",
+  "description": "Play Infernal Sigil in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Infernal Throne",
+  "metaDesc": "",
+  "readme": "🔥👑 Infernal Throne 👑🔥 Play it online NOW - INFERNAL THRONE is a mini Metroidvania compressed in to 13kb. - https://arikwex.github.io/infernal-sigil/ •   • The Story Your seat on the Infernal Throne has been overruled. The Demon King has banished  you to the depths of Hell and stripped you of your infernal Aspects. Navigate the Underworld and its dangers while searching for a way to regain your strength. The Throne awaits you... • Controls Keyboard Option 1:   • Keyboard Option 2 (post-JS13k):   • Gamepad (post-JS13k):   • Development   The build tools will always output: - index.html (The single html file you can open in browser to play) - build.zip (The zipped html file which should be under 13,312 bytes when using npm run build )"
+ },
+ {
+  "slug": "invaders",
+  "title": "Andromeda Invaders",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "shooter",
+   "arcade",
+   "classic"
+  ],
+  "pitch": "A modern take on Space Invaders.",
+  "description": "Shoot waves of invaders while they close in. Written in plain JavaScript, with a score to beat.",
+  "pageTitle": "Andromeda Invaders",
+  "metaDesc": "",
+  "readme": "Andromeda Invaders ================== • [Andromeda Invaders][PLAY1] is a 1980s-arcade-style game that runs in a modern web browser. This game is inspired by Space Invaders, the 1978 arcade game developed by Tomohiro Nishikado. However, the game characters, gameplay and some technical aspects of this game are very different from those of Space Invaders. • [![A player emitting laser pulse and ten spaceships hovering][IMG]][PLAY1] •  [PLAY NOW!][PLAY1]    • Contents -------- •  Play  Keys  Technical Details  Gameplay  Autoplay  Why?  Licence  Support  More • Play ---- • The current stable version of the game is available at the following links: •  [susam.net/invaders.html][PLAY1]  [susam.github.io/invaders.html][PLAY2]  [susam.codeberg.page/invaders.html][PLAY3]       • There is rudimentary support for playing this game on small screens and touchscreens using the buttons provided below the "
+ },
+ {
+  "slug": "javascript-aces-up-solitaire",
+  "title": "Aces Up Solitaire",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "cards",
+   "solitaire",
+   "patience",
+   "vanilla"
+  ],
+  "pitch": "Clear the four suits down to the aces in this patience variant.",
+  "description": "A full game of Aces Up Solitaire in JavaScript and CSS, with no images at all.",
+  "pageTitle": "Javascript Aces Up Solitaire",
+  "metaDesc": "Complete and Playable Javascript Aces Up Solitaire. No images, just pure vanilla. Free game to play, free to download, free to recycle.",
+  "readme": "Javascript Aces Up Solitaire • Demo The game can be demoed on CodePen by clicking here • Or it can be played on GitHub by clicking here • Installation •  No installation  • Just open the index file in your browser to play. • Controls • Drag and drop to move cards. • Press D to deal a new hand • Screenshots •"
+ }
+]

@@ -1,0 +1,474 @@
+[
+ {
+  "slug": "javascript-clock-patience-solitaire",
+  "title": "Clock Patience",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "cards",
+   "solitaire",
+   "patience",
+   "clock"
+  ],
+  "pitch": "Lay cards round the clock face and hope the last one is a king.",
+  "description": "Clock Patience solitaire built with vanilla JavaScript and CSS, with no images.",
+  "pageTitle": "Javascript Clock Patience Solitaire",
+  "metaDesc": "Complete and Playable Javascript Clock Patience Solitaire. No images, just pure vanilla. Free game to play, free to download, free to recycle.",
+  "readme": "Javascript Clock Patience Solitaire • Demo The game can be demoed on CodePen by clicking here • Or it can be played on GitHub by clicking here • Installation •  No installation  • Just open the index file in your browser to play. • Controls • Drag and drop to move cards. • Press D to deal a new hand • Screenshots •"
+ },
+ {
+  "slug": "javascript-golf-solitaire",
+  "title": "Golf Solitaire",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "cards",
+   "solitaire",
+   "golf",
+   "vanilla"
+  ],
+  "pitch": "Clear the table by playing cards one rank above or below.",
+  "description": "Golf Solitaire written in plain JavaScript and CSS, with no images.",
+  "pageTitle": "Javascript Golf Solitaire",
+  "metaDesc": "Golf Solitaire",
+  "readme": "Javascript Golf Solitaire • Demo The game can be demoed on CodePen by clicking here • Or it can be played on GitHub by clicking here • Installation •  No installation  • Just open the index file in your browser to play. • Controls • Drag and drop to move cards. • Press D to deal a new hand • Screenshots •"
+ },
+ {
+  "slug": "javascript-solitaire",
+  "title": "Solitaire",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "cards",
+   "solitaire",
+   "classic",
+   "vanilla"
+  ],
+  "pitch": "The classic single-player card game, built to play in the tab.",
+  "description": "A solitaire game in JavaScript and CSS with drawn cards and no image files.",
+  "pageTitle": "Javascript Klondike Solitaire",
+  "metaDesc": "Complete and Playable Javascript Klondike Solitaire. No images, just pure vanilla. Free game to play, free to download, free to recycle.",
+  "readme": "Javascript Solitaire • Demo The game can be demoed on CodePen by clicking here • Or it can be played on GitHub by clicking here • Installation •  No installation  • Just open the index file in your browser to play. • Controls • Drag and drop to move cards. • Press D to deal a new hand • Screenshots •"
+ },
+ {
+  "slug": "js13k-2022-death",
+  "title": "JS13K 2022: Death",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "small",
+   "arcade"
+  ],
+  "pitch": "A tiny game on the 2022 theme, death.",
+  "description": "A js13kGames 2022 competition entry built to the thirteen kilobyte limit, placed thirty-eighth of 151.",
+  "pageTitle": "Hel's Trial – js13k 2022",
+  "metaDesc": "",
+  "readme": "js13k 2022: Hel's Trial •   • Entry for the js13k competition of 2022.  Theme: DEATH  • Description • Norse goddess Hel presides over Niflheim, the underworld realm where warriors go after death if they did not fall in battle, but died of sickness or old age. One such warrior's soul is granted a chance to ascend to Valhalla after all … if they clear Hel's trial. • A turn-based game. • Controls •  Mouse to select tiles and press buttons  [1]/[2]/[3] to switch between attacks  [E] to end your turn  [Escape] to pause/unpause • Resources •  Game Engine: LittleJS • Best performance in Chromium-based browsers."
+ },
+ {
+  "slug": "js13k-death",
+  "title": "Death Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "death",
+   "arcade",
+   "small"
+  ],
+  "pitch": "A thirteen kilobyte game about dying.",
+  "description": "A js13kGames 2022 entry on the theme of death, built to the competition size limit.",
+  "pageTitle": "Death Game | js13kGames 2022",
+  "metaDesc": "",
+  "readme": "JS13k 2022 Death A platform shooter where you clear randomly generated stages of increasing length & difficulty. • Can be played with Keyboard, Gamepad or Touchscreen. • Controls Keyboard - Move Left & Right: Left/Right arrows or A/D - Jump: Up arrow or W - Shoot: X or J  - Reload: Z or K or R  GamePad - Move Left & Right: Left/Right or Left Stick - Jump: Up or A - Shoot: Triggers or B - Reload: X or Y • Building requirements: - Haxe - 7-zip - npm  - svgo  - uglifyjs  - roadroller  - html-minifier"
+ },
+ {
+  "slug": "junojs",
+  "title": "JunoJS",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "shooter",
+   "blocks",
+   "jam"
+  ],
+  "pitch": "Fly through a field of white blocks and survive the space run.",
+  "description": "A js13kGames entry by seemerlin: a dark space game with white obstacles and a dotted flight line.",
+  "pageTitle": "JunoJS - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "JunoJs ====== • This game was developed for the js13kGames competition (http://js13kgames.com/). • Short game description • Another arcade space tube shooter. • Controls: When playing on desktop computer, use mouse to move your ship left and right. When playing on mobile device, touch the left / right side of the screen. • Have fun!"
+ },
+ {
+  "slug": "life-and-death",
+  "title": "life-and-death",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "ISC",
+  "tags": [
+   "puzzle",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Will you survive or just let yourself go with the flow!",
+  "description": "Will you survive or just let yourself go with the flow!. js13kGames 2022, by aydinugur. Open source under ISC.",
+  "pageTitle": "life-and-death - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "life-and-death • Will you survive or just let yourself go with the flow! • Press start and use arrow keys, w d or swipe gesture to move yourself. • Enjoy!"
+ },
+ {
+  "slug": "mavi",
+  "title": "Mavi",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Rhythm avoidance game, try to avoid cylinders",
+  "description": "Rhythm avoidance game, try to avoid cylinders. js13kGames 2022, by Emre Guneyler. Open source under MIT.",
+  "pageTitle": "Mavi - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "• Mavi • Rhythm avoidance game, try to avoid cylinders. Launch bullets periodically that will home nearby cylinders. If there is no nearby cylinder they will orbit around you. 13 bullets orbiting around you will kill you. Launch 8 bullets at once if you hold LMB. Launch yellow attack if you release the LMB on the beat.  final • References • 2D SDF https://iquilezles.org/articles/distfunctions2d/. • Inspiration https://twitter.com/foolsroom/status/1549258048358735873?s=20&t=VG23APwNOHNPjOcgc Qwrg • Sound https://eguneys.github.io/vsound/ • Tween Snippet https://gist.github.com/eguneys/8ca56803e01fadb28a2045931f83293d • Shader minifier rollup plugin https://github.com/SalvatorePreviti/spglsl/tree/master/project/packages/spglsl. • TODO • Growing path • Generative Art Randomness https://www.amygoodchild.com/blog/what-is-generative-art https://tylerxhobbs.com/essays/2018/tips-to-improve-your-"
+ },
+ {
+  "slug": "meh-mory",
+  "title": "Meh-mory",
+  "genre": "Puzzle",
+  "players": "multi",
+  "year": 2022,
+  "licence": "CC0-1.0",
+  "tags": [
+   "memory",
+   "cards",
+   "matching",
+   "unity"
+  ],
+  "pitch": "Flip cards and match the pairs before the run ends.",
+  "description": "A small memory match game with two players, built in Unity and exported to WebGL.",
+  "pageTitle": "Unity WebGL Player | Meh-mory",
+  "metaDesc": "",
+  "readme": "Meh-mory Unity memory match two proof-of-concept. • WebGL demo https://johanforngren.github.io/Meh-mory/WebGL/ • Credits  Background image by NASA https://commons.wikimedia.org/wiki/File:Center of the Milky Way Galaxy IV %E2%80%93 Composite.jpg  Rainbow star animation by Loel https://opengameart.org/content/life-heart-and-rainbow-star-gifs  SVGs from https://publicdomainvectors.org/  Music by Written by Alexander Nakarada https://freepd.com/electronic.php  Click sound by elfstonepress https://freesound.org/people/elfstonepress/sounds/571119/  Kalimba sound by Tetoszka https://freesound.org/people/Tetoszka/sounds/542318/  Clang beat by guru12192 https://freesound.org/people/guru12192/sounds/336705/  Tacks Interlude by code box https://freesound.org/people/code box/sounds/615603/  Public Pixel Font by GGBotNet https://www.ggbot.net/fonts/"
+ },
+ {
+  "slug": "milehigh",
+  "title": "MileHigh",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "platformer",
+   "tiles",
+   "score"
+  ],
+  "pitch": "Climb a tiled tower and keep your score rising.",
+  "description": "A js13kGames entry by Brian Gershon and others. A side-scrolling tile level with a score counter in the corner.",
+  "pageTitle": "MileHigh - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "milehigh ======== • This is a game about trying to get lucky on a plane, but while that's happening, there are many things trying to prevent that from taking place and making you unlucky. An http://js13kgames.com contest entry. • How to setup project •  cd root-of-project  npm install -g grunt-cli # if you don't have grunt installed  npm install # to install all build-process dependencies  grunt # runs tests, creates a 'dist' folder with final minified files • For more info: This project originally created via Yeoman and the webapp generator. More info: generator-webapp • Where's the code? • All the source files are under ./app • How to build and preview the site •  grunt server # previews site via a node server • or  grunt  cd dist  # open up index.html file in your browser • If you want to add/run tests •  grunt test • To build for distribution •  grunt build # which builds the \"dist\" "
+ },
+ {
+  "slug": "miniraid-melon",
+  "title": "MiniRAID Melon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "melonjs",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A WebGL 2D RPG game based on MelonJS !",
+  "description": "A WebGL 2D RPG game based on MelonJS !. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "miniRAID",
+  "metaDesc": "",
+  "readme": "Important notes • This repo has been abandoned and we moved to https://github.com/Fairy-Neko/miniRAID phaser.  We decided to switch to Phaser3 from melonJS. • miniRAID • How to use:  1. npm install  2. npm install -g grunt-cli  3. grunt serve  4. Go Live! (use the auto refresh feature)  enter debug mode: access 127.0.0.1:5500#debug      Some resources used from OpenGameArt.org:  https://opengameart.org/content/witch-bluehat-girl-and-kittens-plaformer  https://opengameart.org/content/whispers-of-avalon-grassland-tileset  https://opengameart.org/content/coins-pixel-art-silver-gold-crystal-and-more      Please create a new branch when adding new features. Then merge them to master. Thanks.      Please see a brief \"introduction\" here if interested.  Plz feel free to edit it www  https://docs.google.com/document/d/1r4w9rFSi2a14SZv12fMZX-VT kGA2rZBtF2Vc8jQ6Y0/edit?usp=sharing"
+ },
+ {
+  "slug": "moon-dragoon",
+  "title": "Moon Dragoon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "2D sidescrolling shooter",
+  "description": "2D sidescrolling shooter. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Moon Dragoon by Fry, Akien",
+  "metaDesc": "2D run and gun on the moon",
+  "readme": "Moon Dragoon • 2D sidescrolling shooter in Moon-like gravity made in two weeks for the GitHub Game Off 2020 game jam with the theme MOONSHOT . • Developed by Johannes Danneker (@fry-) and Rémi Verschelde (@akien-mga) with Godot Engine. • Originally developed with Godot 3.2.3, but the game is compatible with any later 3.x release. • License • The source code (scenes files, GDScript code) are under the MIT license, see LICENSE for details. • Unless specified otherwise (see below), graphical assets are under a Creative Commons Attribution - Share Alike (CC-BY-SA 4.0 International) license, with attribution to Johannes Danneker. • Third-party assets •  Music:  • - 5 Chiptunes (Action) by SubspaceAudio , CC0. •  Sound effects:  • - 4 projectile launches  by Michel Baradari, CC-BY 3.0 Unported. - Superpowers assets sound effects  by MedicineStorm , CC0. •  Textures:  • - Earth photo taken from"
+ },
+ {
+  "slug": "necromancers-dungeon",
+  "title": "Necromancer's Dungeon",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "dungeon",
+   "tiles",
+   "turn-based"
+  ],
+  "pitch": "Move a party through a tiled dungeon full of foes.",
+  "description": "A js13kGames 2022 entry by Svntax. A grid dungeon with characters, monsters and treasure on each screen.",
+  "pageTitle": "Necromancer&#39;s Dungeon - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "js13k-2022 A game made for the js13kGames 2022 jam."
+ },
+ {
+  "slug": "necrotic-commander",
+  "title": "necrotic-commander",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "necrotic-commander is a 13 kB js13kGames 2022 entry by @d-jeffery.",
+  "description": "A 13 kB js13kGames 2022 entry by @d-jeffery. It opens on a menu; press the start control to play.",
+  "pageTitle": "Necrotic Commander - js13kGames 2022",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "norman-the-necromancer",
+  "title": "Norman the Necromancer",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "Unlicense",
+  "tags": [
+   "necromancer",
+   "js13k",
+   "pixel",
+   "humour"
+  ],
+  "pitch": "Raise the dead as a small, tired necromancer.",
+  "description": "A js13kGames 2022 entry about Norman, a necromancer working through the theme of death.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Norman The Necromancer This was a submission for JS13K 2022. It's not under active development. There's a retrospective on the project here on my blog. • To get a development environment running: - Install node - Run npm install in the project directory - Run npm run dev to run locally • If you want to deploy a version of the game: - Run npm build to create a build - Now deploy the contents of the dist dir to a static site host (e.g. Netlify/GitHub pages)."
+ },
+ {
+  "slug": "oh-my-blob",
+  "title": "Oh My Blob",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "physics",
+   "blob",
+   "puzzle",
+   "indie"
+  ],
+  "pitch": "Squish a blob through a series of gaps.",
+  "description": "A small puzzle game about a shape that can stretch and squeeze. Fit it through the hole, then do it again with less room.",
+  "pageTitle": "Oh My Blob! by iaoth",
+  "metaDesc": "Try not to get overwhelmed by a horde of blobs in this tricky action puzzler",
+  "readme": "Oh My Blob! •  Oh My Blob! is a turn-based puzzle action game for PICO-8. You can play it at iaoth.itch.io/ohmyblob. • The code is divided into Lua files and carts (p8). There's the event system, the blob logic, graphics, utils, titlescreen and the main lua file, and the two carts that contain graphics and music. There's also a self-playing trailer version of the game that mostly reuses code but has its own cart and a Lua file containing the self-playing logic. •  eventsystem.lua contains code to \"fire and forget\" coroutines for taking care of animations and logic. •  bloblogic.lua contains coroutines and definitions for how blobs act and move. •  graphics.lua has functions for drawing objects and the map etc. •  utils.lua has some small useful functions. •  titlescreen.lua contains logic and animations for the title screen and menu. •  main.lua has the bulk of code that ties everything "
+ },
+ {
+  "slug": "origin",
+  "title": "origin",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "Unlicense",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "origin is a 13 kB js13kGames 2022 entry by @EvanHahn.",
+  "description": "A 13 kB js13kGames 2022 entry by @EvanHahn. It opens on a menu; press the start control to play.",
+  "pageTitle": "Origin - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "my lil entry to js13kgames 2013. • setup instructions ================== •  cd server  npm install  npm start •  open http://localhost:8000 # uncompressed build  open http://localhost:8000/prod # compressed build • license ======= • i stole a few files: • - src/vendor/extend.js taken from MIT-licensed Underscore.js - src/vendor/requestanimationframe.js taken from right here and it's MIT - src/vendor/miniclass.js was written by me - src/assets/boom.ogg made by Amon, licensed under a Creative Commons Attribution-Share Alike 3.0 license • the rest of the stuff is licensed under that unlicense in LICENSE.txt."
+ },
+ {
+  "slug": "pathfinding-race",
+  "title": "Pathfinding Race",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "maze",
+   "algorithms",
+   "visualisation",
+   "grid"
+  ],
+  "pitch": "Race a search algorithm across a maze to the goal.",
+  "description": "A maze where several pathfinding algorithms run at once, so you can watch breadth-first search compete with A*.",
+  "pageTitle": "Pathfinding Race",
+  "metaDesc": "A browser game where you get to guess which pathfinding algorithm will reach the goal first, all visualized!",
+  "readme": "Pathfinding Race • Pathfinding Race is not only a pathfinding visualizer, but also a game! Multiple pathfinding algorithms will battle it out on a randomized grid, and the game is in correctly guessing which contender will reach the Goal Node first! • The game offers a more fun and intuitive way to learn about pathfinding algorithms compared to ordinary pathfinding visualizers! •   •  Play it now, hosted on GitHub Pages!  • The project is made in React and requires JavaScript to be played. • How To Play  In the app, simply click on the contender you think will win in the list above the grid and the visualizer will start!    Your choice will be marked in golden-beige color, and once the visualizer finishes, the correct choice will be marked in green. •  Click the 'New Map' button to generate a new randomized grid and play again!  • If you don't want to make a prediction, click the 'Just V"
+ },
+ {
+  "slug": "pip-web",
+  "title": "Pip",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "robot",
+   "puzzle",
+   "platformer",
+   "indie"
+  ],
+  "pitch": "A puzzle platformer about a small robot.",
+  "description": "Guide a little robot through rooms of switches and moving parts. A calm, hand-made puzzle game that runs in the browser.",
+  "pageTitle": "Pip — clean poker",
+  "metaDesc": "Casual Texas Hold&#x27;em, redesigned. No fake felt, no neon.",
+  "readme": "•  pip  •    Texas Hold'em against AI, or with your friends. No real money,   open source down to the shuffle.    •    ▶ Play at playpip.io · no signup, nothing to install   •               •       • Free poker apps tend to look and feel like a scam: neon, leather textures, coin jingles, and more time spent closing offers than playing cards. Pip is the opposite — a flat, calm, black-first table where the poker is the whole product. Play money only, no pop-ups, no fake felt. • How it plays •       • - The venue ladder — ten winner-take-all sit-and-go tournaments, from the  100-chip Friends' Garage to the 1,000,000-chip Main Event . The buy-in is your  starting stack; win the table, take the prize, climb. Blinds escalate, so  tournaments always end. Side tables (turbo, deep, heads-up, bounty) twist the  format; they come with the membership and never gate the climb. - The cast — opponents "
+ },
+ {
+  "slug": "planet-b",
+  "title": "Planet B",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "colony",
+   "resources",
+   "space",
+   "management"
+  ],
+  "pitch": "Grow a colony on a red planet and keep food, metal and minerals up.",
+  "description": "A js13kGames 2022 entry by @lopis. The planet view has a resource panel for food, metal and minerals, and you build on the surface to keep the colony alive.",
+  "pageTitle": "Planet B - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "• Planet B • We fucked up. Earth is dead. Time for planet B. • We carbon-credited our environment to death. We let AI make all decisions. We out-farmed ourselves out of arable land. Our sky is full of space junk. The water, the ice, the heat and the cold are all in the wrong places and most people are dying. • Somehow in the last years the world governments managed to put aside their differences and join forces to move Humanity to mars. The ultra rich wanted it all for themselves until they realized you can't run a city with just CEOs. •   • The goal of the game is to create a functioning colony while constantly receiving more refugees from Earth. • Game mechanics • ℹ️ The game UI is not optimized for mobile phones. A landscape screen with at least 1280x800 is recommended. • In this global co-op game you're one of Mars' managers. Any number of players can join simultaneously to help deal"
+ },
+ {
+  "slug": "protect-the-base",
+  "title": "Protect The Base",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "defence",
+   "minimal",
+   "arcade"
+  ],
+  "pitch": "Guard a brick base from incoming shots.",
+  "description": "A js13kGames entry by Zhc1289. A white field with a brick wall and a projectile you must keep away.",
+  "pageTitle": "Protect The Base - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Protect-The-Base • A game inspired by Dota's last hitting mechanics. Don't let your base fall as you get the last hit on creeps and obtain gold. Utilize your special skill \"backtrack\" to push the enemy back and give you a tiny bit of breathing room! • arrow keys to move • backspace to use backtrack skill (10 second cooldown) • spacebar to attack the enemy"
+ },
+ {
+  "slug": "puztile",
+  "title": "Puztile",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "tiles",
+   "sliding",
+   "puzzle",
+   "casual"
+  ],
+  "pitch": "Slide the tiles back into order.",
+  "description": "A tile puzzle game with a clean look, playable in the browser.",
+  "pageTitle": "Puztile: tile puzzle game",
+  "metaDesc": "A simple tile puzzle game.",
+  "readme": "Puztile  Enjoyable tile puzzle game. Try it now! • What did I use? - Vue 3 - Vite - Vitesse - Vite-SSG - UnoCSS - VueUse - VueUse/Head • License • MIT License • Copyright (c) Mohammad Saleh Fadaei (@ms-fadaei)"
+ },
+ {
+  "slug": "rick-survival",
+  "title": "Rick Survival",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "survival",
+   "roguelike",
+   "phaser",
+   "upgrades"
+  ],
+  "pitch": "Survive waves of enemies and level up your character.",
+  "description": "An action roguelike survival game with role-playing upgrades, made with Phaser 3 and TypeScript.",
+  "pageTitle": "Rick Survival",
+  "metaDesc": "",
+  "readme": "•  Rick Survival  •    You’re Rick Sanchez, everyone’s favorite unstable genius. Survive and destroy thousands of monsters!    Explore Official Website »       Trailer   ·  Gameplay Video   ·  Download    •   • Rick Survival • English Русский • This is an Action-Rogulike survival game with RPG elements. The game is set in different dimensions, where you have to survive against ever-growing hordes of monsters. • Overview.webm •   • 🔨 Built with - Phaser3 - Game engine - Snowpack - Build tool - Rot.js - Map generation - Electron - Build cross-platform desktop game - Vue/Nuxt - Front-end framework for website - TypeScript and ES6 - for all project •   • ✨ Features - Random Worlds Generation - - 11 exciting dimensions - Drop items from enemies - - experience, Money & Health - Character Evolution - - 46 different Ricks - - evolution at levels 15-20-25-30 - Upgrade 7 characteristics - - healt"
+ },
+ {
+  "slug": "roboden",
+  "title": "Roboden",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "rts",
+   "robots",
+   "base building",
+   "pixel"
+  ],
+  "pitch": "A real-time strategy game with robots that breed.",
+  "description": "Build a base, connect drones with colonizer units and push out against the enemy. Small maps and short matches, made for quick sessions.",
+  "pageTitle": "Roboden by Iskander (quasilyte), shooQrow",
+  "metaDesc": "An indirect control real-time strategy game about robot colonies",
+  "readme": "• Roboden is available on Steam! • Roboden is available on Google Play! • You can also play this game in your browser on itch.io. • Game Overview • Two robotic life forms collided, and only one will remain. Can you lead the drone-producing colony to victory or will you face defeat? • This game allows you to build units and bases, harvest resources, and explore the hostile world without the direct control you're used to having in most RTS games. Instead of giving a direct unit order, you manipulate the colony's priorities and let it decide what needs to be done (and how it should be done). • Features: •  Split-screen local PvP and co-op multiplayer (requires at least 1 controller)  Asymmetrical RTS gameplay  Unique base and units control system  Neat pixel art graphics  Units combining system for higher tier units  About 30 different drones divided into 3 tiers  4 game modes: classic, are"
+ },
+ {
+  "slug": "rock-paper-scissors",
+  "title": "Rock Paper Scissors",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "classic",
+   "luck",
+   "quick",
+   "score"
+  ],
+  "pitch": "Pick your weapon and take the machine on at roshambo.",
+  "description": "Classic rock-paper-scissors with a weapon chooser, a running score and round-by-round play in the browser.",
+  "pageTitle": "AMEY & MEGA",
+  "metaDesc": "Play the ultimate Rock Paper Scissors game against the computer. Premium design and smooth animations.",
+  "readme": "•  # Rock Paper Scissors •         •  A classic Rock Paper Scissors game implemented as a responsive web application, featuring interactive gameplay and score tracking. •  Source Code &nbsp;·&nbsp; Technical Specification &nbsp;·&nbsp; Live Demo  •   • --- •   •  Authors &nbsp;·&nbsp; Overview &nbsp;·&nbsp; Features &nbsp;·&nbsp; Structure &nbsp;·&nbsp; Results &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; Usage Guidelines &nbsp;·&nbsp; License &nbsp;·&nbsp; About &nbsp;·&nbsp; Acknowledgments •   • --- •     •    ## Authors •  Terna Engineering College Computer Engineering Batch of 2022  •  Amey Thakur Mega Satish   :---: :---:  •   •  [!IMPORTANT]  ### 🤝🏻 Special Acknowledgement  Special thanks to Mega Satish for her meaningful contributions, guidance, and support that helped shape this work.  • --- •     Overview •  Rock Paper Scissors is an interactive simulation of the classic zero-sum "
+ }
+]
