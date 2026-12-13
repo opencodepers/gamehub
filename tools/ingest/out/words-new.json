@@ -1,0 +1,401 @@
+[
+ {
+  "slug": "08800-space-organizer",
+  "pitch": "Drag space station modules into a cramped hull. A 3D packing puzzle where every part has to fit the space you have.",
+  "tags": [
+   "packing",
+   "3d",
+   "puzzle",
+   "space",
+   "open source"
+  ]
+ },
+ {
+  "slug": "1-13-am",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "100bcards",
+  "pitch": "Open card packs drawn from every human who ever lived. Each card is a pixel portrait with a stat chart, and you keep it in a collection.",
+  "tags": [
+   "cards",
+   "gacha",
+   "history",
+   "collection",
+   "pixel"
+  ]
+ },
+ {
+  "slug": "1024-moves",
+  "pitch": "Slide equal tiles together on a purple board until one reads 1024. You have a set number of moves, so every slide has to count.",
+  "tags": [
+   "tiles",
+   "merge",
+   "sliding",
+   "numbers"
+  ]
+ },
+ {
+  "slug": "1255-burgomaster",
+  "pitch": "Build a medieval town and keep its people fed. The author calls it a small building game with role-playing elements, in the style of Travian.",
+  "tags": [
+   "town",
+   "building",
+   "medieval",
+   "rpg"
+  ]
+ },
+ {
+  "slug": "13-drums",
+  "pitch": "Explore 13th century North America, gather what wandering people need and collect all 13 drums. Each drum adds a voice to the fire circle.",
+  "tags": [
+   "exploration",
+   "music",
+   "gathering",
+   "13th-century"
+  ]
+ },
+ {
+  "slug": "13-samurai",
+  "pitch": "Command thirteen samurai on a night battlefield. A small action game from js13kGames 2023 about a thin band of fighters.",
+  "tags": [
+   "samurai",
+   "night",
+   "action",
+   "battlefield"
+  ]
+ },
+ {
+  "slug": "13-squared",
+  "pitch": "Blow up everything in the room that carries the number 13. A quick puzzle game built for js13kGames 2024 by Thomas Brown.",
+  "tags": [
+   "puzzle",
+   "destruction",
+   "numbers",
+   "explosions"
+  ]
+ },
+ {
+  "slug": "13-steps-to-escape",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "13kars",
+  "pitch": "Steer a car up and down the road, dodge oncoming traffic and pick up fuel cells. Run dry and the run ends.",
+  "tags": [
+   "driving",
+   "arcade",
+   "fuel",
+   "traffic"
+  ],
+  "description": "Steer a car up and down a scrolling road, dodge oncoming traffic and collect fuel cells. The game ends when you crash or run out of fuel."
+ },
+ {
+  "slug": "13kb-404",
+  "pitch": "Find the blue light in a dark space. A tiny exploration piece made by mrdoob for js13kGames 2020.",
+  "tags": [
+   "exploration",
+   "dark",
+   "blue-light"
+  ]
+ },
+ {
+  "slug": "13th-century-city-builder",
+  "pitch": "Place buildings on a 2D grid and keep wood and food coming. A medieval city builder that works in the tools and trades of the 13th century.",
+  "tags": [
+   "city-builder",
+   "medieval",
+   "resources",
+   "grid"
+  ]
+ },
+ {
+  "slug": "13th-century-siege",
+  "pitch": "Hold a gate against waves of attackers with towers. One tower type and three enemy types, in a game built for js13kGames 2023.",
+  "tags": [
+   "tower-defence",
+   "strategy",
+   "medieval",
+   "waves"
+  ]
+ },
+ {
+  "slug": "13th-floor",
+  "pitch": "Step out of a lift onto a floor that should not be there, then look for a way back. A small first person horror game for js13kGames 2024.",
+  "tags": [
+   "horror",
+   "first-person",
+   "elevator",
+   "corridor"
+  ]
+ },
+ {
+  "slug": "13th-guy",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "2021-a-space-opera",
+  "pitch": "Bring harmony back to space by solving a musical puzzle on each planet. Swap the rings two at a time until every tune plays in order.",
+  "tags": [
+   "music",
+   "puzzle",
+   "space",
+   "planets"
+  ],
+  "description": "Bring harmony back to space by solving a musical puzzle on each planet. Each ring of a planet is a note, and swapping rings two at a time puts a scrambled tune back in order.",
+  "why": "formula description"
+ },
+ {
+  "slug": "20461-dioretsa",
+  "pitch": "Fly one of four asteroids-style ships against the AI or friends on one keyboard. Each hull has its own hitbox, physics and stats.",
+  "tags": [
+   "asteroids",
+   "multiplayer",
+   "space",
+   "shooter",
+   "local"
+  ],
+  "description": "Fly one of four asteroids-style ships against one to three AI opponents or friends at the same keyboard. Each hull has its own hitbox, physics and stats, and gamepads work too.",
+  "why": "formula description"
+ },
+ {
+  "slug": "2048",
+  "pitch": "Join equal tiles on a four by four grid until one of them reads 2048. Swipe or use the arrow keys, and the best score is kept.",
+  "tags": [
+   "sliding",
+   "numbers",
+   "puzzle",
+   "classic"
+  ]
+ },
+ {
+  "slug": "2ap-backyard-assault",
+  "pitch": "Move a small squad around a backyard in a turn based fight. The author describes it as an XCOM clone that runs in the browser.",
+  "tags": [
+   "tactics",
+   "turn-based",
+   "squad",
+   "backyard"
+  ],
+  "description": "Move a small squad around a backyard in a turn based fight, one action at a time. The author describes the game as an XCOM clone that runs in the browser.",
+  "why": "formula description"
+ },
+ {
+  "slug": "3d-car",
+  "pitch": "Drive a 3D car with a keyboard or a touch joystick and move the camera to watch it. Everything runs from one HTML file with no build step.",
+  "tags": [
+   "3d",
+   "driving",
+   "three.js",
+   "sandbox"
+  ]
+ },
+ {
+  "slug": "3dc5s",
+  "pitch": "Build a space station block by block, unlocking modules and keeping their resources in balance. You can recolour it and save the build in the browser.",
+  "tags": [
+   "space-station",
+   "building",
+   "3d",
+   "sandbox"
+  ]
+ },
+ {
+  "slug": "404-f1-race-monochrome",
+  "pitch": "Race a Formula 1 car around a grey track drawn in two colours. A short arcade racer made for phones in js13kGames 2020.",
+  "tags": [
+   "racing",
+   "driving",
+   "monochrome",
+   "arcade"
+  ]
+ },
+ {
+  "slug": "404-laundry-not-found",
+  "pitch": "Jump through a laundry level to recover the missing socks before the washing machines win. A side-scrolling platformer with shelves, doors and coins.",
+  "tags": [
+   "platformer",
+   "laundry",
+   "side-scroller",
+   "pixel"
+  ]
+ },
+ {
+  "slug": "404-mission",
+  "pitch": "Take a submarine through ten rooms of an underwater facility, grab the 404 cards and watch your oxygen. The layout changes on every run.",
+  "tags": [
+   "roguelike",
+   "underwater",
+   "submarine",
+   "procedural",
+   "exploration"
+  ]
+ },
+ {
+  "slug": "404-orbiting-asteroids",
+  "pitch": "Spin a ship in a WebGL starfield and shoot the rocks before they hit you. A small Asteroids take made to learn WebGL for js13kGames 2020.",
+  "tags": [
+   "asteroids",
+   "space",
+   "shooter",
+   "webgl"
+  ],
+  "description": "Spin a ship in a WebGL starfield and shoot the rocks before they hit you. The author made it for the 404 theme of js13kGames 2020 and used it to learn WebGL.",
+  "why": "formula description"
+ },
+ {
+  "slug": "404-princess",
+  "pitch": "Play a knight who fights monsters, finds the key and rescues the princess. The story has more than one ending, depending on how you get there.",
+  "tags": [
+   "adventure",
+   "knight",
+   "dungeon",
+   "story"
+  ]
+ },
+ {
+  "slug": "404-race",
+  "pitch": "Drive a green pod through round gates on a flat coloured track. A rally game with its own small 3D renderer and a 2D physics core.",
+  "tags": [
+   "racing",
+   "rally",
+   "3d",
+   "arcade"
+  ]
+ },
+ {
+  "slug": "404-repetitions",
+  "pitch": "Train to become the 404th best sportsman in a tiny town. A sports simulator with a small stats system and a world you walk around.",
+  "tags": [
+   "sports",
+   "simulation",
+   "stats",
+   "town"
+  ]
+ },
+ {
+  "slug": "404-rhythm-not-found",
+  "pitch": "Dance as a robot against five P.U.L.S.E. masters, one stage at a time. Keep to the beat to win each round.",
+  "tags": [
+   "rhythm",
+   "dancing",
+   "robots",
+   "music"
+  ]
+ },
+ {
+  "slug": "404-search-for-the-missing-pages",
+  "pitch": "Walk a small world and collect the pages that went missing. A short search game packed into thirteen kilobytes for js13kGames 2020.",
+  "tags": [
+   "search",
+   "exploration",
+   "hidden-objects",
+   "pages"
+  ]
+ },
+ {
+  "slug": "404-soccer",
+  "pitch": "Play a tiny game of football on a pitch that keeps breaking. Rounds are short and the rules are explained inside the game.",
+  "tags": [
+   "football",
+   "arcade",
+   "breaking-pitch",
+   "sport"
+  ]
+ },
+ {
+  "slug": "404kph",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "42-cup",
+  "pitch": "Solve five hidden words each day, then compare your time with other 42 students on the daily, monthly and global boards.",
+  "tags": [
+   "word",
+   "wordle",
+   "daily",
+   "leaderboard",
+   "competitive"
+  ]
+ },
+ {
+  "slug": "8puzzle",
+  "pitch": "Slide eight numbered tiles back into order in the smallest grid. A plain browser version with a move counter and one empty space to work with.",
+  "tags": [
+   "sliding",
+   "numbers",
+   "puzzle",
+   "classic"
+  ]
+ },
+ {
+  "slug": "9-lives",
+  "pitch": "Collect cheese and dodge angry dogs as a neon black cat with nine lives. Every ten points adds a life, and each level has its own palette and tune.",
+  "tags": [
+   "arcade",
+   "cat",
+   "chase",
+   "neon",
+   "chiptune",
+   "open source"
+  ]
+ },
+ {
+  "slug": "99points",
+  "pitch": "Play the Chinese 99 card game with two or more people around one table. Each player holds five cards and the score pool must never pass 99.",
+  "tags": [
+   "cards",
+   "multiplayer",
+   "chinese",
+   "trick-taking",
+   "table"
+  ]
+ },
+ {
+  "slug": "a-box-invaders",
+  "pitch": "Shoot down invaders in a browser VR scene built with A-frame. The author made it for js13kGames 2017 and credits the earlier A-invaders.",
+  "tags": [
+   "vr",
+   "shooter",
+   "invaders",
+   "aframe",
+   "open source"
+  ],
+  "description": "Shoot down invaders in a browser VR scene built with A-frame. The author made it for js13kGames 2017 and credits the earlier A-invaders games.",
+  "why": "formula description"
+ },
+ {
+  "slug": "a-day-in-the-life",
+  "pitch": "Tap to jump, double jump, dash and then hold to fly as a small blue figure. One button keeps you moving and your powers fade as the day goes on.",
+  "tags": [
+   "endless-runner",
+   "one-button",
+   "pixel",
+   "flying"
+  ]
+ },
+ {
+  "slug": "a-dogs-adventure",
+  "pitch": "Walk a dog through a small side-scrolling level of lawns, logs and water. A platformer submitted to js13kGames 2023.",
+  "tags": [
+   "platformer",
+   "dog",
+   "side-scroller",
+   "walking"
+  ]
+ },
+ {
+  "slug": "a-kings-journey-chapter-3-trapped-poisoned",
+  "pitch": "Climb out of the dungeon before the poison finishes the king. The chapter has more than one ending, so it takes a second run to see the true one.",
+  "tags": [
+   "platformer",
+   "dungeon",
+   "story",
+   "chase"
+  ]
+ }
+]

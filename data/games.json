@@ -2,14 +2,15 @@
   {
     "slug": "08800-space-organizer",
     "title": "08800 Space Organizer",
-    "pitch": "Fit every module of a space station into its cramped hull.",
+    "pitch": "Drag space station modules into a cramped hull. A 3D packing puzzle where every part has to fit the space you have.",
     "description": "A 3D packing puzzle from js13kGames 2021: drag the station parts into place inside a tight hull.",
     "genre": "Puzzle",
     "tags": [
-      "3d",
       "packing",
+      "3d",
+      "puzzle",
       "space",
-      "jam"
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/08800-space-organizer",
     "licence": "Apache-2.0",
@@ -23,7 +24,7 @@
   {
     "slug": "1-13-am",
     "title": "1 13 AM",
-    "pitch": "1:13 AM — a js13kGames 2024 game by @hybr85",
+    "pitch": "No description from the author yet.",
     "description": "1:13 AM — a js13kGames 2024 game by @hybr85. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -43,14 +44,15 @@
   {
     "slug": "100bcards",
     "title": "1 in 100 Billion",
-    "pitch": "Draw one card from every human who ever lived.",
+    "pitch": "Open card packs drawn from every human who ever lived. Each card is a pixel portrait with a stat chart, and you keep it in a collection.",
     "description": "A gacha-style card game where the pull pool is all of humanity. Each card carries a name, a date and a short invented life story.",
     "genre": "Simulation",
     "tags": [
       "cards",
       "gacha",
       "history",
-      "casual"
+      "collection",
+      "pixel"
     ],
     "repo": "https://github.com/eric-thy/100bcards",
     "licence": "MIT",
@@ -64,15 +66,14 @@
   {
     "slug": "1024-moves",
     "title": "1024 Moves",
-    "pitch": "Slide blocks together to reach 1024 before your moves run out.",
+    "pitch": "Slide equal tiles together on a purple board until one reads 1024. You have a set number of moves, so every slide has to count.",
     "description": "A js13kGames 2018 entry by @GregPeck. Combine the sliding tiles on a purple board and keep the last move in reserve.",
     "genre": "Puzzle",
     "tags": [
       "tiles",
       "merge",
-      "js13k",
-      "2018",
-      "solo"
+      "sliding",
+      "numbers"
     ],
     "repo": "https://github.com/js13kGames/1024-moves",
     "licence": "GPL-3.0-only",
@@ -86,7 +87,7 @@
   {
     "slug": "1255-burgomaster",
     "title": "1255 Burgomaster",
-    "pitch": "Grow a small medieval town and keep its people fed.",
+    "pitch": "Build a medieval town and keep its people fed. The author calls it a small building game with role-playing elements, in the style of Travian.",
     "description": "A small-town building game with RPG elements, in the style of Travian, still in development.",
     "genre": "Strategy",
     "tags": [
@@ -107,13 +108,14 @@
   {
     "slug": "13-drums",
     "title": "13 Drums",
-    "pitch": "A cozy little game set in the 13th century of North America",
+    "pitch": "Explore 13th century North America, gather what wandering people need and collect all 13 drums. Each drum adds a voice to the fire circle.",
     "description": "A cozy little game set in the 13th century of North America. js13kGames 2023, by Justin Sullard. Open source under ISC.",
     "genre": "Action",
     "tags": [
-      "action",
-      "short",
-      "js13k"
+      "exploration",
+      "music",
+      "gathering",
+      "13th-century"
     ],
     "repo": "https://github.com/justinsullard/js13kgames2023",
     "licence": "ISC",
@@ -147,14 +149,14 @@
   {
     "slug": "13-samurai",
     "title": "13 Samurai",
-    "pitch": "Lead a band of thirteen samurai through a dark battlefield.",
+    "pitch": "Command thirteen samurai on a night battlefield. A small action game from js13kGames 2023 about a thin band of fighters.",
     "description": "A js13kGames 2023 entry about a small group of samurai on a night field.",
     "genre": "Action",
     "tags": [
       "samurai",
       "night",
-      "jam",
-      "small"
+      "action",
+      "battlefield"
     ],
     "repo": "https://github.com/js13kGames/13-samurai",
     "licence": "MPL-2.0",
@@ -168,13 +170,14 @@
   {
     "slug": "13-squared",
     "title": "13 Squared",
-    "pitch": "We need help",
+    "pitch": "Blow up everything in the room that carries the number 13. A quick puzzle game built for js13kGames 2024 by Thomas Brown.",
     "description": "We need help. See, people don’t like the #13. They seem to be a little… stitious. We’ll need to blow up all the #13s we have. But. js13kGames 2024, by Thomas Brown. Open source under ISC.",
     "genre": "Action",
     "tags": [
-      "action",
-      "short",
-      "js13k"
+      "puzzle",
+      "destruction",
+      "numbers",
+      "explosions"
     ],
     "repo": "https://github.com/thbrown/13-squared",
     "licence": "ISC",
@@ -188,7 +191,7 @@
   {
     "slug": "13-steps-to-escape",
     "title": "13 Steps TO Escape",
-    "pitch": "13 Steps to Escape — a js13kGames 2024 game by @jonathan-vallet",
+    "pitch": "No description from the author yet.",
     "description": "13 Steps to Escape — a js13kGames 2024 game by @jonathan-vallet. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -208,13 +211,15 @@
   {
     "slug": "13kars",
     "title": "13kars",
-    "pitch": "13Kars — a js13kGames 2018 game by @kesara",
-    "description": "13Kars — a js13kGames 2018 game by @kesara. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "pitch": "Steer a car up and down the road, dodge oncoming traffic and pick up fuel cells. Run dry and the run ends.",
+    "description": "Steer a car up and down a scrolling road, dodge oncoming traffic and collect fuel cells. The game ends when you crash or run out of fuel.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "driving",
+      "arcade",
+      "fuel",
+      "traffic",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/13kars",
     "licence": "GPL-3.0-only",
@@ -228,13 +233,13 @@
   {
     "slug": "13kb-404",
     "title": "13kb-404",
-    "pitch": "Find the blue light",
+    "pitch": "Find the blue light in a dark space. A tiny exploration piece made by mrdoob for js13kGames 2020.",
     "description": "Find the blue light. js13kGames 2020, by mrdoob. Open source under MIT.",
     "genre": "Action",
     "tags": [
-      "action",
-      "short",
-      "js13k"
+      "exploration",
+      "dark",
+      "blue-light"
     ],
     "repo": "https://github.com/mrdoob/13kb-404",
     "licence": "MIT",
@@ -248,14 +253,14 @@
   {
     "slug": "13th-century-city-builder",
     "title": "13th Century City Builder",
-    "pitch": "Raise a medieval town from a patch of grass and a brick wall.",
+    "pitch": "Place buildings on a 2D grid and keep wood and food coming. A medieval city builder that works in the tools and trades of the 13th century.",
     "description": "A js13kGames 2023 city builder: place buildings, gather wood and food, and grow the settlement.",
     "genre": "Strategy",
     "tags": [
       "city-builder",
       "medieval",
       "resources",
-      "jam"
+      "grid"
     ],
     "repo": "https://github.com/js13kGames/13th-century-city-builder",
     "licence": "AGPL-3.0-only",
@@ -269,13 +274,15 @@
   {
     "slug": "13th-century-siege",
     "title": "13th Century Siege",
-    "pitch": "13th Century Siege — a js13kGames 2023 game by @son-link",
+    "pitch": "Hold a gate against waves of attackers with towers. One tower type and three enemy types, in a game built for js13kGames 2023.",
     "description": "13th Century Siege — a js13kGames 2023 game by @son-link. Open source under BSD-3-Clause, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "tower-defence",
+      "strategy",
+      "medieval",
+      "waves",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/13th-century-siege",
     "licence": "BSD-3-Clause",
@@ -289,14 +296,14 @@
   {
     "slug": "13th-floor",
     "title": "13th Floor",
-    "pitch": "An elevator, a dark corridor and something waiting.",
+    "pitch": "Step out of a lift onto a floor that should not be there, then look for a way back. A small first person horror game for js13kGames 2024.",
     "description": "A small horror game made for js13k 2024. You step out of the lift on a floor that should not exist and look for a way back.",
     "genre": "Action",
     "tags": [
       "horror",
-      "first person",
-      "tiny",
-      "js13k"
+      "first-person",
+      "elevator",
+      "corridor"
     ],
     "repo": "https://github.com/js13kGames/13th-floor",
     "licence": "MIT",
@@ -310,7 +317,7 @@
   {
     "slug": "13th-guy",
     "title": "13th Guy",
-    "pitch": "13th Guy — a js13kGames 2024 game by @tkjantti & @sz1521",
+    "pitch": "No description from the author yet.",
     "description": "13th Guy — a js13kGames 2024 game by @tkjantti & @sz1521. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
@@ -330,13 +337,15 @@
   {
     "slug": "2021-a-space-opera",
     "title": "2021 a Space Opera",
-    "pitch": "A js13kGames entry, 2021 a Space Opera",
-    "description": "A js13kGames entry, 2021 a Space Opera. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Bring harmony back to space by solving a musical puzzle on each planet. Swap the rings two at a time until every tune plays in order.",
+    "description": "Bring harmony back to space by solving a musical puzzle on each planet. Each ring of a planet is a note, and swapping rings two at a time puts a scrambled tune back in order.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "music",
+      "puzzle",
+      "space",
+      "planets",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/2021-a-space-opera",
     "licence": "MIT",
@@ -350,13 +359,16 @@
   {
     "slug": "20461-dioretsa",
     "title": "20461 Dioretsa",
-    "pitch": "A js13kGames entry, 20461 Dioretsa",
-    "description": "A js13kGames entry, 20461 Dioretsa. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Fly one of four asteroids-style ships against the AI or friends on one keyboard. Each hull has its own hitbox, physics and stats.",
+    "description": "Fly one of four asteroids-style ships against one to three AI opponents or friends at the same keyboard. Each hull has its own hitbox, physics and stats, and gamepads work too.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "asteroids",
+      "multiplayer",
+      "space",
+      "shooter",
+      "local",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/20461-dioretsa",
     "licence": "MIT",
@@ -370,13 +382,13 @@
   {
     "slug": "2048",
     "title": "2048",
-    "pitch": "Slide the tiles, reach 2048.",
+    "pitch": "Join equal tiles on a four by four grid until one of them reads 2048. Swipe or use the arrow keys, and the best score is kept.",
     "description": "The puzzle that ate the internet: merge equal tiles until you hit 2048. Five minutes to learn, a lot longer to beat.",
     "genre": "Puzzle",
     "tags": [
-      "numbers",
       "sliding",
-      "casual",
+      "numbers",
+      "puzzle",
       "classic"
     ],
     "repo": "https://github.com/gabrielecirulli/2048",
@@ -391,13 +403,15 @@
   {
     "slug": "2ap-backyard-assault",
     "title": "2ap Backyard Assault",
-    "pitch": "A js13kGames entry, 2ap Backyard Assault",
-    "description": "A js13kGames entry, 2ap Backyard Assault. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Move a small squad around a backyard in a turn based fight. The author describes it as an XCOM clone that runs in the browser.",
+    "description": "Move a small squad around a backyard in a turn based fight, one action at a time. The author describes the game as an XCOM clone that runs in the browser.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "tactics",
+      "turn-based",
+      "squad",
+      "backyard",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/2ap-backyard-assault",
     "licence": "MIT",
@@ -431,13 +445,15 @@
   {
     "slug": "3d-car",
     "title": "3D Car",
-    "pitch": "Browser-based 3D car racing game built with Three.js — single static HTML file, no build step",
+    "pitch": "Drive a 3D car with a keyboard or a touch joystick and move the camera to watch it. Everything runs from one HTML file with no build step.",
     "description": "Browser-based 3D car racing game built with Three.js — single static HTML file, no build step. Open source under CC0-1.0, with a browser build from its own repository.",
     "genre": "Simulation",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "3d",
+      "driving",
+      "three.js",
+      "sandbox",
+      "open source"
     ],
     "repo": "https://github.com/girishlade111/3d-car",
     "licence": "CC0-1.0",
@@ -451,14 +467,14 @@
   {
     "slug": "3dc5s",
     "title": "3dc5s",
-    "pitch": "3dc5s is a 13 kB js13kGames 2021 entry by @burntcustard and @reece-bennett.",
+    "pitch": "Build a space station block by block, unlocking modules and keeping their resources in balance. You can recolour it and save the build in the browser.",
     "description": "A 13 kB js13kGames 2021 entry by @burntcustard and @reece-bennett. It opens on a menu; press the start control to play.",
     "genre": "Simulation",
     "tags": [
-      "js13k",
-      "jam",
-      "2021",
-      "browser"
+      "space-station",
+      "building",
+      "3d",
+      "sandbox"
     ],
     "repo": "https://github.com/js13kGames/3dc5s",
     "licence": "MIT",
@@ -472,14 +488,14 @@
   {
     "slug": "404-f1-race-monochrome",
     "title": "404 F1 Race Monochrome",
-    "pitch": "Drive a monochrome Formula 1 car around a grey track.",
+    "pitch": "Race a Formula 1 car around a grey track drawn in two colours. A short arcade racer made for phones in js13kGames 2020.",
     "description": "A js13kGames 2020 racing game drawn in two colours, with the track built from plus-shaped pieces.",
     "genre": "Action",
     "tags": [
       "racing",
-      "monochrome",
       "driving",
-      "jam"
+      "monochrome",
+      "arcade"
     ],
     "repo": "https://github.com/js13kGames/404-f1-race-monochrome",
     "licence": "MIT",
@@ -493,14 +509,13 @@
   {
     "slug": "404-laundry-not-found",
     "title": "404 Laundry Not Found",
-    "pitch": "Run and jump through a blue laundry level to find the missing page.",
+    "pitch": "Jump through a laundry level to recover the missing socks before the washing machines win. A side-scrolling platformer with shelves, doors and coins.",
     "description": "A js13kGames 2020 entry by @jvalecillos. A side-scrolling platform level with shelves, doors and a coin trail.",
     "genre": "Platformer",
     "tags": [
       "platformer",
-      "js13k",
-      "2020",
-      "solo",
+      "laundry",
+      "side-scroller",
       "pixel"
     ],
     "repo": "https://github.com/js13kGames/404-laundry-not-found",
@@ -515,15 +530,15 @@
   {
     "slug": "404-mission",
     "title": "404 Mission",
-    "pitch": "Fly the mission, hold the line and score seven hits out of seven.",
+    "pitch": "Take a submarine through ten rooms of an underwater facility, grab the 404 cards and watch your oxygen. The layout changes on every run.",
     "description": "A js13kGames 2020 entry by @ByteDecoder. A dark arcade scene with a live score counter in the corner.",
     "genre": "Action",
     "tags": [
-      "arcade",
-      "shooter",
-      "js13k",
-      "2020",
-      "solo"
+      "roguelike",
+      "underwater",
+      "submarine",
+      "procedural",
+      "exploration"
     ],
     "repo": "https://github.com/js13kGames/404-mission",
     "licence": "GPL-3.0-only",
@@ -537,13 +552,15 @@
   {
     "slug": "404-orbiting-asteroids",
     "title": "404 Orbiting Asteroids",
-    "pitch": "A js13kGames entry, 404 Orbiting Asteroids",
-    "description": "A js13kGames entry, 404 Orbiting Asteroids. Open source under MIT, with a browser build from its own repository.",
+    "pitch": "Spin a ship in a WebGL starfield and shoot the rocks before they hit you. A small Asteroids take made to learn WebGL for js13kGames 2020.",
+    "description": "Spin a ship in a WebGL starfield and shoot the rocks before they hit you. The author made it for the 404 theme of js13kGames 2020 and used it to learn WebGL.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "asteroids",
+      "space",
+      "shooter",
+      "webgl",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/404-orbiting-asteroids",
     "licence": "MIT",
@@ -557,14 +574,14 @@
   {
     "slug": "404-princess",
     "title": "404 Princess",
-    "pitch": "Guide a princess through a stone dungeon full of coins.",
+    "pitch": "Play a knight who fights monsters, finds the key and rescues the princess. The story has more than one ending, depending on how you get there.",
     "description": "A js13kGames 2020 dungeon game: collect coins in brick rooms and find the way out.",
     "genre": "Platformer",
     "tags": [
+      "adventure",
+      "knight",
       "dungeon",
-      "coins",
-      "pixel-art",
-      "jam"
+      "story"
     ],
     "repo": "https://github.com/js13kGames/404-princess",
     "licence": "Apache-2.0",
@@ -578,15 +595,14 @@
   {
     "slug": "404-race",
     "title": "404 Race",
-    "pitch": "Steer the green pod between the round gates and stay on the track.",
+    "pitch": "Drive a green pod through round gates on a flat coloured track. A rally game with its own small 3D renderer and a 2D physics core.",
     "description": "A js13kGames 2020 entry by @viljami. Flat colours, round obstacles and a track you read as you drive.",
     "genre": "Action",
     "tags": [
       "racing",
-      "arcade",
-      "js13k",
-      "2020",
-      "solo"
+      "rally",
+      "3d",
+      "arcade"
     ],
     "repo": "https://github.com/js13kGames/404-race",
     "licence": "MIT",
@@ -600,14 +616,14 @@
   {
     "slug": "404-repetitions",
     "title": "404-repetitions",
-    "pitch": "404-repetitions is a 13 kB js13kGames 2020 entry by @sdepold.",
+    "pitch": "Train to become the 404th best sportsman in a tiny town. A sports simulator with a small stats system and a world you walk around.",
     "description": "A 13 kB js13kGames 2020 entry by @sdepold. It opens on a menu; press the start control to play.",
     "genre": "Platformer",
     "tags": [
-      "js13k",
-      "jam",
-      "2020",
-      "browser"
+      "sports",
+      "simulation",
+      "stats",
+      "town"
     ],
     "repo": "https://github.com/js13kGames/404-repetitions",
     "licence": "MIT",
@@ -621,13 +637,14 @@
   {
     "slug": "404-rhythm-not-found",
     "title": "404 Rhythm not found",
-    "pitch": "Dance robot dance!",
+    "pitch": "Dance as a robot against five P.U.L.S.E. masters, one stage at a time. Keep to the beat to win each round.",
     "description": "Dance robot dance! Find the rhythm within your circuits and beat the five super P.U.L.S.E. robot masters in head to head dance sta. js13kGames 2020, by Giovanny Beltrán. Open source under ISC.",
     "genre": "Action",
     "tags": [
-      "action",
-      "short",
-      "js13k"
+      "rhythm",
+      "dancing",
+      "robots",
+      "music"
     ],
     "repo": "https://github.com/slashman/js13k2020",
     "licence": "ISC",
@@ -641,14 +658,14 @@
   {
     "slug": "404-search-for-the-missing-pages",
     "title": "404: Search for the Missing Pages",
-    "pitch": "Search a small world for the pages that went missing.",
+    "pitch": "Walk a small world and collect the pages that went missing. A short search game packed into thirteen kilobytes for js13kGames 2020.",
     "description": "A js13kGames 2020 entry: find the missing pages in a game packed into 13 kB.",
     "genre": "Puzzle",
     "tags": [
-      "js13k",
-      "jam",
       "search",
-      "small"
+      "exploration",
+      "hidden-objects",
+      "pages"
     ],
     "repo": "https://github.com/js13kGames/404-search-for-the-missing-pages",
     "licence": "GPL-3.0-only",
@@ -662,14 +679,14 @@
   {
     "slug": "404-soccer",
     "title": "404 Soccer",
-    "pitch": "Play a tiny game of football where the pitch keeps breaking.",
+    "pitch": "Play a tiny game of football on a pitch that keeps breaking. Rounds are short and the rules are explained inside the game.",
     "description": "A js13k 2020 entry about football on a field that does not behave. Small, quick rounds built to fit in thirteen kilobytes.",
     "genre": "Action",
     "tags": [
       "football",
       "arcade",
-      "tiny",
-      "js13k"
+      "breaking-pitch",
+      "sport"
     ],
     "repo": "https://github.com/js13kGames/404-soccer",
     "licence": "MPL-2.0",
@@ -683,7 +700,7 @@
   {
     "slug": "404kph",
     "title": "404kph",
-    "pitch": "404kph is a 13 kB js13kGames 2020 entry by @jaburns.",
+    "pitch": "No description from the author yet.",
     "description": "A 13 kB js13kGames 2020 entry by @jaburns. It opens on a menu; press the start control to play.",
     "genre": "Action",
     "tags": [
@@ -704,14 +721,15 @@
   {
     "slug": "42-cup",
     "title": "42 Cup",
-    "pitch": "Race classmates on a Wordle-style daily word puzzle.",
+    "pitch": "Solve five hidden words each day, then compare your time with other 42 students on the daily, monthly and global boards.",
     "description": "A Wordle-style competition app made for 42 school students: six guesses at a hidden word, with the usual colour feedback and a shared leaderboard.",
     "genre": "Puzzle",
     "tags": [
       "word",
       "wordle",
-      "competition",
-      "school"
+      "daily",
+      "leaderboard",
+      "competitive"
     ],
     "repo": "https://github.com/aphonogelia/42-cup",
     "licence": "MIT",
@@ -725,13 +743,13 @@
   {
     "slug": "8puzzle",
     "title": "8 Puzzle",
-    "pitch": "Slide eight numbered tiles back into order in the smallest grid.",
+    "pitch": "Slide eight numbered tiles back into order in the smallest grid. A plain browser version with a move counter and one empty space to work with.",
     "description": "A browser sliding-tile puzzle with a movable tile board and move counter.",
     "genre": "Puzzle",
     "tags": [
       "sliding",
-      "tiles",
-      "browser",
+      "numbers",
+      "puzzle",
       "classic"
     ],
     "repo": "https://github.com/MurhafSousli/8puzzle",
@@ -746,13 +764,16 @@
   {
     "slug": "9-lives",
     "title": "9 Lives",
-    "pitch": "9-Lives — a js13kGames 2025 game by @devynstyles",
+    "pitch": "Collect cheese and dodge angry dogs as a neon black cat with nine lives. Every ten points adds a life, and each level has its own palette and tune.",
     "description": "9-Lives — a js13kGames 2025 game by @devynstyles. Open source under MIT, with a browser build from its own repository.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "arcade",
+      "cat",
+      "chase",
+      "neon",
+      "chiptune",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/9-lives",
     "licence": "MIT",
@@ -766,13 +787,14 @@
   {
     "slug": "99points",
     "title": "99 Points",
-    "pitch": "Play the Chinese card game 99 with friends in the browser.",
+    "pitch": "Play the Chinese 99 card game with two or more people around one table. Each player holds five cards and the score pool must never pass 99.",
     "description": "A multiplayer card game for several players at one table, played with a standard deck and a running score.",
     "genre": "Board & Cards",
     "tags": [
       "cards",
       "multiplayer",
       "chinese",
+      "trick-taking",
       "table"
     ],
     "repo": "https://github.com/cuixiping/99points",
@@ -787,13 +809,15 @@
   {
     "slug": "a-box-invaders",
     "title": "a Box Invaders",
-    "pitch": "A-box Invaders — a js13kGames 2017 game by @felipez3r0",
-    "description": "A-box Invaders — a js13kGames 2017 game by @felipez3r0. Open source under GPL-3.0-only, with a browser build from its own repository.",
+    "pitch": "Shoot down invaders in a browser VR scene built with A-frame. The author made it for js13kGames 2017 and credits the earlier A-invaders.",
+    "description": "Shoot down invaders in a browser VR scene built with A-frame. The author made it for js13kGames 2017 and credits the earlier A-invaders games.",
     "genre": "Action",
     "tags": [
-      "jam",
-      "open source",
-      "browser"
+      "vr",
+      "shooter",
+      "invaders",
+      "aframe",
+      "open source"
     ],
     "repo": "https://github.com/js13kGames/a-box-invaders",
     "licence": "GPL-3.0-only",
@@ -807,14 +831,14 @@
   {
     "slug": "a-day-in-the-life",
     "title": "A Day In The Life",
-    "pitch": "Jump and fly a small blue character across a grey world.",
+    "pitch": "Tap to jump, double jump, dash and then hold to fly as a small blue figure. One button keeps you moving and your powers fade as the day goes on.",
     "description": "A js13kGames 2017 platformer with single, double and dash jumps and a flying mode.",
     "genre": "Platformer",
     "tags": [
-      "jumping",
-      "flying",
-      "minimal",
-      "jam"
+      "endless-runner",
+      "one-button",
+      "pixel",
+      "flying"
     ],
     "repo": "https://github.com/js13kGames/a-day-in-the-life",
     "licence": "MIT",
@@ -828,15 +852,14 @@
   {
     "slug": "a-dogs-adventure",
     "title": "A Dog's Adventure",
-    "pitch": "Walk the dog across lawns, logs and water in a small side-scroller.",
+    "pitch": "Walk a dog through a small side-scrolling level of lawns, logs and water. A platformer submitted to js13kGames 2023.",
     "description": "A js13kGames 2023 entry by @ArmaanMoh. Bright outdoor levels with a small dog you steer from left to right.",
     "genre": "Platformer",
     "tags": [
       "platformer",
       "dog",
-      "js13k",
-      "2023",
-      "solo"
+      "side-scroller",
+      "walking"
     ],
     "repo": "https://github.com/js13kGames/a-dogs-adventure",
     "licence": "MIT",
@@ -850,15 +873,14 @@
   {
     "slug": "a-kings-journey-chapter-3-trapped-poisoned",
     "title": "A King's Journey: Trapped & Poisoned",
-    "pitch": "Climb the castle walls before the poison finishes the king.",
+    "pitch": "Climb out of the dungeon before the poison finishes the king. The chapter has more than one ending, so it takes a second run to see the true one.",
     "description": "Chapter 3 of A King's Journey, a js13kGames 2017 entry by @harsanalif. Stone rooms, torches and a way up.",
     "genre": "Platformer",
     "tags": [
       "platformer",
       "dungeon",
-      "js13k",
-      "2017",
-      "solo"
+      "story",
+      "chase"
     ],
     "repo": "https://github.com/js13kGames/a-kings-journey-chapter-3-trapped-poisoned",
     "licence": "GPL-3.0-only",
