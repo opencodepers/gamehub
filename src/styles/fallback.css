@@ -57,7 +57,8 @@
   overflow: hidden;
   overflow-wrap: anywhere;
   font-size: clamp(13px, 9cqi, 26px);
-  line-height: 1.05;
+  /* Room for descenders, so the clip never touches the letters. */
+  line-height: 1.2;
   font-weight: 600;
   letter-spacing: -0.03em;
   color: #fff;
