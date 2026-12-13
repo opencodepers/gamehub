@@ -18,7 +18,15 @@ const PROGRESS_FILE = path.join(OUT, 'archive-progress.json');
 const DRY = process.argv.includes('--dry');
 const PAGES = Number((process.argv.find((a) => a.startsWith('--pages=')) ?? '--pages=2').split('=')[1]);
 const ROWS = 200;
+// The first run used the three game collections and found 231 items.
+// WIDER (not run yet): the same licence gate over every playable collection,
+// sorted by downloads. Set QUERY to this and start at page 1 when it runs.
+//   collection:(softwarelibrary_msdos OR softwarelibrary_msdos_games
+//     OR softwarelibrary_arcade OR softwarelibrary_computers
+//     OR softwarelibrary_applemacos) AND licenseurl:*
 const QUERY = 'collection:(softwarelibrary_msdos_games OR softwarelibrary_apple OR softwarelibrary_arcade) AND licenseurl:*';
+const WIDER_QUERY =
+  'collection:(softwarelibrary_msdos OR softwarelibrary_msdos_games OR softwarelibrary_arcade OR softwarelibrary_computers OR softwarelibrary_applemacos) AND licenseurl:*';
 
 // Licence name for the catalogue, read from the item's own licence URL.
 const LICENCES = [
