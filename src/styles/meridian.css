@@ -899,3 +899,215 @@ body {
     transform: none;
   }
 }
+
+/* Catalogue list: the search words that live in the link ------------------ */
+
+.list-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3);
+  margin-bottom: var(--s-3);
+}
+
+.list-search-field {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  flex: 1 1 320px;
+  max-width: 560px;
+  height: 40px;
+  padding: 0 var(--s-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--faint);
+  transition: border-color var(--dur-2) var(--ease-soft), box-shadow var(--dur-2) var(--ease-soft);
+}
+
+.list-search-field:hover {
+  border-color: var(--faint);
+}
+
+.list-search-field:focus-within {
+  border-color: var(--text);
+  box-shadow: var(--ring);
+}
+
+.list-search-field input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.list-search-field input::placeholder {
+  color: var(--faint);
+}
+
+.list-search-state {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--faint);
+}
+
+/* Game page: the share row ------------------------------------------------ */
+
+.game-share {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+  margin-top: var(--s-3);
+}
+
+.game-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  font-size: 13px;
+}
+
+.game-share-link {
+  padding: 4px 8px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.game-share-note {
+  font-size: 12px;
+  color: var(--faint);
+}
+
+/* 404 --------------------------------------------------------------------- */
+
+.notfound {
+  max-width: 68ch;
+  padding: var(--s-8) 0 var(--s-7);
+}
+
+.notfound-title {
+  margin: var(--s-3) 0 0;
+  font-size: clamp(30px, 4.4vw, 46px);
+  line-height: 1.05;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  color: var(--text);
+}
+
+.notfound-lead {
+  margin: var(--s-3) 0 0;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.notfound-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-top: var(--s-5);
+}
+
+.notfound-genres {
+  margin-top: var(--s-7);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--line);
+}
+
+.notfound-genres .chips {
+  margin-top: var(--s-3);
+}
+
+.notfound-hint {
+  margin: var(--s-6) 0 0;
+  font-size: 13px;
+  color: var(--faint);
+}
+
+/* Keyboard list, opened with "?" ------------------------------------------ */
+
+.shortcuts-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: var(--s-4);
+  background: rgba(11, 11, 12, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.shortcuts {
+  width: min(520px, 100%);
+  max-height: 88vh;
+  overflow: auto;
+  padding: var(--s-5);
+  border-radius: var(--r-xl);
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  box-shadow: var(--shadow-3);
+}
+
+.shortcuts-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  margin-bottom: var(--s-4);
+}
+
+.shortcuts-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.shortcuts-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin: 0;
+}
+
+.shortcuts-row {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.shortcuts-row dt {
+  display: flex;
+  gap: 4px;
+}
+
+.shortcuts-row dd {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.shortcuts-note {
+  margin: var(--s-4) 0 0;
+  font-size: 12px;
+  color: var(--faint);
+}
+
+@media (max-width: 520px) {
+  .shortcuts-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}

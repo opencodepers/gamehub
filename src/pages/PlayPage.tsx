@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { HeartButton } from '../components/HeartButton';
 import { GameTile } from '../components/GameTile';
+import { ShareRow } from '../components/ShareRow';
 import { gameBySlug, shotUrl } from '../lib/catalogue';
-import { controlsFor, moreLike, sessionLength } from '../lib/discover';
+import { controlsFor, sessionLength, similarByTags } from '../lib/discover';
 import { genreSlug } from '../lib/filters';
 import { href } from '../lib/router';
 import { screenStatus } from '../lib/screens';
@@ -42,7 +43,7 @@ export function PlayPage({ slug }: { slug: string }) {
     game.players === 'both' ? 'Single or multiplayer' : game.players === 'multi' ? 'Two or more' : 'Single player';
   const screenshot = screenStatus(game.slug) !== 'menu';
   const repoPath = game.repo.replace(/^https:\/\/github\.com\//, '');
-  const similar = moreLike(game, 4);
+  const similar = similarByTags(game, 4);
 
   const enterFullscreen = () => {
     const node = stage.current;
@@ -119,6 +120,8 @@ export function PlayPage({ slug }: { slug: string }) {
         </div>
       </div>
 
+      <ShareRow game={game} />
+
       <div className="game-cols">
         <section>
           <h2 className="game-section-title">About</h2>
@@ -175,9 +178,9 @@ export function PlayPage({ slug }: { slug: string }) {
           <div className="row-head">
             <div>
               <h2 className="row-title" id="more-like-title">
-                More like this
+                Similar games
               </h2>
-              <p className="row-why">Same genre or shared tags, picked from the catalogue.</p>
+              <p className="row-why">Four games that share a tag with this one, most shared tags first.</p>
             </div>
           </div>
           <div className="row-scroller">

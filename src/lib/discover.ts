@@ -146,6 +146,26 @@ export function controlsFor(game: Game): string {
   return 'Keyboard and mouse';
 }
 
+/**
+ * Four games that share tags with this one, most shared tags first. Genre is
+ * not used here, so the strip can hold a different kind of game that is still
+ * built around the same idea.
+ */
+export function similarByTags(game: Game, count = 4): Game[] {
+  const tagSet = new Set(game.tags.map((tag) => tag.toLowerCase()));
+  return games
+    .filter((other) => other.slug !== game.slug)
+    .map((other) => {
+      let shared = 0;
+      for (const tag of other.tags) if (tagSet.has(tag.toLowerCase())) shared += 1;
+      return { other, shared };
+    })
+    .filter((item) => item.shared > 0)
+    .sort((a, b) => b.shared - a.shared || a.other.title.localeCompare(b.other.title))
+    .slice(0, count)
+    .map((item) => item.other);
+}
+
 /** Four games that share a genre or a tag, best match first, this game left out. */
 export function moreLike(game: Game, count = 4): Game[] {
   const tagSet = new Set(game.tags.map((tag) => tag.toLowerCase()));

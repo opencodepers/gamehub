@@ -21,6 +21,16 @@ export function SearchBox() {
         event.preventDefault();
         input.current?.focus();
         input.current?.select();
+        return;
+      }
+      // A bare slash is the quick way in, unless the reader is already typing.
+      if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey) {
+        const target = event.target as HTMLElement | null;
+        const tag = target?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target?.isContentEditable) return;
+        event.preventDefault();
+        input.current?.focus();
+        input.current?.select();
       }
     };
     window.addEventListener('keydown', onKeyDown);
@@ -86,7 +96,7 @@ export function SearchBox() {
           onBlur={() => window.setTimeout(() => setOpen(false), 120)}
           onKeyDown={onKeyDown}
         />
-        <kbd className="kbd">Ctrl K</kbd>
+        <kbd className="kbd">/</kbd>
       </div>
 
       {showPanel && (
