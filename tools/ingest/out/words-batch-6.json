@@ -1,0 +1,458 @@
+[
+ {
+  "slug": "ldjam49-unstable-island-farming",
+  "title": "ldjam49 unstable island farming",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Yumao and Ovilia's entry for Ludum Dare 49",
+  "description": "Yumao and Ovilia's entry for Ludum Dare 49. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Unstable Island Farming •   • Yumao and Ovilia's entry for Ludum Dare 49. • Play! •   • Goal: Grow 40 carrots on the unstable island. • Controls: left/right/top/bottom to move, and space to do anything else. When you hit space , you should always follow the beat. Otherwise, there will be an earthquake and all your efforts are in vain. • Hints: When you grow certain amounts of carrots, more islands are unlocked. It's a good idea to grow on different islands so that you don't lose all the carrots when one island sinks. • Link on Ludum Dare: https://ldjam.com/events/ludum-dare/49/unstable-island-farming."
+ },
+ {
+  "slug": "leonida",
+  "title": "Leonida",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "open world",
+   "driving",
+   "3d",
+   "sandbox"
+  ],
+  "pitch": "An open-world crime sandbox in the browser.",
+  "description": "A GTA-style city you can drive and walk around, built with Three.js and Rapier physics. Traffic, pedestrians and a lot of road.",
+  "pageTitle": "LEONIDA",
+  "metaDesc": "",
+  "readme": "LEONIDA • A GTA VI-style open-world crime sandbox that runs in the browser. Vice City, State of Leonida, rebuilt as a stylized low-poly city in Three.js with Rapier physics. Everything — buildings, cars, people, audio — is generated from code; there are no downloaded assets. • Non-commercial fan project for testing. No Rockstar assets, logos, fonts or music are used. Grand Theft Auto, GTA and related names are trademarks of Take-Two Interactive; this project is not affiliated with or endorsed by Rockstar Games or Take-Two. • Play it •  https://bridge-mind.github.io/leonida/ — built from main on every push by GitHub Actions. Desktop Chrome, Edge or Firefox with WebGL2 and a keyboard + mouse; no mobile support. • Found a bug? Open an issue with the URL you used, the console output and the results of the debug actions listed under Debugging. • Run it •   • Click the canvas to lock the mouse"
+ },
+ {
+  "slug": "lepricons-rush",
+  "title": "Lepricons Rush",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lepricons Rush — a js13kGames 2026 game by @eguneys",
+  "description": "Lepricons Rush — a js13kGames 2026 game by @eguneys. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lepricons Rush - js13kGames 2026",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "librehold",
+  "title": "LibreHold",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "settlement",
+   "economy",
+   "army",
+   "medieval"
+  ],
+  "pitch": "Grow a settlement from a hut to a castle, then field an army.",
+  "description": "A free browser strategy game about rebuilding a settlement, raising troops and raiding neighbours.",
+  "pageTitle": "LibreHold — pixel-art village wars in your browser",
+  "metaDesc": "Free village wars in your browser. One-hour games against players and bots, or long worlds that last for weeks.",
+  "readme": "•  LibreHold  •    A free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an army, raid and conquer.   •    ▶ Play now in your browser — no download, no sign-up   •    Website ·  Development ·  Self-hosting ·  Contributing    •               •       • About • LibreHold is a multiplayer village strategy game that runs in the browser. Every world lives on the server, so your villages keep growing and your armies keep marching while you are away. Bots fill the map, so a world is never empty, even with a handful of friends. •  Alpha: the rules and balance still change, and worlds or accounts may be reset between updates. • - Instant games — one-hour matches on a small map at ×100 speed. Press Play now , get a guest nickname and a  developed village, and make your first conquest within minutes. No sign-up needed. - Private worlds — host a short game for fri"
+ },
+ {
+  "slug": "lights-out",
+  "title": "lights out",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "💡 Collect power-ups before the lights go out!",
+  "description": "💡 Collect power-ups before the lights go out!. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lights Out by remarkablegames",
+  "metaDesc": "💡 Collect power-ups before the lights go out!",
+  "readme": "• Lights Out •     • 💡 Collect power-ups before the lights go out! • This game was made for Gamedev.js Jam 2024, which the theme was Power . • Play the game on: • - itch.io - remarkablegames • Read the blog post. • Ideation • - Excalidraw • Prerequisites • - nvm • Install • Clone the repository: •   • Install the dependencies: •   • Environment Variables • Set the environment variables: •   • Update the Secrets in the repository Settings . • Available Scripts • In the project directory, you can run: •  npm start  • Runs the game in the development mode. • Open http://localhost:5173 to view it in the browser. • The page will reload if you make edits. • You will also see any errors in the console. •  npm run build  • Builds the game for production to the dist folder. • It correctly bundles in production mode and optimizes the build for the best performance. • The build is minified and the"
+ },
+ {
+  "slug": "little-last-light-web",
+  "title": "Little Last Light Web",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "godot-web-export",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A tiny Godot idle defense prototype",
+  "description": "A tiny Godot idle defense prototype. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Little Last Light",
+  "metaDesc": "",
+  "readme": "Little Last Light • A tiny Godot prototype with short survival runs: dodge creatures near fixed turrets, earn energy, and improve your defenses between attempts. • Play • https://pelletiermaxime.github.io/little-last-light-web/ • Click the game to focus it. During preparation, press Enter or click Start run . Use WASD / arrow keys to move and Space to cycle Low, Medium, and High brightness. Higher brightness earns more energy and attracts more creatures. • After a run, spend saved energy on turrets with B , then click inside the arena to place them. Click an existing turret to move it for free. Escape cancels placement. Turrets stay in place during runs; enemies get stronger and faster over time. • Energy and turret layouts are saved locally in your browser. Use the same browser profile and website to continue; clearing site data removes that progress. Saves do not sync between devices o"
+ },
+ {
+  "slug": "lost-in-a-space-odyssey",
+  "title": "Lost in a Space Odyssey",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lost in a Space Odyssey — a js13kGames 2017 game by @mguinea",
+  "description": "Lost in a Space Odyssey — a js13kGames 2017 game by @mguinea. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lost in a Space Odyssey - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Lost in a space odyssey ---   Synopsis Context Inspiration The Game • Data Structures To save space I have used tuples with commented indexes. • For an entity, the main structure is: - 0 position x - 1 position y - 2 angle (expressed in radians) - 3 radius • Tools I used - http://www.superflashbros.net/as3sfxr/ • References - https://coderwall.com/p/iygcpa/gameloop-the-correct-way - https://developer.mozilla.org/es/docs/Web/API/WebGL API/Tutorial/Using shaders to apply color in WebGL - https://flatuicolors.com/ - http://paletton.com/ - https://github.com/Rajawali/Rajawali/issues/520 • Requirements • Building for source   • Todos  - Write MORE Tests  - Add Night Mode • License ---- • MIT"
+ },
+ {
+  "slug": "loud-maze",
+  "title": "Loud Maze",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Loud Maze — a js13kGames 2017 game by @towc",
+  "description": "Loud Maze — a js13kGames 2017 game by @towc. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Loud Maze - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "loud-walls-js13k"
+ },
+ {
+  "slug": "ludum-dare-42",
+  "title": "ludum dare 42",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play ludum dare 42 in your browser, straight from its open-source repository.",
+  "description": "Play ludum dare 42 in your browser, straight from its open-source repository.. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Dyson's Fear • Something has caused a runaway chain reaction on your space station and now you're running for your life from a massive explosion! There's just one problem - there's only so much space station to run through - but there are intelligent wrenches that can build additional sections of the station laying around. How long can you sprint from the flames without running out of ship and flying into the vastness of space? Don't panic! This is Dyson's Fear . • What is this? • This project is a Gameboy game written for the Ludum Dare 42 game jam, which had the theme \"running out of space\". It was written almost entirely from scratch (some library functions were pre-written) in 72 hours. Notably, the game is written entirely in assembly. • How do I get it? • Once we have a release up on GitHub, you can download the ROM from the releases page. If that hasn't happened yet or you want th"
+ },
+ {
+  "slug": "luna-adventures",
+  "title": "Luna Adventures",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "procedural",
+   "dog",
+   "cute"
+  ],
+  "pitch": "Guide a pug through procedurally built platform levels.",
+  "description": "A cute 2D platformer about a pug trying to reach her human, with levels generated as you go.",
+  "pageTitle": "Luna Adventures",
+  "metaDesc": "",
+  "readme": "Luna Adventures • A cozy, pixel-art platformer starring Luna the pug puppy as she dashes toward her nerdy human. Phaser 3 + TypeScript on Vite; each run builds a seeded, procedural level (SMB3-adjacent speed, cozy vibes) and draws its world entirely at runtime — no image/audio asset pipeline. •  Play: GitHub Pages (deploys from main ) •  Stack: Phaser 3 · TypeScript (strict) · Vite 8 · Vitest 4 · Node 20 (CI) •  License: MIT · Source • Features • - Seeded procedural terrain: platforms, pits, and stair-steps (40 chunks × 12 tiles × 32px) - Progress bar toward your human at the end of the run - Random world theme each playthrough (Canadian neighbourhood, Mexican pueblo mágico, Matrix, Soda Pop World) with procedurally generated sprites and backgrounds - Themed win/lose end screen (DOM modal; colors follow the run’s theme) - Foes: cats (stompable) and roombas (sturdy unless powered up) - It"
+ },
+ {
+  "slug": "mane-course",
+  "title": "Mane Course",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Mane Course — a js13kGames 2026 game by @Etaoni",
+  "description": "Mane Course — a js13kGames 2026 game by @Etaoni. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Mane Course - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Mane Course •  Mane Course is a Quest-first WebXR game created for js13kGames 2026 . • You are the stablehand for three hungry baby unicorns. Read each unicorn's floating order, prepare the requested magical food, then grab, catch, pass, swat, and throw it into the correct unicorn's mouth. • The competition build is VR-only and was developed and tested on Meta Quest 2. No locomotion is required; it is designed to be played from the starting standing or seated position. • Gameplay • Orders combine a color, a food shape, and sometimes Stardust: • - Cloud Oven - Cloud Puff - Star Press - Star Crunch - Spiral Churn - Spiral - Stardust adds the sparkling modifier and persists through later color mixing • Primary colors can be served directly or mixed into orange, green, and violet. The campaign has four 13-serving shifts followed by unlockable one-strike Overtime . • Controls in VR: • - Grip "
+ },
+ {
+  "slug": "map3d",
+  "title": "Map3d",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "🗺️ Generate City 3D map with R3F",
+  "description": "🗺️ Generate City 3D map with R3F. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "map3d",
+  "metaDesc": "",
+  "readme": "🗺️ map3d   Generate a real world 3D map    •    Visit Website · Report Bugs    •   • About The Project • This is a 3D building mapping service implemented with React-Three-Fiber. It allows exporting as a GLB file, and all features are free to use. Based on this project, various functionalities such as digital twin , drone surveying , and GPS markers can be implemented. • The map files are based on OpenStreetMap data. •  [!IMPORTANT]  📢 This project cannot guarantee the accuracy of the data. Since it uses OpenStreetMap data, some height values may be missing or incorrectly recorded. To address this issue, an option will be added in the future to allow users to manually correct the data. • Roadmap • - [x] Create 3D Buildings - [x] Create Roads - [x] Export GLB - [ ] Building Texture - [x] Height Customization - [x] Edit mode: reshape buildings in 3D (Blender-style tools), move, remove or"
+ },
+ {
+  "slug": "marvinc",
+  "title": "MarvInc",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Zachlike with an immersive storyline told through emails",
+  "description": "Zachlike with an immersive storyline told through emails. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Marvellous Inc. by Marvellous Soft, yancouto, rilifon",
+  "metaDesc": "Zachlike with an immersive storyline told by emails.",
+  "readme": "Marvellous Inc. Copyright (C) 2018-2020 MarvellousSoft & USPGameDev Code under license GPLv3.0 , original assets under license CC BY-AS 4.0  • Marvellous Inc. v1.5.0 •  an open source zachlike indie game by MarvellousSoft and USPGameDev ~ 2016-2018  • Introduction • This game was made and submitted to the Ludum Dare 37 (http://ludumdare.com/), with the theme \"One Room\". • After that, the game was much improved and re-released. • ---------------------------------------------------- • Running • Marvellous Inc. runs on Windows, Linux and MacOS! The game is available on Steam and itch.io. Checkout our releases page for previous versions aswell. • ---------------------------------------------------- • Lore • Are you interested in working with cutting-edge, never before seen technology that has huge promise to change the way society works forever? Marvellous Incorporated is an international mu"
+ },
+ {
+  "slug": "mastermind",
+  "title": "Mastermind",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Mastermind",
+  "description": "A js13kGames entry, Mastermind. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "mastermind - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "mastermind js13kGames 2020 entry"
+ },
+ {
+  "slug": "match3",
+  "title": "Match3",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Match3 — a js13kGames 2026 game by @remarkablemark",
+  "description": "Match3 — a js13kGames 2026 game by @remarkablemark. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Match3 - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "• Match3 •       • 🌈 Match3 is a match-3 puzzle game built with JavaScript and the HTML5 canvas. Swap adjacent emoji tiles to create matches of three or more, trigger cascading combos, and chase high scores across three game modes. It was made for js13kGames 2026, where the theme was Unicorns and Rainbows . • Play the game on: • - Wavedash - itch.io - remarkablegames • Read the blog post or watch the YouTube Short. • Features • - Three game modes: Levels , Time Attack , and Endless  - Touch, mouse, and keyboard controls - Cascading matches with combo multipliers - Pastel rainbow canvas rendering with particle effects - Synthesized Web Audio sound effects - Build under 13 KB zipped • Install • Clone the repository: •   • Install the dependencies: •   • Available Scripts • In the project directory, you can run: •  npm start  • Runs the app in the development mode. • Open http://127.0.0.1:"
+ },
+ {
+  "slug": "mawlight",
+  "title": "Mawlight",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "MawLight — a js13kGames 2026 game by @JustGibas",
+  "description": "MawLight — a js13kGames 2026 game by @JustGibas. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "MawLight - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "JS13kGame2026 Second Time in a Game jam • Watch the gameplay video • Text in js13kgames website •  MawLight. The farther you go, the harder it gets.  Farm. Upgrade. Push forward.  • Start near spawn and defeat mobs. Collect white spiny orbs for XP; level up and choose 1 of 3 cards. • When you’re ready, step into a colored beacon to start a defense. Protect it through every wave to earn a powerful upgrade. • Keep moving away from spawn. Enemies get stronger, but so do the rewards. Build your power, push deeper, and take down the boss. •  Green orbs heal. Magnets attract XP.  •  Menu: ON/OFF shows current state. Press to toggle. •  Button Action   --- ---   MMO Toggle multiplayer   VR Enter/Exit VR   AUDIO Toggle all sound   SHOTS Toggle projectile sounds   SWAP Swap left/right controls: VR/mobile   INVERT Reverse X/Y look: desktop/mobile   LOCK Click to Lock cursor   CLOSE Close menu  •  "
+ },
+ {
+  "slug": "mega-man-battle-network-cyberworld-endless",
+  "title": "Cyberworld Endless",
+  "genre": "RPG",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "roguelike",
+   "battle-network",
+   "deck",
+   "fan-game"
+  ],
+  "pitch": "Dive into a new net every run as a Battle Network roguelike.",
+  "description": "A Battle Network roguelike with a fresh net each run, viruses and Navis from BN4 to BN6, and online net battles.",
+  "pageTitle": "Cyberworld Endless · a Mega Man Battle Network 6 roguelike, online",
+  "metaDesc": "A free roguelike on Mega Man Battle Network 6: a new net every run, played by the game itself from your own ROM, and a Net Square online to meet, trade and NetBattle. Play in the browser, on PC, Mac, Linux, Android, iPhone, Steam Deck or 3DS.",
+  "readme": "Mega Man Battle Network: Cyberworld Endless  •    A roguelike for Mega Man Battle Network 6, now online.  Jack MegaMan into a net that is new every run, and meet other players' MegaMen in the Net Square.   •    Play in the browser  &nbsp;·&nbsp;  Download  &nbsp;·&nbsp;  Player's guide  &nbsp;·&nbsp;  Project page  &nbsp;·&nbsp;  Discussions  &nbsp;·&nbsp;  Discord  &nbsp;·&nbsp;  itch.io    •       •  ロックマンエグゼ6（北米版）のローグライク、オンライン対応。 日本語のページはこちら  •       •   Everything you see and hear is BN6 itself, running from your own ROM: its battles, chips, PET, shops and music. Cyberworld Endless builds the net around it, one layer at a time, keeps the run going, and links players' games in a Net Square.   •   Free, and it stays free. If you like it, a ★ on this repository helps other Battle Network fans find it, and a coffee helps pay for the Net Square's server.   •  The Net Square  •      Meet E"
+ },
+ {
+  "slug": "memory-ldk",
+  "title": "Memory for Kids",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "memory",
+   "cards",
+   "kids",
+   "matching"
+  ],
+  "pitch": "Flip cards two at a time and match every pair.",
+  "description": "A memory card game for children in plain JavaScript with no dependencies, on GitHub Pages.",
+  "pageTitle": "Memory LDK",
+  "metaDesc": "Memory LDK - a friendly card matching game that helps kids train focus and working memory. Princesses, flowers, bugs, fish, toys and more.",
+  "readme": "Memory LDK 🧠💜 •       • A friendly card matching game for kids, built as a small static web app. •  ▶️ Play it here: https://cvera08.github.io/memory-ldk/  • No install, no build step, no accounts, no ads, no tracking. Open the page and play. • --- • What it is • The classic Concentration game: all cards start face down, you turn two over, and if they match they stay up. The board starts at maximum difficulty — every card is hidden — and gets easier by itself as pairs disappear. That built-in difficulty curve is exactly what makes the game work for a young child: it always ends in a win. • Seven themes, four board sizes, and a random draw from each theme pool, so the same theme never plays out the same way twice. •  Theme Cards   --- ---   👑 Princesses & Castles crowns, castles, unicorns, fairies, jewels   🌸 Flowers & Garden blossoms, sunflowers, clovers, mushrooms   🐰 Little Animal"
+ },
+ {
+  "slug": "meteor-breaker",
+  "title": "Meteor Breaker",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free arcade game in your browser: meteors are falling — break them apart before they reach the ground",
+  "description": "A free arcade game in your browser: meteors are falling — break them apart before they reach the ground. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Meteor Breaker",
+  "metaDesc": "",
+  "readme": "Meteor Breaker • A free arcade game you play in your browser: meteors are falling — break them apart before they reach the ground. •  Live: https://jesuslovestyler.github.io/Meteor-breaker/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "meteor-power",
+  "title": "meteor power",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play meteor power in your browser, straight from its open-source repository.",
+  "description": "Play meteor power in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "💤🐈",
+  "metaDesc": "Snoring Cat makes pixel-art 2D platformer games using Godot.",
+  "readme": "Meteor Power •  Play the game!     Watch a gameplay video!     Checkout the original Ludum Dare version!  •       •  Meteor Power is a mobile RTS point-and-click 2D platformer.    ☄️🤖 Build solar stations, connect power, avoid meteors!  • 💿 Software used • - Godot: Game engine. - Piskel: Pixel-art image editor. - Aseprite: Pixel-art image editor. - Bfxr: Sound effects editor. - DefleMask: Chiptune music tracker. - Surfacer: Framework for procedural path-finding across 2D platforms. - Scaffolder: Framework for general app and UI infrastructure. - SurfaceTiler: Framework for \"next-level\" autotiling. • ⚙️ Getting set up •  NOTE: This repo uses Git submodules to include frameworks. • To learn more about how the code works, checkout the Surfacer and Scaffolder READMEs. • 📃 Licenses • - All code is published under the MIT license. - All art assets (files under assets/images/ , assets/music/"
+ },
+ {
+  "slug": "midfightmasses",
+  "title": "midfightmasses",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Sarvente's Mid-Fight Masses - The Definitive Release",
+  "description": "Sarvente's Mid-Fight Masses - The Definitive Release. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Game Jolt - Share your creations",
+  "metaDesc": "",
+  "readme": "Sarvente's Mid-Fight Masses - The Definitive Release Created as an alternative for the original Mid-Fight Masses mod, this mod is quite literally the DEFINITIVE version of MFM! • GameBanana • GameJolt • Psych Engine originally used on Mind Games Mod, intended to be a fix for the vanilla version's many issues while keeping the casual play aspect of it. Also aiming to be an easier alternative to newbie coders. • About: • Mid-Fight Masses! You know, that one mod. The one that doesn't have countryhumans. • Yeah, it's back, and it's better than ever! In this remaster, the beloved Sarvente is back... in a brand-new engine! No more dropped inputs or disappearing notes! Best of all, it's completely recharted by yours truly! • During a long road trip, Boyfriend really needs to go to the bathroom. After miles of nothing, Boyfriend and Girlfriend finally reach a small town. Paying a local church a "
+ },
+ {
+  "slug": "minesweeper",
+  "title": "Minesweeper",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "WebWorker powered Minesweeper game written in JavaScript, HTML and CSS",
+  "description": "WebWorker powered Minesweeper game written in JavaScript, HTML and CSS. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "JavaScript Minesweeper by michaelbutler",
+  "metaDesc": "",
+  "readme": "Minesweeper.js •   • By Michael Butler • A WebWorker powered Minesweeper game written in JavaScript, HTML and CSS. Yes, using webworkers just for minesweepr might be overkill but for when this was first written around 2013 it actually made a visible difference in Firefox at least. But it is also an exercise to understand how they work and pass messages between the main UI thread and the background thread. • Demo: https://michaelbutler.github.io/minesweeper/ • Features: • - User can choose difficulty level - Custom option with configurable grid size (X, Y) and number of mines - Stopwatch with score keeping (LocalStorage) - Stack based grid traversal algorithm for memory efficiency - HTML5 web worker (if supported) will be used to perform the stack algorithm outside of the UI thread • How to use: • Download all the files and open index.html in a modern web browser. • Example HTML usage: • "
+ },
+ {
+  "slug": "mineworld",
+  "title": "MineWorld",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "voxel",
+   "3d",
+   "exploration",
+   "sandbox"
+  ],
+  "pitch": "Explore a blocky world in the browser.",
+  "description": "A 3D pixel-style block world built with Three.js and plain ES modules, with keyboard and touch controls and no build step.",
+  "pageTitle": "像素方块世界",
+  "metaDesc": "像素方块世界 - 3D像素风格方块世界探索游戏",
+  "readme": "像素方块世界 (Voxel Block World) • 🎮 一个基于 Three.js 的 3D 像素风格方块世界探索游戏 • 项目简介 • 这是一个使用原生 Web 技术构建的 3D 体素游戏，玩家可以在无限生成的方块世界中探索、建造和冒险。游戏支持桌面端和移动端，提供流畅的游戏体验。 • 功能特性 • - 🎲 无限地形生成 - 基于 Simplex 噪声算法生成自然地形 - 🏗️ 方块建造系统 - 支持多种方块类型的放置与破坏 - 🤖 AI 机器人 - 侦察机器人和重型机器人在世界中巡逻 - 🎨 像素风格 - 经典的 16x16 像素纹理设计 - 📱 跨平台支持 - 桌面端键鼠操作 + 移动端触控操作 • 游戏预览 • 游戏界面 •   • 方块建造 •   • 机器人 NPC •   • Density 立墙 •   • 场景展示 •   • 操作说明 • 桌面端 •  操作 功能   ------ ------   W/A/S/D 移动   鼠标移动 视角旋转   空格 跳跃   左键 放置方块   右键 破坏方块   1-6 / 滚轮 切换方块类型   ESC 暂停   = / Ctrl+滚轮上 放大画面   - / Ctrl+滚轮下 缩小画面   0 重置视野  • 移动端 •  操作 功能   ------ ------   左下摇杆 移动   右侧滑动 视角旋转   「跳」按钮 跳跃   「放」按钮 放置方块   「拆」按钮 破坏方块   底部物品栏 切换方块类型  • 技术栈 • - 渲染引擎 : Three.js r160 - 语言 : JavaScript (ES Module) - 样式 : 原生 CSS - 构建 : 无需构建步骤 • 快速开始 • 本地运行 •   • 然后在浏览器中访问 http://localhost:5000  • 在线体验 • 访问 GitHub Pages: https://evedensity.github.io/MineWorld/ • 项目结构 •   • 方块类型 •  方块 类型 说明   -"
+ },
+ {
+  "slug": "minilens",
+  "title": "Minilens",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Puzzle game where you dispose of waste and collect flowers",
+  "description": "Puzzle game where you dispose of waste and collect flowers. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Minilens",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "misconnected",
+  "title": "Misconnected",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Misconnected",
+  "description": "A js13kGames entry, Misconnected. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Misconnected - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "JS13K-Disconnected A JS13K Competition Entry Game. Absolute Work-in-progress. • Big Tank to Cerel the Canadian person you can find him here:  https://github.com/HorizonShadow • TODO, or in other words, the gameplan.  - [X] Implement custom text coloring  - [X] Develop game board / grid, plan out movement (fluid / rigid to grid)  - [X] Create game phase sprites  - [X] Implement base game mechanics  - [X] Create tutorial  - [X] Golf it! (into separate file plz) • Storytime! You know that feeling, when you are sitting in front of your PC (ok, just for the sake of peace of mind) or console, mindlessly clicking around, opening and closing applications while popping in and out of reddit?  • That feeling, when you just can't decide what exactly you want to do / play? • Yeah. Annoying. I know. • But then, out of the corner of your eye, you spot that one game. • Yes. The one game, whose sight ins"
+ }
+]

@@ -1,0 +1,461 @@
+[
+ {
+  "slug": "back-to-space",
+  "title": "Back to Space",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Back to Space",
+  "description": "A js13kGames entry, Back to Space. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Back to Space - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "BackToSpace Entry for the 2019 Js13k Games competition"
+ },
+ {
+  "slug": "backcountry",
+  "title": "Backcountry",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "ISC",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Backcountry — a js13kGames 2019 game by @michalbe & @stasm",
+  "description": "Backcountry — a js13kGames 2019 game by @michalbe & @stasm. Open source under ISC, with a browser build from its own repository.",
+  "pageTitle": "Backcountry - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "🤞 goodluck • A template for creating small and fast browser games. • Getting Started •  goodluck is not a typical library. It's not suitable for installing via  npm install . Instead, use it as a template: clone it into a new repo, remove features you don't need, and hack away. • 1. Create a new repository  using goodluck as a template. 2. Clone the newly created repository. 3. npm install the build tools. 4. npm start the development server. • Production builds are bundled into a single .js file and optimized for size. You can find them in public/opt . • 5. npm run build  • Design Principles •  goodluck is a template for creating small browser games. Apart from the game loop and the rendering pipeline, goodluck doesn't give you much more code. We like to think of goodluck as a set of good practices, architecture decisions, and tools. • 1. Keep the scope small. Always start with the MVP"
+ },
+ {
+  "slug": "backdooms",
+  "title": "Backdooms",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Backdooms - Game inspired by DOOM 1993 and The Backrooms, small enough to be self contained inside a QR code",
+  "description": "Backdooms - Game inspired by DOOM 1993 and The Backrooms, small enough to be self contained inside a QR code. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "THE BACKDOOMS",
+  "metaDesc": "Running DOOM on a QR Code. A compressed, self-extracting HTML game inspired by DOOM 1993 and The Backrooms.",
+  "readme": "The Backdooms: Running DOOM on a QR Code  •          Yes, this is literally the entire game. You can scan it to play.   •           • 🚀 Project Overview •  The Backdooms is a compressed, self-extracting and infinitely generating HTML game inspired by DOOM 1993 and The Backrooms that can be launched and played in a web browser directly from a QR code. • This project was a week-long study I performed (now slightly longer) designed to push the limits of QR code storage and compression, to demonstrate an innovative method of hosting lightweight web applications entirely within a QR code. • --- •    Play a slightly less compressed version of this game here     Yes, it's 8bit Undertale Music There    •       • --- • 📜 Features • ✅ Fully Offline: No internet connection is required to play the game after scanning the QR code. The URL basically has the ENTIRE code to the game • ✅ Extreme Compre"
+ },
+ {
+  "slug": "backpackless",
+  "title": "backpackless",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "GMTK Game Jam 2019 entry",
+  "description": "GMTK Game Jam 2019 entry. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Backpackless by Andrew",
+  "metaDesc": "A dungeon crawler with some sudden twist regarding hero&#039;s backpack ;)",
+  "readme": "Backpackless ------------ Entry for the GMTK Game Jam 2019. • A dungeon crawler with some sudden twist regarding hero's backpack :wink:"
+ },
+ {
+  "slug": "bartop-2-players-with-raspberry-pi",
+  "title": "Bartop 2 Players With Raspberry PI",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Wooden Bartop Arcade 2 Players with Raspberry Pi: 17\" LCD monitor, Marquee with LED lights and stereo speakers",
+  "description": "Wooden Bartop Arcade 2 Players with Raspberry Pi: 17\" LCD monitor, Marquee with LED lights and stereo speakers. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Daniele Simonin",
+  "metaDesc": "Daniele Simonin: code, web &amp; tech. My life as a nerd.",
+  "readme": "Bartop 2 Players with Raspberry Pi • Plans, sources and notes of my bartop arcade: an arcade cabinet small enough to sit on a table, yet large enough to house the monitor and a 2-player control panel (no coin box). •   • Features •  Wood cabinet (14 mm poplar plywood)  17\" LCD monitor  Stereo speakers  LED-backlit marquee  Control panel for 2 players  Powered by Raspberry Pi with RetroPie • Photos • The construction steps and the finished bartop. Click a photo for the full-size version. •    --- --- ---   1. Cutting the wood parts 2. Preparing the parts for assembly 3. First assembly of the wood parts   4. First assembly completed 5. Wood finishing 6. Wood finishing   7. Wood finishing 8. Rear door open 9. Rear door closed, held by a magnet   10. Control panel open, with the wiring 11. The finished bartop 12. Control panel   13. The finished bartop  • Cabinet • I designed the cabinet wit"
+ },
+ {
+  "slug": "bitbout",
+  "title": "bitbout",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A single-screen, local competitive platformer 2-4 players duke it out while trying not to fall to their doom",
+  "description": "A single-screen, local competitive platformer 2-4 players duke it out while trying not to fall to their doom. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "bitbout by Benji Kay",
+  "metaDesc": "Local deathmatch platformer for up to 4 players",
+  "readme": "A single-screen, local competitive platformer • 2-4 players duke it out while trying not to fall to their doom. Each player has 3 lives and limited HP. Last bit standing wins! • Play it! • Code, design and sound by Benji Kay. @okaybenji • Art and animation by Adam Bing. @Exciteless • Written with Phaser, with chiptune2.js for SFX and music. • 1. Install dependencies via npm install  2. Build with npm run build or auto-build when scripts change with npm run watch  • Game Controls • Supports PS4 DualShock 4 and Xbox One controllers! •  Blue : Gamepad 1, or move with W S A D and attack with Q   Pink : Gamepad 2, or move with UP DOWN LEFT RIGHT and attack with SHIFT   Green : Gamepad 3, or move with I K J L and attack with U   Purple : Gamepad 4, or move with T G F H and attack with R  • Change the map with M  Change the number of players with P  Change the BGM (music) with B   Restart the g"
+ },
+ {
+  "slug": "blade-13-prism-break",
+  "title": "Blade 13 Prism Break",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "BLADE:13 - PRISM BREAK — a js13kGames 2026 game by @vionzoro",
+  "description": "BLADE:13 - PRISM BREAK — a js13kGames 2026 game by @vionzoro. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Blade:13 - Prism Break - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "BLADE:13 — PRISM BREAK •  An 8-bit cyberpunk survivors-like in 13 kilobytes.  UNICORN, the city's rainbow-energy AI, has corrupted every machine into a prism beast. A standing chibi unicorn cuts back with one rainbow monomolecular blade, collects seven-color shards, and triggers PRISM BREAK before the BLACK UNICORN ends the run. •  js13kGames 2026 entry — Theme: Unicorns and Rainbows — Desktop + Mobile •  Play: TODO (link)  Source: this repository • --- • Controls •  Desktop   Key Action   --- ---   WASD / arrows Move   SPACE Blink (chain-strike up to N nearby foes)   F / Shift PRISM BREAK (only when charged)   1 2 3 Pick a level-up card   M Mute  •  Mobile — one thumb does everything  - Drag anywhere — a virtual stick appears under your thumb; drag to move. - Tap (no drag) — Blink. - The PRISM BREAK button only appears when it is charged. - Portrait is auto-detected: the canvas, the pix"
+ },
+ {
+  "slug": "blocksbeyondthestars",
+  "title": "BlocksBeyondTheStars",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A block-based 3D space crafting game: explore procedurally generated planets across many star systems, mine and craft,…",
+  "description": "A block-based 3D space crafting game: explore procedurally generated planets across many star systems, mine and craft,…. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Blocks Beyond The Stars | 3D Space Crafting Game",
+  "metaDesc": "Entdecke Blocks Beyond the Stars: ein blockbasiertes Weltraumspiel mit Crafting, Raumschiffen, Planeten, Basenbau, Multiplayer und selbst hostbaren Servern.",
+  "readme": "•   • ⬇️ Download & Play (latest release — Windows · Linux · experimental macOS) · 🌍 Play Official Worlds (in the client) · 🕹️ …or in your Browser · 🌐 Website · 📝 Devblog · 🎙️ Daily Dev Podcast · 📚 Book & Audiobook · 🎬 Let's Play (German audio) · 📜 Changelog · ⭐ Star us on GitHub · 🤝 Contribute · 🐛 Report a Bug •  An experimental 3D Voxel Space Game, 100% generated by AI, driven by the imagination of a 10-year-old.  • 👨‍👩‍👧 Made for families. Built by a dad and his 10-year-old and designed to be safe and fun for kids (~8+): no gore, no mature content. Multiplayer chat and the names players choose are kept friendly by our Code of Conduct. • ⭐ Like the idea of a 10-year-old's dream game? Tapping the Star button at the top of this page takes one second, makes Justus's day, and helps more families discover Blocks Beyond The Stars. Thank you! 💛 • 📖 The Story: A Next-Gen Family "
+ },
+ {
+  "slug": "bluegill-pond",
+  "title": "Bluegill Pond",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free fishing game in your browser: cast into a quiet pond and catch bluegill",
+  "description": "A free fishing game in your browser: cast into a quiet pond and catch bluegill. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Bluegill Pond",
+  "metaDesc": "",
+  "readme": "Bluegill Pond • A free fishing game you play in your browser: cast into a quiet pond and catch bluegill — a small love letter to the bluegill aquaculture Tyler is exploring at home. •  Live: https://jesuslovestyler.github.io/Bluegill-pond/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "bo-the-dog",
+  "title": "bo The Dog",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Bo the dog — a js13kGames 2018 game by @asisaa",
+  "description": "Bo the dog — a js13kGames 2018 game by @asisaa. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Bo the dog - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "BO THE DOG A 13kb javascript game for fun and learning. • Bos story Bo the dog fell into the RGB screen. Can you help Bo to find his way back into the offline world? • How to play Download the code and just open the index.html on your Desktop. • Start game: \"enter\" Navigation: Use the \"arrow keys\" to navigate Bo Pause game: \"p\" • Collect the \"RGB-dots\" to change Bos color. Collect the \"RGB-pixel\" items in Bos color to increase your score. • WON (Bo can go offline): Score = 100 GAME OVER (Bo has to stay in the screen): Score =< -50 • Compatibility Desktop: Chrome, Safari, Firefox • Libs Kontra.js https://straker.github.io/kontra/ • 13kb Game Challenge Main theme for the 2018 competition is \"offline\". All code and game assets need to be smaller than 13,312 bytes. https://js13kgames.com/ • Author Asisa Asseily https://github.com/asisaa •  Contribution  Idea session, debugging support and de"
+ },
+ {
+  "slug": "branch-and-conquer",
+  "title": "Branch & Conquer",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "rts",
+   "economy",
+   "terrain",
+   "tactics"
+  ],
+  "pitch": "Manage an economy and command mixed forces on a strategic map.",
+  "description": "An open-source real-time strategy game for the web, built around economy, combined-arms units and holding terrain.",
+  "pageTitle": "Branch & Conquer",
+  "metaDesc": "Branch & Conquer: a real-time strategy game that runs in your browser.",
+  "readme": "•       •  Real-Time Strategy Across Land, Air, and Sea  •    An open-source real-time strategy game built for the web. Master your economy, command combined-arms forces, control strategic terrain, and outmaneuver your enemies.   •       •    Showcase   &nbsp;·&nbsp;  Core Gameplay   &nbsp;·&nbsp;  Game Modes   &nbsp;·&nbsp;  Arsenal   &nbsp;·&nbsp;  Battlefields   &nbsp;·&nbsp;  Architecture   &nbsp;·&nbsp;  Quick Start   &nbsp;·&nbsp;  Contribute    •           •  Desktop browser with WebGL, keyboard, and mouse · No account required.  •   •   • Gameplay Showcase •       •  Sandbox match on Verdant Divide: armored spearheads contesting river bridges, territory borders, and Shared Tunnels.  •   • https://github.com/user-attachments/assets/df115107-3203-4164-b89a-5f91f968ffb0 •    Gameplay Trailer (1080p) · Direct MP4 link · Play live in browser    •   •                Base &amp; Crystal "
+ },
+ {
+  "slug": "brick-breaker",
+  "title": "Brick Breaker",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free brick breaker game in your browser: paddle, ball, and a wall of bricks — the arcade classic",
+  "description": "A free brick breaker game in your browser: paddle, ball, and a wall of bricks — the arcade classic. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Brick Breaker",
+  "metaDesc": "",
+  "readme": "Brick Breaker • A free brick breaker game you play in your browser: paddle, ball, and a wall of bricks — the arcade classic, kept simple and quick. •  Live: https://jesuslovestyler.github.io/Brick-breaker/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "bridge-the-gap",
+  "title": "Bridge The Gap",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Bridge The Gap — a js13kGames 2015 game by @softvar",
+  "description": "Bridge The Gap — a js13kGames 2015 game by @softvar. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Bridge The Gap - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "Bridge The Gap ============== • Entry game for js13kGames competition. • A simple HTML5 game where a player has to create bridges in order to cross buildings. •     • Rules ----- • 1. Press down to start creating a bridge. 2. Release to lay down the bridge across buildings. 3. If bridge completely lies over buildings, player is awarded with a +1 score and is moved ahead. 4. If a player places one of the bridge's end exactly over the mid-point(central point) of the building, a bonus +1 point is awarded. 5. If bridge fails to completely lie across the two buildings, then game is OVER! • REVERSED Mode ------------- • 1. REVERSED mode is set in an aperiodic manner(at random intervals) where buildings swap their locations and a player has to lay bridge in an opposite direction(RIght to Left). • Technology ---------- • This game is developed using HTML5, CSS3 and JavaScript. • Animations and T"
+ },
+ {
+  "slug": "build-world",
+  "title": "Build World",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Build interactive 3D worlds with high-quality assets from Thrixel and your AI agent of choice",
+  "description": "Build interactive 3D worlds with high-quality assets from Thrixel and your AI agent of choice. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "AI 3D Model Generator for Your Coding Agent | Thrixel",
+  "metaDesc": "Create editable 3D models from text and images with Thrixel. Generate assets with intelligently named parts in the browser or with Claude Code, Codex, and Cursor.",
+  "readme": "Build World • Build interactive 3D worlds with high-quality assets from Thrixel and your AI agent of choice. • Claude Code (or your preferred agent) handles the logic, interactions, and scene setup. Thrixel generates, organizes, and manages the 3D assets. Save your coding agent tokens and time by using Thrixel to generate 3D assets faster and at higher quality than Claude Code. • Build World currently supports Three.js , Roblox , Unity , and Unreal Engine . This page covers Claude Code , but the workflow works with other coding agents as well. •  Build World was previously called Goal to Game. The name changed because the skill goes beyond games: it can build interactive experiences, simulations, educational experiences, virtual tourism and historical recreations, AR/VR experiences, and more. • Thrixel inside the Gauntlet Loop • Build World uses a gauntlet loop-like iterative workflow fo"
+ },
+ {
+  "slug": "business-tycoon",
+  "title": "Business Tycoon",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "tycoon",
+   "office",
+   "management",
+   "startup"
+  ],
+  "pitch": "Grow an AI startup from one desk to a campus.",
+  "description": "An office simulator about hiring, desks and the next funding round. Start in a small studio and build out the floor plan as the company grows.",
+  "pageTitle": "Business Tycoon — Free AI Office Simulator Game | TeamDay.ai",
+  "metaDesc": "Build and manage your dream AI startup in this free browser game. Hire AI agents, furnish your office, complete projects, and grow your company from a tiny studio to a tech empire.",
+  "readme": "•  Business Tycoon  •    An open-source isometric AI office simulator you can play right in your browser.   Build your startup from a tiny studio to a tech empire. No install, no sign-up, no paywall.   •    Play Now &nbsp;&middot;&nbsp;  Discord &nbsp;&middot;&nbsp;  GitHub &nbsp;&middot;&nbsp;  Report Bug    •               • --- • What is Business Tycoon? • Business Tycoon is a free, browser-based tycoon game where you run an AI startup. You start with a small office and a dream — hire AI agents, assign them to projects, research new tech, manage your finances, and grow your company level by level. • Everything runs client-side. No server, no database, no accounts. Just open the link and play. • Gameplay • - Build your office — Place rooms, corridors, and furniture in an isometric office builder. Expand as you grow. - Hire AI agents — Each agent has unique skills, a personality, and mo"
+ },
+ {
+  "slug": "bye-bye-alien",
+  "title": "Bye Bye Alien",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "shooter",
+   "space",
+   "aliens",
+   "phaser"
+  ],
+  "pitch": "Shoot the invading aliens before they reach you.",
+  "description": "A 2D space shooter built with Phaser 3 and TypeScript.",
+  "pageTitle": "Bye Bye Alien",
+  "metaDesc": "",
+  "readme": "Bye Bye Alien 👾🛩️ • A 2D space-shooter built with Phaser 3 , TypeScript , Vite and Vitest . •   • Pick one of four ships on the start screen, then battle waves of Independence-Day-style alien saucers, dodge asteroid obstacles, grab a  UFO-disguise power-up that maxes out all stats for 10 seconds, and survive long enough to face the Mothership boss that appears after 30 seconds. • All graphics are procedurally generated pixel art — no external image assets required. • --- • Quick Start •   • Controls • Start screen (ship selection) •  Key Action   ----- --------   ← / A Previous ship   → / D Next ship   ENTER / Space Launch game   Click Select & launch  • In-game •  Key Action   ----- --------   W / ↑ Move up   A / ← Move left   S / ↓ Move down   D / → Move right   Space Fire (also auto-fires)   R Restart with same ship (after game over)   Q Return to ship selection (after game over)  •"
+ },
+ {
+  "slug": "calculuser",
+  "title": "Calculuser",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "logic",
+   "lambda-calculus",
+   "deduction",
+   "education",
+   "code"
+  ],
+  "pitch": "Build booleans, numerals and recursion to satisfy 82 orders.",
+  "description": "A deduction puzzle about untyped and gradual-typing lambda calculus with SKI combinators. Work through 82 orders of logic construction.",
+  "pageTitle": "Calculuser · 装置工坊",
+  "metaDesc": "Calculuser · 基于 λ 演算与渐进类型理论的工坊建造与逻辑推演解谜游戏",
+  "readme": "Calculuser •   •   •  【全解锁参考】 【游戏下载】 【交流群】 •   • 一款基于渐进式类型 λ 演算（Gradual Typing Lambda Calculus）与组合子逻辑（Combinatory Logic, SKI）的逻辑构造与推演解谜类游戏。玩家在工坊中装配组合子与 λ 抽象装置，通过信号喂入与归约完成各章节来客的委托。支持 Web 端与 Windows 桌面端运行。 • 游戏中的所有装置均严格遵循 α-等价、β-归约与类型一致性规则，并非黑盒脚本。从基础的 I、K、S 组合子起步，经由布尔逻辑、邱奇数、不动点递归到带类型标注的零件装配与自由沙盒推演，所有高级构件均由基础零件逐层封装而成。 • 同行的码 • 本作围绕「同行」主题展开双重释义： • - 一行流：函数式编程推崇克制而优雅的一行流表达式，不依赖冗余的多行语句或状态变更，仅借由表达式的复合传递语义；而在一切函数式语言的源头 λ 演算中，这种极简被推向极致——无需分支关键字或显式循环，仅凭 同一行 纯函数表达式的嵌套与归约，便足以构造布尔、算术、代数数据类型乃至不动点递归，将整座计算世界浓缩于一行之中。 - 并肩同行：玩家在绘图室中与助手机械臂「小丘」协作，前序关卡封装的装置也会成为后续关卡的基石零件，伴随玩家一同走完从 I / K / S 到奇异点递归的旅程。 • 核心玩法与模式 • 游戏目前共包含 7 个章节、82 个关卡 ，以及独立的自由实验台，内容覆盖从基础组合子到序对（积类型）、和类型、邱奇数、列表、二叉树及 Y / Θ 不动点递归的完整构造体系： • - 构建订单（build） ：使用基础组合子（ I 、 K 、 S ）及已解锁装置进行拼接、开槽抽象（ λ ）与喂入推导（Apply），满足全部输入输出测试用例，并可冲击精简零件数（Par）三星评价。 - 类型契约（typebuild） ：分布在第 2 至第 7 章，共 15 关。在构建等价计算逻辑的同时，须满足渐进类型 λ 演算（GTLC）的目标类型签名与显式参数类型标注要求。 - 试机推演（run） ：观察表达式的"
+ },
+ {
+  "slug": "candy",
+  "title": "Candy Wrapper",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Controls: Arrows + Spacebar / WASD / IJKL / Gamepad Support Press Escape for Fullscreen Candy Wrapper is Open Source !",
+  "description": "Controls: Arrows + Spacebar / WASD / IJKL / Gamepad Support Press Escape for Fullscreen Candy Wrapper is Open Source !. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Candy Wrapper by Harmony Monroe",
+  "metaDesc": "20 Levels of Screen-Wrapping Arcade Action!",
+  "readme": "Candy Wrapper • Candy Wrapper is a Looping Platformer Arcade Game! • Built with Godot Engine 4.4.1 • Full Game at: https://harmonymonroe.itch.io/candy • License MIT license, see LICENSE for more information. • Screenshots"
+ },
+ {
+  "slug": "carrot-defense",
+  "title": "Carrot Defense",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "tower defense",
+   "waves",
+   "canvas",
+   "garden"
+  ],
+  "pitch": "Hold the garden through fifteen waves of attackers.",
+  "description": "A tower defence game in the style of Carrot Fantasy. Fifteen waves, five tower types and every sprite drawn on canvas with no dependencies.",
+  "pageTitle": "保卫萝卜 · 网页塔防",
+  "metaDesc": "打开即玩的网页塔防：5 种塔、15 波、零依赖、无账号。",
+  "readme": "保卫萝卜 · 网页版 V2 • 打开即玩的塔防。5 种防御塔、15 波、单局约 10 分钟。零依赖、零构建、无后端、无账号、无埋点。 • 跑起来 • 直接用浏览器打开 index.html 即可，不需要构建。 • 或者起一个静态服务器（推荐，ES 模块在 file:// 下会被浏览器拦截）： •   • 操作\\n\\n点一次塔卡只放一座塔——想连放就再点一次卡。暂停时一切按钮都会置灰（包括开波与升级），不会让你点了才吃到「暂停中不能…」的提示。 •  操作 方式   --- ---   建造 点底部塔卡 → 点草地   升级 / 拆除 点场上已有的塔   开波 空格 / 「立即开战」   选塔 1 – 5   暂停 P   取消选中 Esc / 右键  • 这个版本做了什么 • 上一版的 PRD 产品决策很清楚，但拿到手上没法直接开工——缺地图数据、波次编队、战斗规则、经济公式、状态机、UI 规格。V2 把这六块全部写成了代码： • - 地图是数据 ： js/data.js 里一张 10×16 的字符网格（ . 可建造 / # 路径 / o 装饰），96 个可建造格、27 个路径格、路径长 1656px，都有测试守着。 - 波次是数据 ：15 波，每波是「类型 / 数量 / 间隔 / 延迟」的编队表，改难度不碰逻辑。 - 战斗规则写死并被测试覆盖 ：最远索敌、护甲减法保底 1 点、护盾先扣、减速取最强不叠加、灼烧每 0.25s 一跳且无视护甲、溅射不衰减、投射物不重新索敌。 - 经济有公式 ：起始 320 金币，升级价 round(造价 × 1.3^等级) ，拆除返还累计投入的 60%，清波奖励 40 + 波次×10 。 - 状态机显式化 ： build → wave → build…→ won / lost ，暂停是独立开关；结束后建造 / 开波 / 倍速全部锁定，只留重开。 - 倍速不改结果 ：3× 不是把 dt 放大三倍，而是每帧多跑三步固定步长——放大步长会让碰撞和灼烧 tick 悄悄变味。 • 手感做了什么\\n\\n这一版的重心从\"能跑\"挪到了\"有反馈\"，全部在零"
+ },
+ {
+  "slug": "celestial-beyonds",
+  "title": "Celestial Beyonds",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A bee-themed space hub exploration and action platformer created for my MSc dissertation, exploring AI companionship i…",
+  "description": "A bee-themed space hub exploration and action platformer created for my MSc dissertation, exploring AI companionship i…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Game Jolt - Share your creations",
+  "metaDesc": "",
+  "readme": "MSc Dissertation  •   •   • Project Details  Project Title The Celestial Beyonds   :------------- :-------------   Course MSc Serious Games and Virtual Reality   Module MSc Dissertation   University The Glasgow School of Art (SimVis)   Students John Shields   Supervisor Dr. Sandy Louchart   Grade Achieved B  •   •   • Play The Celestial Beyonds! •   About A bee-themed space hub exploration and action platformer created for my MSc dissertation, exploring AI companionship in Serious Games.  Built in Unity and deployed to WebGL, featuring real-time AI dialogue powered by a Python–Flask chatbot via REST APIs and hosted on AWS EC2 with NGINX. • Narrative The Celestial Beyonds is the world the game is set in. The Celestial Beyonds (‘The Beyonds’ for short) is set in the distant future, in deep interstellar space and is far, far away from Planet Earth. Throughout The Beyonds, there are scattere"
+ },
+ {
+  "slug": "chess-royale",
+  "title": "Chess Royale",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "chess",
+   "engine",
+   "puzzles",
+   "strategy"
+  ],
+  "pitch": "Play chess against an alpha-beta engine with a move coach.",
+  "description": "Browser chess with an alpha-beta engine, an opening book, a board heat map and mate-in-one puzzles.",
+  "pageTitle": "Chess Royale – Play chess against a built-in engine",
+  "metaDesc": "Chess Royale: a luxurious, offline-ready chess game with a full-rules engine (castling, en passant, promotion), three AI levels, undo, save and PWA install.",
+  "readme": "Chess Royale • Free browser chess with a built-in engine, an agentic AI coach, opening retrieval (RAG), a convolution influence map, mate-in-1 puzzles and an offline pass-and-play tournament. Installable PWA. MIT licence. Built by Nikhil Chary Sriramoju. • Screenshots  Mobile home Agentic coach trace   --- ---    •  Heatmap and move tips Offline Arena   --- ---    •     • What makes it stand out - Verified rules engine: move generation matches the standard perft counts (20, 400, 8,902, 197,281), so castling, en passant, promotion and pins behave correctly. - A coach that shows its work: the agent lists every tool call (threat scan, opening retrieval, convolution map, search) before it advises, instead of giving a black-box answer. - Truly offline multiplayer: the Offline Arena runs a 2 to 8 player round-robin with standings on one device, with no internet. - AI keys stay server-side: Ant"
+ },
+ {
+  "slug": "city-of-lost-drones",
+  "title": "City of Lost Drones",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "City of Lost Drones — a js13kGames 2017 game by @invadium",
+  "description": "City of Lost Drones — a js13kGames 2017 game by @invadium. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "City of Lost Drones - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "City of Lost Drones • = Building Toolchain • Note: npm should be installed to obtain the toolchain • Run ./install-toolchain • = FAQ •  gulp got frozen? • Usually it happens when obsolete version of nodejs is used - upgrade to at least 8.4.0 •"
+ },
+ {
+  "slug": "claude-of-legends",
+  "title": "Claude of Legends",
+  "genre": "Strategy",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "moba",
+   "bots",
+   "multiplayer",
+   "simulation"
+  ],
+  "pitch": "A five-a-side MOBA where every bot can be trained.",
+  "description": "A small 5v5 MOBA that runs in the browser. One deterministic TypeScript simulation drives an authoritative server, and each bot follows a policy you can train.",
+  "pageTitle": "Claude of Legends",
+  "metaDesc": "A MOBA in a browser tab: a fifty-champion battle royale on a small planet, and the classic 5v5. Nothing to install.",
+  "readme": "•   •  A 5v5 MOBA born in a 48 hour vibe coding sprint: three lanes, eleven champions, free in your browser right now.  •  Play now: https://claudeoflegends.com/  •                   • Play now · Discord · Quick start · How to play · Train a bot · Make a champion · Contributing •  Want to build something here? The eleventh champion is one new file and three table entries: docs/adding-a-champion.md. A smarter bot is a playbook, no engine code at all. Small and self-contained:  good first issue . •   •   • What this is • A complete mini MOBA you can play right now: three lanes, eleven champions with full kits, jungle camps, three neutral creatures to fight over, fog of war, items, skins, a ladder, a Forge where you build a champion of your own, and an authoritative server for online play. No install, and no account to play online: a visitor plays as a Guest, in the 5v5 queue and the battle"
+ },
+ {
+  "slug": "claude-of-tanks",
+  "title": "Claude of Tanks",
+  "genre": "Action",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "tanks",
+   "3d",
+   "vehicles",
+   "multiplayer"
+  ],
+  "pitch": "Armoured combat with a garage of 311 vehicles.",
+  "description": "A tank combat simulator built in Three.js with a big vehicle and upgrade tree. Pick a machine, load it out and fight on open maps.",
+  "pageTitle": "Claude of Tanks · Free Browser Tank Game · 316 Tanks, 33 Battlefields",
+  "metaDesc": "Free browser armored combat: 316 vehicles, 33 destructible battlefields, and 16 modes. Plate-level armor, ballistics, modules, spotting, solo and multiplayer battles. Built with Three.js for desktop and mobile.",
+  "readme": "•  CLAUDE OF TANKS  •     A World of Tanks-style armored combat simulator built directly with Three.js and Vite: 316 vehicles, 33 destructible battlefields, and 16 modes, with plate-level armor, ballistics, modules, spotting, and physics. Play in your browser on desktop or mobile. Built end-to-end by a multi-agent Claude/Codex pipeline.     •      PLAY   FIELD MANUAL   TANK GALLERY   SCENE STUDIO   ENGINEERING DOCS      •                     • Every picture here is captured in the game engine. The four above come from the battle gallery that the Garage and the Field Manual show. • Fight, watch, inspect, and direct •           • - Fight: Standard Battle, Drone, Zone Control, Capture the Flag, Frontline Assault, armed Turbo Ball, low-gravity  Gravity Mode, cooperative Endless Horde, Gun Game, Juggernaut, Infected, Realistic, AC-130, Air Support, or Combined  Arms, solo against bots or in a"
+ },
+ {
+  "slug": "coler",
+  "title": "Coler",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Coler — a js13kGames 2020 game by @eguneys",
+  "description": "Coler — a js13kGames 2020 game by @eguneys. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Coler - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "A platformer for #js13k •   • Inspired by Celeste PICO-8. Made in 10 days. • Play live at JS13K entries. • Gameplay gif. • Controls: •  Left Right to move. •  Down to look down. •  X to jump. •  Enter to see progress. • There are 5 levels, and 12 collectibles. • There is wall jumping. And jump grace where you can still jump a few frames after you leave the ground, which you have to use to pass levels. Spikes have a smaller hit-box than they look. • A series of tutorials I wrote before this game:  How to make a 2D platformer (in PICO-8). Explains physics, collision detection, etc. I used in this game. • See design document for Coler. • To run in development: •  yarn install  yarn start  // browse localhost:3000 • Made in •  Levels OGMO Editor. •  Sounds Sound Box. •  Assets Aseprite."
+ }
+]

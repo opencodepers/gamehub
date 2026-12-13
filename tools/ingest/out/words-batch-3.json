@@ -1,0 +1,457 @@
+[
+ {
+  "slug": "color-thief",
+  "title": "Color Thief",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Color Thief — a js13kGames 2026 game by @L-Greco",
+  "description": "Color Thief — a js13kGames 2026 game by @L-Greco. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Color Thief - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Color Thief •       • Color Thief is a desktop browser card game created for js13kGames 2026 and the \"Unicorns and Rainbows\" theme. The Color Thief has drained Chroma of its color; build a deck of Unicorn and Rainbow Fairy cards to take it back. •       •         • Gameplay • - Build a 20-card deck from Unicorn and Rainbow Fairy cards. - Play minions and spells as mana increases during battle. - Use minions to attack enemy minions and the Color Thief. - Reduce the Color Thief to 0 HP to win. • Controls • Color Thief is designed primarily for desktop play. • - Enter or Space : begin the game and continue after the intro. - I : open Game Info when the current screen is not animating. Press I or  Escape to close it. - Deck building: click a faction, click cards to add them, click an entry in  the selected deck to remove it, then click Go To Battle with 20 cards. - Mulligan: click opening-ha"
+ },
+ {
+  "slug": "coloroid",
+  "title": "coloroid",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play coloroid in your browser, straight from its open-source repository.",
+  "description": "Play coloroid in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Coloroid by voithos",
+  "metaDesc": "Uncertainty grant you strength",
+  "readme": "Coloroid •  Play now: https://voithos.itch.io/coloroid •   • In Coloroid, your dodge roll will switch your active weapon. Embrace uncertainty and make best use of the weapons you have! And if you see a glowing enemy, shooting with the same color for extra damage! • About • Made solo for GMTK Game Jam 2022, which had the theme \"Roll of the dice\". • Cover art by Lady Chamomile! • License • The game code (but not the assets) is licensed under the MIT license. • Attribution •   - Gods Forbid, by Centurion of war : https://opengameart.org/content/gods-forbid"
+ },
+ {
+  "slug": "condor-andes",
+  "title": "Cóndor de los Andes",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "flappy",
+   "pixel",
+   "arcade",
+   "one-button"
+  ],
+  "pitch": "Flap an Andean condor through gates to collect five coins.",
+  "description": "A pixel-art Flappy game made for Hack the Andes: five coins unlock an ultra mode. Runs on Cloudflare Pages.",
+  "pageTitle": "Cóndor de los Andes",
+  "metaDesc": "Juego para Hack the Andes (Lima). Vuela el cóndor, junta 5 monedas y entra al ULTRA ANDES. ¿Llegas al TOP CONDORES?",
+  "readme": "•  Cóndor de los Andes  •    Flappy-style pixel game for Hack the Andes (Lima). Fly the condor, grab 5 Inti coins, enter ULTRA ANDES .   Juego pixel art estilo Flappy para Hack the Andes. Vuela el cóndor, junta 5 monedas, entra al ULTRA ANDES .   •    ▶ PLAY / JUGAR → condor-andes.pages.dev    •             • --- • How to play · Cómo se juega •    --- ---   Flap Tap anywhere · Space · ↑   Score +1 per mountain pair you pass   Coins Every gap has an Inti coin. Collect 5 → ULTRA ANDES : cyberpunk Andes, glowing condor, x2 points   ULTRA rules Hit a mountain in ULTRA → back to normal (1 s invulnerable). Hit a mountain or the ground in normal → game over   Leaderboard 3-letter arcade name → global TOP CONDORES (top 10). Share your score with one tap  •                   • Features • - Pixel art drawn in code — every sprite is a letter-coded string ( sprites.js ); ULTRA mode is the same art w"
+ },
+ {
+  "slug": "cosmosjourneyer",
+  "title": "CosmosJourneyer",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Cosmos Journeyer is a space exploration game running directly in the browser!",
+  "description": "Cosmos Journeyer is a space exploration game running directly in the browser!. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Cosmos Journeyer",
+  "metaDesc": "Cosmos Journeyer is a free, open-source space exploration game with procedural star systems and explorable planets.",
+  "readme": "Cosmos Journeyer •           •   • - What is Cosmos Journeyer? - How to play  - Official website  - Desktop application  - Self-hosting - Community and support - My vision for the project - Why Cosmos Journeyer? - Contributing - Sponsor - Roadmap - Features - Development  - Tech stack  - Setup  - Building  - Web  - Desktop (Electron)  - Testing  - Formatting  - Linting  - Documentation - License - Credits - Special Thanks • What is Cosmos Journeyer? • Cosmos Journeyer is a space exploration game running directly in the browser! Take your spaceship and witness the beauty of this virtually infinite universe. • From stellar black holes and fully explorable planets down to single grass blades, to asteroid fields, your journey will be unforgettable. • How to play • Official website • You can play freely from the official website of the project at cosmosjourneyer.com • Desktop application • Yo"
+ },
+ {
+  "slug": "cotfly",
+  "title": "CoTFly",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "tanks",
+   "ai",
+   "3d",
+   "experiment"
+  ],
+  "pitch": "Fly a fruit fly in a tank helmet through a tiny war.",
+  "description": "A fruit fly in a miniature tank helmet fights autonomous battles across 30 maps and 171 vehicles. Built with Three.js, with live spiking neurons driving the fly.",
+  "pageTitle": "CoTFly — A fly plays Claude of Tanks",
+  "metaDesc": "A neural fly pilot playing Claude of Tanks. Watch its sensory neurons, decisions, and motor commands live.",
+  "readme": "•   • CoTFly • A fruit fly in a tiny tank helmet plays Claude of Tanks from its own miniature armored cockpit. •  Launch a trial → · Original game · How the brain works · Run locally •         •   •   • Pick a tank and a battlefield. Deploy the fly. Watch it turn the steering wheel, line up a shot through the scope, and reach out to press the fire button. Its neural activity updates beside the battle, while your tiny commander deals with ammunition, damaged modules, and the occasional wall. • Everything runs in your browser. No account, API key, or model server is needed to play. • The console •  Instrument What you can do   --- ---   Trial control Pick from 316 vehicles and 33 battlefields in searchable, illustrated selectors, then launch the battle.   Fly lab The fly is tethered over an air-supported foam ball at its tank console, on an optical bench with an LED panorama, IR cameras an"
+ },
+ {
+  "slug": "crab-escape",
+  "title": "crab escape",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Puzzle game for Trijam #377 - Crabs",
+  "description": "Puzzle game for Trijam #377 - Crabs. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Crab Escape",
+  "metaDesc": "",
+  "readme": "• Crab Escape • A puzzle game for the Trijam #377, theme was crabs so my idea was a puzzle game where you need to help crabs that can only move sideways escape. • Attribution • Code was mostly Claude working from a template I made for doing Phaser games with Vite, maps/gfx/gameplay was myself and SFX/BGM are from OtoLogic.jp. • Requirements - Node JS (v24+) with PNPM • Setup •   • Development (VS Code) • You can use the Complete development a Vite Dev Server and Chrome with the Debugger hooked up. • Putting/removing breakpoints in the .ts files with VS Code in /src should then work. If it does not, please open an issue. • Edit the TypeScript files, the browser should automatically refresh after saving. • Development (Terminal) • You can also start the development server by executing the following command within the repo:   • You should then see the example in your Browser on http://local"
+ },
+ {
+  "slug": "crack-attack-web",
+  "title": "Crack Attack Web",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Browser port of Crack Attack!, the GPL Tetris Attack clone - deterministic TypeScript core, Three.js renderer, lockste…",
+  "description": "Browser port of Crack Attack!, the GPL Tetris Attack clone - deterministic TypeScript core, Three.js renderer, lockste…. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Crack Attack!",
+  "metaDesc": "",
+  "readme": "Crack Attack! (web) • A browser port of Crack Attack!, the GPL clone of Tetris Attack, from C++/OpenGL to TypeScript and Three.js. The rules are translated tick for tick from the original, so it plays the same game. •  Play it: c-a.foggyden.org  •   • - Solo , with online high-score boards. The server replays every submitted  run to check its score. - Against the AI : Easy, Medium or Hard. The bot plays a real board, and Hard  builds chains and digs out garbage on purpose. - Online : a lobby with rooms, spectators, reconnects after a dropped  connection, and accounts with a rated ladder (Glicko-2) and a queue that  pairs players of close ratings. - AI vs AI : the title screen plays matches between bots, like an arcade  cabinet's attract mode. Watch AI vs AI picks the bots. - Phones : the boards scale to the screen, with touch controls. •                   • Controls • - ← → ↑ ↓ move the "
+ },
+ {
+  "slug": "craft",
+  "title": "Craft",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Craft - A 3D voxel world game",
+  "description": "Craft - A 3D voxel world game. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Craft • Minecraft clone for Windows, Mac OS X and Linux. Just a few thousand lines of C using modern OpenGL (shaders). Online multiplayer support is included using a Python-based server. • http://www.michaelfogleman.com/craft/ •   • Features •  Simple but nice looking terrain generation using perlin / simplex noise.  More than 10 types of blocks and more can be added easily.  Supports plants (grass, flowers, trees, etc.) and transparency (glass).  Simple clouds in the sky (they don't move).  Day / night cycles and a textured sky dome.  World changes persisted in a sqlite3 database.  Multiplayer support! • Download • Mac and Windows binaries are available on the website. • http://www.michaelfogleman.com/craft/ • See below to run from source. • Install Dependencies • Mac OS X • Download and install CMake if you don't already have it. You may use Homebrew to simplify the installation: •  br"
+ },
+ {
+  "slug": "cubit",
+  "title": "Cubit",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "arrows",
+   "grid",
+   "logic",
+   "hard"
+  ],
+  "pitch": "Slide arrow tiles until the pink cube is free of the board.",
+  "description": "A hard little arrow puzzle: each tile moves in its own direction and only the pink one must escape.",
+  "pageTitle": "Cubit · A puzzle cube of arrows for Android",
+  "metaDesc": "Tap an arrow and it slides off the cube, unless another arrow is in its way. Dig out the pink one. A free Android puzzle game with no ads.",
+  "readme": "•  Cubit  •   •  A hard little cube of arrows. Free the pink one.  No ads, no accounts, no nonsense. Native Android.  •    Download the APK ·  Website ·  All releases    •   •   •   •  Watch: Free the pink arrow · Bombs and chain reactions · Clean mode · Endless  •             • How it plays • Every face of the cube is covered in arrows. Tap one and it slides forward along its path and off the cube, if nothing is in the way. If something is, it bumps and bounces back, and on most modes that costs a life. • One arrow is pink. Clear a way out for it and tap it to win. Drag to turn the cube, pinch to zoom, two fingers to pan. • Levels start at 10×10 per side with about a hundred winding arrows and grow to 18×18. The pink arrow is always buried: the generator rerolls a level until enough arrows stand in its way, and that depth rises as you go. • Features • - Clean mode. One tap on the home s"
+ },
+ {
+  "slug": "cyber-game-architecture",
+  "title": "Cyber Game Architecture",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Interactive cybersecurity education game using React, Phaser, Express, and Firebase, designed to improve user awarenes…",
+  "description": "Interactive cybersecurity education game using React, Phaser, Express, and Firebase, designed to improve user awarenes…. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Cyber Game - Educational Game",
+  "metaDesc": "",
+  "readme": "Cyber Game Architecture • Educational cybersecurity game built as a monorepo with a React/Vite client and an Express/Firebase backend. • The game teaches practical security decisions through scenario-based missions, including phishing response and unsafe public Wi-Fi recognition. The client renders interactive 2D maps with Phaser and Tiled assets, while the server stores users, sessions, scoring, badges, endings, and feedback analytics in Firebase Realtime Database. • Project Highlights • - Scenario-driven cybersecurity learning game. - React frontend with Phaser-powered map gameplay. - Express API with JWT authentication and Firebase persistence. - Scoring, XP, badge, leaderboard, and ending tracking flows. - Admin feedback analytics for reviewing player answers. - Monorepo layout prepared for portfolio review. • Tech Stack • - Frontend: React, TypeScript, Vite, Tailwind CSS, Phaser 3. "
+ },
+ {
+  "slug": "dark-sun-dungeon",
+  "title": "Dark Sun Dungeon",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "survival",
+   "building",
+   "sci-fi",
+   "single-file"
+  ],
+  "pitch": "Survive and build through a short sci-fi dungeon run.",
+  "description": "A small survival and building game in one HTML file, made for a five to ten minute run.",
+  "pageTitle": "暗日地下城 MVP",
+  "metaDesc": "暗日地下城单文件可运行版",
+  "readme": "🌑 暗日地下城 · Dark Sun Dungeon •  公元 2387 年,永昼终结。太阳日冕长出「星噬体」,黑斑像活物一样吞吃光谱。  人类退入地下,靠地热续命。在阳光彻底熄灭之前——建造、研究、反击。 • 一款 5–10 分钟通关 的科幻生存建造小游戏。资源紧张、太阳倒计时、地下城求生、最后一搏,完整闭环一局打完。整个游戏是 一个单独的 HTML 文件 ,所有脚本、样式、图片都已内联,双击即玩,不需要联网、不需要服务器。 •   • --- • 🎮 立即开玩 •  最简单的方式: 下载本仓库,双击根目录里的 •   • 它已经把所有 JS / CSS / 图片 base64 内联进了一个文件,用任意现代浏览器打开即可, 不需要安装任何东西 。 •  💡 进度自动保存在浏览器 localStorage ,关掉再开会接着上次的局。 • --- • 📖 游戏背景 •    --- ---   时间 公元 2387 年 · 太阳感染第 47 日   危机 太阳被「星噬体」侵蚀,地表进入永夜,作物枯死、城市断电   据点 人类退守地下「裂缝城」,靠地热勉强续命   希望 科研舱里留有一份「日冕净化」残案,需要取得星噬体样本才能完成载荷   目标 在太阳彻底熄灭前,建造地下城 → 研究科技 → 发射净化载荷,挽救太阳  • --- • 🧭 怎么玩(新手指引) • 游戏内置「 当前目标 」提示栏,会一步步告诉你该做什么。核心循环只有四件事: • 1. 管理资源 屏幕顶部是五种资源,每种都实时显示存量与 +X/s 速率: •  资源 作用   --- ---   ⚡ 能源 几乎所有建筑运转和升级的硬通货   ⛏️ 矿石 建造与升级的主要材料   🍞 食物 维持人口,断档会掉士气   💨 氧气 维持人口存活,断档会掉健康   🔬 科研 解锁科技树,通往胜利的关键  • 下方还有 人口 / 健康 / 士气 / 稳定 四条状态条,资源断档或暗潮来袭时会被拖低,跌穿底线就会失败。 • 2. 升级建筑 点击地下城里的任意建筑,打开「设施管理」面板,可以看到 当前产出 vs"
+ },
+ {
+  "slug": "datacenter",
+  "title": "Datacenter",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "data_center — a js13kGames 2018 game by @zac-garby",
+  "description": "data_center — a js13kGames 2018 game by @zac-garby. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "data_center - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13k • This is my js13k entry. The theme this year is \"offline\", so I decided to make a game in which you create a server network by attaching routers, servers, PSUs, and switches. •   • Stuff to do •  - Upgrading specific parts of machines  - Pay for internet and rent  - Choosing an electricity/internet plan  - Faster internet increases traffic  - Upgrading rack space  - Pay more rent for more space  - Add some kind of goal/way to lose"
+ },
+ {
+  "slug": "death-rider",
+  "title": "Death Rider",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Death Rider",
+  "description": "A js13kGames entry, Death Rider. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Death Rider - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "DEATH RIDER • DEATH rides out to collect souls in the cemetery. • BEWARE!!! • Crosses crosses your way and bats try to bat you! Collect as many juicy souls as you can (bat souls also count) before the certain DEATH! HAHAHA!!! • CONTROLS • Hold TAP or SPACE or LEFT MOUSE BUTTON to elevate and fire. • WEBMONETIZATION • Paid members start with extra golden skull! SHINY!!! • [[PLAY]](https://tricsi.github.io/deathrider/build/)"
+ },
+ {
+  "slug": "defold-ld50-game",
+  "title": "defold ld50 game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Merge cars of the same colour to escape",
+  "description": "Merge cars of the same colour to escape. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "ld50_game 1.0.0",
+  "metaDesc": "The police unexpectedly started pursuing you. Sooner or later... every criminal will get caught! Merge with cars of the same colour to accelerate and to escape from the police! 🚗🚓💨",
+  "readme": "Merge Getaway - Ludum Dare 50 •   •  More information will be soon!  • The police unexpectedly started pursuing you. Sooner or later... every criminal will get caught! Merge with cars of the same colour to accelerate and to escape from the police! 🚗🚓💨 •  – 🌟 PLAY THE GAME IN YOUR BROWSER 🌟 60Hz). • Used tools - Game engine: [Defold - 3D framework: Scene3D - 3D modelling: SideFX Houdini - 2D graphics: Affinity Designer - Music editor: Bandlab • License • MIT License. •"
+ },
+ {
+  "slug": "dicedecidesfate",
+  "title": "DiceDecidesFate",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "You are at the mercy of some dice in Dice Decides Fate, a game made for GMTK Game Jam 2022",
+  "description": "You are at the mercy of some dice in Dice Decides Fate, a game made for GMTK Game Jam 2022. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Dice Decides Fate by C1200",
+  "metaDesc": "",
+  "readme": "• You are at the mercy of some dice in Dice Decides Fate , a game made for GMTK Game Jam 2022. •  How to play:  • - The Start - The player gets 8 dice which are rolled to determine the amount of Movement Money . - The Loop - The player is allowed to choose how far to move. 1 step moved = $1 taken away. - Spaces   - Free Spaces (Green) - If you land here, nothing happens.  - Trap Spaces (Red) - If you land here, a dice is rolled to decide your fate.  - 1 = +$10  - 2 = -$1  - 3 = -$2  - 4 = -$3  - 5 = -$4  - 6 = Bankrupt  - Yay Spaces - If you land here, a dice is rolled to decide your fortune. Dice value times 4 is added to your Movement Money . - The End - The game is over when you find yourself in a state of bankruptcy. • --- • Itch.io"
+ },
+ {
+  "slug": "dicethulhu",
+  "title": "dicethulhu",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Submission by me and spook for GMTK 2022",
+  "description": "Submission by me and spook for GMTK 2022. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Dicethulhu! by Piturnah",
+  "metaDesc": "Your eldritch fate at the roll of the dice!",
+  "readme": "Dicethulhu • Game made in 48 hours for GMTK 2022. The theme for the jam was Roll of the dice . • For this jam we used the Bevy game engine which we've never used before. Overall it was a very good experience, personally my new favourite game engine! •       • Tools - Rust - Bevy - Bevy Rapier - Bevy Inspector EGUI - Aseprite • Credits • Code - @Piturnah • Art & Sound - @AlexanderNoles \"spook\""
+ },
+ {
+  "slug": "didi-dev-lab",
+  "title": "Didi Dev Lab",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Godot demos, source projects, VFX experiments, and practical game-dev resources share",
+  "description": "Godot demos, source projects, VFX experiments, and practical game-dev resources share. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "Didi Dev Lab",
+  "metaDesc": "Check out the Didi Dev Lab community on Discord - hang out with 2 other members and enjoy free voice and text chat.",
+  "readme": "Didi's Godot Lab • Godot 示例工程、特效实验和独立游戏开发记录。  Godot demos, VFX experiments, and practical indie game development resources. • 加入discord群主进行讨论 https://discord.gg/bJS4QzNqxW [![Join Discord] https://discord.gg/bJS4QzNqxW • Projects｜示例工程 •  Project Description   --- ---   black white flash Black-and-white flash effect｜黑白闪烁效果   dizzy vision Dizzy vision effect｜眩晕视觉效果   firework Firework VFX project｜烟花特效   general glitch 3d scene 3D glitch effect｜3D故障效果   global scan Global scan effect｜全局扫描效果   huiju vfx test VFX experiment｜特效实验   tonardotest Tornado effect test｜龙卷风效果测试  • --- • How to Use｜使用方法 • 1. Click Code → Download ZIP . 2. Extract the downloaded file. 3. Open the project folder in Godot. • 点击右上方的 Code → Download ZIP 下载仓库，解压后使用 Godot 打开需要的示例工程。 • 不同工程可能使用不同版本的 Godot。  Different projects may require different Godot versions."
+ },
+ {
+  "slug": "dodge-that-shit",
+  "title": "Dodge That Shit",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Dodge That Shit",
+  "description": "A js13kGames entry, Dodge That Shit. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Dodge That Shit - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Dodge That Shit • UPDATE (11/9) : I GOT ACCEPTED! I'm genuinely so happy as this is probably my first coding competition and I learnt so much about Javascript and HTML5 games! Can't wait to create more complex games in future! • PLAY NOW: https://dodge-that-shit.herokuapp.com/ Link to js13kGames Page: https://2019.js13kgames.com/entries/dodge-that-shit • This is a game created for the js13kGames 2019 Javascript and HTML5 game development competition. Submissions have to be less than 13kB! Link to competition: https://2019.js13kgames.com/ • How to play: 1. Use your arrow keys to dodge shit falling from the ceiling 2. Try not to get hit • Credits: shit icon - Icon made by https://www.flaticon.com/authors/pixel-perfect • player icon - http://opengameart.org/content/tiny-16-basic by http://opengameart.org/users/sharm • Zenva for the useful video tutorials at https://gamedevacademy.org/js13kg"
+ },
+ {
+  "slug": "dont-risk-your-life",
+  "title": "Dont Risk Your Life",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Dont Risk Your Life — a js13kGames 2017 game by @softvar",
+  "description": "Dont Risk Your Life — a js13kGames 2017 game by @softvar. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Dont Risk Your Life - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Do Not Risk Your Life ====================== • Entry game for js13kGames competition. Theme is LOST  • A fully canvas based HTML5 game. A man started losing his life the day he started: • 1. Smoking 2. Drinking 3. Drugs • Please save the LOST man. •  How?  • Lit up all the cells of a human body part by hitting it through a moving cell. • Rules ----- • 1. Move mouse to position the paddle. 2. Avoid hitting the bottom more than 10 times. 3. Lit up cells can be crossed by a moving cell. • Screenshots ----------- •"
+ },
+ {
+  "slug": "dr1ll3r",
+  "title": "Dr1ll3r",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "DR1LL3R — a js13kGames 2026 game by @leereilly",
+  "description": "DR1LL3R — a js13kGames 2026 game by @leereilly. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "DR1LL3R - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "• Created for js13kGames competition.  Theme: Rainbows and Unicorns. Constraint: web only,          • Drill glowing cores horn-first, dodge deadly spikes, and chain hits to unleash a skyward Double Rainbow . What. Does. It. Mean?!? • 🌈 Play now → • Run locally using the instructions below, or download the release ZIP, extract it, and open index.html . •  Controls: ← → or A D steer · mouse movement or touch-drag also steers · M or tap the speaker to mute •  Press any key or tap to start or restart. Line up your horn with glowing cores:  body hits and red spikes end the run, and missing a core resets your combo. • Features • - Horn-first arcade drilling with keyboard, mouse, and touch controls. - Graphics and audio generated in code, with no runtime dependencies. - Chain 28 hits to trigger Double Rainbow: fly upward with a second unicorn and rainbow trails, earning double hit scores for 9"
+ },
+ {
+  "slug": "dream-arcade",
+  "title": "Dream Arcade",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "collection",
+   "rts",
+   "incremental",
+   "experiment"
+  ],
+  "pitch": "Three small arcade modes in one demo.",
+  "description": "A browser demo with a lane-defence mode, a pocket real-time strategy and an incremental mine. Pick a mode from the hub and play a round.",
+  "pageTitle": "造梦街机 · 自然语言单位工坊",
+  "metaDesc": "用自然语言创造游戏单位：生成形象、属性与技能，带入庭院守卫、RTS据点战或增量矿场直接游玩。",
+  "readme": "✦ 造梦街机 · 自然语言单位工坊 •  赞助支持 · SPONSOR — RunningHub API  •   • 本项目由 RunningHub 提供支持。单一接口直连 400+ 主流大模型，支持 LLM、多模态、工作流 API 与 AI 应用。 •  免费测试 RunningHub API → · 折扣获取与免费测试联系：zhenyuedong@haima.me •  脑洞成兵，马上开战。 用一句话创造队员，生成专属素材、属性和技能，再带进三种经典玩法。 •  在线试玩 →  •   • 更新记录 · 参与改进 · 反馈问题 •   • 第一次来？打开试玩链接，载入“免费体验 AI 成品”，选一个模板就能开玩。自由生成专属单位时，再连接你自己的 RunningHub。 • 三种可以真正玩的模板 • - 庭院守卫 ：五路六列布阵，抵御五波来客。下一次来客的路线和倒计时会提前提示，空地预览显示所选单位的射程；远程输出、前排护盾和减速可以配合。每次击杀回收能量。 - 口袋战场 ：150 秒的口袋 RTS。点击单位卡派兵，点击地图移动或集结；小队保持间距，驻守据点增加能量收入，组织小队攻破敌方核心。点一名队员可以单独调动并查看射程，单兵命令不会改变后续增援的集结点；“全军集结”切回整队指挥。 - 增量矿场 ：点击或长按矿石开采，雇佣单位自动生产，升级工具和推进矿层。每十块矿脉有一次四倍收益。离线采集最多结算两小时。 • 月光秘境和霓虹边境两套预设包含真实 RunningHub 生成的单位美术。无需注册或 API Key 就能试玩，支持电脑、手机和键盘操作。 • 创作区的“免费体验 AI 成品”可以直接载入实际生成过的疾火灵狐，连同素材、生命、攻击、速度和爆发技能一起上场；它是固定示例，不会假装再次调用模型。 • 自然语言造单位 • 例如： “一只跑得快但很脆的喷火小狐狸，连续三次攻击能爆发。”  • 1. 在网页连接自己的 RunningHub API Key。 2. 输入描述，点击“AI 造个单位”。 3. RunningHub 文本模型设计名称、生命、攻击、射程、攻"
+ },
+ {
+  "slug": "dunekeep-rts",
+  "title": "Dunekeep Rts",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A procedural Three.js castle-building strategy game with a six-mission campaign, production chains, fortifications and…",
+  "description": "A procedural Three.js castle-building strategy game with a six-mission campaign, production chains, fortifications and…. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Dunekeep — Крепость песков",
+  "metaDesc": "Dunekeep — оригинальная 3D castle-sim стратегия для браузера.",
+  "readme": "Dunekeep — Fortress of the Sands •  Play online — runs in your browser; no installation required. • A browser strategy game about building a desert settlement and keeping it alive through a six-mission campaign. Grow the economy, supply your garrison, connect walls and gates, and defend the keep. •   •  A real browser capture of the running game. The game interface currently uses Russian; this README is in English.  • In the game • - Six campaign maps, with distinct terrain, resources, events and victory conditions. - Three difficulty settings that affect resources, enemy strength and raid timing. - Food and weapon production chains: farms, grain, mills, bakeries, mines and workshops. - Settlement management with storage limits, housing, workers, taxes, rations and morale. - Buildable walls, gates and towers; damaged buildings can be repaired or dismantled. - A garrison of infantry, arch"
+ },
+ {
+  "slug": "dye-hard",
+  "title": "Dye Hard",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "DYE HARD — a js13kGames 2026 game by @BenjaminWFox",
+  "description": "DYE HARD — a js13kGames 2026 game by @BenjaminWFox. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Dye Hard - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "JS13K Starter • A starter template for the js13kgames competition. •   • Play live demo:  • This starter project uses js13k-vite-plugins for js13k optimized tooling. See js13k-vite-plugins for more information about tooling and configuration. • This demo currently builds to about 4 kB. Don't let this initial size overly concern you! The magic of the js13k compression process means that the final zipped size doesn't simply grow linearly with every line of code you add – the results can be quite unpredictable. The most important thing is to focus on creating your game. Rest assured, this starter equips you with the same powerful optimization toolchain that many js13k veterans rely on. • Usage • Install • Clone and install dependencies: •   • Dev server • Start the dev server with hot reload: •   • Open your web browser to  • Production build • Create a final production build: •   • Preview"
+ },
+ {
+  "slug": "earth-the-orbitless-planet",
+  "title": "Earth The Orbitless Planet",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Earth - the orbitless planet — a js13kGames 2017 game by @quangloc99",
+  "description": "Earth - the orbitless planet — a js13kGames 2017 game by @quangloc99. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Earth - the orbitless planet - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Earth - the orbitless planet In the year 3017, some alien species appears because their solar system was destroyed. And they found out our solar system - the perfect place for them to build their new home. So they place their planet in the earth's orbit and kick the earth out of the solar system. In this game you have to control the earth to fly orbitlessly throught 9 planets, fight the alien and retrieve the earth's lost orbit. • - There are totaly 9 planets (the sun is counted). - Use the mouse to control the the earth, hold left mouse or hold space bar to fire. - Catch powerup to upgrade your gun. - You can continue from the previous planet you have visited after you die with the same gun set, but your lives and scores are reseted. • Acknowledgments I would like to express my grateful thank to my mother for english help. And I also would like to thank my friends: Nguyễn Trần Minh, Ngu"
+ },
+ {
+  "slug": "electron-life-simulator",
+  "title": "Electron Life Simulator",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Electron Life Simulator",
+  "description": "A js13kGames entry, Electron Life Simulator. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "electron life simulator - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Electron Life Simulator • A browser game that let you live the full exciting life and carreer of an electron. •   • Controls • Use \"Up\" and \"Down\" arrow keys to control the electron up and down. • Misc • Electron Life Simulator is released under the MIT License. • This program was developed as An entry for the js13k contest 2020. https://js13kgames.com. • Cheating • Use url parameters \"level\" and \"sublevel\" sparsingly."
+ }
+]

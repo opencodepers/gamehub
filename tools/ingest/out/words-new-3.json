@@ -1,0 +1,130 @@
+[
+ {
+  "slug": "color-thief",
+  "pitch": "Build a 20 card deck of unicorns and rainbow fairies, then play minions and spells to bring down the Color Thief. Mana grows during the fight.",
+  "tags": ["card-game", "deck-building", "unicorns", "fantasy", "open source"],
+  "description": "The Color Thief has drained Chroma of its colour, so you build a 20 card deck of unicorn and rainbow fairy cards to take it back. Play minions and spells as your mana grows, and bring the thief to 0 HP."
+ },
+ {
+  "slug": "coloroid",
+  "pitch": "Your dodge roll swaps the weapon in your hands, so you fight with whatever colour you land on. Shooting a glowing enemy with its own colour does more damage.",
+  "tags": ["shooter", "colour", "dodge-roll", "arena", "open source"]
+ },
+ {
+  "slug": "condor-andes",
+  "pitch": "Flap a pixel condor through mountain gaps and grab the Inti coin in each one. Five coins unlock ULTRA ANDES, a second mode with a new look.",
+  "tags": ["flappy", "one-button", "pixel", "andes", "open source"]
+ },
+ {
+  "slug": "cosmosjourneyer",
+  "pitch": "Fly a ship through procedurally built star systems and land on the planets you find. The whole journey runs in the browser, from orbit to surface.",
+  "tags": ["space", "exploration", "procedural", "planets", "open source"]
+ },
+ {
+  "slug": "cotfly",
+  "pitch": "Put a fruit fly in a tiny tank helmet and watch it steer, aim and fire on its own. Its neurons light up beside the battle while it plays.",
+  "tags": ["tanks", "ai", "3d", "simulation", "open source"],
+  "description": "A fruit fly in a miniature tank helmet plays Claude of Tanks from its own cockpit. Pick the tank and the battlefield, deploy the fly, and watch its sensory neurons and motor commands update beside the fight."
+ },
+ {
+  "slug": "crab-escape",
+  "pitch": "Get the crabs off the board by sliding them sideways, because sideways is the only way a crab moves. A small grid puzzle made for a short jam.",
+  "tags": ["puzzle", "crabs", "grid", "sliding", "open source"]
+ },
+ {
+  "slug": "crack-attack-web",
+  "pitch": "Clear rising blocks in pairs before the stack reaches the top, in a browser port of Crack Attack. Play solo for a high score or against the AI.",
+  "tags": ["blocks", "puzzle", "match-three", "versus", "open source"],
+  "description": "A browser port of Crack Attack, the GPL clone of Tetris Attack, with the rules moved from C++ to TypeScript tick for tick. Clear rising blocks in pairs, chase a high score, or take on an AI that builds chains on purpose."
+ },
+ {
+  "slug": "craft",
+  "pitch": "Walk a blocky world, dig it out and build with more than ten block types. A small Minecraft-like written in C with OpenGL, plus a server for online play.",
+  "tags": ["voxel", "sandbox", "building", "multiplayer", "open source"]
+ },
+ {
+  "slug": "cubit",
+  "pitch": "Tap an arrow and it slides off the cube face, unless something is in its way. Free the pink arrow, using the bombs and chain reactions in the harder modes.",
+  "tags": ["puzzle", "arrows", "cube", "logic", "open source"]
+ },
+ {
+  "slug": "cyber-game-architecture",
+  "pitch": "Work through missions on phishing and unsafe public Wi-Fi, then see your score, badges and endings. A teaching game about security decisions.",
+  "tags": ["education", "security", "scenarios", "quiz", "open source"]
+ },
+ {
+  "slug": "dark-sun-dungeon",
+  "pitch": "Build and research inside an underground city while the dying sun runs out. One run takes five to ten minutes, and progress is saved in the browser.",
+  "tags": ["survival", "building", "sci-fi", "single-file", "open source"]
+ },
+ {
+  "slug": "datacenter",
+  "pitch": "Wire up routers, servers, power units and switches to grow a rack, then pay for rent and internet. Each plan you pick changes the traffic you get.",
+  "tags": ["management", "servers", "network", "economy", "open source"]
+ },
+ {
+  "slug": "death-rider",
+  "pitch": "Ride out as DEATH and collect souls while crosses and bats try to stop you. Hold the button to rise and fire at the same time.",
+  "tags": ["arcade", "one-button", "souls", "graveyard", "open source"]
+ },
+ {
+  "slug": "defold-ld50-game",
+  "pitch": "Merge cars of the same colour to pick up speed and keep ahead of the police. A short chase game made for Ludum Dare 50.",
+  "tags": ["driving", "merge", "chase", "arcade", "open source"]
+ },
+ {
+  "slug": "dicedecidesfate",
+  "pitch": "Roll eight dice to see how much movement money you get, then walk the board with it. The red spaces roll again and change your cash.",
+  "tags": ["dice", "board", "risk", "luck", "open source"]
+ },
+ {
+  "slug": "dicethulhu",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "didi-dev-lab",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "dodge-that-shit",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "dont-risk-your-life",
+  "pitch": "Move the paddle to light up every cell of a body worn down by smoking and drinking. Hit the bottom more than ten times and the run ends.",
+  "tags": ["paddle", "health", "arcade", "mouse", "open source"]
+ },
+ {
+  "slug": "dr1ll3r",
+  "pitch": "Drill into glowing cores horn first and dodge the spikes between them. Chain your hits to bring out a double rainbow.",
+  "tags": ["arcade", "drilling", "chaining", "unicorns", "open source"]
+ },
+ {
+  "slug": "dream-arcade",
+  "pitch": "Describe a unit in one sentence and the game builds its look, stats and skills. Then take it into a lane defence, a 150 second RTS or an incremental mine.",
+  "tags": ["rts", "tower-defence", "incremental", "unit-builder", "open source"]
+ },
+ {
+  "slug": "dunekeep-rts",
+  "pitch": "Build a desert settlement, keep the garrison supplied and hold the walls through six campaign missions. Each map has its own terrain and events.",
+  "tags": ["strategy", "city-builder", "campaign", "desert", "open source"]
+ },
+ {
+  "slug": "dye-hard",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "earth-the-orbitless-planet",
+  "pitch": "Guide the Earth past nine planets and fight the aliens that pushed it out of orbit. You steer with the mouse on the way.",
+  "tags": ["space", "flying", "aliens", "arcade", "open source"]
+ },
+ {
+  "slug": "electron-life-simulator",
+  "pitch": "Live the life and career of an electron, moving up and down with the arrow keys. A tiny browser game from js13kGames 2020.",
+  "tags": ["arcade", "science", "electrons", "one-axis", "open source"]
+ }
+]

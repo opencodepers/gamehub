@@ -1,401 +1,242 @@
 [
  {
-  "slug": "08800-space-organizer",
-  "pitch": "Drag space station modules into a cramped hull. A 3D packing puzzle where every part has to fit the space you have.",
+  "slug": "mindustry",
+  "pitch": "Mine ore, feed conveyor belts and build turrets that guard your core. Each map is a factory you design while waves of enemies test the line.",
   "tags": [
-   "packing",
-   "3d",
-   "puzzle",
-   "space",
-   "open source"
-  ]
- },
- {
-  "slug": "1-13-am",
-  "pitch": "No description from the author yet.",
-  "tags": []
- },
- {
-  "slug": "100bcards",
-  "pitch": "Open card packs drawn from every human who ever lived. Each card is a pixel portrait with a stat chart, and you keep it in a collection.",
-  "tags": [
-   "cards",
-   "gacha",
-   "history",
-   "collection",
-   "pixel"
-  ]
- },
- {
-  "slug": "1024-moves",
-  "pitch": "Slide equal tiles together on a purple board until one reads 1024. You have a set number of moves, so every slide has to count.",
-  "tags": [
-   "tiles",
-   "merge",
-   "sliding",
-   "numbers"
-  ]
- },
- {
-  "slug": "1255-burgomaster",
-  "pitch": "Build a medieval town and keep its people fed. The author calls it a small building game with role-playing elements, in the style of Travian.",
-  "tags": [
-   "town",
-   "building",
-   "medieval",
-   "rpg"
-  ]
- },
- {
-  "slug": "13-drums",
-  "pitch": "Explore 13th century North America, gather what wandering people need and collect all 13 drums. Each drum adds a voice to the fire circle.",
-  "tags": [
-   "exploration",
-   "music",
-   "gathering",
-   "13th-century"
-  ]
- },
- {
-  "slug": "13-samurai",
-  "pitch": "Command thirteen samurai on a night battlefield. A small action game from js13kGames 2023 about a thin band of fighters.",
-  "tags": [
-   "samurai",
-   "night",
-   "action",
-   "battlefield"
-  ]
- },
- {
-  "slug": "13-squared",
-  "pitch": "Blow up everything in the room that carries the number 13. A quick puzzle game built for js13kGames 2024 by Thomas Brown.",
-  "tags": [
-   "puzzle",
-   "destruction",
-   "numbers",
-   "explosions"
-  ]
- },
- {
-  "slug": "13-steps-to-escape",
-  "pitch": "No description from the author yet.",
-  "tags": []
- },
- {
-  "slug": "13kars",
-  "pitch": "Steer a car up and down the road, dodge oncoming traffic and pick up fuel cells. Run dry and the run ends.",
-  "tags": [
-   "driving",
-   "arcade",
-   "fuel",
-   "traffic"
-  ],
-  "description": "Steer a car up and down a scrolling road, dodge oncoming traffic and collect fuel cells. The game ends when you crash or run out of fuel."
- },
- {
-  "slug": "13kb-404",
-  "pitch": "Find the blue light in a dark space. A tiny exploration piece made by mrdoob for js13kGames 2020.",
-  "tags": [
-   "exploration",
-   "dark",
-   "blue-light"
-  ]
- },
- {
-  "slug": "13th-century-city-builder",
-  "pitch": "Place buildings on a 2D grid and keep wood and food coming. A medieval city builder that works in the tools and trades of the 13th century.",
-  "tags": [
-   "city-builder",
-   "medieval",
-   "resources",
-   "grid"
-  ]
- },
- {
-  "slug": "13th-century-siege",
-  "pitch": "Hold a gate against waves of attackers with towers. One tower type and three enemy types, in a game built for js13kGames 2023.",
-  "tags": [
+   "automation",
    "tower-defence",
-   "strategy",
-   "medieval",
-   "waves"
+   "factory",
+   "rts"
   ]
  },
  {
-  "slug": "13th-floor",
-  "pitch": "Step out of a lift onto a floor that should not be there, then look for a way back. A small first person horror game for js13kGames 2024.",
+  "slug": "openttd",
+  "pitch": "Link towns and industries with rail, road, docks and airports, then watch the towns grow. A transport tycoon built on the open-sourced Transport Tycoon Deluxe.",
   "tags": [
-   "horror",
-   "first-person",
-   "elevator",
-   "corridor"
+   "transport",
+   "tycoon",
+   "rail",
+   "simulation"
   ]
  },
  {
-  "slug": "13th-guy",
-  "pitch": "No description from the author yet.",
-  "tags": []
- },
- {
-  "slug": "2021-a-space-opera",
-  "pitch": "Bring harmony back to space by solving a musical puzzle on each planet. Swap the rings two at a time until every tune plays in order.",
-  "tags": [
-   "music",
-   "puzzle",
-   "space",
-   "planets"
-  ],
-  "description": "Bring harmony back to space by solving a musical puzzle on each planet. Each ring of a planet is a note, and swapping rings two at a time puts a scrambled tune back in order.",
-  "why": "formula description"
- },
- {
-  "slug": "20461-dioretsa",
-  "pitch": "Fly one of four asteroids-style ships against the AI or friends on one keyboard. Each hull has its own hitbox, physics and stats.",
-  "tags": [
-   "asteroids",
-   "multiplayer",
-   "space",
-   "shooter",
-   "local"
-  ],
-  "description": "Fly one of four asteroids-style ships against one to three AI opponents or friends at the same keyboard. Each hull has its own hitbox, physics and stats, and gamepads work too.",
-  "why": "formula description"
- },
- {
-  "slug": "2048",
-  "pitch": "Join equal tiles on a four by four grid until one of them reads 2048. Swipe or use the arrow keys, and the best score is kept.",
-  "tags": [
-   "sliding",
-   "numbers",
-   "puzzle",
-   "classic"
-  ]
- },
- {
-  "slug": "2ap-backyard-assault",
-  "pitch": "Move a small squad around a backyard in a turn based fight. The author describes it as an XCOM clone that runs in the browser.",
-  "tags": [
-   "tactics",
-   "turn-based",
-   "squad",
-   "backyard"
-  ],
-  "description": "Move a small squad around a backyard in a turn based fight, one action at a time. The author describes the game as an XCOM clone that runs in the browser.",
-  "why": "formula description"
- },
- {
-  "slug": "3d-car",
-  "pitch": "Drive a 3D car with a keyboard or a touch joystick and move the camera to watch it. Everything runs from one HTML file with no build step.",
-  "tags": [
-   "3d",
-   "driving",
-   "three.js",
-   "sandbox"
-  ]
- },
- {
-  "slug": "3dc5s",
-  "pitch": "Build a space station block by block, unlocking modules and keeping their resources in balance. You can recolour it and save the build in the browser.",
-  "tags": [
-   "space-station",
-   "building",
-   "3d",
-   "sandbox"
-  ]
- },
- {
-  "slug": "404-f1-race-monochrome",
-  "pitch": "Race a Formula 1 car around a grey track drawn in two colours. A short arcade racer made for phones in js13kGames 2020.",
-  "tags": [
-   "racing",
-   "driving",
-   "monochrome",
-   "arcade"
-  ]
- },
- {
-  "slug": "404-laundry-not-found",
-  "pitch": "Jump through a laundry level to recover the missing socks before the washing machines win. A side-scrolling platformer with shelves, doors and coins.",
-  "tags": [
-   "platformer",
-   "laundry",
-   "side-scroller",
-   "pixel"
-  ]
- },
- {
-  "slug": "404-mission",
-  "pitch": "Take a submarine through ten rooms of an underwater facility, grab the 404 cards and watch your oxygen. The layout changes on every run.",
+  "slug": "dcss",
+  "pitch": "Pick a species and a background, then take one character down through the dungeon and try to survive. Turn based combat, magic and gods that answer prayers.",
   "tags": [
    "roguelike",
-   "underwater",
-   "submarine",
-   "procedural",
-   "exploration"
-  ]
- },
- {
-  "slug": "404-orbiting-asteroids",
-  "pitch": "Spin a ship in a WebGL starfield and shoot the rocks before they hit you. A small Asteroids take made to learn WebGL for js13kGames 2020.",
-  "tags": [
-   "asteroids",
-   "space",
-   "shooter",
-   "webgl"
-  ],
-  "description": "Spin a ship in a WebGL starfield and shoot the rocks before they hit you. The author made it for the 404 theme of js13kGames 2020 and used it to learn WebGL.",
-  "why": "formula description"
- },
- {
-  "slug": "404-princess",
-  "pitch": "Play a knight who fights monsters, finds the key and rescues the princess. The story has more than one ending, depending on how you get there.",
-  "tags": [
-   "adventure",
-   "knight",
    "dungeon",
-   "story"
+   "turn-based",
+   "magic"
   ]
  },
  {
-  "slug": "404-race",
-  "pitch": "Drive a green pod through round gates on a flat coloured track. A rally game with its own small 3D renderer and a 2D physics core.",
+  "slug": "xonotic",
+  "pitch": "Run, jump and rocket-jump through arena maps with a full weapon set. A fast Quake-style first person shooter, against bots or other players.",
   "tags": [
-   "racing",
-   "rally",
-   "3d",
-   "arcade"
+   "arena",
+   "fps",
+   "multiplayer",
+   "movement"
   ]
  },
  {
-  "slug": "404-repetitions",
-  "pitch": "Train to become the 404th best sportsman in a tiny town. A sports simulator with a small stats system and a world you walk around.",
+  "slug": "a-step-in-time",
+  "pitch": "Mash parts of different games together to solve each room. A meta puzzler made for GMTK Jam 2021, where the mixed rules are the puzzle.",
   "tags": [
-   "sports",
-   "simulation",
-   "stats",
-   "town"
+   "meta",
+   "puzzle",
+   "mashup",
+   "logic",
+   "open source"
   ]
  },
  {
-  "slug": "404-rhythm-not-found",
-  "pitch": "Dance as a robot against five P.U.L.S.E. masters, one stage at a time. Keep to the beat to win each round.",
+  "slug": "aaaaxy",
+  "pitch": "Explore a nonlinear 2D puzzle platformer where the rooms sit in impossible spaces. Levels connect in ways that do not add up.",
   "tags": [
-   "rhythm",
-   "dancing",
-   "robots",
-   "music"
+   "puzzle-platformer",
+   "nonlinear",
+   "impossible-geometry",
+   "2d"
   ]
  },
  {
-  "slug": "404-search-for-the-missing-pages",
-  "pitch": "Walk a small world and collect the pages that went missing. A short search game packed into thirteen kilobytes for js13kGames 2020.",
-  "tags": [
-   "search",
-   "exploration",
-   "hidden-objects",
-   "pages"
-  ]
- },
- {
-  "slug": "404-soccer",
-  "pitch": "Play a tiny game of football on a pitch that keeps breaking. Rounds are short and the rules are explained inside the game.",
-  "tags": [
-   "football",
-   "arcade",
-   "breaking-pitch",
-   "sport"
-  ]
- },
- {
-  "slug": "404kph",
+  "slug": "ace-cadet",
   "pitch": "No description from the author yet.",
   "tags": []
  },
  {
-  "slug": "42-cup",
-  "pitch": "Solve five hidden words each day, then compare your time with other 42 students on the daily, monthly and global boards.",
+  "slug": "acombatgame",
+  "pitch": "Fight through procedural voxel battlefields with seven unlockable weapons and four classes. Waves build to a boss and a second player can join over WebRTC.",
   "tags": [
-   "word",
-   "wordle",
-   "daily",
-   "leaderboard",
-   "competitive"
+   "fps",
+   "voxel",
+   "wave-survival",
+   "webgl",
+   "pvp"
   ]
  },
  {
-  "slug": "8puzzle",
-  "pitch": "Slide eight numbered tiles back into order in the smallest grid. A plain browser version with a move counter and one empty space to work with.",
+  "slug": "azetz",
+  "pitch": "Fly a small ship in the galaxy and survive as long as you can. A minimal arcade shooter made for the js13k contest.",
   "tags": [
-   "sliding",
-   "numbers",
-   "puzzle",
-   "classic"
-  ]
- },
- {
-  "slug": "9-lives",
-  "pitch": "Collect cheese and dodge angry dogs as a neon black cat with nine lives. Every ten points adds a life, and each level has its own palette and tune.",
-  "tags": [
-   "arcade",
-   "cat",
-   "chase",
-   "neon",
-   "chiptune",
-   "open source"
-  ]
- },
- {
-  "slug": "99points",
-  "pitch": "Play the Chinese 99 card game with two or more people around one table. Each player holds five cards and the score pool must never pass 99.",
-  "tags": [
-   "cards",
-   "multiplayer",
-   "chinese",
-   "trick-taking",
-   "table"
-  ]
- },
- {
-  "slug": "a-box-invaders",
-  "pitch": "Shoot down invaders in a browser VR scene built with A-frame. The author made it for js13kGames 2017 and credits the earlier A-invaders.",
-  "tags": [
-   "vr",
    "shooter",
-   "invaders",
-   "aframe",
+   "space",
+   "arcade",
+   "survival",
    "open source"
-  ],
-  "description": "Shoot down invaders in a browser VR scene built with A-frame. The author made it for js13kGames 2017 and credits the earlier A-invaders games.",
-  "why": "formula description"
+  ]
  },
  {
-  "slug": "a-day-in-the-life",
-  "pitch": "Tap to jump, double jump, dash and then hold to fly as a small blue figure. One button keeps you moving and your powers fade as the day goes on.",
+  "slug": "alien-spaceship",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "almostheroic",
+  "pitch": "Play Alex, grab a sword and rescue Arianne from the emperor who wants to marry her. A short NES-style role-playing game made for Ludum Dare 33.",
+  "tags": [
+   "rpg",
+   "nes-style",
+   "rescue",
+   "adventure",
+   "open source"
+  ]
+ },
+ {
+  "slug": "ancientbeast",
+  "pitch": "Build an army of creatures with their own abilities, then fight 1v1 or 2v2 against bots or players. A turn based strategy game decided by unit choice.",
+  "tags": [
+   "turn-based",
+   "strategy",
+   "creatures",
+   "1v1",
+   "2v2",
+   "open source"
+  ]
+ },
+ {
+  "slug": "antsy-alien-attack-pico",
+  "pitch": "Fly a hired fighter up a scrolling screen and clear the aliens, by shooting them or by ramming them. One ship and one life for the whole contract.",
+  "tags": [
+   "shoot-em-up",
+   "vertical",
+   "retro",
+   "arcade",
+   "open source"
+  ]
+ },
+ {
+  "slug": "ap11",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "arkai-games",
+  "pitch": "Play six logic puzzles that put new boards up at midnight. The same page also collects free browser games made in house.",
+  "tags": [
+   "logic",
+   "puzzle",
+   "daily",
+   "collection"
+  ]
+ },
+ {
+  "slug": "around-the-world",
+  "pitch": "Shoot from around the court, one spot at a time, and see how far you get before the misses catch up. A one-page basketball shooting game you can play at once.",
+  "tags": [
+   "basketball",
+   "sports",
+   "arcade",
+   "timing"
+  ]
+ },
+ {
+  "slug": "asteroids-extended",
+  "pitch": "Fly a spaceship through a space-themed exploration game with keyboard or touch controls. A js13kGames 2021 entry built without a framework.",
+  "tags": [
+   "space",
+   "exploration",
+   "asteroids",
+   "touch",
+   "open source"
+  ]
+ },
+ {
+  "slug": "astrorunner",
+  "pitch": "Rotate a spaceship through a 3D corridor, dodge obstacles that grow as your speed rises and collect power-ups. One hit ends the run.",
   "tags": [
    "endless-runner",
-   "one-button",
-   "pixel",
-   "flying"
+   "spaceship",
+   "3d",
+   "dodging",
+   "open source"
   ]
  },
  {
-  "slug": "a-dogs-adventure",
-  "pitch": "Walk a dog through a small side-scrolling level of lawns, logs and water. A platformer submitted to js13kGames 2023.",
+  "slug": "aurora-manual",
+  "pitch": "Read an unofficial manual for the Aurora C# 4X space strategy game. It covers tutorials, ship design and combat, and warns that some figures are unverified.",
   "tags": [
-   "platformer",
-   "dog",
-   "side-scroller",
-   "walking"
+   "manual",
+   "guide",
+   "4x",
+   "reference"
   ]
  },
  {
-  "slug": "a-kings-journey-chapter-3-trapped-poisoned",
-  "pitch": "Climb out of the dungeon before the poison finishes the king. The chapter has more than one ending, so it takes a second run to see the true one.",
+  "slug": "auto-blocks",
+  "pitch": "Stack falling blocks on a ten by twenty board and clear lines, or let the built-in AI play the round for you. You can tune the AI weights and ask it for a hint.",
   "tags": [
-   "platformer",
-   "dungeon",
-   "story",
-   "chase"
+   "falling-blocks",
+   "puzzle",
+   "ai",
+   "autoplay"
   ]
+ },
+ {
+  "slug": "avabranch",
+  "pitch": "Keep Ava clear of the blocks that drift between each other. A small browser game built around one dodging rule.",
+  "tags": [
+   "dodging",
+   "blocks",
+   "arcade",
+   "open source"
+  ]
+ },
+ {
+  "slug": "baby-please-come-back-home",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "babybouncingballgame",
+  "pitch": "Tap anywhere to throw a ball around a screen with clouds and a sun. Built for babies and toddlers, with big shapes that scale to the screen.",
+  "tags": [
+   "kids",
+   "one-tap",
+   "ball",
+   "playground"
+  ]
+ },
+ {
+  "slug": "babylon-js-jp-community-github-io",
+  "pitch": "This entry is a developer community site for Babylon.js, not a game. It carries articles, examples and build notes for the 3D library.",
+  "tags": [
+   "babylonjs",
+   "docs",
+   "community",
+   "webgl"
+  ]
+ },
+ {
+  "slug": "angry-aliens-phaser",
+  "pitch": "Launch aliens from a slingshot to knock down the structures holding the Greenelings. Each alien type has its own ability, so the order you fire matters.",
+  "tags": [
+   "physics",
+   "slingshot",
+   "puzzle",
+   "phaser"
+  ],
+  "description": "Launch aliens from a slingshot to knock down the structures that hold the Greenelings. Each alien type has its own ability, and the levels use matter-based physics."
  }
 ]

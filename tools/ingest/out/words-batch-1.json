@@ -1,0 +1,459 @@
+[
+ {
+  "slug": "mindustry",
+  "title": "Mindustry",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2019,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "automation",
+   "tower defense",
+   "factory",
+   "pixel"
+  ],
+  "pitch": "Automate a factory while you hold the line against waves of enemies.",
+  "description": "A tower-defence and automation game: mine ore, feed conveyor belts and build turrets that defend your core. The browser build runs the full campaign in one tab.",
+  "pageTitle": "Mindustry (TeaVM)",
+  "metaDesc": "",
+  "readme": "•     • The automation tower defense RTS, written in Java. •  Trello Board   Wiki   Javadoc  • Contributing • See CONTRIBUTING for general code style and PR guidelines. • If you are a first-time contributor looking for features to implement or bugs to fix, see the issues tagged with 'candidate' in the Mindustry-Suggestions repostiory. • Building • Bleeding-edge builds are generated automatically for every commit. You can see them here. • If you'd rather compile on your own, follow these instructions. First, make sure you have JDK 17 installed. Other JDK versions will not work. Open a terminal in the Mindustry directory and run the following commands: • Windows •  Running: gradlew desktop:run   Building: gradlew desktop:dist   Sprite Packing: gradlew tools:pack  • Linux/Mac OS •  Running: ./gradlew desktop:run   Building: ./gradlew desktop:dist   Sprite Packing: ./gradlew tools:pack  • Se"
+ },
+ {
+  "slug": "openttd",
+  "title": "OpenTTD",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2004,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "transport",
+   "tycoon",
+   "rail",
+   "simulation"
+  ],
+  "pitch": "Run a transport empire of trains, trucks, ships and planes.",
+  "description": "A transport tycoon game built on the open-sourced Transport Tycoon Deluxe engine. Build rail networks, roads, docks and airports, then watch the towns grow around them.",
+  "pageTitle": "OpenTTD: Play the Transport Tycoon Game Online | wasmga.me",
+  "metaDesc": "Play OpenTTD free in your browser, nothing to install. A transport simulation game based on Transport Tycoon Deluxe: link towns and industries by road…",
+  "readme": "OpenTTD • Table of contents • - 1.0) About  - 1.1) Downloading OpenTTD  - 1.2) OpenTTD gameplay manual  - 1.3) Supported platforms  - 1.4) Installing and running OpenTTD  - 1.5) Add-on content / mods  - 1.6) OpenTTD directories  - 1.7) Compiling OpenTTD - 2.0) Contact and community  - 2.1) Multiplayer games  - 2.2) Contributing to OpenTTD  - 2.3) Reporting bugs  - 2.4) Translating - 3.0) Licensing - 4.0) Credits • 1.0) About • OpenTTD is a transport simulation game based upon the popular game Transport Tycoon Deluxe, written by Chris Sawyer. It attempts to mimic the original game as closely as possible while extending it with new features. • OpenTTD is licensed under the GNU General Public License version 2.0, but includes some 3rd party software under different licenses. See the section \"Licensing\" below for details. • 1.1) Downloading OpenTTD • OpenTTD can be downloaded for free from t"
+ },
+ {
+  "slug": "dcss",
+  "title": "Dungeon Crawl Stone Soup",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2006,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "dungeon",
+   "turn based",
+   "permadeath",
+   "magic"
+  ],
+  "pitch": "A deep dungeon crawl with dozens of species.",
+  "description": "A classic roguelike with 27 species, 26 backgrounds and a huge spell list. Play in the browser on the official WebTiles servers and pick up your run from any machine.",
+  "pageTitle": "Play - Dungeon Crawl Stone Soup",
+  "metaDesc": "",
+  "readme": "• Dungeon Crawl Stone Soup • Dungeon Crawl Stone Soup is a game of dungeon exploration, combat and magic, involving characters of diverse skills, worshipping deities of great power and caprice. To win, you'll need to be a master of tactics and strategy, and prevail against overwhelming odds. • Contents • 1. How to Play 3. Community 5. How you can help 4. License and history information • How to Play • For information on how to install the game, please visit the installation documentation. • If you'd like to dive in immediately, we suggest one of: •  Start a game and pick a tutorial (select tutorial in the game menu),  Read quickstart.md (in the docs/ directory), or  For the studious, read Crawl's full manual. • There is also an ingame list of frequently asked questions which you can access by typing  ?Q . • Internet Play • You can play Crawl online, competing with other players or watchi"
+ },
+ {
+  "slug": "xonotic",
+  "title": "Xonotic",
+  "genre": "Action",
+  "players": "both",
+  "year": 2011,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "arena",
+   "fps",
+   "multiplayer",
+   "fast"
+  ],
+  "pitch": "A fast arena shooter with rocket jumps.",
+  "description": "A Quake-style arena shooter with more than twenty maps, vehicles and bots. The browser port loads a match in a few seconds.",
+  "pageTitle": "Xonotic",
+  "metaDesc": "",
+  "readme": "Xonotic •   • Xonotic is an addictive, arena-style first person shooter with crisp movement and a wide array of weapons. It combines intuitive mechanics with in-your-face action to elevate your heart rate. • License • Xonotic is and will always be free and open source. It is available under the copyleft-style GPLv3+ license (see the COPYING and CONTRIBUTING files for full details). • Download • Stable releases and related info are available at https://xonotic.org/download/ • Beta builds are available at https://beta.xonotic.org/autobuild/ • The source code included in stable releases and autobuilds can be compiled as described on the wiki. This is much \"lighter\" than a full git clone. •  Please note, GitLab is our home for repositories, issue tracking, wikis, etc. The repositories on GitHub are mirrors of GitLab's unless specified otherwise.  • Community • The community is primarily acti"
+ },
+ {
+  "slug": "a-step-in-time",
+  "title": "a step in time",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Meta puzzler about mashing together game logic",
+  "description": "Meta puzzler about mashing together game logic. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "A Step In Time by sam.bigos",
+  "metaDesc": "Meta puzzler about mashing together game logic. GMTK Jam 2021.",
+  "readme": "A Step In Time •   • Source code for my entry into the GMTK Jam 2021. For more info, and HTML5 build, see the Itch.io page. • Build using Godot Engine 3.3."
+ },
+ {
+  "slug": "aaaaxy",
+  "title": "AAAAXY",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Nonlinear 2D puzzle platformer taking place in impossible spaces",
+  "description": "Nonlinear 2D puzzle platformer taking place in impossible spaces. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "AAAAXY | A nonlinear 2D puzzle platformer taking place in impossible spaces.",
+  "metaDesc": "A nonlinear 2D puzzle platformer taking place in impossible spaces.",
+  "readme": ""
+ },
+ {
+  "slug": "ace-cadet",
+  "title": "Ace Cadet",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Ace Cadet",
+  "description": "A js13kGames entry, Ace Cadet. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Ace Cadet! - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "JS13k 2021"
+ },
+ {
+  "slug": "acombatgame",
+  "title": "Combat Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "3d",
+   "webgl",
+   "combat",
+   "arena"
+  ],
+  "pitch": "Fight in a small 3D arena built with WebGL.",
+  "description": "A compact 3D combat game made for the browser with WebGL, playable straight from the page.",
+  "pageTitle": "Combat Craft",
+  "metaDesc": "",
+  "readme": "Combat Craft ULTRA •  体素风格 3D 第一人称射击 · 单文件 · 原生 WebGL · 零构建零依赖  • 一个 HTML 文件就是一款完整的浏览器 FPS：程序化生成体素战场、7 把可解锁武器、四种兵种 AI、波次推进与 BOSS 攻坚，支持桌面与手机触屏，并可通过 WebRTC 进行 P2P 联机对战。不依赖 three.js、Babylon 或任何游戏引擎——渲染、物理、音频、UI 全部手写。 •         • --- • 目录 • - 预览 - 亮点 - 快速开始 - 操作说明 - 玩法系统 - 武器数据 - 技术实现 - URL 参数 - 联机对战 - 性能与画质 - 浏览器兼容 - 替换贴图包 - 目录结构 - 已知限制 - 排查记录：这一轮修掉的问题 - R22：世界分块剔除 · 天空降载 · 持枪姿态重做 - R21：画面巡检——HUD 跨城泄漏 · 霓虹过曝 · 街边杂物出土 - R20：霓虹穿模根治 · 弹道 blocker · 层感知落点 - R19：敌军编制硬上限 - R18：传送深层排查 · 霓虹穿模根治 - R17：全面体检——Esc 冲突修复 - R16：传送门深入排查——错位碰撞壳清除 - R15：敌人沙地乱跳修复 · 草格子收回手动 - R14：「自动跳起」根治——迈步白名单 - R13：沙海质感 · 稳定性 · 墙外招牌 - 许可 • --- • 预览 •  二楼（露天高架） 从院子里仰视二层   :---: :---:    •  大厅（桌面） 关卡（桌面）   :---: :---:    •  交火（桌面） 大厅（平板）   :---: :---:    •  关卡（手机横屏） 关卡（手机竖屏）   :---: :---:    •  二层换乘终端 高速公路车程   :---: :---:    •  沙海前哨 霓虹下城   :---: :---:    •  哨站全景 霓虹街景   :---: :---:    •  阵亡结算 大厅（手机竖屏）   :---: :---:    •  楼梯入口（警"
+ },
+ {
+  "slug": "alien-spaceship",
+  "title": "Alien Spaceship",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Alien Spaceship",
+  "description": "A js13kGames entry, Alien Spaceship. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Alien Spaceship - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k-2021-alien-spaceship My game for js13k 2021"
+ },
+ {
+  "slug": "almostheroic",
+  "title": "AlmostHeroic",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Participation to Ludum Dare #33 : You are the monster",
+  "description": "Participation to Ludum Dare #33 : You are the monster. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Almost Heroïc by xvw, BilouMaster Joke",
+  "metaDesc": "Almost Heroïc is a small RPG buildt during the Ludum Dare 33 (theme: &quot;you are the monster&quot;)",
+  "readme": "Join us on Discord ! • Almost Heroic  Participation to Ludum Dare #33 : You are the monster •     •   •     ---  Play as Alex and save your lover Arianne who got kidnapped by the evil emperor! He wants to marry her!  •  Hurry up, grab your sword and get her back!  •  Created for Ludum Dare #33, \"Almost Heroic\" seems to be a classic NES like J-RPG with a basic plot. Under its appearance, the game denounce naively some videogame usual but harsh behaviour.  •     --- •  Ludum Dare is a \"Game Jam\". The purpose is to spend 72 hours creating a game based on a theme suggested by the community. Ludum Dare events take place every April, August and December.  • We decided to participate in the August 21st-24th session... just 1 hour before the announcement of the theme! :D  • Thus, we created this unpretentious little game, together on skype/slack/github, deep into the very hot conditions of the g"
+ },
+ {
+  "slug": "ancientbeast",
+  "title": "AncientBeast",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Turn Based Strategy Game/eSport",
+  "description": "The Turn Based Strategy Game/eSport. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "•    \"We all die. The goal isn't to live forever. The goal is to create something that will.\" Chuck Palahniuk  • 🎓 Intro •  Ancient Beast is a turn based strategy indie game project played online against other people featuring a wide variety of creatures to acquire, putting them to use in order to defeat your opponents. This project was carefully designed to be easy to learn, fun to play and hard to master. We hope you'll enjoy it! • 🎮 Gameplay • Create an army out of a variety of units, each with their own unique abilities and stats, and control them in 1v1 or 2v2 combat against bots or other players in this turn based strategy game. Alternate game modes allow for different rulesets to mix up matches to your preference, or to try playing in a new way. Refine your strategies and selection of units and become an adept tactician. • 📜 Lore The game takes place in a dystopian future, wher"
+ },
+ {
+  "slug": "angry-aliens-phaser",
+  "title": "Angry Aliens",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "physics",
+   "slingshot",
+   "puzzle",
+   "phaser"
+  ],
+  "pitch": "Pull back a shot and knock the aliens off their towers.",
+  "description": "A physics puzzle in the style of Angry Birds, built with Phaser 3 and Matter.js.",
+  "pageTitle": "Angry Aliens",
+  "metaDesc": "",
+  "readme": "Angry Aliens •  A physics-based puzzle game built with Phaser 3 & Matter.js •         •   • --- • About The Project • Angry Aliens is an Angry Birds-style physics puzzle game built as a portfolio project to demonstrate modern game development practices, clean architecture patterns, and the capabilities of web-based game engines. • Launch aliens from a slingshot to destroy structures and defeat the Greenelings. Each alien type has unique abilities, and different materials respond realistically to impacts. The game features 30 levels across 6 thematic worlds, with a star-based scoring system that rewards precision and strategy, with several effects and programming techniques displayed. • 🎮 Play here! • Why This Project? • - Learning : Deep dive into physics-based game development with Matter.js - Architecture : Showcase clean code patterns (DI, State Machines, Event-driven design) - Moder"
+ },
+ {
+  "slug": "antsy-alien-attack-pico",
+  "title": "Antsy Alien Attack Pico",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The year is 2139. Planet Earth is under attack by aliens, and they're (still) antsy! 👾🛸💥…",
+  "description": "The year is 2139. Planet Earth is under attack by aliens, and they're (still) antsy! 👾🛸💥…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Antsy Alien Attack Pico by wimpress",
+  "metaDesc": "The year is 2139. Planet Earth is under attack by aliens, and they&#039;re (still) antsy 👾🛸💥",
+  "readme": "Antsy Alien Attack Pico 👾🛸💥           • Plot • Antsy Alien Attack Pico is a juicy retro-style vertically scrolling shoot 'em up. It is my love letter 💌 to the shmups I played in the arcades in the '80s and '90s 🕹️ and my entry to Linux Game Jam 2023 🐧 •  The year is 2139. Planet Earth is under attack by aliens, and they're ( still ) antsy!  • Objective • 🚀 You're a mercenary with a state-of-the-art space fighter and a gun for hire  👾 The United Federation of Planet Earth has hired you to dispatch the aliens and restore calm  💰️ Complete every mission to fulfil your contract and earn your pay  • One ship. One life. One mission. • 💥 Destroy aliens by shooting or colliding with them  🛸️ Avoid the aliens if you can't destroy them  🔋 Collect power-ups to enhance your weapons and charge the ship dynamo  🛡️ A fully charged dynamo boosts ship health by 50%  🛑 Weapons go offline whe"
+ },
+ {
+  "slug": "ap11",
+  "title": "Ap11",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "ap11 — a js13kGames 2014 game by @aurhe",
+  "description": "ap11 — a js13kGames 2014 game by @aurhe. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "ap11 - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "ap11 • A simple game for js13kGames 2014. • License • Copyright (C) 2014 Aurélio Santos  • Licensed under the GPL v3."
+ },
+ {
+  "slug": "arkai-games",
+  "title": "Arkai games",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play Arkai games in your browser, straight from its open-source repository.",
+  "description": "Play Arkai games in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Arkai — daily logic puzzles and free browser games",
+  "metaDesc": "Six logic puzzle games of our own with new boards at midnight, and free browser games made in-house. No downloads, no accounts, no ads.",
+  "readme": ""
+ },
+ {
+  "slug": "around-the-world",
+  "title": "Around The World",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free basketball shooting game in your browser: work your way around the court, shot by shot",
+  "description": "A free basketball shooting game in your browser: work your way around the court, shot by shot. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Around the World",
+  "metaDesc": "",
+  "readme": "Around the World • A free basketball shooting game you play in your browser: work your way around the court, shot by shot, and see how far you get before the misses catch up. •  Live: https://jesuslovestyler.github.io/Around-the-world/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "asteroids-extended",
+  "title": "Asteroids Extended",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Asteroids Extended",
+  "description": "A js13kGames entry, Asteroids Extended. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Asteroids Extended - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Asteroids: The Full Game •   • Play now! •  Asteroids: The Full Game is a space-themed exploration game developed for the js13kgames 2021 game jam. • Play it using any modern web browser on Desktop and Mobile. You can control the spaceship with your keyboard or overlay buttons on a touch screen. • Development The game uses no frameworks and should be runnable without preprocessing. •   • Now open http://localhost:1234 to play the game. You can change the code in a text editor and reload the browser tab to play your modified version. • Package the game The js13kgames rules allow a game to be minified and zipped before submission. The ZIP file must not be bigger than 13 kilobytes. • To minimize the code, we use NPM and Parcel. The ZIP archive can be built with just a few commands and we automatically run these steps as described in .gitlab-ci.yml ."
+ },
+ {
+  "slug": "astrorunner",
+  "title": "AstroRunner",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "GMTK 2024. A spaceship escape game. Avoid obstacles and fly as long as you can…",
+  "description": "GMTK 2024. A spaceship escape game. Avoid obstacles and fly as long as you can…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "AstroRunner by OrangoMango",
+  "metaDesc": "A spaceship escape game. Avoid obstacles and fly as long as you can",
+  "readme": "AstroRunner v1.0 Control your spaceship as long as you can. Avoid the obstacles and be careful, your speed increases over time. Due to the 3D perspective implemented from scratch, the obstacles get bigger and bigger and if you collide with them, you lose. • Download or play it in the browser Game page: https://orangomango.itch.io/astrorunner • How to play Use the arrows to rotate the ship and space to pause/resume. Remember to collect the power-ups on the way :) •   • ----  Developed in around 48h without an engine. Made completely from scratch in Java with the JavaFX framework.  A submission to GMTK Game Jam 2024 and OLC CodeJam 2024"
+ },
+ {
+  "slug": "aurora-manual",
+  "title": "Aurora Manual",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Comprehensive reference manual for Aurora C# 4X space strategy game by Steve Walmsley",
+  "description": "Comprehensive reference manual for Aurora C# 4X space strategy game by Steve Walmsley. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Home | Aurora 4X Manual &amp; Guide",
+  "metaDesc": "Aurora 4X guide and tutorial for beginners. Learn how to play Aurora C# with step-by-step tutorials, ship design guides, combat mechanics, and verified formulas.",
+  "readme": "--- title: Home nav order: 0 --- • Aurora 4X Manual (Unofficial) •  Updated: v2026.02.22  •       •  Note: This is an unofficial community manual, not affiliated with or endorsed by Steve Walmsley. It is under active development and may contain inaccuracies. Values and formulas are being verified against the game database. Some content may be incomplete, outdated, or incorrect. If you spot an error, please report it. •  Developer Warning: Aurora's creator Steve Walmsley has cautioned players about this manual's accuracy. Many claims remain unverified and errors have been identified by experienced players. For reliable guidance, Steve recommends the community's established tutorials, the Aurora Forums, Discord, and r/aurora. This manual is a work in progress — not a finished reference. •  Is the manual 100% accurate? — No, and it tells you when it's not. See our full transparency report o"
+ },
+ {
+  "slug": "auto-blocks",
+  "title": "Auto Blocks",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Falling-block puzzle in the browser with a tunable AI that stacks and clears lines for you",
+  "description": "Falling-block puzzle in the browser with a tunable AI that stacks and clears lines for you. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Auto-Blocks – Falling Block Puzzle with an AI Autoplay",
+  "metaDesc": "Play a falling-block puzzle game online for free, or watch an AI stack the pieces and clear lines for you. Get hints, tune the AI weights and see how its strategy changes. No ads, no install.",
+  "readme": "•   • Auto-Blocks •  A falling-block puzzle in the browser with a tunable AI that stacks and clears lines for you.  •   •  Play online: https://mrdadado.github.io/Auto-Blocks/  •         •   •  The AI playing on autopilot (default settings, real time)  •   • A dependency-free falling-block puzzle game with a built-in AI that can play for you or show you where to put the current piece. Just open the page and hit AI Autoplay . •  If you find this project fun or useful, please consider giving it a ⭐ — it really helps! • Features • - Falling-block gameplay on a 10×20 board: seven four-cell pieces, a Hold slot, a three-piece Next queue, a landing shadow, and speed that goes up every 10 lines - Keyboard and touch controls : ← → move, ↑ / X rotate, Z rotate the other way, ↓ soft drop, Space hard drop, C hold, P pause, F2 new game; on-screen buttons on mobile - AI Autoplay : watch the AI rotate,"
+ },
+ {
+  "slug": "avabranch",
+  "title": "Avabranch",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Avabranch - Get your Ava away from the blocks moving between them",
+  "description": "Avabranch - Get your Ava away from the blocks moving between them. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Avabranch",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "azetz",
+  "title": "Azetz",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Azetz",
+  "description": "A js13kGames entry, Azetz. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Azetz - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Azetz game • Minimalistic game to participate in the js14kgames contest. The game is about a ship that need to fight in the galaxy and survive as mush as possible. •   • demo • Develop mode • You can start the project in develop with the command npm start . This has live reloading after any change in the code. •  Note : after start the project, it can be opened via localhost:9000 • Build project • To build the project in production and generate the game.zip file, you only need to run the command npm run build . •  Note : the build generate the ./dist folder and compress automatically the game in the azetz.zip file • Run tests •   • Author(s) • - wil92 - eduin • Contributions • All contributions are welcome. • License • LICENSE"
+ },
+ {
+  "slug": "baby-please-come-back-home",
+  "title": "Baby Please Come Back Home",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Baby, please! Come back home — a js13kGames 2019 game by @wololoa.…",
+  "description": "Baby, please! Come back home — a js13kGames 2019 game by @wololoa.…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Baby, please! Come back home - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "js13k2019 Baby please! come back home - JS13K 2019 game • I promise to update this later when I have time! •"
+ },
+ {
+  "slug": "babybouncingballgame",
+  "title": "Baby Bouncing Ball",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "ball",
+   "kids",
+   "one-button",
+   "casual"
+  ],
+  "pitch": "Bounce a ball and keep it in play.",
+  "description": "A small bouncing ball game made for young children, played with one control.",
+  "pageTitle": "Baby Bouncing Ball Game",
+  "metaDesc": "",
+  "readme": "Baby Bouncing Ball Game • A simple, responsive HTML5 game built with Phaser.js where you can bounce a ball around the screen and interact with clouds and a sun. Perfect for babies and toddlers! Vibed by Wouter van Wijk with help of Mistral Vibe and Gemini. •  Play it here : 🎮 https://woutervanwijk.github.io/babybouncingballgame/ • Screenshots •  Mobile Desktop   -------- ---------    • Features • - Simple Controls : Click/tap anywhere to throw the ball - Responsive Design : Adapts to different screen sizes - Adaptive Scaling : Objects scale based on screen size:  - Large screens (≥1200px): 150% size, 6 clouds  - Medium screens (≥800px): 100% size, 4 clouds   - Small screens (<800px): 50% size, 3 clouds - Physics-Based : Realistic bouncing and collisions - Mobile-Friendly : Works on touch devices - Fullscreen : Takes up the entire browser window - Progressive Web App (PWA) : Can be insta"
+ },
+ {
+  "slug": "babylon-js-jp-community-github-io",
+  "title": "Babylon JS JP Community.github.io",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Babylon.js Japanese Community Website",
+  "description": "Babylon.js Japanese Community Website. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Babylon.js JP",
+  "metaDesc": "Babylon.js Japanese community website for developers",
+  "readme": "babylon-js-jp-community.github.io • Babylon.js Japanese Community Website • Installation & Build • - npm v20.x •   • Debug •   • References • - VitePress Vite & Vue Powered Static Site Generator"
+ }
+]

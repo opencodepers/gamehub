@@ -1,0 +1,456 @@
+[
+ {
+  "slug": "elm-forense-3d",
+  "title": "Elm Forense 3D",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Sala di ricostruzione forense 3D di Dealey Plaza (22/11/1963): l'evento intero dalle angolazioni di filmati e foto, tr…",
+  "description": "Sala di ricostruzione forense 3D di Dealey Plaza (22/11/1963): l'evento intero dalle angolazioni di filmati e foto, tr…. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Elm Forense 3D",
+  "metaDesc": "",
+  "readme": "Elm-Forense-3D •  Sala di ricostruzione forense di Dealey Plaza, 22 novembre 1963. Una piattaforma 3D nel browser per esplorare l'evento in prima persona, ricreare qualunque ipotesi di sparo e misurare, criterio per criterio, quanto ogni simulazione si discosta dai rilievi e dai reperti documentati. • Il banco non dichiara un colpevole. Mette due tesi (o qualunque postazione tu scelga) davanti agli stessi vincoli pubblicati e dice dove reggono e dove no. •   •  Online: · serve un browser con WebGL (Chrome, Firefox, Edge su desktop). • Cosa fa • - Scena 3D esplorabile (Babylon.js): prima persona con collisioni, orbita libera e camere sui punti di vista documentati (finestra del sesto piano, mirino 4×, Zapruder, staccionata, dietro l'auto, testimoni, segui il proiettile). Sole calcolato per Dallas all'ora dell'evento, ombre a cascata, PBR, profondità di campo, modalità «pellicola 1963». - "
+ },
+ {
+  "slug": "empire-at-war-browser-edition",
+  "title": "Empire at War: Browser Edition",
+  "genre": "Strategy",
+  "players": "both",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "rts",
+   "space",
+   "battles",
+   "engine"
+  ],
+  "pitch": "Command fleets and armies in big real-time battles in the browser.",
+  "description": "A new engine that runs Star Wars: Empire at War style battles in the browser. Some versions need your own copy of the original game files.",
+  "pageTitle": "Empire at War: Browser Edition",
+  "metaDesc": "Play Star Wars: Empire at War and Forces of Corruption in your browser: space and land skirmish, galactic conquest and online multiplayer, running on your own copy of the game. Nothing to install.",
+  "readme": "•    Play now at playeaw.com   &nbsp;·&nbsp;  Windows app   &nbsp;·&nbsp;  Progress   &nbsp;·&nbsp;  Discord    •         • Empire at War: Browser Edition •  Star Wars: Empire at War came out in 2006, and Forces of Corruption followed it. Nearly twenty years on, people still play them, and the modding community keeps them alive with huge total-conversion mods. The original engine has not kept up. It is 32-bit and single-threaded, and it was built for the hardware of its day. Large mod battles can bring a modern PC to its knees. • This project brings the game back on a new engine that runs in your browser. It reads your own copy of the game, so you get the same units, maps, models, sounds, scripts and AI, and it is built to keep big battles running smoothly. • Where to play • - In the browser: go to playeaw.com. Use Chrome, Edge, Brave or Firefox on a computer. - As a Windows app: downloa"
+ },
+ {
+  "slug": "end-of-the-line",
+  "title": "end of the line",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "2D Unity platformer made for the GMTK 2021 game jam",
+  "description": "2D Unity platformer made for the GMTK 2021 game jam. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "End of the line by jazibobs",
+  "metaDesc": "2D pixel art endless runner built with Unity for the GMTK 2021 Game Jam",
+  "readme": "End of the line • An endless runner built using Unity for the GMTK 2021 Game Jam. •   • To incorporate this year's theme of 'joined together' I created a system were an escaping convict is handcuffed to a guard at the top of the level. The guard will randomly move backwards and forwards pulling the player along with him. This can be a hindrance or helpful depending on how far you plan ahead! • Play the WebGL version on itch.io: https://jazibobs.itch.io/end-of-the-line •   •"
+ },
+ {
+  "slug": "enmeshed",
+  "title": "Enmeshed",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Enmeshed — a js13kGames 2018 game by @mdbarr",
+  "description": "Enmeshed — a js13kGames 2018 game by @mdbarr. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Enmeshed - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "enmeshed Enmeshed - JavaScript Game •"
+ },
+ {
+  "slug": "errands-of-iris",
+  "title": "Errands OF Iris",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Errands of Iris — a js13kGames 2026 game by @herebefrogs",
+  "description": "Errands of Iris — a js13kGames 2026 game by @herebefrogs. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Errands of Iris - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "UniDrill Corp ============= • A JS13KGames 2026 entry — see DESIGN.md . Built on top of Game Jam Boilerplate, a small, extendable boilerplate for 2D canvas games with keyboard, mouse and touch support. It comes with a build script to watch for changes and livereload the game in your browser during development, and to package your game into a ZIP archive for gamejam submission. The rest of this doc covers that underlying engine. • Getting Started --------------- •   • Understanding the game engine ----------------------------- The entry point of your game is index.html . It contains minimal styling, a canvas, and a script tag to load the main JS game file. It's also missing a lot of HTML markup to make it a valid document, but modern browsers will add them automatically, therefore saving some bytes. • The first JS function to trigger is the onload event handler. It will set the document's"
+ },
+ {
+  "slug": "exmachinis",
+  "title": "ExMachinis",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Ex Machinis is a multiplayer space game in which players program fleets of remotely-piloted spacecraft to trade and ma…",
+  "description": "Ex Machinis is a multiplayer space game in which players program fleets of remotely-piloted spacecraft to trade and ma…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Home - Ex-Machinis",
+  "metaDesc": "Ex Machinis: a free multiplayer space game where you program drones in Lua to mine, build and trade across our solar system.",
+  "readme": "Ex Machinis •  A free multiplayer space game you play by writing code. You program drones in Lua; they mine, refine, build, trade and replicate across our real solar system, on their own, while you watch. •  Break, learn, repeat. Every release is live and free: release a drone, watch what goes wrong, and release a better one. • The game • Ex Machinis is set in a parallel history where the nations of the world turned to space after the Second World War. By now, fleets of unmanned spacecraft mine the planets, moons, asteroids and comets, and every citizen has the right to a spacecraft of their own. Yours does exactly what your program tells it to, and nothing else. • - Release a script, start a company. Write a Lua program with a launched() function and release it on the website or through the API. No account, no download, no cost. Each release founds a new company: one drone in orbit arou"
+ },
+ {
+  "slug": "extremely-extreme-sports",
+  "title": "Extremely Extreme Sports",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "MMO downhill racing game",
+  "description": "MMO downhill racing game. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Extremely Extreme Sports by kuviman",
+  "metaDesc": "",
+  "readme": "Extremely Extreme Sports • MMO downhill racing game • watch the trailer • A game originally made for LudumDare 50. • This now contains post-jam updates. The jam version code can be seen at the jam-version tag. • CHANGELOG •   • Play • You can play the game either on itch.io or on GitHub Pages. • Make sure to bring your friends! •   • Join the community • Discord • Building and running locally • First, you'll need to Install Rust. • Then, just cargo run --release will compile and run native client with a local server. • You can pass additional arguments to control more, like cargo run --release -- --server 0.0.0.0:1155 will only run a server binding port 1155, or cargo run --release -- --connect ws://localhost:1155 will only run a client connecting to that port. • If you want to build a web version, you'll need to: •"
+ },
+ {
+  "slug": "f117a-stealth-glider",
+  "title": "F117a Stealth Glider",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Offline, single-file stealth puzzle on Conway's Game of Life: use shifting cellular cover to evade radar while flying…",
+  "description": "Offline, single-file stealth puzzle on Conway's Game of Life: use shifting cellular cover to evade radar while flying…. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "F117A Stealth Glider — Operation Nightglass",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "f1nal-l3vel",
+  "title": "F1nal L3vel",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "F1NAL L3VEL — a js13kGames 2026 game by @leereilly",
+  "description": "F1NAL L3VEL — a js13kGames 2026 game by @leereilly. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "F1NAL L3VEL - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "• Created for js13kGames competition.  Theme: Rainbows and Unicorns. Constraint: web only,          • Race a green GitHub contribution square through the final level, double-jumping over angry unicorn horns and leaving double rainbows as you chase 106,496 bits of survival. • 🌈 Play now → •  Controls: Space / ↑ / W / click / tap to jump · hold to jump higher · press again in midair to double-jump · M or the speaker button to mute • Your first press starts the run and jumps. Movement is automatic. On mobile, play in landscape; rotating to portrait or leaving the window pauses the game. Tap to resume, then tap again to jump. • Features • - Speed-aware procedural obstacles, platforms, stairs and pits, with warning markers and forgiving jump timing. - Double-rainbow trails, angry GitHub unicorn horns and a green contribution-square hero, with reduced-motion support. - Collectible rainbow bit"
+ },
+ {
+  "slug": "fallowtide",
+  "title": "Fallowtide",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Source for \"Fallowtide\", a spooky farming deckbuilder made in 48 hours for Ludum Dare 52",
+  "description": "Source for \"Fallowtide\", a spooky farming deckbuilder made in 48 hours for Ludum Dare 52. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Fallowtide by plasmastarfish",
+  "metaDesc": "Life from death, death from life.",
+  "readme": "I'm turning this into a real game! •  Moonsigil Atlas uses the same triangular grid resource system as Fallowtide, but in the context of a more traditional deckbuilding roguelike experience. If you're interested in getting updates on development, join the Discord by clicking the banner! •   •   • Fallowtide This is the Github repository for Fallowtide, a Ludum Dare 52 game! • Play the game • Windows You can download the game for free from my Itch.io. • Linux There is no native Linux build, but you can run the game from source with Python 3.7 or higher. • If running on Ubuntu or similar: - Install Python 3.X: $ sudo apt-get install python3  - Install Pip: $ sudo apt-get install python3-pip  - Install PyGame: $ pip3 install pygame  - Navigate to the repository folder and run the game: $ python3 game.py  • About • This game, including all graphics, audio, and programming, was done by me in "
+ },
+ {
+  "slug": "fifteen-day-frontline",
+  "title": "Fifteen Day Frontline",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "shooter",
+   "3d",
+   "survival",
+   "battlefield"
+  ],
+  "pitch": "Survive fifteen days on a 3D battlefield, or finish five missions.",
+  "description": "A Three.js battlefield survival shooter with day and night, weather, faction AI and a wound and medical system.",
+  "pageTitle": "十五日战线 | 大地图战场生存射击",
+  "metaDesc": "十五日战线：基于浏览器 3D/WebGL 的大地图战场生存射击原型。昼夜交替、多阵营战术 AI、狩猎觅食、争夺空投，以及流血、骨折、饥饿、感染等身体状态。存活 15 天或完成 5 个系统任务即可通关。",
+  "readme": "•  目录：  • - 中文版 - 英文版 - 日文版 • Fifteen-Day Frontline • 一个基于浏览器的 3D/WebGL 大地图战场生存射击原型。 •   • 在线游玩 • GitHub Pages 部署完成后，访问： • https://keng0nion.github.io/fifteen-day-frontline/ • 游戏内容 • - Three.js/WebGL 3D 战场 - 大地图昼夜循环与天气 - 多个阵营与班级战术AI - 枪声调查、包抄、压制、争夺空投 - 狩猎获取食物 - 状态效果：饥饿值、生命值、流血、骨折、感染、压制等 - 医疗规则：绷带只能止血，夹板只能治疗骨折，抗生素只能治疗感染，口粮只能恢复饥饿值，只有输血包能恢复生命值 - 死亡后直接返回主菜单 - 存活 15 天或完成 5 个系统任务即可达成结局 • 本地运行 • 直接打开 index.html 即可游玩；也可以用任意静态服务器托管整个目录。 • 主要文件： • - index.html  - styles.css  - src/game.js  - vendor/three.min.js  - vendor/GLTFLoader.js  • 操作说明 • - WASD 移动 - Shift 冲刺 - 鼠标左键 / Space 射击 - 鼠标右键 / Q 瞄准 - R 换弹 - E 搜索/交互 - 1-8 切换武器 - Z/X/C/V/B/G 使用医疗、食物和弹药补给"
+ },
+ {
+  "slug": "firstgame",
+  "title": "Firstgame",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Firstgame",
+  "description": "A js13kGames entry, Firstgame. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "FirstGame - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "js13kgames-2017 js13kgames.surge.sh"
+ },
+ {
+  "slug": "fruit-hopper",
+  "title": "Fruit Hopper",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free arcade game in your browser: hop the fruit through the hazards, one quick jump at a time",
+  "description": "A free arcade game in your browser: hop the fruit through the hazards, one quick jump at a time. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Fruit Hopper",
+  "metaDesc": "",
+  "readme": "Fruit Hopper • A free arcade game you play in your browser: hop the fruit through the hazards, one quick jump at a time. •  Live: https://jesuslovestyler.github.io/Fruit-hopper/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "fruit-invaders",
+  "title": "Fruit Invaders",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free arcade game in your browser: blast the descending fruit out of the sky before they land",
+  "description": "A free arcade game in your browser: blast the descending fruit out of the sky before they land. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Fruit Invaders",
+  "metaDesc": "",
+  "readme": "Fruit Invaders • A free arcade game you play in your browser: the fruit are descending from above — blast them out of the sky before they land. •  Live: https://jesuslovestyler.github.io/Fruit-invaders/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "fslemming",
+  "title": "FsLemming",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lemmings clone demonstrating F# message-passing MailboxProcessors",
+  "description": "Lemmings clone demonstrating F# message-passing MailboxProcessors. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "FsLemming — actors all the way down",
+  "metaDesc": "",
+  "readme": "FsLemming •  Play online •  📱 Install as an app: open the same link on your phone or tablet and tap Install app in the banner (Android / Chrome), or Share → Add to Home Screen (iPhone / iPad). The game then launches full-screen from your home screen and works offline. • A small F# tutorial on message-passing architecture : encapsulated state, no shared mutable data, no manual locks. The demo is a slice of Lemmings — many tiny independent characters plus one shared world — compiled to JavaScript with Fable 5 and runnable on GitHub Pages. • It's built on F#'s MailboxProcessor (what F# calls an agent ). That's  actor-style and teaches the actor lessons — but it isn't a full actor model; see docs/design.md for the precise differences (control flow, request/reply, supervision, distribution). We say \"agent\" loosely for the share-nothing, one-message-at-a-time idea — nothing to do with \"AI age"
+ },
+ {
+  "slug": "funlink",
+  "title": "Funlink",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "LGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Funlink: local app discovery for funscript players, games and device apps (spec + Rust, TypeScript, C#, Java, C/Arduin…",
+  "description": "Funlink: local app discovery for funscript players, games and device apps (spec + Rust, TypeScript, C#, Java, C/Arduin…. Open source under LGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Funlink - Funlink",
+  "metaDesc": "Funlink: local app discovery for device players, games and script apps. Specification and libraries for TypeScript, Rust, .NET and Java.",
+  "readme": "• Funlink • Funlink lets an application tell other applications on the same machine that it is running and which services it offers. A hub can then show a one-click  Connect prompt instead of asking the user to type ports and URLs. Funlink only handles discovery; the connection itself uses each app's existing protocol, such as Buttplug, TCode over WebSocket or the OpenFunscripter API. •  Developer guide : step-by-step integration for peers and hubs in every language. • The documentation was generated with AI assistance and has been thoroughly proofread, but errors or omissions may remain. • This repository holds the specification, the ofs-ws-extended protocol and small libraries that implement both roles: • - Peer: announce your app. One call; the library repeats the  announcement, respects rate limits and says goodbye on exit. - Hub: find apps. One call; the library runs the local serve"
+ },
+ {
+  "slug": "galactic-backfire",
+  "title": "Galactic Backfire",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Galactic Backfire — a js13kGames 2015 game by @rhmoller",
+  "description": "Galactic Backfire — a js13kGames 2015 game by @rhmoller. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Galactic Backfire - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "js13k-2015 Galactic Backfire - a space shooter game in reverse. Written for the JS13K competition 2015 • Warning: ugly game jam code :-)"
+ },
+ {
+  "slug": "ghost-mode",
+  "title": "Ghost Mode",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Ghost Mode",
+  "description": "A js13kGames entry, Ghost Mode. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Ghost Mode - js13kGames 2022",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "gladiatuscrazyaddon",
+  "title": "GladiatusCrazyAddon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A browser addon for the Gladiatus browser game",
+  "description": "A browser addon for the Gladiatus browser game. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Gladiatus Crazy Addon",
+  "metaDesc": "A browser extension for the Gladiatus game.",
+  "readme": "•       [!["
+ },
+ {
+  "slug": "glitchicken",
+  "title": "Glitchicken",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "GLITCHICKEN — a js13kGames 2016 game by @MattiaFortunati",
+  "description": "GLITCHICKEN — a js13kGames 2016 game by @MattiaFortunati. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "GLITCHICKEN - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "GLITCHICKEN Black and white pixel retro adventure puzzle game, featuring dogs and chicks.  GLITCHICKEN is the final answer to the question: \"Why did the chick cross the wall?\" • HOW TO PLAY -Desktop: arrow keys to move and M to mute music  -Mobile: tap the screen to move • COMPATIBILITY Browser compatibilities tested:  - Desktop: Chrome, Firefox, Safari - Mobile: Firefox, Chrome, Opera  • GOAL Developed with the aim of learning, experimenting and having fun with fellow developers. Developed for the 2016 edition of js13kGames competition.  The main rule of the competition is to keep the final game package under 13,312 bytes.  The theme for the 2016 edition is \"Glitch\". • TECHNICAL INFORMATION Libs used:  -Ga (adapted, modded and shrunk as needed) https://github.com/kittykatattack/ga  -TinyMusic (as is) https://github.com/kevincennis/TinyMusic  -Pixel Font (adapted) https://github.com/Paul"
+ },
+ {
+  "slug": "hades-defence",
+  "title": "Hades Defence",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Hades Defence",
+  "description": "A js13kGames entry, Hades Defence. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Hades Defence - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Hades Defence • Entry for JS13k 2022 contest. Theme: Death  • Play online •   • You are Hades - greek god of the dead and the king of the underworld.  Your duty is to build underworld defence to protect yourself from enemies.  Monsters of the underworld and pesky bandits will try to tackle you.  Don't be fooled by first waves. Pressure will only increase over time. • Create barricades to block their way, build magic altars which will burn them down, and spawn skeletons who will protect you. Those building can be upgraded to improve their stats. • You are also not worthless and able to throw fireballs. • While not in battle, you would also need to tidy and expand your underworld in order to get more money from arriving souls and boost your mood. Charon will lead them in his fancy boat. • Adding value to the underworld will increase the money flow, while improving the mood will make you mo"
+ },
+ {
+  "slug": "harvest-hollow",
+  "title": "Harvest Hollow",
+  "genre": "Simulation",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "farming",
+   "co-op",
+   "3d",
+   "cosy"
+  ],
+  "pitch": "Farm together in a cozy 3D valley.",
+  "description": "A cozy co-op 3D farming game for two that runs in the browser. Play it free, or self-host it with Node and Three.js.",
+  "pageTitle": "Harness Hollow · a cozy farm for two",
+  "metaDesc": "Harness Hollow: a cozy 3D farm for two, in your browser. Free and open source: play it on the hosted farm, or host your own.",
+  "readme": "•             •  A cozy 3D farming game for two, in the browser.  Plant, harvest, raise animals, craft and grow a whole valley together, on one shared farm, in real time.  •  ▶ Play now in your browser ·  ⭐ Star it · English &amp; Български  • Harness Hollow is a co-op farming game for two. Play it at harvest-hollow.up.railway.app  (no account; start a farm in one tap and invite your partner with a link; farms nobody visits for 7 days are deleted there), or host your own. One small Node server runs the farm 24/7, and everyone plays in a browser — on a PC, a laptop, a tablet or a phone. Two people share one farm: one plants, the other harvests; one runs the bakery while the other feeds the cows; you both see everything the moment it happens. •       • Features • - A whole valley, 40 levels deep (and Legacy levels after): 25 crops from Wheat to Roses, Coffee Beans and four spices;  16 kind"
+ },
+ {
+  "slug": "heal-em-all",
+  "title": "Heal 'em All",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Heal 'em All - Explore old, abandoned graveyard, heal as many zombies as you can, and find your way out",
+  "description": "Heal 'em All - Explore old, abandoned graveyard, heal as many zombies as you can, and find your way out. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Heal'em All. There's a cure for zombies. HTML5 game.",
+  "metaDesc": "",
+  "readme": "• Heal'em All. There's a cure for zombies. • Imagine, what if the cure exists? What if zombies plague can be stoped? Explore old, abandoned graveyard, heal as many zombies as you can, and find your way out. But be careful not to become one of them! • We present you our first HTML5 game. Play it anywhere and anyhow you want. We also support latest mobile devices! • How we use game jam \"change\" theme? • In our game zombies plague can be stoped, so you don't kill them, but heal them and \"change\" back to humans. Turned humans need to be protected, as they can \"change\" back to zombies after being beaten. • Our protagonist also doesn't die, but \"changes\" to zombie. You have even oportunity to play him in zombie form. • Team • - Kris Urbas - programming, story - Pawel Madeja - graphics •   • Open source acknowledgements  • Great thanks to authors of these projects! • - Quintus JavaScript game e"
+ },
+ {
+  "slug": "hornbound",
+  "title": "Hornbound",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "Zlib",
+  "tags": [
+   "js13k",
+   "jam",
+   "adventure",
+   "small"
+  ],
+  "pitch": "A small horned adventure from the 2026 jam.",
+  "description": "A js13kGames 2026 jam entry, played in the browser in a single page.",
+  "pageTitle": "Hornbound",
+  "metaDesc": "",
+  "readme": "Hornbound • A js13k game jam entry 2026 • Theme: Unicorns and Rainbows • You can play the game at: https://labrat.mobi/games/hornbound/ • Game developed using: karlib • Requirements • - Node.js =22.18.0 • Local Developement •   • Packing for js13k • - Run npm run build:js13k , to build game and create dist.zip for distribution"
+ },
+ {
+  "slug": "housefly",
+  "title": "housefly",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "My Ludum Dare #23 entry",
+  "description": "My Ludum Dare #23 entry. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Housefly by David Capello",
+  "metaDesc": "",
+  "readme": "housefly • My entry for Ludum Dare #23 compo. A game developed in 48 hours. You can play the game here: • http://davidcapello.com/games/housefly/ • This is the page in Ludum Dare site (to rate the game): • http://www.ludumdare.com/compo/ludum-dare-23/?action=rate&uid=2971 • For developers • This repository is a fork of my GameTemplate: • http://github.com/dacap/GameTemplate/"
+ }
+]

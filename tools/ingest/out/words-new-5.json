@@ -1,0 +1,273 @@
+[
+ {
+  "slug": "html-game-earthdefense",
+  "pitch": "Defend against a stream of attackers in a game sized for a VIC-20 home computer. Plain HTML, CSS and JavaScript only, with no libraries.",
+  "tags": [
+   "strategy",
+   "defence",
+   "retro",
+   "vic-20",
+   "open source"
+  ]
+ },
+ {
+  "slug": "hue-nicorn",
+  "pitch": "Tap the grid and the unicorn dashes there, catching gems and fruit on the way. Three fruit of one kind merge, and colours add or subtract in spells.",
+  "tags": [
+   "reaction",
+   "colour",
+   "unicorn",
+   "matching",
+   "open source"
+  ],
+  "description": "Tap the grid and the unicorn dashes there, catching gems and fruit along the path. Three fruit of one kind merge into one, and gems and fruit are spent in two colour spells, ADD and SUB."
+ },
+ {
+  "slug": "huntharvest",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "hypercolor-asteroids",
+  "pitch": "Blast splitting rocks in a neon vector remake of Asteroids, with two pilots sharing one keyboard. A kraken, portals and a grapple keep each wave moving.",
+  "tags": [
+   "asteroids",
+   "vector",
+   "neon",
+   "co-op",
+   "arcade"
+  ]
+ },
+ {
+  "slug": "hyperspace-garbage-collector",
+  "pitch": "Move a small robot and switch its trash between matter and antimatter so it matches the colour of a trigger. Every door needs the right pairs.",
+  "tags": [
+   "puzzle",
+   "matter-antimatter",
+   "robot",
+   "arcade",
+   "open source"
+  ]
+ },
+ {
+  "slug": "hypersurf",
+  "pitch": "Pick a song and the game builds a track from it: calm parts climb, loud parts plunge, and blocks land on the beat. Catch them in a 3 by 7 grid.",
+  "tags": [
+   "music",
+   "rhythm",
+   "lanes",
+   "generated",
+   "audio"
+  ]
+ },
+ {
+  "slug": "i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern",
+  "pitch": "While the heroes set off to save the world, you walk back to town to fetch them more potions. A short game about the errand nobody sings about.",
+  "tags": [
+   "comedy",
+   "quest",
+   "errand",
+   "action",
+   "open source"
+  ],
+  "description": "While the heroes set off to save the world, you walk back to town to fetch them more potions. The author made it for js13kGames 2019, in under thirteen kilobytes."
+ },
+ {
+  "slug": "image-to-3dlab",
+  "pitch": "Type one sentence into a local studio and get a rigged, animated 3D character back, with the licence of every asset written down.",
+  "tags": [
+   "3d",
+   "characters",
+   "tools",
+   "pipeline",
+   "open source"
+  ]
+ },
+ {
+  "slug": "infinite-pokemon",
+  "pitch": "Roam a Pokémon-style world that keeps writing new maps and characters as you go. Your save remembers what happened, and progress can reach a leaderboard.",
+  "tags": [
+   "monsters",
+   "adventure",
+   "procedural",
+   "ai",
+   "catching"
+  ]
+ },
+ {
+  "slug": "interlocking-puzzle",
+  "pitch": "Take apart a 3D interlocking cube puzzle, then work out how its parts lock back together. Rotate the camera and step through the pieces one at a time.",
+  "tags": [
+   "3d",
+   "cube",
+   "interlocking",
+   "brain-teaser",
+   "kongming-lock"
+  ]
+ },
+ {
+  "slug": "interplanetary-postal-service",
+  "pitch": "Land a postal module on a distant colony without hitting the ground or losing to the wind. Eight levels, each with its own gravity and weather.",
+  "tags": [
+   "lander",
+   "gravity",
+   "delivery",
+   "physics",
+   "space"
+  ],
+  "description": "Land a postal module on a distant colony without hitting the ground or losing to the wind. Eight levels stand between the postman and the last delivery."
+ },
+ {
+  "slug": "ironhold",
+  "pitch": "Clear a container yard of ten hostiles in three minutes, in a first person shooter that lives in one 290 KB HTML file. No image, sound or model files.",
+  "tags": [
+   "fps",
+   "shooter",
+   "single-file",
+   "webgl",
+   "timed"
+  ]
+ },
+ {
+  "slug": "island",
+  "pitch": "Wake on a beach and walk a whole tropical island, from the rainforest to a lighthouse on the summit. There is nothing to win; the day and the rain change.",
+  "tags": [
+   "open-world",
+   "3d",
+   "exploration",
+   "walking",
+   "webgpu"
+  ]
+ },
+ {
+  "slug": "jambrain",
+  "pitch": "The software that runs the Ludum Dare game jams, now called Jammer Core. It is the site behind the event, so there is no game to play here.",
+  "tags": [
+   "jam-software",
+   "tools",
+   "backend"
+  ]
+ },
+ {
+  "slug": "jetout",
+  "pitch": "Fly a unicorn across 13 stages, from a sunlit forest to an orbital station, using her rainbow as fuel. Hold to climb and release to fall.",
+  "tags": [
+   "flying",
+   "unicorn",
+   "one-button",
+   "rainbow",
+   "open source"
+  ],
+  "description": "Fly a unicorn across 13 stages, from a sunlit forest to an orbital station, using her rainbow as fuel. Holding climbs and releasing falls, so the whole game is timing."
+ },
+ {
+  "slug": "jk2-web",
+  "pitch": "Play the single player campaign of Jedi Knight II: Jedi Outcast in a browser tab, from the engine compiled to WebAssembly. The free demo is included.",
+  "tags": [
+   "fps",
+   "star-wars",
+   "lightsaber",
+   "webassembly",
+   "single-player"
+  ]
+ },
+ {
+  "slug": "kharos",
+  "pitch": "Start a real-time strategy match with a founding vehicle instead of a base. Unroll a settlement on a procedural map, mine ore and keep the supply line moving.",
+  "tags": [
+   "rts",
+   "multiplayer",
+   "procedural",
+   "logistics",
+   "base-building"
+  ]
+ },
+ {
+  "slug": "kindness-td",
+  "pitch": "Build a crew that cheers up grumpy townspeople instead of killing them. Help each one down the sad meter and send them to the Happy Hangout.",
+  "tags": [
+   "tower-defence",
+   "kindness",
+   "town",
+   "cheerful",
+   "open source"
+  ],
+  "description": "Build a crew that cheers up grumpy townspeople instead of killing them. Your kindness workers lower each sad meter, and a happy grumpy walks off to the Happy Hangout."
+ },
+ {
+  "slug": "kinema",
+  "pitch": "Run and jump through a bright 3D level with a third person controller, creatures, vehicles and portals. The demo also ships the framework and a level editor.",
+  "tags": [
+   "3d",
+   "platformer",
+   "third-person",
+   "level-editor",
+   "threejs"
+  ]
+ },
+ {
+  "slug": "la-kolektanto",
+  "pitch": "Collect items and sell them before the clock runs out. A small Ludum Dare game about grabbing what you can and getting paid for it.",
+  "tags": [
+   "collecting",
+   "time-limit",
+   "arcade",
+   "market"
+  ]
+ },
+ {
+  "slug": "lambdahack-github-io",
+  "pitch": "Crawl through a small dungeon that shows off the roguelike engine underneath it. Turn based movement, monsters and loot, all in the browser.",
+  "tags": [
+   "roguelike",
+   "dungeon-crawler",
+   "turn-based",
+   "engine"
+  ]
+ },
+ {
+  "slug": "laserwyrm",
+  "pitch": "Steer a wyrm that moves on every 16th note while lasers fire on the beat and cut it in two. Every eight bars the tempo rises and more lasers come.",
+  "tags": [
+   "snake",
+   "rhythm",
+   "lasers",
+   "music",
+   "arcade"
+  ]
+ },
+ {
+  "slug": "last-unicorn",
+  "pitch": "Escape a city in 13 seconds with a rainbow shield that works as a flat mirror. Angle it right and enemy bullets bounce straight back.",
+  "tags": [
+   "action",
+   "shield",
+   "unicorn",
+   "reflection",
+   "timed"
+  ],
+  "description": "Escape a city in 13 seconds with a rainbow shield that works as a flat mirror. A bullet that hits the shield bounces off at its angle, so facing a shooter sends it back."
+ },
+ {
+  "slug": "ld44-stabman",
+  "pitch": "Stab your way through a jam game with a normal campaign, bonus campaigns, items and four kinds of enemy. The post-jam build adds to the 48 hour entry.",
+  "tags": [
+   "action",
+   "campaign",
+   "enemies",
+   "items",
+   "open source"
+  ]
+ },
+ {
+  "slug": "ld48-sweet-dreams",
+  "pitch": "Help a girl fall deeper and deeper into sleep, facing worse nightmares each level. She jumps and fires a three-shot slingshot at what waits there.",
+  "tags": [
+   "nightmares",
+   "slingshot",
+   "dreams",
+   "action",
+   "open source"
+  ]
+ }
+]

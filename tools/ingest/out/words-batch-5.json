@@ -1,0 +1,460 @@
+[
+ {
+  "slug": "html-game-earthdefense",
+  "title": "HTML Game EarthDefense",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Simple browser game without external libraries",
+  "description": "Simple browser game without external libraries. Open source under BSD-3-Clause, with a browser build from its own repository.",
+  "pageTitle": "Earth Defense",
+  "metaDesc": "",
+  "readme": "Earth Defence # •   • This repository contains the source code for a web app that implements a simple browser game; you can try out the game directly using the link provided below. The implementation uses only HTML, JavaScript, and CSS, with no external libraries. It is a very simple game, because the VIC-20 had very few resources. •   • Play the game online: Earth Defense (served by GitHub Page ) •   • The wiki belonging to this repository also contains some information. •   • ---- • License ## •   • See the LICENSE file for license rights and limitations (BSD 3-Clause License) for the HTML files in this repository. •"
+ },
+ {
+  "slug": "hue-nicorn",
+  "title": "Hue Nicorn",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Hue Nicorn — a js13kGames 2026 game by @lopis",
+  "description": "Hue Nicorn — a js13kGames 2026 game by @lopis. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Hue Nicorn - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Hue Nicorn • Game Rules • Catching Items •  Tap the grid to move the Unicorn  The Unicorn dashes to the tapped position and catches items on the path  Each gem that is caught is added directly to inventory  Gems never appear in orbit  Each fruit that is caught is staged in the Unicorn orbit  Fruits stay in orbit until there are 3 staged of the same kind  Every 3 staged fruits of the same kind convert into 1 inventory fruit • Spells •  Fruits and Gems can be used in spells  There are 2 spells: ADD, SUB  ADD adds colors together  SUB subtracts colors  Placing an item into a spell space deducts it from inventory immediately  Replacing an item in a spell space returns the previous item to inventory  Pressing a spell button activates the spell  The result is always a gem  During spell animation, all interactions are locked:  No Unicorn movement  No inventory interaction  No spell casting  Aft"
+ },
+ {
+  "slug": "huntharvest",
+  "title": "Huntharvest",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Huntharvest",
+  "description": "A js13kGames entry, Huntharvest. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Hunt&amp;Harvest - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "🚀 Welcome to your new awesome project! • This project has been created using webpack-cli , you can now run •   • or •   • to bundle your application"
+ },
+ {
+  "slug": "hypercolor-asteroids",
+  "title": "Hypercolor Asteroids",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "asteroids",
+   "arcade",
+   "vector",
+   "neon"
+  ],
+  "pitch": "Blast neon asteroids in a one-page vector arcade shooter.",
+  "description": "A neon vector arcade game in one HTML file: no build step, no dependencies, and a slow multiplayer mode.",
+  "pageTitle": "HYPERCOLOR ASTEROIDS",
+  "metaDesc": "A neon vector arcade game in one page. Two pilots, one screen, no build step and no dependencies.",
+  "readme": "HYPERCOLOR ASTEROIDS •             • A neon vector rewrite of the 1979 arcade game. No build step, no dependencies, no network. Play it in the browser , or open index.html from a clone. •  Anyone can play it. Fewer can change it. Clone, prompt \"add an asteroid  storm\" , open the PR — that is where developers actually battle. •   • The game on the screen • Two pilots share one keyboard; player two drops in mid-wave, and anyone out of lives can buy back in. Out there: rocks that split, a kraken that dives and surfaces underneath you, portals your shots also fall through, a grapple that swings you rather than reels you in, a planet too big for the screen, and a smuggler with one enormous laser. The splash screen's field guide is generated from the code, so it is never out of date. •   • The game behind the game • The other half of it is played in the repository. Somebody lands a version ton"
+ },
+ {
+  "slug": "hyperspace-garbage-collector",
+  "title": "Hyperspace Garbage Collector",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Hyperspace Garbage Collector - Guide N4n through the dangerous trash-heap caverns to reach the Primary Systems Core…",
+  "description": "Hyperspace Garbage Collector - Guide N4n through the dangerous trash-heap caverns to reach the Primary Systems Core…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Hyperspace Garbage Collection",
+  "metaDesc": "",
+  "readme": "Hyperspace Garbage Collection === •   • Instructions ---  WASD/←↑→↓/Touch Controls - movement.  Spacebar Toggle material type between matter and antimatter. •  Red - Antimatter.  Blue - Matter. • Trash flies out of interuniverse warp holes. If matter and antimatter trash collide, they destroy each other. Watch out, trash has a limited lifetime! • Manipulate the correct type of trash to a similarily-colored trigger to open up the door to the next level. • Lasers don't harm you, but they destroy trash of the same color. • Backstory --- At the multiverse juncture known as Alpha Omnicron Seven, N4n , a waste management systems machine, has been diligently maintaining the Variadic Intergalactic Garbage Processing Plant for the past seven millenia. A nineteenth generation Cyber-Fruit Inc. design, N4n features a dual-mode force-field, a levitation-engine, and a proprietary emotion display. • Th"
+ },
+ {
+  "slug": "hypersurf",
+  "title": "Hypersurf",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "music",
+   "rhythm",
+   "surfing",
+   "audio"
+  ],
+  "pitch": "Ride a neon wave that follows the beat of your own music.",
+  "description": "A music surfing game in the spirit of Audiosurf: paste a YouTube link or drop an audio file and surf the track.",
+  "pageTitle": "hypersurf",
+  "metaDesc": "Ride a neon track built from your music. A browser game inspired by Audiosurf 2.",
+  "readme": "hypersurf • A music ride in the browser. Pick a song, and hypersurf builds a track from it: calm parts climb, intense parts plunge and speed up, and coloured blocks land on the beat. Steer across three lanes, catch the blocks into a 3×7 grid and cash in matches. It runs as a static site with WebGPU, and falls back to WebGL2 where WebGPU is not available. •  Play it: https://hec-ovi.github.io/hypersurf/ •   •   • How to play • - Steer: mouse, ← → or A D , a gamepad (stick or d-pad), or drag on a touch screen. - Pause: Esc , or Start on a gamepad. - Restart: R . - YouTube mini player: V hides or shows it. • Catch three or more touching blocks of one colour to make a match. Grey blocks take a block away. Power blocks multiply a match. How to play in the menu has the full rules. • Sources • - Demo: a 2½-minute song synthesised in your browser. - Audio file: MP3, WAV, OGG, FLAC or M4A. The wh"
+ },
+ {
+  "slug": "i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern",
+  "title": "i Want to Help Fight The Demon Overlord But im Just an Intern",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, i Want to Help Fight The Demon Overlord But im Just an Intern",
+  "description": "A js13kGames entry, i Want to Help Fight The Demon Overlord But im Just an Intern. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "I Want to Help Fight the Demon Overlord, but I&#39;m Just an Intern - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "I Want to Help Fight the Demon Overlord, but I’m Just an Intern! • “They are on a quest to save the world. You… are heading back to town to get them more potions.” • A game made for JS13KGames 2019 by Dietrich Epp (Twitter: @DietrichEpp). The goal was to create a game which runs in the browser and is no larger than 13 KiB compressed. And I did it! •   • JS13K 2019 is over and this repository is now read-only. • Links • - JS13K Entry Page — you can play the game from here in your browser. • - Playthrough video • - Final build InternApocalypse JS13K.zip, from the v1.0 release page. You can download, extract, and play the game in your browser. • - Soundtrack •  - https://soundcloud.com/twoseventwo/sylvan-path  - https://soundcloud.com/twoseventwo/beyond-the-walls • Instructions • You want to defeat the demon overlord, but you’re just an intern! Go back to town and fetch us some potions. • C"
+ },
+ {
+  "slug": "image-to-3dlab",
+  "title": "Image TO 3dlab",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026)",
+  "description": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "AssetFurnace · Open-Source Image to 3D and GLB Tools",
+  "metaDesc": "Create rigged, animated game characters with AssetFurnace’s open-source Studio. Open GLB files and convert glTF to GLB with free browser tools.",
+  "readme": "AssetFurnace  •  by Bingeljell  •  You can just make stuff. For free. Locally.  One sentence in, a rigged, animated game character out. On your own Apple Silicon Mac or NVIDIA PC, with the licence of every asset written down.  •               •    assetfurnace.com ·  Step-by-step guide ·  Join the Discord ·  X @bingeljell ·  Discussions    •       • Try it •   • 1. Run that (Mac or Linux; Windows below). The studio opens in your browser. 2. In Setup & Status , pick a 3D engine. It says the size and licence, and asks before downloading. 3. Press + Create , type a sentence, press Make it . •  No big GPU? Make your own 3D characters in the cloud, 20¢ a pop:  AssetFurnace Cloud . Founder price for the first 100 sign-ups: $1 to reserve, locked for 6 months. The app stays free and open source.  • News • - 2026-12-03 · 0.7.0 Build from four pictures, models that carry the pictures they were mad"
+ },
+ {
+  "slug": "infinite-pokemon",
+  "title": "Infinite Pokemon",
+  "genre": "RPG",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "monsters",
+   "adventure",
+   "procedural",
+   "ai"
+  ],
+  "pitch": "Explore a Pokémon-style world that keeps generating new maps and non-player characters.",
+  "description": "A monster-catching adventure with AI-generated maps, NPCs, branching saves and multiplayer.",
+  "pageTitle": "Infinite Pokémon — a persistent AI adventure you can play in your browser",
+  "metaDesc": "Play a free browser demo of Infinite Pokémon: a Pokémon-style adventure where AI helps write what comes next and your world remembers. Export your progress and continue locally.",
+  "readme": "Infinite Pokémon • The website and browser demo are maintained in the separate Shellishack/infinite-pokemon-website repository. This repository builds the standalone local/Electron game with Vite; its entry is /game/ (the root remains a compatibility entry). Website deployment is independent of game releases. • The game reports a small public progress summary to the website leaderboard: trainer name, tutorial milestone, map/species/capture/trainer counts, explored tiles, and steps. It does not upload saves, party details, journal text, credentials, or Codex data. Reports never block gameplay and the community leaderboard is not a cheat-proof competition. •  English 简体中文 · Website & browser demo · Discord · GitHub repository · Technical report v0.4 (PDF, provisional) • Start here •   • Then ask Codex (or your compatible AI assistant): “Use $infinite-pokemon to set up and start the game fo"
+ },
+ {
+  "slug": "interlocking-puzzle",
+  "title": "Interlocking Puzzle",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "3d",
+   "cube",
+   "interlocking",
+   "brain-teaser"
+  ],
+  "pitch": "Take apart and rebuild a 3D interlocking cube puzzle.",
+  "description": "A 3D interlocking puzzle in the browser. Rotate the piece and work out how its parts lock together.",
+  "pageTitle": "Interlocking Puzzles - 孔明锁",
+  "metaDesc": "A 3D interlocking puzzle game. Explore, solve, and analyze high-level interlocking puzzles.",
+  "readme": "Interlocking Puzzle •   • 🕹️ It's a 3D interlocking puzzle game. You can play it at itch or https://aeriszhu.com/interlocking-puzzle/ • All puzzles are generated based on Computational Design of High-level Interlocking Puzzles • 孔明锁 • 🕹️ 这是一个 3D 孔明锁（鲁班锁）游戏，你可以在 itch 或 https://aeriszhu.com/interlocking-puzzle/ 上游玩。 • 所有谜题都是基于 Computational Design of High-level Interlocking Puzzles 生成的。 • --- • Shortcuts / 快捷键 • Camera Controls / 视角控制 - WASD : Rotate Camera / 旋转视角 - R : Reset Camera / 重置视角 • Piece Interaction / 零件交互 - Tab : Cycle Pieces / 切换选中零件 - UO : Move Piece Forward/Backward / 零件前后移动 - IJKL / Arrow Keys : Move Piece / 零件上下左右移动 - Space : Ghost Mode / 透视模式 - Esc : Deselect Piece / 取消选中 - Double Click : Select Piece / 双击选中 • --- • https://github.com/user-attachments/assets/7abe5533-eece-4efe-b1aa-4cedaf963c33"
+ },
+ {
+  "slug": "interplanetary-postal-service",
+  "title": "Interplanetary Postal Service",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Interplanetary Postal Service — a js13kGames 2018 game by @s-macke",
+  "description": "Interplanetary Postal Service — a js13kGames 2018 game by @s-macke. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Interplanetary Postal Service - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Interplanetary Postal Service •   • This game is my entry to the 2018 js13kgames competition. • Play it now!  • As a postman of the Interplanetary Postal Service your task is to deliver  precious mails to our distant colonies. This game lets you control a lander module  on the last miles to the colony. You must not only fight against gravity,  but also against dangerous winds. Play through 8 uniquely designed levels • Control the game with your arrow keys or with WASD. Press Space to toggle sound. • Technical Description • Fluid dynamics in a game, that was the goal. Not just a fake one. I wanted it real. Solving the real equations. So far I had only encountered two games with real fluid dynamics (see below). • Especially the last one is great and had motivated me for this game. Then the decision for a game type was easy. I chose a game from my distant path: Lunar Lander. The game type f"
+ },
+ {
+  "slug": "ironhold",
+  "title": "Operation Ironhold",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "fps",
+   "single file",
+   "shooter",
+   "webgl"
+  ],
+  "pitch": "A whole first-person shooter in one HTML file.",
+  "description": "A 290 KB single-file FPS with no assets and no build step. Enemies, weapons and levels live in the same document the browser loads.",
+  "pageTitle": "OPERATION IRONHOLD — Warehouse District",
+  "metaDesc": "Ten hostiles hold a container yard. You have three minutes. The entire game — world, weapons, AI and audio — is one 290 KB HTML file with no build step and no asset files.",
+  "readme": "Operation Ironhold • A complete first-person shooter that runs in a browser tab. One HTML file, no build step, no package manager, and not a single image, audio or model file on disk. •  Play it here  •   • Ten hostiles hold a container yard in Sector 7. You have three minutes to clear it. • The entire game — renderer setup, world generation, weapon handling, enemy AI, audio synthesis, post-processing and HUD — is about 6,500 lines of JavaScript and CSS inlined into a single 290 KB index.html . The only external resource is three.js r128, pulled from a CDN. Everything else is generated at runtime. • It was built by an AI agent from five prompts, recorded verbatim in PROMPTS.md. • Running it • Open index.html in any desktop browser. That is the whole installation process. • If you would rather serve it: •   • Then visit http://127.0.0.1:8123/index.html . • Click the page to start. The cli"
+ },
+ {
+  "slug": "island",
+  "title": "Island",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "open world",
+   "3d",
+   "exploration",
+   "webgpu"
+  ],
+  "pitch": "Walk a tropical island in the browser.",
+  "description": "A realistic open-world tropical island built with three.js and WebGPU. It has a day and night cycle, rain and third-person exploration.",
+  "pageTitle": "Island",
+  "metaDesc": "An open-world tropical island in the browser: beach, jungle, waterfall, fishing village and a lighthouse on the peak.",
+  "readme": "Island • A realistic open-world tropical island in the browser, built in three.js with WebGPU. You wake on a beach at sunrise, and everything you can see is reachable on foot: a dense rainforest, a 20 m waterfall with a pool you can swim in, a fishing village of stilt huts with jetties and outrigger canoes, 50-85 m basalt sea cliffs, and a lighthouse on the 214 m summit with a gallery that looks out over the whole island. There is nothing to win. The day runs on its own over 30 minutes, from a slow sunrise through a long twilight to a moonlit night, rain squalls roll in and clear, and the sound follows where you are: surf, wind, birds, rain, the falls, and footsteps that change with the ground. •   •  Play it: https://starknightt.github.io/island/  • It wants a desktop GPU, a keyboard and a mouse (a gamepad works too); Chrome or Edge with WebGPU gives the full picture. Browsers without W"
+ },
+ {
+  "slug": "jambrain",
+  "title": "JamBrain",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The software powering Ludum Dare game jam events",
+  "description": "The software powering Ludum Dare game jam events. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Jammer Core Jammer Core is the software that runs Ludum Dare game jam events. It is currently live on ldjam.com •  NOTE : For better clarity, we are rebranding this software to Jammer Core (formerly ludumdare ). The Ludum Dare game jam is still Ludum Dare, but to help reduce confusion with everything else called Ludum Dare, the software powering Ludum Dare has a new name. •   • Want to help out? Setup Instructions are here: • https://github.com/JammerCore/DairyBox • Development discussion (site-dev only please):  •  Web: https://gitter.im/ludumdare/ludumdare (Slack-like) • Structure Many folder are documented. Just browse the tree to learn about the contents. • Source Code Source code is found here: •  /src - Source Code (PHP, JavaScript, CSS, etc) • Live sites These folders contain the live sites that are served. They tend to be simple PHP files that include things from the /src folder."
+ },
+ {
+  "slug": "jetout",
+  "title": "Jetout",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Jetout — a js13kGames 2026 game by @GregPeck",
+  "description": "Jetout — a js13kGames 2026 game by @GregPeck. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Jetout - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Jetout •  A unicorn. A rainbow. The rainbow is the fuel.  • An entry for js13kGames 2026, theme Unicorns and Rainbows . Fly her across 13 stages, from a sunlit forest to an orbital station, and see how far you can get before the rainbow runs dry. •  13 302 bytes of the 13 312 allowed. Landscape only, desktop and mobile. • Controls •    --- ---   Hold — mouse, finger, Space , Enter or ↑ wings out, she climbs   Release she folds up and falls   ← → or swipe browse the stage list   Esc back to the list, or back to the title  • One button, held or not. Everything else is timing. • The one thing to understand • The rainbow behind her is the clock at the top of the screen, and it is the only resource in the game. • - Every ring you fly through is +0.5 s , doubled while the DOUBLE gem runs. - Every hit spills 10 s on the ground. - Whatever is left when you clear a stage is what you start the nex"
+ },
+ {
+  "slug": "jk2-web",
+  "title": "Jk2 Web",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Star Wars Jedi Knight II: Jedi Outcast ported to WebAssembly — runs in the browser",
+  "description": "Star Wars Jedi Knight II: Jedi Outcast ported to WebAssembly — runs in the browser. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Jedi Outcast",
+  "metaDesc": "Play Jedi Knight II: Jedi Outcast in your browser - the GPL Jedi Outcast engine compiled to WebAssembly. Start the free demo mission, or bring your own Jedi Outcast data; nothing is uploaded. Desktop Chrome/Chromium.",
+  "readme": "jk2-web •  Star Wars Jedi Knight II: Jedi Outcast, single-player, running in a browser tab.  •    ▶ Play now ·  Discord ·  YouTube ·  Releases ·  Issues    • A WebAssembly port of Raven Software's original 2002 GPL source release , compiled with Emscripten. It runs entirely on your machine: the engine is WebAssembly, the game data is read from your own disk or from the free demo, and nothing is uploaded or streamed. Ghoul2 skeletal characters, the saber, and Force powers all work; the campaign runs end to end. • The port is deliberately conservative — games/jk2/ is Raven's pristine drop, and every browser adaptation is a separate reviewable commit on top, so git diff -- games/jk2 is the port. No code is copied from OpenJK or iortcw. The engineering log, including theories that turned out to be wrong, is in docs/WASM ADAPTATIONS.md . • Playing • Open in desktop Chrome, Chromium, Edge or B"
+ },
+ {
+  "slug": "kharos",
+  "title": "Kharos",
+  "genre": "Strategy",
+  "players": "multi",
+  "year": 2026,
+  "licence": "MPL-2.0",
+  "tags": [
+   "rts",
+   "multiplayer",
+   "procedural",
+   "economy"
+  ],
+  "pitch": "Grow an economy and fight for ground in a multiplayer RTS.",
+  "description": "A browser real-time strategy game with a procedural map, an economy and logistics, and combat. Graphics and sound are made in code.",
+  "pageTitle": "Kharos",
+  "metaDesc": "",
+  "readme": "Kharos • Многопользовательская браузерная RTS в духе Rusted Warfare и Rust. Игрок начинает не с готовой базы, а с машины-основателя (MCV) и небольшого отряда. Дальше он разворачивает поселение на процедурной карте, добывает и перерабатывает руду, налаживает грузовую логистику и защищает базу. • 🎮 Играть · 📺 YouTube · 💬 Discord •   • Что уже есть • - Процедурная карта. Считается из сида, размером 512, 1024 или 2048 тайлов. Четыре биома: эрг, солончаки, красные пустоши и топи. Местность влияет на игру: строят только на скале, песок и болото замедляют технику, а горы непроходимы. - Пиксель-арт без ассетов. Местность рисует один GLSL-шейдер, а здания и юниты собираются из чертежей в модах. - Погода и время суток. Пыль, дождь, снег, ветер, ночь, а ещё огни зданий и фары. - Экономика. Шахты дают руду, её перерабатывают в ресурсы, а из ресурсов собирают изделия. Грузовики сами развозят грузы"
+ },
+ {
+  "slug": "kindness-td",
+  "title": "Kindness TD",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Kindness TD — a js13kGames 2026 game by @ericop",
+  "description": "Kindness TD — a js13kGames 2026 game by @ericop. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Kindness TD - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Kindness TD •   • Kindness TD is a small browser-based tower defense game built with plain JavaScript and HTML canvas. • Instead of defeating enemies with damage, the goal is to help grumpies feel better. Your kindness crew reduces a grumpy's sad meter, and happy grumpies head to the Happy Hangout. •  Game pitch: Kindness TD is a tower defense game about spreading love through a grumpy little town. You build a kindness crew, cheer up grumpies instead of defeating them, and guide them toward the Happy Hangout. • Play Online • Try it yourself • Run Locally • Open index.html in a browser. The game itself needs no build step and no dependencies. • Build The js13kGames Package • Kindness TD is an entry for js13kGames 2026, whose theme is Unicorns and Rainbows . The competition caps the whole game at a 13,312 byte zip, so there is a build step for the submission package: •   • That writes dist"
+ },
+ {
+  "slug": "kinema",
+  "title": "Kinema",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "3d",
+   "platformer",
+   "controller",
+   "threejs"
+  ],
+  "pitch": "Run, jump and swing through a bright 3D level.",
+  "description": "A playable 3D platformer demo with a third-person controller, creatures and portals, built on a browser framework.",
+  "pageTitle": "Kinema",
+  "metaDesc": "",
+  "readme": "• Kinema •  A third-person platformer that runs in the browser. Play it, then reuse the parts.  • TypeScript · Three.js (WebGPU) · Rapier · navcat · Tone.js · Vite •  Play the live demo · Watch the trailer · Quick start · Build on it •   •  A 12-second silent loop. Click it for the full 65-second trailer with sound.  •   • TL;DR • - What: a small, complete 3D platformer and the framework under it. MIT licensed. - In the box: a tuned character controller, creatures, portals, vehicles, a level editor, game feel, and adaptive music. - Runs on: desktop, laptop, and phone. WebGPU first, WebGL fallback. Keyboard, gamepad, and touch. - Start: npm ci , then npm run dev , then click Play . • ⚡ Quick start •  You need: Node.js 20.19+ or 22.12+, npm 10+, and Chrome or Edge. Safari works too, on the compatibility renderer. •   • Open , then: • 1. Click Play . Click the canvas once to lock the mouse "
+ },
+ {
+  "slug": "la-kolektanto",
+  "title": "La kolektanto",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "action",
+   "short",
+   "arcade"
+  ],
+  "pitch": "Collect and sell as many items as you can before the time runs out",
+  "description": "Collect and sell as many items as you can before the time runs out. A Ludum Dare game by moisesjbc, open source under GPL-3.0-only.",
+  "pageTitle": "La kolektanto by moisesjbc",
+  "metaDesc": "Collect and sell as many items as you can before time runs out! Made for Ludum Dare #58",
+  "readme": "ludum-dare-58"
+ },
+ {
+  "slug": "lambdahack-github-io",
+  "title": "Lambdahack.github.io",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The page where the JS version of the game runs from:",
+  "description": "The page where the JS version of the game runs from:. Open source under BSD-3-Clause, with a browser build from its own repository.",
+  "pageTitle": "LambdaHack",
+  "metaDesc": "LambdaHack : a small dungeon crawler illustrating the roguelike game engine of the same name",
+  "readme": "https://lambdahack.github.io The page where the JS version of the game runs from. The source is at https://github.com/LambdaHack/LambdaHack. Enjoy!"
+ },
+ {
+  "slug": "laserwyrm",
+  "title": "LaserWyrm",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-or-later",
+  "tags": [
+   "action",
+   "short",
+   "arcade"
+  ],
+  "pitch": "A take on Snake, made for Ludum Dare",
+  "description": "A take on Snake, made for Ludum Dare. Open source under AGPL-3.0-or-later by sheaksadi, with the code in its own repository.",
+  "pageTitle": "Laserwyrm · snake to the beat",
+  "metaDesc": "Snake, set to an electro beat. Lasers fire on the drop and slice the wyrm in two.",
+  "readme": "Laserwyrm • Snake, set to an electro beat. The snake moves on every 16th note, and lasers fire on the beat. A laser slices the wyrm where it crosses: the head side lives on, the rest pops away. A laser through the head costs a heart. Every 8 bars the tempo rises and more lasers come. • - Arrows / WASD to steer, Space to dash, P to pause, R to restart; music and sound live in  the menu (or press B and M) - Score: every beat you survive scores your multiplier, which grows faster  than your length and rises with each level - Press start shows a short how-to-play (what to do, and the controls for your  keyboard, controller or touch) over a warm-up beat; any key, click, tap or A  starts, and the game's music fades in from it - Normal mode: walls wrap you to the other side. Each new kind of laser  (levels 5, 12, 21, … 81) is announced with a notice from the top while play  goes on: the music b"
+ },
+ {
+  "slug": "last-unicorn",
+  "title": "Last Unicorn",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Last Unicorn — a js13kGames 2026 game by @LazyLuigi",
+  "description": "Last Unicorn — a js13kGames 2026 game by @LazyLuigi. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Last Unicorn - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Last Unicorn • A js13kGames 2026 entry, theme Unicorns and Rainbows . An action game that fits in 13,312 zipped bytes , with no image, no recorded sound and no framework. Everything is generated at run time. • You are the last unicorn. A regime has decided you should not exist. You have 13 seconds to get out of the city, and every soldier you take down gives you two more. •   • --- • The core mechanic • Your rainbow shield is a flat mirror , not a cover. Bullets that hit it bounce off according to its angle: •   • Face the shooter and the bullet flies straight back at him. Tilt the shield 45° and the bullet leaves at 90°, and blows up a vehicle. While the shield is up you cannot move, and the clock keeps running. • That is where all the tension is: your defensive tool is also your only source of ranged damage, and it costs the time you have left. Panicked bystanders run in every directio"
+ },
+ {
+  "slug": "ld44-stabman",
+  "title": "LD44 Stabman",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Ludum Dare 44 Jam, Stabman!",
+  "description": "Ludum Dare 44 Jam, Stabman!. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Stabman by Noah, Hoichael, dimling",
+  "metaDesc": "Our LD44 post-jam version game, Stabman!",
+  "readme": "Stabman Post-jam version of our [Ludum Dare 44 game jam entry][ludumdare].  • Screenshots                 • [Level One Preview Video][level-one-preview-video] • Table of Contents - Screenshots - Description - Post-Jam Version  - Post-Jam Version Downloads - Jam Version  - Jam Version Downloads - Running the Game  - Running on Windows  - Running on Linux - Controls - Campaign Types  - Normal Campaign  - Bonus Campaigns - Items - Enemy Types  - Normal Enemy  - Charger Enemy  - Flying Enemy  - Turret Enemy - Changing the window resolution - Development  - Compiling from Source  - With Stable Rust  - With Nightly Rust  - Available Features  - Tools Used - Licensing  - Fonts  - Undefined Medium  - Ruji's Handwriting  - SDL2 • Description The theme for Ludum Dare 44 was...   Your life is currency • We went for a simple, generic approach:   You pay with your health to buy items.  • The game is "
+ },
+ {
+  "slug": "ld48-sweet-dreams",
+  "title": "ld48 sweet dreams",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A 48 hour game made for Ludum Dare",
+  "description": "A 48 hour game made for Ludum Dare. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "LeHaine | Sweet Dreams",
+  "metaDesc": "Sweet Dreams - A 48 hour game made for Ludum Dare",
+  "readme": "Sweet Dreams •  Play it on itch.io!  • Made for Ludum Dare 48! •   • You are a Sally a young girl that just needs to sleep! You, Sally, have terrible nightmares every night that always wake you up. You haven't had a good night of sleep in a very long time and are sick of not getting any rest. You will face your nightmares by allowing yourself to fall deeper and deeper into sleep. Everytime you fall deeper into sleep you will face more nightmares. • Controls • - WASD / ZQSD / Arrows = Move - Space = Jump - F = Fire slingshot  - Fires three projectiles at once with a 2 second cooldown. - Shift = Dodge/Roll  - Makes you invulnerable to damage for 1 second! This is your friend! - Left & Right Mouse Buttons = Primary attack combo - HIT YOUR COMBOS!  - 1st attack does normal damage  - 2nd attack does double damage and stuns for 1 second  - 3rd attack does triple damage and stuns for 1 second -"
+ }
+]

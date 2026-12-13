@@ -1,0 +1,130 @@
+[
+ {
+  "slug": "elm-forense-3d",
+  "pitch": "Walk a 3D reconstruction of Dealey Plaza and test shots from the documented viewpoints. The scene shows by how much each hypothesis departs from the evidence.",
+  "tags": ["reconstruction", "first-person", "3d", "ballistics", "history"],
+  "description": "A first person 3D room that rebuilds Dealey Plaza as it was on 22 November 1963. You can stand at the documented viewpoints, try any firing position, and see where each one departs from the recorded evidence."
+ },
+ {
+  "slug": "empire-at-war-browser-edition",
+  "pitch": "Fight space and land battles from Empire at War in the browser, on your own copy of the game files. The new engine is built for large mod battles.",
+  "tags": ["rts", "star-wars", "space", "land-battles", "engine"],
+  "description": "A new engine that runs Empire at War and Forces of Corruption in the browser, reading your own copy of the game files. Space and land skirmishes, galactic conquest and online multiplayer all run without an install."
+ },
+ {
+  "slug": "end-of-the-line",
+  "pitch": "Run from an escape while handcuffed to a guard who drags you forwards and backwards. Plan ahead, because the cuff helps as often as it gets in the way.",
+  "tags": ["endless-runner", "pixel", "chase", "timing"],
+  "description": "An endless runner where an escaping convict is handcuffed to a guard at the top of the level. The guard walks back and forth and pulls you with him, which helps or hurts depending on how far ahead you plan."
+ },
+ {
+  "slug": "enmeshed",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "errands-of-iris",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "exmachinis",
+  "pitch": "Write Lua programs that fly drones across the solar system, mining, refining and trading while you are away. Each script founds a company of its own.",
+  "tags": ["programming", "lua", "space", "trading", "automation"]
+ },
+ {
+  "slug": "extremely-extreme-sports",
+  "pitch": "Race downhill against a crowd of other players on the same slope. The author built it for Ludum Dare 50 and kept updating it after the jam.",
+  "tags": ["racing", "downhill", "multiplayer", "physics"]
+ },
+ {
+  "slug": "f117a-stealth-glider",
+  "pitch": "Fly a stealth glider over a Conway's Game of Life grid and hide in the shifting cells to stay off radar. A single file puzzle that runs offline in the browser.",
+  "tags": ["stealth", "game-of-life", "glider", "puzzle", "open source"]
+ },
+ {
+  "slug": "f1nal-l3vel",
+  "pitch": "Race a green GitHub contribution square through platform levels, double jumping over angry unicorn horns. Rainbow bits are the prize you chase.",
+  "tags": ["runner", "jumping", "rainbows", "github"]
+ },
+ {
+  "slug": "fallowtide",
+  "pitch": "Farm a spooky homestead on a triangular grid, playing cards to grow and survive. The whole game was made in 48 hours for Ludum Dare 52.",
+  "tags": ["deckbuilder", "farming", "horror", "grid"]
+ },
+ {
+  "slug": "fifteen-day-frontline",
+  "pitch": "Survive fifteen days on a 3D battlefield or finish five missions. A bandage stops bleeding, a splint mends a fracture and only a blood bag restores health.",
+  "tags": ["survival", "shooter", "3d", "battlefield", "medical"]
+ },
+ {
+  "slug": "firstgame",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fruit-hopper",
+  "pitch": "Hop a piece of fruit through a field of hazards with one quick jump at a time. A small arcade game that runs from one page, with no account and no ads.",
+  "tags": ["arcade", "jumping", "fruit", "one-button"]
+ },
+ {
+  "slug": "fruit-invaders",
+  "pitch": "Blast the fruit that keeps descending from the sky before any of it lands. A small arcade shooter that runs from one page, with no account and no ads.",
+  "tags": ["arcade", "shooter", "fruit", "defence"]
+ },
+ {
+  "slug": "fslemming",
+  "pitch": "Guide a crowd of tiny lemmings out of danger, one job at a time. The demo exists to show a message-passing design in F#, compiled to JavaScript.",
+  "tags": ["lemmings", "puzzle", "fsharp", "agents"]
+ },
+ {
+  "slug": "funlink",
+  "pitch": "A specification and small libraries that let apps on one machine find each other and offer a one-click connect. It handles discovery only, not the connection.",
+  "tags": ["protocol", "discovery", "libraries", "tools"]
+ },
+ {
+  "slug": "galactic-backfire",
+  "pitch": "Fly a space shooter in reverse, with the waves running the other way. It was written in a month for js13kGames 2015 in under thirteen kilobytes.",
+  "tags": ["shooter", "space", "reverse", "arcade"]
+ },
+ {
+  "slug": "ghost-mode",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "gladiatuscrazyaddon",
+  "pitch": "An extension that adds features to the Gladiatus browser game. It is an add-on for another game rather than a game of its own.",
+  "tags": ["extension", "gladiatus", "tools"]
+ },
+ {
+  "slug": "glitchicken",
+  "pitch": "Walk a black and white pixel world as a chick, with dogs about, and solve the riddle of the wall. Arrow keys move, and the game fits in thirteen kilobytes.",
+  "tags": ["puzzle", "pixel", "adventure", "black-and-white"]
+ },
+ {
+  "slug": "hades-defence",
+  "pitch": "Hold the underworld as Hades with barricades, burning altars and skeletons you summon. Waves get heavier each time, so spend the quiet on upgrades.",
+  "tags": ["tower-defence", "greek-myth", "waves", "upgrades"]
+ },
+ {
+  "slug": "harvest-hollow",
+  "pitch": "Share one 3D farm with a second player in real time, planting, harvesting and keeping animals. One of you can run the bakery while the other feeds the cows.",
+  "tags": ["farming", "co-op", "3d", "multiplayer", "cosy"]
+ },
+ {
+  "slug": "heal-em-all",
+  "pitch": "Explore an abandoned graveyard and heal zombies back into people instead of killing them. A healed human can turn again if beaten, and you can play as a zombie.",
+  "tags": ["zombies", "healing", "top-down", "graveyard"]
+ },
+ {
+  "slug": "hornbound",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "housefly",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ }
+]

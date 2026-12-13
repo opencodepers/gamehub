@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "back-to-space",
+    "pitch": "No description from the author yet.",
+    "tags": []
+  },
+  {
+    "slug": "backcountry",
+    "pitch": "No description from the author yet.",
+    "tags": []
+  },
+  {
+    "slug": "backdooms",
+    "pitch": "Play a game inspired by DOOM and the Backrooms that fits inside a QR code. Scan the code and the whole thing runs offline, with no server behind it.",
+    "tags": ["shooter", "backrooms", "qr-code", "offline", "open source"]
+  },
+  {
+    "slug": "backpackless",
+    "pitch": "Crawl a dungeon where the hero's backpack keeps changing the rules. A short dungeon crawl entered for the GMTK Game Jam 2019.",
+    "tags": ["dungeon-crawler", "backpack", "inventory", "open source"]
+  },
+  {
+    "slug": "bartop-2-players-with-raspberry-pi",
+    "pitch": "Build a wooden tabletop arcade cabinet for two players around a Raspberry Pi. The plans cover the 17 inch screen, the lit marquee and the RetroPie setup.",
+    "tags": ["arcade-cabinet", "raspberry-pi", "retropie", "diy", "open source"]
+  },
+  {
+    "slug": "bitbout",
+    "pitch": "Fight two to four players on one screen where the floor is the enemy. Each player has three lives and small health, and the last one standing wins.",
+    "tags": ["platformer", "local-multiplayer", "deathmatch", "combat", "open source"]
+  },
+  {
+    "slug": "blade-13-prism-break",
+    "pitch": "Cut through prism beasts as a chibi unicorn with a rainbow blade. Blink between enemies, collect shards and set off PRISM BREAK before the run ends.",
+    "tags": ["survivors-like", "unicorn", "arcade", "8-bit", "open source"]
+  },
+  {
+    "slug": "blocksbeyondthestars",
+    "pitch": "Mine and build on generated planets across many star systems. A block-based 3D crafting game with ships, bases and multiplayer, made for families.",
+    "tags": ["voxel", "space", "crafting", "multiplayer", "open source"]
+  },
+  {
+    "slug": "bluegill-pond",
+    "pitch": "Cast into a quiet pond and catch bluegill at your own pace. One page with no account and no ads, made as a small tribute to a home fish project.",
+    "tags": ["fishing", "pond", "casual", "open source"]
+  },
+  {
+    "slug": "bo-the-dog",
+    "pitch": "Help Bo the dog escape the RGB screen by collecting coloured dots and pixels that match his colour. Score 100 to set him free, or fall to minus fifty.",
+    "tags": ["dog", "colour", "arcade", "score-chase", "open source"]
+  },
+  {
+    "slug": "branch-and-conquer",
+    "pitch": "Run an economy and command land, air and sea units across one map. A real-time strategy game for the browser where holding ground wins the long fight.",
+    "tags": ["rts", "economy", "combined-arms", "terrain", "tactics"]
+  },
+  {
+    "slug": "brick-breaker",
+    "pitch": "Bounce a ball off a paddle and clear a wall of bricks. The arcade classic kept simple and quick, in one page with no account or ads.",
+    "tags": ["breakout", "arcade", "paddle", "classic", "open source"]
+  },
+  {
+    "slug": "bridge-the-gap",
+    "pitch": "Hold to stretch a bridge, then release to lay it across the gap between buildings. Buildings swap places in reversed mode, so you build right to left.",
+    "tags": ["bridge", "timing", "arcade", "one-button", "open source"]
+  },
+  {
+    "slug": "build-world",
+    "pitch": "Pair a coding agent with an asset generator to build 3D scenes from text. The workflow covers Three.js, Roblox, Unity and Unreal projects.",
+    "tags": ["3d", "ai", "tooling", "three.js", "open source"]
+  },
+  {
+    "slug": "business-tycoon",
+    "pitch": "Lay out an office, hire AI agents and assign them to projects as the company grows. An isometric tycoon game that runs entirely in the browser.",
+    "tags": ["tycoon", "office", "management", "isometric", "open source"]
+  },
+  {
+    "slug": "bye-bye-alien",
+    "pitch": "Pick one of four ships, then fight waves of alien saucers and dodge asteroids. A UFO power-up maxes every stat for ten seconds before the mothership arrives.",
+    "tags": ["shooter", "space", "aliens", "waves", "open source"]
+  },
+  {
+    "slug": "calculuser",
+    "pitch": "Assemble lambda calculus devices from I, K and S combinators to satisfy each order. Seven chapters and 82 levels build up to booleans, numerals and recursion.",
+    "tags": ["logic", "lambda-calculus", "puzzle", "programming", "open source"]
+  },
+  {
+    "slug": "candy",
+    "pitch": "Run and jump through twenty levels where the screen wraps around at the edges. A looping platformer arcade game built in Godot.",
+    "tags": ["platformer", "arcade", "looping", "levels", "open source"]
+  },
+  {
+    "slug": "carrot-defense",
+    "pitch": "Build five kinds of tower on a garden grid and hold off fifteen waves. A round lasts about ten minutes, with upgrades, slowing and burning to spend gold on.",
+    "tags": ["tower-defence", "waves", "garden", "strategy", "open source"]
+  },
+  {
+    "slug": "celestial-beyonds",
+    "pitch": "Explore a bee-themed space hub and fight through platformer levels while an AI companion talks with you. A student project made in Unity for the browser.",
+    "tags": ["platformer", "exploration", "bees", "ai-dialogue", "open source"]
+  },
+  {
+    "slug": "chess-royale",
+    "pitch": "Play chess against an engine that explains the threats behind each suggestion. An offline arena also runs a two to eight player tournament on one device.",
+    "tags": ["chess", "engine", "puzzle", "tournament", "open source"]
+  },
+  {
+    "slug": "city-of-lost-drones",
+    "pitch": "No description from the author yet.",
+    "tags": []
+  },
+  {
+    "slug": "claude-of-legends",
+    "pitch": "Take one of eleven champions down three lanes with a team of five. Items, jungle camps, fog of war and bots you can train fill a small MOBA in a tab.",
+    "tags": ["moba", "multiplayer", "bots", "champions", "open source"]
+  },
+  {
+    "slug": "claude-of-tanks",
+    "pitch": "Take an armoured vehicle onto one of 33 battlefields and fight with plate armour, ballistics and spotting. Sixteen modes, solo against bots or online.",
+    "tags": ["tanks", "3d", "multiplayer", "vehicles", "open source"]
+  },
+  {
+    "slug": "coler",
+    "pitch": "Climb five tight platformer levels with wall jumps and a short grace window after you leave the ground. Twelve collectibles wait off the safe path.",
+    "tags": ["platformer", "precision", "wall-jump", "collectibles", "open source"]
+  }
+]
