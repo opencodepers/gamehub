@@ -19,10 +19,10 @@ const rows = screens as Entry[];
 const byslug = new Map(rows.map((row) => [row.slug, row]));
 const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 
-// 798 cards still show a drawn tile: a `placeholder` file or the `menu` tile.
+// 790 cards still show a drawn tile: a `placeholder` file or the `menu` tile.
 // This number only goes down. Raise it only when a new game is added without a
 // picture, and say why in the change.
-const DRAWN_TILE_CEILING = 798;
+const DRAWN_TILE_CEILING = 790;
 
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {

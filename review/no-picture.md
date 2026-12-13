@@ -634,3 +634,136 @@ canvas games first. These games still gave no play field.
 | `xonix-js` | title, menu, instruction, story, tool page or near-solid frame |
 | `zephyrjs` | no canvas |
 | `zombie-hunter` | title, menu, instruction, story, tool page or near-solid frame |
+
+## Turn 7: embedded frames and direct paths
+
+Captured on 2026-12-13. One Space and one click, still play fields kept. When
+a page had no canvas, the runner opened its embedded frame, then /index.html
+and /game.html. This pass also retried the 35 no-canvas pages from turn 6.
+
+| Game | Why it has no picture |
+| --- | --- |
+| `688-attack-hub` | no canvas |
+| `8800-simulator` | no canvas |
+| `absurd-jigsaw-puzzle` | no canvas |
+| `adoertetris-js` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `agent-8-ball` | no canvas |
+| `ak-archive` | no canvas |
+| `arch` | no canvas |
+| `armor-alley` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `auto-2048` | no canvas |
+| `auto-minesweeper` | no canvas |
+| `auto-sudoku` | no canvas |
+| `ball-and-wall` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `big-bang-incremental` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `binb` | no canvas |
+| `blastar` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `blk-game` | no canvas |
+| `blockdrop` | no canvas |
+| `bonfire` | no canvas |
+| `build-a-bot` | no canvas |
+| `canvas-game` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `capture-the-deck` | no canvas |
+| `carve-sim` | loads forever |
+| `castle-of-the-winds-in-elm` | no canvas |
+| `catch-and-cook` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `checkers` | no canvas |
+| `chess` | no canvas |
+| `click-it` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `coffee-snake` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `crazy-8s` | no canvas |
+| `danoniplus` | no canvas |
+| `dino` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `dodging-turtis` | no canvas |
+| `dog-squad` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `drop-game` | no canvas |
+| `echo-maze` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `emberwind` | solid colour |
+| `evozen` | no canvas |
+| `fire-blast` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `firewall-trail` | no canvas |
+| `fleet-battle` | no canvas |
+| `fluid-table-tennis` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `funlink` | no canvas |
+| `game-off-2026` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `garden-guard` | no canvas |
+| `gelavolt` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `gh-space-shooter` | no canvas |
+| `glidiebirdie` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `godot-dialogue-manager` | no canvas |
+| `godsvg` | no canvas |
+| `hilo` | no canvas |
+| `image-to-3dlab` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `img2threejs` | timed out after 30 s |
+| `impact` | no canvas |
+| `insect-world` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `javascript-projects-beginners` | no canvas |
+| `javascript-rock-paper-scissors` | no canvas |
+| `jka-web` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `lockedworld` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `loomvale` | no canvas |
+| `ludum-dare-28` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `lumina` | no canvas |
+| `mahjong` | no canvas |
+| `matching-pairs` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `mcp-arcade-cabinets` | no canvas |
+| `melvor-idle-2-save-manager` | no canvas |
+| `memory` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `micras-globe` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `micropolisjs` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `mirrormove` | no canvas |
+| `mr-bb-game` | no canvas |
+| `music-video-games` | timed out after 30 s |
+| `nakama` | no canvas |
+| `ngx-snake` | no canvas |
+| `night-city` | no canvas |
+| `notbot` | no canvas |
+| `o-o` | no canvas |
+| `ohmygame` | no canvas |
+| `omega-meta-zero` | no canvas |
+| `omf-2097-remastered` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `one-bar` | no canvas |
+| `online3dviewer` | timed out after 30 s |
+| `open-source-the-world` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `openfootmanager` | no canvas |
+| `opengamehub` | no canvas |
+| `openspades` | timed out after 30 s |
+| `orchard-slots` | no canvas |
+| `paint-board` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `particle-clicker` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `path-of-summoner` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `pawfect-stack` | no canvas |
+| `pendulum` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `phaser-game` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `phaser-node-kit` | no canvas |
+| `phaser3-swipeable-level-selection` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `poliguard` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `prehistoric-animal-museum` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `programming-language-benchmarks` | no canvas |
+| `project-000-751` | no canvas |
+| `protector-game` | no canvas |
+| `puzzlescript` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `raptor` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `react-connections-game` | no canvas |
+| `retrocycles-io` | timed out after 30 s |
+| `road-brawler` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `roguelike-universe` | no canvas |
+| `shadow-of-the-beast-html5` | no canvas |
+| `shmup-re` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `shooterv2` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `snake-game-p5` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `snake-new` | no canvas |
+| `solid-pixi` | no canvas |
+| `taba` | no canvas |
+| `taktix-app` | no canvas |
+| `tbh-taskbar-hero-optimizer` | no canvas |
+| `tbh-taskbar-hero-tracker` | no canvas |
+| `the-browsing-of-isaac` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `thelegendofericc` | no canvas |
+| `threadbare` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `tres` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `turnbasedbattles` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `unity-mcp` | no canvas |
+| `wasm4` | title, menu, instruction, story, tool page, loading or game-over frame |
+| `yarnspinner` | no canvas |
+| `zephyrjs` | no canvas |
