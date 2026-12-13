@@ -89,8 +89,24 @@ const duplicateSlugs = (list: Game[]) => {
     .map(([slug, count]) => `${slug} appears ${count} times`);
 };
 
+/**
+ * Two games on one play page means one of them is a duplicate, however it got
+ * in: a trailing slash or a letter case does not make it a different game.
+ */
+const duplicatePlayUrls = (list: Game[]) => {
+  const seen = new Map<string, string[]>();
+  for (const game of list) {
+    const key = game.playUrl.trim().replace(/\/+$/, '').toLowerCase();
+    seen.set(key, [...(seen.get(key) ?? []), game.slug]);
+  }
+  return [...seen.entries()]
+    .filter(([, slugs]) => slugs.length > 1)
+    .map(([url, slugs]) => `${url} is the play URL of ${slugs.join(', ')}`);
+};
+
 const violations = (list: Game[]) => [
   ...duplicateSlugs(list),
+  ...duplicatePlayUrls(list),
   ...list.flatMap((game) => RULES.flatMap((rule) => rule(game) ?? [])),
 ];
 
@@ -106,6 +122,24 @@ describe('catalogue', () => {
   it('fails on a duplicate slug', () => {
     const broken = [...games, { ...games[0] }];
     expect(violations(broken).some((message) => message.includes('appears 2 times'))).toBe(true);
+  });
+
+  it('fails when two games share a play URL', () => {
+    const broken = [...games, { ...games[1], slug: 'copy-of-a-game', title: 'Copy of a game' }];
+    expect(violations(broken).some((message) => message.includes('is the play URL of'))).toBe(true);
+  });
+
+  it('does not count a trailing slash or letter case as a second page', () => {
+    const broken = [
+      ...games,
+      { ...games[2], slug: 'same-page', title: 'Same page', playUrl: `${games[2].playUrl.replace(/\/+$/, '')}/`.toUpperCase() },
+    ];
+    expect(violations(broken).some((message) => message.includes('is the play URL of'))).toBe(true);
+  });
+
+  it('has a licence on every game', () => {
+    const missing = games.filter((game) => !game.licence.trim());
+    expect(missing.map((game) => game.slug)).toEqual([]);
   });
 
   it('fails on a missing field', () => {

@@ -1,0 +1,82 @@
+[
+ {
+  "slug": "insect-world",
+  "title": "Insect World",
+  "pitch": "Insect World is a role-playing game you can play in the browser. An interactive 3D field guide to insects: rotate, zoom and tap the annotation points to explore each species.",
+  "description": "An interactive 3D field guide to insects: rotate, zoom and tap the annotation points to explore each species. Free in the browser. Source on GitHub under MIT.",
+  "genre": "RPG",
+  "tags": [
+   "procedural",
+   "3d",
+   "rpg"
+  ],
+  "repo": "https://github.com/xr843/insect-world",
+  "licence": "MIT",
+  "playUrl": "https://insect-world.pages.dev/en",
+  "embed": true,
+  "thumbnail": "shots/insect-world.webp",
+  "year": 2024,
+  "players": "single",
+  "added": "2026-12-13"
+ },
+ {
+  "slug": "invaders-game",
+  "title": "Invaders Game",
+  "pitch": "Invaders Game is a fast-moving action game you can play in the browser. Invaders Game, a browser game from its own repository.",
+  "description": "Invaders Game, a browser game from its own repository. Free in the browser. Source on GitHub under ISC.",
+  "genre": "Action",
+  "tags": [
+   "action",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/makinox/invaders-game",
+  "licence": "ISC",
+  "playUrl": "https://invaders.jesusbossa.dev",
+  "embed": true,
+  "thumbnail": "shots/invaders-game.webp",
+  "year": 2024,
+  "players": "single",
+  "added": "2026-12-13"
+ },
+ {
+  "slug": "isowords",
+  "title": "Isowords",
+  "pitch": "Isowords is a puzzle game you can play in the browser. An all new word search game for your phone.",
+  "description": "An all new word search game for your phone. Free in the browser. Source on GitHub under MIT.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/pointfreeco/isowords",
+  "licence": "MIT",
+  "playUrl": "https://www.isowords.xyz",
+  "embed": true,
+  "thumbnail": "shots/isowords.webp",
+  "year": 2024,
+  "players": "single",
+  "added": "2026-12-13"
+ },
+ {
+  "slug": "jambrain",
+  "title": "JamBrain",
+  "pitch": "JamBrain is a fast-moving action game you can play in the browser. The software powering Ludum Dare game jam events.",
+  "description": "The software powering Ludum Dare game jam events. Free in the browser. Source on GitHub under MIT.",
+  "genre": "Action",
+  "tags": [
+   "action",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/JamBrain/JamBrain",
+  "licence": "MIT",
+  "playUrl": "https://ldjam.com",
+  "embed": true,
+  "thumbnail": "shots/jambrain.webp",
+  "year": 2024,
+  "players": "single",
+  "added": "2026-12-13"
+ }
+]

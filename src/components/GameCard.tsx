@@ -57,9 +57,13 @@ export function GameCard({ game }: { game: Game }) {
         <HeartButton slug={game.slug} title={game.title} className="icon-btn card-heart" />
       </div>
       <div className="card-body">
-        <a className="card-title" href={to} title={game.title}>
-          {game.title}
-        </a>
+        {/* The drawn tile already carries the name in large type, so it is
+            not printed a second time under the picture. */}
+        {!fallback && (
+          <a className="card-title" href={to} title={game.title}>
+            {game.title}
+          </a>
+        )}
         <a className="card-genre" href={href(`/genre/${genreSlug(game.genre)}`)}>
           {game.genre}
         </a>
