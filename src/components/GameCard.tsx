@@ -1,6 +1,7 @@
 import { useCollection } from '../collection';
 import { shotUrl } from '../lib/catalogue';
 import { genreSlug } from '../lib/filters';
+import { drawnLook, marksvg } from '../lib/drawnTile';
 import { href } from '../lib/router';
 import { screenStatus } from '../lib/screens';
 import type { Game } from '../types';
@@ -13,19 +14,25 @@ export function GameCard({ game }: { game: Game }) {
   const times = playCount(game.slug);
   const status = screenStatus(game.slug);
   const fallback = status === 'menu';
+  const look = fallback ? drawnLook(game.slug) : null;
 
   return (
     <article className="card">
       <div className={fallback ? 'thumb thumb-fallback' : 'thumb'}>
         <a className="card-link" href={to} aria-label={`Open ${game.title}`}>
-          {fallback ? (
-            <span className="fallback-tile">
-              <span className="fallback-genre">{game.genre}</span>
-              <span className="fallback-title">{game.title}</span>
-              <span className="fallback-note">
-                <span className="fallback-dot" aria-hidden="true" />
-                starts with a menu
-              </span>
+          {fallback && look ? (
+            <span
+              className="drawn-tile"
+              style={{ backgroundImage: `linear-gradient(135deg, ${look.from}, ${look.to})` }}
+            >
+              <svg
+                className="drawn-mark"
+                viewBox="0 0 236 133"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                dangerouslySetInnerHTML={{ __html: marksvg(look.mark) }}
+              />
+              <span className="drawn-label">no screenshot</span>
             </span>
           ) : (
             <img
