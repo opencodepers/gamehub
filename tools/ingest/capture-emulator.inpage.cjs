@@ -6,8 +6,10 @@
 // The embed page puts a start screen over the machine: <a id="jsmessSS"
 // class="js-emulation-emulate">, the green power button. Click it once, wait up
 // to 40 s for the machine to draw a frame bigger than the 300x150 placeholder,
-// press one key to leave the DOS or sound setup screen, wait 3 s, then shoot the
-// canvas itself, so the archive's page chrome never lands in the image.
+// then send up to four keys three seconds apart and take a shot after each.
+// A click in the middle of the canvas follows the second key, because some games
+// wait for the mouse. Pressing stops as soon as the frame changed twice, and the
+// last frame is the one kept.
 const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
@@ -22,17 +24,24 @@ function loadDone() {
 
 async function shoot(page) {
   const canvas = await page.$('canvas');
-  const buffer = canvas ? await canvas.screenshot({ type: 'png' }) : await page.screenshot({ type: 'png' });
-  return buffer;
+  return canvas ? canvas.screenshot({ type: 'png' }) : page.screenshot({ type: 'png' });
 }
 
-/** True when two frames differ: a still title screen does not count as play. */
-async function differs(a, b) {
-  const [x, y] = await Promise.all([sharp(a).raw().toBuffer(), sharp(b).raw().toBuffer()]);
-  if (x.length !== y.length) return true;
-  let diff = 0;
-  for (let i = 0; i < x.length; i += 997) if (x[i] !== y[i]) diff += 1;
-  return diff / (x.length / 997) > 0.002;
+/** Share of sampled bytes that differ between two frames. */
+async function changed(a, b) {
+  try {
+    const [x, y] = await Promise.all([sharp(a).raw().toBuffer(), sharp(b).raw().toBuffer()]);
+    if (x.length !== y.length) return 1;
+    let diff = 0;
+    let seen = 0;
+    for (let i = 0; i < x.length; i += 499) {
+      seen += 1;
+      if (x[i] !== y[i]) diff += 1;
+    }
+    return diff / seen;
+  } catch {
+    return 0;
+  }
 }
 
 module.exports = async function captureEmulator({ context, games, concurrency = 1, gapMs = 3000, budgetMs = 240000, note = '' }) {
@@ -43,7 +52,7 @@ module.exports = async function captureEmulator({ context, games, concurrency = 
   let cursor = 0;
 
   async function worker() {
-    let page = await context.newPage();
+    const page = await context.newPage();
     page.on('dialog', (d) => d.dismiss().catch(() => {}));
     while (cursor < queue.length && Date.now() - started < budgetMs) {
       const game = queue[cursor];
@@ -52,20 +61,15 @@ module.exports = async function captureEmulator({ context, games, concurrency = 
       try {
         await page.goto(game.playUrl, { waitUntil: 'domcontentloaded', timeout: 30000 });
         await page.waitForTimeout(4000);
-        // The start control is the archive's power button. Click it, and click
-        // again if it is still there after two seconds.
-        const clicked = await page.evaluate(() => {
+        await page.evaluate(() => {
           const el = document.querySelector('#jsmessSS, .js-emulation-emulate, .js-emulation-start');
-          if (!el) return false;
-          el.click();
-          return true;
+          if (el) el.click();
         });
         await page.waitForTimeout(2000);
         if (await page.evaluate(() => Boolean(document.querySelector('#jsmessSS, .js-emulation-emulate')))) {
           await page.evaluate(() => document.querySelector('#jsmessSS, .js-emulation-emulate')?.click());
         }
 
-        // Wait for the machine: the canvas starts at 300x150 and grows on boot.
         let booted = false;
         for (let i = 0; i < 40; i += 1) {
           const area = await page.evaluate(() => {
@@ -76,22 +80,35 @@ module.exports = async function captureEmulator({ context, games, concurrency = 
           await page.waitForTimeout(1000);
         }
         if (!booted) {
-          report.push({ slug: game.slug, status: 'menu', reason: 'no boot', clicked });
+          report.push({ slug: game.slug, status: 'menu', reason: 'no boot' });
           done[game.slug] = 'no boot';
           fs.writeFileSync(DONE, `${JSON.stringify(done, null, 1)}\n`);
           continue;
         }
 
         await sleep(2500);
-        const before = await shoot(page);
-        await page.keyboard.press('Enter').catch(() => {});
-        await page.waitForTimeout(3000);
-        const after = await shoot(page);
+        let previous = await shoot(page);
+        let frame = previous;
+        let changes = 0;
+        let keys = 0;
+        for (let i = 0; i < 4; i += 1) {
+          await page.keyboard.press(i === 1 ? 'Space' : 'Enter').catch(() => {});
+          keys += 1;
+          if (keys === 2) {
+            const box = await page.locator('canvas').first().boundingBox().catch(() => null);
+            if (box) await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2).catch(() => {});
+          }
+          await page.waitForTimeout(3000);
+          const next = await shoot(page);
+          if ((await changed(frame, next)) > 0.002) changes += 1;
+          frame = next;
+          if (changes >= 2) break;
+        }
 
-        await sharp(after).resize(880, 495, { fit: 'cover' }).webp({ quality: 82 }).toFile(path.join(SHOTS, `${game.slug}.webp`));
-        const moved = await differs(before, after);
-        report.push({ slug: game.slug, status: moved ? 'emulator' : 'menu', reason: moved ? '' : 'still a setup screen', clicked });
-        done[game.slug] = moved ? 'emulator' : 'still a setup screen';
+        await sharp(frame).resize(880, 495, { fit: 'cover' }).webp({ quality: 82 }).toFile(path.join(SHOTS, `${game.slug}.webp`));
+        const status = changes >= 1 ? 'emulator' : 'still a setup screen';
+        report.push({ slug: game.slug, status: changes >= 2 ? 'emulator' : status, changes, keys });
+        done[game.slug] = changes >= 1 ? 'emulator' : 'still a setup screen';
         fs.writeFileSync(DONE, `${JSON.stringify(done, null, 1)}\n`);
       } catch (error) {
         report.push({ slug: game.slug, status: 'menu', reason: 'loads forever', error: String(error.message || error).slice(0, 60) });
