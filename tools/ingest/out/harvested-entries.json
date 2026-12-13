@@ -1,22 +1,23 @@
 [
  {
-  "slug": "space-owner",
-  "title": "Space Owner",
-  "pitch": "Space Owner is a fast-moving action game you can play in the browser. Space Owner: a pixel-art space mission design game (NASA Space Apps Challenge 2026).",
-  "description": "Space Owner: a pixel-art space mission design game (NASA Space Apps Challenge 2026). Free in the browser. Source on GitHub under Apache-2.0.",
+  "slug": "space-station-14",
+  "title": "Space Station 14",
+  "pitch": "Space Station 14 is a fast-moving action game you can play in the browser. A multiplayer game about paranoia and disaster, remaking the classic Space Station 13.",
+  "description": "A multiplayer game about paranoia and disaster, remaking the classic Space Station 13. Free in the browser. Source on GitHub under MIT.",
   "genre": "Action",
   "tags": [
    "space",
-   "pixel-art",
+   "retro",
+   "multiplayer",
    "action"
   ],
-  "repo": "https://github.com/vsevolod-ost/space-owner",
-  "licence": "Apache-2.0",
-  "playUrl": "https://vsevolod-ost.github.io/space-owner",
+  "repo": "https://github.com/space-wizards/space-station-14",
+  "licence": "MIT",
+  "playUrl": "https://spacestation14.com",
   "embed": true,
-  "thumbnail": "shots/space-owner.webp",
-  "year": 2026,
-  "players": "single",
+  "thumbnail": "shots/space-station-14.webp",
+  "year": 2024,
+  "players": "both",
   "added": "2026-12-13"
  }
 ]

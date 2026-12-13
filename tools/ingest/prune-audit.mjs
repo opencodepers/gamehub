@@ -48,6 +48,7 @@ const NOT_GAMES = {
   website: 'a website',
   'wi-unity-game': 'title is the repository owner',
   workbench: 'gaming platform page',
+  game: 'repository named game, with no game title',
   puzzle: 'puzzle maker tool',
   // The live audit: the page answered, but it carries no canvas, no script and
   // no link to a game, or it did not answer at all.

@@ -8525,11 +8525,6 @@
     "reason": "page image was a logo, badge or text card"
   },
   {
-    "slug": "game",
-    "status": "recaptured",
-    "reason": "readme-auto"
-  },
-  {
     "slug": "chogan",
     "status": "menu",
     "reason": "page image was a logo, badge or text card"
@@ -9996,6 +9991,11 @@
   },
   {
     "slug": "space-owner",
+    "status": "menu",
+    "reason": "no usable frame"
+  },
+  {
+    "slug": "space-station-14",
     "status": "menu",
     "reason": "no usable frame"
   }

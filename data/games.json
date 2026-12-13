@@ -14728,26 +14728,6 @@
     "added": "2026-12-12"
   },
   {
-    "slug": "game",
-    "title": "game",
-    "pitch": "game is a fast-moving action game you can play in the browser. Open-source browser client for the NICECHUNK voxel civilization on Solana, powered by Chunk.js.",
-    "description": "Open-source browser client for the NICECHUNK voxel civilization on Solana, powered by Chunk.js. Free in the browser. Source on GitHub under Apache-2.0.",
-    "genre": "Action",
-    "tags": [
-      "action",
-      "browser",
-      "open source"
-    ],
-    "repo": "https://github.com/nicechunk/game",
-    "licence": "Apache-2.0",
-    "playUrl": "https://nicechunk.com/play",
-    "embed": false,
-    "thumbnail": "shots/game.webp",
-    "year": 2026,
-    "players": "single",
-    "added": "2026-12-13"
-  },
-  {
     "slug": "game-dayhike",
     "title": "Game Dayhike",
     "pitch": "Game Dayhike is a role-playing game you can play in the browser. A first-person co-op horror game that runs in your browser: lead a search party of up to five into the woods and survive.",
@@ -33686,6 +33666,27 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "space-station-14",
+    "title": "Space Station 14",
+    "pitch": "Space Station 14 is a fast-moving action game you can play in the browser. A multiplayer game about paranoia and disaster, remaking the classic Space Station 13.",
+    "description": "A multiplayer game about paranoia and disaster, remaking the classic Space Station 13. Free in the browser. Source on GitHub under MIT.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "retro",
+      "multiplayer",
+      "action"
+    ],
+    "repo": "https://github.com/space-wizards/space-station-14",
+    "licence": "MIT",
+    "playUrl": "https://spacestation14.com",
+    "embed": false,
+    "thumbnail": "shots/space-station-14.webp",
+    "year": 2024,
+    "players": "both",
+    "added": "2026-12-13"
   },
   {
     "slug": "space-sweeper",
