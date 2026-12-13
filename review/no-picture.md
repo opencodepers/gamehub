@@ -767,3 +767,34 @@ and /game.html. This pass also retried the 35 no-canvas pages from turn 6.
 | `wasm4` | title, menu, instruction, story, tool page, loading or game-over frame |
 | `yarnspinner` | no canvas |
 | `zephyrjs` | no canvas |
+
+## Turn 8: itch.io games through their embedded frame
+
+Captured on 2026-12-13. The store page was used only to read the frame source
+on html-classic.itch.zone. The picture came from that frame opened directly,
+with the usual one Space and one click. These games had no usable frame, no
+canvas, or a page that did not load in time.
+
+| Game | Why it has no picture |
+| --- | --- |
+| `aerofoil` | title, menu, instruction, splash, loading or near-solid frame |
+| `beans-of-power` | no embedded frame |
+| `deliwar` | title, menu, instruction, splash, loading or near-solid frame |
+| `dude-sidescroll` | title, menu, instruction, splash, loading or near-solid frame |
+| `escape-space` | no embedded frame |
+| `game-off-2017` | title, menu, instruction, splash, loading or near-solid frame |
+| `gamedevjs-2026-machines` | no embedded frame |
+| `gameoff-2021` | no embedded frame |
+| `godot-wild-jam-29` | title, menu, instruction, splash, loading or near-solid frame |
+| `hayan-mara` | title, menu, instruction, splash, loading or near-solid frame |
+| `ld55necrogirl` | timed out after 30 s |
+| `lowrezjam2024motionparadox` | timed out after 30 s |
+| `maligna-kodera-classic` | no embedded frame |
+| `navigate-me` | title, menu, instruction, splash, loading or near-solid frame |
+| `project-ascent` | title, menu, instruction, splash, loading or near-solid frame |
+| `satirogue` | no embedded frame |
+| `schichtwechsel` | title, menu, instruction, splash, loading or near-solid frame |
+| `super-is-hot` | no embedded frame |
+| `tiny-tinker` | no embedded frame |
+| `toadallyawesome` | title, menu, instruction, splash, loading or near-solid frame |
+| `try-harder` | no embedded frame |
