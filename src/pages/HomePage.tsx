@@ -4,8 +4,10 @@ import { FilterBar } from '../components/FilterBar';
 import { GameGrid } from '../components/GameGrid';
 import { GameRow } from '../components/GameRow';
 import { HomeSearch } from '../components/HomeSearch';
+import meta from '../../data/meta.json';
 import { useCollection } from '../collection';
-import { games, randomGame } from '../lib/catalogue';
+import { catalogueLoaded, games, randomGame } from '../lib/catalogue';
+import { useCatalogue } from '../hooks/useCatalogue';
 import { collections } from '../lib/collections';
 import { CHIPS, curatedRows, gamesForChip } from '../lib/discover';
 import { emptyFilters, filterGames, type FilterState } from '../lib/filters';
@@ -21,13 +23,14 @@ export function HomePage() {
   const [filters, setFilters] = useState<FilterState>(emptyFilters);
   const [chip, setChip] = useState<string | null>(null);
   const { plays } = useCollection();
+  const version = useCatalogue();
 
-  const rows = useMemo(() => curatedRows(), []);
+  const rows = useMemo(() => curatedRows(), [version]);
   const stats = useMemo(() => screenStats(), []);
-  const chipGames = useMemo(() => gamesForChip(chip), [chip]);
+  const chipGames = useMemo(() => gamesForChip(chip), [chip, version]);
 
   const source = chipGames ?? games;
-  const filtered = useMemo(() => filterGames(source, filters, plays), [source, filters, plays]);
+  const filtered = useMemo(() => filterGames(source, filters, plays), [source, filters, plays, version]);
   const filteredActive = filters.genres.length > 0 || filters.worksInTab;
   const chipLabel = CHIPS.find((item) => item.id === chip)?.label;
 
@@ -36,7 +39,7 @@ export function HomePage() {
       <section className="home-hero" aria-labelledby="home-title">
         <p className="label">Free and open source · in the browser</p>
         <h1 className="home-title" id="home-title">
-          {games.length.toLocaleString('en-GB')} games, one tab.
+          {meta.total.toLocaleString('en-GB')} games, one tab.
         </h1>
         <p className="home-lead">
           Play in the browser, no account and no ads. Every entry credits its own repository, and{' '}
@@ -114,6 +117,11 @@ export function HomePage() {
         </div>
 
         <FilterBar filters={filters} onChange={setFilters} count={filtered.length} />
+        {!catalogueLoaded() && (
+          <p className="end-note" aria-live="polite">
+            The first {games.length} games are here. Scroll and the rest of the catalogue follows.
+          </p>
+        )}
         <GameGrid games={filtered} emptyText="Try another genre, or turn the tab filter off." />
       </section>
     </>

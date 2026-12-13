@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import links from '../../data/links.json';
 import { games } from '../lib/catalogue';
+import { useCatalogue } from '../hooks/useCatalogue';
 import { href } from '../lib/router';
 import { screenStats } from '../lib/screens';
 
@@ -17,7 +18,8 @@ const BUCKET_LABEL: Record<string, string> = {
 
 export function AboutPage() {
   const [query, setQuery] = useState('');
-  const sorted = useMemo(() => [...games].sort((a, b) => a.title.localeCompare(b.title)), []);
+  const version = useCatalogue();
+  const sorted = useMemo(() => [...games].sort((a, b) => a.title.localeCompare(b.title)), [version]);
   const shown = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return sorted;
@@ -30,7 +32,7 @@ export function AboutPage() {
     const counts = new Map<string, number>();
     for (const game of games) counts.set(game.licence, (counts.get(game.licence) ?? 0) + 1);
     return [...counts.entries()].sort((a, b) => b[1] - a[1]);
-  }, []);
+  }, [version]);
 
   return (
     <>

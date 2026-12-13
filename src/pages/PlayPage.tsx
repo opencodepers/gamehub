@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { HeartButton } from '../components/HeartButton';
 import { GameTile } from '../components/GameTile';
 import { ShareRow } from '../components/ShareRow';
-import { gameBySlug, shotUrl } from '../lib/catalogue';
+import { catalogueLoaded, gameBySlug, loadCatalogue, shotUrl } from '../lib/catalogue';
+import { useCatalogue } from '../hooks/useCatalogue';
 import { collectionGames, collectionsForGame } from '../lib/collections';
 import { controlsFor, sessionLength, similarByTags } from '../lib/discover';
 import { genreSlug } from '../lib/filters';
@@ -16,6 +17,8 @@ import { useCollection } from '../collection';
  * the stage to the browser.
  */
 export function PlayPage({ slug }: { slug: string }) {
+  // A deep link may point at a game that is not in the first slice.
+  const version = useCatalogue();
   const game = gameBySlug.get(slug);
   const { rememberPlayed } = useCollection();
   const stage = useRef<HTMLDivElement>(null);
@@ -26,9 +29,18 @@ export function PlayPage({ slug }: { slug: string }) {
     if (game) rememberPlayed(game.slug);
     setPlaying(false);
     setLoaded(false);
-  }, [game, rememberPlayed]);
+  }, [game, rememberPlayed, version]);
 
   if (!game) {
+    if (!catalogueLoaded()) {
+      void loadCatalogue();
+      return (
+        <div className="empty">
+          <h2>Loading the game…</h2>
+          <p>Fetching the catalogue entry for {slug}.</p>
+        </div>
+      );
+    }
     return (
       <div className="empty">
         <h2>Game not found</h2>

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import rawGames from '../../data/games.json';
+import { primeCatalogue } from './catalogue';
 import type { Game } from '../types';
 import {
   collections,
@@ -12,6 +13,10 @@ import {
 } from './collections';
 
 const games = rawGames as Game[];
+
+// The app boots with a 60-game slice and fetches the rest. A test has the full
+// data already, so it primes the runtime with it.
+primeCatalogue(rawGames as Game[]);
 
 describe('collections', () => {
   it('has between eight and twelve collections', () => {

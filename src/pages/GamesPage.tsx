@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { FilterBar } from '../components/FilterBar';
 import { GameGrid } from '../components/GameGrid';
+import meta from '../../data/meta.json';
 import { useCollection } from '../collection';
-import { games, newThisWeek } from '../lib/catalogue';
+import { catalogueLoaded, games, newThisWeek } from '../lib/catalogue';
+import { useCatalogue } from '../hooks/useCatalogue';
 import { matchesFilters, sortGames } from '../lib/filters';
 import { setHash } from '../lib/router';
 import { searchGames } from '../lib/search';
@@ -37,6 +39,7 @@ export function GamesPage({ list = 'all', params }: { list?: GamesList; params: 
   const state = useMemo(() => readListState(params), [params]);
   const filters = useMemo(() => toFilters(state), [state]);
   const { plays } = useCollection();
+  const version = useCatalogue();
   const [text, setText] = useState(state.q);
   const latest = useRef<ListState>(state);
   const timer = useRef(0);
@@ -62,19 +65,19 @@ export function GamesPage({ list = 'all', params }: { list?: GamesList; params: 
     timer.current = window.setTimeout(() => commit({ ...latest.current, q: value }, true), TYPING_DELAY);
   };
 
-  const source = useMemo(() => (list === 'new' ? newThisWeek() : games), [list]);
+  const source = useMemo(() => (list === 'new' ? newThisWeek() : games), [list, version]);
 
   // Search words rank the list when they are there; the sort menu then decides
   // the order of whatever they found.
   const matched = useMemo(
     () => (state.q ? searchGames(source, state.q).map((hit) => hit.game) : source),
-    [source, state.q],
+    [source, state.q, version],
   );
 
   const filtered = useMemo(() => {
     const kept = matched.filter((game) => matchesFilters(game, filters));
     return state.q && filters.sort === 'newest' ? kept : sortGames(kept, filters.sort, plays);
-  }, [matched, filters, plays, state.q]);
+  }, [matched, filters, plays, state.q, version]);
 
   const copy = COPY[list];
   const hasState = describeListState(state) !== '';
@@ -124,6 +127,11 @@ export function GamesPage({ list = 'all', params }: { list?: GamesList; params: 
         }
         count={filtered.length}
       />
+      {!catalogueLoaded() && (
+        <p className="end-note" aria-live="polite">
+          Loading the catalogue — {meta.total.toLocaleString('en-GB')} games in all.
+        </p>
+      )}
       <GameGrid games={filtered} emptyText={copy.empty} />
     </>
   );

@@ -1,5 +1,5 @@
 import raw from '../../data/collections.json';
-import { games } from './catalogue';
+import { catalogueVersion, games } from './catalogue';
 import type { Game } from '../types';
 
 /**
@@ -49,12 +49,19 @@ export function gamesIn(collection: Collection, source: Game[] = games): Game[] 
   return source.filter((game) => matchesCollection(game, collection.rule)).sort(byAdded);
 }
 
-/** Every collection's games, worked out once. */
-const gamesByCollection = new Map<string, Game[]>(
-  collections.map((collection) => [collection.slug, gamesIn(collection)]),
-);
+/** Every collection's games, worked out once per catalogue version. */
+let cachedVersion = -1;
+let gamesByCollection = new Map<string, Game[]>();
+
+function ensureCache(): void {
+  const version = catalogueVersion();
+  if (version === cachedVersion) return;
+  gamesByCollection = new Map(collections.map((collection) => [collection.slug, gamesIn(collection)]));
+  cachedVersion = version;
+}
 
 export function collectionGames(collection: Collection): Game[] {
+  ensureCache();
   return gamesByCollection.get(collection.slug) ?? [];
 }
 

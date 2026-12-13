@@ -1,18 +1,20 @@
 import { useMemo, useRef, useState } from 'react';
-import { games, shotUrl } from '../lib/catalogue';
+import { games, loadCatalogue, shotUrl } from '../lib/catalogue';
 import { navigate } from '../lib/router';
 import { searchGames } from '../lib/search';
+import { useCatalogue } from '../hooks/useCatalogue';
 
 const MAX = 8;
 
 /** The big search on the front door. Enter opens the top hit. */
 export function HomeSearch() {
+  const version = useCatalogue();
   const [query, setQuery] = useState('');
   const [active, setActive] = useState(0);
   const [open, setOpen] = useState(false);
   const input = useRef<HTMLInputElement>(null);
 
-  const hits = useMemo(() => searchGames(games, query).slice(0, MAX), [query]);
+  const hits = useMemo(() => searchGames(games, query).slice(0, MAX), [query, version]);
   const show = open && query.trim().length > 0;
 
   const openGame = (slug: string) => {
@@ -64,7 +66,10 @@ export function HomeSearch() {
           setQuery(event.target.value);
           setOpen(true);
         }}
-        onFocus={() => setOpen(true)}
+        onFocus={() => {
+          setOpen(true);
+          void loadCatalogue();
+        }}
         onBlur={() => window.setTimeout(() => setOpen(false), 120)}
         onKeyDown={onKeyDown}
       />

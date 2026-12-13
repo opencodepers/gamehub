@@ -1,4 +1,4 @@
-import { games, newThisWeek } from './catalogue';
+import { catalogueVersion, games, newThisWeek } from './catalogue';
 
 import { screenStatus } from './screens';
 import type { Game } from '../types';
@@ -44,8 +44,13 @@ export const CHIPS: Chip[] = [
 ];
 
 let newSlugCache: Set<string> | null = null;
+let newSlugVersion = -1;
 function newSlugs(): Set<string> {
-  if (!newSlugCache) newSlugCache = new Set(newThisWeek().map((game) => game.slug));
+  const version = catalogueVersion();
+  if (!newSlugCache || newSlugVersion !== version) {
+    newSlugCache = new Set(newThisWeek().map((game) => game.slug));
+    newSlugVersion = version;
+  }
   return newSlugCache;
 }
 

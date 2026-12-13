@@ -1,13 +1,15 @@
 import { useMemo } from 'react';
 import { games, gamesByGenre } from '../lib/catalogue';
+import { useCatalogue } from '../hooks/useCatalogue';
 import { listGenres } from '../lib/filters';
 import { href } from '../lib/router';
 
 export function GenresPage() {
-  const genres = useMemo(() => listGenres(games), []);
+  const version = useCatalogue();
+  const genres = useMemo(() => listGenres(games), [version]);
   const covers = useMemo(
     () => new Map(genres.map((genre) => [genre.slug, gamesByGenre(genre.name)[0]])),
-    [genres],
+    [genres, version],
   );
 
   return (

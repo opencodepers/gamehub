@@ -16,6 +16,8 @@ import { SuggestPage } from './pages/SuggestPage';
 import { useRoute, type Route } from './lib/router';
 import { applyMeta, pageMeta } from './lib/meta';
 import { CollectionProvider } from './collection';
+import { loadCatalogue } from './lib/catalogue';
+import { useCatalogue } from './hooks/useCatalogue';
 
 function Page({ route }: { route: Route }) {
   switch (route.name) {
@@ -58,10 +60,29 @@ export default function App() {
   const route = useRoute();
   const [keysOpen, setKeysOpen] = useState(false);
 
-  // Every page carries its own title, description and card image.
+  // The first screen is enough for the front page. The rest is fetched when the
+  // reader scrolls past a screen and a half, or at once on any other page.
+  useEffect(() => {
+    if (route.name !== 'discover') {
+      void loadCatalogue();
+      return;
+    }
+    const onScroll = () => {
+      if (window.scrollY < window.innerHeight * 1.5) return;
+      void loadCatalogue();
+      window.removeEventListener('scroll', onScroll);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [route.name]);
+
+  // Every page carries its own title, description and card image. A game page
+  // needs the full catalogue, so the tags are written again when it lands.
+  const version = useCatalogue();
   useEffect(() => {
     applyMeta(pageMeta(route));
-  }, [route]);
+  }, [route, version]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
