@@ -132,3 +132,106 @@ its drawn tile. `menu` means the frame was shot but not installed.
 | `dragon-simulator` | early-failure retry | timed out after 38 s |
 | `evil-wood` | early-failure retry | timed out after 38 s |
 | `eyesore` | early-failure retry | blank canvas |
+
+## Turn 3: 120-game pass, still frames allowed
+
+Captured on 2026-12-13. A still play field is accepted. These games kept
+their drawn tile after the eye check or had no canvas.
+
+| Game | Why it has no picture |
+| --- | --- |
+| `airhockey` | title, menu, text or intro screen |
+| `bridges` | title, menu, text or intro screen |
+| `codebattle` | no canvas |
+| `coil` | title, menu, text or intro screen |
+| `courier-city` | loads forever |
+| `delixia` | no canvas |
+| `descensus2` | title, menu, text or intro screen |
+| `dive` | no canvas |
+| `dontpanicisland` | loads forever |
+| `duckhunt-js` | timed out after 30 s |
+| `expo-crossy-road` | no canvas |
+| `game-off-2026-2` | title, menu, text or intro screen |
+| `glowshift` | title, menu, text or intro screen |
+| `htmx-invaders` | title, menu, text or intro screen |
+| `jungle-trail` | timed out after 30 s |
+| `math-quest-runner` | title, menu, text or intro screen |
+| `memory-game` | no canvas |
+| `moon-rover` | loads forever |
+| `night-city-siege` | loads forever |
+| `no-survivor-game` | title, menu, text or intro screen |
+| `noctis-gp` | timed out after 30 s |
+| `numerusmaximus` | no canvas |
+| `please-finish-in-13th-place` | title, menu, text or intro screen |
+| `poust` | no canvas |
+| `predestine` | title, menu, text or intro screen |
+| `pretence-i-a-babylon-js-endless-procedural-car-d` | timed out after 30 s |
+| `programmer-quest` | title, menu, text or intro screen |
+| `raiders-of-the-lost-page` | title, menu, text or intro screen |
+| `raven` | title, menu, text or intro screen |
+| `repeewsenim-vr` | title, menu, text or intro screen |
+| `rescue-mission` | title, menu, text or intro screen |
+| `retroflightsim` | timed out after 30 s |
+| `return` | title, menu, text or intro screen |
+| `ricochetreaper` | title, menu, text or intro screen |
+| `rimpocalypse` | solid colour |
+| `ring-battle` | title, menu, text or intro screen |
+| `robo-wars` | title, menu, text or intro screen |
+| `rocket-jockey-captain-pick-a-cards-great-escape` | no canvas |
+| `rocksofruin` | title, menu, text or intro screen |
+| `roll-for-mischief` | title, menu, text or intro screen |
+| `rotten-soup` | no canvas |
+| `run-away-from-pied-piper-of-hamelin` | title, menu, text or intro screen |
+| `run-from-the-black-cat` | title, menu, text or intro screen |
+| `saucer-siege` | title, menu, text or intro screen |
+| `save-my-duck` | title, menu, text or intro screen |
+| `scribble` | no canvas |
+| `seating-space-planner` | no canvas |
+| `shadow-alley` | title, menu, text or intro screen |
+| `shift-tab` | no canvas |
+| `signalmon` | no canvas |
+| `silly-little-tanks` | no canvas |
+| `sorcerers` | no canvas |
+| `soul-surf` | near solid field, PRESS F |
+| `space-cowboy` | title, menu, text or intro screen |
+| `space-jump` | title, menu, text or intro screen |
+| `space-sweeper` | title, menu, text or intro screen |
+| `spaceship-wars-13k` | no canvas |
+| `splat-paddlers` | title, menu, text or intro screen |
+| `star-exploder` | title, menu, text or intro screen |
+| `status-code` | no canvas |
+| `subterraneo` | title, menu, text or intro screen |
+| `super-glitch-box` | title, menu, text or intro screen |
+| `superstition-the-black-cat-game` | no canvas |
+| `suroi` | timed out after 30 s |
+| `synthblast-threejs-game` | timed out after 30 s |
+| `tatd` | no canvas |
+| `that-time-i-tried-running-away-from-space` | no canvas |
+| `the-colourful-board` | title, menu, text or intro screen |
+| `the-devils-fourplay` | no canvas |
+| `the-great-escape` | title, menu, text or intro screen |
+| `the-last-bullet` | title, menu, text or intro screen |
+| `the-last-link` | no canvas |
+| `the-last-tower` | title, menu, text or intro screen |
+| `the-thirteenth-offering` | title, menu, text or intro screen |
+| `the-weather-inside` | title, menu, text or intro screen |
+| `there-can-be-only-death` | title, menu, text or intro screen |
+| `they-are-behind-you` | title, menu, text or intro screen |
+| `three-descent` | title, menu, text or intro screen |
+| `together-again` | title, menu, text or intro screen |
+| `tredici-malefici` | title, menu, text or intro screen |
+| `turbo-kart-rally` | loads forever |
+| `underrun` | title, menu, text or intro screen |
+| `vectorzone` | loads forever |
+| `verloren` | title, menu, text or intro screen |
+| `wanted` | title, menu, text or intro screen |
+| `wargrid` | title, menu, text or intro screen |
+| `we-must-go-back` | title, menu, text or intro screen |
+| `webosu-2-github-io` | no canvas |
+| `wor` | no canvas |
+| `workmelt` | timed out after 30 s |
+| `wormage-demo` | timed out after 30 s |
+| `yellow-and-blue` | no canvas |
+| `yet-another-moba` | loads forever |
+| `yildizlarin-kervani` | title, menu, text or intro screen |
+| `zombie-state-university-munchies-late-for-class` | no canvas |
