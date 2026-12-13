@@ -22,7 +22,7 @@ A catalogue of **2,000 free, open-source games that run in a browser**. No accou
 | | |
 | --- | --- |
 | Games | 2,000 |
-| Genres | 8: Action 1,131 · Puzzle 261 · Platformer 147 · Simulation 132 · Strategy 118 · RPG 111 · Board & Cards 71 · Idle 29 |
+| Genres | 8: Action 1,130 · Puzzle 262 · Platformer 145 · Simulation 131 · Strategy 118 · RPG 111 · Board & Cards 72 · Idle 31 |
 | Collections | 11, each a rule over the data rather than a hand-written list |
 | Licences | 19 in use, listed below |
 
