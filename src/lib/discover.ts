@@ -36,7 +36,7 @@ export interface Chip {
 }
 
 export const CHIPS: Chip[] = [
-  { id: 'embed', label: 'Play in 1 click', matches: (game) => game.embed },
+  { id: 'embed', label: 'Play in this tab', matches: (game) => game.embed },
   { id: 'new', label: 'New this week', matches: (game) => newSlugs().has(game.slug) },
   { id: 'local', label: 'Local 2-player', matches: (game) => game.players !== 'single' || hasAnyTag(game, MULTI_TAGS) },
   { id: 'hard', label: 'Hard', matches: (game) => hasAnyTag(game, HARD_TAGS) },

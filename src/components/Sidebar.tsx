@@ -1,4 +1,4 @@
-import { games } from '../lib/catalogue';
+import meta from '../../data/meta.json';
 import { href, navigate, type Route } from '../lib/router';
 import { randomGame } from '../lib/catalogue';
 import { useCollection } from '../collection';
@@ -28,16 +28,9 @@ export function Sidebar({ route }: { route: Route }) {
 
       <nav className="nav-group" aria-label="Browse">
         <span className="nav-label">Browse</span>
-        {link('/', 'Discover', route.name === 'discover')}
-        {link(
-          '/games',
-          'All games',
-          route.name === 'games' ||
-            route.name === 'play' ||
-            route.name === 'genres' ||
-            route.name === 'genre' ||
-            route.name === 'new',
-        )}
+        {link('/', 'Discover', route.name === 'discover' || route.name === 'collection')}
+        {link('/games', 'All games', route.name === 'games' || route.name === 'play' || route.name === 'new')}
+        {link('/genres', 'Genres', route.name === 'genres' || route.name === 'genre')}
         {link('/new', 'New', route.name === 'new')}
         <button
           type="button"
@@ -72,7 +65,7 @@ export function Sidebar({ route }: { route: Route }) {
       </nav>
 
       <div className="sidebar-foot">
-        <span className="sidebar-note">{games.length} open-source games. Free, forever.</span>
+        <span className="sidebar-note">{meta.total.toLocaleString('en-GB')} open-source games.</span>
         <a
           className="nav-link"
           href={href('/about')}

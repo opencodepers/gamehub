@@ -8,19 +8,20 @@ export function CollectionPage({ kind }: { kind: 'library' | 'wishlist' }) {
   const slugs = kind === 'library' ? library : wishlist;
   const list = gamesBySlugs(slugs);
   const isLibrary = kind === 'library';
+  const sub =
+    list.length === 0
+      ? isLibrary
+        ? 'Games you have started. Saved in this browser only.'
+        : 'Games you hearted. Saved in this browser only.'
+      : `${list.length} ${list.length === 1 ? 'game' : 'games'}, saved in this browser only.`;
 
   return (
     <>
       <div className="page-head">
         <div>
           <h1 className="page-title">{isLibrary ? 'Library' : 'Wishlist'}</h1>
-          <p className="page-sub">
-            {isLibrary
-              ? 'Games you have started. Saved in this browser only.'
-              : 'Games you hearted. Saved in this browser only.'}
-          </p>
+          <p className="page-sub">{sub}</p>
         </div>
-        <span className="page-sub">{list.length} games</span>
       </div>
 
       {list.length === 0 ? (

@@ -35,7 +35,11 @@ export function useVirtualGrid<T>(items: T[], { overscan = 1 }: Options = {}): R
     const node = containerRef.current;
     if (!node) return;
     const width = node.clientWidth;
-    const cols = width >= 1200 ? 4 : width >= 700 ? 2 : 1;
+    // Read the real track count, so the window and the CSS grid break at
+    // exactly the same widths.
+    const grid = node.querySelector<HTMLElement>('.grid');
+    const tracks = grid ? getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length : 0;
+    const cols = tracks > 0 ? tracks : width >= 1200 ? 4 : width >= 700 ? 2 : 1;
     setColumns(cols);
 
     const card = node.querySelector<HTMLElement>('.card');

@@ -40,7 +40,8 @@ export function AboutPage() {
         <div>
           <h1 className="page-title">About &amp; credits</h1>
           <p className="page-sub">
-            {games.length} games, {licences.length} licences, one catalogue. Every game belongs to its own project.
+            {games.length.toLocaleString('en-GB')} games, {licences.length} licences, one catalogue. Every game
+            belongs to its own project.
           </p>
         </div>
         <a className="btn" href={REPO} target="_blank" rel="noreferrer noopener">
@@ -58,10 +59,12 @@ export function AboutPage() {
           </p>
           <p>
             Links last checked on {new Date(links.checkedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
-            : {links.live} of {links.total} play pages answered. The check runs from <code>tools/check/links.mjs</code>.
+            : {links.live.toLocaleString('en-GB')} of {links.total.toLocaleString('en-GB')} play pages answered. The
+            check runs from <code>tools/check/links.mjs</code>.
           </p>
           <p>
-            Pictures: {stats.real} of {stats.total} cards show a real play field. The other {stats.fallback}{' '}
+            Pictures: {stats.real.toLocaleString('en-GB')} of {stats.total.toLocaleString('en-GB')} cards show a real
+            play field. The other {stats.fallback.toLocaleString('en-GB')}{' '}
             show the designed fallback tile:{' '}
             {stats.buckets.map(({ bucket, count }, index) => (
               <span key={bucket}>
@@ -94,7 +97,7 @@ export function AboutPage() {
           <h2 className="page-title">Every game</h2>
           <p className="page-sub">The same list as CREDITS.md in the repository.</p>
         </div>
-        <span className="page-sub">{shown.length} shown</span>
+        <span className="page-sub">{shown.length.toLocaleString('en-GB')} shown</span>
       </div>
 
       <input

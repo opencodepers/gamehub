@@ -54,7 +54,7 @@ export function HomeSearch() {
         ref={input}
         type="search"
         value={query}
-        placeholder="Search the catalogue — try “tower” or “pixel”"
+        placeholder="Search the catalogue"
         aria-label="Search games"
         role="combobox"
         aria-expanded={show}

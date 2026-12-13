@@ -33,6 +33,11 @@
     gap: var(--core-1);
   }
 
+  /* One nav on a phone: the bar scrolls, so no second row of tabs. */
+  .tabs {
+    display: none;
+  }
+
   .nav-label,
   .sidebar-note,
   .nav-count {
@@ -50,8 +55,17 @@
   }
 
   .sidebar-foot {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--core-2);
     margin-top: 0;
     margin-left: auto;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .sidebar-foot .nav-link {
+    padding: var(--core-1) var(--core-2);
   }
 
   .suggest {
@@ -88,12 +102,8 @@
     display: none;
   }
 
-  .tabs {
-    padding: 0 var(--core-3);
-  }
-
   .content {
-    padding: var(--core-4) var(--core-3) calc(var(--core) * 18);
+    padding: var(--core-3) var(--core-4) calc(var(--core) * 16);
   }
 
   .play-cols {
@@ -110,19 +120,35 @@
   }
 }
 
+@media (min-width: 1500px) {
+  .grid,
+  .loading-row {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1199px) {
+  .grid,
+  .loading-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 899px) {
   .grid,
   .loading-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 699px) {
+@media (max-width: 420px) {
   .grid,
   .loading-row {
     grid-template-columns: minmax(0, 1fr);
   }
+}
 
+@media (max-width: 699px) {
   .hero-main {
     min-height: calc(var(--core) * 75);
   }
@@ -138,10 +164,6 @@
 
   .hero-side {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .content {
-    padding: var(--core-4) var(--core-3) calc(var(--core) * 18);
   }
 
   .page-title,

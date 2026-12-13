@@ -25,7 +25,7 @@ export function FilterBar({ filters, onChange, count }: Props) {
           onClick={() => onChange({ ...filters, genres: [] })}
         >
           All genres
-          <span className="count">{games.length}</span>
+          <span className="count">{games.length.toLocaleString('en-GB')}</span>
         </button>
 
         {genres.map((genre) => (
@@ -37,7 +37,7 @@ export function FilterBar({ filters, onChange, count }: Props) {
             onClick={() => onChange({ ...filters, genres: toggleGenre(filters.genres, genre.name) })}
           >
             {genre.name}
-            <span className="count">{genre.count}</span>
+            <span className="count">{genre.count.toLocaleString('en-GB')}</span>
           </button>
         ))}
 
@@ -80,7 +80,7 @@ export function FilterBar({ filters, onChange, count }: Props) {
 
       {typeof count === 'number' && (
         <p className="filter-count" aria-live="polite">
-          {count} {count === 1 ? 'game' : 'games'} with this filter
+          Showing {count.toLocaleString('en-GB')} {count === 1 ? 'game' : 'games'}.
         </p>
       )}
     </div>

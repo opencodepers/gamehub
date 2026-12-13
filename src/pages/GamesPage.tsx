@@ -81,13 +81,18 @@ export function GamesPage({ list = 'all', params }: { list?: GamesList; params: 
 
   const copy = COPY[list];
   const hasState = describeListState(state) !== '';
+  const query = state.q.trim();
+  const headTitle = query ? 'Search results' : copy.title;
+  const headSub = query
+    ? `${matched.length} of ${source.length.toLocaleString('en-GB')} games match “${query}”.`
+    : copy.sub;
 
   return (
     <>
       <div className="page-head">
         <div>
-          <h1 className="page-title">{copy.title}</h1>
-          <p className="page-sub">{copy.sub}</p>
+          <h1 className="page-title">{headTitle}</h1>
+          <p className="page-sub">{headSub}</p>
         </div>
         {hasState && (
           <button type="button" className="btn btn-ghost" onClick={() => commit(emptyListState)}>
@@ -117,7 +122,6 @@ export function GamesPage({ list = 'all', params }: { list?: GamesList; params: 
             }}
           />
         </label>
-        {hasState && <span className="list-search-state">Showing {describeListState(state)}</span>}
       </div>
 
       <FilterBar

@@ -19,13 +19,6 @@
 
 .card:hover {
   border-color: var(--line-strong);
-  transform: translateY(-3px);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .card:hover {
-    transform: none;
-  }
 }
 
 .card-link {

@@ -73,8 +73,14 @@ export default function App() {
       window.removeEventListener('scroll', onScroll);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
+    // The front page paints from the first slice. The collection counts and
+    // every row read the whole catalogue, so the rest also arrives on idle.
+    const idle = window.setTimeout(() => void loadCatalogue(), 1500);
     onScroll();
-    return () => window.removeEventListener('scroll', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.clearTimeout(idle);
+    };
   }, [route.name]);
 
   // Every page carries its own title, description and card image. A game page

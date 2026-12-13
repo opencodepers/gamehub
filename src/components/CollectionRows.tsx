@@ -1,16 +1,23 @@
 import { collectionGames, collections } from '../lib/collections';
 import { href } from '../lib/router';
+import { useCatalogue } from '../hooks/useCatalogue';
 import { GameCard } from './GameCard';
 
-/** How many cards a row shows before "See all" takes over. */
-const PER_ROW = 5;
+/** A rule needs at least this many games to earn its own row. */
+const MIN_GAMES = 3;
 
 export function CollectionRows() {
+  // The first slice is all that is here at first paint. Re-render when the
+  // full catalogue lands, so a row shows its real count and a full run of cards.
+  useCatalogue();
+
+  const rows = collections
+    .map((collection) => ({ collection, all: collectionGames(collection) }))
+    .filter((row) => row.all.length >= MIN_GAMES);
+
   return (
     <div className="collections">
-      {collections.map((collection) => {
-        const all = collectionGames(collection);
-        const shown = all.slice(0, PER_ROW);
+      {rows.map(({ collection, all }) => {
         const id = `collection-${collection.slug}`;
         return (
           <section className="collection-row" key={collection.slug} aria-labelledby={id}>
@@ -25,8 +32,8 @@ export function CollectionRows() {
                 See all {all.length}
               </a>
             </div>
-            <div className="collection-grid">
-              {shown.map((game) => (
+            <div className="row-scroller">
+              {all.slice(0, 10).map((game) => (
                 <GameCard key={game.slug} game={game} />
               ))}
             </div>

@@ -1,7 +1,7 @@
 import { href, type Route } from '../lib/router';
 
 const TABS = [
-  { path: '/', label: 'Discover', names: ['discover', 'library', 'wishlist'] },
+  { path: '/', label: 'Discover', names: ['discover', 'collection', 'library', 'wishlist'] },
   { path: '/genres', label: 'Genres', names: ['genres', 'genre'] },
   { path: '/new', label: 'New this week', names: ['new'] },
 ];

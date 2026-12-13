@@ -22,11 +22,11 @@
 }
 
 .credits th {
-  font-family: var(--source-sans-pro-sc);
+  font-family: var(--inter);
   font-size: var(--type-size-12);
   line-height: var(--type-height-16);
-  letter-spacing: 0.75px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--type-color-subtle);
   font-weight: var(--font-weight-600);
   background: var(--bg-color-backdrop);

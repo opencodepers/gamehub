@@ -51,10 +51,12 @@ export function GameCard({ game }: { game: Game }) {
             {game.title}
           </a>
         )}
-        <a className="card-genre" href={href(`/genre/${genreSlug(game.genre)}`)}>
-          {game.genre}
-        </a>
-        <span className="card-year">{game.year}</span>
+        <div className="card-meta">
+          <a className="card-genre" href={href(`/genre/${genreSlug(game.genre)}`)}>
+            {game.genre}
+          </a>
+          <span className="card-year">{game.year}</span>
+        </div>
       </div>
     </article>
   );

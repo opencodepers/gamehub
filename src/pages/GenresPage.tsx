@@ -17,9 +17,10 @@ export function GenresPage() {
       <div className="page-head">
         <div>
           <h1 className="page-title">Genres</h1>
-          <p className="page-sub">Every genre has its own link. Share one and the grid opens on it.</p>
+          <p className="page-sub">
+            {genres.length} genres. Every genre has its own link, and the grid opens on it.
+          </p>
         </div>
-        <span className="page-sub">{genres.length} genres</span>
       </div>
 
       <div className="grid">
@@ -45,9 +46,6 @@ export function GenresPage() {
               </a>
               <div className="card-meta">
                 <span className="card-genre">{genre.count} games</span>
-                <span className="marks">
-                  <span className="mark">#/genre/{genre.slug}</span>
-                </span>
               </div>
             </div>
           </article>

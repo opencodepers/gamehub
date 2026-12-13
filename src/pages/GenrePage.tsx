@@ -34,12 +34,9 @@ export function GenrePage({ slug }: { slug: string }) {
         <div>
           <h1 className="page-title">{name}</h1>
           <p className="page-sub">
-            {list.length} open-source {name.toLowerCase()} games · link: <code>#/genre/{slug}</code>
+            {list.length} games in this genre. {list.filter((game) => game.embed).length} play in this tab.
           </p>
         </div>
-        <span className="page-sub">
-          {list.filter((game) => game.embed).length} play in this tab
-        </span>
       </div>
 
       <GameGrid games={list} emptyText="No games in this genre yet." />
@@ -50,7 +47,7 @@ export function GenrePage({ slug }: { slug: string }) {
           .map((genre) => (
             <a key={genre.slug} className="chip" href={href(`/genre/${genre.slug}`)}>
               {genre.name}
-              <span className="count">{genre.count}</span>
+              <span className="count">{genre.count.toLocaleString('en-GB')}</span>
             </a>
           ))}
       </div>

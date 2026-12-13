@@ -21,11 +21,10 @@ export function CollectionDetailPage({ slug }: { slug: string }) {
         <div>
           <p className="label">Collection</p>
           <h1 className="page-title">{collection.title}</h1>
-          <p className="page-sub">{collection.why}</p>
+          <p className="page-sub">
+            {list.length} {list.length === 1 ? 'game' : 'games'}. {collection.why}
+          </p>
         </div>
-        <span className="page-sub">
-          {list.length} {list.length === 1 ? 'game' : 'games'}
-        </span>
       </div>
 
       <p className="collection-rule">
