@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "elevatorsaga",
+  "pitch": "Write the code that runs a building's lifts, then watch your logic carry the passengers. Twenty levels, each one asking for better scheduling.",
+  "tags": ["programming", "elevators", "logic", "sandbox"]
+ },
+ {
+  "slug": "escape-the-pit",
+  "pitch": "Move an arrow across a grid of coloured cells and reach the exit. The board is small, the goal is one cell, and nothing else is in the way.",
+  "tags": ["grid", "maze", "arrow", "puzzle"]
+ },
+ {
+  "slug": "farmsim",
+  "pitch": "Grow vegetables in a small garden and sell them before their quality drops. Your working force is small, so plan where the hours go.",
+  "tags": ["farming", "garden", "2d", "simulation"]
+ },
+ {
+  "slug": "felicity-and-the-fifth-element-love",
+  "pitch": "Jump and climb a single NES-style screen to reach the LOVE sign. The author warns that it is really hard and was never balanced.",
+  "tags": ["platformer", "retro", "single-screen", "difficult"]
+ },
+ {
+  "slug": "force-of-elementals",
+  "pitch": "Cast elemental attacks with four coloured buttons against a wall of enemies. A short action game on a brick backdrop.",
+  "tags": ["elements", "action", "buttons", "retro"]
+ },
+ {
+  "slug": "genesis",
+  "pitch": "Merge matching elements on a board you build yourself and keep the ground from rising too high. A small match-three puzzle from 2014.",
+  "tags": ["match-three", "puzzle", "merging", "arcade"]
+ },
+ {
+  "slug": "gravity",
+  "pitch": "Fly one ship with three passengers between planets and colonise them before the invaders take the system. The missile launcher reloads slowly.",
+  "tags": ["strategy", "space", "colonisation", "missiles"]
+ },
+ {
+  "slug": "heal-the-world",
+  "pitch": "Look at each trouble in the world, remember its cure and press the right key for it. Four tools, a click and a grid of land to mend.",
+  "tags": ["puzzle", "ecology", "memory", "grid"]
+ },
+ {
+  "slug": "ibex",
+  "pitch": "Escort a herd of wild ibex away from a burning world and wake the sleepers so they join. Air, earth, fire and water reshape the path ahead.",
+  "tags": ["escort", "elements", "fire", "puzzle"]
+ },
+ {
+  "slug": "neptune-blue",
+  "pitch": "Fly a ship through a space ocean, dodging rocks and fireballs and grabbing health. The run never ends, and three lives are all you get.",
+  "tags": ["endless", "runner", "space", "arcade"]
+ },
+ {
+  "slug": "silly-goose-and-moose",
+  "pitch": "Collect water as a goose, then switch to a moose and collect dirt before the pond floods. The more you gather, the harder the level is to hold.",
+  "tags": ["animals", "switching", "arcade", "balancing"]
+ },
+ {
+  "slug": "surviving-the-elements",
+  "pitch": "Move with the arrow keys, aim with the mouse and fire with the element you picked. A right click swaps elements while the enemies keep coming.",
+  "tags": ["elements", "shooter", "mouse", "arena"]
+ },
+ {
+  "slug": "trex",
+  "pitch": "Jump the cacti and duck under the birds as the desert speeds up. The dinosaur from the Chrome offline page, ready in any browser.",
+  "tags": ["runner", "endless", "one-button", "dinosaur"]
+ },
+ {
+  "slug": "vier-wizard-wars",
+  "pitch": "Fight through six pixel palaces as a wizard and bring down seven bosses. A short beat-em-up in the spirit of Atari art and Double Dragon.",
+  "tags": ["beat-em-up", "pixel", "fantasy", "bosses"]
+ },
+ {
+  "slug": "wind-rider",
+  "pitch": "Ride a motorbike down a narrow road and stay off both edges while the wind pushes you. One mistake ends the run.",
+  "tags": ["bike", "road", "wind", "arcade"]
+ },
+ {
+  "slug": "wisp",
+  "pitch": "Drift a floating wisp around a screen of green creatures and red hazards. A short arcade game about staying off everything.",
+  "tags": ["flight", "floating", "hazards", "arcade"]
+ },
+ {
+  "slug": "astray",
+  "pitch": "Tilt the whole labyrinth to roll a marble to the exit. The walls move with the world, so every turn changes the maze around you.",
+  "tags": ["maze", "3d", "marble", "physics"]
+ },
+ {
+  "slug": "cdda",
+  "pitch": "Scavenge, craft and drive across a generated world after the cataclysm. Turn-based, hugely detailed, and it does not hold your hand.",
+  "tags": ["survival", "roguelike", "crafting", "open-world"]
+ },
+ {
+  "slug": "hypersomnia",
+  "pitch": "Duel a friend or bring two clans into a top-down firefight with bomb defusal and gun game modes. A competitive shooter with a map editor.",
+  "tags": ["shooter", "top-down", "multiplayer", "competitive", "editor"]
+ },
+ {
+  "slug": "flare",
+  "pitch": "Click to move and fight through dark fantasy dungeons, levelling a hero as you go. A Diablo-style action RPG running its full campaign in a tab.",
+  "tags": ["action-rpg", "dungeon", "fantasy", "loot"]
+ },
+ {
+  "slug": "hexgl",
+  "pitch": "Race a hover ship around six futuristic tracks at full boost. A WebGL racer in the Wipeout tradition, with no plugin to install.",
+  "tags": ["racing", "futuristic", "webgl", "speed"]
+ },
+ {
+  "slug": "jsnake",
+  "pitch": "Eat, grow and keep off the walls and your own tail. A small Snake game built from page elements, with the feel of the old phone version.",
+  "tags": ["snake", "classic", "keyboard", "arcade"]
+ },
+ {
+  "slug": "mari0",
+  "pitch": "Run Super Mario Bros levels with a portal gun that puts a second exit on any wall. The gun bends every level, and a second player can join.",
+  "tags": ["platformer", "portal", "mario", "co-op"]
+ },
+ {
+  "slug": "n-body-gravity",
+  "pitch": "Pull back and release to sling planets into orbit, or drop in a whole solar system. Seventeen scenarios, from one star to a galaxy collision.",
+  "tags": ["gravity", "sandbox", "physics", "space"]
+ },
+ {
+  "slug": "esviji",
+  "pitch": "Fire a coloured ball and clear the matching ones around it. A Puzzle Bobble-style puzzle that keeps your game when you close the tab.",
+  "tags": ["puzzle", "colour", "balls", "arcade"]
+ }
+]

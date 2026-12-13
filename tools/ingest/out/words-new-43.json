@@ -1,0 +1,327 @@
+[
+ {
+  "slug": "the-lost-panda-miner",
+  "pitch": "You are a panda miner who went looking for a rare gem for his lover and got lost. Find the gem, then find a way out of the mine.",
+  "tags": [
+   "panda",
+   "mining",
+   "cave",
+   "exploration",
+   "open source"
+  ],
+  "description": "A js13kGames 2017 entry by @Ayuu. A panda miner set out to find a rare gem for his lover and got lost in the mine, so he has to find the gem and a way out."
+ },
+ {
+  "slug": "the-neatness",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "the-order-1886-pc-port",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "the-rainbow-is-right-there",
+  "pitch": "Gallop, collect gold and buy upgrades to sparkle brighter, then gallop harder. A short incremental game about chasing a rainbow that stays ahead.",
+  "tags": [
+   "incremental",
+   "unicorns",
+   "rainbow",
+   "upgrades",
+   "open source"
+  ],
+  "description": "A js13kGames 2026 entry by @imkieransmith. Gallop, collect gold and spend it on upgrades, and the rainbow you are chasing stays just ahead."
+ },
+ {
+  "slug": "the-wandering-wraith",
+  "pitch": "Jump and run through a 2D platformer as a wandering wraith. The arrow keys move, space jumps, and the levels come with their own editor.",
+  "tags": [
+   "platformer",
+   "2d",
+   "wraith",
+   "level-editor",
+   "open source"
+  ],
+  "description": "A 2D platformer for js13kGames 2019. The arrow keys move and space jumps, and the repository keeps the level editor used to build the stages."
+ },
+ {
+  "slug": "theharness",
+  "pitch": "Climb a dead machine on a winch cable and reignite its core before your ember burns out. One life, one run, and a tower that wants you down.",
+  "tags": [
+   "platformer",
+   "climbing",
+   "rope",
+   "one-life",
+   "open source"
+  ],
+  "description": "A rope-climbing platformer for Gamedev.js Jam 2026. You carry the last live ember on a winch cable up the shafts of a stalled engine, with a single life and one run."
+ },
+ {
+  "slug": "thousand-lives",
+  "pitch": "Read a scene, make one choice, and watch your stats change the scene that comes next. Ten Chinese life stories, from a sect outcast to a 1940s spy.",
+  "tags": [
+   "text",
+   "choices",
+   "stories",
+   "chinese"
+  ],
+  "description": "A Chinese-language text life simulator with ten separate scripts and 61 achievements. Each run is about forty turns long, saves in the browser, and plays to an ending without an API key."
+ },
+ {
+  "slug": "threadbare",
+  "pitch": "Rebuild a world that is coming apart by recovering knowledge and writing stories, characters and quests of your own. A pre-alpha story game used in classes.",
+  "tags": [
+   "story",
+   "collaborative",
+   "worldbuilding",
+   "learning",
+   "open source"
+  ],
+  "description": "A story-driven game in pre-alpha where players rebuild a world that is unravelling, and can write their own non-canon story quests inside it."
+ },
+ {
+  "slug": "trace",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "tube-masters",
+  "pitch": "Tube down the side of a mountain, dodge the red obstacles and grab the green ones. Yellow pickups double your speed and your score for the same ride.",
+  "tags": [
+   "tubing",
+   "downhill",
+   "dodging",
+   "arcade",
+   "open source"
+  ],
+  "description": "A js13kGames 2019 entry. You tube down a mountainside, dodge red obstacles, collect green pickups and catch yellow boosts that double speed and points."
+ },
+ {
+  "slug": "ugh-guys",
+  "pitch": "Build an economy, raise an army and break the enemy base in a StarCraft-style real-time strategy game. Three asymmetric factions share a mythic, pre-flood map.",
+  "tags": [
+   "rts",
+   "real-time",
+   "factions",
+   "three.js"
+  ],
+  "description": "A StarCraft-style browser RTS built from scratch with Three.js, with no game engine or external art. Three asymmetric factions fight over a mythic world with a worker economy, fog of war and tech trees."
+ },
+ {
+  "slug": "unicorn-resurrection",
+  "pitch": "Fight through a pixel run-and-gun, kill unicorns and carry their blood to the hospital to bring your mother back. Each trip is harder, and she never stays.",
+  "tags": [
+   "run-and-gun",
+   "pixel-art",
+   "unicorns",
+   "story",
+   "open source"
+  ],
+  "description": "A pixel run-and-gun for js13k 2026. Unicorn blood brings your mother back but cannot keep her, so you go out for another vat, and each trip gets harder."
+ },
+ {
+  "slug": "unicorpse",
+  "pitch": "Drop into a blood realm that gives you eight seconds, then climb back to the pastel surface and forge the rainbow bridge. A 13 kB js13k entry.",
+  "tags": [
+   "unicorns",
+   "rainbow",
+   "timer",
+   "dark-fantasy",
+   "open source"
+  ],
+  "description": "A js13kGames 2026 entry for desktop and phone, built to fit 13 kB. You work between a blood realm with an eight-second decay timer and a pastel surface world."
+ },
+ {
+  "slug": "uniphony",
+  "pitch": "Fly to the White Tower as the world ends and inspire the people of Utopia with music you write in a tiny workstation. A WebXR narrative game for a headset.",
+  "tags": [
+   "webxr",
+   "music",
+   "narrative",
+   "vr",
+   "open source"
+  ],
+  "description": "A WebXR entry for js13k 2026 and a loose wrapper around a small in-game audio workstation. You play a maestro who composes a song on the way to the White Tower."
+ },
+ {
+  "slug": "unseen",
+  "pitch": "Play a bird that collects money and buys upgrades to make life easier. The unseen killer in the story is a window, and the game is about getting past them.",
+  "tags": [
+   "bird",
+   "upgrades",
+   "windows",
+   "arcade",
+   "open source"
+  ],
+  "description": "A js13kGames 2022 entry built with Kontra.js. You play a bird that collects money and buys upgrades, and the game is about the windows that kill birds."
+ },
+ {
+  "slug": "virtual-batting-cage",
+  "pitch": "Step into a batting cage, watch the pitch come in and swing to see how far you can drive it. One page, no account, and free to play.",
+  "tags": [
+   "baseball",
+   "batting",
+   "sports",
+   "arcade",
+   "open source"
+  ],
+  "description": "A free baseball game in one self-contained page: watch the pitch, swing and see how many you drive. No account and no ads, released into the public domain under the Unlicense."
+ },
+ {
+  "slug": "void-runner",
+  "pitch": "Sprint across floating moon bridges, jump broken paths and slide under gates while the world speeds up. Coins and shields build a combo multiplier.",
+  "tags": [
+   "runner",
+   "parkour",
+   "three.js",
+   "endless"
+  ],
+  "description": "A full-screen 3D parkour runner built with Three.js. You cross floating moon bridges, slide under gates, collect coins and chain combos as the world accelerates."
+ },
+ {
+  "slug": "voxel-musou",
+  "pitch": "Cut through crowds of voxel soldiers as one of seven Dynasty Warriors officers, across four chapters and three ranked trials. One warrior against a thousand.",
+  "tags": [
+   "hack-and-slash",
+   "voxel",
+   "three.js",
+   "crowds"
+  ],
+  "description": "A voxel action game inspired by Dynasty Warriors, with seven officers, four historical chapters, three ranked trials and four difficulties."
+ },
+ {
+  "slug": "vue-material-admin",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "warbird",
+  "pitch": "Fly a Little Bird helicopter over a mountain map with separate collective, cyclic and yaw controls. A free flight playground with challenges, not a combat sim.",
+  "tags": [
+   "helicopter",
+   "flight",
+   "sandbox",
+   "3d"
+  ],
+  "description": "A free browser helicopter playground inspired by WARDOGS. You fly a Little Bird with independent collective, cyclic and yaw, cockpit and chase cameras, challenges and rebindable controls."
+ },
+ {
+  "slug": "warp-station-13k",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "wordle-craft",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "yarn-planet",
+  "pitch": "Carry a spool across a tiny planet drawn like a pencil sketch and lay a thread along the path you walk. Run power from the generator to the lighthouse.",
+  "tags": [
+   "exploration",
+   "cosy",
+   "walking",
+   "3d"
+  ],
+  "description": "A small-planet walking game in the browser. You carry a spool across a pencil-sketch planet, the thread follows the path you walk, and you run power from the generator to the lighthouse."
+ },
+ {
+  "slug": "youve-bot-mail",
+  "pitch": "Program up to ten commands for a small robot called Sparky so he reaches the purple node, while your postman walks the level. A puzzle about command loops.",
+  "tags": [
+   "programming",
+   "puzzle",
+   "robot",
+   "commands",
+   "open source"
+  ],
+  "description": "A js13kGames 2020 entry by Jeff Garber and Adam Reeves. You move a postman with the arrow keys and queue up to ten commands for Sparky, who repeats them unless you set a loop."
+ },
+ {
+  "slug": "zero-distraction",
+  "pitch": "Go offline and finish the tasks on screen before distraction wins. The author built it in the last two days of js13k 2018 with his own 2 kB WebGL library.",
+  "tags": [
+   "arcade",
+   "tasks",
+   "cubes",
+   "webgl",
+   "open source"
+  ],
+  "description": "A js13kGames 2018 entry about going offline and completing the tasks. It uses Phenomenon, the author's own 2 kB WebGL library, for the animated cubes and rainbow particles."
+ },
+ {
+  "slug": "zubspace",
+  "pitch": "Pick a pilot name and fly into a remake of SubSpace, the 1997 online space shooter, with zero-friction physics. Fight other players in a browser zone.",
+  "tags": [
+   "space",
+   "shooter",
+   "multiplayer",
+   "remake"
+  ],
+  "description": "A fan remake of SubSpace, the 1997 online space shooter, rebuilt to play in the browser. Pick a pilot name, press play and join a zone, with nothing to install."
+ },
+ {
+  "slug": "assault-on-city-13",
+  "pitch": "Move troops on a map and fight number-based battles for City 13, spending what you find in your inventory. A strategy game with map, troop and item screens.",
+  "tags": [
+   "strategy",
+   "numbers",
+   "troops",
+   "map",
+   "open source"
+  ],
+  "description": "A js13kGames 2025 entry built with HTML5 Canvas and TypeScript. It runs on a map, troop and item screens, with number-based combat on mouse or touch."
+ },
+ {
+  "slug": "boingkat",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "clawz",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "cod-black-cat",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "darkline-paws",
+  "pitch": "Choose one of several cat games: a first-person maze, a 2D platformer or a board game. The maze hides red spikes that hurt and green blocks that heal.",
+  "tags": [
+   "cat",
+   "maze",
+   "first-person",
+   "collection",
+   "open source"
+  ],
+  "description": "A collection of small browser games with a cat hero. The first is a first-person, pseudo-3D maze with red damage spikes and green healing blocks, alongside a 2D platformer and a board game."
+ },
+ {
+  "slug": "godot-2d-platformer-demo",
+  "pitch": "Run and jump through a short Godot 4.4 platformer level with double jumps, wall slides and wall jumps. It began as a school lesson and is free to learn from.",
+  "tags": [
+   "godot",
+   "platformer",
+   "2d",
+   "learning"
+  ],
+  "description": "An open-source 2D platformer built in Godot 4.4 as educational material, playable in the browser. It shows double jump, wall slide, wall jump, collectibles, moving platforms and a grid-based camera."
+ },
+ {
+  "slug": "guardian-cat",
+  "pitch": "Fight waves of wizard mice and brooms as a black cat defending your master's house. A third-person shooter with old-school graphics, hearts and a high score.",
+  "tags": [
+   "third-person",
+   "shooter",
+   "cat",
+   "waves",
+   "open source"
+  ],
+  "description": "A js13kGames 2025 entry by @jucarave. A third-person shooter in old-school graphics: a black cat fights waves of wizard mice and brooms from the bedroom down to the first floor."
+ }
+]

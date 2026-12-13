@@ -1,0 +1,603 @@
+[
+ {
+  "slug": "connection",
+  "title": "Connection",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Connection",
+  "description": "A js13kGames entry, Connection. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Connection - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "•  A HTML5 puzzle game in less than 13KBs. Submitted to the js13kgames 2020 competition. This year's theme: 404. • Connection is a pattern-based puzzle game. • Connect the tiles on the board with your finger/mouse to replicate the given combination or press the \"not found\" button. • Play through the levels to unlock the arcade mode and ultimately achieve the final trophy. • Gallery •   • Submitted to •   https://js13kgames.com/entries/connection • --- •   https://itch.io/jam/decadejam/rate/743475"
+ },
+ {
+  "slug": "constellation-wars",
+  "title": "Constellation Wars",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Constellation Wars",
+  "description": "A js13kGames entry, Constellation Wars. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "Constellation Wars - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "In this game you have a limited time to earn points and spend them on constellations."
+ },
+ {
+  "slug": "control",
+  "title": "Control",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Control — a js13kGames 2016 game by @loganfranken",
+  "description": "Control — a js13kGames 2016 game by @loganfranken. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Control - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Control • Entry for the 2016 JS13K competition • Play it • Introduction • Wake up child. • This is your first ship. But it's only a vessel. Glitch the on-board computer of a weakened ship to take control. • We must spread."
+ },
+ {
+  "slug": "cosmic-shooters",
+  "title": "Cosmic Shooters",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Cosmic Shooters — a js13kGames 2016 game by @Nalinc",
+  "description": "Cosmic Shooters — a js13kGames 2016 game by @Nalinc. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Cosmic Shooters - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "cosmic-shooters-js13k • A realtime multiplayer game tailored for js13kGames competition. •   •  Categories : Desktop and Server •  Size : 12,056 Bytes (11.77 KB) when minified+zipped •  cosmic-shooters-js13k is develped on HTML5 Canvas and uses real-time bidirectional event-based communication via socket.io to share player positions. • How to play •  Choose a nick and attack!  Use Left/Right arrow to rotate  Up/Down to move  Space to shoot • Screenshots •   •   •"
+ },
+ {
+  "slug": "darkened-path",
+  "title": "Darkened Path",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Darkened Path — a js13kGames 2017 game by @dejanGH",
+  "description": "Darkened Path — a js13kGames 2017 game by @dejanGH. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Darkened Path - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Darkened-Path js13k game Darkened Path • Game created fot js13k 2017 competition http://js13kgames.com • Small and simple game where you need to find exit from maze, but you can see only small part of maze around you the rest of it is darkened. To help you find exit you can use 5 stones or flares that can be found in maze. • Maze generator is created from javascript-maze-generator https://github.com/alexte/javascript-maze-generator"
+ },
+ {
+  "slug": "dawn-breaker",
+  "title": "Dawn Breaker",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Dawn Breaker",
+  "description": "A js13kGames entry, Dawn Breaker. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Dawn Breaker - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "dawn-breaker-js13k-2019 • You are a wanderer in the dark, persued by unnamable hordes, use your arsenal of light to eliminate enemies and dawn the world. • Controls: press [Z] to throw back flash bangs, press [X] to deploy flash mines. • Each blast will draw the dawn nearer and when the dawn breaks you beat the game.Good luck ! • --- Play online:  https://southpawgoblin.github.io/dawn-breaker-js13k-2019/index.html"
+ },
+ {
+  "slug": "deep-space",
+  "title": "Deep Space",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "procedural",
+   "3d",
+   "exploration"
+  ],
+  "pitch": "Fly to any of 1024 star systems, no loading screens.",
+  "description": "A procedural space toy built with Three.js. Pick a star, fly to it and land on a planet surface without a break in the camera.",
+  "pageTitle": "深空 · 连续宇宙",
+  "metaDesc": "",
+  "readme": "深空 · Deep Space •  简体中文 English •       •                     • 一个完全过程化、可在浏览器中无缝探索的宇宙。从恒星际空间滚动到任意行星表面并 踏上任何一颗星球 ——海洋、河流、冰盖、陨石坑、沙丘、熔岩海、云层、星环与卫星，全部由种子生成，离开再回来，同一块石头还在原地。落地后可以走进边疆前哨补给、在雨里和巡逻机器人交火，也能从云顶跳下去拉伞滑翔。 • 基于原生 ES 模块与 Three.js 构建，开发期直接运行，也能产出自包含的静态部署到 dist/ 。默认渲染后端是 WebGPU （手写 WGSL 着色器），不支持 WebGPU 的浏览器自动回退到 WebGL 2 。 • 宇宙的形状与变化全部程序化；人眼几米内看得清的表面——地表材质、植物、岩石、树皮——使用 Quixel Megascans 扫描素材，由程序化负责摆放、染色和组合。 • 特性 • - 策展银河 ：一座有限、确定性的棒旋星系，共 1,024 个可达恒星系 ，按核球/棒/主臂/短臂/ spur/盘/晕分布生成。每个恒星系——太阳颜色、行星数量、类型、轨道、卫星、命名——全部由目录坐标确定性生成。天空中可见的恒星锚定在这 1,024 个目录点上，背景星点是基于目录锚点插值抖动的装饰层，无虚假 skybox。 - 八种陆地行星原型 ：繁茂、海洋、荒漠、冰封、火山、荒芜、剧毒、异相。每颗行星拥有独立的地形、调色板、液体、大气、云层、植物与地表散布。气态/冰巨行星不可着陆，但可以一路扎进风暴云层，气压临界时自动驾驶会把船拉回来。 - 人类边疆 ：1,024 个恒星系中固定了 64 个有人星系 ——核心都市、轨道枢纽、地表前哨，以及一颗远疆气态巨行星上的浮空城。站点是确定性的内容记录，不是堆出来的烘焙模型；星图、存档与实机看到的是同一批坐标。 - 无缝尺度 ：状态机贯穿 太空飞行 → 座舱内走动 → 着陆 → 步行 → 跳伞 → 起飞 → 跃迁，全程无加载。滚轮从轨道到树梢，速度随高度自适应。 - 地形 LOD ：立方球面四叉树，从系统级可见的 6"
+ },
+ {
+  "slug": "deglitcher13k",
+  "title": "Deglitcher13k",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "deglitcher13k — a js13kGames 2016 game by @dustinpfister",
+  "description": "deglitcher13k — a js13kGames 2016 game by @dustinpfister. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "deglitcher13k - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "deglitcher13k • This is my submission to js13kgames for 2016. deglitcher13k is a reverse incremental  game in which a game you are developing contains a number of glitches that must be fixed. • Getting started • Oh no your game is glitched! quick click or touch the 'fix' button to start fixing glitches to make the game not  glitch out so much. Once you complete a wave there will be even more glitches, but don't worry in time Workers will help you out."
+ },
+ {
+  "slug": "deliwar",
+  "title": "Deliwar",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Deliwar game for Ludum Dare 53 game jam",
+  "description": "Deliwar game for Ludum Dare 53 game jam. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Deliwar •  When boxes are not delivered, they rebel. They come together to form an alliance, overcoming obstacles and killing enemies by throwing boxes, all in an effort to reach the delivery point and “deliver” themselves.  •  Deliwar is an exciting post-apocalyptic game developed for the Ludum Dare #53 gamejam that challenges players to merge boxes together and battle enemy forces while delivering vital supplies to safety. •  Assemble and upgrade your own squad of boxes, merge them together to create powerful allies, and lead them on an epic journey through a dangerous and unforgiving landscape.    With engaging gameplay and stunning graphics and sound effects, Deliwar offers a unique and immersive experience that will keep you entertained for hours. This project is an open-source game developed by our \"Deli\" team using Unity. •  - For checking out our Ludum Dare page - For itch.io • F"
+ },
+ {
+  "slug": "delph",
+  "title": "Delph",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Delph — a js13kGames 2021 game by @Platane",
+  "description": "Delph — a js13kGames 2021 game by @Platane. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Delph - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Delph •   •  A pretty blob simulation with zero game play. •   • A game submitted for the 2021 js13kGames.com competition. • Unfortunately the game play is non existent. But it's still fun to watch! • - ⚔ Play !  - 🏆 or go to the js13k entry page - 📦 bundle.zip - 🖍 debug game • Original Intents • - You were suppose to control one color of blob, fighting against other colors controlled by IA. •  A working mechanisms to destroy / absorb enemies blobs was yet to be developed. • - The game was suppose to look like a paper map with terrain elevation level and potatoes representing armies, as see in history courses. • Technologies • Blobs are drawn with WebGL2."
+ },
+ {
+  "slug": "destiny-echo-web",
+  "title": "Destiny Echo Web",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Echoes of Destiny — a browser defense roguelike with automatic combat, card drafting, 12 synergy families, and endless encounters",
+  "description": "Echoes of Destiny — a browser defense roguelike with automatic combat, card drafting, 12 synergy families, and endless encounters. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "命运残响 · Echoes of Destiny",
+  "metaDesc": "命运残响：圣杯失控中。固定阵地防守 Roguelike：自动索敌、点选目标、阻止敌人突破防线，集齐流派卡牌，连续突破四关并挑战无尽。",
+  "readme": "Echoes of Destiny   Rewrite fate in the echoes.   English · 简体中文     Play online ·  Preview (PRE) ·  Wiki ·  Changelog    • A browser defense roguelike for desktop and touch screens. Hold a fixed position, fire automatically, pick a target, and build a run from 51 augments, 12 synergy families, and 8 stat trainings . Clear four encounters, then carry your build into endless mode. • Core loop • - Click or tap enemies and chests to focus fire. Your ship stays in place. - Pick one reward at a time; combat pauses while you choose. Family bonuses activate at 3 / 6 / 9 stacks. - Defeat each boss and every remaining enemy to advance. Restarting clears the run. • Endless uses finite waves, native stars and three segment supplies. From depth four, a Colossus and Wizard share one elite segment: choose a warning to counter, reselect that leader for this cast, then land focused primary hits after fo"
+ },
+ {
+  "slug": "diy-arcade-machine",
+  "title": "DIY Arcade Machine",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play classic arcade games on a 64x64 RGB LED Matrix, powered by the Raspberry RP2040",
+  "description": "Play classic arcade games on a 64x64 RGB LED Matrix, powered by the Raspberry RP2040. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "DIY Arcade Machine",
+  "metaDesc": "Play 70+ classic-inspired 64x64 arcade games in the browser, on desktop, or on LED matrix hardware.",
+  "readme": "DIY Arcade Machine •         •   • A complete mini arcade system that runs on hardware, desktop, and in the browser : play a collection of classic-inspired games on a 64×64 RGB LED matrix (HUB75 + MicroPython), on your computer with a PyGame emulator , or directly in the browser via WebAssembly (pygbag) . • Features • - Triple Runtime Support   - MicroPython + HUB75 LED Matrix : Runs on RP2040-based boards (Interstate 75)  - Desktop (CPython) + PyGame : Full emulator for development and testing  - Browser (WebAssembly) + pygbag : Play directly in any modern browser, no install needed - 70+ Games Available by Default : Classics, puzzle games, racers, shooters, reflex challenges, and compact original arcade games built for the 64×64 matrix - Intro Screen : Animated logo display on startup - 64×64 Display Layout   - 58-pixel playfield (rows 0-57)  - 6-pixel HUD at bottom (score + clock) - H"
+ },
+ {
+  "slug": "dog-squad",
+  "title": "Dog Squad",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A browser-based 3D tower-defense action game — defend your doghouse from the acorn-armed squirrel army!",
+  "description": "A browser-based 3D tower-defense action game — defend your doghouse from the acorn-armed squirrel army!. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "DOG SQUAD: SQUIRREL SIEGE",
+  "metaDesc": "",
+  "readme": "• 🐶 DOG SQUAD: SQUIRREL SIEGE •  日本語 English  • 🎮 Play now: https://dog-squad-game-app.web.app •   • --- •    🇯🇵 日本語のドキュメントを表示 (Click to expand)  •   🇯🇵 日本語 • Three.js と Web Audio API で作ったブラウザ 3D タワーディフェンス × アクションゲーム。 どんぐり武装のリス軍団から、わんちゃん隊で公園の犬小屋を守りぬけ！ •  👨‍💻 開発体制: 本作は4人のチームメンバーが協力して制作したプロジェクトです。 •       • 🎮 遊び方 • ひとりで遊ぶ ブラウザで開くだけ。ステージ・難易度・犬種を選んでしゅつげき！ •  操作  •  操作 キー   --- ---   移動 WASD / 矢印キー   ねらう マウス   骨ミサイル（放物線・爆風） 左クリック   ワン!衝撃波（ノックバック） SPACE   落とし穴トラップ E / 右クリック  • ゲームの目標 敵リスが犬小屋に到達するとHPが減る。WAVE 12 まで犬小屋のHPが0にならなければクリア！ スコアでほねコインを獲得し、飼い主のショップで永続強化できる。 • 🐿️ 敵の種類  敵 特徴   --- ---   ノーマルリス 基本の敵   スカウトリス 素早くジグザグ移動   重装リス HPが高く鈍い   タンクリス 超高HP・でかい   滑空リス（ムササビ） 空中を飛んでくる   ボス キング・どんぐり三世 超強力！定期的に出現  • 🐾 わんちゃん犬種  犬種 特徴   --- ---   柴犬ポチ バランス型   ゴールデンのゴル 連射が速い   ダルメシアンのダル ワン波の範囲が広い   コーギーのコロ 移動速度が速い   ハスキーのハク 骨ミサイルが強力   パグのプー トラップ数が多い  • 🛠️ 使用言語・技術 - HTML / CSS — UI・CSSアート（アイコン・キャラク"
+ },
+ {
+  "slug": "double-vision",
+  "title": "Double Vision",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Double Vision — a js13kGames 2016 game by @d-jeffery",
+  "description": "Double Vision — a js13kGames 2016 game by @d-jeffery. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Double Vision - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "DoubleVisionJS They've successfully create a portal to a parallel dimension, but we've unknowingly unleashed a terrifying horde of monsters! • You control the guards in both dimensions, requiring hand-eye coordination, and quick reflexes, to hold back the ever increasing horde of anomalies. • Top down, retro style shooter. Requires both hands, or, 2 people to play. • Controls  • Left Guard  W - Up  S - Down  D - Fire • Right Guard  UP - Up  DOWN - Down  LEFT - Fire • Dev Libraries SAT.js [No longer a dependency, library was too large, but was great early] • Language coffeescript Templating coffeekup CSS sass OCD Tools coffeelint • sass-lint"
+ },
+ {
+  "slug": "dragon-palm",
+  "title": "Dragon Palm",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "handheld",
+   "8-bit",
+   "cartridges",
+   "retro"
+  ],
+  "pitch": "A handheld console full of tiny 8KB cartridges.",
+  "description": "A fantasy 8-bit handheld that runs in the browser. Each cartridge is a small game you can share as a link.",
+  "pageTitle": "Dragon Palm",
+  "metaDesc": "",
+  "readme": "Dragon Palm •         •  Dragon Palm is a fantasy 8-bit handheld console that runs tiny (8KB) raw binary cartridges in your browser. It has a 128x128 packed-pixel screen, a deliberately severe 11-opcode CPU, clickable handheld controls, drag-and-drop carts, a boot chime, and just enough hardware awkwardness to make every game feel earned. The fantasy hardware combines a different era with modern experience. I think it's decent enough, and I hope you do too. •   • How to Play • Open index.html in a browser, then drag a .dgc cartridge onto the console screen. • Try the included carts: •  Cart File Controls   --- --- ---   Adder carts/adder.dgc D-pad changes direction.   Magic Screen carts/magic-screen.dgc D-pad draws, U changes colour up, K changes colour down.   Dragon Tennis carts/tennis.dgc Up and Down move the paddle.  • You can use the on-screen buttons or keyboard controls: •  Contro"
+ },
+ {
+  "slug": "dust-baron",
+  "title": "Dust Baron",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "idle",
+   "mining",
+   "desert",
+   "incremental"
+  ],
+  "pitch": "Mine a post-apocalyptic desert and watch the numbers grow.",
+  "description": "An idle miner set in a post-apocalyptic desert, built with Phaser 4, Vite and TypeScript.",
+  "pageTitle": "Dust Baron",
+  "metaDesc": "",
+  "readme": "Dust Baron • 錆とクロームと砂嵐の世界で、スクラップを掘って成り上がる放置系マイニングゲーム。 Phaser 4 + Vite + TypeScript で作っています。 •   •  ブラウザで遊ぶ: https://harukats.github.io/dust-baron/ デスクトップ版(Windows / macOS / Linux)は Releases からダウンロードできます。 • 遊び方 • 鉱床をクリックしてスクラップを掘り、Supply Depot でクルーや機械を雇って採掘を自動化します。スクラップの価値は単一通貨 Credits で表示します。 最終目標は Dust Crown (2億5000万Credits)の購入です。クリア後もそのまま続けて遊べます。 •  操作 内容   ------------------------ --------------------------------   鉱床をクリック / Space 掘る   ショップの行をクリック 購入   BUY x1 ボタン / Q 購入数を切り替え(x1 → x10 → MAX)   SOUND ボタン / M ミュート切り替え  - Forge Pick :レベルが1上がるごとに、1回の掘削量が2倍になり、毎秒生産量の1%ぶんも上乗せされます。 - クルーと機械(6段階) :Scavenger → Dune Miner → Rust Drill → Sandcrawler → Salvage Yard → Storm Refinery。25・50・100…台そろえるごとに、その種類の生産量が2倍になります。 - 砂嵐 :70〜110秒ごとに発生し、15秒間生産量が2倍になります。 - クロームキャッシュ :ときどき出現する箱です。クリックすると大量のスクラップか、20秒間の掘削7倍のどちらかが手に入ります。 - セーブ :5秒ごとと購入時にブラウザの localStorage へ自動保存します。開いたままの非表示・最小化中は通常速度で採掘します。閉じて再開した離席"
+ },
+ {
+  "slug": "dust2-web",
+  "title": "Dust2 Web",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "fps",
+   "multiplayer",
+   "5v5",
+   "web"
+  ],
+  "pitch": "Join a 5v5 round-based shooter match in the browser.",
+  "description": "A browser first-person shooter with a pool of nine maps, a shared lobby, and five-a-side matches.",
+  "pageTitle": "对战中心 · DUSKRAIN",
+  "metaDesc": "",
+  "readme": "DUSKRAIN · 网页战术对战 •  保留全部权利，未授予商业或非商业使用许可。 本仓库公开展示，下载链接及教程不构成授权。详见权利声明。 • Dust2 Web 是一款在浏览器中游玩的 5 对 5 第一人称对战游戏。从大厅加入现有房间，或自己选地图、画面模式和人机数量开一局。 • 进入游戏 · 用自己的电脑开服并邀请朋友 •   • 服务器托管 • Dust2 Web 的公开联机对局运行在 雨云云服务器（RainYun） 上。云服负责维持实时连接、管理房间，并处理回合、命中和人机逻辑。想为自己的游戏或 Web 项目搭建服务器，可以从这里了解雨云的云服务器产品。 • 通过我的邀请链接访问雨云 · 部署与本地验证 •  上面的雨云链接含邀请码 MjU3NjM= 。通过该链接注册并产生符合条件的消费后，项目作者可能获得推广奖励。优惠与适用条件以雨云页面显示为准。 • 联机大厅 • 游戏只加载所选地图的资源，开火、命中、经济和人机由房间服务器计算。所有地图上的公开对局合并为一份列表。每行显示地图、模式、房间码、真人昵称、人机数量和可加入人数。大厅可见时每 5 秒更新，支持手动刷新。高画质与高帧率玩家可以同房。仅供邀请的房间可通过房间码加入。 •   • 地图与画面 •  画面模式 可用地图   --- ---   高画质 炙热沙城 II、荒漠迷城、炼狱小镇   高帧率 上述三图，以及核子危机、远古遗迹、阿努比斯、死城之谜、列车停放站、殒命大厦  • 九张高帧率地图分别为墙板、金属、木料、灰泥、铺地和砌块调色。荒漠迷城用暖沙色墙面衬托灰色地坪，核子危机以冷灰蓝区分厂房与木箱。地图天空来自各自的原版材质，两种画面模式共用同一方向和曝光。桌面最高使用 4096 × 2048 的全景图，手机最高使用 2048 × 1024，每次只加载当前地图。 •   • 九张地图实拍 · 逐图天空对照 · 入口视角的 A、B 标牌 · 九图 Blender 工程 · 材质库与构建说明 • 对战与装备 • - 竞技爆破 采用 13 胜制，常规赛每 12 回合换边，12 比 12 进入加时。 团队"
+ },
+ {
+  "slug": "dwarfs-there-and-back-again",
+  "title": "Dwarfs There And Back Again",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Dwarfs There And Back Again",
+  "description": "A js13kGames entry, Dwarfs There And Back Again. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Dwarfs: There and Back Again - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "dwarfs2019 Dwarfs"
+ },
+ {
+  "slug": "elusion-rpg",
+  "title": "Elusion RPG",
+  "genre": "RPG",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "action rpg",
+   "pixel",
+   "co-op",
+   "godot"
+  ],
+  "pitch": "Fight through a pixel world alone or with a friend.",
+  "description": "A top-down pixel-art action RPG made in Godot 4. It plays solo or in co-op, and the server checks the game state rather than trusting the client.",
+  "pageTitle": "Elusion RPG: Free Top-Down Action RPG in Your Browser",
+  "metaDesc": "Elusion RPG is a free top-down pixel action RPG you play in your browser: four classes, seven elemental bosses, parties, fishing, cooking, pets and trading.",
+  "readme": "Elusion RPG • A top-down 2.5D action RPG built in Godot 4.7 with GDScript, backed by a Flask account service. Four playable classes, six enemy families in forty-three elemental variants, collectable combat pets, fishing and cooking with recipes, a smith who tempers gear, player-to-player trading over a taxed economy, other players drawn live wherever you are and fighting the same monsters, and a complete run from town to final boss. •   •  The boss telegraphs in red, then erupts. Two attack tracks run on separate timers and never sync, so the pattern you are dodging is emergent rather than authored — and each spike leads you by its own telegraph time, which means a volley deforms in flight instead of landing where you were.  • Built in the open, to learn from • Elusion is a labour of love and an educational showcase. I started it with no coding experience, and this repository is public o"
+ },
+ {
+  "slug": "emberwind",
+  "title": "Emberwind",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Emberwind - Fantasy game port of the indie platform game Emberwind",
+  "description": "Emberwind - Fantasy game port of the indie platform game Emberwind. Open source under BSD-3-Clause, with a browser build from its own repository.",
+  "pageTitle": "Emberwind",
+  "metaDesc": "",
+  "readme": "Readme • Emberwind HTML5 is a HTML5 port of the C++ implementation of Emberwind (\"lite\" version) by indie game developer TimeTrap AB •  License: New BSD  Source Code: https://github.com/operasoftware/Emberwind/blob/master/ • Install • Emberwind HTML5 runs on all the modern desktop browsers of 2011 as well as Opera Mobile, Safari for iOS and the Android browser. The game can be launched directly from the github pages. •"
+ },
+ {
+  "slug": "endless-death",
+  "title": "Endless Death",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Endless Death",
+  "description": "A js13kGames entry, Endless Death. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "ENDLESS DEATH - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "JS13K • 2022년 JS13K • Test Run •   • Build •   • Game Instruction • - WASD to move - use MOUSE to look around - SPACE KEY to toggle flash light - ZERO KEY to toggle sound"
+ },
+ {
+  "slug": "evozen",
+  "title": "EvoZen",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "基于 Evolve 重构的现代化增量进化策略游戏，支持单人及未来的多人在线文明发展。采用 Vue 3 + TS 重制引擎。",
+  "description": "基于 Evolve 重构的现代化增量进化策略游戏，支持单人及未来的多人在线文明发展。采用 Vue 3 + TS 重制引擎。. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "EvoZen",
+  "metaDesc": "",
+  "readme": "EvoZen • 基于开源增量进化游戏 Evolve 进行重构与复刻的项目。 • 原版 Evolve 是单机网页增量游戏，玩家从原始汤中的原生质出发，经历 RNA、DNA、物种选择、原始部落、科技发展、太空探索与多种重置路线。EvoZen 当前目标是用现代前端技术栈完成单机内容的逐步复刻与机制对齐；多人在线与云端能力仅作为远期方向。 • 当前状态 • EvoZen 已完成现代化架构和主要数据框架，早中期主循环可玩，后期内容正在逐步对齐原版。 • 与原版的主要差距 •  Evolve（原版） EvoZen 当前   ------ ------ ------   技术栈 原生 JS + jQuery Vue 3 + TypeScript + Vite   架构 全局状态与 UI 深度耦合 Monorepo + Pinia + 纯逻辑核心   内容覆盖 完整正式游戏 复刻开发中   UI 体验 完整成熟 核心可用，持续打磨   存档 本地存档 本地存档，云端同步为远期方向  • 快速开始 •   • 项目结构 •   • 许可证 • MPL-2.0（沿用原版 Evolve 许可证）"
+ },
+ {
+  "slug": "find-an-exit",
+  "title": "Find an Exit",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Find an Exit",
+  "description": "A js13kGames entry, Find an Exit. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Find an Exit - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Hide from the Rona First attempt at participating in js13kgames"
+ },
+ {
+  "slug": "forkbuild",
+  "title": "Forkbuild",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Remix anything. Own your work. Build in 3D, right in your browser. Snap bricks into houses, bridges and whole villages…",
+  "description": "Remix anything. Own your work. Build in 3D, right in your browser. Snap bricks into houses, bridges and whole villages…. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "ForkBuild: build in 3D, right in your browser",
+  "metaDesc": "ForkBuild is a free, open-source 3D building game in your browser. Snap bricks into houses and villages, remix other people",
+  "readme": "ForkBuild •  Build in 3D in your browser. Remix anything. Own your work.  •  Try it now : no account, no download. •   •  Build a little place. Anyone can remix it. Walk inside it with friends.  • ForkBuild is a 3D building game in the browser. You snap bricks into a house, a bridge or a whole village, publish it, and share a link. Anyone who opens it can make their own copy, credited to you, and build on it. Then you walk through what you made, together. • 1. Try it now opens a little house with no roof and a job in four steps:  a roof, a chimney, a path and a garden. 2. Publish is one sheet: your name, Others may remix it and Everyone  can find it , already chosen. 3. Walk inside it puts your avatar at its door in a shared World. 4. Its link opens on the build itself, with its family tree and one Edit a  Copy button for whoever opens it. • The three things every feature serves (docs/Pi"
+ },
+ {
+  "slug": "forsaken",
+  "title": "Forsaken",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Forsaken — a js13kGames 2017 game by @dbrad",
+  "description": "Forsaken — a js13kGames 2017 game by @dbrad. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Forsaken - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "js13k Competition 2017 This is David Brad's entry for the js13k competition for 2017 (http://js13kgames.com/)   • Notes about the project This game actually marks the first game I have made to completion since small projects back in college.  The addition of the 13kb limit helped me a lot by forcing me to write better / more concise code then I may have otherwise.  Overall I am very happy with the outcome and the learning that I have done during this past month. • Notes about the workflow for this project All of the code was written in TypeScript, and compiled to Javascript.  I use a gulp workflow to automatically minify the .html, .css, .js, and .png files; and then finally zip all of the resulting files together.  It would then give me a read out of how much of the 13k I had remaining in the console.  This workflow works great for keeping a close eye of the size of your final product a"
+ },
+ {
+  "slug": "galactic-communications-inc",
+  "title": "Galactic Communications Inc",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Galactic Communications Inc",
+  "description": "A js13kGames entry, Galactic Communications Inc. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Galactic Communications inc. - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "galcom Interstellar ISP simulator"
+ },
+ {
+  "slug": "galaxies",
+  "title": "Galaxies",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Galaxies",
+  "description": "A js13kGames entry, Galaxies. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Galaxies - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k-2021"
+ },
+ {
+  "slug": "gamedevjs-2026-machines",
+  "title": "gamedevjs 2026 machines",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Entry for Gamedev.js Jam 2026 Machines",
+  "description": "Entry for Gamedev.js Jam 2026 Machines. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Free Shooter Synthwave Music Pack by alkakrab",
+  "metaDesc": "",
+  "readme": "Gamedev.js Jam 2026 MACHINES •   • Entry for Gamedev.js Jam 2026 Machines  • https://itch.io/jam/gamedevjs-2026 • https://gamedevjs.com/competitions/gamedev-js-jam-2026-start-and-theme-announcement/ • --- • 🥤 Vending Machine Mayhem •  A high-octane Bullet Heaven survival game for Gamedev.js    •     •   • --- • 📋 Game Design Document • 1. Game Vision  Vending Machine Mayhem is a dynamic top-down arena shooter (survival) where the player must survive relentless waves of aggressive vending machines. The game focuses on high-octane chaos, quick reflexes, and the humorous concept of fighting back against \"unhealthy snacks.\" • 2. Core Loop  Defense: Navigate the open arena to dodge food-based projectiles.  Elimination: Destroy vending machines using coins (ranged) or a crowbar (melee).  Upgrade: Collect \"Sugar\" dropped by destroyed machines to buy upgrades between waves.  Progression: Survi"
+ },
+ {
+  "slug": "gameoff-2021",
+  "title": "GameOff 2021",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Source code of my Game Off 2021 Submission",
+  "description": "Source code of my Game Off 2021 Submission. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Apex Colony •  WARNING: THIS GAME NEED arongranberg's a pathfinding PACKAGE TO WORK.  • The Source code of my Game Off 2021 Submission, Apex Colony you could play it here. • An rogue-lite game where you control an lone ant that try to forming an super colony with the help various type of ant along the way. • Credits:  An thank to arongranberg's a path finding system. Get it here.  An thank to Raph Levien's Inconsolata font.  The rest of programming and art are made by me (Huntrt)  Sound - None"
+ },
+ {
+  "slug": "gear-of-war",
+  "title": "Gear of War",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Gear of War",
+  "description": "A js13kGames entry, Gear of War. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Gear Of War - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "aframe-gear-of-war Cover-based combat game for Gear VR (WebVR entry for js13KGames 2018 competition) •   • ------------ • 📲 VISIT THIS LINK to try the game 🔴🔴🔴🔫 • ------------ •  NOTE : The GIF is from the Desktop version that I will release when the competition ends as js13Games rules read: \"...sending the same game as independent submissions targeting different platforms (for example separate builds for desktop and mobile) is forbidden.\""
+ },
+ {
+  "slug": "godot-wild-jam-29",
+  "title": "godot wild jam 29",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Game for the Godot Wild Jame 29",
+  "description": "Game for the Godot Wild Jame 29. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Nomadyk - Godot Wild Jam 29 •   • Game by Mateus Carmo e Pedro Braz Leite • https://carmonosadame.itch.io/nomadyk"
+ },
+ {
+  "slug": "guess",
+  "title": "Andernator",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "guessing",
+   "bayes",
+   "questions",
+   "quiz"
+  ],
+  "pitch": "Let the machine read your mind and show its reasoning.",
+  "description": "An Akinator-style guessing game that shows the Bayesian reasoning behind each question it asks.",
+  "pageTitle": "Andernator - AI Mind Reader",
+  "metaDesc": "Andernator — AI-powered character guessing game with real-time reasoning",
+  "readme": "• 🔮 Andernator •  An AI-powered guessing game that reads your mind through strategic deduction.  •         • Think of a character. The AI asks strategic yes/no questions, uses Bayesian probability scoring and information gain optimization to narrow down the possibilities, then makes its guess — with full reasoning transparency showing you exactly how it thinks. •  Play Now →  •   • --- •           • Features • - Bayesian Deduction Engine — Probability scoring with information gain optimization picks the most strategic question every turn - Reasoning Transparency — See exactly why the AI asked each question and how your answers shift probabilities - Difficulty Selector — Easy (20q) / Medium (15q) / Hard (10q); selection persists across sessions via localStorage - Category Filters — 8 multi-select chips (Video Games, Movies, Anime, Comics, Books, Cartoons, TV Shows, Pop Culture) narrow th"
+ },
+ {
+  "slug": "hall-humanite",
+  "title": "Hall of Humanity",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "unity",
+   "jam",
+   "3d",
+   "story"
+  ],
+  "pitch": "Walk a jam game made for the Nuit de l'Info.",
+  "description": "A small Unity web game built for the Nuit de l'Info 2026 hackathon.",
+  "pageTitle": "Hall de l'Humanité",
+  "metaDesc": "2046. Tu te réveilles dans un musée inachevé, avec la Navigatrice Experte (Nav-E) pour seule compagnie. Un jeu de Sérénade Obscure, jouable dans le navigateur.",
+  "readme": "Défi CESI - Mascotte • Le jeu intègre une mascotte/assistant, nommé Nav-E.  Il s'agit évidemment d'une référence à la célèbre assistante Navi dans The Legend Of Zelda: Ocarina Of Time.  Nav-E est un robot chat, à priori elle est une Navigatrice Experte du musée, mais apparemment elle découvre en même temps que nous...  • Situations déclenchantes: - Trigger Volume \"Companion Zone\": Lorsque le joueur entre dans ce volume, Nav-E se dirige vers un point spécifique duquel elle se mettra à parler. Les controles du joueur sont bloqués. - Trigger Volume \"Dialogue Trigger\": Lorsque le joueur entre dans ce volume, Nav-E se met spontanément à penser ou dire le dialogue lié au volume. Ses pensées et paroles sont affichées au dessus de sa tête. - Trigger Event: Pour certaines actions, notamment tous les interactables, j'ai rajouté un système de souscriptions à un évenement, qui force Nav-E a dire (sa"
+ }
+]

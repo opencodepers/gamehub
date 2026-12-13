@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "luanti",
+  "pitch": "Dig stone and ore in a blocky world, craft tools and build with what you find. The Minetest Game world runs in the browser, and mods change the rules.",
+  "tags": ["voxel", "sandbox", "building", "mods"]
+ },
+ {
+  "slug": "pychess",
+  "pitch": "Play chess or a dozen variants such as Crazyhouse and Shogi against people, the computer or the built-in engines. Games can be live or by correspondence.",
+  "tags": ["chess", "variants", "multiplayer", "correspondence"]
+ },
+ {
+  "slug": "brogue",
+  "pitch": "Take one character down 26 randomly generated dungeon levels to fetch the Amulet of Yendor. There are no classes, so the items you find shape the run.",
+  "tags": ["roguelike", "dungeon", "permadeath", "turn-based"]
+ },
+ {
+  "slug": "openra",
+  "pitch": "Command Red Alert, Tiberian Dawn and Dune 2000 armies with modern controls. Gather ore, build a base and fight through the original missions in the browser.",
+  "tags": ["rts", "command and conquer", "retro", "military"]
+ },
+ {
+  "slug": "teeworlds",
+  "pitch": "Swing on a grappling hook and shoot in fast 2D deathmatches. Players connect straight to each other through the browser, and one of them hosts the match.",
+  "tags": ["2d", "multiplayer", "grappling hook", "shooter"]
+ },
+ {
+  "slug": "pk2",
+  "pitch": "Guide a chicken through cartoon levels, jumping on enemies and throwing eggs at them. A WebAssembly port of the Finnish freeware classic, with a level editor.",
+  "tags": ["platformer", "chicken", "level editor", "retro"]
+ },
+ {
+  "slug": "supertuxkart",
+  "pitch": "Race karts and tanks through cups against the computer or friends, with nitro boosts and drivers to unlock. The WebAssembly build starts from its own menu.",
+  "tags": ["kart racing", "3d", "multiplayer", "arcade"]
+ },
+ {
+  "slug": "cavestory",
+  "pitch": "Explore a cave, collect weapons and follow the story of the original indie platformer. NXEngine Evo runs the full game in the browser, with no download.",
+  "tags": ["platformer", "metroidvania", "story", "retro"]
+ },
+ {
+  "slug": "doom3",
+  "pitch": "Fight through the Doom 3 demo with the id Tech 4 engine rebuilt for the web. It is heavy, so the first load takes a while.",
+  "tags": ["fps", "horror", "3d", "id tech 4"]
+ },
+ {
+  "slug": "sauerbraten",
+  "pitch": "Fight five bots across 20 stock maps in a fast arena shooter, or join a server through a relay. The map editor ships with the game.",
+  "tags": ["fps", "arena", "multiplayer", "level editor"]
+ },
+ {
+  "slug": "wesnoth",
+  "pitch": "Fight turn-based hex battles with fantasy armies and units that gain levels between scenarios. Play the campaigns alone or against other players.",
+  "tags": ["turn based", "fantasy", "hex", "campaign"]
+ },
+ {
+  "slug": "widelands",
+  "pitch": "Settle a frontier, cut wood, mine ore and keep every building supplied with workers and goods. A real-time strategy game inspired by Settlers II.",
+  "tags": ["rts", "economy", "settlers", "campaign"]
+ },
+ {
+  "slug": "supertux",
+  "pitch": "Run and jump through ice worlds as Tux to rescue Penny from Nolok, jumping on enemies and grabbing power-ups. The official site plays it in the browser.",
+  "tags": ["platformer", "penguin", "jump and run", "family"]
+ },
+ {
+  "slug": "jazz2",
+  "pitch": "Run, jump and shoot through the levels of Jazz Jackrabbit 2 as a green rabbit with a big gun. The open-source engine plays the game in the browser.",
+  "tags": ["platformer", "run and gun", "90s", "multiplayer"]
+ },
+ {
+  "slug": "zangband",
+  "pitch": "Cross a wilderness, visit towns and take on chaos patrons and monsters out of Amber and Lovecraft. A rebuilt Angband variant, played in one browser tab.",
+  "tags": ["roguelike", "dungeon", "variant", "permadeath"]
+ },
+ {
+  "slug": "freeciv",
+  "pitch": "Found cities, collect resources and build an empire from ancient times to space. Play alone against the computer or with other people, in 2D or WebGL.",
+  "tags": ["4x", "civilization", "turn based", "empire"]
+ },
+ {
+  "slug": "quake",
+  "pitch": "Play Quake deathmatch with bots on the shareware maps, with software or WebGL rendering. The port runs the whole game in the browser, with no install.",
+  "tags": ["fps", "deathmatch", "classic", "id software"]
+ },
+ {
+  "slug": "wolf3d",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "angband",
+  "pitch": "Take a character into the dungeon, fight Tolkien-inspired monsters and map it in text characters. Angband Live runs the game in the browser.",
+  "tags": ["roguelike", "dungeon", "tolkien", "permadeath"]
+ },
+ {
+  "slug": "nethack",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "aelbahkat-the-lost-islands",
+  "pitch": "Explore a randomly generated island, lift the fog of war and trade with the people you meet. Shrines and moon gates help you cross the map.",
+  "description": "A retro exploration game made for js13kGames 2017. The island comes from a weighted Voronoi diagram, and you uncover it as you walk, trading at settlements and using moon gates to travel.",
+  "tags": ["exploration", "procedural", "trading", "retro"]
+ },
+ {
+  "slug": "age-of-ai",
+  "pitch": "Gather resources, build a base and advance through the ages in a browser RTS against other players. The whole game runs in English, Portuguese or Spanish.",
+  "tags": ["rts", "multiplayer", "base building", "isometric"]
+ },
+ {
+  "slug": "agent-8-ball",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "ai-death-game",
+  "pitch": "Watch five AI agents debate, betray and vote each other out, then step in as game master to push the story. You bring your own Gemini key.",
+  "tags": ["ai", "simulation", "debate", "text"]
+ },
+ {
+  "slug": "almojarife-game",
+  "pitch": "Found a merchant house, buy goods and sail between Iberian and North African ports to sell at a profit. Manage ships, crews and automatic routes.",
+  "tags": ["trading", "sailing", "history", "economy"]
+ }
+]

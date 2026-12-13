@@ -1,0 +1,628 @@
+[
+ {
+  "slug": "chicken-on-a-line",
+  "title": "Chicken On A Line",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Chicken on a Line — a js13kGames 2018 game by @hemartin.",
+  "description": "Chicken On A Line is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Chicken on a Line - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Chicken on a Line, a 2018 JS13k game • Chicken on a Line is a JavaScript game that runs in the browser. You can play it here. • Game Description Keep the chicken from falling off the line. Swipe the end of the line to balance the chicken. Click to jump over nasty bugs that want to push you off. Get 2000 points to win! •   • About This game is an entry to the 2018 Js13kGames competition. For this, the game must be zipped into a zip file that is 13 kilobytes or less. The size of the zip file is currently 9.0kB, including the favicon gif image. • The underlying physics engine is physicsplain, a simple 2D physics library written in JavaScript. • Acknowledgments - Colors from Paletton"
+ },
+ {
+  "slug": "classic-pool-game",
+  "title": "Classic Pool",
+  "genre": "Simulation",
+  "players": "both",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "pool",
+   "billiards",
+   "physics",
+   "sport"
+  ],
+  "pitch": "Pot the balls in a game of eight-ball.",
+  "description": "An eight-ball pool game written in JavaScript. Aim with the cue, set the power and clear your group before the black.",
+  "pageTitle": "Classic Pool Game",
+  "metaDesc": "",
+  "readme": "Classic-Pool-Game   © Chen Shmilovich - 2018.    •   •  A Typescript remake is now available here.   Same functionality with better and more readable code.  •   • Hello everyone!  The presented code is my first shot at building a javascript game.  It is a classic 8-ball pool game. You can choose to play against a friend, or against an AI, with various difficulty levels. • Have fun, and good luck! •  Keys:   'W' : Increase shot power.   'S' : Decrease shot power.   'Esc' : Return to main menu.  •  Mouse:   Left click : shoot.   Aim by moving the mouse.  •  Demo:  https://henshmi.github.io/Classic-Pool-Game/ •  Screenshots:    •  Credits:   Building JavaScript Games by Arjan Egges (Apress, 2014):   https://github.com/apress/building-javascript-games    LAB.js :   https://github.com/getify/LABjs    Music :   Bossa Antigua Kevin MacLeod (incompetech.com)   Licensed under Creative Commons: By"
+ },
+ {
+  "slug": "dude-sidescroll",
+  "title": "Dude's Quest",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "side-scroller",
+   "adventure",
+   "action",
+   "itch"
+  ],
+  "pitch": "Run, jump and fight through a side-scrolling adventure.",
+  "description": "A side-scrolling action adventure about a dude on a quest.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Dude's Quest       •       • Play!  (not fully supported on Edge)  • A side-scrolling adventure game, featuring Dude, from Adventures of Dude in the Top-Down world. • Embrace this quest to save the princess \"Princess\" and bring peace once again to the kingdom!  Deal with evil little goblins and cool puzzles arround the forrest in order to find the kidnapped beauty and face the Master Evil Goblin! (and maybe more)  •  this game is a just a demo (full game in development) • Running the game   • Building the game   • About This game was created using Phaser 2 and written in TypeScript as a way for me to learn both. • Art Jesse M - Jungle Pack  La Red Games - Gems / Coins Free • Consider giving me a cup of coffee if you enjoyed the game ☕️😌"
+ },
+ {
+  "slug": "exo",
+  "title": "Exo",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Exo — a js13kGames 2018 game by @JackOatley & @scorp200.",
+  "description": "Exo is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Exo - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "td13k Tower Defense under 13kb when minified and zipped for http://js13kgames.com • follow us on twitter for updates on Exo: • https://twitter.com/ai Doge • https://twitter.com/f oatley"
+ },
+ {
+  "slug": "js13kgames2018stormofchaos",
+  "title": "Storm of Chaos",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2018,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "turn based",
+   "fantasy",
+   "js13k",
+   "story"
+  ],
+  "pitch": "Fight turn by turn through a chaos court.",
+  "description": "A turn-based role-playing game for js13kGames 2018, based on the Courts of Chaos from Roger Zelazny's books.",
+  "pageTitle": "Storm Of The Chaos Bane - FoumartGames",
+  "metaDesc": "Adventure role playing game.",
+  "readme": "StormingChaos • Storm. Thunder.. when you hear it you know your internet connection can go off. So here is a game you can play even when you are disconnected, but remember to share your hi-score when you go online again ! Submission in JS13k Games 2018 with theme: OFFLINE  • Trivia: This game is based on the Courts Of Chaos novel by Roger Zelazny - the fifth book from the Chronicles of Amber and the last one with Corwin as the main protagonist. You will be playing as prince Corwin of Amber on his journey to the end of the world. One of the many special things in this multiverse is that characters can connect and talk from distance, even teleport themselves using magical Tarot cards (Trumps) - the only time when it's not possible is covered in this chapter when the primal Pattern of Order in the heart of Amber is being recreated by Corwin's father Oberon. This process produces a wave of c"
+ },
+ {
+  "slug": "labyrinth",
+  "title": "Labyrinth",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "melonjs",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Labyrinth survival - a melonJS game",
+  "description": "Labyrinth survival - a melonJS game. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Labyrinth survival - a melonJS game",
+  "metaDesc": "melonJS homepage",
+  "readme": "Labyrinth survival - a melonJS game ------------------------------------------------------------------------------- •   •  Demo link: https://codekonami.github.io/labyrinth/ • Want to contribute? • To build, be sure you have node installed. You will also need grunt •  git clone https://github.com/codeKonami/labyrinth • Then in the cloned directory, simply run: •  npm install • Running the game: •  grunt serve • And you will have the game running on http://localhost:8000 • Building Release Versions • To build: •  grunt • This will create a build directory containing the files that can be uploaded to a server, or packaged into a mobile app. • You can test the release version like this •  cd build  python -m SimpleHTTPServer • And you will have the game running on http://localhost:8000 • ------------------------------------------------------------------------------- Copyright (C) 2016 Thoma"
+ },
+ {
+  "slug": "littlejsworld",
+  "title": "Little JS World",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "javascript",
+   "small",
+   "retro",
+   "world"
+  ],
+  "pitch": "A small world made in plain JavaScript.",
+  "description": "A simple game written in pure JavaScript with no framework. Small, quick and made to be read as much as played.",
+  "pageTitle": "LittleJs",
+  "metaDesc": "",
+  "readme": "Little JS World A simple game made in JavaScript and HTML 5 Canvas • play at: littlejsworld • About This game was made entirely from scratch as a way for me to learn JavaScript (you'll notice I didn't use prototypes, nor class sugar syntax, that's because I didn't even know how to properly implement objects in js back when I made this project, so please don't take this implementation as an example on how to properly implement a game in js).  • Your goal is to reach the blue square and avoiding the red squares, using the arrows on your keyboard.  Theres also some motivational sentences to help you through it :) • Have fun!"
+ },
+ {
+  "slug": "risky-nav",
+  "title": "Risky Nav",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Risky Nav — a js13kGames 2018 game by @sebadorn.",
+  "description": "Risky Nav is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Risky Nav - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Risky Nav • Entry for the js13k competition of 2018.  Theme: Offline  • Description • They are out there. Roaming through the forest, searching for prey. They can feel the flow of networks. Go online to use the navigation and you shine like a beacon in the dark. But how else can you find the safety of the hidden bunker? • Navigate with the arrow keys. • Toggle navigation with [o]. • Start game with [s]. • GitHub • https://github.com/sebadorn/js13k-2018-offline • 3rd party libraries •  Kontra.js – Core + Game Loop"
+ },
+ {
+  "slug": "secret-republic-browser-based-cyber-security-rpg-v3",
+  "title": "Secret Republic",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "hacking",
+   "cyber",
+   "rpg",
+   "simulation"
+  ],
+  "pitch": "Run hacking jobs and build a reputation in a cyber-security RPG.",
+  "description": "A browser role-playing game about hacking, with jobs, tools and progress to unlock.",
+  "pageTitle": "Secret Republic V3: Open Source Browser-Based Cyber Security RPG",
+  "metaDesc": "Secret Republic V3 is a free, open source browser-based cyber security RPG with terminal-style missions, servers, organizations, wars and a world map. Self-host it with PHP 8.5 and MySQL or SQLite.",
+  "readme": "Secret Republic V3: Browser-Based Cyber Security RPG •           •   •  Secret Republic V3 is an open source, post-apocalyptic cyber security RPG for the browser. Players break into servers from a terminal, build and upgrade their own machines, join organizations, wage wars over zones of the Grid and compete in weekly hackdowns. An admin panel and mission designer are included. •  📖 Documentation: https://nenuadrian.github.io/secret-republic-browser-based-cyber-security-rpg-v3/  • Features • - Terminal missions with SSH, SMTP, SQL and HTTP services, cracking, bouncing and DDoS, plus a full mission designer  - Servers with upgradable hardware and software, mining Data Points  - Skills, abilities , an 18-step tutorial , rewards, jobs and training - Organizations, wars, the Grid (6 zones of nodes), attacks and the hackdown competition - Community : forums, blogs, messaging, friends and ran"
+ },
+ {
+  "slug": "service-provider",
+  "title": "Service Provider",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Service Provider — a js13kGames 2018 game by @kamsac.",
+  "description": "Service Provider is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Service Provider - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13k-2018 - Service Provider • This is a game made for js13k 2018 gamejam. The theme is offline . • It's my first participation in any gamejam. • Big thanks to zio! • Big thanks to Jacek \"zio\" Chełchowski ! He created music, sounds and sprites for me to use in my game. Not only he made my game look way better than I could, but also boosted my morale a lot while I was finishing my game in hurry in last 3 days. I wish I had more time to implement them in better and prettier way, though. •"
+ },
+ {
+  "slug": "spaceducts",
+  "title": "Spaceducts",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "SpaceDucts!",
+  "description": "Spaceducts is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "SpaceDucts! - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "A-Frame Project • Built with A-Frame, a web framework for building virtual reality experiences. Make WebVR with HTML and Entity-Component. Works on Vive, Rift, desktop, mobile platforms. • Click and drag on desktop. Open it on a smartphone and use the device motion sensors. Or plug in a VR headset!"
+ },
+ {
+  "slug": "star-battle",
+  "title": "Star Battle",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "shooter",
+   "canvas",
+   "arcade"
+  ],
+  "pitch": "Shoot waves of enemy ships and stay alive.",
+  "description": "A spaceship shooter written in JavaScript ES6 and drawn on a canvas. Clear the waves and keep your ship in one piece.",
+  "pageTitle": "Star Battle",
+  "metaDesc": "",
+  "readme": "English 简体中文 Russian    •   •  A spaceship shooting game developed using JavaScript ES6, Canvas.    Topics in the 2017 Abu Dhabi World Skills Competition. • Demo Preview • Online view：link • Game Rules • 1. Press W 、 A 、 S 、 D control spacecraft，Press Space fire. 2. The initial fuel value is 15. Decrement by 1 point per second. When the fuel value is 0, the game is over. 3. The fuel bottle that touches it can be increased by 15 points and the maximum value is 30 points. 4. Hit the enemy spacecraft to increase by 5 points. The planet needs to hit twice, increasing by 10 points. Hit the friend to deduct 10 points. 5. Collision enemy loses 15 points of fuel, and the friendly party deducts 10 points. 6. Game allows negative points. 7. Press P Pause game. Press M mute。 • Author •  Blog · GitHub @gd4Ark • Conclusion • If you think my project is good👏 . Give a Star⭐ encouragement."
+ },
+ {
+  "slug": "super-section",
+  "title": "Super Section",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Super++ Section — a js13kGames 2018 game by @Remgrandt.",
+  "description": "Super Section is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Super++ Section - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "• Entry for the 2018 js13kgames competion. • Description How long can you survive in this tube shooter when your weapons are offline? • Super++ Section is an incremental tube shooter inspired by Super Hexagon and Internal Section. You fly a ship towards a never-ending horizon, constantly dodging obstacles in your path. Each run earns you points, which can be spent to buy upgrades. • Controls Gamepad is the preferred control scheme. Just point your joystick where you want to go, and your ship will take the shortest path to get there. You can also try to lead the joystick a little ahead of ship for fine control. • If using keyboard, press [a] to move clockwise, and [d] to move counterclockwise. •"
+ },
+ {
+  "slug": "system-crawler",
+  "title": "System Crawler",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "System Crawler — a js13kGames 2018 game by @jubelcassio.",
+  "description": "System Crawler is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "System Crawler - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13kGames-Entry My entry for the js13kGames competition. • This game is a roguelike dungeon crawler. • Crawl through the network while enemies try to shutdown your connection. Use the arrow keys to move the character. Press the Escape key to set focus on the terminal input. Type in the 'help' command to list all available commands. Use the 'install' and 'uninstall' command to equip or unequip programs. With scripts, type in the name of the script to execute its effect.  'Version' is the level of your character. You may increase it by defeating enemies.  'Latency' is your hp, do not let it reach 400!"
+ },
+ {
+  "slug": "ultimatewarfare",
+  "title": "Ultimate Warfare",
+  "genre": "Strategy",
+  "players": "multi",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "multiplayer",
+   "persistent",
+   "units",
+   "browser"
+  ],
+  "pitch": "A long-running browser strategy game with real players.",
+  "description": "Build units, take regions and fight other players in a persistent map. A classic PHP and MySQL strategy game, still online and open source.",
+  "pageTitle": "Ultimate Warfare - Free multiplayer strategy game",
+  "metaDesc": "Ultimate Warfare is a free browser based multiplayer strategy game with over 2000 registered accounts. Join the battle and compete with thousands of others for world domination!",
+  "readme": "Ultimate Warfare ================ •   •     •  Note: Ultimate Warfare is still in development. Some features of the game have not been implemented yet.  • Introduction • Ultimate Warfare is a free and open-source online multiplayer browser based strategy game where you compete with thousands of others for world domination. • Grow powerful and nuke your enemies! Send sniper teams or special forces demolitions teams to wreak havoc! Watch your enemy with spy satellites and send a squadron of stealth bombers to knock out his key infrastructure! AND MUCH MORE! • Ultimate Warfare is written in PHP on the Symfony framework. • History • I'm Frank Schreuder, a Software Engineer, Web and Game Developer and enjoy working on my own projects. • I started programming at around 2005. Ultimate Warfare was one of my first projects. I started working on Ultimate Warfare after years of playing Imperial Con"
+ },
+ {
+  "slug": "you-have-to-get-off-line",
+  "title": "You Have To Get Off Line",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "You have to get off line — a js13kGames 2018 game by @mvasilkov.",
+  "description": "You Have To Get Off Line is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "You have to get off line - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "You have to get off line • A video game for the js13kGames competition, written in TypeScript. •  \"You have to get off line\" is a game about walking a fine line, about four pixels thick, between lasers and more lasers.    Follow the story line to its conclusion through obstacles, of which there are many, to get off line, and into a vast directionless yonder (sold separately).    Controls: press Spacebar a lot. On a phone, tap on the screen instead. • Credits • Sound design inherited from my js13kGames–2016 game, [Couch 2048][1]. Shoutouts to Marcus Geelnard, Jack Rugile, and Markus Neubrand!"
+ },
+ {
+  "slug": "battle-city",
+  "title": "Battle City",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "tanks",
+   "retro",
+   "remake",
+   "arcade"
+  ],
+  "pitch": "Defend your base from waves of tanks.",
+  "description": "A remake of the NES tank game, built with React. Drive a tank, break brick walls and stop the enemy from reaching your base.",
+  "pageTitle": "Battle City",
+  "metaDesc": "",
+  "readme": "坦克大战复刻版（Battle City Remake） • 经典坦克大战的网页复刻，支持单人、双人、局域网联机、关卡编辑和 AI 托管。 • 在线游玩：https://battle-city.js.org • - 0.4.0 的设计与实现：resources/introduction.md - 0.3 版本的开发介绍：知乎专栏 • 如果游戏过程中发现任何 BUG 的话，欢迎提 issue。 • 命令行一键启动 • 需要 Node.js 18 及以上： •   • 启动后按 Enter 在浏览器中打开，Ctrl+C 退出。默认端口 8080，被占用时依次往后找。 • 本地开发 •   • 开发进度 •  Milestone 0.4.0（2026-09-28）  • 在 Claude Opus 5.5 的帮助下全面重写： • - [x] 技术栈：TypeScript + Vite 6 + React 19 + PixiJS v8 + zustand；战场用 PixiJS 绘制，界面用 React + SVG；游戏逻辑为 60Hz 定步引擎，与渲染分离 - [x] 坦克数值、bot 出生规则对齐 NES 原版；玩家坦克在冰面上会滑行 - [x] 更合理的电脑玩家：进攻老鹰时按需打砖开路，开局多游荡、越往后越凶，偶尔转身打侧面的玩家 - [x] 玩家托管：一段时间不操作后由 AI 接管（Options 里可关闭）；双人托管分工配合、躲子弹、守老鹰 - [x] 局域网联机： battle-city host 启动大厅，同一网络里的两人创建或加入房间对战 - [x] 全键盘操作：标题页、选关、关卡列表、编辑器、画廊和弹窗；Options 页可改键位；Esc 暂停菜单 - [x] 界面细节：GAME OVER / 通关页展示分数与最高分，双人模式借命提示，页面背景跟随系统亮色 / 暗色主题 - [x] 无头试打（arena）与对局快照测试，调 AI 时用数据对比 - [x] npm 包与命令行一键启动 •    Milestone 0.3（2018-11-03）  • - [x] 性"
+ },
+ {
+  "slug": "forgotten-island",
+  "title": "Forgotten Island",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "island",
+   "exploration",
+   "story",
+   "js13k"
+  ],
+  "pitch": "Wash up on an island and work out why you are there.",
+  "description": "A js13k 2017 entry with a small island to explore and a mystery to close. Short, atmospheric and made in thirteen kilobytes.",
+  "pageTitle": "Forgotten Island - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "ForgottenIsland-13kgame Game made for js13kGames competition 2017."
+ },
+ {
+  "slug": "lost-in-cyberspace",
+  "title": "Lost In Cyberspace",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Lost in CYBERSPACE — a js13kGames 2017 game by @Calanthe & @bartaz.",
+  "description": "Lost In Cyberspace is an action entry from js13kGames 2017. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Lost in CYBERSPACE - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Lost in CYBERSPACE ==================== •  Lost in CYBERSPACE is a cooperative game designed for 2 players, each playing on a separate device. The only connection you need between each other is your voice. You can be in the same room or on the other part of the world, as long as you can hear each other. • One player takes a role of a HACKER lost in the CYBERSPACE maze of a corporate network. They need to move around CYBERSPACE , read the access codes to NAVIGATOR and find the TARGET node to hack it. But beware! Hacking wrong nodes will make you easier to locate and you will be lost in CYBERSPACE when the time runs out! • The other player takes a role of a NAVIGATOR who uses a terminal to decode the access codes they got from HACKER , read the map of CYBERSPACE and help HACKER find the way to the TARGET node. • This game is made for the js13kgames 2017 competition. • Authors • Bartek Szop"
+ },
+ {
+  "slug": "lost-in-metaverse",
+  "title": "Lost in Metaverse",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "abstract",
+   "3d",
+   "exploration",
+   "js13k"
+  ],
+  "pitch": "Get lost in a world made of geometry.",
+  "description": "A js13k 2017 entry about finding your way out of a strange digital space. Small, abstract and built around a single idea.",
+  "pageTitle": "Lost in Metaverse - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Lost in Metaverse An submission for @js13kGames A-Frame category. (Js13kGames is a JavaScript coding competition for HTML5 Game Developers. The fun part of the compo is the file size limit set to 13 kilobytes.)  •  Live Demo"
+ },
+ {
+  "slug": "lost-luggage",
+  "title": "Lost Luggage",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Lost Luggage — a js13kGames 2017 game by @jakubsikora.",
+  "description": "Lost Luggage is an action entry from js13kGames 2017. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Lost Luggage - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Lost luggage •   • It's a usual day at a busy airport. Your job is to make sure that no luggages gets lost. More and more passengers arrive as the levels increase. •   • Special thanks: Manos and Matt for helping with spritesheets."
+ },
+ {
+  "slug": "lost-time",
+  "title": "Lost Time",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Lost Time — a js13kGames 2017 game by @Dachande663.",
+  "description": "Lost Time is an action entry from js13kGames 2017. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Lost Time - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Lost Time • This is my entry to the 2017 JS13K competition. It's a Choose Your Own Adventure (CYOA) game written in less than 13 KB. It's also my first game and first canvas app. • Play It Online •   • Overview • JS13K is a competition to produce a game for a given theme within 13 kilobytes. The topic this year was \"lost\". • This is my first proper game, my first proper use of canvas, and my first attempt at interactive fiction. By day I write code for infrastructure and application back-ends and by night I write speculative fiction, so this was something completely out of my comfort zone. The game itself is a classic Choose Your Own Adventure story, with the player able to pick responses and change the outcome. • Breakdown • The game is written in plain, vanilla JavaScript using Canvas. It should run on any modern browser, desktop or mobile. • There are two parts to the game: • 1. A ren"
+ },
+ {
+  "slug": "save-the-lost-friend",
+  "title": "Save The Lost Friend",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Save the Lost Friend — a js13kGames 2017 game by @rskgames & Arthi Venkataraman.",
+  "description": "Save The Lost Friend is an action entry from js13kGames 2017. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Save the Lost Friend - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Save-the-lost-friend A game made for JS13k 2017 competition by @higherordergame and @rskgames. • Base code The code from chapter 15 of the book Eloquent JavaScript 2nd edition written by Marijn Haverbeke (http://eloquentjavascript.net/15 game.html) is used as the base code. • Game features 1. Randomized level generation 2. 2d Platformer and 2d top down levels present. Total 5 levels. 3. Dialog with the NPC players 4. Art assets generation in code • Game story The player starts the game in a shark infested large water body. The first goal is to understand who the player is and what is the players mission. • Standing at one place can risk an attack by sharks. There are many islands scattered across the water body. The player needs to explore and go to the different islands. There are various guardians across the islands. The player needs to talk to the guardian to understand the mission as"
+ },
+ {
+  "slug": "search-of-sounds",
+  "title": "Search Of Sounds",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Search of Sounds — a js13kGames 2017 game by @ViLPy.",
+  "description": "Search Of Sounds is an action entry from js13kGames 2017. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Search of Sounds - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Search Of Sounds • Entry for JS13k 2017 contest. Theme: Lost  • Play online • There are nine research stations in this part of ocean which are located within sectors with unique electromagnetic fluctuations. • You must stabilize energy levels of their cores by repeating specific code message. When stabilized - all three cores will be activated. Code size will grow on each new island.  • Stations will send distress signal when overloaded, so you need to find it by navigating your ship towards signal source. When ship is positioned correctly sound volume will increase.  • Controls Arrow keys to navigate and [A] to interact • Quality Please restart game if quality settings was changed in order to apply - High - normal resolution, antialias - Mid - normal resolution, no antialias, reduced amount of objects - Low - halved resolution, no antialias, even more reduced amount of objects • Known i"
+ },
+ {
+  "slug": "searchx",
+  "title": "Search X",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "3d",
+   "html5",
+   "small",
+   "browser"
+  ],
+  "pitch": "A small 3D game that runs in the browser.",
+  "description": "An HTML5 3D game with a start screen and a small scene to move around in.",
+  "pageTitle": "Search X",
+  "metaDesc": "html5小游戏，使用threejs框架",
+  "readme": "SearchX 使用 three.js 框架写的一款3D 小游戏 • 游戏玩法：找出表面文字和其它的不同的那个立方体 • 游戏截图： •"
+ },
+ {
+  "slug": "soldier-run",
+  "title": "Soldier Run",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "platformer"
+  ],
+  "pitch": "Soldier run — a js13kGames 2017 game by @iGitScor.",
+  "description": "Soldier Run is a platformer entry from js13kGames 2017. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Soldier run - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "JS13k contest - edition 2017 •  An Arcade/SHMUP game where the player must survive by hide itself in his own color! • Commands • ~~~  git clone git@github.com:iGitScor/js13k-2017.git  npm install  npm start ~~~"
+ },
+ {
+  "slug": "truly-kryptic",
+  "title": "Truly Kryptic",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "word",
+   "puzzle",
+   "brain",
+   "browser"
+  ],
+  "pitch": "Solve a word puzzle in the browser.",
+  "description": "A small word puzzle game that runs on its own site. Read the clue, work out the answer and move on.",
+  "pageTitle": "Truly Kryptic",
+  "metaDesc": "Solve each level by finding the secret word (or phrase). Only a few will complete the game and have their names featured in the hall of fame.",
+  "readme": "Truly Kryptic • A competitive puzzle game with a ranking system.  •  Environment Deployed To Branch Build Status   - - - -   Production Main   Development Stable"
+ },
+ {
+  "slug": "where-were-going-we-do-need-roads",
+  "title": "Where Were Going We Do Need Roads",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Where We're Going, We Do Need Roads — a js13kGames 2017 game by @mvasilkov.",
+  "description": "Where Were Going We Do Need Roads is an action entry from js13kGames 2017. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Where We&#39;re Going, We Do Need Roads - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Where We're Going, We Do Need Roads # • A video game for the js13kGames competition, written by [Mark Vasilkov][0] in TypeScript. • Compatibility ## • Any modern browser should work. Even MS Edge. Especially MS Edge.  • On Android, use Add to Home screen for best results. • Credits ## • Inspired by the work of [@abagames][1], the man, the legend. • Sound design inherited from my last year's game, [Couch 2048][2]. Shoutouts to Marcus Geelnard, Jack Rugile, and Markus Neubrand! • Graphic design somewhat inspired by Blaster Master and Super Mario World."
+ },
+ {
+  "slug": "bomberman-js",
+  "title": "Bomberman JS",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "bomberman",
+   "arcade",
+   "remake",
+   "phaser"
+  ],
+  "pitch": "Place bombs, clear blocks and avoid your own blast.",
+  "description": "A browser remake of the NES Bomberman made with Phaser.",
+  "pageTitle": "Bomberman (NES)",
+  "metaDesc": "",
+  "readme": "• Bomberman JS • A small simulator about the popular game Bomberman (NES), this little game was born as an inspiration to learn about the awesome universe of the Web Game Development using Phaser 3. • Technologies :fire: • - It's a new version migrated to the modern Phaser 3 - Vite - as a template - TypeScript - to improve the development experience • Run it! :rocket: • From the root folder of the project you can fallow these commands: • - First of all, install all dependencies: •   • - Run the development server: •   • Other commands: • - Make a build ready for deploy: •   • - Preview your build: •   • Controls :video game: • - Direction Keys: Move the player - X Key: Put an bomb - Space Bar: Exploit an bomb - S Key: Save the game • Demo :sunglasses: • - Simple demostration in YouTube - Or play it just right here! • References :books: • - Phaser Vite Template - Phaser 3 Games Demo - Til"
+ },
+ {
+  "slug": "complicit",
+  "title": "Complicit",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "Unlicense",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Complicit — a js13kGames 2016 game by @ElementalSystems.",
+  "description": "Complicit is an action entry from js13kGames 2016. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Complicit - js13kGames 2016",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "js13k-glitch",
+  "title": "Glitchformer",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "glitch",
+   "jam",
+   "small"
+  ],
+  "pitch": "A 2016 jam game that glitches as you play.",
+  "description": "A js13kGames 2016 entry built to the thirteen kilobyte limit, played in the browser.",
+  "pageTitle": "Glitchformer | js13kGames 2016",
+  "metaDesc": "",
+  "readme": "js13k-glitch JS13K 2016 - Glitch • Glitchformer • Traverse 20 increasingly challenging rooms and claim your reward. Collect the blaster and glitch power-ups to help you."
+ },
+ {
+  "slug": "opendominion",
+  "title": "OpenDominion",
+  "genre": "Strategy",
+  "players": "multi",
+  "year": 2016,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "multiplayer",
+   "fantasy",
+   "round based",
+   "browser"
+  ],
+  "pitch": "A round-based fantasy domination game.",
+  "description": "Pick a race, build a dominion and raid your neighbours in a round that lasts a few weeks. A browser strategy game with no downloads.",
+  "pageTitle": "OpenDominion - A Free Online Strategy Game",
+  "metaDesc": "OpenDominion is a free online text-based multiplayer strategy game in a medieval fantasy setting.",
+  "readme": "•                   •  Note: OpenDominion is still in development. Some features of the game have not been implemented yet.  • Introduction • OpenDominion is a free and open-source clone of Dominion, an online text-based and persistent browser-based (PBBG) fantasy war game. OpenDominion is written in PHP on the Laravel framework. • The original Dominion, now defunct, was a game from Kamikaze Games which ran from about 2000 to 2012 until stopping indefinitely. • Original intro text: [\\[1\\]](#notes-1)  •  You have reached the online game Dominion. What is Dominion? It's a TOTALLY FREE online fantasy war game. You take control of a plot of land in a realm consisting of a group of other players. With your dominion and allied players, you combat the forces of good or evil using military, magic, or espionage. The goal? To finish at the top of the heap. To make your dominion and your realm the "
+ },
+ {
+  "slug": "unangband",
+  "title": "Unangband",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "roguelike",
+   "angband",
+   "dungeon",
+   "classic"
+  ],
+  "pitch": "Play an Angband variant in the browser with a full dungeon.",
+  "description": "A roguelike started by Andrew Doull as a variant of Angband, built to the web with the original depth and item rules.",
+  "pageTitle": "Unangband | A roguelike originally created (and developed until version 0.6.4c) by Andrew Doull.",
+  "metaDesc": "A roguelike originally created (and developed until version 0.6.4c) by Andrew Doull.",
+  "readme": ""
+ }
+]

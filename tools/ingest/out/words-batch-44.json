@@ -1,0 +1,644 @@
+[
+ {
+  "slug": "inside-cat",
+  "title": "Inside Cat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Inside Cat — a js13kGames 2025 game by @randytayler",
+  "description": "Inside Cat — a js13kGames 2025 game by @randytayler. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "Inside Cat - js13kGames 2025",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "kulon",
+  "title": "Kulon",
+  "genre": "RPG",
+  "players": "multi",
+  "year": 2025,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "pixel",
+   "survival",
+   "puzzle",
+   "multiplayer"
+  ],
+  "pitch": "Survive a pixel world built from puzzle rooms and other players.",
+  "description": "A 2D pixel survival puzzle RPG written in TypeScript, played with others in the browser.",
+  "pageTitle": "Kulon",
+  "metaDesc": "Multiplayer Survival Puzzle RPG. Play with friends!",
+  "readme": "KULON • - Live Demo: Kulon • INITIAL ASSETS Ukuran asset gambar dan audio terlalu besar, bisa download manual lewat link eksternal berikut: - Download Via Google Drive • Extract folder assets , audio , dan images dari yang sudah didownload tersebut ke folder ./public  Visual struktur folder asset:   • INSTALL Via Fork/Clone Instal semua dependencies pake npm    Via Download 1. Extract dan masuk ke folder kulon-main  2. Buka terminal dan arahkan ke folder kulon-main  3. Instal semua dependencies pake npm    • CONFIG: .ENV 1. Copy file .env.example ke .env  2. Edit file .env sesuai kebutuhan • CONFIG: PEER Edit src/config/peer.json dengan kebutuhan konfigurasi RTCConfiguration yang kamu mau. Biarin tetep null kalo ga mau pake konfigurasi tambahan  contoh: src/config/peer.example.json  • CONFIG: DISCORD WEBHOOK Edit src/config/discord.json , harap bijak kalo mau pake, khusus mode developmen"
+ },
+ {
+  "slug": "kuro-neko-market",
+  "title": "Kuro Neko Market",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Kuro Neko Market — a js13kGames 2025 game by @fedetibaldo",
+  "description": "Kuro Neko Market — a js13kGames 2025 game by @fedetibaldo. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Kuro Neko Market - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Kuro Neko Market •  A HTML5 game in less than 13KBs. Submitted to the 2025 edition of the JS13K Games game jam. This year's theme: Black Cat. • Fed up with your lack of contributions around the house, your owner has sent you off to work. Just your luck! • Gameplay •  Pick up fishes as they pass on the conveyor belt, calculate how much they are worth, then input, print, and stick labels onto them. As soon as they are back on the belt , your guesses will be verified: correct prices will net you points, wrong ones won't . The job is simple, but it's sure to keep your paws busy. •   • Controls • Click. Click. Click. Just the left mouse button . • Some less obvious interactions that I should mention are: • - in game, you can click on the binder notebook to flip through the pages; - when setting up the custom level, clicking on a fish will toggle it. • Levels • Each of the three main levels of"
+ },
+ {
+  "slug": "laser-pointer-cat",
+  "title": "Laser Pointer Cat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Laser Pointer Cat — a js13kGames 2025 game by @svntax",
+  "description": "Laser Pointer Cat — a js13kGames 2025 game by @svntax. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Laser Pointer Cat - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Laser Pointer Cat • This game is an unfinished demo made for the js13kGames 2025 jam, WebXR category, using PlayCanvas. • The project base was generated from https://github.com/svntax/js13k-webpack-typescript-playcanvas-starter • Below is the original README. • Purpose • The purpose of this project is to help make building JS13k projects easier for folks who are familiar with the JavaScript ecosystem but don't want to go through the hassle of setting up a JS13k-specific build environment. The bulk of this project is a Webpack config that does the following:  • - Transpiles TypeScript (if any) - Minifies the resulting JavaScript - Inlines the JavaScript into an index.html file (in production) - Zips the index.html file - Checks that the zip file is under 13k - Runs webpack-bundle-analyzer  • Requirements • The commands assume Node and NPM are installed. • Commands •  npm install  • Instal"
+ },
+ {
+  "slug": "mi-game",
+  "title": "Pizza Delivery",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "game-jam",
+   "pizza",
+   "phaser",
+   "small"
+  ],
+  "pitch": "Deliver pizzas before the clock runs out.",
+  "description": "A little browser game made with Phaser 3 for a game jam, about delivering pizzas.",
+  "pageTitle": "PizzaDelivery by Hamschter (HSB)",
+  "metaDesc": "",
+  "readme": "PizzaDelivery - Topdown Indiegame for Delivering Pizza PizzyDelivery is a Phaser Game made for your Browser. It is a topdown open-world delivery game, where you need to deliver pizza as fast as possible to your customers. Made with seperal levels with seperal deliveries PizzaDelivery is staying funny over a certan time. With the help of Pizzy, our little pizza-mascot you will discover the open world of pizzatown. •       •   • No Wishlist on Steam! Play it in your browser hosted by us or just clone this repository to try it yourself. Feel free to make Pull Requests for enhancing PizzaDelivery. You can play in on Itch.io too. -- https://hamschter-hsb.itch.io/pizzadelivery This is Browser only! • This is a project of students for university. Here won't be big support for anyone but we would love to get some feedback. After end of this project at university there will not be much developmen"
+ },
+ {
+  "slug": "mochi-and-the-midnight-escape",
+  "title": "Mochi And The Midnight Escape",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Mochi and the midnight escape — a js13kGames 2025 game by @picosonic",
+  "description": "Mochi and the midnight escape — a js13kGames 2025 game by @picosonic. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Mochi and the midnight escape - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "js13k-2025 JS13KGames entry for 2025, theme is \" Black Cat \" • Mochi and the midnight escape •   • You play as Mochi , a black cat who has been imprisoned in a hostile world • You need to escape a series of areas under the cover of darkness to regain your freedom • Electricity is not your friend, control it using red levers • Water and sharp spikes are also to be avoided where possible • You only have 9 halves of heart for lives, when these are gone you need to restart the level • Your only defence against guardian drones and sweepers is to lure them to electric fields or water • Springs can help you access hard-to-reach places • Collect keys to unlock doors - press Down whilst on a locked door, then press Down on an unlocked door to use it • Once you have collected all the coins, look for the chequered finish point on each level to progress to the next • Controls are : •  Keyboard - Mov"
+ },
+ {
+  "slug": "mr13lackie",
+  "title": "Mr13lackie",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Mr.13lackie — a js13kGames 2025 game by @ekmomo & AZZZ",
+  "description": "Mr.13lackie — a js13kGames 2025 game by @ekmomo & AZZZ. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Mr.13lackie - js13kGames 2025",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "nuedeck",
+  "title": "Nue Deck",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "deckbuilder",
+   "cards",
+   "roguelike",
+   "turn based"
+  ],
+  "pitch": "Build a deck and climb a tower of fights.",
+  "description": "A roguelike deckbuilder: draw cards, spend energy and pick a new card after each fight. Runs are short, so losing one is cheap.",
+  "pageTitle": "Nuegames",
+  "metaDesc": "NueGames — original casino game studio. Provably fair, real-time multiplayer, white-label ready.",
+  "readme": "Nue Deck - Roguelike Card Game Template • - Create your own single player roguelike deck-building card game with a few easy steps. • - You can go fast with ready to use mechanics and assets, or you can add your own mechanics and assets easily. • - This template is suitable for new learners, game designers, artists and game jammers. It can also provide a good starting point to develop bigger projects, so experienced developers also can use this template as a basis. •  Documentation  •  Discord  •  Web Demo  •  AssetStore  • Contributing • If you want to contribute this project with your scripts or assets, you can create merge request on Github repository or reach me via Discord, E-mail or Linkedin.  • Features - Easy to use card editor and create new contents - Scriptable object based architecture - Ready to use basic assets - Open source"
+ },
+ {
+  "slug": "pacific-black-cats",
+  "title": "Pacific Black Cats",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Pacific Black Cats — a js13kGames 2025 game by @jagenjo",
+  "description": "Pacific Black Cats — a js13kGames 2025 game by @jagenjo. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Pacific Black Cats - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "WWII Pacific Black Cats A 13Kb javascript game for the JS13K compo of 2025 (theme: Black Cat), using WebGL • Use the build.sh script to construct the compo.zip •   • Test it here: DEMO • Intro •  During World War II, there was an Allied squadron of fighter planes in the Pacific known as the Black Cats.  • Their PBY Catalinas were painted black to blend into the night sky. Equipped with radar, capable of landing on the sea, and boasting long-range endurance, they are often considered the first stealth aircraft. • The Black Cats carried out a wide variety of missions—ranging from rescuing downed pilots at sea to sinking enemy vessels at night with torpedoes. • This game is a tribute to the courage and ingenuity of those pilots. • Read more about Black Cats in wikipedia • KEYS • W/S = Pitch • Q/E = Yaw • A/D = Roll • R/T = Engine throttle • T = Fast forward time • Z = Throw Torpedo • C = Sh"
+ },
+ {
+  "slug": "pawfect-stack-oracle-of-chaos",
+  "title": "Pawfect Stack Oracle OF Chaos",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Pawfect Stack - Oracle of Chaos — a js13kGames 2025 game by @adrien-gueret",
+  "description": "Pawfect Stack - Oracle of Chaos — a js13kGames 2025 game by @adrien-gueret. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Pawfect Stack - Oracle of Chaos - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Pawfect Stack • A web browser games, made for JS13K 2025. •  Please note: this repository was created specifically for JS13K. Pawfect Stack is actually two games, both managed in a single repo here: https://github.com/adrien-gueret/pawfect-stack However, since JS13K requires one repository per game... here it is! Make sure to check the common monorepo to get the latest version of the code!  • Oracle of Chaos •   • You are a cat. Probably the most beautiful one of all, let's be honest. But today, you're worried. Your human has taken on a young witch to tidy up his cellar. And you don't like that one bit! As a proper cat, you'll do everything in your power to make her life difficult. Sounds easy enough, right? But that's without taking into account the little witch, who won't let herself be pushed around — and she's got more than a few magic tricks up her sleeve… •     • About items... • I"
+ },
+ {
+  "slug": "pawfect-stack-oracle-of-order",
+  "title": "Pawfect Stack Oracle OF Order",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Pawfect Stack - Oracle of Order — a js13kGames 2025 game by @adrien-gueret",
+  "description": "Pawfect Stack - Oracle of Order — a js13kGames 2025 game by @adrien-gueret. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Pawfect Stack - Oracle of Order - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Pawfect Stack • A web browser games, made for JS13K 2025. •  Please note: this repository was created specifically for JS13K. Pawfect Stack is actually two games, both managed in a single repo here: https://github.com/adrien-gueret/pawfect-stack However, since JS13K requires one repository per game... here it is! Make sure to check the common monorepo to get the latest version of the code!  • Oracle of Order •   • You are a witch. Not the greatest one of all, far from it! You're just an apprentice — everyone has to start somewhere. Your master has asked you to tidy up his cellar in order to channel all the magic as efficiently as possible. Sounds easy enough, right? But that's without taking into account your master's pet cat, who has plenty to say about it… and seems quite determined to get in your way. •     • About items... • In this game, you’ll have to deal with magical items. Some "
+ },
+ {
+  "slug": "puzzle-black-cat-combat",
+  "title": "Puzzle Black Cat Combat",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Puzzle Black Cat Combat — a js13kGames 2025 game by @bobgame",
+  "description": "Puzzle Black Cat Combat — a js13kGames 2025 game by @bobgame. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Puzzle Black Cat Combat - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Puzzle Black Cat Combat • A strategic match-3 puzzle game where you battle against a mysterious Black Cat! • Introduction • Puzzle Black Cat Combat is an engaging match-3 puzzle game with RPG elements. In this game, you'll match colored pieces to attack your opponent, the Black Cat, while defending yourself from its attacks. As you progress through levels, both you and the Black Cat become stronger, creating increasingly challenging battles. Your ultimate goal is to defeat the Level 13 Black Cat to achieve victory and complete the game. • Gameplay • Basic Mechanics • - Match-3 Combat : Match three or more pieces of the same color to attack the Black Cat - HP System : Both you and the Black Cat have HP that increases with each level - Level Progression : Win battles to level up and increase your maximum HP - Strategic Gameplay : Plan your moves carefully to create combos and maximize dama"
+ },
+ {
+  "slug": "rin-the-cat-sorceresses",
+  "title": "Rin The Cat Sorceresses",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rin the Cat Sorceresses — a js13kGames 2025 game by @halfTree-dev",
+  "description": "Rin the Cat Sorceresses — a js13kGames 2025 game by @halfTree-dev. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rin the Cat Sorceresses - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "This is a repo which stores a game for participating in JS13K contest. • Prologue Rin was once one of the 13th century’s most powerful sorceresses. Cursed by the Cat Witch Cauchy during a mission, she became a black cat of misfortune and was locked in Cauchy’s basement. • But Rin’s magic was strong. She broke the curse, mastering the cat’s bad luck. Now she can shift between human and cat forms, using the black cat’s misfortune to turn enemies’ attacks back on them. • Now, you must guide Rin. Help her escape Cauchy’s basement and defeat the evil Cat Witch. • Controls - W/A/S/D: Move Around; - Mouse Left Click: Slow Down and Show Hit Box; - Mouse Right Click/Space: Turn into a Cat and Dash; • --- • Characters Rin - The Powerful Sorceresses     • - Species: Human/Cat - Abilities: Using magic (after breaking the curse of bad luck, she mastered transformation magic between human and cat form"
+ },
+ {
+  "slug": "sds",
+  "title": "Sheep Dog Sim",
+  "genre": "Simulation",
+  "players": "both",
+  "year": 2025,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "herding",
+   "co-op",
+   "3d",
+   "animals"
+  ],
+  "pitch": "Herd a flock of sheep into the pen alone or with friends.",
+  "description": "A browser sheep-herding game with 25, 75 or 200 sheep, solo and co-op play, and keyboard, gamepad or touch controls.",
+  "pageTitle": "Sheepdog Sim - Free Sheep Herding Browser Game",
+  "metaDesc": "Play Sheepdog Sim, a free browser herding game. Guide 25, 75 or 200 sheep through one field with keyboard, gamepad or touch controls.",
+  "readme": "Sheepdog Sim • One dog, one flock, one field. A calm, cel-shaded browser game about guiding sheep through a pasture gate. Get behind the flock, move patiently and use a well-timed bark to bring stragglers home. •  Play Sheepdog Sim · Controls and help · Report a bug •   • In the field • - Choose a flock of 25, 75 or 200 sheep and guide every sheep into the pen. - Move, sprint and bark with keyboard, gamepad or touch controls. - Play in English, or choose Indonesian, Malay, Korean, Japanese, Simplified  Chinese, Spanish, Brazilian Portuguese, French, German or Russian from the title  screen. The translations have not yet been reviewed by native speakers. - Switch between the overhead Classic camera and the closer Follow view. - Find the entrance through an in-world highlight and an offscreen direction cue. - Personalize your dog’s coat and name, choose flock breeds and name individual  sh"
+ },
+ {
+  "slug": "server-survival",
+  "title": "Server Survival",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "tower defense",
+   "cloud",
+   "learning",
+   "tech"
+  ],
+  "pitch": "Defend a server from traffic while you learn to scale it.",
+  "description": "A tower defence game that teaches cloud architecture. Build infrastructure, survive the traffic and learn what scaling means.",
+  "pageTitle": "Server Survival — learn cloud architecture by playing",
+  "metaDesc": "A browser game that teaches real cloud architecture: load balancing, caching, autoscaling, circuit breakers, multi-region failover and GPU inference economics. 25 campaign levels, 11 languages, no install.",
+  "readme": "Server Survival •   •  Server Survival is an interactive 3D simulation game where you play as a Cloud Architect . Your mission is to build and scale a resilient cloud infrastructure to handle increasing traffic loads while fighting off DDoS attacks, managing your budget, and keeping your services healthy. • Learn cloud by playing: •   •  🏭 New: Datacenter Survival — the sister game. This one teaches the logical layer of the cloud; that one teaches the physical layer it runs on: power chains, heat, cooling, PUE. Play it here. • Game Modes • - Survival — the core experience: survive as long as possible against escalating traffic, DDoS spikes, random events, and service degradation. - Campaign — 25 hand-crafted levels across 5 chapters (Basics → Optimization → Defense & Mastery → Production Readiness → The AI Wave). Each level teaches one architecture concept with pre-built diagrams, objec"
+ },
+ {
+  "slug": "space-runner",
+  "title": "Space Runner",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "runner",
+   "space",
+   "phaser",
+   "arcade"
+  ],
+  "pitch": "Dodge and run through space as the level scrolls past.",
+  "description": "A small endless runner made with Phaser 3, played in a single browser tab.",
+  "pageTitle": "Space Runner",
+  "metaDesc": "",
+  "readme": "Space Runner • Space runner game built with Phaser 3. • Installation •   • Development •   • Build •"
+ },
+ {
+  "slug": "sticks-farcade-game",
+  "title": "Sticks",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "colour",
+   "reflex",
+   "phaser"
+  ],
+  "pitch": "Match the colours fast in this arcade reflex game.",
+  "description": "A fast colour-matching arcade game built with Phaser and TypeScript, hosted on Farcade.",
+  "pageTitle": "Free Online Games on Remix – Play &amp; Create Instantly",
+  "metaDesc": "Play free browser games on Remix. No downloads. Tap to play on any device. Browse Action, Puzzle, Racing, Strategy, and more.",
+  "readme": "Sticks •  Note: This project was originally forked from InsideTheSim/farcade-starter-ts-phaser.   If you want to build a brand new Farcade game from scratch, fork that repo. If you want to remix or improve Sticks, fork this repo! • 🎮 Play the Live Game • Play instantly on Farcade: https://app.farcade.ai?gameId=qLQRPw4PFA3Y • 📊 Game Stats (Top Game on Farcade) - Plays: 68,537 total plays - Users: 6,024 unique users - Time: 320 hours played - Rating: 4.2 (85 ratings) • --- • 🚀 Remix This Game! • - Fork this repo to start your own version. - Remix the code : Change art, rules, or add your own features. - Upload to Farcade : Build and copy your dist/index.html to Farcade to publish your remix. • --- • About • Sticks is a fast-paced color-matching arcade game built with Phaser.js and TypeScript for the Farcade platform. Toss sticks to match colors, avoid collisions, and climb the levels. R"
+ },
+ {
+  "slug": "typing-test",
+  "title": "Typing Test",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Typing Test — a js13kGames 2025 game by @cemalgnlts",
+  "description": "Typing Test — a js13kGames 2025 game by @cemalgnlts. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Typing Test - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Typing Test A keyboard speed race between a cat and a human. • Build   • Dev"
+ },
+ {
+  "slug": "unlucky-street",
+  "title": "Unlucky Street",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Unlucky Street — a js13kGames 2025 game by @ilyasmirnov03 & pozya1007",
+  "description": "Unlucky Street — a js13kGames 2025 game by @ilyasmirnov03 & pozya1007. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Unlucky Street - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Unlucky Street •   • Unlucky Street is a video game for the js13Kgames 2025 event with the theme \"Black cat\". • What do you do in the game? • You play as a black cat crossing a busy Halloween street. • Your goal is to cross people's roads, causing them bad luck and gaining points for it. • However, you have to be careful, because your cat has a \"happiness-meter\" with 9 \"happy points\" on it. Each time you bump into a human, you lose one \"happy point\" and at zero, your cat gets annoyed and quits. • But, when you cross a road close enough to a human, they have a chance to drop a fish cracker and you can recover lost \"happy points\" by eating it. • The game generates the level infinitely as you're playing, so try winning as much points as you can! • Technical • The game is built in TypeScript and entirely from scratch. • It uses vite to build and minify assets, including image compression. •"
+ },
+ {
+  "slug": "wash-the-cat",
+  "title": "Wash The Cat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Wash the cat — a js13kGames 2025 game by @HomerDilpleu",
+  "description": "Wash the cat — a js13kGames 2025 game by @HomerDilpleu. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Wash the cat - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "WashTheCat Game created for the 2025 JS13K game challenge which theme was: BLACK CAT"
+ },
+ {
+  "slug": "whiskers-witch-adventure",
+  "title": "Whiskers Witch Adventure",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Whiskers Witch Adventure — a js13kGames 2025 game by @roblouie",
+  "description": "Whiskers Witch Adventure — a js13kGames 2025 game by @roblouie. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Whiskers Witch Adventure - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "JS13K TypeScript Starter WebGL •  This starter kit is designed to have a powerful but easy-to-use build process allowing you to focus on building your game rather than how to shrink it.  • Features JS13k TypeScript Starter does the following for you automatically: •  Minifies your code with Google Closure Compiler  Minifies WebGL shaders with Shader Minifier  Minifies your HTML and CSS  Compresses all the above with RoadRoller (see RoadRoller wiki for details)  Compresses the RoadRollered index.html file and any additional assets (images, etc) with ECT • If you do not want to use WebGL, use the non-WebGL version. • Quick Start • Install dependencies: npm install  • Run Server: npm run serve  • Project Details Included demo code lets you navigate a menu and launch into a simple interactive screen where you can move a basketball around while simple WebGL shaders change the background. • Wh"
+ },
+ {
+  "slug": "wild-catch",
+  "title": "Wild Catch",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Wild Catch — a js13kGames 2025 game by @JustGibas",
+  "description": "Wild Catch — a js13kGames 2025 game by @JustGibas. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Wild Catch - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "🐾 Welcome to Wild Catch 🐈‍⬛  • The black cat is loose in the wilds — can you catch it before it disappears into the night?  This is a fast, skill-based exploration game where sharp eyes and quick reflexes will determine your fate.  • --- • 🎮 Controls  •  Desktop  - Move with WASD  - Rotate with Q / E  - Look around with your mouse  •  Mobile  - Use the left joystick to move  - Use the right joystick to rotate  •  HUD  - Close with X , H , or Esc  •  Look  - Touch-drag to freely look around  • --- • 🌌 Story  • Legends say a mysterious black cat roams these lands.  Some believe it brings fortune , others whisper it’s a shadow of bad luck .  • Your task: find it, follow it, and catch it — but beware...  the cat is clever, fast, and always one step ahead.  • --- • 🛠️ From the Developer  • This game was built during a full month of focused work — I even took vacation time just to dive in"
+ },
+ {
+  "slug": "witches-cauldron",
+  "title": "Witches Cauldron",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "potions",
+   "recipe",
+   "pixel",
+   "js13k"
+  ],
+  "pitch": "Brew the right potion before the timer runs out.",
+  "description": "A js13k 2025 entry about ingredients, order and a bubbling pot. Read the recipe, add things in the right sequence and do not explode.",
+  "pageTitle": "Witches Cauldron - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "\"Witches Cauldron\" - JS13K 2025 • A tower-defense game in 13kb • Usage • Dev server • Start the dev server with hot reload: •   • Production build • Create a final production build: •   • Preview production build • After building, you can preview the production build with Vite's built-in server: •   • Acknowledgements • Cody Ebberson for this starter template • Curtis Robinson for p1 piano player • Frank Force for ZzFX • Kang Seonghoon for Roadroller • Rob Louie for Roadroller configuration recommendations • Salvatore Previti for Terser configuration recommendations • Andrzej Mazur for organizing js13k • License • Code: MIT • Graphics: Creative Commons CC0 1.0 Universal"
+ },
+ {
+  "slug": "aargh-triskaideka-attacks",
+  "title": "Aargh Triskaideka Attacks",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Aargh! Triskaideka attacks! — a js13kGames 2024 game by @DerBenniBanni…",
+  "description": "Aargh! Triskaideka attacks! — a js13kGames 2024 game by @DerBenniBanni…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Aargh! Triskaideka attacks! - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "The Triskaideka are here! •   • Gamejam Entry for js13kgames Jam 2024 - Theme: Triskaidekaphobia When you look at the code, please keep in mind, that this game was written to take the 13kB challenge. So the sourcecode might be not as clean as expected ;-)"
+ },
+ {
+  "slug": "aud13nd",
+  "title": "Aud13nd",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "AUD13ND — a js13kGames 2024 game by @mhelgeson",
+  "description": "AUD13ND — a js13kGames 2024 game by @mhelgeson. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "AUD13ND - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "AUD13ND • An entry for js13kgames 2024. An audio sequencer game using web audio to create sounds. As the beats are played from left to right, each row will create a different sound. You must change note selections to avoid particles that will attack each row from left and right. If you fail, the audio will end for that beat. Survive all 13 levels to unlock full audio sequencer. •   • Gloop • This game is built with a tiny game loop framework called \"Gloop\". Files are included directly here in the \"src\" for my convenience, but i wrote it too. • https://github.com/mhelgeson/gloop • Inspiration • The core idea for this game came from the amazing acid defender prototype. • https://cappel-nord.de/webaudio/acid-defender/ • So many other projects and sites that have helped and inspired. • - https://github.com/kevincennis/TinyMusic/tree/master - https://en.wikipedia.org/wiki/Scientific pitch not"
+ },
+ {
+  "slug": "cursed-elevator",
+  "title": "Cursed Elevator",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Cursed Elevator — a js13kGames 2024 game by @sebadorn",
+  "description": "Cursed Elevator — a js13kGames 2024 game by @sebadorn. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Cursed Elevator - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "js13k 2024: Cursed Elevator •   • Entry for the js13k competition of 2024.  Theme: Triskaidekaphobia (fear of the number 13)  • Description • An interactive story about getting on a cursed elevator.  But it seems you are not the first this happened to.  Get to floor 13 … as often as you have to. • Controls •  [W][A][S][D] / Arrow keys to look around  [R] to reset the camera  [P] to toggle Pointer Lock  [E][Enter] / Mouse click to interact  [Escape][1] to pause/unpause • Why aren't you using the PointerLock API by default? • When the pointer is locked, the normal mouse event attributes like clientX or screenY etc. stop working. Instead movementX and movementY have to be used. But I found those to not be precise enough. Small mouse movements still fired the event, but both values were 0. This resulted in a juddery camera on slow movements and made being precise very hard. With Firefox it w"
+ },
+ {
+  "slug": "dgs",
+  "title": "DGS",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Go Server with spherical fields and VR support",
+  "description": "Go Server with spherical fields and VR support. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Spherical Go",
+  "metaDesc": "",
+  "readme": "Dominux Go Server • The game of Go implementation with some brand new features. •   •                 • ⚠️ NOTICE • I've shut down my server with a multiplayer version because it's just a side pet-project of mine like a POC and I don't have mental resources to maintain the server by being some kinda administrator. At this point, to still have access for people willing to try it as it is (a singleplayer version) I rolled back the previous Github Pages. • It's available here. All the next links, referencing to the multiplayer version, won't be working so keep in mind that you still can try to play with it in a singleplayer version by going to this Github Pages link. • :pinching hand: TL/DR •  The brand new features this server offers are rather UX ones and they neither break original rules nor add new ones in a game process. They contain at this moment : • - Various spherical game fields -"
+ },
+ {
+  "slug": "entangolf",
+  "title": "Entangolf",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Entangolf — a js13kGames 2024 game by @mtmckenna",
+  "description": "Entangolf — a js13kGames 2024 game by @mtmckenna. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Entangolf - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Purpose • The purpose of this project is to help make building JS13k projects easier for folks who are familiar with the JavaScript ecosystem but don't want to go through the hassle of setting up a JS13k-specific build environment. The bulk of this project is a Webpack config that does the following:  • - Transpiles TypeScript (if any) - Minifies the resulting JavaScript - Inlines the JavaScript into an index.html file (in production) - Zips the index.html file - Checks that the zip file is under 13k - Runs webpack-bundle-analyzer  • Requirements • The commands assume Node and NPM are installed. • Commands •  npm install  • Installs dependencies. •  npm start  • Starts webpack-dev-server at http://0.0.0.0:8080 . You should be able to access the server on your mobile device from your home network by going to your computer's IP address (e.g. http://192.168.0.2:8080 ). •  npm run build  • B"
+ },
+ {
+  "slug": "exilium-the-fall-of-dominus",
+  "title": "Exilium The Fall OF Dominus",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Exilium: The Fall of Dominus — a js13kGames 2024 game by @hseager",
+  "description": "Exilium: The Fall of Dominus — a js13kGames 2024 game by @hseager. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Exilium: The Fall of Dominus - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Exilium: The Fall of Dominus • The game is set in a dystopian future where an oppressive AI has taken control of the world, maintaining its dominance through 13 massive pylons that distribute power and control across the globe. Each tower is heavily guarded by automated drones, mechanical beasts, and brainwashed human enforcers. The world is bleak, with humanity struggling under the iron grip of the AI, which calls itself \"Dominus.\" • The AI's regime is known as the \"Dominus Network,\" a name that signifies its total control over all aspects of life. The Dominus Network's primary objective is to ensure that no one can challenge its authority. It monitors all communications, controls all resources, and enforces its will through the power of the pylons, which keep humanity subdued. • The rebels, known as \"The Vanguard,\" are a determined group of freedom fighters who have united with the sol"
+ },
+ {
+  "slug": "infernal-adolescence",
+  "title": "Infernal Adolescence",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Infernal Adolescence — a js13kGames 2024 game by @ldrummond",
+  "description": "Infernal Adolescence — a js13kGames 2024 game by @ldrummond. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Infernal Adolescence - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "• Infernal Adolescence Game by Lucas Drummond • With thanks for the typescript starter: Rob Louie: https://github.com/roblouie/js13k-typescript-starter • Below is the starter documentation... • JS13K TypeScript Starter •  This starter kit is designed to have a powerful but easy-to-use build process allowing you to focus on building your game rather than how to shrink it.  • Features JS13k TypeScript Starter does the following for you automatically: •  Minifies your code with Google Closure Compiler  Minifies your HTML and CSS  Compresses all the above with RoadRoller (see RoadRoller wiki for details)  Compresses the RoadRollered index.html file and any additional assets (images, etc) with ECT • If you want to use WebGL, use the WebGL version. • Quick Start • Install dependencies: npm install  • Run Server: npm run serve  • Project Details Included demo code lets you navigate a menu and l"
+ },
+ {
+  "slug": "js13k-2024",
+  "title": "13 Hours",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "time",
+   "jam",
+   "small"
+  ],
+  "pitch": "Thirteen hours to finish a thirteen kilobyte game.",
+  "description": "A js13kGames 2024 entry, built for the competition and published as a web build that runs in one tab.",
+  "pageTitle": "13 Hours",
+  "metaDesc": "",
+  "readme": "🕐 13 Hours •   • 📜 Historia • La Maldición de los 13 Relojes: En un mundo donde la superstición y las leyendas influyen en la realidad, se dice que hay una maldición que proviene de un antiguo reloj con el número 13 en su mecanismo. Los relojes en el juego representan el tiempo que está siendo alterado o corrompido por esta maldición. Tu misión es eliminar todos estos relojes antes de que el tiempo se detenga para siempre a las 13 horas. • 📍 Descripción del Juego • En 13 Hours, tu misión es eliminar todos los relojes que aparecen en cada escenario antes de que se agote el tiempo asignado para el nivel. Si logras completar esta tarea en menos del tiempo límite, recibirás una estrella como recompensa. Cuantas más estrellas consigas, más niveles podrás desbloquear. • El juego ofrece un total de 60 niveles, cada uno con diferentes niveles de dificultad y tiempo para completarlo. Además, 1"
+ },
+ {
+  "slug": "junkmagnet",
+  "title": "Junk Magnet",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "3d",
+   "survival",
+   "action",
+   "indie"
+  ],
+  "pitch": "Survive the scrap storm with a magnet.",
+  "description": "A small 3D survival game where you pull junk toward you and fight with it. Quick runs and a lot of things flying.",
+  "pageTitle": "Junk Magnet — Free 3D Browser Survival Game",
+  "metaDesc": "Junk Magnet is a free 3D browser survival game. Turn scrap into automatic weapons, battle robot swarms, beat the final boss, and take on a new Daily Shift every day. Play here and explore the source on GitHub.",
+  "readme": "• Junk Magnet • A tiny robot. An endless scrapyard. Your enemies become your ammunition. • Collect wreckage, build an orbit of scrap, and survive increasingly chaotic waves in this 3D browser game. Online co-op is temporarily hidden while performance issues are being fixed. •  Play Junk Magnet  • - Build your scrap storm: automatic weapons, seventeen abilities, twelve weapon specializations, and six weapon evolutions. Reroll or banish level-up choices you don't want. - Bring a helper: switch your drone between collecting, repair, and guard roles. Upgrade each role separately across three ranks. Collector rank 3 unlocks cluster pulls, Repair rank 3 stores one emergency heal per run, and Guard rank 3 unlocks slowing shots. - Explore the yard: bosses, elite enemies, supply chests, repair stations, and salvage contracts. Survive to 15:00 and defeat the Scrap Colossus to clear the stage and u"
+ },
+ {
+  "slug": "ld55necrogirl",
+  "title": "Necrogirl",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "action",
+   "top-down",
+   "ludum-dare",
+   "strategy"
+  ],
+  "pitch": "Fight through a top-down world with a strategic action pace.",
+  "description": "A top-down strategic action game first made for Ludum Dare 55 and still being expanded.",
+  "pageTitle": "Necrogirl by CST Games, hikiyoshi, Fuoken",
+  "metaDesc": "",
+  "readme": "NECROGIRL •       • OVERVIEW • This was originally an entry for Ludum Dare 55 , which started on April 13, 2024 . It was made within 72 hours of the jam. •  THEME: SUMMONING  • This develop branch is PROTECTED , it reflects the currently stable state of the game. •  Post-jam version is now available on itch.io . • DESCRIPTION • A magical elf named Asari who has the power to summon other units to fight along side her using her will power. Accompany her and her loyal friends to strike through the ferocious foes and achieve victory. • TOOLS • - Unity - Visual Studio Code - Aseprite - Photoshop - LabChirp • LINKS • Check out the jam submission page HERE . • Play it directly or download for your current platform HERE . • INGAME CAPTURES •   •   •   •   •   • © 2024-2025 Hiyuka Studios."
+ },
+ {
+  "slug": "lowrezjam2024motionparadox",
+  "title": "Motion Paradox",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "shooter",
+   "top-down",
+   "steampunk",
+   "jam"
+  ],
+  "pitch": "Shoot through a steampunk world in a small top-down arena.",
+  "description": "A steampunk top-down action shooter first made for LOWREZJAM 2024 and still being expanded.",
+  "pageTitle": "Motion Paradox by CST Games",
+  "metaDesc": "",
+  "readme": "MOTION PARADOX •       • OVERVIEW • A steampunk-esque top-down action shooter game within an unstable dimension. • This game was originally an entry for LOWREZJAM 2024 , which started on August 1st, 2024 . It was made within the last 72 hours of the jam. • However, the game was further expanded with new features and polishing after the jam, so the post-jam version is now available on itch.io  • This develop branch is PROTECTED , it reflects the currently stable state of the game. • DESCRIPTION •  Dr. Emit , an ambitious time traveler, accidentally enters an unstable dimension when he was working on his new invention with his assistant at the lab. He then discovers that time flows only when he's standing still . • Armed with his trusty steampunk-style rifle , he must repel those strange flying gears and survive until the time portal activates , allowing him to restore the stability of tim"
+ },
+ {
+  "slug": "riffusion-app-hobby",
+  "title": "Riffusion App Hobby",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Stable diffusion for real-time music generation (web app)",
+  "description": "Stable diffusion for real-time music generation (web app). Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Riffusion",
+  "metaDesc": "Stable diffusion for real-time music generation",
+  "readme": "Riffusion App • :no entry: This project is no longer actively maintained. • Riffusion is an app for real-time music generation with stable diffusion. • This repository contains the interactive web app that powers the website. • It is built with Next.js, React, Typescript, three.js, Tailwind, and Vercel. • Run • This is a Next.js project bootstrapped with create-next-app . • First, make sure you have Node v18 or greater installed using node --version . • Install packages: •   • Run the development server: •   • Open http://localhost:3000 with your browser to see the app. • The app home is at pages/index.js . The page auto-updates as you edit the file. The about page is at pages/about.tsx . • The pages/api directory is mapped to /api/ . Files in this directory are treated as API routes instead of React pages. • Inference Server • To actually generate model outputs, we need a model backend "
+ }
+]

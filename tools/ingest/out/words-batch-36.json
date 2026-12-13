@@ -1,0 +1,475 @@
+[
+ {
+  "slug": "elevatorsaga",
+  "title": "Elevator Saga",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "programming",
+   "javascript",
+   "logic",
+   "sandbox"
+  ],
+  "pitch": "Write JavaScript to run an elevator system.",
+  "description": "A programming puzzle: the game gives you the elevator API and the passengers, you write the logic. Twenty levels of scheduling pain.",
+  "pageTitle": "Elevator Saga - the elevator programming game",
+  "metaDesc": "",
+  "readme": "Elevator Saga =================== The elevator programming game • Play it now! • Or Run the unit tests • For developers/contributors: This project is not actively maintained. The repo is used to serve github pages so I would like to keep it as is. Feel free to fork and host your own versions of Elevator Saga! But I would like to keep the domain name with the original version of the game. •"
+ },
+ {
+  "slug": "escape-the-pit",
+  "title": "Escape the Pit",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "grid",
+   "maze",
+   "minimal",
+   "js13k"
+  ],
+  "pitch": "Guide an arrow through a grid of coloured cells to the exit.",
+  "description": "A js13kGames 2014 entry by @mvasilkov. A grid board with an arrow and coloured goal cells.",
+  "pageTitle": "Escape the pit - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Escape 13 kilobytes ------------------- • HTML5 and JavaScript Game Development Competition in just 13 kB"
+ },
+ {
+  "slug": "farmsim",
+  "title": "Farm Sim",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "farming",
+   "garden",
+   "2d",
+   "simulation"
+  ],
+  "pitch": "Plant, water and harvest a small garden.",
+  "description": "A 2D gardening simulator written in HTML5. You work a plot of land, grow crops and keep the garden going.",
+  "pageTitle": "Farm Simulator Game Test",
+  "metaDesc": "",
+  "readme": "farmsim ======= • A HTML5 2-D Gardening Simulator Game project • Try it now! https://msakuta.github.io/farmsim/farmsim.html • Features -------- • This project focuses on the accuracy of reproducing experience in gardening with home-grown vegetables (based on my personal experience). It does not try to simulate large scale farms. In particular, your Working Force is very limited, so you need to plan accordingly to succeed with high quality products. • The quality of crops affects the selling price, so you want to keep the quality high for sustainable gardening business. The crops will degrade over time, so if you spend too much time to grow them, they may have no profit in the market. You need to grow crops fully before harvesting and selling them. • Crops ----- • Potatoes •   • Potatoes are basic product which many home gardeners try first. They have high yield and easy to grow, but you "
+ },
+ {
+  "slug": "felicity-and-the-fifth-element-love",
+  "title": "Felicity and the Fifth Element: Love",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2014,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "platformer",
+   "love",
+   "retro",
+   "js13k"
+  ],
+  "pitch": "Jump platforms as Felicity and collect the LOVE sign.",
+  "description": "A js13kGames 2014 entry by @madmarcel. A side-scrolling platform level with a LOVE sign.",
+  "pageTitle": "Felicity and the Fifth Element: Love - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Felicity and the Fifth Element: Love ====================================== • My entry for js13k2014 • NES style single screen platformer, inspired by Popeye, Megaman and Iceclimber • As of right now, the game is REALLY hard. Didn't have time to balance the gameplay. • Play the game here: Click"
+ },
+ {
+  "slug": "force-of-elementals",
+  "title": "Force of Elementals",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "elements",
+   "action",
+   "controls",
+   "retro"
+  ],
+  "pitch": "Cast elemental attacks from the control pad against the wall of foes.",
+  "description": "An action game with a brick backdrop and four coloured elemental buttons.",
+  "pageTitle": "Force of Elementals - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Force-of-Elementals ==================="
+ },
+ {
+  "slug": "genesis",
+  "title": "Genesis",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "arrow-keys",
+   "js13k"
+  ],
+  "pitch": "Guide a triangle through a short arcade run.",
+  "description": "A tiny arcade game made for js13kGames 2014 by @floriaen.",
+  "pageTitle": "Genesis - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Genesis ========= • js13k 2014 game • A small match-three puzzle game where elements can be merge each other. Create your own ground and keep it the less higher than you can. • Tools ---- •  - [Sublime Text 3]:http://www.sublimetext.com  - [Pixen]:http://pixenapp.com  - [Grunt]:http://gruntjs.com • Library ---- •  - [selfish]:https://github.com/Gozala/selfish  - [stats.js]:https://github.com/mrdoob/stats.js  - [jsfxr]:https://github.com/mneubrand/jsfxr •  And some other snippets •"
+ },
+ {
+  "slug": "gravity",
+  "title": "Gravity",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Gravity — a js13kGames 2014 game by @aurium.",
+  "description": "Gravity is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Gravity - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Gravity — A HTML5 conquer game ============================== •   • Your objective is to conquer all planets on the star system. • History • You, the greens, was the only species in this star system, living in the blue planet, near (but not so much) the sun, until some outer-space specie comes to colonize this system. You need to colonize all those planets before it varnish you from this existence. • Your specie effort was enough to build only one strong ship, with space for three passengers that you must carry to colonize other planets. This ship also have a missile launcher, but you must wait your crew to reload the weapon for each shot. • Holy shit! The invaders still coming from the outer space on its small capsules. You can see some of they when you fly on the interplanetary space, but you can't shot that small target. • The good new is that the greens can colonize faster because we"
+ },
+ {
+  "slug": "heal-the-world",
+  "title": "Heal The World",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "grid",
+   "ecology",
+   "repair",
+   "jam"
+  ],
+  "pitch": "Pick the right tool for each square and bring the land back.",
+  "description": "A js13kGames 2014 entry by hjplumtree and ryusiin: a grid of land types you repair one square at a time.",
+  "pageTitle": "Heal The World - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Heal-The-World ============== • Pure javascript game for JS13K Competition. • About the game = It's a very meaningful game. There will be some troubles in the world. You need to remember what they need and give them cure. Then you healed the world. • A very simple game to play. = you need just number 1, 2, 3, 4 and  Clicking. • Cheers = We made a first javascript game our own. Thanks to JS13K competition. The Code by tough creator In-Jae. Awkward managed by Hee-Jae. •"
+ },
+ {
+  "slug": "ibex",
+  "title": "IBEX",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "The world is burning, Protect and Escort a group of wild ibex away from the inferno",
+  "description": "The world is burning, Protect and Escort a group of wild ibex away from the inferno. js13kGames 2014, by greweb. Open source under ISC.",
+  "pageTitle": "IBEX - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Articles --- • - Announcement - Postmortem: How Cellular Automata is done in GLSL •  Having issue running the game? greweb.itch.io/ibex <- this post-version should fix it but still need WebGL support. • IBEX === • The world is burning, Protect and Escort a group of wild ibex away from the inferno. On the path there are sleeping ibex to rescue, wake them and they will join the group. • Gameplay --- • You will have to use the 4 elements (Air, Earth, Fire, Water) to make your animal progress safely in the environnment. • The 4 elements are primary elements but there are also secondary elements at play: - The Volcano (creates fire) - The Source (drops water) - The Forest (created by Earth and Water) - The Wind (left wind and right wind is created randomly in Air) • All elements interact with each other and the ibex also react to elements in different ways. • - Earth is a platform for the ibe"
+ },
+ {
+  "slug": "neptune-blue",
+  "title": "Neptune Blue",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "wireframe",
+   "arcade",
+   "score",
+   "jam"
+  ],
+  "pitch": "Dodge the wireframe obstacles and hold on to your three lives.",
+  "description": "A js13kGames 2014 entry by razh: a wireframe arcade game with score, high score and three lives.",
+  "pageTitle": "Neptune Blue - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Neptune Blue js13k 2014 ===== • Space ship. Space ocean. Space rocks. Space fireballs. Space health power-ups. Endless running. • Controls - Left - [ A ] or [ Left Arrow ] - Right - [ D ] or [ Right Arrow ] - Start - [ Space ] • Expand/contract the game window with the [ ] button on the right. • Releases   1.0.0  Initial release. • Development • To start a development server: •  $ gulp watch • To run test projects: •  $ gulp --gulpfile test/gulpfile.js • To build for production: •  $ gulp build -p • Notes • This is built with a stripped-down and heavily modified version of three.js. • Thanks to - end3r for js13k. - ooflorent for js13k-boilerplate."
+ },
+ {
+  "slug": "silly-goose-and-moose",
+  "title": "Silly Goose and Moose",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "arcade",
+   "animals",
+   "retro"
+  ],
+  "pitch": "Guide a goose and a moose across a green field.",
+  "description": "A js13kGames 2014 entry by @christoffee with simple movement and a field to cross.",
+  "pageTitle": "Silly Goose and Moose - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Silly Goose and Moose ================== My js13kgames 2014 entry by christoffee. • This game was inspire by the water element of the game theme of the js13kgames competition, but then I sort of lost my way trying to make the gooses sillier... Then I added the earth element by introducing a moose and the game evolved into a kind of single person mulitplayer :/. Its a silly game. • Objective When you are the goose the pond will drain and you need to collect water to get points. But before the pond has fully drained you can switch to the moose by collecting the red switch element. When you are the moose the pond is overflowing and you collect dirt for points. Then when the pond is about to overflow you can switch back to the goose. • The more element you collect the more the water level will become harder to control. Collect as mauch earth and water before silly moose or goose lose their h"
+ },
+ {
+  "slug": "surviving-the-elements",
+  "title": "Surviving The Elements",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Surviving the elements — a js13kGames 2014 game by @Pabloitto.",
+  "description": "Surviving The Elements is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Surviving the elements - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Surviving-elements ================== • CONTROLS  • Arrows for move • Mouse to aim the target • Click left to shot with selected element • Click rigth to change element selected • Enjoy it!!! • http://elements.html-5.me/"
+ },
+ {
+  "slug": "trex",
+  "title": "T-Rex Runner",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "runner",
+   "endless",
+   "chrome",
+   "one button"
+  ],
+  "pitch": "The dinosaur game from the offline page.",
+  "description": "Jump the cacti and duck the birds. The Chrome offline runner, open source and playable in any browser.",
+  "pageTitle": "chrome easter egg: t-rex runner",
+  "metaDesc": "",
+  "readme": "t-rex-runner • the trex runner game extracted from chrome offline err page. • see the source from chromium • go and enjoy! :smile:  •   • Interesting Forks/In Chinese, we call it 「花样玩法」 • - vianroyal/t-rex-runner Kumamon runner    •   • - xkuga/t-rex-runner Hello KuGou    •   • - d-nery/t-rex-runner Novas coisas    •   • - chirag64/t-rex-runner-bot t-rex runner bot    •   • - 19janil/t-rex-runner t-rex runner    •   • - enthus1ast/chromeTrip Chrome Trip by code0    •   • - zouariste/corona-runner Corona runner    •"
+ },
+ {
+  "slug": "vier-wizard-wars",
+  "title": "Vier Wizard Wars",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "VIER - Wizard Wars — a js13kGames 2014 game by @agar3s.",
+  "description": "Vier Wizard Wars is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "VIER - Wizard Wars - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "vier ==== • Game for the js13k challenge 2014, Fight against elemental enemies in a brutal pixelated world.  • Vier graphics are inspired in Old Atari videoGames that I played when I was a child, and the gameplay is inspired in beat'em ups like double dragon and fatal fury. • The game contains 6 different levels: •  The Beginning  The Gate  Air Palace  Earth Palace  Water & Fire Montains  Grand Master Palace • 5 different Kinds of enemies and 7 final bosses • Every enemy has a different behaviour and different attributes depending on the level. • Could you defeat the game I made in less than 13kilobytes? • Preview: •   • Development • The project contains 3 utilities I made to create the sprites in the game: •  spriteGenerator/index.html is a web editor that allows you to create 16X16 one color sprites, also it allows you to add frames to preview different kind of animations.  transformS"
+ },
+ {
+  "slug": "wind-rider",
+  "title": "Wind Rider",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "bike",
+   "road",
+   "wind"
+  ],
+  "pitch": "Ride a bike down a road and stay off both edges.",
+  "description": "A js13kGames 2014 entry by @kevadsett with wind and a narrow road.",
+  "pageTitle": "Wind Rider - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "js13k2014 ========="
+ },
+ {
+  "slug": "wisp",
+  "title": "Wisp",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "flight",
+   "float",
+   "arcade"
+  ],
+  "pitch": "Drift a wisp through a blue field of creatures and hazards.",
+  "description": "A js13kGames 2014 game by @Eruant with a floating wisp, green enemies and red hazards on screen.",
+  "pageTitle": "Wisp - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "The Elements • The game was build for the competition [JS13KGames][js13k]. The theme of the cometition is The Elements: Earth, Water, Air and Fire . • To play the game, go to [littleball.co.uk/Js13kGames-2014][play]. • Running it locally • You can open the files directly from the folder dest/www . Alternatly you can run a local server with node . •  $ npm i && gulp • Documentation •  $ ./node modules/.bin/jsdoc src/js/base.js src/js/classes/ .js src/js/scenes/ .js -t ./node modules/ink-docstrap/template -c jsdoc-config.js -d docs"
+ },
+ {
+  "slug": "astray",
+  "title": "Astray",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2013,
+  "licence": "Unlicense",
+  "tags": [
+   "maze",
+   "webgl",
+   "3d",
+   "marble"
+  ],
+  "pitch": "A WebGL maze whose walls you move.",
+  "description": "Guide a marble through a labyrinth by tilting the whole world. A small, clever puzzle game in 3D.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Astray • A WebGL maze game built with Three.js and Box2dWeb. Play it here: http://wwwtyro.github.io/Astray/ • Launching • There are several ways to launch the game. Here is the simplest: • 1. Clone or download the repository 2. Navigate to Astray's directory 3. Start 'python -m SimpleHTTPServer' in your shell (for python 3.0 and above type 'python -m http.server' in your shell) 4. Open 'localhost:8000' in your browser 5. Enjoy!"
+ },
+ {
+  "slug": "cdda",
+  "title": "Cataclysm: Dark Days Ahead",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2013,
+  "licence": "CC-BY-SA-3.0",
+  "tags": [
+   "survival",
+   "zombies",
+   "crafting",
+   "open world"
+  ],
+  "pitch": "Survive the end of the world, one turn at a time.",
+  "description": "A deep survival roguelike set after a cataclysm: scavenge, craft, drive and fight through a huge open world. It is famously detailed and famously hard.",
+  "pageTitle": "Cataclysm: Dark Days Ahead",
+  "metaDesc": "A port of Cataclysm: Dark Days Ahead for the browser.",
+  "readme": "Cataclysm: Dark Days Ahead • Cataclysm: Dark Days Ahead is a turn-based survival game set in a post-apocalyptic world. While some have described it as a \"zombie game\", there is far more to Cataclysm than that. Struggle to survive in a harsh, persistent, procedurally generated world. Scavenge the remnants of a dead civilization for food, equipment, or, if you are lucky, a vehicle with a full tank of gas to get you the hell out of Dodge. Fight to defeat or escape from a wide variety of powerful monstrosities, from zombies to giant insects to killer robots and things far stranger and deadlier, and against the others like yourself, who want what you have... •       • Downloads •  Releases - Stable Experimental •  Source - The source can be downloaded as a .zip archive, or cloned from our GitHub repo. •           • Packaging status • We do not recommend installing cdda using a package manager"
+ },
+ {
+  "slug": "hypersomnia",
+  "title": "Hypersomnia",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2013,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "shooter",
+   "top-down",
+   "multiplayer",
+   "competitive"
+  ],
+  "pitch": "Fight in a fast top-down multiplayer shooter with a competitive ruleset.",
+  "description": "A top-down arena shooter built in C++ with a playable web version, aimed at competitive play.",
+  "pageTitle": "Free Multiplayer Top-Down Shooter - Hypersomnia",
+  "metaDesc": "Free, open-source competitive top-down shooter. Bomb defusal, FFA gun game, duels and clan wars. Play in your browser or on Windows, Linux, macOS and Steam.",
+  "readme": "• ▶ Play in the Browser! •             •  The community-driven multiplayer shooter.  Challenge your friend to an intense duel, or gather two clans to fight a spectacular war.  • ▶ Watch Trailer • Written in modern C++, without a game engine!  Forever free and open-source :heart: •  Comes with an in-game map Editor!  • Download the game •    :--: :--: :--: :--:   Steam Windows Linux macOS  •    :--:   Play on Steam  •    :--: :--: :--:   Windows Linux macOS  • --  •   •   <a href=\"https://hypersomnia.io/builds/latest/Hyp"
+ },
+ {
+  "slug": "flare",
+  "title": "Flare",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2012,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "action rpg",
+   "dungeon",
+   "fantasy",
+   "loot"
+  ],
+  "pitch": "A Diablo-style action RPG built on open assets.",
+  "description": "Click to move, fight through dungeons and level up a hero in a dark fantasy world. The Emscripten build by the maintainer runs the full game.",
+  "pageTitle": "FLARE: Free/Libre Action RPG Engine (Emscripten version) by dorkster",
+  "metaDesc": "",
+  "readme": "README.engine.md"
+ },
+ {
+  "slug": "hexgl",
+  "title": "HexGL",
+  "genre": "Action",
+  "players": "single",
+  "year": 2012,
+  "licence": "MIT",
+  "tags": [
+   "racing",
+   "webgl",
+   "futuristic",
+   "speed"
+  ],
+  "pitch": "Anti-gravity racing at full speed.",
+  "description": "A WebGL racer in the Wipeout tradition: six tracks, hover ships and a lot of boost. Built to run in a browser without a plugin.",
+  "pageTitle": "HexGL by BKcore",
+  "metaDesc": "HexGL is a futuristic racing game built by Thibaut Despoulain (BKcore) using HTML5, Javascript and WebGL. Come challenge your friends on this fast-paced 3D game!",
+  "readme": "HexGL ========= • Source code of HexGL, the futuristic HTML5 racing game by Thibaut Despoulain • Branches  Master - Public release (stable). • License • Unless specified in the file, HexGL's code and resources are now licensed under the MIT License . • Installation •  cd ~/  git clone git://github.com/BKcore/HexGL.git  cd HexGL  python -m SimpleHTTPServer  chromium index.html • To use full size textures, swap the two textures/ and textures.full/ directories. • Note • The development of HexGL is in a hiatus for now until I find some time and interest to work on it again. That said, feel free to post issues, patches, or anything to make the game better and I'll gladly review and merge them."
+ },
+ {
+  "slug": "jsnake",
+  "title": "JavaScript Snake",
+  "genre": "Action",
+  "players": "single",
+  "year": 2012,
+  "licence": "MIT",
+  "tags": [
+   "snake",
+   "classic",
+   "one more go",
+   "keyboard"
+  ],
+  "pitch": "The classic Snake game, playable now.",
+  "description": "Eat, grow, and do not hit the walls or yourself. A small JavaScript version of the Nokia classic.",
+  "pageTitle": "JavaScript Snake",
+  "metaDesc": "",
+  "readme": "JavaScript Snake Game • This is a DOM-based game of Snake that I wrote in JavaScript over a decade ago. It was made to have sort of a nostalgic feel to it. • Play and Edit the Game Online! • You can now play and edit the game live in codesandbox: • https://codesandbox.io/s/github/patorjk/JavaScript-Snake?file=/index.html •  2025: Looks like CSS inside the sandbox isn't working properly, in the game it works fine though  • On first load sometimes the game frame will not load correctly and you'll need to press the refresh icon above its display panel to get the game to show. • Original game is located here: • http://patorjk.com/games/snake • How to use • The index.html file should give an idea of how to use this code. However, below you can see how to initialize it into any div within a webpage. •  const mySnakeBoard = new SNAKE.Board( {  boardContainer: \"game-area\",  fullScreen: false,  w"
+ },
+ {
+  "slug": "mari0",
+  "title": "Mari0",
+  "genre": "Platformer",
+  "players": "both",
+  "year": 2012,
+  "licence": "MIT",
+  "tags": [
+   "mario",
+   "portal",
+   "puzzle",
+   "retro"
+  ],
+  "pitch": "Mario with a portal gun.",
+  "description": "Super Mario Bros with a portal gun that bends every level. Stabyourself ported it to the browser themselves.",
+  "pageTitle": "Mari0",
+  "metaDesc": "The big one. After the development video went viral, this game racked up over 5 million downloads. Lots of great community mods too!",
+  "readme": "mari0 Runs on LÖVE 11.5 • MIT License"
+ },
+ {
+  "slug": "n-body-gravity",
+  "title": "N-Body Gravity",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2012,
+  "licence": "MIT",
+  "tags": [
+   "gravity",
+   "sandbox",
+   "physics",
+   "space"
+  ],
+  "pitch": "Throw planets at each other and watch.",
+  "description": "An interactive gravity sandbox: launch bodies, let them orbit, collide or fling each other into the dark. No goal, just physics.",
+  "pageTitle": "N-body Gravity Simulation",
+  "metaDesc": "Interactive N-body gravity simulation. Launch planets, drop in whole scenarios and collide galaxies on desktop or mobile.",
+  "readme": "N-body Gravity Simulation •   •  Try it live . It works in any modern browser on desktop, tablet or phone. • An interactive N-body simulation of Newton's law of universal gravitation, written in plain JavaScript with no build step. • Features • - Launch planets like a slingshot : press, pull back and release, with a live trajectory preview. Tap or click without dragging to drop a planet straight into a circular orbit. - Drop in whole systems : choose one on the Add button, then click to add a star, a binary star, a solar system, a protoplanetary disk, a moon breaking up, a galaxy collision or a 10,000-star spiral galaxy wherever you like, and pull back to send it flying. A faint ghost shows exactly what will be added. - Seventeen scenarios : a lone Sun-like star to build your own system around, protoplanetary disk, solar system (with asteroid belt, comet and moons), the Sun, Earth and Mo"
+ },
+ {
+  "slug": "esviji",
+  "title": "esviji",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2011,
+  "licence": "MIT",
+  "tags": [
+   "balls",
+   "grid",
+   "puzzle",
+   "colour"
+  ],
+  "pitch": "Destroy balls by colour and position on the board.",
+  "description": "A free puzzle game about clearing balls from a grid. Colour and placement decide what goes, so every move changes the board.",
+  "pageTitle": "esviji, a free puzzle game on the Web and mobile devices",
+  "metaDesc": "esviji is a free puzzle game that can be played in any browser (but not IE/Edge) on mobile and desktop.",
+  "readme": "• esviji • esviji is a free puzzle game where you have to fire a colored ball to destroy other balls of the same color •   • Some features: • - interface scaled to fit any viewport size and ratio without any visual loss - multiple interaction options: touch, mouse and keyboard - game persistence: close the game and resume it when you return - full off-line support • This game came out of my mind 20 years ago thanks to the great platform that were HP 48 calculators (I've had 3 of them). I loved playing Puzzle Bobble, Tetris and other casual game on my HP, but was also eager to develop my own game (a sily habit I have to develop games to discover new platforms/languages), and came with this idea of a kind of mashup of Puzzle Bobble and other games. • I never found a satisfying name for this game, so I now took \"esviji\", a word game on \"SVG\", the technology used for its development. • esvij"
+ }
+]

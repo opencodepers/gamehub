@@ -1,0 +1,458 @@
+[
+ {
+  "slug": "an-http-story",
+  "title": "an Http Story",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, an Http Story",
+  "description": "A js13kGames entry, an Http Story. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "An HTTP Story - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "•  A 13kb\\ VR-enabled game about finding one's way. • Sometimes, the web can be a beautiful place. Other times, it can be a dangerous place. • This game is about one of the latter times... • Details 🔍 • This is my entry for the 2020 js13KGames competition — WebXR and Web Monetization categories. • Given the use of experimental APIs, it's only intended for desktop and VR browsers. Confirmed to work on: • - Oculus Browser, Firefox Reality (Quest) - VR controls, but no speech synthesis - Firefox 81+ - Keyboard and mouse - Chrome 84+ - Keyboard and mouse • Controls 🕹 • VR •  At least one input controller with a trigger required. Standing or sitting, no need for a large play area. • - Trigger to move Zyra to selected block - Trigger (held down) to drag selected blue block • Keyboard and Mouse • - Arrow keys or ASDW to move the camera - Click to move Zyra to selected block - Click (and hold)"
+ },
+ {
+  "slug": "an-offline-life",
+  "title": "an Offline Life",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "An Offline Life — a js13kGames 2018 game by @Ryuno-Ki",
+  "description": "An Offline Life — a js13kGames 2018 game by @Ryuno-Ki. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "An Offline Life - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "An Offline Life (js13kgames-2018 contribution) • This is my contribution to [js13kgames][js13kgames] in 2018. It is inspired by the „[Free Hours][commitstrip-free-hours]” comic of CommitStrip. •   • Getting started • Clone the repo, install the dependencies and execute npm start . • Then open index.html in a browser. •   • Credits • This projects would not have been possible without the contributions by others. It makes use of the following works: •  [kontra][kontra] by [Steven Lambert][kontra-creator] - MIT  [mastermind-game][mastermind] by [Diana Thayer][mastermind-creator] - GPL v3.0  Switch by [Gerd][switch-creator] from [source][switch-source] - CC BY 3.0  Computers and network elements by [Andi Peredri][network-creator] from [source][network-source] - GPL v3.0  Dial up sound by [William Termini][modem-creator] from [Wikipedia][modem-source] - Public domain  [Audacity][audacity] - w"
+ },
+ {
+  "slug": "angle",
+  "title": "Angle",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Angle",
+  "description": "A js13kGames entry, Angle. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "angle - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "HTML5 Game • Build •   • Usage •   • License • MIT © Bob Hwang"
+ },
+ {
+  "slug": "apex-formula-2026",
+  "title": "Apex Formula 2026",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "racing",
+   "simulator",
+   "motorsport",
+   "3d"
+  ],
+  "pitch": "Drive an open-wheel race car and chase a fast lap.",
+  "description": "A browser racing simulator about open-wheel cars, with a full race weekend to drive.",
+  "pageTitle": "APEX FORMULA 2026 - Free Browser Formula Racing Simulator",
+  "metaDesc": "Race 24 circuits with a grid of 22 drivers in APEX FORMULA 2026, a free browser racing simulator with cockpit views, pit strategy, time trials and career mode.",
+  "readme": "APEX FORMULA 2026 •   • Play it now •  Play APEX FORMULA 2026 in your browser  • No download or installation is required. • An original open-wheel racing simulator built with Three.js. It runs in a web browser with no build step, no CDN, and no runtime network dependency. • APEX FORMULA 2026 includes a fictional 11-team, 22-driver championship and 24 race weekends. Team names, driver names, liveries, engine marques, sponsors, and visible venue branding are original to this project. • Presented by The AI Consulting Network. •  This is an independent, unofficial project. It is not affiliated with,  endorsed by, or sponsored by Formula 1, the FIA, or any real-world racing  organization, team, driver, circuit, or sponsor. Third-party names and marks  belong to their respective owners. • Quick start • The game uses browser ES modules, so serve it over HTTP rather than opening  index.html dire"
+ },
+ {
+  "slug": "armor-alley",
+  "title": "Armor Alley",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "ISC",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play Armor Alley in your browser, straight from its open-source repository.",
+  "description": "Play Armor Alley in your browser, straight from its open-source repository.. Open source under ISC, with a browser build from its own repository.",
+  "pageTitle": "Armor Alley: Remastered",
+  "metaDesc": "Armor Alley: Remastered - a web browser version of the RTS-style",
+  "readme": ""
+ },
+ {
+  "slug": "at-journeys-end",
+  "title": "at Journeys End",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "At Journey's End — a js13kGames 2017 game by @corsonandroski, @toddconley & Kevin Beam",
+  "description": "At Journey's End — a js13kGames 2017 game by @corsonandroski, @toddconley & Kevin Beam. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "At Journey&#39;s End - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "JS13k ===== • Let's Play! • Requirements --- • NodeJS 6.x+ • Install dependencies: --- With npm: •  $ npm install • Development --- • 1. Run the compiler in watch mode •  $ npm start • 2. Now you can open the app at dist/index.html. • Production --- • 1. Build the zip file: •  $ npm run build • 2. ... • 3. Profit! (submit dist/game.zip to js13k) • Clean --- • To cleanup build artifacts: •  $ npm run clean"
+ },
+ {
+  "slug": "audio-dash",
+  "title": "Audio Dash",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Audio Dash",
+  "description": "A js13kGames entry, Audio Dash. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Audio Dash - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "JS13k 2018 • Play the game: https://straker.github.io/js13k-2018/"
+ },
+ {
+  "slug": "awesome-learning-resource",
+  "title": "Awesome Learning Resource",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A curated list of all kinds of learning resources, blogs, books, videos and so on",
+  "description": "A curated list of all kinds of learning resources, blogs, books, videos and so on. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "俄罗斯方块",
+  "metaDesc": "使用React、Redux、Immutable制作的俄罗斯方块",
+  "readme": "Awesome Learning Resources :heart:😎  •       •   • 👉 Table of Contents 👈 + Git 👬 + GitHub :octocat: + Linux 🐧 + Docker 🐳 + Math (数学) 📐 + Algorithm (算法) 💡 + CheatSheets (速查表) 📑 + Awesome ✨ + Courses (学习课程) 🎓 + Books (书籍资料) 📚 + Visualization (可视化) 👀 + Tutorials & Blogs (教程博客) 🗨 + Learning (Resource) Websites (学习资源网站) 💻 + Learn by Game (寓教于乐) 👾 + C/C++ Learning (C/C++ 学习) 🇨🇱 + Go Learning (Go 学习) 🇬🇱 + Jupyter Notebook 📔 + Python Learning (Python 学习) 🐍 + Python Projects (Python 项目) 👨‍💻 + Python Crawler (Python 爬虫) 🕷 + Machine Learning (机器学习) 🤖 + Auto Machine Learning (自动机器学习) 🔧 + Computer Vision (计算机视觉) 👁 + Reinforcement Learning (强化学习) 💪 + Recommender System (推荐系统) 🎞 + Graph Learning (图学习) 🗺 + Generative Adversarial Networks (GANs) 🤜 🤛 + Adversarial Attack and Defense (对抗攻防)⚔🛡 + Model Compression (模型压缩) ⚙ + Object Detection (目标检测) 🔎 + TensorFlow Learning (T"
+ },
+ {
+  "slug": "axiom",
+  "title": "Axiom",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "deduction",
+   "logic",
+   "strings",
+   "puzzle"
+  ],
+  "pitch": "Find the hidden rule by testing short strings.",
+  "description": "A deduction game in one HTML page: probe short strings, study the counterexamples and name the hidden rule.",
+  "pageTitle": "axiom",
+  "metaDesc": "",
+  "readme": "axiom • A small deduction game that runs as one HTML page. A hidden rule sorts every string over the letters a, b, c (up to length 8, 9,841 strings) into accept or reject. You probe strings to see the answers, then build the rule you think it is. Your rule has to match the hidden one on the whole domain exactly. A wrong guess always hands you a counterexample for free, so guessing is how you learn, not a punishment. •  Play: https://therealalexxx.github.io/axiom/  • Works on phone and desktop. No install, no server, no network. • Scoring: 1 point per probe, 2 per wrong guess, lower is better. The same seed always redeals the same rule, so you can replay a game or share it by sharing its seed. • Tiers: 1 is a single test (like \"starts with b\"). 2 combines two tests. 3 nests them with not. • Design notes • - Rule family: the same lineage as Zendo and Bulls and Cows. The  domain here is for"
+ },
+ {
+  "slug": "b1t-5-gamejam",
+  "title": "B1t 5 Gamejam",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "our cool gamejam project",
+  "description": "our cool gamejam project. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "You. Must. Sleep",
+  "metaDesc": "",
+  "readme": "b1t-5-gamejam our cool gamejam project • - contributors - Dean (https://github.com/DeanLemans) - Chiel (https://github.com/Chielekkuuuh) - Erin (https://github.com/WallErin) https://erwall002.wixsite.com/erin-wall-1  • code is under GPL2+ assets is under CC-BY-SA-4.0  Do not go gentle into that good night,  Old age should burn and rave at close of day;  Rage, rage against the dying of the light. •  Though wise men at their end know dark is right,  Because their words had forked no lightning they  Do not go gentle into that good night. •  Good men, the last wave by, crying how bright  Their frail deeds might have danced in a green bay,  Rage, rage against the dying of the light. •  Wild men who caught and sang the sun in flight,  And learn, too late, they grieved it on its way,  Do not go gentle into that good night. •  Grave men, near death, who see with blinding sight  Blind eyes could "
+ },
+ {
+  "slug": "bartender-en",
+  "title": "Bartender",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "bartender",
+   "cocktails",
+   "customers",
+   "casual"
+  ],
+  "pitch": "Serve cocktails to a cast of odd customers.",
+  "description": "A browser bartender simulation: read the order, mix the drink and keep the customers happy.",
+  "pageTitle": "Bartender Game",
+  "metaDesc": "",
+  "readme": "• 🍸 Bartender Game 🍹   Simple and fun browser-based bartender simulation game  •  Recommended to play on PC. Set screen size to 67% for optimal experience.  •   •    \"You are the master of the bar. Make cocktails as ordered and aim to be the best bartender!\"    •   • --- • 🎮 Play Now •  ▶️ Click to Play  • --- • ✨ Features • - 🍹 Interactive Cocktail Making   Select ingredients, add ice, and shake with intuitive controls. • - 🥂 Realistic Presentation   Animations of liquids mixing and pouring provide an immersive experience. • - 👤 Unique Customers   Customers from various professions appear, each with different lines and reactions. • - 🎵 Jukebox (BGM Selection)   Change the atmosphere of the bar by switching BGM to Jazz, Medieval, Tavern, etc. • - 🌃 Beautiful Design   Moody bar backgrounds and stylish fonts enhance the atmosphere. • - 🏠 Bar Interior Customization   Customize your"
+ },
+ {
+  "slug": "beans-of-power",
+  "title": "Beans OF Power",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "MMO foddian farting simulator",
+  "description": "MMO foddian farting simulator. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Beans of Power by kuviman",
+  "metaDesc": "",
+  "readme": "Beans of Power •   • Play • You can play the game on itch.io. •  The game was initially created for Ludum Dare 51 game jam in 48 hours (the theme was \"Every 10 Seconds\"), you can check out the jam version here, jam version source is available at jam-version branch  • Description •  Rage game . • You have had some magic beans. Now you have power. Too much power. • You are trying really hard to hold that power so you cant even walk like a human. All you can do is roll. •  Use A/D or Left/Right to roll in desired direction . • You can only hold it for so long though. At some point it is going to be too much power and some of it will have to be released, resulting in an auto jump. •  You can also press W/Up/Space to force a jump . This, same as auto jump, releases some of the power."
+ },
+ {
+  "slug": "beyonder",
+  "title": "Beyonder",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Beyonder",
+  "description": "A js13kGames entry, Beyonder. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Beyonder - js13kGames 2022",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "big-bang-incremental",
+  "title": "Big Bang Incremental",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "An incremental game about the expansion of the universe",
+  "description": "An incremental game about the expansion of the universe. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "Big Bang Incremental | AdeptusCode",
+  "metaDesc": "",
+  "readme": "big-bang-incremental An incremental game about the expansion of the universe"
+ },
+ {
+  "slug": "billionaire-space-golf",
+  "title": "Billionaire Space Golf",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Billionaire Space Golf",
+  "description": "A js13kGames entry, Billionaire Space Golf. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Billionaire Space Golf - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Billionaire Space Golf • Play here: https://js13kgames.com/entries/billionaire-space-golf  • Ordinary leisure trips beyond Kármán line just isn't enough for the buckazoid billionaires of 20xx. In the pursuit of new endeavors, Space Golf was invited. Get ready to conquer a fresh nine world course. Why not eighteen worlds you say? Because that would require buckazoid trillionaires, and that's just silly. • This was made by Nelson Berg (8 years), Mio Berg (5 years) and their much older father Niklas Berg. • How to play  The game is best played with keyboard. Use arrow keys to aim and set power and space to shoot. All menus are navigable with the keyboard.  You can also use the mouse or touch. Drag inside the square to aim and set power. Tap or click to shoot.  Earth-like planets are bouncy, sandy planets are sandy, red planets are deadly, white planets has negative gravity.  Your best games"
+ },
+ {
+  "slug": "blasting-shrapnel",
+  "title": "Blasting Shrapnel",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Blasting Shrapnel",
+  "description": "A js13kGames entry, Blasting Shrapnel. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Blasting Shrapnel - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13k2018"
+ },
+ {
+  "slug": "block-crasher",
+  "title": "Block Crasher",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free block-crashing arcade game in your browser: aim, launch, and smash through the stacks",
+  "description": "A free block-crashing arcade game in your browser: aim, launch, and smash through the stacks. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Block Crasher",
+  "metaDesc": "",
+  "readme": "Block Crasher • A free block-crashing arcade game you play in your browser: aim, launch, and smash through the stacks. •  Live: https://jesuslovestyler.github.io/Block-crasher/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "book-of-death",
+  "title": "Book of Death",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Book of Death — a js13kGames 2022 game by @t4khosu & @coronoro",
+  "description": "Book of Death — a js13kGames 2022 game by @t4khosu & @coronoro. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Book of Death - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "2022 JS13K Submission - Book of Death •   •  Controls  - Arrow Keys: move around - Space and Letters: write into the notebook - Enter: go to next line / next page •  Description   Book of Death is a bullet hell game where your goal is to return lost souls back to the realm of death. You can do this by writing the names of the dead into your book of death. This book is inspired by the Book of the Dead, which is part of the  ancient Egypt.  • Submission: https://js13kgames.com/entries/book-of-death • Resources • - kontra.js = 8.0.0 - rollup - soundbox • The current implementation requires a linux/git cmd to run the inline-html.sh file. Please change if you work in another environment. • All graphics and sounds were created by the authors. • Commands • Development   • Build   • Authors • - Christian Staudte - Tim Streicher • - Forked from wil92's repository  - Additional code used from jval"
+ },
+ {
+  "slug": "buggytar",
+  "title": "Buggytar",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "buggytar — a js13kGames 2016 game by Piotr Bogdan",
+  "description": "buggytar — a js13kGames 2016 game by Piotr Bogdan. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "buggytar - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "buggytar JS13k contest entry  •   • Don't know what Buggytar is? Imagine a crossover of a guitar and 80's style synthetiser!  What's more important, though, it's a little buggy. Due to design flaw and technology imperfection, it plays two songs simultaneously.  Can you guess all mixins? • Special thanks to:  Kevin Cennis - for TinyMusic library  Eoin McGrath - for his JS13k gulpfile  Andrzej Mazur - for running this contest"
+ },
+ {
+  "slug": "cadenza",
+  "title": "Cadenza",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "music",
+   "wordle",
+   "daily",
+   "guess"
+  ],
+  "pitch": "Name the composer from a short classical music clip.",
+  "description": "A Wordle-style listening game: hear a clip, guess the composer, then try a daily round or a setlist.",
+  "pageTitle": "Cadenza — Classical Composer Deduction",
+  "metaDesc": "",
+  "readme": "CADENZA — Classical Composer Deduction Game • A Wordle-style classical music listening and composer deduction game. Solo, Daily, and Setlist run in the browser. Friend challenges use Cloudflare Pages Functions. • Features - Conservatoire repertoire: All modes draw from 108 curated recordings. Solo can load up to 400 more from Wikimedia Commons. - Wordle-Style Multi-Metric Deduction: Up to 6 guesses per piece with color-coded and directional ( ↑ / ↓ ) feedback across Composer , Birth Year (±30 years close), Period (adjacent era close), and Nationality (same geographic region close). - Real Concert Recordings & Live Visualizer: Streams MP3/OGG concert recordings directly via the Wikimedia Commons API with a live Web Audio API spectrum visualizer, playback controls, volume/mute, optional hints, and shareable emoji result grids. - Persistent Stats: Tracks games played, win rate, streaks, and"
+ },
+ {
+  "slug": "cant-find-the-page",
+  "title": "Cant Find The Page",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Cant Find The Page",
+  "description": "A js13kGames entry, Cant Find The Page. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Can&#39;t find the page - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13kgame2020 repository for the js13k game • WIP"
+ },
+ {
+  "slug": "changing-world",
+  "title": "Changing World",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Changing World — a js13kGames 2015 game by @adigabai",
+  "description": "Changing World — a js13kGames 2015 game by @adigabai. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Changing World - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "changing-worlds • Decide the fate of the world's socks by navigating a maze to reach decision points, while coping with a rotating controller perspective."
+ },
+ {
+  "slug": "chime-valley",
+  "title": "Chime Valley",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "management",
+   "seasons",
+   "cozy",
+   "valley"
+  ],
+  "pitch": "Run a small valley through the four seasons.",
+  "description": "A calm management game about a valley that changes with the seasons, with a Chinese-language interface.",
+  "pageTitle": "风铃谷的四季",
+  "metaDesc": "",
+  "readme": "• 🎐 风铃谷的四季 · Chime Valley •  一款吉卜力画风的女生向治愈系网页游戏  •  点开链接，推开那扇熟悉的木门 —— 山谷的风，正在等你。  • ▶ 立即游玩：chime-valley.pages.dev • ⭐ 如果喜欢，求一个 Star 支持一下！ •     •       •   •   • --- • 💌 写在前面 •  亲爱的竹鹿：    风铃谷的老屋，留给你。  替我照看好这座房子、那片田园，还有森林里的朋友们。  等风铃重新响起来的那天，你就会明白一切。    —— 奶奶 • 一年前奶奶离开了。你回到童年度过假期的山谷，推开老屋的门——屋里空空荡荡，只有屋檐下那枚旧风铃，被风吹得喑哑作响。 • 你决定留下来，住满一年。 • 这将是怎样的一年呢？ • --- • 🌸 这个游戏是什么样的？ • 想象一下： 宫崎骏的动画 × 《星露谷物语》的田园 × 点开就玩、不用安装的网页 。 • 它很安静，很温柔，没有任何失败惩罚。你按自己的节奏生活—— • 🌱 田园四季 • - 56 个游戏日 ，春夏秋冬各 14 天，季节会真实地流转 - 春天种下土豆和胡萝卜，夏天收获蓝莓，秋天是南瓜和向日葵的金色季节，冬天有耐寒的甜菜根 - 翻土、播种、浇水、收获——每个动作都有专属像素动画 - 雨天不用浇水，作物自己喝水；秋天走进密林深处，会遇见雨夜才发光的蘑菇灯 • 🍲 暖胃料理 • - 16 道治愈料理 ：热可可、蓝莓果酱、莓果蛋糕、南瓜浓汤、蜜烤板栗、奶奶的蜂蜜蛋糕…… - 从田园和森林采集食材，在老屋的灶台烹饪 - 25% 概率触发「大成功！」做出三份 - 把料理送给镇民，好感度悄悄上升 • 🛋️ 布置你的家 • - 25 件家具 随心搭配：壁炉、摇椅、秋千椅、石灯笼、许愿风铃…… - 家的温度升到 2 级以上，清晨会有镇民来敲门做客 - 温度越高，客人越常来（lv2=20% → lv5=80%） • 🔔 九只森林精灵 • 山谷里住着守护者和它的小伙伴们—— •  精灵 相遇   ------- ---------------------"
+ },
+ {
+  "slug": "citadel-game",
+  "title": "Citadel Game",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A turn-based artillery and base-building game for 2 to 4 players, in the browser",
+  "description": "A turn-based artillery and base-building game for 2 to 4 players, in the browser. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Lunar Citadel",
+  "metaDesc": "",
+  "readme": "Lunar Citadel • A turn-based artillery and base-building game for 2 to 4 players, in the browser. Each player starts with a Citadel and launches buildings and weapons from it in ballistic arcs. Every building stays joined to its launcher by a conduit, so each player's base grows as a network across a map that wraps on all four edges. The aim is to find and destroy the other players' Citadels, which look exactly like ordinary Outposts. •  Play it: https://chadj.github.io/citadel-game/ (on a phone or tablet, \"Add to Home Screen\" plays it full screen). • - Play on one screen (hot seat), against computer players, or online. - Seven computer personalities, from hardest to easiest. - Teams, fog of war, wind and a shot clock, chosen by the host. - Twelve maps, two drawn by hand and ten made by the game's own map  generator, or a new map generated with your choice of settings. - Saved replays. •"
+ },
+ {
+  "slug": "cla-go",
+  "title": "Cla-Go",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "shooter",
+   "tactical",
+   "3d",
+   "three.js"
+  ],
+  "pitch": "A tactical shooter with a slide move and heavy recoil.",
+  "description": "A browser tactical shooter built with three.js and plain static files. It aims for weighty gunplay and a burst slide to break position.",
+  "pageTitle": "沙暴行动 · SANDSTORM",
+  "metaDesc": "",
+  "readme": "沙暴行动 · SANDSTORM • 网页版战术射击游戏：拟真战术射击手感 + 爆发式滑铲。纯静态，无需安装，无需联网；支持局域网联机。 •  在线试玩 ： —— 点开即玩，无需下载。 •   •  A 包点 中路交火   --- ---    • 启动 • 双击 index.html （推荐 Edge / Chrome 最新版），点「开始游戏」即可。 点击后鼠标会被锁定并自动全屏，按 Esc 暂停（长按 Esc 退出全屏）。 •  全屏是为了启用浏览器的「键盘锁定」：只有全屏时网页才能接管 Ctrl+W 、 Ctrl+D 等浏览器快捷键。  否则 Ctrl 下蹲 + 移动键会触发浏览器快捷键，抢走鼠标锁定（表现为像按了 Esc 一样跳出暂停菜单）。  不想全屏可在 设置 → 鼠标与移动 关闭「全屏 + 键盘锁定」，并改用 C 下蹲。 • 局域网联机 • 和室友 / 同学在同一个 WiFi 下一起玩（对战，或者同队一起打机器人）： • 1. 其中一台电脑装好 Node.js（LTS 版即可），双击 启动联机服务器.cmd 。  第一次运行会弹出管理员确认，用来在防火墙放行端口，点「是」；窗口里会显示联机地址，例如 http://192.168.1.5:8080 。 2. 两个人都用浏览器打开这个地址（开服务器的那台也可以用 http://localhost:8080 ）。 3. 一个人点「联机对战」→「创建房间」当房主，另一个人点「联机对战」→「加入房间」。 4. 在大厅里选阵营（同一边就是合作打机器人），房主选好模式后点「开始对局」。每队空位会自动补机器人。 • - 支持团队死斗和爆破竞技；房主的电脑负责计算整局对战（机器人、伤害、经济、C4），其他人只需要浏览器。 - 自己的移动在本机即时计算，不会感到延迟；开枪命中由房主按你屏幕上看到的位置判定（延迟补偿）。 - 中途掉线或退出后，回到大厅点「加入进行中的对局」就能回去。房主切出窗口时对局照常进行。 - 连不上时依次检查：两台电脑是不是连同一个 WiFi；服务器窗口有没有关掉；校园网 / 酒店 WiFi 可能禁止设"
+ }
+]

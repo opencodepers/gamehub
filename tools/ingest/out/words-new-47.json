@@ -1,0 +1,168 @@
+[
+ {
+  "slug": "beltz",
+  "pitch": "Connect pulleys with straight or crossed belts so every machine turns. 120 levels, four rule sets and a generator that checks each board can be solved.",
+  "tags": ["puzzle", "machines", "logic", "levels"],
+  "description": "A puzzle game about pulleys and belts. A straight belt joins pulleys that turn the same way, a crossed belt joins pulleys that turn opposite ways. It has 120 levels in four sections, tutorials and a level generator that verifies each board."
+ },
+ {
+  "slug": "captains-log",
+  "pitch": "Run a small empire from one screen, building and expanding with the mouse as the turns pass. Its author calls it a wanted-to-be 4X, built in two weeks.",
+  "tags": ["4x", "strategy", "empire", "mouse"]
+ },
+ {
+  "slug": "clash-of-space",
+  "pitch": "Fly a ship in deep space, shoot the waves of enemies and stay alive as long as you can. A desktop-only remake of the js13k game Radius Raid.",
+  "tags": ["shooter", "space", "arcade", "waves"]
+ },
+ {
+  "slug": "clickerultimategithubio",
+  "pitch": "Click to add to your score, then spend it on upgrades that make each click bigger. A small idle game that keeps counting while the numbers grow.",
+  "tags": ["clicker", "idle", "upgrades", "numbers"]
+ },
+ {
+  "slug": "death-and-taxes",
+  "pitch": "Sit at a defence platform above a city under orbital fire and keep a quarter of the people alive. It needs a VR headset and two hand controllers.",
+  "tags": ["vr", "defence", "space", "survival"]
+ },
+ {
+  "slug": "escape-2021",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "grainearsopposite",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "lido-space",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "logicbot",
+  "pitch": "Program a small bot to walk the grid and light every blue tile, one command at a time. A programming puzzle for players with no coding experience.",
+  "tags": ["programming", "puzzle", "logic", "learning", "levels"]
+ },
+ {
+  "slug": "mario-browser-game",
+  "pitch": "Run right, jump on the platforms and look for hidden boxes on your way to the flag. A Kaboom.js Super Mario clone with a menu and a difficulty setting.",
+  "tags": ["platformer", "mario", "side-scrolling", "open source"]
+ },
+ {
+  "slug": "moloch",
+  "pitch": "Climb the Ancient Tower as a child given to its god, and trade what you love for power. Health is simulated body parts, so a bad fall costs you a knee.",
+  "tags": ["roguelike", "wands", "crafting", "body-horror"]
+ },
+ {
+  "slug": "need-for-js",
+  "pitch": "Steer a car down a busy road with the arrow keys or WASD and keep out of the traffic. Also packaged as a desktop app for players who want it.",
+  "tags": ["racing", "cars", "arcade", "traffic"]
+ },
+ {
+  "slug": "roguelike",
+  "pitch": "Escape a goblin outpost as a prisoner with almost no health and no healing. Every fight can pull the whole floor, so end each one fast or slip past it.",
+  "tags": ["roguelike", "stealth", "turn-based", "escape"]
+ },
+ {
+  "slug": "safe-space",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "snake",
+  "pitch": "Eat, grow longer and turn away from your own tail on a grid. The old Nokia snake, rebuilt in the browser with Phaser.",
+  "tags": ["snake", "arcade", "classic", "grid"]
+ },
+ {
+  "slug": "snake-with-kaboom",
+  "pitch": "Steer a snake around the screen, eat and grow without crossing your own body. A small Kaboom.js build that runs on one page.",
+  "tags": ["snake", "arcade", "grid", "open source"]
+ },
+ {
+  "slug": "sos",
+  "pitch": "Shoot waves of enemies and rescue the marooned engineers left on each one. A retro pixel shoot-em-up where wave ten is the hardest of all.",
+  "tags": ["shooter", "pixel-art", "rescue", "waves"]
+ },
+ {
+  "slug": "space-saver",
+  "pitch": "Push the trash of a space port into the compactor so ships can land and spend. You can only move one block at a time, and a full compactor pays more.",
+  "tags": ["pushing", "sokoban", "space", "arcade"]
+ },
+ {
+  "slug": "starlink-13kb-game",
+  "pitch": "Click to launch satellites into orbit and keep them from hitting the ones already there. One click too close and the network comes apart.",
+  "tags": ["space", "orbit", "clicker", "puzzle"]
+ },
+ {
+  "slug": "storage-space-13",
+  "pitch": "Push crates across a broken freight ship and park them on the leaking vents. Boxes slide until a wall stops them, and you can only stand where boxes are not.",
+  "tags": ["sokoban", "space", "pushing", "vr"]
+ },
+ {
+  "slug": "sunset-stars",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "super-is-hot",
+  "pitch": "Shoot in slow motion, then rewrite the rules on the wall to open a way out. A SUPERHOT and Baba Is You crossover where words of the level can be moved.",
+  "tags": ["first-person", "shooter", "slow-motion", "rule-editing", "open source"]
+ },
+ {
+  "slug": "yet-another-idle-rpg",
+  "pitch": "Send a party to fight on its own, then spend what comes back on skill levels. A text-based idle RPG with a deep skill tree and a save export.",
+  "tags": ["idle", "rpg", "incremental", "text"]
+ },
+ {
+  "slug": "bio-server",
+  "pitch": "Answer creature assembly requests as an organic server model and earn Likes for correct work. Spend the Likes on upgrades that make the next requests easier.",
+  "tags": ["puzzle", "assembly", "upgrades", "matching"]
+ },
+ {
+  "slug": "coding-golf-broken-links",
+  "pitch": "Line up a golf shot, pick a club and time the swing meter on the way back to zero. Land near par on each hole to take the Broken Links trophy.",
+  "tags": ["golf", "sports", "timing", "puzzle"]
+ },
+ {
+  "slug": "covid-fighters",
+  "pitch": "Fight the virus on a small canvas, moving and shooting until the screen is clear. A short arcade game made during the pandemic.",
+  "tags": ["shooter", "arcade", "covid", "waves"]
+ },
+ {
+  "slug": "filenotfound",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "find-the-papers",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fourfold",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "frog-jumper",
+  "pitch": "Hop a frog across a scrolling swamp with one button and a lot of timing. Land on the next pad or lose the run and the score.",
+  "tags": ["one-button", "arcade", "frog", "timing"]
+ },
+ {
+  "slug": "fyranollfyra",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "javascript-tic-tac-toe-project",
+  "pitch": "Play noughts and crosses against an opponent that looks every move ahead. Its minimax search means the best you can get is a draw.",
+  "tags": ["tic-tac-toe", "minimax", "ai", "board"]
+ },
+ {
+  "slug": "js13k-2020",
+  "pitch": "Walk a small island that answers every step with a 404 and find your way through it. Needs a keyboard, a mouse and WebGL2, so it skips Safari.",
+  "tags": ["exploration", "first-person", "puzzle", "island"]
+ }
+]

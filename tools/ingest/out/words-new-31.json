@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "pronto",
+  "pitch": "Tap, click or press space the moment the signal changes to switch lanes. A reaction game where the score is how fast you answer.",
+  "tags": ["reaction", "one-button", "lanes", "arcade"]
+ },
+ {
+  "slug": "purplflow",
+  "pitch": "Shoot your way through a purple VR world built in A-Frame for js13kGames 2018 and inspired by SUPERHOT. It plays without a headset too.",
+  "tags": ["vr", "shooter", "superhot", "a-frame"]
+ },
+ {
+  "slug": "ranger-down",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "robo-galactic-shooter",
+  "pitch": "Blast asteroids before they reach your planet and grab golden stars to keep the battery alive. Run out of power and you go offline for good.",
+  "tags": ["shooter", "asteroids", "space", "arcade", "retro"]
+ },
+ {
+  "slug": "silent-network",
+  "pitch": "Find a route across the network from blue to red, knowing each path can be used only once. A small js13k route puzzle from 2018.",
+  "tags": ["puzzle", "network", "paths", "logic"]
+ },
+ {
+  "slug": "slotjs",
+  "pitch": "Spin a round slot machine made of emoji and watch the symbols line up for the jackpot. Built for phones first, with sound and vibration.",
+  "tags": ["slots", "casino", "emoji", "mobile"]
+ },
+ {
+  "slug": "space-huggers",
+  "pitch": "Run and gun through alien bases with grenades, rolls and a radar, and bring up to four players into co-op. Ten clones is all you get.",
+  "tags": ["run-and-gun", "platformer", "destructible", "co-op", "pixel"]
+ },
+ {
+  "slug": "spacecraft",
+  "pitch": "Collect data tokens from the planets and moons of the solar system while their gravity pulls you off course. Zap the space junk or dodge it.",
+  "tags": ["space", "gravity", "dodge", "probe", "arcade"]
+ },
+ {
+  "slug": "spaceinvader",
+  "pitch": "Shoot down rows of aliens in a MelonJS take on Space Invaders, playable in the browser. The source and the build scripts are in the repo.",
+  "tags": ["shooter", "aliens", "arcade", "melonjs", "open source"]
+ },
+ {
+  "slug": "stacks",
+  "pitch": "Rearrange stacks of pieces until every stack holds the same order, within a limit of moves. Tap to pop a piece and tap again to push it.",
+  "tags": ["puzzle", "stacking", "logic", "moves"]
+ },
+ {
+  "slug": "star-crasher",
+  "pitch": "Pilot a starship over rough terrain in a quasi-3D flight and keep off the ground. The landscape is drawn with a voxel space algorithm.",
+  "tags": ["flight", "voxel", "terrain", "arcade"]
+ },
+ {
+  "slug": "starship-toggle",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "storm-of-the-chaos-bane",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "submersible-warship-2063",
+  "pitch": "Sink enemy submarines before they find you. Sonar shows where they are, but it gives your own position away, so switch it on in short bursts.",
+  "tags": ["submarine", "sonar", "stealth", "naval", "tactics"]
+ },
+ {
+  "slug": "sword-art-offline",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "taptaptap",
+  "pitch": "Tap as fast as you can and beat your score in short rounds. A one-button tapping game built in JavaScript, made to fill a spare minute.",
+  "tags": ["tapping", "one-button", "reflex", "score"]
+ },
+ {
+  "slug": "the-line",
+  "pitch": "Step through a small first-person room and work out how to reach the exit. An A-Frame puzzle entry in the WebXR category of js13k 2018.",
+  "tags": ["puzzle", "first-person", "a-frame", "escape"]
+ },
+ {
+  "slug": "the-melon-man",
+  "pitch": "Jump up randomly generated platforms as high as you can get, with a melon on your head. Space jumps, and A and D move you left and right.",
+  "tags": ["platformer", "jumping", "endless", "silly"]
+ },
+ {
+  "slug": "thecoders-game",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "tower-game",
+  "pitch": "Stack blocks on a tower and lose a heart each time one falls. A perfect stack pays double, and consecutive perfect stacks pay more again.",
+  "tags": ["stacking", "timing", "arcade", "tower"]
+ },
+ {
+  "slug": "wander",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "watashi-no-shashin",
+  "pitch": "Hunt the mall for a wifi signal and take selfies for Tony's followers, typing the caption before anyone else takes the hotspot. Mum arrives in an hour.",
+  "description": "Tony has one hour at the shopping mall before his mother picks him up, and he wants as many likes as he can get. Find a wifi signal, open the phone, hammer the keys to type a caption and send the selfie before other users drop the hotspot.",
+  "tags": ["stealth", "wifi", "selfie", "comedy"]
+ },
+ {
+  "slug": "whirled-on-the-spirit-spiral",
+  "pitch": "Look at objects to move forward in a small VR experiment. There is little to do beyond looking, and it was made for js13kGames 2018.",
+  "tags": ["vr", "experiment", "walking", "a-frame"]
+ },
+ {
+  "slug": "wifihunt",
+  "pitch": "Drive around the city hunting wifi hotspots to finish your download and upload goals. The author calls the result an unfinished prototype.",
+  "tags": ["wifi", "driving", "collecting", "prototype"]
+ },
+ {
+  "slug": "a-snake",
+  "pitch": "Steer a snake around a green field and eat the dots. This A-Frame version of Snake was made for js13kGames 2017 and plays in VR.",
+  "tags": ["snake", "vr", "a-frame", "arcade"]
+ }
+]

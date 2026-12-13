@@ -1,0 +1,607 @@
+[
+ {
+  "slug": "the-lost-panda-miner",
+  "title": "The Lost Panda Miner",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Lost Panda Miner — a js13kGames 2017 game by @Ayuu",
+  "description": "The Lost Panda Miner — a js13kGames 2017 game by @Ayuu. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Lost Panda Miner - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "lost-miner-jsgame You are a panda miner that tried to be romantic by find a rare gem for your lover. Sadly you got lost! Try to get out... and in the same time... find a gem for your lover"
+ },
+ {
+  "slug": "the-neatness",
+  "title": "The Neatness",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, The Neatness",
+  "description": "A js13kGames entry, The Neatness. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "The Neatness - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "[The Neatness][1] •  A walk through life, however thorough,   Ends on a hill a bit too steep.   Bear witness, not to strife and sorrow, –   Bare neatness of eternal sleep.  • Written by Mark Vasilkov for js13kGames in 2022. • If you feel it's too easy, try the Coil levels from the level select screen. They are cursedly hard. (If you don't have Coil, append #coil to the URL.) • For best experience on Android, use the 'Add to Home screen' feature. Seriously, it's amazing how much better the game runs if started from that shortcut. • Thank you for playing! • Released under the [GNU General Public License version 3][2]     • Acknowledgements •  The Neatness is inspired by •  The Looker by Bradley Lovell  The Witness by Jonathan Blow • The following data structures and algorithms were harmed in the making of this game: •  Digital differential analyzer (DDA) based on  [Raycasting tutorial][ack"
+ },
+ {
+  "slug": "the-order-1886-pc-port",
+  "title": "The Order 1886 PC Port",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely used by other projects",
+  "description": "The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely used by other projects. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Discord",
+  "metaDesc": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
+  "readme": "The Order: 1886 para Windows — TOport •   •  O primeiro port de The Order: 1886 para PC, e o que trouxe a maioria das correções de bugs até agora, hoje amplamente usadas por outros projetos. Roda nativo no Windows 10/11: câmera cinematográfica original do PS4, NVIDIA DLSS, até 4K a 120 FPS, ultrawide 21:9, 23 idiomas e um launcher próprio.  •  The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely used by other projects. It runs natively on Windows 10/11: the PS4's original cinematic camera, NVIDIA DLSS, up to 4K at 120 FPS, 21:9 ultrawide, 23 languages and its own launcher.  • O jogo roda direto no processador do PC, sem emulação de CPU. Só o que muda entre PS4 e PC é traduzido: as funções do sistema da Sony e a GPU, cujos comandos e shaders viram Vulkan. Sem janela de emulador, sem scripts de configuração: você aponta a pasta do seu jogo e cli"
+ },
+ {
+  "slug": "the-rainbow-is-right-there",
+  "title": "The Rainbow IS Right There",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Rainbow is Right There — a js13kGames 2026 game by @imkieransmith",
+  "description": "The Rainbow is Right There — a js13kGames 2026 game by @imkieransmith. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Rainbow is Right There - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "The Rainbow Is Right There: An Epic Tale of Galloping • This is a short incremental game for JS13K 2026. The theme is Unicorns and Rainbows . • Gallop. Collect gold. Become more fabulous. Then gallop harder. Sparkle brighter. Get closer. You’re going to catch that rainbow. It’s right there. • Requirements • - Node.js 20.19 or later - npm • The game only needs a current browser. The game does not need a network connection. • Development • Run these commands from a clean checkout: •   • Vite prints the local development URL. Use these files as the main source files: • - index.html  - src/game.js  - src/style.css  • Build • Create the release files with this command: •   • The command creates these files: • - dist/index.html is the playable page. - dist/entry.zip is the submission archive. • The packaging step reports the archive size and its difference from the 13,312-byte limit. • The aud"
+ },
+ {
+  "slug": "the-wandering-wraith",
+  "title": "The Wandering Wraith",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, The Wandering Wraith",
+  "description": "A js13kGames entry, The Wandering Wraith. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Wandering Wraith - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "The Wandering Wraith • A 2d platformer for js13kGames 2019 edition challenge. • You can play it here •   • Controls • - left and rigth arrows for movement - space for jumping • Editor • The game comes with a built-in editor available in development build only.   • Some non-obvious things about editor: • - You can delete objects with \"delete\" key - when path point is select you can:  - cut it using \"c\"  - toggle between straight lines and bezier curves using \"v\" • Getting started • - npm install  • For development • - npm run start  • A dev server is started at http://localhost:8080  • For production • - npm run build  • Ready to use bundle is located in /dist directory. • Thanks for Frank Force for his awesome ZzFX."
+ },
+ {
+  "slug": "theharness",
+  "title": "theharness",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play theharness in your browser, straight from its open-source repository.",
+  "description": "Play theharness in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Harness",
+  "metaDesc": "The Harness — a one-run rope-climbing platformer for Gamedev.js Jam 2026",
+  "readme": "The Harness • A one-run rope-climbing platformer for Gamedev.js Jam 2026 . Theme: MACHINES . •  Climb a dead machine. Reignite the core. One ember, one cable, one run.  • You are the last maintainer of a colossal engine that stopped turning a hundred years ago. The ignition chamber sits at the top of the stalled core, and you're carrying the last live ember on a winch cable — climb the machine's internal shafts, thread the cable through frozen boiler halls and dead gauge shafts, and reignite the core before your ember burns out. • Inspired by the Worms Ninja Rope and Jump King: a single life, a single rope, and a tower that wants you at the bottom. • Visual direction: \"Dead Oscilloscope / CRT Phosphor\" — near-black screen with a single phosphor trace that warms from cold green at the base to white-hot at the ignition core. One ember cable, one run. On ignition, the machine fires back up "
+ },
+ {
+  "slug": "thousand-lives",
+  "title": "Thousand Lives",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "text",
+   "choices",
+   "stories",
+   "chinese"
+  ],
+  "pitch": "Make a choice each turn and reach an ending of your own.",
+  "description": "A Chinese-language text life simulator with ten story scripts, playable to the end without any API key.",
+  "pageTitle": "千世书 · AI 文字人生模拟器",
+  "metaDesc": "千世书 · AI 文字人生模拟器：末世、官场、谍战、仙侠、武侠、科幻等十大题材，免 API Key 即玩，一卷千世，活过千种人生。",
+  "readme": "千世书 · thousand-lives •  AI 文字人生模拟器：一回合一次抉择，走到属于你的结局，免 Key 即玩 •   • 🎮 在线试玩 —— 10 个剧本 · 61 枚成就 · 繁體中文 •   • 点开一个剧本，你就是那个人——宗门里没有靠山的散修、上海孤岛上的潜伏者、废土上刚捡回一条命的幸存者。每回合读一段剧情、落一次子，属性悄悄改写你能看到的下一段故事，直到某一回合书页停在只属于你的结局。 • 开局要什么 •  事项 说明   ------ ------   安装 不用。纯前端，打开网页就是全部   API Key 本地试玩不用——每个剧本自带手写事件池，能整局玩完；AI 驱动才要   一局多长 四十来回合，可随时存档，下次从命书阁接着玩   存档 只在这台浏览器（ localStorage ），清缓存或换设备就会丢   语言 只有中文，简体 / 繁体可切  • 十个剧本 • 每个剧本各有一套属性、事件池与结局，不是换层皮的同一个故事： •  剧本 题材 简介   ------ ------ ------   缥缈仙途 仙侠 凡人踏入修真之门，于宗门倾轧与雷劫心魔间求一线长生   穿书逆袭 穿越 穿成狗血虐文里第三章就领盒饭的炮灰配角，亲手改写原著结局   孤岛谍影 谍战 1940 年上海孤岛，在日伪、租界与重庆三方夹缝中潜伏传情   快意江湖 武侠 提一柄缺口旧刀闯荡江湖，从无名小卒走到一代大侠   乱世谋臣 三国 汉末群雄并起，一介谋士凭一笔一舌择主、献策、定鼎天下   末世求生 末世 病毒爆发后的现代废土，三年间从苟活到重建据点、君临一方   宦海浮沉 官场 新科进士踏入官场，于党争、考成与皇权之间步步为营   群星彼端 科幻 随世代殖民舰驶向三十光年外，守护人类最后的火种   怒海争锋 航海 大航海时代，驾你的第一艘船在宝藏与风暴间搏一个王座   梨园浮梦 民国 民国戏园里苦熬出头的伶人，在乱世粉墨春秋间浮沉  • 十个之外，还可以 用一句主题让 AI 现场生成新剧本 ，或导入别人写好的 JSON 剧本——字段与条件语法见 剧本格式规范。 •"
+ },
+ {
+  "slug": "threadbare",
+  "title": "Threadbare",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rebuild an unraveling world",
+  "description": "Rebuild an unraveling world. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "Threadbare",
+  "metaDesc": "Rebuild an unraveling world",
+  "readme": "Threadbare • A story-driven, collaborative game where players don’t just explore a world—they co-create it. In Threadbare, players rebuild a world unraveling at the seams by recovering knowledge, crafting stories, and designing characters, quests, and cultures drawn from their own lives. •  Threadbare is currently in pre-alpha and being used in select learning programs as a scaffolded learning experience. Learners create non-canon StoryQuests that live alongside the canon narrative. In the future, contributors will be able to contribute canon LoreQuests to the core narrative of Threadbare. • Play the current pre-alpha release of Threadbare, or play development versions. New pre-alpha releases are published every 2–3 weeks. •       • Help Build Threadbare! • Threadbare is open source! We invite interested learners, educators, or game developers to follow along with its development and get"
+ },
+ {
+  "slug": "trace",
+  "title": "Trace",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "arithmetic",
+   "idioms",
+   "language",
+   "solver"
+  ],
+  "pitch": "Hit the target digit with operators, words or Chinese idioms.",
+  "description": "An offline puzzle solver for web and Android: work out arithmetic expressions, English words or four-character idioms that match the day's target.",
+  "pageTitle": "Trace",
+  "metaDesc": "Trace: a fully offline Chinese idiom and English word solver.",
+  "readme": "• Trace Puzzle Toolkit · 词迹 • Three fully offline puzzle-solving tools in one app • Solve four-character Chinese idioms, filter English words, or find arithmetic expressions from gray, yellow, and green clues. Use the tools in a browser or install the unified Android app. •           •  Try online  ·  Download Android APK  ·  Changelog  •  by 2002WYT  •   •     •  Screenshots: Trace 1.2.0 / 截图版本：词迹 1.2.0  •   • Online version • Open the Trace online version on a phone or desktop browser. GitHub Pages publishes the same pages used by the Android app whenever main is updated. • Included tools •  Tool Purpose Standalone file   --- --- ---   Idiom Trace Filter four-character Chinese idioms by character, initial, final, and tone clues idiom-trace/idiom-trace-offline.html   Word Trace Filter 2–18 letter English words by gray, yellow, and green clues word-trace/word-trace-offline-en.html   Equa"
+ },
+ {
+  "slug": "tube-masters",
+  "title": "Tube Masters",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Tube Masters",
+  "description": "A js13kGames entry, Tube Masters. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Tube Masters - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Tube Masters • In Tube Masters, you play daredevil who is tubing down the side of a mountain. Pay attention and avoid the obstacles, while trying to get the highest score possible! • This is a submission for JS13kGames! •   • Objective • Dodge the Red obstacles and pick up the green. The yellow pickups are speed boosts, which will give you 2x points and move you at 2x speed for 2x danger! • Controls • Use the Right and Left arrow keys to move around. •  Extra: if you're curious about some stats, use the escape key • Team • Game •  Zack Urben: GitHub, Twitter • Soundtrack •  Jonathan Darling: GitHub • Postmortem • Following my participation in JS13k 2018, I was really eager to participate again, but I actually forgot about it until I saw the following tweet: •  Today marks the start of #js13k a month-long code-golf game-making extravaganza of k.i.s.s. Join up! it&#39;s free and you can ge"
+ },
+ {
+  "slug": "ugh-guys",
+  "title": "Ugh Guys",
+  "genre": "Strategy",
+  "players": "both",
+  "year": 2026,
+  "licence": "CC0-1.0",
+  "tags": [
+   "rts",
+   "3d",
+   "factions",
+   "real-time"
+  ],
+  "pitch": "Command three factions in an asymmetric real-time strategy bout.",
+  "description": "A browser RTS in the style of StarCraft, set in a mythic pre-flood world, built with Three.js.",
+  "pageTitle": "Shadow of the Watchers — Ancient Apocalyptic RTS",
+  "metaDesc": "A cinematic, browser-based real-time strategy game set in the last age before the Flood. Command priest-king cities, fallen Watchers, or giant-blooded clans. 100% procedural — no engine, no external assets.",
+  "readme": "Shadow of the Watchers •  An ancient-apocalyptic, browser-based real-time strategy game. Command one of three asymmetric factions across a mythic, pre-flood wasteland — build an economy, raise an army, and shatter your enemy before they shatter you. •           •  ▶ Play it in your browser  • --- • Overview • Shadow of the Watchers is a complete, StarCraft-style RTS built from scratch with Three.js and Vite — set in a mythic, pre-flood world of fallen Watchers, giant clans, and bronze-age city-states. There is no game engine, no external art, no audio files, and no copyrighted IP — only the genre's bones: a worker economy, fog of war, tech trees, asymmetric factions, and an AI that comes for your base. Every model, every sound, and the entire map are generated procedurally in code. • The Three Factions • Each faction is genuinely asymmetric — different units, buildings, upgrade trees, co"
+ },
+ {
+  "slug": "unicorn-resurrection",
+  "title": "Unicorn Resurrection",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Unicorn Resurrection — a js13kGames 2026 game by @iShafayet",
+  "description": "Unicorn Resurrection — a js13kGames 2026 game by @iShafayet. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Unicorn Resurrection •  How many times would you bring her back?  • Your mother is dead. Unicorn blood can bring her back, but it cannot keep her safe. • Fight your way through a pixel run-and-gun built for js13k 2026. Kill unicorns, collect their blood before it disappears, and get back to the hospital with a full vat. Your mother wakes. Another unicorn takes her away. You head out again. • Each trip gets harder. You can keep fighting for one more moment with her, or learn to say goodbye. •   • Play Online • Author Hosted: Try on Browser (Desktop or Mobile) • Controls •  Action Keyboard Gamepad / touch   --- --- ---   Move Arrows / WASD D-pad / stick / on-screen pads   Jump, pause, let go Space A   Shoot, pour, continue F X  • Run Locally •   • Then open http://localhost:3000. • Author •  Sayem Shafayet  sayemshafayet.com • Starter kit • This project is built on the JS13K TypeScript Sta"
+ },
+ {
+  "slug": "unicorpse",
+  "title": "Unicorpse",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Unicorpse — a js13kGames 2026 game by @WMAR-9",
+  "description": "Unicorpse — a js13kGames 2026 game by @WMAR-9. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Unicorpse - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Unicorpse (JS13kgames-2026) •  Theme : Unicorn and Rainbow   Category : Desktop & Mobile HTML5 Game (Strictly ≤ 13KB ZIP)   Tagline : Forge the Rainbow Bridge with blood, bone, and starlight. • --- • Gameplay Preview •   •    :-: :-:   Cover (800 × 500) Thumbnail (320 × 320)     Blood Realm (Inside / 8.0s Decay) Pastel World (Surface)   Thumbnail/Cover Image generated by AI (Microsoft Designer)  prompt: High-contrast 2D fantasy game concept art, split dimension. Left side: dark Blood Realm with jagged obsidian cliffs, blood cascades, a stone demon gate, and a glowing red digital timer reading \"8.00 SEC\". Right side: dreamy pastel heaven with floating castle islands, vibrant rainbow arches, and a glowing golden gate. Bridging the dark abyss is a diagonal staircase of seven cute sacrificed unicorns in rainbow order (red, orange, yellow, green, blue, indigo, violet). A determined white unic"
+ },
+ {
+  "slug": "uniphony",
+  "title": "Uniphony",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Uniphony — a js13kGames 2026 game by @csubagio",
+  "description": "Uniphony — a js13kGames 2026 game by @csubagio. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Uniphony - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Uniphony • Uniphony is my entry into the WebXR category of the 2026 js13k game jam. It's a chill narrative game that is really a loose wrapper around a tiny little digital audio workstation with which I invite you to create a song! 🎵 • You are the maestro, and the world is ending. Along your flight to the White Tower, you'll inspire the denizens of Utopia with your music. Tested on my Quest 2 and Apple Vision Pro. Unfortunately, there was no room for a desktop/mobile adaptation in the same build. 😭 • You can watch a playthrough of the entire game on YouTube. •   • Construction • This game is written in TypeScript, with a now fairly standard build pipeline of Rollup (w/ TypeScript, to transpile and combine everything into a single file) = Terser (standard minification) = [some custom automated golfing, mostly turning const into let] = Roadroller (crazy golfing minification) = zip . I di"
+ },
+ {
+  "slug": "unseen",
+  "title": "Unseen",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Unseen",
+  "description": "A js13kGames entry, Unseen. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "UNSEEN - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "UNSEEN • An unseen monster kills billions of birds every year. What is this cause of death? Windows. • Play as a bird collecting money and buying upgrades to make life easier. • About • Game for the 2022 js13kgames competition. • Based on a starter template by @codyebberson. • Built with Kontra.js by @straker."
+ },
+ {
+  "slug": "virtual-batting-cage",
+  "title": "Virtual Batting Cage",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free baseball game in your browser: step into the cage, watch the pitch, and swing",
+  "description": "A free baseball game in your browser: step into the cage, watch the pitch, and swing. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Virtual Batting Cage",
+  "metaDesc": "",
+  "readme": "Virtual Batting Cage • A free baseball game you play in your browser: step into the cage, watch the pitch, and swing — see how many you can drive. •  Live: https://jesuslovestyler.github.io/Virtual-batting-cage/  Home: https://jesuslovestyler.com/ • One self-contained page: no account, no ads, nothing to buy. Released into the public domain (Unlicense — see LICENSE). Built by Tyler with Noki."
+ },
+ {
+  "slug": "void-runner",
+  "title": "Void Runner",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "runner",
+   "endless",
+   "canvas",
+   "fast"
+  ],
+  "pitch": "Run through the void and dodge what comes at you.",
+  "description": "A fast browser runner built with JavaScript and canvas. Keep moving, jump the obstacles and last as long as you can.",
+  "pageTitle": "Void Runner",
+  "metaDesc": "",
+  "readme": "Void Runner. • Void Runner is a full-screen 3D parkour runner built with Three.js and Vite. Sprint across floating moon bridges, dodge hazards, jump broken paths, slide under gates, collect coins, and chain combos while the world accelerates. • Features • - Full-bleed WebGL scene with a giant moon, stars, floating islands, fog, and animated sky bridge. - Stylized human parkour runner built from 3D primitives. - Lane movement, jump, slide, pause, restart, and mobile touch controls. - Procedural hurdles, slide gates, pillars, bridge-gap markers, coins, and shield pickups. - Coins, shields, combo multiplier, score, best score, pause, restart, and game-over flow. - Responsive HUD designed for desktop and mobile. - Local best-score persistence with localStorage . • Controls •  Action Input   --- ---   Move left ArrowLeft or A   Move right ArrowRight or D   Jump ArrowUp or W   Slide ArrowDown "
+ },
+ {
+  "slug": "voxel-musou",
+  "title": "Voxel Musou",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "voxel",
+   "hack and slash",
+   "3d",
+   "crowds"
+  ],
+  "pitch": "One warrior against three hundred soldiers.",
+  "description": "A Dynasty Warriors-style action game made of voxels. Zhao Yun versus a crowd, with Three.js doing the rendering.",
+  "pageTitle": "趙雲 — Voxel Musou",
+  "metaDesc": "",
+  "readme": "Voxel Musou  •  一騎當千 · One warrior. A thousand foes.  •  A voxel action game inspired by Dynasty Warriors. Seven officers, four historical chapters and three ranked trials — playable in your browser.  •       •    ▶ Play now   &nbsp; · &nbsp;  Watch trailer with sound   &nbsp; · &nbsp;  Run locally    •  7 officers &nbsp; / &nbsp; 4 chapters &nbsp; / &nbsp; 3 trials &nbsp; / &nbsp; 4 difficulties  •    Officers &nbsp; · &nbsp;  Campaign &nbsp; · &nbsp;  Trials &nbsp; · &nbsp;  Progression &nbsp; · &nbsp;  Controls &nbsp; · &nbsp;  Development    • --- • Features • Built with Three.js r186 and a fixed 60 Hz simulation . Plain ES modules, with no package installation or build step needed to play locally. • - Officer-specific voxel models, N1–N6 normal strings, C1–C6 charge attacks, air attacks, dodges and scripted Musou sequences. - Story objectives include duels, rescues, defence points, "
+ },
+ {
+  "slug": "vue-material-admin",
+  "title": "Vue Material Admin",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "基于Vue3 、Vuetify、TypeScript、Nest.js、MySql、TypeORM、Redis实现的简洁、轻量的全栈中后台管理模板",
+  "description": "基于Vue3 、Vuetify、TypeScript、Nest.js、MySql、TypeORM、Redis实现的简洁、轻量的全栈中后台管理模板. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Vue Material Admin",
+  "metaDesc": "Material UI Vue Material Admin",
+  "readme": "•    Vue Material Admin   •           •   •   • Vue Material Admin 是一个基于 Vuetify 组件的开源中后台系统模板，采用了 Nesjs + Vue3 + TypeScript 全栈开发，项目前端UI视觉遵循 Material Design 的设计规范，并在 Vuetify 基础组件继续向上构建开发，对其进行了扩展和优化，旨在实现一个简洁、轻量化的中后台解决方案，项目目前阶段主要用于学习、功能展示和开发用例测试，同时也适合作为生产环境项目的启动模板，项目会保持更新、增加更多的功能和优化，欢迎大家来Issue 💭💭💭 聊天交流 ➡️ ➡️ ➡️  •  由于更新了 液态玻璃 卡片模式并且设 置为默认 ，增加了性能提示框切换回普通模式，大多数设备都是不到20帧的性能甚至更低，可以在 设置面板 切换为其它模式就行了，液态玻璃代码在 src/directives/liquidGlass.ts 是一个指令，可以自行修改。 • ⛲ 技术栈 • 前端 - 🧺 框架: Vue3  - 🌲 状态管理: Pinia - 🌈 UI: Vuetify • 服务器 - 💻 框架: Nest.js - 🫙 数据库: MySQL、TypeORM - 🍪 缓存: Redis • 🌻 页面截图 •             • 🍭 在线预览 • - 🌍 Vercel https://vue-material-admin.vercel.app/ • 👊 TODO • 1. 🍳 Vuetify 组件  - ✅ Card  - ✅ Form  - ✅ Data Table  - ✅ Calendar  - ✅ Menu  - ✅ Tree  - loading... 2. 🐝 优化适配  - ✅ 深色模式  - ✅ 适配移动设备(大部分适配)  - ✅ 主题颜色修改  - ✅ 液态玻璃等... 3. 💻 服务器  - ✅ Nest.js  - ✅ MySQL、TypeORM、Redis  - ✅ RBAC 权限"
+ },
+ {
+  "slug": "warbird",
+  "title": "Warbird",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "helicopter",
+   "flight",
+   "sandbox",
+   "3d"
+  ],
+  "pitch": "Fly a helicopter around a browser playground.",
+  "description": "A browser helicopter playground inspired by WARDOGS. Take off, fly the map and see what the airframe can do.",
+  "pageTitle": "Warbird",
+  "metaDesc": "Warbird. A helicopter playground with independent pitch, roll, yaw and collective.",
+  "readme": "Warbird • Fly it · Issues · Contributing • A free browser helicopter playground inspired by WARDOGS. Fly a Little Bird over a mountainous world with independent collective, cyclic and yaw, cockpit and chase cameras, and Doodle or Natural rendering. Warbird uses graphite lines on cool paper, orange flight cues and monospaced instruments. • The handling is an approximation tuned from footage and playtesting. It is not a physics match or an official WARDOGS project. • Run locally • Requires Node.js 22 or newer. No dependencies to install and no build step. •   • Open http://localhost:5173. Click to capture the mouse; Escape opens controls, rebinding, challenges and tuning. •  Input Action   --- ---   W / S Raise / lower collective   A / D Yaw left / right   Q / E Roll left / right   Mouse left / right Roll left / right   Mouse up / down Pitch down / up   Space / Left Ctrl Pitch up / down   "
+ },
+ {
+  "slug": "warp-station-13k",
+  "title": "Warp Station 13k",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Warp Station 13k",
+  "description": "A js13kGames entry, Warp Station 13k. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "Warp Station 13K - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "spacegl WebGL project for js13k 2021 • A space-optimised WebGL miniframework, a city generator using it, and a game using all of above. • Sequel to this https://github.com/baturinsky/boundless-city • Framework is inspired by https://github.com/greggman/twgl.js and other WebGL mini-frameworks. • Licensed as CC0, though I would appreciate crediting if you use it."
+ },
+ {
+  "slug": "wordle-craft",
+  "title": "Wordle Craft",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "word",
+   "wordle",
+   "solver",
+   "tool"
+  ],
+  "pitch": "Plan a Wordle pattern and get the words to type.",
+  "description": "Pick a target word, paint a pattern of greens and yellows, and get the exact words to type into Wordle to make it happen.",
+  "pageTitle": "Wordle Craft",
+  "metaDesc": "Paint a custom Wordle board pattern, then instantly find real words that match it. Free tool for Wordle players and puzzle designers.",
+  "readme": "• Most Wordle grids are luck. This one is designed. • Paint any pattern. Get the exact words to play it out. •   •       • How it works • Wordle Craft walks you through three steps: • 1. Set a target — fetch today's Wordle answer or enter a custom word 2. Paint a pattern — click tiles to assign green, yellow, or gray colors 3. Get your words — the app finds valid words that match your pattern •  Example output for target word SANDY :  •   • Features • - 🎨 7 themes — swap color palettes to match your style - 🔀 Shuffle — randomly repaint the grid for inspiration - 📋 One-click copy — copy each word individually to clipboard - 📖 Real words only — every suggestion is a valid Wordle guess - 📤 Share emojis — export your pattern as a shareable emoji grid - ⚡ No backend — runs entirely in the browser, zero latency • Stack •       •     •   •       • ---  • Contributing • Bug reports and pull"
+ },
+ {
+  "slug": "yarn-planet",
+  "title": "Yarn Planet",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "cosy",
+   "3d",
+   "exploration",
+   "indie"
+  ],
+  "pitch": "A knitted planet you can explore.",
+  "description": "A cosy 3D world stitched out of yarn, with things to find on every side. Slow, warm and made for a short visit.",
+  "pageTitle": "毛线星球 · Yarn Planet",
+  "metaDesc": "背着线团走过小星球，你走过的路会变成一根彩线。 Carry a spool across a little planet; the path you walk becomes a colored thread.",
+  "readme": "毛线星球 · Yarn Planet •       •  Your path becomes a thread. A small-planet walking game in the browser: carry a big spool across a pencil-sketch planet, plug the thread into whatever needs it, and watch color flood back. •  你走过的每一步，都会变成星球上的一根彩线。 一个在浏览器里玩的小星球散步游戏。 •   • ▶ Trailer (27 s): YouTube · Bilibili 中文版 · 1080p downloads &nbsp;&nbsp;🎮 Play: https://yarn.ynot.games/ (desktop and phone, no install) • 📝 Making of, plus a prompt to build your own planet: 中文长文 · English article • About · 简介 • You carry a spool bigger than your head across a tiny planet drawn like an unfinished pencil sketch. The thread lays down along the path you actually walk. Run power from the generator to the lighthouse, water from the hilltop spring to the waterwheel, a string of lights down the old street. The moment a thread connects, color spreads from that spot like watercolor and the town wakes up. • You may "
+ },
+ {
+  "slug": "youve-bot-mail",
+  "title": "Youve Bot Mail",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Youve Bot Mail",
+  "description": "A js13kGames entry, Youve Bot Mail. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "You&#39;ve Bot Mail - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "You've BOT Mail • Goal Meet Sparky at the end point (the purple node) • Instructions  - Use the arrow keys to move the Postman  - Use the HUD to program up to 10 commands for Sparky to follow  - Sparky can go forward, turn left or right, or begin a command loop  - If there is no loop, Sparky will automatically repeat all his commands  - To set Sparky on his route, press GO!  - If you mess up, press RESET to try again • Acknowledgements The game uses Kontra.js for sprite animation, collision, and game loop functionality. The minified package for the JS13K Games Competition was built with rollup. • Credits by Jeff Garber and Adam Reeves • License MIT licensed"
+ },
+ {
+  "slug": "zero-distraction",
+  "title": "Zero Distraction",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Zero Distraction",
+  "description": "A js13kGames entry, Zero Distraction. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Zero Distraction - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Zero distraction - 2018 • About one month ago the JS13K competition started and only two days before the deadline I started working on my game.. I might have been distracted. • That's why I created this game: Go offline and complete the tasks! • The game is created with Phenomenon, my 2kb WebGL library. It's used to create the animated cubes and rainbow particles (last phase)!"
+ },
+ {
+  "slug": "zubspace",
+  "title": "Zubspace",
+  "genre": "Action",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "shooter",
+   "multiplayer",
+   "remake"
+  ],
+  "pitch": "Fly and shoot in a browser remake of SubSpace.",
+  "description": "A remake of the classic SubSpace game that runs in the browser. Fly a ship, shoot other ships and hold the zone.",
+  "pageTitle": "Zubspace – Free Subspace Continuum remake in your browser",
+  "metaDesc": "Play Zubspace, an open-source HTML5 game remaking Subspace Continuum. Fan-made. Jump in and battle other players in your browser.",
+  "readme": "Zubspace •   •  SubSpace, the 1997 online space shooter, rebuilt to play in your web browser.  • Play now at zubspace.gg . There's nothing to install: pick a pilot name, press Play, and you're flying. • SubSpace •  SubSpace is a 2D space shooter video game created in 1995 and released in 1997  by Virgin Interactive which was a finalist for the Academy of Interactive Arts &  Sciences Online Game of the Year Award in 1998. SubSpace incorporates  quasi-realistic zero-friction physics into a massively multiplayer online game.    The game is no longer operated by VIE; instead, fans and players of the game  provide servers and technical updates.    — Wikipedia, \"SubSpace (video game)\"), CC BY-SA 4.0 • SubSpace was made by Burst (Jeff Petersen, Rod Humble and Juan Sanchez) for Virgin Interactive. Its public beta opened in 1996, and its player counts were unheard of for an online game at the tim"
+ },
+ {
+  "slug": "assault-on-city-13",
+  "title": "Assault ON City 13",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Assault on City 13 — a js13kGames 2025 game by @bobgame",
+  "description": "Assault on City 13 — a js13kGames 2025 game by @bobgame. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Assault on City 13 - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "Assault on City 13 • A strategic number-based battle game built with HTML5 Canvas and TypeScript. • Features • - Canvas-based rendering with smooth animations - Number-based combat system - Multiple game screens (map, troops, items, etc.) - Touch and mouse input support - Responsive design that adapts to screen size • Technologies Used • - TypeScript - HTML5 Canvas - Vite (for development and building) - ESLint & Prettier (for code quality) • Installation • 1. Install dependencies:   • 2. Start development server:   • 3. Build for production:   • Project Structure •   • Controls • - Mouse/Touch: Interact with game elements - Buttons: Navigate between screens and actions • Development Notes • The game follows these key patterns: - Event-driven architecture - State management through global constants - Component-based UI system - Responsive canvas rendering • License • MIT License - see LI"
+ },
+ {
+  "slug": "boingkat",
+  "title": "Boing Kat",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "cat",
+   "bounce",
+   "js13k",
+   "arcade"
+  ],
+  "pitch": "Bounce a cat through a 2025 jam game.",
+  "description": "A js13kGames 2025 entry about a bouncing cat, played in the browser.",
+  "pageTitle": "Boing Kat | js13kGames 2025",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "clawz",
+  "title": "Clawz",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "CLAWZ — a js13kGames 2025 game by @fdoganis",
+  "description": "CLAWZ — a js13kGames 2025 game by @fdoganis. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "CLAWZ - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "CLAWZ • CLAWZ : (Im)prove your catness • A WebXR game created for js13k 2025 competition. • Theme of the year: \"Black Cat\" • Credits • - Create using the template : https://github.com/fdoganis/three vite xr js13k (MIT License)   - THREE.js code inspired by   - official THREE.js examples (MIT License)  - https://github.com/Sean-Bradley/StatsVR/blob/master/src/client/demo4.ts (MIT License) •"
+ },
+ {
+  "slug": "cod-black-cat",
+  "title": "Cod Black Cat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "COD: Black CAT — a js13kGames 2025 game by @sorskoot",
+  "description": "COD: Black CAT — a js13kGames 2025 game by @sorskoot. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "COD: Black CAT - js13kGames 2025",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "darkline-paws",
+  "title": "Darkline Paws",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "DarkLine-Paws — a js13kGames 2025 game by @shaurya6903",
+  "description": "DarkLine-Paws — a js13kGames 2025 game by @shaurya6903. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "DarkLine-Paws - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "DarkLine Paws 🐾 A collection of lightweight, browser-based games featuring a cat protagonist. The games are built using vanilla JavaScript and HTML, offering a variety of gameplay experiences from a first-person adventure to a 2D platformer and a classic board game. •   🎮 Game Modes DarkLine Paws offers a selection of distinct games, each with its own unique mechanics and objectives. • 1. DarkLine Paws (3D Maze Adventure) A first-person, pseudo-3D game where you navigate a complex maze. The objective is to find a specific goal while avoiding hazards and collecting items. • Gameplay: Explore a pixelated maze from a cat's perspective. • Mechanics: • Health System: Manage your health, which can be depleted by red \"damage spikes.\" • Healing: Find green blocks to restore health. • Victory Condition: Locate the yellow \"house\" block to win the game. • Controls: • Move: W/S or ↑/↓ • Strafe: A/"
+ },
+ {
+  "slug": "godot-2d-platformer-demo",
+  "title": "Godot 2D Platformer Demo",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "godot",
+   "2d",
+   "demo",
+   "learning"
+  ],
+  "pitch": "Run and jump a small character through a teaching platformer level.",
+  "description": "An open-source 2D platformer built in Godot 4.4 as educational material, playable in the browser.",
+  "pageTitle": "Godot 2D Platformer (Open Source) by SlayHorizon",
+  "metaDesc": "",
+  "readme": "README.fr.md — 🇫🇷 Version française (French version)  • 2D Platformer Demo (Godot 4.4+) • An open-source 2D platformer demo , originally created as an educational material for a school lesson.  Now freely available for anyone to explore, learn from, or extend. •   • --- • Features & What You Could Learn • Player - Simple State machine via callback functions  - Double jump , wall slide , and wall jump mechanics - Custom characters defined through resource files • Game Systems - Collectibles  - Moving platforms  - Grid-based camera  - HUD score display + buttons for music control and level reset  - Music Player  - Shaders : scene transitions and scrolling textures • Godot-Specific - Various use cases of @tool scripts within this project - Custom plugin for placing collectibles (TileMap-like) - Event Bus (Autoload) for centralized event handling • Bonus - Automated Build & Deployment to i"
+ },
+ {
+  "slug": "guardian-cat",
+  "title": "Guardian Cat",
+  "genre": "Action",
+  "players": "single",
+  "year": 2025,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Guardian Cat — a js13kGames 2025 game by @jucarave",
+  "description": "Guardian Cat — a js13kGames 2025 game by @jucarave. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Guardian Cat - js13kGames 2025",
+  "metaDesc": "",
+  "readme": "JS13K - Guardian Cat •  Guardian Cat is a third-person shooter inspired by old-school graphics like Doom .  Play as a black cat who is defending his master’s house against wizard mice, brooms, and other magical creatures.  Fight through waves of enemies, collect treasure, and get a high score.  • --- • Instructions  • You start at your master’s bedroom.  Go down to the first floor to fight the first wave of enemies.  Each enemy you defeat will increase your score.  After all the enemies have been defeated, a new random wave will spawn after 5 seconds.  Collect hearts to increase your health.  • --- • Build • Run: •   • This will generate g.js inside the dist folder. Then open dist/index.html in your browser. • --- • Controls  • - Up/Down arrows : Move forward/backward  - Left/Right arrows : Rotate  - Z : Fire magic missile  - Spacebar : Jump  - R : Restart when dead"
+ }
+]

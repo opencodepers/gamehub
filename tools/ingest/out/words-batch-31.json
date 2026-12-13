@@ -1,0 +1,474 @@
+[
+ {
+  "slug": "pronto",
+  "title": "Pronto",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "Unlicense",
+  "tags": [
+   "reaction",
+   "js13k",
+   "speed",
+   "minimal"
+  ],
+  "pitch": "React as fast as you can when the light changes.",
+  "description": "A reaction game made for js13kGames 2018: the score is how quickly you answer the signal.",
+  "pageTitle": "Pronto",
+  "metaDesc": "",
+  "readme": "Pronto •   • Simple reaction game for [js13kGames][js13kgames] 2018. Theme was \"offline\". • Play it [here][play]. • Tap, click or press space to change lanes when it's time. • Build Requirements • [esbuild][esbuild] is used for minification. You can get it with npm : •  $ npm install --global esbuild"
+ },
+ {
+  "slug": "purplflow",
+  "title": "purplFLOW",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "rhythm",
+   "music",
+   "minimal",
+   "js13k"
+  ],
+  "pitch": "A rhythm game about flow, in purple.",
+  "description": "A js13k 2018 entry that mixes music and movement. Keep the beat and keep the flow going.",
+  "pageTitle": "purplFLOW - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Table of Contents - Description - How to play  - Google Cardboard  - Google Daydream  - Samsung Gear VR  - HTC Vive  - Oculus Rift  - Don't have VR? - Contributing - Releases - Still need help? - Notice • --- purplFLOW PurplFLOW is a VR action shooter game inspired by SUPERHOT made for the js13kGames competition with the A-Frame library for WebVR developed by Mozilla®. The Glitch project of purplFLOW is available here, where you can play and remix the game into your own version. • Mozilla® is a registered trademark of the Mozilla Foundation. • --- How to play 1. Open up purplFLOW on your phone, tablet or computer in the latest up-to-date version of either Chrome or Firefox (though VR might not be possible on a tablet!). Alternatively, you can download the latest release of purplFLOW, unzip it and open index.html located inside the game/ folder (don't know if you need to update?) 2. Get y"
+ },
+ {
+  "slug": "ranger-down",
+  "title": "Ranger Down",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Ranger Down — a js13kGames 2018 game by @nrkn.",
+  "description": "Ranger Down is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Ranger Down - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "RANGER DOWN • Play it here • A game for js13kGames 2018 Offline  • Supports mouse, touch, and keyboard: • WASD/Arrows + ESC + Space/Enter •   • Code • The entrypoint to the unminified, commented TypeScript is  browser.ts • The main game engine is in game.ts, and the map generation is in  map.ts • Minification • First, the TypeScript is compiled to ES6. Then a  home-made and rather crude tool inlines all the  imports to create a single JS file, then makes some  pre-optimizations before calling uglify • Optimization Strategy • - Restricted vocabulary used by in-game text for better compression - Low-res, 1 bit graphics. Very small files compress better as GIF,   bigger files and files with transparency (like player etc) compress better as  PNG - CSS effects to shift color schemes, slight winner over processing pixels via   ImageData  - Store all data in arrays to make data creation/access/"
+ },
+ {
+  "slug": "robo-galactic-shooter",
+  "title": "Robo Galactic Shooter",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "shooter",
+   "retro",
+   "space",
+   "canvas"
+  ],
+  "pitch": "Fly a robot ship and shoot through the galaxy.",
+  "description": "A retro shooter written in TypeScript on HTML5 canvas, with sprite art and sound effects in a small build.",
+  "pageTitle": "Robo Galactic Shooter - Retro Space Shooter Game | Play Now",
+  "metaDesc": "Play Robo Galactic Shooter, a retro arcade space shooter game. Destroy asteroids, survive as long as you can, and collect power-ups. Built with Kontra.js for JS13k Challenge.",
+  "readme": "Robo Galactic Shooter • Retro Video Game developed in Kontra and sfxr JS libraries, as a part of JS13k Challenge 2018. •  First Release: v1.0.0 - Demo and Codebase •  Latest Release: v2.5.1 - Demo and Codebase • Introduction • This is not just another space robot shooter game. Your planet is under threat as asteroids are approaching at uncertain speeds. Your mission is to destroy them all before your battery drains completely and makes you offline permanently. However, you can look for golden stars to recharge your battery. • Survive until you go fully offline! • Features • - Classic arcade-style gameplay with modern synthwave aesthetics - Automatic day/night theme switching based on local time - Procedurally generated sound effects using sfxr  - Smooth animations and particle effects - Responsive design with adaptive scaling - Progressive difficulty as you survive longer • Controls •  K"
+ },
+ {
+  "slug": "silent-network",
+  "title": "Silent network",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "From blue to red, travel the network, but be careful, you can use path only once",
+  "description": "From blue to red, travel the network, but be careful, you can use path only once. js13kGames 2018, by Julien Laville. Open source under MIT.",
+  "pageTitle": "Silent network - js13kGames 2018",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "slotjs",
+  "title": "SlotJS",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "slots",
+   "casino",
+   "emoji",
+   "mobile"
+  ],
+  "pitch": "Spin a circular slot machine and chase the jackpot.",
+  "description": "A mobile-first slot machine built with JavaScript, CSS variables and emoji. Spin the wheel and watch the symbols line up.",
+  "pageTitle": "SlotJS \\ Circular slot machine mobile-first SPA built using JavaScript, CSS variables and Emojis!",
+  "metaDesc": "🎰 Circular slot machine mobile-first SPA built with JavaScript, CSS variables and Emojis!",
+  "readme": "SlotJS  •    🎰 Circular slot machine mobile-first SPA built using JavaScript, CSS variables and Emojis!    🚀 Try it out at danziger.github.io/slotjs !    🔊 Better with sound & vibration on.   •   •           •   • Running It (Development) ------------------------ • Take a look at package.json , the scripts are self-explanatory, but otherwise npm install and npm start work in 90% of teh cases :D • The project will be accessible at http://localhost:8080/slotjs/. •   • Reporting a problem ------------------- • Don't hesitate to report any issue you find in this website/project by opening a new issue in this repository, but please make sure that problem hasn't been reported before by another user as an Issue or already appears in the TODO file. •   • Implementation Details, Limitations & Possible Improvements ----------------------------------------------------------- • Not Random • Inste"
+ },
+ {
+  "slug": "space-huggers",
+  "title": "Space Huggers",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2018,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "run and gun",
+   "pixel",
+   "space",
+   "arcade"
+  ],
+  "pitch": "A run-and-gun platformer in space.",
+  "description": "Shoot through a scrolling alien base, rescue the huggers and fight the boss at the end. Made by KilledByAPixel with a tiny code budget.",
+  "pageTitle": "Space Huggers",
+  "metaDesc": "A run and gun roguelike platformer with destructible environments",
+  "readme": "• The empire is spreading like a plague across the galaxy and building outposts on remote planets. You are an elite rebel soldier tasked with wiping out those bases. Explore strange planets using your tools of destruction and eliminate the invaders! You have only 10 clones left, 3 more will be replenished after each mission. Good luck, have fun, and give space a hug for me. • Copyright 2021 Frank Force, released under the GNU GPL v3.0 • PLAY SPACE HUGGERS! OFFICIAL JS13K BUILD VIDEO DEMO • How To Play - Use WASD or D-Pad - Move, jump, and climb - Z or Left click - Shoot - Most things will break, some will burn - X or Middle click - Roll - brief invulnerability, does damage, gives a boost, puts out fire - C or Right click - Grenade - 3 per life, use wisely - You can also use a Xbox or SNES style controller, connect up to 4 for co-op play! - Kill all enemies to complete the level - A radar"
+ },
+ {
+  "slug": "spacecraft",
+  "title": "SPACECRAFT",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "“Space, the final frontier” is your ultimate destination in SPACECRAFT",
+  "description": "“Space, the final frontier” is your ultimate destination in SPACECRAFT. js13kGames 2018, by Csaba Csecskedi. Open source under MIT.",
+  "pageTitle": "SPACECRAFT - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "S P A C E C R A F T • \"Space, the final frontier\" is your ultimate destination in SPACECRAFT. But first, your mission is to collect as many data tokens as possible from the planets and moons of the Solar System. As their gravity accelerates you have to stay on track as well as dodge space junk and asteroids, or zap them with your booster, at least until your probe goes OFFLINE. • PLAY"
+ },
+ {
+  "slug": "spaceinvader",
+  "title": "Spaceinvader",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "melonjs",
+   "open source",
+   "browser"
+  ],
+  "pitch": "MelonJS Space Invaders-like space shooter game implementation",
+  "description": "MelonJS Space Invaders-like space shooter game implementation. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Space Invader",
+  "metaDesc": "",
+  "readme": "Space Invader • A MelonJS Space Invaders-like space shooter game. You can play the latest stable release right here in your browser, at https://franciscoknebel.github.io/spaceinvader/. • Instructions to create an executable for most platforms can be found below. • Inspired by the example from http://melonjs.github.io/tutorial-space-invaders/ •  development      •  master      •   • Development • Before anything, please read the CONTRIBUTING.md file, for all the project guidelines. • To build, be sure you have node installed. Clone the project: •  git clone --recurse-submodules https://github.com/FranciscoKnebel/spaceinvader.git • Then in the cloned directory, simply run: •  npm install • Install the submodule dependencies too: •  npm run install-submodules •  Be sure to check if the module projects have any other setup on their respective README.md files. • You must also have grunt-cli i"
+ },
+ {
+  "slug": "stacks",
+  "title": "Stacks",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "blocks",
+   "levels",
+   "arcade"
+  ],
+  "pitch": "Climb three towers of stacked blocks, level by level.",
+  "description": "A block-stacking platformer with hundreds of levels split across three towers and a progress screen for each.",
+  "pageTitle": "Stacks",
+  "metaDesc": "",
+  "readme": "Stacks • Stacks is a simple puzzle game to rearrange the same kind of the pieces in a horizontal row. • After rearranging, all the stacks will be in the same order of the pieces. • The order of the pieces is not a fixed order, so it may be different depending on the problem. • If it is arranged within the limit of moves, the problem is cleared. • This game is playable in mobile and desktop browser. • - Playable: https://stackshub.github.io/stacks/ - Repository: https://github.com/stackshub/stacks • How to play • - First, tap a stack to pop a piece. - Then, tap another stack to push the piece. - Alternatively, drag between stacks to move a piece. • Keyboard controls •  Key Control   ------------- --------------------------------   Left, A Move cursor left   Right, D Move cursor right   Up, W Pop / Push (at cursor)   Down, S, \\- Undo   Escape, 0 Retry   1, 2, 3, 4, 5 Pop / Push (correspond"
+ },
+ {
+  "slug": "star-crasher",
+  "title": "Star-Crasher",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "space",
+   "ship",
+   "dodge"
+  ],
+  "pitch": "Fly a ship through a dark field and dodge what comes.",
+  "description": "A js13kGames 2018 entry by @Lukenickerson set in open space.",
+  "pageTitle": "Star-Crasher - js13kGames 2018",
+  "metaDesc": "Star Crasher game for js13k 2018",
+  "readme": "Star-Crasher A quasi-3d starship piloting game for js13k 2018 • Version 1.0 Submission for js13k 2018 • Original made for js13k competition 2018 over the course of several days • Play Now •  v1.0 (13k) on deathraygames.com • Screenshot:   • JS13k •  JS13k Rules: Make a game with a package size less than 13k (13,312 bytes)  See all the entries for the competition at http://2018.js13kgames.com/ • Size •  Source: 31.7 KB (32,519 bytes)  - scripts 25.7 KB  - styles 3.18 KB  - index.html 2.79 KB  didn't minify   Zipped: 10.3 KB (10,648 bytes) • Credits •  Developed by Luke Nickerson  Incorporates some great algorithms by others:  Sebastian Macke's brilliant Voxel Space algorithms (ES6 version)  Hunter Loftis's terrain-generation algorithm  Inspired by Orion (LD31) by feiss •"
+ },
+ {
+  "slug": "starship-toggle",
+  "title": "Starship Toggle",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Starship Toggle — a js13kGames 2018 game by @GregorySDTaylor & @MichaelTaylor96.",
+  "description": "Starship Toggle is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Starship Toggle - js13kGames 2018",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "storm-of-the-chaos-bane",
+  "title": "Storm of the Chaos Bane",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2018,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "battle",
+   "units",
+   "pixel"
+  ],
+  "pitch": "Hold a grassy battlefield against waves of enemies.",
+  "description": "A js13kGames 2018 game by @foumart that drops you into a field of units and fights.",
+  "pageTitle": "Storm Of The Chaos Bane - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "StormingChaos"
+ },
+ {
+  "slug": "submersible-warship-2063",
+  "title": "Submersible Warship 2063",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "submarine",
+   "sonar",
+   "js13k",
+   "stealth"
+  ],
+  "pitch": "Steer a submarine through dark water on a sonar grid.",
+  "description": "A js13kGames 2018 game by @herebefrogs with a radar ring, a light beam and a warship under your control.",
+  "pageTitle": "Submersible Warship 2063 - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "SUBmersible WARship 2063 ======================== • My game entry for JS13K Games 2018 on the theme \"Offline\", and tribute to Micropose's 1993 submarine simulator Subwar 2050. • Special thanks to Mark Sparling who composed the musical track on Soundbox, Florent Cailhol who introduced me to Entity-Component-Systems and contributed some code optimizations, and Andrzej Mazur for running the JS13K Games competition year over year. • Goal ---- Enemy submarines have invaded your perimeter. Fight back and sink them all! • Turn your sonar online to locate your enemies, but beware that it gives your position away! Turn your sonar offline to disappear from their radar, and them from yours... • Controls -------- Arrow/WASD (ZQSD on French keyboard): Move your submarine. Space: Fire a torpedo. • F or O: Toggle your sonar online or offline. • P: Pause or resume the game. • Developer's corner ========"
+ },
+ {
+  "slug": "sword-art-offline",
+  "title": "Sword Art Offline",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "story",
+   "pixel",
+   "adventure",
+   "js13k"
+  ],
+  "pitch": "Get logged out of the game and into the city.",
+  "description": "A js13k 2018 entry about being stuck offline. Explore, talk and work out how to get back in.",
+  "pageTitle": "Sword Art Offline - js13kGames 2018",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "taptaptap",
+  "title": "TapTapTap",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "tapping",
+   "reflex",
+   "score",
+   "one button"
+  ],
+  "pitch": "Tap as fast as you can and beat your score.",
+  "description": "An open-source tapping game built with JavaScript. Short rounds, one input and a score to improve.",
+  "pageTitle": "TapTapTap - Open source tapping game built with Javascript",
+  "metaDesc": "Open source tapping game built with Javascript",
+  "readme": ""
+ },
+ {
+  "slug": "the-line",
+  "title": "The Line",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "cube",
+   "room",
+   "first-person"
+  ],
+  "pitch": "Move a purple cube through a white room to the exit.",
+  "description": "A js13kGames 2018 entry by @Juankz built as a small first-person puzzle room.",
+  "pageTitle": "The Line - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "theline An A-Frame game for js13k 2018. WebXR category • Development •  Prerequisites  - Node js https://nodejs.org/en/ - grunt-cli npm install -g grunt-cli  - Node serve npm install -g serve  •  Running on local machine  • Use node serve command: serve . This will setup a server looking for an index.html file on the directory where was executed. •  If you try to open the index.html file on the browser without a server, it will not load any images or sounds.  •  Distribution  • Use grunt-cli command: grunt default . • This will apply minification to files (js,html) and compresion to images (png,jpg,svg) and locates them inside the dist/ folder. Aditionally creates a .zip file of the dist/ folder. •  Warning  • The code of this project is quite messy, some portions are commented and understandable, some other may not. So use at your own risk"
+ },
+ {
+  "slug": "the-melon-man",
+  "title": "The Melon Man",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "jump",
+   "silly",
+   "short"
+  ],
+  "pitch": "Jump a man with a melon on his head to the top.",
+  "description": "A small platformer about a man wearing a melon who has to reach the top of the level. Silly, short and built for quick tries.",
+  "pageTitle": "The melon man",
+  "metaDesc": "",
+  "readme": "• The-Melon-Man • The goal is to jump through randomly-generated platforms and get as high as possible. Use space to jump, and A, D or arrows to move left / right. •  DEMO < • For contributors • How to add a new platform? 1. Add a new texture: modify textures.png file, where each texture is 24 pixels high and wide. (You can add new ones wherever you want) 2. Specify the platform's structure and add it to the generator:  - Open the generator.js file and add a new structure to array of structures:    - After that you can tell the generator where to place your platform:   •"
+ },
+ {
+  "slug": "thecoders-game",
+  "title": "Thecoders Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "The_Coder's Game — a js13kGames 2018 game by @addisoncraik.",
+  "description": "Thecoders Game is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "The_Coder&#39;s Game - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Js13k2018 Here is the code for my 2018 Js13kGames entry! • I will be commenting code later!"
+ },
+ {
+  "slug": "tower-game",
+  "title": "Tower Game",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "stacking",
+   "canvas",
+   "arcade",
+   "timing"
+  ],
+  "pitch": "Stack floors as high as you can without toppling.",
+  "description": "An HTML5 canvas game about stacking a tower. Time each floor, keep the balance and see how high it goes.",
+  "pageTitle": "Tower Building",
+  "metaDesc": "",
+  "readme": "• English 简体中文 •  Tower Building Game    •  a tower building game based on ES6 and Canvas (Tower Bloxx Deluxe Skyscraper) • Demo    Link to online Demo (Demo Link)   Mobile Devices can scan following QR code:        • Game Rule • The following are the default game rules: • - The player starts with 3 hp, indicated by the hearts in the top right corner of the screen. Every time a Tower block falls the player loses 1 hp, and the game ends when hp is depleted. • - The player earns 25 points for every succesful stacked block (Success). If a block is stacked pefectly (Perfect) on top of the previous one, then the player is rewarded with 50 points instead. Consecutive Perfects awards additional 25 points. •  Note: Each Success or Perfect constitutes a floor  •  For example, the first Perfect awards 50 points. The second consecutive Perfect awards 75 points.  The third consecutive Perfect awards"
+ },
+ {
+  "slug": "wander",
+  "title": "Wander",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "explore",
+   "js13k",
+   "3d",
+   "islands"
+  ],
+  "pitch": "Explore floating islands with a small figure on the rock.",
+  "description": "A js13kGames 2018 game by @razh: a soft 3D landscape of islands to walk across.",
+  "pageTitle": "Wander - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13k-2018 🎛"
+ },
+ {
+  "slug": "watashi-no-shashin",
+  "title": "Watashi No Shashin",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Watashi no shashin — a js13kGames 2018 game by @Hambo3.",
+  "description": "Watashi No Shashin is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Watashi no shashin - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Watashi no shashin • Game entry for js13kGames 2018 •  Tony must send selfies to his followers on the internet to document his day at the local shoping mall. His mom is picking him up in 1 hour so he must gain as many likes as possible before she arrives.    As Tony, you must search the mall for a wifi signal (indicated top right) and take a selfie with a relevant txt.    Press [B] to open your phone when you have a signal and press [Space] repeatedly to type a txt. •  When done the green send button will activate, press [return] to send.  The stronger your signal, the faster you can enter text. •  When the trolls see that you have a signal they will try and get to it also, too many users at a wifi hotspot will drop the signal and you will be 'Offline'. The lower the trolls using your hotspot the more likes you are likely to get. •  Haters will chase you, and may send dislikes about your"
+ },
+ {
+  "slug": "whirled-on-the-spirit-spiral",
+  "title": "Whirled on the Spirit Spiral",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "This is VR experiment with a little interaction, just look at objects to move forward",
+  "description": "This is VR experiment with a little interaction, just look at objects to move forward. js13kGames 2018, by Andras Serfozo. Open source under MIT.",
+  "pageTitle": "Whirled on the Spirit Spiral - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "For https://2018.js13kgames.com/"
+ },
+ {
+  "slug": "wifihunt",
+  "title": "WiFiHunt",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "arcade",
+   "small"
+  ],
+  "pitch": "Hunt for signal in a 2018 jam entry.",
+  "description": "A js13kGames 2018 entry with the game held inside thirteen kilobytes of JavaScript.",
+  "pageTitle": "WiFiHunt | js13kGames 2018",
+  "metaDesc": "",
+  "readme": "WiFiHunt •  Go around the city looking for WiFi hotspots to complete the download and upload goals. • My entry for JS13kGames 2018. • Theme: offline  •   •    Repo tree as of submission · ZIP as of submission    • Note • For several reasons (including exams and lack of time management), my game didn't come out very polished. • This is very much a prototype. I never got to fully test the game so it might be unbeatable, it might be too easy. I don't even know. I made way too many compromises to meet the deadline. Not proud of the result. But then this was my first time making a game or even working with HTML5 Canvas. I definitely learn a hell lot. • I'll probably work on fixing bugs and improving the game even though the competition is already over. • I've written a blog post about my journey this year and the lessons I learnt.  • Playing • Controls • Key Action ---------- ----------------"
+ },
+ {
+  "slug": "a-snake",
+  "title": "A-Snake",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "snake",
+   "arcade",
+   "js13k",
+   "2017",
+   "solo"
+  ],
+  "pitch": "Steer the snake around the pale field and pick up every dot.",
+  "description": "A js13kGames 2017 entry by @fraziern. Clean green field, a round head and a tail that gets longer.",
+  "pageTitle": "A-Snake - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "A-Snake WebVR / A-Frame Snake Game • Created for the 2017 js13kGames competition."
+ }
+]

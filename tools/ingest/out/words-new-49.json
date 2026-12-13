@@ -1,0 +1,178 @@
+[
+ {
+  "slug": "chicken-on-a-line",
+  "pitch": "Swipe the end of a line to keep a chicken balanced on it, and click to jump over the bugs that push you off. A physics arcade game where 2000 points wins.",
+  "tags": ["physics", "arcade", "balancing", "chicken"],
+  "description": "A physics arcade game made for a 2018 game jam. Swipe the end of the line to keep the chicken balanced, click to jump the bugs, and reach 2000 points to win."
+ },
+ {
+  "slug": "classic-pool-game",
+  "pitch": "Play eight-ball pool against a friend or an AI with several difficulty levels. Aim with the mouse, set the power with W and S, and clear your group first.",
+  "tags": ["pool", "eight-ball", "two-player", "physics"]
+ },
+ {
+  "slug": "dude-sidescroll",
+  "pitch": "Run and jump through a forest as Dude to save a kidnapped princess from the goblins and their master. A side-scrolling demo, with the full game still to come.",
+  "tags": ["platformer", "side-scrolling", "goblins", "demo"]
+ },
+ {
+  "slug": "exo",
+  "pitch": "Place towers and hold the line against waves of enemies in a tower defence game that fits inside 13 kilobytes. A 2018 jam entry by two authors.",
+  "tags": ["tower-defence", "waves", "strategy"],
+  "description": "A tower defence game built for a 2018 game jam, small enough to fit in 13 kilobytes. Its repository describes it as a tower defence game under 13 kB."
+ },
+ {
+  "slug": "js13kgames2018stormofchaos",
+  "pitch": "Play prince Corwin of Amber on his journey to the end of the world in a turn-based role-playing game based on Roger Zelazny's book. It plays offline too.",
+  "tags": ["rpg", "turn-based", "fantasy", "story", "offline"],
+  "description": "A turn-based role-playing game for a 2018 game jam, based on the Courts of Chaos from Roger Zelazny's Chronicles of Amber. You play prince Corwin on his road to the end of the world."
+ },
+ {
+  "slug": "labyrinth",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "littlejsworld",
+  "pitch": "Steer a small square to the blue goal with the arrow keys and keep away from the red ones. A first game in plain JavaScript, with a few kind words on screen.",
+  "tags": ["maze", "avoidance", "arcade", "squares"]
+ },
+ {
+  "slug": "risky-nav",
+  "pitch": "Cross a forest full of creatures that feel the flow of networks, and go online only when you need the map. Arrow keys move, O toggles the navigation.",
+  "tags": ["stealth", "survival", "offline", "top-down"],
+  "description": "A 2018 jam game built on the theme Offline. Creatures in the forest can sense a network connection, so going online for navigation makes you easy to find."
+ },
+ {
+  "slug": "secret-republic-browser-based-cyber-security-rpg-v3",
+  "pitch": "Break into servers from a terminal, upgrade your own machines and join an organisation to take zones in weekly hackdowns. A cyber security role-playing game.",
+  "tags": ["hacking", "terminal", "rpg", "multiplayer", "cyberpunk"]
+ },
+ {
+  "slug": "service-provider",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "spaceducts",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "star-battle",
+  "pitch": "Fly a ship with W, A, S and D and fire with space while your fuel drops a point a second. Shoot enemies, grab fuel bottles and do not hit your friends.",
+  "tags": ["space", "shooter", "arcade", "fuel"],
+  "description": "A spaceship shooter drawn on a canvas, written as a topic for the 2017 Abu Dhabi World Skills competition. Fuel drains by one point a second, so grab the bottles."
+ },
+ {
+  "slug": "super-section",
+  "pitch": "Fly a ship towards a never-ending horizon and dodge the obstacles that come at you. Points from each run buy upgrades in this incremental tube shooter.",
+  "tags": ["shooter", "tube", "incremental", "arcade", "upgrades"],
+  "description": "An incremental tube shooter inspired by Super Hexagon and Internal Section, made for a 2018 game jam. You fly towards a never-ending horizon and spend each run's points on upgrades."
+ },
+ {
+  "slug": "system-crawler",
+  "pitch": "Crawl the network with the arrow keys and type commands in a terminal to install programs. Beat enemies to raise your version, and keep latency under 400.",
+  "tags": ["roguelike", "terminal", "hacking", "dungeon"],
+  "description": "A roguelike dungeon crawl through a network, made for a 2018 game jam. Move with the arrow keys, open a terminal with Escape and type help, install or uninstall to equip programs."
+ },
+ {
+  "slug": "ultimatewarfare",
+  "pitch": "Grow an army and send sniper teams, spies and stealth bombers at your rivals' key buildings. A persistent browser strategy game with over 2,000 accounts.",
+  "tags": ["strategy", "multiplayer", "persistent", "war"]
+ },
+ {
+  "slug": "you-have-to-get-off-line",
+  "pitch": "Walk a line about four pixels wide between lasers, pressing space a lot to get through. A short story told through obstacles until you are off line.",
+  "tags": ["lasers", "one-button", "precision", "story"],
+  "description": "A game about walking a fine line, about four pixels thick, between lasers and more lasers. Press the spacebar a lot, or tap on a phone, and follow the story to its end."
+ },
+ {
+  "slug": "battle-city",
+  "pitch": "Drive a tank, break through brick walls and keep the enemy from your base. A remake of the NES classic with two players, a level editor and AI takeover.",
+  "tags": ["tanks", "arcade", "remake", "two-player", "level-editor"]
+ },
+ {
+  "slug": "forgotten-island",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "lost-in-cyberspace",
+  "pitch": "Team up over a voice call: one player moves a hacker through a corporate maze, the other reads access codes from a terminal. Two players, two devices.",
+  "tags": ["co-op", "two-player", "voice", "maze", "hacking"]
+ },
+ {
+  "slug": "lost-in-metaverse",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "lost-luggage",
+  "pitch": "Sort luggage at a busy airport and make sure no bag goes missing. Each level brings more passengers, so the belt gets harder to keep up with.",
+  "tags": ["airport", "sorting", "arcade", "management"]
+ },
+ {
+  "slug": "lost-time",
+  "pitch": "Read the story and pick what the character does next in a choose-your-own-adventure tale. An interactive fiction that fits in under 13 kilobytes.",
+  "tags": ["interactive-fiction", "story", "choices", "text"]
+ },
+ {
+  "slug": "save-the-lost-friend",
+  "pitch": "Wake up in shark-filled water, work out who you are and cross five levels to save a friend. Half the levels are side-scrolling and half are top-down.",
+  "tags": ["platformer", "top-down", "story", "sharks", "levels"]
+ },
+ {
+  "slug": "search-of-sounds",
+  "pitch": "Steer a ship towards a distress signal by listening for the loudest sound, then repeat a code to steady the station's cores. Nine stations wait in the ocean.",
+  "tags": ["audio", "exploration", "puzzle", "ship"],
+  "description": "An entry for the 2017 jam on the theme Lost. Nine research stations sit in sectors with their own electromagnetic noise; you find each one by sound, then repeat a code to stabilise its cores."
+ },
+ {
+  "slug": "searchx",
+  "pitch": "Look at a set of cubes and click the one whose surface text is different from the rest. A three.js puzzle about spotting the odd cube as the set grows.",
+  "tags": ["3d", "observation", "puzzle", "cubes"]
+ },
+ {
+  "slug": "soldier-run",
+  "pitch": "Survive as a soldier by standing on the colour that matches your own, so the enemies cannot see you. An arcade shooter built for a 2017 jam.",
+  "tags": ["shooter", "colour", "arcade", "camouflage"],
+  "description": "An arcade shooter from the 2017 game jam about hiding in plain sight: the player survives by standing on the colour that matches his own."
+ },
+ {
+  "slug": "truly-kryptic",
+  "pitch": "Work out the secret word or phrase for each level and climb a ranking against other players. Only a few finish it and reach the hall of fame.",
+  "tags": ["word", "puzzle", "riddles", "leaderboard"]
+ },
+ {
+  "slug": "where-were-going-we-do-need-roads",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "bomberman-js",
+  "pitch": "Place bombs, blow up the blocks and stay out of your own blast in a browser remake of the NES Bomberman. Built with Phaser as a tribute to the original.",
+  "tags": ["bomberman", "arcade", "remake", "maze"]
+ },
+ {
+  "slug": "complicit",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "js13k-glitch",
+  "pitch": "Traverse 20 rooms that get harder as you go and collect the blaster and glitch power-ups on the way to the reward. A 2016 jam puzzle game.",
+  "tags": ["puzzle", "rooms", "power-ups", "glitch"],
+  "description": "Glitchformer is a 2016 jam puzzle game about getting through twenty rooms that get harder as you go. Collect the blaster and the glitch power-ups to claim the reward."
+ },
+ {
+  "slug": "opendominion",
+  "pitch": "Pick a race, build a dominion and raid your neighbours in a round that lasts a few weeks. An open-source take on the old browser war game Dominion.",
+  "tags": ["strategy", "multiplayer", "fantasy", "persistent"]
+ },
+ {
+  "slug": "unangband",
+  "pitch": "Play Unangband, the Angband variant that Andrew Doull built and kept up until version 0.6.4c. A classic turn-based dungeon crawl, played in the browser.",
+  "tags": ["roguelike", "dungeon", "angband", "classic"]
+ }
+]

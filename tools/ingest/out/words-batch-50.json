@@ -1,0 +1,624 @@
+[
+ {
+  "slug": "bubble-jumper",
+  "title": "Bubble Jumper",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "platformer"
+  ],
+  "pitch": "Bubble Jumper — a js13kGames 2015 game by @dqsmith.",
+  "description": "Bubble Jumper is a platformer entry from js13kGames 2015. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Bubble Jumper - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "bubblejumper-js • A simple game for simple people • Install 1. Download or clone repo. 2. Run npm install at the root folder. 3. Run grunt  4. Open index.html in the dist folder. •"
+ },
+ {
+  "slug": "fantastic-monster-chronicles",
+  "title": "Fantastic Monster Chronicles",
+  "genre": "Action",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Fantastic Monster Chronicles — a js13kGames 2015 game by @ehtd.",
+  "description": "Fantastic Monster Chronicles is an action entry from js13kGames 2015. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Fantastic Monster Chronicles - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "js13k 2015"
+ },
+ {
+  "slug": "invertagon",
+  "title": "Invertagon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Invertagon — a js13kGames 2015 game by @PixelJerry.",
+  "description": "Invertagon is an action entry from js13kGames 2015. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Invertagon - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "JS13K-Invertagon ====================== • Game entry for the JS13K Game challenge • Invertagon # Invertagon is a puzzle game, where the player needs to invert the colours on the board back to the primary (Red, Green or Blue) colours. This is done by placing different inverters on the board. These inverters influence primary and secondary colours, as well as each other. • The theme was reversed and I decided to take a spin on that and go for inversing colours. • Controls # The game is played with the mouse only. • Credits #  Jeremy de Reuck - Programming, Art and Game design • Screenshots#"
+ },
+ {
+  "slug": "its-a-lovely-day-for-a-drive",
+  "title": "Its A Lovely Day For A Drive",
+  "genre": "Action",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "It's a Lovely Day for a Drive — a js13kGames 2015 game by @parasyte.",
+  "description": "Its A Lovely Day For A Drive is an action entry from js13kGames 2015. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "It&#39;s a Lovely Day for a Drive - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "It's a Lovely Day for a Drive • A ridiculous js13k-2015 game. •  \"It's like Desert Bus. Only worse.\"    ~ Said No One Ever • About • Lovely Drive pays homage to Desert Bus. You are a driver on a lonely desert highway with nothing but the wind rushing by and your chill tunes on the radio. Unfortunately, your transmission is stuck in reverse. But that won't stop you from enjoying this lovely day... • Consider: the theme for js13k-2015 is \"Reversed\". If Desert Bus was the worst game ever made, and Lovely Drive is Desert Bus in reverse , then by that logic Lovely Drive is the best game ever made . •   • Controls •  USB or Wireless Gamepad: Left joystick to steer, [almost] any button for throttle  Keyboard: A (:arrow left:) and D (:arrow right:) to steer, S (:arrow down:) for throttle  Mobile: Tilt sensor to steer, tap/hold for throttle • Tips • Use a gamepad for the best possible experience."
+ },
+ {
+  "slug": "reverse-gravity-ninja",
+  "title": "Reverse Gravity Ninja",
+  "genre": "Action",
+  "players": "single",
+  "year": 2015,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Reverse Gravity Ninja — a js13kGames 2015 game by @mguinea.",
+  "description": "Reverse Gravity Ninja is an action entry from js13kGames 2015. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Reverse Gravity Ninja - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "Reverse-Gravity-Ninja"
+ },
+ {
+  "slug": "ribbit-smash",
+  "title": "Ribbit Smash",
+  "genre": "Action",
+  "players": "single",
+  "year": 2015,
+  "licence": "Apache-2.0",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Ribbit Smash — a js13kGames 2015 game by @loktar00.",
+  "description": "Ribbit Smash is an action entry from js13kGames 2015. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Ribbit Smash - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "ribbitsmash 2015 js13k entry"
+ },
+ {
+  "slug": "trimps",
+  "title": "Trimps",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2015,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "incremental",
+   "prestige",
+   "battle",
+   "long"
+  ],
+  "pitch": "A quirky idle game with a lot of numbers.",
+  "description": "Send Trimps to fight, gather and build, then prestige and do it faster. One of the big ones in the incremental genre.",
+  "pageTitle": "Trimps 5.10.1",
+  "metaDesc": "",
+  "readme": "Trimps.github.io"
+ },
+ {
+  "slug": "warriorjs",
+  "title": "WarriorJS",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "programming",
+   "javascript",
+   "learning",
+   "ai"
+  ],
+  "pitch": "Write JavaScript to guide a warrior through a tower.",
+  "description": "A programming game where you write the code that moves your warrior. Each floor is a puzzle about logic and simple AI.",
+  "pageTitle": "WarriorJS",
+  "metaDesc": "Code your way through dungeons, prove your skills, and get hired. Find talent by filtering the players according to your needs, look at their problem-solving approach, and directly reach out to the best candidates.",
+  "readme": "•   •    Learn JavaScript and TypeScript by writing code that fights    •   •                 •   • In WarriorJS, you write JavaScript or TypeScript to guide a warrior through towers full of enemies. Each floor is a puzzle: battle sludge, dodge archers, rescue captives, and reach the stairs alive. The code you write is the strategy — there's no clicking, no dragging, just logic and sharp thinking. •  Whether you're writing your first if statement or refactoring for a perfect score, every floor will test you.  • Quick Start • 1. Install Node.js 22 or later. • 2. Install the CLI: •   • 3. Launch the game: •   • The game walks you through creating a warrior and choosing a tower. Open the generated README.md for your first level's instructions, write your solution in Player.js , then run warriorjs again to see how your warrior fares. • You can also play from your browser at warriorjs.com. • "
+ },
+ {
+  "slug": "click-the-four-element",
+  "title": "Click the Four Elements",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2014,
+  "licence": "LGPL-3.0-only",
+  "tags": [
+   "memory",
+   "clicker",
+   "js13k"
+  ],
+  "pitch": "Remember the order of the elements and click them back.",
+  "description": "A memory game made for js13kGames 2014. Thirty-three seconds per round.",
+  "pageTitle": "Click the four element - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "js13k-2014-click-the-four-elements ================================== • This is my microgame for the competition js13kGames 2014 edition • http://js13kgames.com/"
+ },
+ {
+  "slug": "dreaming-of-fire",
+  "title": "Dreaming Of Fire",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Dreaming of Fire — a js13kGames 2014 game by @PixelJerry.",
+  "description": "Dreaming Of Fire is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Dreaming of Fire - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "JS13K-Dreaming-of-Fire ====================== • Game entry for the JS13K Game challenge • Dreaming of Fire # Dreaming of Fire is a game in which the player's objective is to burn down the city, wipe out the population and cause as much destruction as possible. This is done by upgrading the sentient flame's influence over his followers. • The theme was the elements (earth, fire, air and water) and we decided to focus on fire. • Controls # The game is played with the mouse. Keyboard controls include:  Esc: Return to the main menu. • Notes # Notes here • Credits #  Jeremy de Reuck - Programming & Art  Janke van Jaarsveld - Game Design • Screenshots#   •   •   •"
+ },
+ {
+  "slug": "elemental-vanguard",
+  "title": "Elemental Vanguard",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "shooter",
+   "waves",
+   "js13k"
+  ],
+  "pitch": "Hold the line against waves of enemy ships with laser and elements.",
+  "description": "A space shooter made for js13kGames 2014. Stop ten enemy vessels from reaching your planet.",
+  "pageTitle": "Elemental Vanguard - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Elemental Vanguard • js13k 2014 submission • Recommended browser: Chrome • Demo available @ http://js13kgames.com/entries/elemental-vanguard • Description/Lore •  You are the first line of defense against an invasion of baddies that threaten your civilization's very existence. Armed with only your trusty laser and elemental weaponry, you must destroy as many enemies as you can before it's too late... Make no mistake, you will die on this mission as a member of the Vanguard. The question is how long will you last?  • This game is a space shooter that allows the player to move along the x-axis freely. The player can fire lasers at oncoming enemies or choose to use cooldown-restricted elemental weaponry for advanced effects. • The purpose of the game is to survive as long as possible, while accruing the the highest score. There is no distinct win condition, only death and legacy. • Elementa"
+ },
+ {
+  "slug": "game-of-life-fight-to-the-death",
+  "title": "Game Of Life Fight To The Death",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Game of Life: Fight To The Death — a js13kGames 2014 game by @serglider.",
+  "description": "Game Of Life Fight To The Death is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Game of Life: Fight To The Death - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Game ofLife: Fight To The Death =============================== • This is an entry for the Js13kGames competition - 2014: it's yet another view on the classic John Conway's game based on my entry for the JS1K competition - 2014. • Update: The game is submitted and accepted on Js13kGames. So you can try it here. • Game • Game Of Life: Fight To The Death is yet another view on the classic John Conway's game/model. If you know nothing about classics please read the Wikipedia article and if you want to extend your knowledge and get inspired please visit awesome conwaylife.com • The main added feature of this version is that you have two tribes of the living cells. These two tribes will fight each other to the death after you set a battle field. Well, actually not necessarily to the death, because you can limit number of generation to pass. Please read on to learn what else you can configurat"
+ },
+ {
+  "slug": "openrct2",
+  "title": "OpenRCT2",
+  "genre": "Simulation",
+  "players": "both",
+  "year": 2014,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "theme park",
+   "tycoon",
+   "rollercoaster",
+   "management"
+  ],
+  "pitch": "Build the theme park of your childhood dreams.",
+  "description": "An open reimplementation of RollerCoaster Tycoon 2 with new tools and fixes. Design coasters, set prices and keep the guests happy.",
+  "pageTitle": "Upload Files",
+  "metaDesc": "",
+  "readme": "•           •  OpenRCT2  •  An open-source re-implementation of RollerCoaster Tycoon 2, a construction and management simulation video game that simulates amusement park management.  • --- •   • --- • Download  Latest release Latest development build   ---------------------------------------------------------------------------------------------------------------------- --------------------------    • --- • Chat Chat takes place on Discord. You will need to create a Discord account if you don't yet have one. • If you want to help make the game, join the developer channel. • If you need help, want to talk to the developers, or just want to stay up to date then join the non-developer channel for your language. • If you want to help translate the game to your language, please stop by the Localisation channel. •  Language Non Developer Developer Localisation Asset Replacement   -------- -----"
+ },
+ {
+  "slug": "particularism",
+  "title": "Particularism",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "minimal",
+   "abstract",
+   "js13k"
+  ],
+  "pitch": "A minimal puzzle about one particular interest.",
+  "description": "A small abstract game made for js13kGames 2014.",
+  "pageTitle": "Particularism - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "particularism ============= • my js13k 2014 entry http://js13kgames.com/"
+ },
+ {
+  "slug": "quintessential",
+  "title": "Quintessential",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "alchemy",
+   "elements",
+   "js13k"
+  ],
+  "pitch": "Forge the fifth element from the other four.",
+  "description": "An alchemy puzzle made for js13kGames 2014.",
+  "pageTitle": "Quintessential - js13kGames 2014",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "rot-magus",
+  "title": "Rot Magus",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2014,
+  "licence": "Apache-2.0",
+  "tags": [
+   "roguelike",
+   "dungeon",
+   "wizard",
+   "remake"
+  ],
+  "pitch": "Climb a dungeon as a wizard and survive what finds you.",
+  "description": "An extended browser remake of Ronny Wester's Magus, built with rot.js and Phaser.",
+  "pageTitle": "Game Jolt - Share your creations",
+  "metaDesc": "",
+  "readme": "Rot Magus • Rot Magus is a classic 8-bit roguelike turn-based role-playing game about an unknown hero who plunged into the realm of the Dark One to face him and his endless army in the hope of fortune and fame. It features dozens of different monsters, items, spells, and an infinite map filled with winding mountains, deep forests, barren deserts, and tranquilizing lakes. •   • This game is an extended, browser-based remake of Ronny Wester's Magus, built with rot.js and Phaser. • Traverse the mysterious lands, acquire powerful weapons and magical artifacts, destroy the endless armies of evil in close combat, or from afar, and gain enough experience to level up and become the strongest and most famous hero of all time. • Controls •  Click on terrain: move once  Keep pushing the button: move continuously  Click on the adventurer: rest  Click on a monster next to the adventurer: melee attack"
+ },
+ {
+  "slug": "shield-maiden",
+  "title": "Shield Maiden",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Shield Maiden — a js13kGames 2014 game by @ehtd.",
+  "description": "Shield Maiden is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Shield Maiden - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "js13 ==== • A javascript game made in under 13kb"
+ },
+ {
+  "slug": "space-invaders-reimagined",
+  "title": "Space Invaders Reimagined",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Space Invaders - Reimagined — a js13kGames 2014 game by @Iftahh.",
+  "description": "Space Invaders Reimagined is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Space Invaders - Reimagined - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "elements-js13-2014 ================== • My attempt at a javascript game &lt;13kb, themed \"4 elements\" for the js13k contest • All future progress will be in the gh-pages branch"
+ },
+ {
+  "slug": "spare-me",
+  "title": "Spare Me",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Spare Me — a js13kGames 2014 game by @onefrankguy.",
+  "description": "Spare Me is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Spare Me - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Spare Me # • Spare Me is a game about bowling, a fun way to learn math, a love letter to the world's second best solitaire card game. Built for an iPhone, it should run in most browsers. Save games are supported and high scores are sharable. There are Easter eggs when you win, tributes when you lose, and the difficulty is as hard as you make it. Have fun. • Made on a Mac for the [js13kGames competition][comp]. • Features ## • Spare Me has the following bits of awesomeness: •  play on any device with sweet scaling graphics  get social bragging rights with tweetable high scores  never lose your place with automatic save games  crank up the competition with dynamic difficulty levels  start bowling fast with an in-line tutorial • Credits ## • Spare Me was inspired by Sid Sackon's card game, Bowling Solitaire . I first heard about it from [Neil Thomson's review on Board Game Geek][bgg]. The r"
+ },
+ {
+  "slug": "terraform",
+  "title": "Terraform",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "planet",
+   "idle",
+   "js13k"
+  ],
+  "pitch": "Shape a small planet from dust and rock.",
+  "description": "A planet-building toy made for js13kGames 2014.",
+  "pageTitle": "Terraform - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "Terraform ========= • Terraform is a musical puzzle game where you try to terraform a desolate planet into something habitable. Made for the 2014 js13k game jam. •   • Created by Steven Lambert  Music by Jordan Reed"
+ },
+ {
+  "slug": "the-elemental-quest",
+  "title": "The Elemental Quest",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "dungeon",
+   "first-person",
+   "elements",
+   "js13k"
+  ],
+  "pitch": "Explore a dark dungeon and recover the four stolen elements.",
+  "description": "A first-person dungeon crawl made for js13kGames 2014. Find the four elements in the Shadow Realm before your torch dies.",
+  "pageTitle": "The Elemental Quest - js13kGames 2014",
+  "metaDesc": "",
+  "readme": "JohnnySmiter: 13th Knight II - The Elemental Quest ============ • Part two of the saga, staring Johnny Smiter battling his evil foes"
+ },
+ {
+  "slug": "whistleblower",
+  "title": "Whistleblower",
+  "genre": "Action",
+  "players": "single",
+  "year": 2014,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Whistleblower — a js13kGames 2014 game by @mattdesl.",
+  "description": "Whistleblower is an action entry from js13kGames 2014. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Whistleblower - js13kGames 2014",
+  "metaDesc": "audio-visual game for js13k",
+  "readme": "whistleblower •   • Whistle blowing game for js13kgames. Click here to play it. Requires WebAudio and getUserMedia; works in Chrome and FireFox. • Also doubles as a nifty audio visualizer.  •   • visualizer • You can enable endless mode to just use it as an audio visualizer:  http://mattdesl.github.io/whistleblower/demo/index.html?endless=true • License • MIT, see LICENSE.md for details."
+ },
+ {
+  "slug": "adarkroom",
+  "title": "A Dark Room",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2013,
+  "licence": "MPL-2.0",
+  "tags": [
+   "text",
+   "survival",
+   "incremental",
+   "story"
+  ],
+  "pitch": "A text adventure that grows into a village.",
+  "description": "Start with a fire and a stranger, then build a settlement, explore and uncover what happened. Minimal words, a lot of atmosphere.",
+  "pageTitle": "A Dark Room",
+  "metaDesc": "A minimalist text adventure",
+  "readme": "A Dark Room ===========  \"awake. head throbbing. vision blurry. come light the fire.\" • a minimalist text adventure game for your browser • Click to play •    Available Languages     Chinese (Simplified)   Chinese (Traditional)   English   French     German   Greek   Indonesian   Italian     Japanese   Korean   Norwegian   Polish     Portuguese   Portuguese (Brazil)   Russian   Spanish     Swedish   Thai   Turkish   Ukrainian     Vietnamese   Lithuanian   Galician      • or play the latest on GitHub •"
+ },
+ {
+  "slug": "civis",
+  "title": "Civis",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2013,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "4x",
+   "civilisation",
+   "turn-based",
+   "javascript"
+  ],
+  "pitch": "Run a young civilisation and expand it across the map.",
+  "description": "A JavaScript 4X game in the browser: explore, settle and grow a civilisation turn by turn.",
+  "pageTitle": "Civis",
+  "metaDesc": "",
+  "readme": "Civis • Civis is a game inspired by the Sid Meier's Civilization game series. • Licensing • Civis  Copyright (c) 2013-2018 Daniele Veneroni.  Released under GPLv3 License.  • This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. • This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details. • You can read the full copy of the GNU General Public License at LICENSE.md or at http://www.gnu.org/licenses/. • Credits • Created and maintained by Daniele Veneroni (@Venerons)."
+ },
+ {
+  "slug": "openxcom",
+  "title": "OpenXcom",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2013,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "turn based",
+   "sci fi",
+   "squad",
+   "classic"
+  ],
+  "pitch": "X-COM: UFO Defense, fixed and extended.",
+  "description": "An open-source rebuild of the 1994 UFO game: base building, interceptors and turn-based squad combat. The web build needs your own copy of the original data files.",
+  "pageTitle": "Play OpenXcom | playxcom.online",
+  "metaDesc": "Play X-COM: UFO Defense in your browser. Upload your game data and play OpenXcom online with no install. Saves stored locally; export and import supported.",
+  "readme": "OpenXcomWASM • Play OpenXcom in your browser. The full C++ engine compiled to WebAssembly — no plugins, no install, works offline after first visit. •  Play online: playxcom.online •  Powered by: OpenXcom fork (SDL2, Emscripten patches) • Features • - Full OpenXcom engine running natively in the browser via WebAssembly - Game data and saves stored locally in IndexedDB (nothing leaves your machine) - Persistent saves across browser sessions - Export/import saves as .zip or .sav for backup or cross-device transfer - Service worker for offline play after first visit - Landing page with getting-started guide • Quick start •   • Repo layout •   • Building • Prerequisites • - Emscripten SDK with emcmake and emmake on PATH - CMake 3.14+ • WASM build •   • Output goes to dist/ . The build script automatically pulls the OpenXcom submodule if needed. • To preload game data into the build (for deve"
+ },
+ {
+  "slug": "pyxyzzy",
+  "title": "Pretend You're Xyzzy",
+  "genre": "Board & Cards",
+  "players": "multi",
+  "year": 2013,
+  "licence": "BSD-2-Clause",
+  "tags": [
+   "party",
+   "cards",
+   "multiplayer",
+   "humour"
+  ],
+  "pitch": "Cards Against Humanity, in a browser.",
+  "description": "Open a room, share the link and play with friends. The open-source clone of the party card game.",
+  "pageTitle": "Pretend You're Xyzzy",
+  "metaDesc": "",
+  "readme": "Pretend You're Xyzzy =================== • This project is retired. The server is still running, but I will never come back to working on the code. • A Cards Against Humanity clone, server and web client. See WebContent/license.html for full details. • Note: This project is only known to work with Tomcat 7, all other versions are unsupported.  Currently, the only way to build PYX is using Maven via in the project's directory. • If you're doing , you now need to add to make the buildnumber plugin allow you to run with uncommited changes. • For GeoIP functions to work, download http://geolite.maxmind.com/download/geoip/database/GeoLite2-City.mmdb.gz somewhere, gunzip it, and update the geoip.db value in build.properties to point to it. • Third-Party Usage • A Docker package for this project exists at emcniece/DockerYourXyzzy: •"
+ },
+ {
+  "slug": "radius-raid",
+  "title": "Radius Raid",
+  "genre": "Action",
+  "players": "single",
+  "year": 2013,
+  "licence": "MIT",
+  "tags": [
+   "twin stick",
+   "arena",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "A twin-stick shooter with a shrinking radius.",
+  "description": "A js13k 2013 entry that helped set the tone for the jam: a dark arena, a ship and waves closing in. Dodge, shoot and keep the radius alive.",
+  "pageTitle": "Radius Raid - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "Radius Raid # • Radius Raid is a space themed shoot 'em up where you must blast away unrelenting enemies before they destroy you. The game features 13 enemy types, 5 powerups, parallax backgrounds, retro sound effects, and locally stored stats. • This is an an entry for js13kGames 2013. The theme this year was bad luck, but I didn't work it into my game at all. There are certainly luck and chance factors that affect the gameplay, but those weren't built in for the competition. Check out Radius Raid and all of the other entries at js13kGames! •  Final Size: 13,278 bytes • Controls #  Move: WASD/Arrows   Aim/Fire: Mouse   Autofire: F   Pause: P   Mute: M • Notes # I hate having to say this, but from my testing, if you are not running the game in Chrome... you're gonna have a bad time. It works in other browsers, but the frame rate is just not high enough. I didn't want to sacrifice any vis"
+ },
+ {
+  "slug": "timer-madness",
+  "title": "Timer Madness",
+  "genre": "Action",
+  "players": "single",
+  "year": 2013,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Timer Madness — a js13kGames 2013 game by @obiSerra",
+  "description": "Timer Madness — a js13kGames 2013 game by @obiSerra. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Timer Madness - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "timerMadness ============ • My http://js13kgames.com/ game • Train your reflexes in a race against time. Click the dots to make them explode and start the Madness"
+ },
+ {
+  "slug": "doom2d-forever",
+  "title": "Doom 2D Forever",
+  "genre": "Action",
+  "players": "both",
+  "year": 2012,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "doom",
+   "2d",
+   "shooter",
+   "multiplayer"
+  ],
+  "pitch": "Fight demons in a side-view Doom remake with online multiplayer.",
+  "description": "A remake of the 1996 game Doom 2D by Prikol Software, adding online matches to the 2D shooter.",
+  "pageTitle": "Doom2D Forever",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "glob2",
+  "title": "Globulation 2",
+  "genre": "Strategy",
+  "players": "both",
+  "year": 2005,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "rts",
+   "automation",
+   "economy",
+   "indie"
+  ],
+  "pitch": "An RTS where you set goals, not orders.",
+  "description": "Globulation 2 asks you to place buildings and flags; the little globs decide the rest. A gentle, unusual take on real-time strategy.",
+  "pageTitle": "Globulation 2",
+  "metaDesc": "",
+  "readme": "•  Real-time strategy where you set the priorities and your colony does the work.  •    Free. No ads. No in-app purchases. No loot boxes. Open source.    •           •                 •    The game ·  Screenshots ·  Get the game ·  Community ·  For engineers ·  Build ·  Contribute    • --- • The game • Most real-time strategy games ask you to click on every worker. Globulation 2 doesn't. You run a colony of globs : you decide what gets built, how many workers each job needs, where to explore and where to fight. Your globs work out the rest on their own. They gather food and wood, raise buildings, train in schools, eat at inns and march to the flags you plant. • The result is strategy about decisions rather than clicks. Balance a growing economy against the rival colony pushing into your land, then decide when to turn workers into warriors and take the fight to them. •      ▶ Watch the ga"
+ },
+ {
+  "slug": "warzone",
+  "title": "Warzone 2100",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 1999,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "rts",
+   "3d",
+   "post apocalyptic",
+   "campaign"
+  ],
+  "pitch": "3D real-time strategy with a campaign of its own.",
+  "description": "A post-apocalyptic RTS with unit design, artillery and a long campaign. The WebAssembly edition runs the single-player game in the browser.",
+  "pageTitle": "Play Warzone 2100",
+  "metaDesc": "Play Warzone 2100 in your web browser or download the full version",
+  "readme": "Warzone 2100   •  Warzone 2100 is a free, open source, 3D real-time strategy game with a story-driven single-player campaign, online multi-player, offline skirmish, and more.  • Highlights • - Remastered single-player campaign with expanding persistent bases, away missions, and more - Online multiplayer with up to 10 players, free-for-all or team-play, for massive battles - Local skirmish with AI bots, for endless replayability - Extensive tech tree with over 400 different technologies - Customizable units with a flexible design system that enables a wide variety of possible tactics - Cross-platform multiplayer - Support for multiple graphics backends (OpenGL, OpenGL ES, Vulkan) - 100% free and open source • For more info, see: Homepage of the Warzone 2100 Project • Installation •  Visit https://wz2100.net for the latest stable release for Windows, macOS and Linux.  •  Note for videos in"
+ },
+ {
+  "slug": "openjazz",
+  "title": "OpenJazz",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 1994,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "classic",
+   "dos",
+   "run and gun",
+   "retro"
+  ],
+  "pitch": "The original Jazz Jackrabbit, reimplemented.",
+  "description": "An open-source engine for Jazz Jackrabbit (1994) with a WebAssembly build. Run and gun through the original episodes in the browser.",
+  "pageTitle": "OpenJazz",
+  "metaDesc": "",
+  "readme": "![OJ Logo][logo] OpenJazz • About •  OpenJazz is a free, open-source version of the classic Jazz Jackrabbit™ games. • OpenJazz can be compiled on a wide range of operating systems, including Windows, macOS, GNU/Linux and BSD flavors. Also ports are available for some homebrew platforms, consoles and handhelds. See [Platforms][platforms] for details. You can even play it [inside your web browser][web port]. • To play, you will need the files from one of the original games. • With the demise of DOS-based operating systems, it has become necessary to use emulators to play old DOS games. Jazz Jackrabbit™ deserves more - and would benefit greatly from new features. •  Jazz Jackrabbit™ is a PC platform game. Produced by Epic Games (then Epic MegaGames), it was first released in 1994. The fast-paced, colourful gameplay proved popular, and the game won PC Format's Arcade Game of the Year award. "
+ },
+ {
+  "slug": "doom",
+  "title": "Doom",
+  "genre": "Action",
+  "players": "single",
+  "year": 1993,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "fps",
+   "classic",
+   "retro",
+   "shareware"
+  ],
+  "pitch": "The 1993 shooter that started it all.",
+  "description": "Fight through Phobos and Deimos with a shotgun and a chainsaw. This WebAssembly build of PrBoom runs the shareware episode in the browser.",
+  "pageTitle": "Redirecting to https://dwasm.m-h.org.uk",
+  "metaDesc": "",
+  "readme": "Dwasm ===== • This is an unofficial WebAssembly port of the engine behind the famous 3D first-person shooter DOOM . • Run Dwasm in your browser here. • Dwasm is based upon PrBoom+ and PrBoomX. Significant enhancements over the original engine include: • - Widescreen aspect ratios - Custom resolutions above the standard 320x200 (or 640x400) - Frame rates above 35FPS - Texture upscaling - Realtime MIDI music synthesis through Timidity or OPL2 (similar to Sound Blaster audio) - Several heads-up display alternatives - Crosshairs that indicate the locked target - Statistic and timer overlays - Backwards compatibility with several other engines - WebGL acceleration (work in progress) • Also available are the following engines, which run very well in modern web browsers: • - Qwasm (source based on id's original Quake engine code) - Qwasm2 (source based on Yamagi Quake II ) - Wwasm (source based"
+ }
+]

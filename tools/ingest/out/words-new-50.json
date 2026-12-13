@@ -1,0 +1,285 @@
+[
+ {
+  "slug": "bubble-jumper",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fantastic-monster-chronicles",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "invertagon",
+  "pitch": "Place inverters on a board to turn every tile back to red, green or blue. The inverters change each other too, so order matters.",
+  "tags": [
+   "puzzle",
+   "colour",
+   "board",
+   "logic"
+  ],
+  "description": "A js13kGames 2015 puzzle entry by @PixelJerry. You drop inverters on a board of colours and each one flips its neighbours, so one move can undo another."
+ },
+ {
+  "slug": "its-a-lovely-day-for-a-drive",
+  "pitch": "Drive a lonely desert highway with your transmission stuck in reverse. A slow joke on Desert Bus, with a radio and nothing much ahead.",
+  "tags": [
+   "driving",
+   "desert",
+   "slow",
+   "parody"
+  ],
+  "description": "A js13kGames 2015 entry by @parasyte. The car only goes backwards, and the point is the calm drive rather than the destination."
+ },
+ {
+  "slug": "reverse-gravity-ninja",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "ribbit-smash",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "trimps",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "warriorjs",
+  "pitch": "Write JavaScript or TypeScript to guide a warrior up a tower full of enemies. Every floor is a puzzle: fight sludge, dodge archers, rescue captives.",
+  "tags": [
+   "programming",
+   "puzzle",
+   "code",
+   "learning"
+  ]
+ },
+ {
+  "slug": "click-the-four-element",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "dreaming-of-fire",
+  "pitch": "Guide a sentient flame and the followers it gathers until a whole city burns. You upgrade the fire to widen its reach over the population.",
+  "tags": [
+   "fire",
+   "destruction",
+   "upgrades",
+   "arcade"
+  ],
+  "description": "A js13kGames 2014 entry by @PixelJerry, made for the elements theme. The flame is the player, and its followers do the burning."
+ },
+ {
+  "slug": "elemental-vanguard",
+  "pitch": "Hold the first line against an invasion with a laser and elemental weapons. Destroy as many ships as you can before they reach your world.",
+  "tags": [
+   "space",
+   "shooter",
+   "waves",
+   "defence"
+  ],
+  "description": "A js13kGames 2014 space shooter. You are the last defence of a civilisation, with an ordinary laser and four elemental guns."
+ },
+ {
+  "slug": "game-of-life-fight-to-the-death",
+  "pitch": "Play Conway's Game of Life as a fight, where cells compete on the grid instead of simply living or dying. It began as a 1 KB contest entry.",
+  "tags": [
+   "cellular-automaton",
+   "grid",
+   "simulation",
+   "experimental"
+  ]
+ },
+ {
+  "slug": "openrct2",
+  "pitch": "Build and run an amusement park: lay out coasters, set prices and keep the guests happy. An open rebuild of RollerCoaster Tycoon 2 with its own tools.",
+  "tags": [
+   "management",
+   "theme-park",
+   "tycoon",
+   "simulation"
+  ]
+ },
+ {
+  "slug": "particularism",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "quintessential",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "rot-magus",
+  "pitch": "Go down into the Dark One's realm as an unknown hero and fight through his endless army. An 8-bit turn-based roguelike with an infinite map.",
+  "tags": [
+   "roguelike",
+   "turn-based",
+   "dungeon",
+   "retro"
+  ],
+  "description": "Rot Magus is a browser remake of Ronny Wester's Magus, built with rot.js and Phaser. Monsters, items, spells and a map that never runs out."
+ },
+ {
+  "slug": "shield-maiden",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "space-invaders-reimagined",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "spare-me",
+  "pitch": "Bowl frames that double as a maths lesson, in a nod to a classic solitaire card game. Saves work, and you can share your score.",
+  "tags": [
+   "bowling",
+   "maths",
+   "cards",
+   "arcade"
+  ]
+ },
+ {
+  "slug": "terraform",
+  "pitch": "Terraform a dead planet into somewhere habitable, one step at a time. A musical puzzle game made for the 2014 js13k jam.",
+  "tags": [
+   "puzzle",
+   "planet",
+   "music",
+   "terraforming"
+  ],
+  "description": "Terraform asks you to turn a desolate planet into a living one. The music and the puzzle move together, and it was made for js13kGames 2014."
+ },
+ {
+  "slug": "the-elemental-quest",
+  "pitch": "Take Johnny Smiter into the second part of his saga and fight his way through the elements. A dungeon crawl built for js13kGames 2014.",
+  "tags": [
+   "dungeon",
+   "action",
+   "sequel",
+   "retro"
+  ],
+  "description": "The second Johnny Smiter game, by the author of 13th Knight. A first-person dungeon crawl through the four elements, in 13 kilobytes."
+ },
+ {
+  "slug": "whistleblower",
+  "pitch": "Blow into your microphone to play a game about blowing the whistle. It reads live audio, and doubles as an audio visualiser.",
+  "tags": [
+   "audio",
+   "microphone",
+   "music",
+   "experimental"
+  ],
+  "description": "Whistleblower needs WebAudio and microphone access, so it works best in Chrome or Firefox. Turn on endless mode and it becomes a visualiser."
+ },
+ {
+  "slug": "adarkroom",
+  "pitch": "Come light the fire in a dark room and keep it going. A minimalist text adventure in the browser, in more than twenty languages.",
+  "tags": [
+   "text",
+   "survival",
+   "incremental",
+   "story"
+  ]
+ },
+ {
+  "slug": "civis",
+  "pitch": "Explore the map, settle cities and grow a civilisation turn by turn. A browser 4X game inspired by Sid Meier's Civilization series.",
+  "tags": [
+   "4x",
+   "civilisation",
+   "turn-based",
+   "strategy"
+  ]
+ },
+ {
+  "slug": "openxcom",
+  "pitch": "Fight alien incursions with base building, interceptors and turn-based squad combat. The web build runs the full engine, but you upload your own game data.",
+  "tags": [
+   "turn-based",
+   "tactics",
+   "aliens",
+   "base-building"
+  ]
+ },
+ {
+  "slug": "pyxyzzy",
+  "pitch": "Open a room, share the link and play a Cards Against Humanity clone with friends. The project is retired, but its server still runs.",
+  "tags": [
+   "party",
+   "cards",
+   "multiplayer",
+   "humour"
+  ]
+ },
+ {
+  "slug": "radius-raid",
+  "pitch": "Blast waves of enemies in a dark space arena with 13 enemy types and five powerups. A js13kGames 2013 shoot 'em up that still carries its stats.",
+  "tags": [
+   "twin-stick",
+   "shooter",
+   "arena",
+   "retro"
+  ]
+ },
+ {
+  "slug": "timer-madness",
+  "pitch": "Click the dots to make them explode before the clock runs out. A reflex game from js13kGames 2013 about beating your own time.",
+  "tags": [
+   "reaction",
+   "clicker",
+   "arcade",
+   "open source"
+  ]
+ },
+ {
+  "slug": "doom2d-forever",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "glob2",
+  "pitch": "Set what gets built and how many workers each job needs, then let the globs do the work. A real-time strategy game where you give priorities, not orders.",
+  "tags": [
+   "rts",
+   "colony",
+   "automation",
+   "economy"
+  ]
+ },
+ {
+  "slug": "warzone",
+  "pitch": "Fight a story campaign in a post-apocalyptic 3D real-time strategy game. Over 400 technologies to research, and up to 10 players online.",
+  "tags": [
+   "rts",
+   "3d",
+   "post-apocalyptic",
+   "campaign"
+  ]
+ },
+ {
+  "slug": "openjazz",
+  "pitch": "Run and gun through Jazz Jackrabbit on an open engine built from the 1994 game. To play in the browser you need the files of an original copy.",
+  "tags": [
+   "platformer",
+   "run-and-gun",
+   "retro",
+   "dos"
+  ]
+ },
+ {
+  "slug": "doom",
+  "pitch": "Play the 1993 shooter in the browser through a WebAssembly port of PrBoom. This build adds widescreen, higher frame rates and upscaled textures.",
+  "tags": [
+   "fps",
+   "classic",
+   "retro",
+   "shareware"
+  ]
+ }
+]

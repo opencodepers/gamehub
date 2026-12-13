@@ -1,0 +1,476 @@
+[
+ {
+  "slug": "glitch-hunters",
+  "title": "Glitch Hunters",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Glitchmonsters are trying to take over the world!",
+  "description": "Glitchmonsters are trying to take over the world!. js13kGames 2016, by peters. Open source under MIT.",
+  "pageTitle": "Glitch Hunters - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "glitch-hunters  an entry for js13k.   [![js13k][js13k-image]][js13k-url] • Glitchmonsters are trying to take over the world! Shoot them! • Try it on - [js13kGames game page][js13k-glitch-hunters] - [github.io game page][github.io] • Screenshots     • setup   • folders - src all source/image should be here - build target dir when building - dist exported .zip file for the competition • dev  ./grunt dev to execute jshint/tests automatically on file write in src"
+ },
+ {
+  "slug": "glitch-wizard",
+  "title": "Glitch Wizard",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Our hero is the Glitch Wizard",
+  "description": "Our hero is the Glitch Wizard. js13kGames 2016, by Stephen Murray. Open source under MIT.",
+  "pageTitle": "Glitch Wizard - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Glitch Wizard • HTML5 platformer game written for the js13kgames.com 2016 competition. • http://js13kgames.com/entries/glitch-wizard •  Final game size: 12859 bytes  • Playable Demo •   • Description: Our hero is the Glitch Wizard. He's pretty confused, sometimes when he gets hurt he turns into a more powerful wizard who can jump higher, move faster, and float longer. But then he gets hit again and is back to being an initiate. • Objective: Try to travel as far as you can without dying. Avoid bombs, spikes, and arrows. Getting hurt isn't always that bad, sometimes it turns you into something great! But if you fall — it's over, homie. • Controls: Left/Right arrow keys to move, Space to jump. • Installation •   • Credits/Attribution • - Character art: RPG Maker VX Resource Planet (Original credit: Tekepon) - Tileset: Pixel Art Forest Tileset • All other game art created by Stephen Murray."
+ },
+ {
+  "slug": "glitchcon",
+  "title": "Glitchcon",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "orbs",
+   "dark",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "Collect numbered orbs in a dark arena.",
+  "description": "A js13kGames 2016 entry by @pachacamac. Numbered circles float on a black field.",
+  "pageTitle": "Glitchcon - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "js13kgames 2016 glitchcon • A glitchy (that's the theme of the competition) version of Galcon (https://en.wikipedia.org/wiki/Galcon) for js13kgames. • Tested in FF and Chrome on Linux and Android. •   • demo"
+ },
+ {
+  "slug": "glitched-15",
+  "title": "Glitched 15",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "sliding",
+   "numbers",
+   "classic",
+   "js13k"
+  ],
+  "pitch": "Slide the numbered tiles back into order.",
+  "description": "A js13kGames 2016 entry by @serglider. A four by four sliding tile puzzle.",
+  "pageTitle": "Glitched 15 - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Glitched 15 • This game is an entry to the 2016 Js13kGames competition. Glitched 15 is supposed to be a classic sliding puzzle. But because of lack of time the developer has left a few unfixed bugs. That causes glitches from time to time. You'll see :-) • Your goal is to reposition the tiles in ascending order from 1 (the top left corner) to 15 counting left to right. The hole has to be in the bottom right corner. • You can move the tiles in the following ways:  using the arrow keys. This moves just one tile.  using WASD. That moves the whole row/column.  by clicking an appropriate tile. • To see the help and then get back to the game use &laquo;ESC&raquo;. To reset the game use &laquo;SPACE&raquo; • Have fun and good luck! The clock is ticking!"
+ },
+ {
+  "slug": "horizontal-timing",
+  "title": "Horizontal Timing",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Horizontal Timing — a js13kGames 2016 game by @takinaze.",
+  "description": "Horizontal Timing is an action entry from js13kGames 2016. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Horizontal Timing - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Horizontal Timing Entry for the js13k 2016 • Find the path on a time-evolving board. You see each step the board will take all together and must reform the progression timeline on your own."
+ },
+ {
+  "slug": "maz",
+  "title": "Maz",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "ISC",
+  "tags": [
+   "puzzle",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Maze game with mutating monsters on clearing a level",
+  "description": "Maze game with mutating monsters on clearing a level. js13kGames 2016, by Chris Glover. Open source under ISC.",
+  "pageTitle": "Maz - js13kGames 2016",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "mimstris",
+  "title": "Mimstris",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "tetris",
+   "react",
+   "falling-blocks",
+   "browser"
+  ],
+  "pitch": "Drop and rotate falling blocks to clear lines and keep the stack low.",
+  "description": "A falling-block puzzle built with React and Redux, plus MIT-licensed source for each rule set.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "Mimstris • An arcade puzzle game created in JS using React / Redux. • 🎥 Featured in a lighting talk at the 2017 dotJS Conference in Paris. •  Note: This was originally coded in 2016 and there have been a lot of new developments in JavaScript, React, and Redux since then. I gave the project a very basic update in 2022 (since it wasn't compiling for me anymore) but the code remains mostly unchanged.  •  This game is open-source, free, and just for funsies!  • 👉 Play Now! 🎮 📺 •   • Motivation • After watching Meth Meth Method's video I was inspired to create a similar game for the following reasons: • 1. To try my hand at making a game using functional programming methodologies. 1. To try out some JS tools that I hadn't used before 1. I thought it would be fun to make up crazy custom shapes and/or game modes. • Some of the tools I used: • - redux for state management - reselect for memo"
+ },
+ {
+  "slug": "monkeywarp",
+  "title": "Monkey Warp",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "gameboy",
+   "haxe",
+   "jam",
+   "pixel-art"
+  ],
+  "pitch": "Warp a monkey between screens to reach the end of each stage.",
+  "description": "A Game Boy-styled platformer made in ten days for the Gameboy Jam, built on Haxe and HaxeFlixel.",
+  "pageTitle": "Monkey Warp by Cedric Stoquer",
+  "metaDesc": "",
+  "readme": "MonkeyWarp Small game made in 10 days for the Gameboy Jam #5 (GBJAM #5) • A little monkey is trying to get his way home. He gets a banana for only weapon. But not just any banana. This is the ultimate teleporter boomerang banana, fully filled with strong power. Stunt your enemies, swap position, grab items, and find the exit of each levels. • The game can be played on itch.io • Credits •  - Sarah O'Donnell: Ending illustrations  - Mark Sparling: Music  - Cedric Stoquer: Pixels, Coding • The development was made using Pixelbox a small JavaScript framework for tile based game prototyping. • Screenshots"
+ },
+ {
+  "slug": "overclockexe",
+  "title": "OVERCLOCK.EXE",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "A action game from js13kGames 2016",
+  "description": "Yeesh! These bullet-hell shoot-em-ups are so crazy difficult! If only you could cheat by glitching out the game. Unlock the power. js13kGames 2016, by Andrew McPherson. Open source under MIT.",
+  "pageTitle": "OVERCLOCK.EXE - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Overclock # • A game for js13k 2016. A game about a glitch in time. •   • Getting Started ### • Have node v4 and npm v3. •  $ node --version  $ npm --version • Build the game. •  $ npm install  $ npm start • When reading the code, start at source/index.js . • To Do ### • Code Smells #### - Remove the global variables defined in Game.js . - Move SPRITES and COLORS into a data directory. • Dev Life #### • - Import statgrab . • Credits ### • Code by ehgoodenough. Font by DuffsDevice • License ### • This project is licensed under MIT."
+ },
+ {
+  "slug": "phaser-1942-clone",
+  "title": "1942 Clone",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "shoot-em-up",
+   "arcade",
+   "planes",
+   "remake"
+  ],
+  "pitch": "Fly a WWII plane through waves of enemy aircraft.",
+  "description": "A Phaser remake of the arcade shoot-em-up 1942, with vertical scrolling and enemy waves.",
+  "pageTitle": "HTML5 Game in an Afternoon",
+  "metaDesc": "",
+  "readme": "Phaser Clone: 1942 • This is a clone of the \"1942\" shoot'em up game. From the tutorial \"HTML5 Shoot 'em Up in an Afternoon\" by Bryan Bibat."
+ },
+ {
+  "slug": "pirates-of-the-glitchy-sea",
+  "title": "Pirates of the Glitchy Sea",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "isometric",
+   "ships",
+   "sea"
+  ],
+  "pitch": "Sail an isometric sea and dodge the glitches.",
+  "description": "A js13kGames 2016 entry by Veu. An isometric green board where your ship moves between tiles.",
+  "pageTitle": "Pirates of the Glitchy Sea - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Pirates of the Glitchy Sea • My entry for JS13kGames 2016 edition. • Take control of the most feared pirate ship of the Glitchy Sea. Hunt trader ships for gold, provisions, and ship parts to upgrade your ship. Try to stay sane when you find out why the Glitchy Sea is called the Glitchy Sea.  • Controls •  Left and right arrows to steer  Space to fire cannons  T to toggle music • Libraries • This game uses TinyMusic. See LICENSE TINYMUSIC for license information."
+ },
+ {
+  "slug": "popnoid",
+  "title": "Popnoid",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "breakout",
+   "paddle",
+   "blocks",
+   "arcade"
+  ],
+  "pitch": "Bounce a ball off a paddle to clear the blocks above you.",
+  "description": "A js13kGames 2016 entry by @GregPeck. A breakout game: move the paddle, keep the ball in play and break every block on the board.",
+  "pageTitle": "Popnoid - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Popnoid • Popnoid is my JS13kGames 2016 entry. It's a breakout game inspired by Popcorn and Arkanoid. • Online demo : http://popnoid.happylive.fr/"
+ },
+ {
+  "slug": "pulse",
+  "title": "Pulse",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "minimal",
+   "reflex",
+   "orb",
+   "arcade"
+  ],
+  "pitch": "Keep the green orb alive as the field pulses around it.",
+  "description": "A js13kGames 2016 entry by @vonloxx. A purple field holds one green orb, and your job is to keep it clear of what the pulse brings in.",
+  "pageTitle": "PULSE - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "JS13K 2016"
+ },
+ {
+  "slug": "radiospace-failure",
+  "title": "Radiospace Failure",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "space",
+   "survival",
+   "dodging",
+   "arcade"
+  ],
+  "pitch": "Fly a small ship through deep space and stay alive as long as you can.",
+  "description": "A js13kGames 2016 entry by @hex13. A black space field with your ship at the centre, a survival timer and the debris you have to dodge.",
+  "pageTitle": "Radiospace Failure - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "radiospacefailure Radiospace failure - game for 13k competition"
+ },
+ {
+  "slug": "save-the-forest",
+  "title": "Save The Forest",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Save The Forest — a js13kGames 2016 game by @softvar.",
+  "description": "Save The Forest is an action entry from js13kGames 2016. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Save The Forest - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Save The Forest =============== • Entry game for js13kGames competition. • A fully canvas based HTML5 game where a player has to extinguish fire on tress using his magical water tank in order to save the Burning Forests. • Rules ----- • 1. Press Space or tap to keep jumping the player. 2. Land on trees to save them and earn karma. 3. Don't let the glithces hinder the journey. • Screenshots ----------- •         •       • Theme - Glitch -------------- •  Climatic Abrupt changes  Player struggles to jump off tree if tries to climb from corner  Glitchy screen after speed of game is 1.6 mph"
+ },
+ {
+  "slug": "settlement",
+  "title": "Settlement",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "city-builder",
+   "colony",
+   "resource",
+   "sandbox"
+  ],
+  "pitch": "Start a settlement and keep it growing.",
+  "description": "A small browser city-building game where you place buildings and watch your settlement grow.",
+  "pageTitle": "Settlement",
+  "metaDesc": "",
+  "readme": "• Settlement • Settlement is a game that put you in charge of a small camp in post-apocalyptical wasteland. • You'll have to gather resources, craft what you need and construct many buildings in order to survive. The environment is not going to be helpful, challenging you with random events. • Luckily, human strength is to learn and act fast. So keep moving and you may live a little longer. • Goals • Here's the few rules I try to follow making this game :  Keep it simple (prefer depth)  Value player's time (don't waste it)  Not too bleak (simple art over no art) • Please, if you want to see a new feature, drop me a word (or vote for one existing). I'll be more than happy to do it when I get the time. • Changelog • v0.6 - WIP • Final game assets • Last few polish (hopefully last development's version) • v0.5 • More texts and story building. Add lots of events. • Better UI. • v0.4 • Game p"
+ },
+ {
+  "slug": "syzygy",
+  "title": "Syzygy",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "meta",
+   "wordplay",
+   "narrative",
+   "browser"
+  ],
+  "pitch": "Solve interlocking word and logic puzzles to unlock the next layer.",
+  "description": "A narrative meta-puzzle game where each solved grid reveals more of the story.",
+  "pageTitle": "System Syzygy",
+  "metaDesc": "",
+  "readme": "System Syzygy •  System Syzygy is a puzzle game, in the style of Cliff Johnson's  The Fool's Errand and  3 in Three , and of Andrew Plotkin's System's Twilight . • https://mdsteele.games/syzygy/ • License •  System Syzygy is licensed under the GNU GPL, version 3. System Syzygy is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. •  System Syzygy is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details. • The complete license can be found in the LICENSE file. • Building and running locally • To compile and run the game without having to install a release pack"
+ },
+ {
+  "slug": "theos-escape",
+  "title": "Theo's Escape",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "escape",
+   "room",
+   "puzzle"
+  ],
+  "pitch": "Find the open door and get out of the room.",
+  "description": "A js13kGames 2016 entry by @tricsi set in a small room with a way out.",
+  "pageTitle": "Theo&#39;s Escape - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Theo's Escape • Find the way out from the dungeon in this epic story. Try to avoid traps and monsters. May the Glitch be with you. • CONTROLS • TAP or CLICK or Press SPACE • THE TEAM •  Concept art: Márti, Móric   Story telling: Maggie  Everything else: Csaba"
+ },
+ {
+  "slug": "xor",
+  "title": "XOR",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "logic",
+   "puzzles",
+   "short",
+   "browser"
+  ],
+  "pitch": "Work through a set of small logic puzzles.",
+  "description": "A collection of short logic puzzles built around simple rules, all played on one page.",
+  "pageTitle": "XOR - Convert all 0's to 1's",
+  "metaDesc": "A small collection of simple logic puzzle games - #xor",
+  "readme": "xor A small collection of simple logic puzzle games • You can play them here! • License xor is released under the BSD 3-Clause License."
+ },
+ {
+  "slug": "billiards",
+  "title": "Billiards",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2015,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "billiards",
+   "physics",
+   "sport",
+   "table"
+  ],
+  "pitch": "Pot the balls on a table with real physics.",
+  "description": "A browser billiards table with a full physics simulation for cue, ball and cushion.",
+  "pageTitle": "Free Online Billiards, Pool &amp; Snooker Game",
+  "metaDesc": "Play free online pool, snooker and 3-cushion billiards with realistic 3D physics. 8-ball, 9-ball and practice modes, no download or sign-up.",
+  "readme": "Billiards - Free online pool and billiards game •             •   • This is an open-source project bringing unsophisticated billiards physics written in TypeScript to the browser. • Online Demo • Demos run in all major desktop and mobile browsers and use WebGL. •  Nine ball ⬀ make a break and share replay link with friends  Three cushion billiards ⬀ the ultimate test of physics and player (average on both counts). You need the beginner mode ⬀. Try the practice mode ⬀ to drill specific shots.  Sagu ⬀ Korean four-ball carom game. Try sagu on a 5ft table ⬀.  Snooker ⬀ we await the first 147 submission to the leaderboard.  8-Ball ⬀ try it in Hi-Res mode!  Libre ⬀ try and top the high scores.  Play vs the Claw ⬀ and TheFarJaw ⬀.  Try Multiplayer online pool lobby.  Try to get on the leaderboard of highest breaks hosted on Vercel.  Inspect physics and tweak constants using diagrams.  Set up tr"
+ },
+ {
+  "slug": "city3d",
+  "title": "3d.city",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2015,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "city builder",
+   "3d",
+   "webgl",
+   "simcity"
+  ],
+  "pitch": "A 3D city simulator in the browser.",
+  "description": "Build roads, zones and power for a growing city, with a 3D view you can fly through. A WebGL take on the original Micropolis.",
+  "pageTitle": "3D.CITY",
+  "metaDesc": "",
+  "readme": "3d.city v 1.0.0 •  A 3D, browser-playable city building game — no download, no install, just open a tab and build. •     • About 3d city is an open-source, fully 3D city builder that runs entirely in your web browser via WebGL2 or webGPU. It combines: • - Three.js — high-performance 3d rendering of the city in real time, including custom made shaders, texture and 3D models. - micropolisJS open-source city simulation engine (itself descended from the original SimCity source). The simulation runs in a dedicated Web Worker so the 3D rendering stays smooth. • The long-term vision is to grow this into a feature-rich city builder.  Fully open-source and playable in any modern browser. • Screenshots •       • Mini tutorial •   • Roadmap • Fixe save and loading  Add different environement: snow, night...  Add more sound effect.  Best destruction effect and fixe disaster  Add more option and buil"
+ },
+ {
+  "slug": "cubecomposer",
+  "title": "Cube Composer",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "cubes",
+   "logic",
+   "functions",
+   "minimal"
+  ],
+  "pitch": "A puzzle about functions, built from cubes.",
+  "description": "Move cubes through a grid and combine them with function blocks. A clean, short puzzle game that teaches a little about code.",
+  "pageTitle": "cube composer",
+  "metaDesc": "A puzzle game inspired by functional programming.",
+  "readme": "• A puzzle game inspired by functional programming, written in PureScript. •  Play it online!  • Local install •   If no errors occur, the game can now be played on a browser by opening index.html . • Creating new levels • Levels are grouped into chapters. Each chapter has a dedicated file in the folder src/Levels/ . To create a new chapter, you can copy one of the existing files, bump the chapter number and add it to the allChapters list in Levels.purs . Each chapter comes with a specific list of transformers (functions). As an example, we look at map (Yellow ↦ Red) in Chapter0.purs :   Here, replaceYbyR is an internal ID which is used to identify the transformer, map {Yellow}↦{Red} is the displayed name of the transformer ( {x} will be replaced by a small cube of color x ) and replaceSingle Yellow Red is the implementation of the transformer. The function field in the record has to be "
+ },
+ {
+  "slug": "desrever1",
+  "title": "Desrever",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "grid",
+   "puzzle",
+   "minimal",
+   "js13k"
+  ],
+  "pitch": "Slide a green block across a pale grid to reach the goal.",
+  "description": "A js13kGames 2015 entry by @ishg. A small grid puzzle with a single moving block.",
+  "pageTitle": "desrever1 - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "desrever My entry for js13kGames. • Use the Arrow Keys to move around and reach the Goal tile. • Tiles  Purple - This is you! The player.   Light Blue - This is the floor. You can walk on it.  Gray - The walls. You can't walk on them.  Yellow - Swaps the walls with the floors.  Dark Blue - Switches the arrow keys.   Green - Your goal! Get here.  • I made this game for the js13kGames competition. I need to design more levels but I submitted four levels for the deadline. I learned to work with the HTML5 Canvas and polished up my JavaScript chops."
+ },
+ {
+  "slug": "digger",
+  "title": "Digger",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "tiles",
+   "digging",
+   "retro",
+   "js13k"
+  ],
+  "pitch": "Dig through a tile map to find the way out.",
+  "description": "A js13kGames 2015 entry by @Floriaen. A small tile map with a character and diggable ground.",
+  "pageTitle": "Digger - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "Miner 2015 JS13k game entry http://js13kgames.com • Build • Run npm install to install dependencies. • Run grunt build to build the project. • External libraries / references: • https://github.com/lucaspenney/js13k-toolkit • https://github.com/hunterloftis/playfuljs-demos/blob/gh-pages/terrain/index.html • http://github.com/mrdoob/stats.js"
+ },
+ {
+  "slug": "dutch-dredge",
+  "title": "Dutch Dredge",
+  "genre": "Action",
+  "players": "single",
+  "year": 2015,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Dutch Dredge — a js13kGames 2015 game by @hi-humble-hedgehog.",
+  "description": "Dutch Dredge is an action entry from js13kGames 2015. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Dutch Dredge - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "js13k-dutch-dredge My JS13k game submission. I tried to comment out my thoughts as I programmed this. So I hope it's somewhat readable. I ended up not having a lot of time so didn't need to optimize everything to the fullest. • Browser support Unfortunately only tested on Chrome will probably break in anything else. • What is weird about this repo Although I've added a gulp workflow, the whole minification of the JavaScript is done by manually pasting the content of all the files into one main file and running it through the Uglyfier."
+ }
+]

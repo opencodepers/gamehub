@@ -1,0 +1,611 @@
+[
+ {
+  "slug": "salvadoran-reclamation-ms-13",
+  "title": "Salvadoran Reclamation MS 13",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Salvadoran Reclamation: MS-13 — a js13kGames 2024 game by @IroncladDev",
+  "description": "Salvadoran Reclamation: MS-13 — a js13kGames 2024 game by @IroncladDev. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Salvadoran Reclamation: MS-13 - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Salvadoran Reclamation: MS-13 • My entry for JS13K 2024. • Salvadoran Reclamation is a 2D shooter/platformer game where you play as a soldier in El Salvador to take out the MS-13 gangs scattered across the country. • How to play • Play the tutorial in the game to learn how to play. • - WASD or Arrow Keys to Move - Mouse to aim, hold Left mouse button to attack - Shift to dash - E to pick up ammo and/or weapons from defeated enemies - 1, 2, 3 to switch between weapons - Right-click to quickly switch to and strike with your meelee weapon • Development • 1. Ensure you have nix installed 2. Run nix develop to open a devshell. You may have to append special CLI args in order to use the develop command • - To run the dev server: bun serve  - To build the game: bun run build  - To find the best roadroller config: bun run find-best-roadroller  - To build with the best roadroller config: bun run "
+ },
+ {
+  "slug": "six-and-seven",
+  "title": "Six And Seven",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Six And Seven — a js13kGames 2024 game by @Rybar",
+  "description": "Six And Seven — a js13kGames 2024 game by @Rybar. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Six And Seven - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Gamedev.JS 2024 JS13K Challenge • Built using @herebefrogs gamejam boilerplate for build automation. • https://github.com/herebefrogs/gamejam-boilerplate • Getting Started --------------- •"
+ },
+ {
+  "slug": "skyline-builder",
+  "title": "Skyline Builder",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "stacking",
+   "one-button",
+   "city",
+   "arcade"
+  ],
+  "pitch": "Stack a city skyline one block at a time.",
+  "description": "A one-button stacking game where each block you drop becomes part of a growing skyline.",
+  "pageTitle": "Skyline Builder - The tower stack game",
+  "metaDesc": "",
+  "readme": "Skyline Builder 🏗️ • A fun and simple tower stacking game •   • Introduction • Skyline Builder is a browser-based web game developed using JavaScript and the KaplayJS game library. • Purpose • I developed this web game for: • 🔸 Skill Showcase : This project demonstrates my ability to build interactive and visually appealing web applications using JavaScript. • 🔸 Networking with Game Developers : I aim to connect with like-minded developers and explore opportunities to collaborate in the web game development community. • 🔸 Contribution to Web Game Ecosystem : By sharing this project, I hope to inspire others and contribute to the growing field of browser-based games. • Game Features • - 🎮 Fun, simple and interactive gameplay - 🎈 Easy to play, minimal controls - ⚡ Lightweight and fast, thanks to KaplayJS - 🌐 Accessible on all modern browsers • Demo • 🔸Try it out here: Skyline Build"
+ },
+ {
+  "slug": "small-mahjong",
+  "title": "Small Mahjong",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Small Mahjong — a js13kGames 2024 game by @usumerican",
+  "description": "Small Mahjong — a js13kGames 2024 game by @usumerican. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Small Mahjong - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Small Mahjong • A variant of Japanese mahjong for beginners • - Suits: ▲ (Angle), ■ (Box), ◉ (Circle) - Ranks: 1 to 9 - Turns: 13 (for js13kGames 2024)"
+ },
+ {
+  "slug": "steamshot-13",
+  "title": "Steamshot 13",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Steamshot 13 — a js13kGames 2024 game by @NikLever",
+  "description": "Steamshot 13 — a js13kGames 2024 game by @NikLever. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Steamshot 13 - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Credits • Thanks to Matt McKenna for providing the webpack framework for the project. • Overview • The commands assume Yarn is installed. npm install --global yarn • Initialise project • yarn install • Start web server • npm run start • Package • npm run party • Notes • This will be the notes •"
+ },
+ {
+  "slug": "sup3rfr1ght-vr",
+  "title": "Sup3rfr1ght VR",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "SUP3RFR1GHT VR — a js13kGames 2024 game by @herebefrogs",
+  "description": "SUP3RFR1GHT VR — a js13kGames 2024 game by @herebefrogs. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "SUP3RFR1GHT VR - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "SuperFRIGHT VR • What is this? • SuperHOT VR meets Fear of Number 13 for JS13KGAMES 2024 • How to play? • Under the hood •  motion-tracker component flags its entity with the 'player-moving' state if the entity has changed position or rotation between the last tick and the current one. It is applied to the primitive and with hand-controls component to detect the player moving its head, body or hands •  game-time system keeps track of the game time and only update it if the player is moving by checking with each entity with motion-tracker components (head, body, hands) when they have the player-moving state. It emits a step event (given tick is already reserved by AFRAME) for whichever component or system interested in consuming the new game-time (typically the ones moving things around) •  game-time component update its entity's text component's value with the current game-time •  puppet"
+ },
+ {
+  "slug": "templars-final-stand",
+  "title": "Templars Final Stand",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Templar's Final Stand — a js13kGames 2024 game by @leokuo0724",
+  "description": "Templar's Final Stand — a js13kGames 2024 game by @leokuo0724. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Templar&#39;s Final Stand - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Templar's Final Stand •   •   • This is an entity for the js13k 2024 game competition. The theme this year is triskaidekaphobia , and the game's background comes from the story of Knights Templar, which is one of the origins of the fear of the number 13.  Templar's Final Stand is a mini strategy game inspired by 2048. The player takes on the role of a Templar Knight, trying to survive longer by fighting off enemies while navigating the grid. • Play the game here • https://leokuo0724.github.io/Templar-s-Final-Stand/"
+ },
+ {
+  "slug": "the-emerald-serpent",
+  "title": "The Emerald Serpent",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Emerald Serpent — a js13kGames 2024 game by @BoldBigflank",
+  "description": "The Emerald Serpent — a js13kGames 2024 game by @BoldBigflank. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "The Emerald Serpent - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "JS13k Jam 2024 For JS13KGames 2024 • Use a WebXR Pointer or WASD/Mouse to move and interact.  • Built using the JS13K Starter Kit • A JS13K Game starter kit with TypeScript and Webpack using:  TypeScript  Webpack  Google Closure Compiler for minification  Roadroller for code compression  ECT for Zipping • Quick Start • Install dependencies: npm install  • Run Server: npm run start  • Build: npm run build"
+ },
+ {
+  "slug": "the-tridecomino-coral-reef",
+  "title": "The Tridecomino Coral Reef",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Tridecomino Coral Reef — a js13kGames 2024 game by @Quinten",
+  "description": "The Tridecomino Coral Reef — a js13kGames 2024 game by @Quinten. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Tridecomino Coral Reef - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "js14-1k-2024 • Game for js13k jam 2024 • Theme: Triskaidekaphobia fear or avoidance of the number before 14  • TL;DR • Play game • Working Title • The Tridecomino Coral Reef • Inspiration • https://puzzlewillbeplayed.com/Polyominoes/13-omino.html • https://www.puzzle-nurikabe.com/ • https://en.wikipedia.org/wiki/Web colors • https://adamatomic.itch.io/kyst Already tried something 3 years ago https://github.com/Quinten/kyst. Never finished it. Sorry, Adam. • Byte count progress • - 4269 / 13312 - 4267 / 13312 - 4315 / 13312 - 4313 / 13312 - 4311 / 13312 - 4271 / 13312 - 4282 / 13312"
+ },
+ {
+  "slug": "triskatopia",
+  "title": "Triskatopia",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Triskatopia — a js13kGames 2024 game by @lynchbyte",
+  "description": "Triskatopia — a js13kGames 2024 game by @lynchbyte. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Triskatopia - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "js13k Triskatopia • Made with; • three js https://threejs.org/  • emojis https://emojis.wiki/microsoft/ emoji license - https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE • https://xem.github.io/MiniSoundEditor/"
+ },
+ {
+  "slug": "unity-joined-together",
+  "title": "Get Together",
+  "genre": "Puzzle",
+  "players": "both",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "co-op",
+   "puzzle",
+   "unity"
+  ],
+  "pitch": "Work through a small co-op jam game in the browser.",
+  "description": "The Unity project and web build for Get Together, a game made for the GMTK 2021 jam.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "• Get Together! • Get together is a game about sharing the love. Group the little humans together to help out the others feeling down on their luck! • Play the game on Itch. •   •"
+ },
+ {
+  "slug": "webtetris",
+  "title": "WebTetris",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2024,
+  "licence": "MIT",
+  "tags": [
+   "tetris",
+   "blocks",
+   "webgl",
+   "classic"
+  ],
+  "pitch": "Stack falling blocks and clear lines in a WebGL Tetris.",
+  "description": "A Tetris clone written in JavaScript and drawn with WebGL, with the classic seven pieces and line clears.",
+  "pageTitle": "TetrisGL",
+  "metaDesc": "",
+  "readme": "WebTetris • This is the long-awaited sequel to Quadtris , a Tetris clone originally built in Python! • This implementation uses JavaScript and WebGL to recreate Tetris on a browser. • Supported devices • As a static website, this project is supported on any device with a JavaScript-enabled browser.  • This game now supports mobile devices! There are 2 kinds of touchscreen-based input: - On-screen buttons (like a game controller) - Swipe gestures • By default, the swipe gestures are not enabled, but users can change that in the game's settings.  I decided to disable swipe gestures by default because they are a bit difficult to use if it's your first time playing, and because the game doesn't have an interactive tutorial to help teach them. • How to play • To play the game, start by opening the website here. • The goal is to move and rotate the falling blocks to fill up the grid's rows. Wh"
+ },
+ {
+  "slug": "word-salad",
+  "title": "Word Salad",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "word",
+   "spelling",
+   "daily",
+   "puzzle"
+  ],
+  "pitch": "Find every word hiding in seven letters, one of them required.",
+  "description": "A hand-made word puzzle in the style of Spelling Bee, archived at archive.org. Each puzzle lists how many words it holds and scores you by word length.",
+  "pageTitle": "word salad word game",
+  "metaDesc": "spelling letter and word puzzle - similar to NY Times Spelling Bee https://www.nytimes.com/puzzles/spelling-bee but all hand-made...",
+  "readme": "word-salad • https://word-salad.archive.org/ word puzzle game very similar to NY Times Spelling Bee 🐝 https://www.nytimes.com/puzzles/spelling-bee but all hand-made... • todo - [new puzzle] button - pick levels / names / indicator (pie chart?) - leader boards! • setup   • helfpul links - https://nytbee.com/ • sample analysis   maybe dont allow ING or ED? • rebuild 3y of games you can run this:   and then commit the new puzzles.txt file • misc bootstrap.min.css was saved locally from: https://esm.archive.org/bootstrap@5.1.3/dist/css/bootstrap.min.css to enable full offline mode • test from ios"
+ },
+ {
+  "slug": "xiicur-surviivors",
+  "title": "Xiicur Surviivors",
+  "genre": "Action",
+  "players": "single",
+  "year": 2024,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Xiicur Surviivors — a js13kGames 2024 game by @rottencandy",
+  "description": "Xiicur Surviivors — a js13kGames 2024 game by @rottencandy. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Xiicur Surviivors - js13kGames 2024",
+  "metaDesc": "",
+  "readme": "Xiicur Survivors === • A game made for the js13k 2024 game jam. • Play it here: https://dev.js13kgames.com/2024/games/xiicur-surviivors • Build • Requirements: - npm - Efficient compression tool • Install dependencies:   • Build:   • Dev server:   • Build final zip:   • Credits • - Roadroller for better minification - Efficient compression tool for better zip compression - Zzfxm for music • Color palette: https://lospec.com/palette-list/cc-29 • CRT Shader: https://www.shadertoy.com/view/WsVSzV • Art inspiration: • - https://trevor-pupkin.itch.io/outer-buddies - https://trevor-pupkin.itch.io/tech-dungeon-roguelite - https://trevor-pupkin.itch.io/minimal-dungeon - https://bagong-games.itch.io/hana-caraka-base-character"
+ },
+ {
+  "slug": "barbenheim-13",
+  "title": "Barbenheim 13",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Barbenheim 13 — a js13kGames 2023 game by @rhmoller",
+  "description": "Barbenheim 13 — a js13kGames 2023 game by @rhmoller. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Barbenheim 13 - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Barbenheim 13 • A simple tactical RPG created for the JS13K 2023 game jam. • Control your units with the mouse. • As usual I ran out of time, so the story line is weak :-("
+ },
+ {
+  "slug": "belly-flop",
+  "title": "Belly Flop",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MPL-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "belly flop — a js13kGames 2023 game by @eguneys",
+  "description": "belly flop — a js13kGames 2023 game by @eguneys. Open source under MPL-2.0, with a browser build from its own repository.",
+  "pageTitle": "belly flop - js13kGames 2023",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "blockninja",
+  "title": "Block Ninja",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "arcade",
+   "slicing",
+   "reflex",
+   "fruit-ninja"
+  ],
+  "pitch": "Slice flying blocks like Fruit Ninja, without touching a bomb.",
+  "description": "A browser clone of Fruit Ninja: swipe through launched blocks to score points and keep clear of the bombs.",
+  "pageTitle": "Block Ninja | A Fruit Ninja Clone",
+  "metaDesc": "",
+  "readme": "BlockNinja A clone game of Fruit Ninja • Demo: https://ishaanSh06.github.io/BlockNinja/"
+ },
+ {
+  "slug": "cathar",
+  "title": "Cathar",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Cathar — a js13kGames 2023 game by @t4khosu & @coronoro",
+  "description": "Cathar — a js13kGames 2023 game by @t4khosu & @coronoro. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Cathar - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "JS13K-2023 • Entry for the JS13K 2023 GameJam by Christian Staudte and Tim Streicher. • The Cathar • Our initial and unrefined game concepts can be found here. • Techstack •  Kontra Framework  Typescript  npm • Zip Compression • The powershell script compress.ps1 iterates over different zip compression algorithms and settings to guarantee, that we receive the best possible zip. It is a brute force approach which works fine when the source directory/files are small. • Post Mortem • POST MORTEM • License • LICENSE • Submit Text • 1233, Toulouse. In the current inquisition the catholics try their best to kill all Cathars. In their eyes the Cathars belief in two gods is heresy and must be punished. • You are a Cathar! Tragically killed by a catholic inquisitor. Without salvation you are trapped in an endless cycle of reincarnation in the material realm of the evil god. With the guidance of y"
+ },
+ {
+  "slug": "city-of-code-github",
+  "title": "City OF Code GitHub",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "City of Code: GitHub - THREE.JS representation of GitHub Contributions calendar",
+  "description": "City of Code: GitHub - THREE.JS representation of GitHub Contributions calendar. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "City-of-Code-GitHub • City of Code: GitHub - THREE.JS representation of GitHub Contributions calendar • Website: https://city-of-code-github.glitch.me/ or https://glitch.com/~city-of-code-github •"
+ },
+ {
+  "slug": "feast-night",
+  "title": "Feast Night",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Feast Night — a js13kGames 2023 game by @wololoa",
+  "description": "Feast Night — a js13kGames 2023 game by @wololoa. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Feast Night - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "FEAST NIGHT  The repo for my JS13K 2023 compo \"FEAST NIGHT\" • A game by Almar. • (Will update the readme once the game is up on the JS13K web!) •   • This game uses ZzFX and lightgl.js.  • In the /assets folder you will find the png spritesheet as well as two songs  created in soundbox (that sadly didn't fit the game).  •  Many thanks to @jacklehamster for helping with soundbox, and  IVB, Reisor, Caldo & co. for testing the game and all the lovely  contestants that share their wisdom and help over Discord."
+ },
+ {
+  "slug": "fill-the-square",
+  "title": "Fill the Square",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "canvas",
+   "puzzle",
+   "responsive",
+   "minimal"
+  ],
+  "pitch": "Fill the board without leaving a gap.",
+  "description": "A responsive canvas game built with Cocos2D-JS. The goal is to fill the square, and the board adapts to the screen you play on.",
+  "pageTitle": "Fill The Square by Ryan Balieiro",
+  "metaDesc": "A responsive, endlessly playable HTML5 puzzle game.",
+  "readme": "• Fill the Square by Ryan Balieiro • A fully responsive, open-source canvas game built with JavaScript and powered by the Cocos2D-JS framework. It's lightweight, adjusts to any screen size, and features intuitive gameplay, making it easy to pick up and enjoy. •   • Live Preview • Check out the live version of the game deployed here on GitHub Pages. • Runtime Requirements • - iOS 9.0+ for iPhone / iPad. - Android 4.6.0+ for Android. - OS X v10.9+. - Windows 7+. • Status       • About • This game was created and is maintained by Ryan Balieiro . It's designed to run on web browsers and is based on the open-soruce Cocos2D framework. • Project Architecture • The project architecture consists of two main modules: • - Core Module : This is a collection of reusable features that can be used in multiple games. It includes things like generic menus, item shops, session management, API connections,"
+ },
+ {
+  "slug": "geoguessr-clone",
+  "title": "GeoGuessr Clone",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "geography",
+   "map",
+   "guessing",
+   "browser"
+  ],
+  "pitch": "Look at a street view and pin the spot on the world map.",
+  "description": "A geography guessing game built as a clone of GeoGuessr, running in the browser.",
+  "pageTitle": "Geoguessr Clone",
+  "metaDesc": "Geoguessr Clone",
+  "readme": "GeoGuessr Clone Original game: https://www.geoguessr.com/  Clone (TEMPORARILY CLOSED): https://geoguessr-clone.github.io/ • About This is a clone of GeoGuessr, a popular geography game, where you need to guess the StreetView location. Initially, this clone was written on Vanilla JS and jQuery with Gulp (GitHub repo). But in a year I decided to rewrite it on React, so here it is. I also have some ideas to implement to make the clone better. • Disclaimer I'm not a pirate. I didn't hack any sources. I don't cooperate with pirates or somebody else who's bad... I just took an idea for my own and others' education/experience making web-apps and working with APIs. I don't monetize this project. I encourage you to use the original. • Wanna run it yourself? Firstly, clone the repo to your computer and install the dependencies ( npm install ), but don't run yet. Create your Google Cloud API Key an"
+ },
+ {
+  "slug": "guitar-bro",
+  "title": "Guitar Bro",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "music",
+   "learning",
+   "guitar",
+   "casual"
+  ],
+  "pitch": "Learn the notes on a guitar fretboard.",
+  "description": "A practice game that shows a note and asks you to find it on the neck. Quick rounds, a clean fretboard and no sign-up.",
+  "pageTitle": "Guitar Bro – browser game with a real guitar.",
+  "metaDesc": "Practice and learn notes on any string – just grab your guitar, select comfortable rythm and play",
+  "readme": "Guitar Bro – browser game that helps you learn notes on guitar •   • Description • Guitar Bro works completely in browser and is based on Web Audio API. Currently Guitar Bro works only in Chrome, since only Chrome allows to change the resolution of FFT to distinguish different notes on guitar. • Try it out!"
+ },
+ {
+  "slug": "html5platformer",
+  "title": "HTML5 Platformer",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "2d",
+   "platformer",
+   "canvas",
+   "from-scratch"
+  ],
+  "pitch": "Run and jump across a short side-scrolling level.",
+  "description": "A 2D side-scrolling platformer written from scratch in HTML5 canvas.",
+  "pageTitle": "HTML5 Platformer Game Demo",
+  "metaDesc": "An example of building a 2D side-scrolling platformer in JavaScript. This demo is programmed from scratch without any third-party libraries or engines.",
+  "readme": "Building an HTML5 Platformer from Scratch • This is a simple example of building a 2D side-scrolling platform game in HTML5 from scratch. No engine, frameworks or third-party libraries are used, just vanilla javascript.          • It could use a bit of performance optimization and variable consolidation, but provides an example of the features you see in many 2D platformers:    Sprite Animation   Parallax Scrolling   Audio / Music   Collectable Items   Title / Menu Screens   Collision Detection   Controls / Input   Tilemap / Easy Level Creation    • This demo contains one small level but illustrates the concepts above. The way it is written makes it easy to add and edit levels using 2D level arrays. • Live Demo  • Controls    A: Run/Move Left   D: Run/Move Right   W: Jump / Hold to Hover if Wing Amulet has been collected   S: Crouch   K: Attack    • There are two collectable items in the"
+ },
+ {
+  "slug": "js13k-2023-13th-century",
+  "title": "JS13K 2023: 13th Century",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "medieval",
+   "jam",
+   "small"
+  ],
+  "pitch": "A small game set in the thirteenth century.",
+  "description": "A js13kGames 2023 competition entry on the 13th century theme, placed fifty-sixth of 146.",
+  "pageTitle": "The Treasure of the Nibelungs",
+  "metaDesc": "",
+  "readme": "js13k 2023: The Treasure of the Nibelungs •   • Entry for the js13k competition of 2023.  Theme: 13th Century  • Description • Spurred on by The Songs of the Nibelungs, many set off searching for the legendary treasure said to still lay hidden in the Rhine river. • Controls keyboard •  [W][A][S][D] or arrows keys to move  [Enter] or [Space] to attack  [E] to pick up items  [Shift] to dodge roll  [Escape] to pause/unpause • GAMEPAD is also supported."
+ },
+ {
+  "slug": "keep-calm",
+  "title": "Keep Calm",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Keep Calm — a js13kGames 2023 game by @michealparks",
+  "description": "Keep Calm — a js13kGames 2023 game by @michealparks. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Keep Calm - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13k 2023 •"
+ },
+ {
+  "slug": "one-guard",
+  "title": "one-guard",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2023,
+  "licence": "Unlicense",
+  "tags": [
+   "js13k",
+   "jam",
+   "2023",
+   "browser"
+  ],
+  "pitch": "one-guard is a 13 kB js13kGames 2023 entry by @Alpine-Games-Dev.",
+  "description": "A 13 kB js13kGames 2023 entry by @Alpine-Games-Dev. It opens on a menu; press the start control to play.",
+  "pageTitle": "One Guard - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "One Guard A 13th century tower defense game, set before the invention of the balloon in 1824. • You are the one and only guard protecting the largest defense tower. Nothing much happens here so you took the job. One day day you are attacked by another kingdom. • Can you defend the tower? • Controls: - Click to start, reset, and shoot - Press \"m\" to toggle mute • Enemies: - Basic A slow moving enemy - Superfast Faster green enemy - Megafast Twice as fast red enemy • Upgrades: - More Arrows 5 more arrows for every following round - Arrow Speed Faster arrows - Bow Speed Less cooldown between firing arrows • Thank you for playing! • Building: Run npm run build to build the game into a zip."
+ },
+ {
+  "slug": "only-one-js13k",
+  "title": "Only One",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "small",
+   "itch"
+  ],
+  "pitch": "A 2023 jam game about having one of something.",
+  "description": "A js13kGames 2023 competition entry, hosted on itch.io and built to the 13 kilobyte limit.",
+  "pageTitle": "Only One by Cemal Gönültaş",
+  "metaDesc": "",
+  "readme": "Only One • Game submission for js13k 2023 competition. • https://js13kgames.com/entries/only-one • (itch.io has a newer version: https://cemalgnlts.itch.io/only-one) • Minimized with RoadRoller. • ZzFX was used for sounds. • https://js13kgames.com/entries/only-one • Description Defeat enemies alone on the battlefield. It has 8 levels. •  W, A, S, D (or arrow keys): Move.  Click on the screen with the mouse: Attack.  Spacebar to move to the next level.  You can send them back by strike the arrows. • js13kGame HTML5 and JavaScript Game Development Competition in just 13 kB. • https://js13kgames.com/"
+ },
+ {
+  "slug": "piball",
+  "title": "Piball",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "football",
+   "arcade",
+   "2d",
+   "sport"
+  ],
+  "pitch": "Knock the ball into the goal in this hand-free arcade match.",
+  "description": "A 2D arcade football game built for the Pinect hand-free console. One ball, two goals, quick volleys.",
+  "pageTitle": "Chapter 6. Android Software. Game | Evgeny Chormonov",
+  "metaDesc": "Game developing for Pinect hand-free console. Game engine. Android interface used for capturing the game stream position.",
+  "readme": "piball •  2D arcade game for the Pinect hand-free console named PiBall.  This is a unique blend of football and table tennis, allowing for a fast-paced and exciting two-player local network match.  More info https://ser-mk.github.io/pinect/androidgame/    ## How Build  To build you can use this repo https://github.com/ser-mk/pibuild • Demo • https://user-images.githubusercontent.com/6123791/214127075-62fcced0-3955-4200-8703-3669f575ec9a.mp4 • screenshot •"
+ },
+ {
+  "slug": "predecessors",
+  "title": "Predecessors",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Predecessors — a js13kGames 2023 game by @sz1521 & @tkjantti",
+  "description": "Predecessors — a js13kGames 2023 game by @sz1521 & @tkjantti. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Predecessors - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "13th Century • An entry to the js13kGames 2023 competition. • Running and building • First, install dependencies with •  $ npm install • To run the game in the browser for development: •  $ npm run watch • Building the zip package: •  $ npm run build • Authors • - Sami Heikkinen - Tero Jäntti • License • MIT License."
+ },
+ {
+  "slug": "project4d",
+  "title": "Project 4D",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "4d",
+   "experimental",
+   "exploration",
+   "geometry"
+  ],
+  "pitch": "Move through a world with four spatial dimensions.",
+  "description": "An experimental 3D game that adds a fourth spatial axis and lets you navigate a world built around it.",
+  "pageTitle": "Unity WebGL Player | Project4d",
+  "metaDesc": "",
+  "readme": "project4D Project 4D - Navegue em um mundo com quatro dimensões espaciais • Gameplay O jogo consiste em algumas fases onde que o objetivo é coletar todos os núcleos (hyper-octaedros verdes que ficam rodando), após coletar todos os núcleos deve entrar no portal (dois hyper-torus xadrez vermelho rodando). • Controles - W, A, S, D ou setas para se mover - Espaço para pular - Shift + Scroll do mouse para controlar zoom da camera - 1, 2 e 3 para mudar o hyper-plano de corte 3D - Scroll do mouse para rodar suavemente o hyper-plano de corte 3D atual - J e K para trocar o eixo Y pelo W e vice-versa • Editor Os controles do editor são inspirados no Blender • Camera Os mesmos controles da Gameplay, porém: - Segure Botão direito para orbitar a camera - Segure Botão direito + W, A, S, D ou setas para mover - Shift + Botão Esquerdo para mover lateralmente • Interação com Objetos Os submenus contém qu"
+ },
+ {
+  "slug": "rsc-server",
+  "title": "Rsc Server",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2023,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "🌎 runescape classic private server mmorpg emulator",
+  "description": "🌎 runescape classic private server mmorpg emulator. Open source under AGPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "2003Scape - Runescape by Andrew Gower",
+  "metaDesc": "",
+  "readme": "rsc-server runescape classic private server mmorpg emulator. designed to work with the web-based rsc-client or the java-based mudclient204. • features:  supports TCP and WebSockets via Node.js with SQLite persistence and multiple  worlds (with rsc-data-server),  and single-page with optional  multiplayer on the browser via WebWorkers and WebRTC  plugin-based content addition.  add files with certain function signatures (  function onTalkToNpc(player, npc) {} ,  function onUseWithInventory(player, item, target) {} , etc.) to implement  quests, skills, item interactions, and other game content  simple, JSON-based data formats for spawns, skills, probabilities, etc.  NPC combat (melee and ranged) with accurate  roll-based RNG drops  are implemented  all of the free-to-play quests implemented  accurate sleep captcha  compatible with period-accurate website replica • install •  download and i"
+ },
+ {
+  "slug": "sir-coadalot-and-the-holy-grail",
+  "title": "sir-coadalot-and-the-holy-grail",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2023",
+   "browser"
+  ],
+  "pitch": "sir-coadalot-and-the-holy-grail is a 13 kB js13kGames 2023 entry by @NikLever.",
+  "description": "A 13 kB js13kGames 2023 entry by @NikLever. It opens on a menu; press the start control to play.",
+  "pageTitle": "Sir Coadalot and the Holy Grail - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Credits • Thanks to Matt McKenna for providing the webpack framework for the project. • Overview • The commands assume Yarn is installed. npm install --global yarn • Initialise project • yarn install • Start web server • npm run start • Package • npm run party • Notes • This will be the notes •"
+ }
+]

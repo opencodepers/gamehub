@@ -1,0 +1,323 @@
+[
+ {
+  "slug": "inside-cat",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "kulon",
+  "pitch": "Survive a pixel world of puzzle rooms with friends in the same session. A multiplayer survival puzzle RPG that connects players directly, without a game server.",
+  "tags": [
+   "survival",
+   "puzzle",
+   "rpg",
+   "multiplayer",
+   "pixel"
+  ],
+  "description": "A 2D pixel survival puzzle RPG in TypeScript. Players connect peer to peer in the browser and share the same world."
+ },
+ {
+  "slug": "kuro-neko-market",
+  "pitch": "Work a fish counter as a black cat: lift each fish off the conveyor, work out its price, print a label and stick it on. Wrong prices earn nothing.",
+  "tags": [
+   "cat",
+   "maths",
+   "arcade",
+   "conveyor"
+  ],
+  "description": "Your owner sends you out to earn your keep, so you take a job at a fish market. Judge the price of each fish as it passes, label it, and score a point for every correct label."
+ },
+ {
+  "slug": "laser-pointer-cat",
+  "pitch": "Chase a laser pointer in a WebXR demo for the browser. The author calls it unfinished and built it with PlayCanvas.",
+  "tags": [
+   "webxr",
+   "cat",
+   "playcanvas"
+  ]
+ },
+ {
+  "slug": "mi-game",
+  "pitch": "Deliver pizzas across a top-down open world, level by level, as fast as you can. A small Phaser game with several maps and a pizza mascot called Pizzy.",
+  "tags": [
+   "delivery",
+   "top-down",
+   "open-world",
+   "phaser"
+  ],
+  "description": "A top-down delivery game set in the open world of Pizzatown, with several levels and several deliveries per level. Play it in the browser or clone the repository and run it yourself."
+ },
+ {
+  "slug": "mochi-and-the-midnight-escape",
+  "pitch": "Escape a hostile world as Mochi, a black cat, with the dark as your cover. Pull red levers to move power and lure drones into electric fields or water.",
+  "tags": [
+   "stealth",
+   "puzzle-platformer",
+   "cat",
+   "darkness"
+  ],
+  "description": "Mochi is locked in a hostile world and must cross a series of areas under cover of darkness. Electricity is dangerous, so you move it with red levers and turn it against the guardian drones and sweepers. Nine half hearts are all your lives."
+ },
+ {
+  "slug": "mr13lackie",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "nuedeck",
+  "pitch": "Draw cards, spend energy and take a new card after each fight as you climb a tower. It ships as a template you can play or fork for your own deckbuilder.",
+  "tags": [
+   "deckbuilder",
+   "roguelike",
+   "cards",
+   "turn-based"
+  ]
+ },
+ {
+  "slug": "pacific-black-cats",
+  "pitch": "Fly a black PBY Catalina on night missions over the Pacific, from picking up downed pilots to dropping torpedoes on ships. A tribute to the WWII squadron.",
+  "tags": [
+   "flight",
+   "ww2",
+   "night",
+   "torpedo"
+  ],
+  "description": "A flight game about the Black Cats, the Allied night squadron whose Catalinas were painted black to hide in the sky. Steer with pitch, yaw and roll, set the throttle, speed up time and throw torpedoes."
+ },
+ {
+  "slug": "pawfect-stack-oracle-of-chaos",
+  "pitch": "Play the cat who does not want a young witch tidying the cellar, and spend your time making her life hard. One half of a pair of games from the same jam.",
+  "tags": [
+   "cat",
+   "witch",
+   "mischief",
+   "arcade"
+  ],
+  "description": "Your human has hired a young witch to tidy the cellar, and you will not stand for it. Make her work as difficult as you can, with magic items on both sides."
+ },
+ {
+  "slug": "pawfect-stack-oracle-of-order",
+  "pitch": "Tidy a master's cellar as an apprentice witch while his cat does its best to sabotage the work. The other half of the same jam pair, seen from her side.",
+  "tags": [
+   "witch",
+   "magic",
+   "cat",
+   "puzzle"
+  ],
+  "description": "Your master asks you to tidy his cellar so its magic flows properly, and his cat has strong opinions about it. You sort magical items while the cat gets in the way."
+ },
+ {
+  "slug": "puzzle-black-cat-combat",
+  "pitch": "Match pieces to attack the Black Cat and block its hits, growing stronger between fights. A match-three with RPG levels up to a level 13 boss.",
+  "tags": [
+   "match-three",
+   "rpg",
+   "cat",
+   "boss"
+  ],
+  "description": "Match coloured pieces to hit the Black Cat and to defend against its attacks. Both sides get stronger as you climb, and the last fight is against a level 13 cat."
+ },
+ {
+  "slug": "rin-the-cat-sorceresses",
+  "pitch": "Switch between human and cat as Rin, a cursed sorceress who turns the black cat's bad luck back on her enemies. Get out of the basement she is locked in.",
+  "tags": [
+   "cat",
+   "magic",
+   "transformation",
+   "adventure"
+  ],
+  "description": "Cauchy the Cat Witch cursed Rin into a black cat and locked her in a cellar. Rin masters the bad luck of the cat instead, and can shift between her two forms to send enemy attacks back."
+ },
+ {
+  "slug": "sds",
+  "pitch": "Guide 25, 75 or 200 sheep into one pen with a dog that moves, sprints and barks. Play alone or in co-op with keyboard, gamepad or touch.",
+  "tags": [
+   "herding",
+   "co-op",
+   "3d",
+   "animals"
+  ]
+ },
+ {
+  "slug": "server-survival",
+  "pitch": "Play a cloud architect who builds and scales servers while traffic and DDoS attacks grow. 25 levels teach load balancing, caching and autoscaling as you go.",
+  "tags": [
+   "cloud",
+   "simulation",
+   "strategy",
+   "learning"
+  ],
+  "description": "A 3D simulation where you run the infrastructure of a growing service. Build the pieces, watch traffic rise, keep services healthy and stay inside the budget."
+ },
+ {
+  "slug": "space-runner",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "sticks-farcade-game",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "typing-test",
+  "pitch": "Race a cat by typing words faster than it runs. A small speed test where your keyboard sets the pace against the cat.",
+  "tags": [
+   "typing",
+   "speed",
+   "cat",
+   "race"
+  ],
+  "description": "A typing race between a human and a cat. Type the words on screen to keep ahead of the cat, and the race ends when it passes you."
+ },
+ {
+  "slug": "unlucky-street",
+  "pitch": "Cross a busy Halloween street as a black cat and cross people's paths to give them bad luck. Each bump costs one of nine happy points, so wait for your moment.",
+  "tags": [
+   "cat",
+   "halloween",
+   "arcade",
+   "timing"
+  ],
+  "description": "A black cat crosses roads on a busy Halloween night and scores by crossing in front of people. Bump into a human and you lose one of your nine happy points; at zero the cat gives up."
+ },
+ {
+  "slug": "wash-the-cat",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "whiskers-witch-adventure",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "wild-catch",
+  "pitch": "Track a black cat through the wilds before it slips into the night. A first-person chase with keys and mouse on a desktop and two sticks on a phone.",
+  "tags": [
+   "exploration",
+   "first-person",
+   "cat",
+   "chase"
+  ],
+  "description": "The black cat is loose in the wilds and you have to find it before it disappears. Move, look and turn with the keyboard and mouse, or with two touch sticks on a phone."
+ },
+ {
+  "slug": "witches-cauldron",
+  "pitch": "Brew the right potion before the timer runs out, adding each ingredient in the order the recipe gives. A tower-defence game packed into 13 kB.",
+  "tags": [
+   "tower-defence",
+   "potions",
+   "pixel"
+  ],
+  "description": "A tower-defence game where the tower is a cauldron. Read the recipe, add the ingredients in the right order and do not let the pot explode."
+ },
+ {
+  "slug": "aargh-triskaideka-attacks",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "aud13nd",
+  "pitch": "Keep an audio sequencer playing by changing notes before particles reach each row. Survive all 13 levels to unlock the full instrument.",
+  "tags": [
+   "music",
+   "sequencer",
+   "rhythm",
+   "arcade"
+  ],
+  "description": "Beats run left to right and each row plays its own sound. Change the notes in each row to dodge the particles coming at them; miss one and that voice drops out of the music."
+ },
+ {
+  "slug": "cursed-elevator",
+  "pitch": "Ride a cursed lift to floor 13, then do it again, in a first-person story you walk through. Look around with the keyboard and interact with E.",
+  "tags": [
+   "horror",
+   "interactive-fiction",
+   "first-person",
+   "story"
+  ],
+  "description": "You step into a lift that has done this before. Get to floor 13 as often as the building asks, and read what the other passengers left behind."
+ },
+ {
+  "slug": "dgs",
+  "pitch": "Play Go on a spherical board instead of a flat one, alone or in a headset. The author shut the multiplayer server, so the single player build is what remains.",
+  "tags": [
+   "go",
+   "board",
+   "vr",
+   "spherical"
+  ],
+  "description": "A Go server with spherical fields and VR support. The multiplayer server is gone, but the single player build is still hosted."
+ },
+ {
+  "slug": "entangolf",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "exilium-the-fall-of-dominus",
+  "pitch": "Join the Vanguard rebels against an AI that rules through 13 guarded pylons. A dystopian game where drones, machines and brainwashed enforcers hold each tower.",
+  "tags": [
+   "dystopia",
+   "action",
+   "rebels",
+   "towers"
+  ],
+  "description": "Dominus runs the world through 13 pylons that spread its power and control, and the rebels of the Vanguard have united against it. Each tower is held by drones, mechanical beasts and human enforcers."
+ },
+ {
+  "slug": "infernal-adolescence",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "js13k-2024",
+  "pitch": "Clear every cursed clock from the board before time runs out at 13 hours. A small puzzle built for a jam about bad luck with the number 13.",
+  "tags": [
+   "puzzle",
+   "clocks",
+   "time",
+   "superstition"
+  ],
+  "description": "The clocks in this game are the time the curse is corrupting. Your job is to remove them all before the hands stop for good at 13 o'clock."
+ },
+ {
+  "slug": "junkmagnet",
+  "pitch": "Build an orbit of scrap around a tiny robot so the junk becomes your guns. Clear waves in a scrapyard, evolve weapons and take on a new daily shift.",
+  "tags": [
+   "survival",
+   "3d",
+   "roguelite",
+   "waves"
+  ],
+  "description": "A tiny robot in an endless scrapyard turns wreckage into an orbit of automatic weapons. There are seventeen abilities, twelve weapon specialisations, six evolutions and a new Daily Shift each day."
+ },
+ {
+  "slug": "ld55necrogirl",
+  "pitch": "Summon allies with will power as Asari, an elf who fights beside the friends she calls. A top-down action game first made in 72 hours and still growing.",
+  "tags": [
+   "action",
+   "top-down",
+   "summoning",
+   "fantasy"
+  ],
+  "description": "Asari is a magical elf who summons other units to fight at her side. The game began as a Ludum Dare 55 entry on the theme of summoning, and the post-jam build is on itch.io."
+ },
+ {
+  "slug": "lowrezjam2024motionparadox",
+  "pitch": "Shoot through an unstable dimension as Dr Emit, a time traveller who lands where he should not. A steampunk top-down shooter made for a low resolution jam.",
+  "tags": [
+   "shooter",
+   "top-down",
+   "steampunk",
+   "time-travel"
+  ],
+  "description": "Dr Emit, an ambitious time traveller, falls into an unstable dimension while working on his machine. A steampunk top-down shooter first made for LOWREZJAM 2024, then expanded."
+ },
+ {
+  "slug": "riffusion-app-hobby",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ }
+]

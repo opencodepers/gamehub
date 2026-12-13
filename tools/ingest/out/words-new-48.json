@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "js13kgames2020winwin",
+  "pitch": "Fly a spaceship through twelve stages and shoot alien invaders to restore deleted files. Found files unlock a new ship and a new weapon.",
+  "tags": ["shoot-em-up", "space", "stages", "files"],
+  "description": "A spaceship shooter built for js13kGames 2020. Every invader you destroy brings back a deleted file, and some of the missing files belong to the game itself, so you search twelve stages for the data that unlocks a second ship."
+ },
+ {
+  "slug": "magik-404",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "marthasrescueshootergame",
+  "pitch": "Fly Martha's battle aircraft through enemy lines and shoot a way through to her captured father. A side-scrolling shooter made in Phaser.",
+  "tags": ["shooter", "aircraft", "rescue", "arcade"],
+  "description": "A shooter built with Phaser 3 in which Martha, a battle aircraft pilot, flies out to rescue her father. It runs in the browser and was the author's project for a front-end course."
+ },
+ {
+  "slug": "nilo",
+  "pitch": "Guide a lost character through windows of a virtual web browser, refreshing the page to make platforms vanish. Both chapters, all levels.",
+  "tags": ["platformer", "puzzle", "internet", "levels"],
+  "description": "The player is lost inside a virtual internet browser and has to reach the web page. Pressing refresh makes some platforms disappear for a moment, which is the only way through. Two chapters to finish."
+ },
+ {
+  "slug": "office-404",
+  "pitch": "You have 404 days until the performance review: keep the office clean and find a desk for every newcomer. The company counts on you.",
+  "tags": ["management", "office", "time-limit", "puzzle"],
+  "description": "A short office management game for js13kGames 2020, written as a letter from the boss. You get 404 days to tidy the office and seat the newcomers before the performance review arrives."
+ },
+ {
+  "slug": "os13k",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "pixel",
+  "pitch": "Walk a little pixel through maze levels and collect the cucumbers on the way out. One of the levels was designed by the author's son.",
+  "tags": ["maze", "pixel", "puzzle", "collecting"],
+  "description": "A maze game the author first built for his son in 2019 and rebuilt with WebAssembly and WebGL2. You steer a pixel through the maze and pick up cucumbers in some levels. Level one is the son's own design."
+ },
+ {
+  "slug": "raccoon-transport-404",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "react-snake-game",
+  "pitch": "Steer a growing snake onto apples with the arrow keys or on-screen buttons and keep clear of your own tail. Score and best run are kept.",
+  "tags": ["snake", "arcade", "keyboard", "highscore"],
+  "description": "Classic Snake rebuilt in React 19 and Vite, with arrow keys for a keyboard and direction buttons for touch. The game has ready, playing, paused and game-over states, and score, level and high score survive a reload. It pauses itself when the tab is hidden."
+ },
+ {
+  "slug": "snake-monochrome",
+  "pitch": "Play the Nokia snake again in black and white: eat the dots, grow longer and do not bite your own tail. One screen, one colour.",
+  "tags": ["snake", "monochrome", "classic", "arcade"],
+  "description": "A monochrome take on the Nokia snake, made for js13kGames 2020. The snake feeds on dots, grows longer with each one and ends when it meets itself."
+ },
+ {
+  "slug": "star-race",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "teapot-not-found-poker",
+  "pitch": "Play video poker where only a pair of fours or better pays and your balance starts at 411. Reach 418 to become a teapot; hit 404 and you lose.",
+  "tags": ["poker", "cards", "luck", "404"],
+  "description": "A video poker variant built for the 2020 js13kGames theme of 404. Pairs of fours or lower do not count, the balance starts at 411 and the goal is 418. Falling to 404 means the balance is not found. A paytable tops out at a royal flush, which wins at once."
+ },
+ {
+  "slug": "universe-not-found",
+  "pitch": "Fly a ship through black holes into new universes and remember what you saw on the way. A memory game mixed with puzzle exploration.",
+  "tags": ["memory", "puzzle", "space", "exploration"],
+  "description": "A memory game mixed with puzzle exploration, made for js13kGames 2020. Black holes carry your ship into new universes on the search for a home. Music and sound come from TinyMusic, and the build is kept under 13 kB with webpack."
+ },
+ {
+  "slug": "znax",
+  "pitch": "Pick four blocks of one colour and stretch the rectangle as big as you can to clear them. Mouse, keyboard or touch, two timer modes.",
+  "tags": ["blocks", "arcade", "puzzle", "timer"],
+  "description": "A remake of Nick Kouvaris's puzzle arcade game, built on SDL2 and playable in the browser. You select four blocks of the same colour and form the biggest rectangle you can; every block inside it clears and new ones fall in. Two timer modes, with skins and keyboard, mouse or touch control."
+ },
+ {
+  "slug": "back-in-black",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "baghchal",
+  "pitch": "Play Baghchal, the Nepali board game where four tigers hunt twenty goats. Tigers jump to capture; goats block and trap them.",
+  "tags": ["board", "tigers", "goats", "nepal", "two-player"],
+  "description": "Bagh-Chal, which means tiger's move in Nepali, is an asymmetric board game for two. Four tigers try to hunt twenty goats by jumping over them, as in checkers, while the goats try to block and trap the tigers. The build came from a Facebook developer community challenge and can be played against the computer."
+ },
+ {
+  "slug": "bring-the-number-back",
+  "pitch": "Guess the robot's four-digit number before it works out yours. Bulls and cows scoring, one guess each, and the robot solves in seven moves.",
+  "tags": ["deduction", "numbers", "puzzle", "turn-based"],
+  "description": "An implementation of bulls and cows for js13kGames 2019. You and a robot each pick a four-digit number with no repeated digit, then take turns guessing. Each score is two digits: how many digits you found, and how many sit in the right place. The robot's method is proven to find any number in seven guesses or fewer."
+ },
+ {
+  "slug": "byte-rider",
+  "pitch": "Build a hand of point cards and race an AI to 21. Draw, discard, or lay a card on an equal or lower one to clear both.",
+  "tags": ["cards", "deck", "ai", "points"],
+  "description": "A two-player card game against the AI, built for js13kGames 2019 and based on the 1970s combat card game Cuttle. On your turn you take one action: draw, play a point card, discard one for its effect, play a non-point card for a lasting effect, or lay a point card on an equal or lower one to clear both. First to 21 points wins."
+ },
+ {
+  "slug": "comeback",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "electro",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "harmonist",
+  "pitch": "Sneak through a clan dungeon as a monkey to rescue your friend Shaedra. Light, noise and line of sight decide whether the guards see you.",
+  "tags": ["roguelike", "stealth", "tactical", "dungeon", "open source"],
+  "description": "A stealth roguelike with no inventory grind. You play a gawalt monkey who has to free Shaedra from the Dayoriah Clan, and the game leans on tactical positioning: light, noise, terrain and monster cones of view. Progress comes from the items you find and how well you adapt."
+ },
+ {
+  "slug": "hero-academy",
+  "pitch": "Shoot targets in a virtual reality range and turn behind you for the next one. A score attack built with A-Frame for js13k 2019.",
+  "tags": ["vr", "shooting", "score-attack", "webvr"],
+  "description": "A WebVR shooting range made for js13kGames 2019, where the targets sit behind you as much as in front. Built with A-Frame and Three.js, with gun sound from WebAudioAPI, and tested on an Oculus Quest."
+ },
+ {
+  "slug": "jewelsback",
+  "pitch": "Drag falling jewels into lines of three or more across 13 levels and reach 13,000 points to win. A match-3 entry for js13k 2019.",
+  "tags": ["match-3", "jewels", "levels", "arcade"],
+  "description": "A match-3 game made for js13kGames 2019 with 13 levels and a winning score of 13,000. You drag jewels, or touch them on a phone, to build horizontal or vertical lines of the same shape. The live build adds images and sounds from OpenGameArt; the competition build strips them to stay inside 13 kB."
+ },
+ {
+  "slug": "ordinary-puzzles-app",
+  "pitch": "Fill a grid until every row and column matches its numbers, with no guessing. A small logic puzzle for phone or browser.",
+  "tags": ["logic", "puzzle", "grid", "mobile"],
+  "description": "A minimalistic puzzle game built with React Native and React Native for Web, inspired by Juho Snellman's Linjat. It is free, with no ads and no in-app purchases, and runs as an app or as a web page. The puzzles are Picross-like: fill the grid so each line matches its numbers."
+ },
+ {
+  "slug": "qualitycampusthegame",
+  "pitch": "Plan a Chinese university campus, set its policies and push it up the world ranking. Good buildings keep staff and students at work.",
+  "tags": ["management", "university", "building", "chinese"],
+  "description": "A small strategy simulation, made in Chinese, about planning a Chinese university. You put up buildings, choose policies and try to make a campus where teaching and research both go well, which lifts the international ranking. If the plan goes wrong, the result is left to the reader."
+ },
+ {
+  "slug": "round-robin",
+  "pitch": "Dive off hills to fling a robin into the sky, then shoot arrows at enemy birds. A mix of Tiny Wings and Luftrausers from js13k 2019.",
+  "tags": ["flying", "archery", "birds", "arcade"],
+  "description": "A robin uses the hills to launch itself into the air and then fires arrows at enemy birds, in a game its authors describe as a mix of Tiny Wings, Luftrausers and Robin Hood. Made for js13kGames 2019 and built down to 13 kB with the Closure Compiler."
+ },
+ {
+  "slug": "sandspiel",
+  "pitch": "Paint sand, water, fire and plant onto a grid and watch them react. A falling sand toy where you can share and fork what you make.",
+  "tags": ["sandbox", "falling-sand", "physics", "creative"],
+  "description": "A falling sand game in the spirit of DAN-BALL, written in Rust with WebGL and played in the browser. You paint elements onto a grid and watch fire spread, water flow and plants grow. Creations can be shared and forked, and the author wants players to add their own elements through a programmable cellular automata API."
+ },
+ {
+  "slug": "super-backpacking",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "tinydefence2",
+  "pitch": "A small tower defence where you build towers to stop the waves. Free and open source, and it runs in the browser.",
+  "tags": ["tower-defence", "strategy", "waves", "open source"]
+ },
+ {
+  "slug": "trapped",
+  "pitch": "Tilt your phone to steer a fly that was sucked into the screen and keep it off the shapes. Made for GitHub Game Off 2021.",
+  "tags": ["fly", "tilt", "survival", "arcade"],
+  "description": "A survival game about a fly that is mysteriously pulled into a phone. You tilt the phone to move the fly and keep it away from the shapes on screen. Built for GitHub Game Off 2021 with p5.js, with minimal art and music written for it."
+ },
+ {
+  "slug": "we-fight-back",
+  "pitch": "Type the story as it appears to hold off a giant monster walking toward your town. Three levels, and every mistake costs you time.",
+  "tags": ["typing", "monsters", "story", "arcade"],
+  "description": "An apocalyptic typing game for js13kGames 2019. Monsters are walking toward your town, and you fight them by typing the story exactly as it is shown, spaces and punctuation included. Three levels, and the text has to be finished before the monster reaches your base."
+ },
+ {
+  "slug": "aerofoil",
+  "pitch": "Glide a paper plane through the rooms of a house in a port of Glider PRO. The level editor and the community levels come with it.",
+  "tags": ["gliding", "paper-plane", "level-editor", "retro"],
+  "description": "A port of John Calhoun's Glider PRO, the 1994 paper airplane game for the Macintosh. It keeps the 90s interface and the level editor, adds import tools for the existing community levels, gamepad support and a touchscreen interface. It runs in the browser and on desktop."
+ },
+ {
+  "slug": "cat-out",
+  "pitch": "Help Tama the calico kitten dodge cucumbers and water and reach the fish. A tiny js13k 2018 game on the theme offline.",
+  "tags": ["cat", "arcade", "dodging", "kitten"],
+  "description": "A small game for js13kGames 2018, on the theme offline. Tama, a calico kitten, is scared of big cucumbers and of water, and she does love fish, so you help her past the scary things and out of the room."
+ }
+]

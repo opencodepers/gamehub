@@ -1,0 +1,147 @@
+[
+ {
+  "slug": "glitch-hunters",
+  "pitch": "Shoot the glitch monsters that are trying to take over the world. A small arena shooter from js13kGames 2016, built to fit in 13 kilobytes.",
+  "tags": ["shooter", "glitch", "arcade", "monsters"],
+  "description": "A js13kGames 2016 entry by peters. Glitch creatures pour in and you shoot them, in a game squeezed into 13 kilobytes. Open source under MIT."
+ },
+ {
+  "slug": "glitch-wizard",
+  "pitch": "Jump and run as a glitch wizard who turns into a stronger version each time he is hurt. Avoid bombs, spikes and arrows, and never fall off.",
+  "tags": ["platformer", "glitch", "endless-runner", "pixel-art"],
+  "description": "A js13kGames 2016 platformer by Stephen Murray. Getting hit turns the wizard into a more powerful one who jumps higher and floats longer, so a bad hit can help. Falling ends the run."
+ },
+ {
+  "slug": "glitchcon",
+  "pitch": "Send orbs from your planets to your neighbours and take the whole arena. A glitchy take on Galcon, made for js13kGames 2016 with mouse or touch.",
+  "tags": ["strategy", "conquest", "orbs", "real-time"],
+  "description": "A js13kGames 2016 entry by @pachacamac. Numbered orbs float on a black field, and you send them from planet to planet to take the board, glitches included."
+ },
+ {
+  "slug": "glitched-15",
+  "pitch": "Slide the numbered tiles back into order, 1 to 15, with the gap in the bottom right. The author left a few bugs in on purpose, so expect glitches.",
+  "tags": ["sliding-puzzle", "numbers", "glitch", "classic"],
+  "description": "A js13kGames 2016 entry by @serglider. The arrow keys move one tile, WASD moves a whole row or column, and the deliberate bugs make tiles misbehave now and then."
+ },
+ {
+  "slug": "horizontal-timing",
+  "pitch": "Find the path across a board that changes over time. You see every step it will take at once and must plan the whole timeline in your head.",
+  "tags": ["puzzle", "timing", "grid", "planning"],
+  "description": "A js13kGames 2016 entry by @takinaze. The board evolves in steps and you get to see the full sequence before you move, so the puzzle is to rebuild that timeline on your own."
+ },
+ {
+  "slug": "maz",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "mimstris",
+  "pitch": "Drop and rotate falling blocks to clear lines, with custom shapes and rule sets to pick from. A React and Redux take on Tetris from 2016.",
+  "tags": ["tetris", "falling-blocks", "react", "arcade"],
+  "description": "An arcade puzzle game in the Tetris mould, written in React and Redux. The author built it to try functional programming and to invent his own shapes and game modes. Open source under MIT."
+ },
+ {
+  "slug": "monkeywarp",
+  "pitch": "Throw a teleporting banana boomerang to stun enemies, swap places and grab items, then find the exit. A Game Boy-style platformer made in ten days.",
+  "tags": ["platformer", "gameboy", "pixel-art", "teleport"],
+  "description": "A Game Boy-styled platformer by Cedric Stoquer, made in ten days for Gameboy Jam 5. A monkey works his way home with a banana that teleports, built in Haxe and HaxeFlixel."
+ },
+ {
+  "slug": "overclockexe",
+  "pitch": "Cheat a bullet-hell shooter by glitching time when the bullets get too dense. A small action game from js13kGames 2016, by ehgoodenough.",
+  "tags": ["bullet-hell", "shooter", "time", "glitch"],
+  "description": "Yeesh! These bullet-hell shoot-em-ups are so crazy difficult! If only you could cheat by glitching out the game. Unlock the power. js13kGames 2016, by Andrew McPherson. Open source under MIT."
+ },
+ {
+  "slug": "phaser-1942-clone",
+  "pitch": "Fly a plane up a scrolling screen and shoot wave after wave of enemy aircraft. A Phaser rebuild of the arcade shooter 1942, made from a tutorial.",
+  "tags": ["shoot-em-up", "arcade", "planes", "remake"],
+  "description": "A clone of the arcade shoot-em-up 1942, built with Phaser and a vertical scrolling screen. It follows the tutorial \"HTML5 Shoot 'em Up in an Afternoon\" by Bryan Bibat. Open source under MIT."
+ },
+ {
+  "slug": "pirates-of-the-glitchy-sea",
+  "pitch": "Steer a pirate ship across an isometric sea, fire your cannons at trader ships and take their gold and parts. Upgrades buy you a little longer.",
+  "tags": ["isometric", "pirates", "naval", "arcade"],
+  "description": "A js13kGames 2016 entry by Veu. You hunt trader ships for gold, provisions and parts to upgrade your own vessel, and the Glitchy Sea lives up to its name. Arrows steer, space fires."
+ },
+ {
+  "slug": "popnoid",
+  "pitch": "Bounce a ball off your paddle to clear every block on the board. A breakout game inspired by Popcorn and Arkanoid, made for js13kGames 2016.",
+  "tags": ["breakout", "arkanoid", "paddle", "arcade"],
+  "description": "A js13kGames 2016 entry by @GregPeck. Move the paddle, keep the ball in play and break every block on the board."
+ },
+ {
+  "slug": "pulse",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "radiospace-failure",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "save-the-forest",
+  "pitch": "Jump from tree to tree and put out the fire with your water tank. Each tree you land on is saved, and every jump earns karma.",
+  "tags": ["platformer", "firefighting", "jumping", "arcade"],
+  "description": "A js13kGames 2016 entry by @softvar. Press space or tap to keep the player jumping, land on burning trees to save them, and keep the glitches from ending the run. Open source under MIT."
+ },
+ {
+  "slug": "settlement",
+  "pitch": "Run a small camp in a post-apocalyptic wasteland: gather resources, craft what you need and put up buildings before the random events hit.",
+  "tags": ["city-builder", "colony", "survival", "wasteland"],
+  "description": "A browser building game where you are in charge of a small camp in a post-apocalyptic wasteland. You gather, craft and build while the environment throws events at you."
+ },
+ {
+  "slug": "syzygy",
+  "pitch": "Work through interlocking word and logic puzzles that only make sense together, in the style of The Fool's Errand. Each grid opens the next.",
+  "tags": ["puzzle", "wordplay", "meta", "narrative"],
+  "description": "System Syzygy is a puzzle game in the style of Cliff Johnson's The Fool's Errand and 3 in Three, and Andrew Plotkin's System's Twilight. The puzzles share one story that you piece together as you solve them."
+ },
+ {
+  "slug": "theos-escape",
+  "pitch": "Get Theo out of the dungeon by tapping or pressing space at the right moment, past the traps and the monsters. A short js13kGames 2016 escape.",
+  "tags": ["escape", "dungeon", "one-button", "timing"],
+  "description": "A js13kGames 2016 entry by @tricsi. One button does everything: tap, click or press space to get through the dungeon without falling to a trap."
+ },
+ {
+  "slug": "xor",
+  "pitch": "Turn every 0 into a 1, then work through the other short logic puzzles on the same page. Each one is small enough to solve in a minute or two.",
+  "tags": ["logic", "puzzle", "zeroes", "collection"],
+  "description": "A small collection of simple logic puzzle games that share one page. The first asks you to convert all the 0s to 1s. BSD-3-Clause licensed."
+ },
+ {
+  "slug": "billiards",
+  "pitch": "Play pool, snooker and three-cushion billiards in the browser with 3D physics. Nine-ball, 8-ball and practice modes, plus a multiplayer lobby.",
+  "tags": ["billiards", "pool", "physics", "3d", "multiplayer"],
+  "description": "An open-source billiards table with physics written in TypeScript and rendered in WebGL. Nine-ball, three-cushion, sagu, snooker and 8-ball are all there, with bots, a multiplayer lobby and a leaderboard."
+ },
+ {
+  "slug": "city3d",
+  "pitch": "Lay roads, zone land and keep the power on in a city you can fly through in 3D. The simulation is the Micropolis engine, run in a worker.",
+  "tags": ["city-builder", "3d", "webgl", "simulation"],
+  "description": "A fully 3D city builder in the browser, drawn with Three.js on top of the open-source Micropolis simulation engine. The simulation runs in its own worker so the 3D view stays smooth."
+ },
+ {
+  "slug": "cubecomposer",
+  "pitch": "Move coloured cubes through a level with function blocks that transform them. A short puzzle game inspired by functional programming.",
+  "tags": ["puzzle", "cubes", "functions", "logic"],
+  "description": "A puzzle game written in PureScript, where each chapter hands you a set of function transformers. Map one colour onto another, or replace a single cube, to get the cubes where they belong."
+ },
+ {
+  "slug": "desrever1",
+  "pitch": "Walk a green block to the goal across a grid where some tiles swap the walls with the floor and others reverse your arrow keys.",
+  "tags": ["grid", "puzzle", "maze", "arrow-keys"],
+  "description": "A js13kGames 2015 entry by @ishg. Four levels of a grid puzzle: purple is you, grey is wall, yellow swaps walls and floor, and dark blue reverses the arrows."
+ },
+ {
+  "slug": "digger",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "dutch-dredge",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ }
+]

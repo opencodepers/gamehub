@@ -1,0 +1,605 @@
+[
+ {
+  "slug": "megafauna-not-found",
+  "title": "Megafauna Not Found",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Megafauna Not Found",
+  "description": "A js13kGames entry, Megafauna Not Found. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "MegaFauna Not Found! - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "MegaFauna Not Found! • A game inspired by the Australian MegaFauna Extinction by Homo Sapiens. • Built using js13k-rollup template •  Requires: Node.js = 4 and < 12  • Current output zip size: 13087 bytes  • Getting started • - Install dependencies •   • - Kick off a build •   • - Start a static server •   • - Navigate to http://localhost:8080/dist in your browser to run the app • - To run builds while you save changes to files •   • How the build pipeline works • JavaScript step • 1. Rollup reads the dependency tree and outputs dist/main.js w/ sourcemaps support 2. Uglify minifies the previous file and outputs dist/main.min.js  • CSS step • 3. All css files are concatenated and output to dist/main.css  • Template step • 4. index.hbs is output into two separate files: dist/index.html and dist/index.min.html . The former is used for development. The latter has all the necessary scripts an"
+ },
+ {
+  "slug": "michi-neko-the-cat-philosophers-path",
+  "title": "Michi Neko",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "cat",
+   "exploration",
+   "cosy",
+   "3d"
+  ],
+  "pitch": "Wander a Kyoto valley as a cat.",
+  "description": "A meditative third-person exploration game where you play a cat in a stylised Kyoto valley, built with Three.js.",
+  "pageTitle": "Michi-Neko · 道猫",
+  "metaDesc": "",
+  "readme": "• Michi-Neko — 道猫  The Cat Philosopher's Path  •         •   •   •  Free · No download · No install · Desktop & Mobile · Preview the modular asset kit  •   •       •   • --- • Wander a Living Kyoto Valley • Step into the paws of Michi , a curious tabby cat strolling through a sun-drenched, Studio Ghibli–inspired Kyoto valley. There are no enemies, no timers, and no fail states — just cobblestone lanes, blooming cherry blossoms, glowing twilight lanterns, and quiet secrets waiting for anyone who lingers. • - Explore at your own pace — climb curved machiya rooftops, perch on Kiyomizu Bridge, wade after swimming koi, and chase fluttering butterflies through wildflower meadows. - Live through a shifting Kyoto day — drift from misty mornings and golden afternoons into lantern-lit twilight, gentle rain, and quiet snowfall with generative koto music. - Befriend the valley cats — meet Luna , Moc"
+ },
+ {
+  "slug": "micropolisjs",
+  "title": "micropolisJS",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Port of Micropolis to JS/HTML5",
+  "description": "Port of Micropolis to JS/HTML5. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "micropolisJS",
+  "metaDesc": "Play micropolisJS and build a virtual city in your browser! micropolisJS is a handwritten HTML5/Javascript port of Micropolis, the open-source release of SimCity (the 1989 version).",
+  "readme": ""
+ },
+ {
+  "slug": "mins-max-vs-unicorp",
+  "title": "Mins Max VS Unicorp",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Mins & Max Vs. Unicorp — a js13kGames 2026 game by @Beanminchild…",
+  "description": "Mins & Max Vs. Unicorp — a js13kGames 2026 game by @Beanminchild…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Mins &amp; Max vs Unicorp - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Mins & Max vs. UniCorp •  Plant. Water. Harvest. Scale.  •  The \"Unicorn\" startup Unicorp has come for Max's Family Farm  • Following the sudden death of her beloved Grandfather, • Max has been squeezed out of her family farm by the ruthless UniCorp .  • Now, to reclaim what’s hers, Max has 15 days to utilize Unicorps new Min technology to scale her farms operations, and make enough money to buy her Grandpas farm back and beat Unicorp at their own game.  • Can Max adapt her farming skills fast enough, to become the next 100x Agentic Farming Unicorn? Or will she crumble under Unicorp's insatiable need for ever growing efficiency and productivity and be left behind in this new world? • Gameplay  Orchestrate: You aren't just farming; you are managing a fleet of Mins. Deploy them to plant, water, harvest, and clear land.   Scale: Buy tools, recruit more Mins, and upgrade your infrastructure "
+ },
+ {
+  "slug": "mirrormove",
+  "title": "MirrorMove",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Browser dance game: match the dancer's poses in front of your webcam",
+  "description": "Browser dance game: match the dancer's poses in front of your webcam. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Mirror Move",
+  "metaDesc": "Mirror Move — browser dance game: repeat the moves in front of your webcam.",
+  "readme": "Mirror Move • Браузерная танцевальная игра: повторяй позы танцора перед веб-камерой. Работает целиком в браузере, ничего не нужно устанавливать, изображение с камеры никуда не отправляется. •  A browser dance game: match the dancer's poses in front of your webcam. Runs entirely in the browser; the camera image never leaves your device.  • Вдохновлено игрой Amazing Dance Star от Pengindoramu. Спасибо за идею! • Как это работает • 1. Разметка (chart) создаётся один раз в редакторе. MediaPipe Pose Landmarker прогоняет видео танца, позы сохраняются в компактный JSON (≈150–250 КБ на 3 минуты). 2. Ключевые позы расставляются по пикам движения. Для каждой руки и ноги считается отклонение от её среднего положения за ±0,6 с. Махнул рукой и вернул — поза ставится в крайнюю точку взмаха. Позы, где танцор замирает, тоже учитываются. Сильные движения подряд могут идти через 0,5 с. Всё можно поправить"
+ },
+ {
+  "slug": "mission-darkwhite",
+  "title": "Mission Darkwhite",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "MISSION: DARKWHITE — a js13kGames 2026 game by @daniellacosse",
+  "description": "MISSION: DARKWHITE — a js13kGames 2026 game by @daniellacosse. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "MISSION: DARKWHITE - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "js13k 2026 - MISSION: DARKWHITE •  [!WARNING]  This is a Mouse + Keyboard -only game on Desktop . Game controllers not yet  supported, mobile would likely be too complex to attempt with this  (necessary) level of debt. • Running the game •   • Item Effects •  Name Description   ------------------ -------------------------------------------------------------------------------   AIM TIME How quickly your ship aims.   BULLET RATE How quickly you fire bullets.   BULLET SPD How fast your bullets travel.   BULLET SPREAD How wide your bullets travel.   BULLETS How many bullets you fire.   SPIN DMG How much damage your spin-counter does.   SPIN SPD How much faster your ship moves while countering.   SPIN TIME How long you counter for.   CRIT AMT How likely it is for each of your bullets to do extra damage.   CRIT DMG How much extra damage you do when you do extra damage.   DMG How much damage yo"
+ },
+ {
+  "slug": "mkgame-sudoku",
+  "title": "Cozy Cat Sudoku",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "sudoku",
+   "logic",
+   "cats",
+   "grid"
+  ],
+  "pitch": "Fill a sudoku grid with cats instead of numbers.",
+  "description": "A sudoku puzzle with a cat theme, built with TanStack Start and Cloudflare Workers.",
+  "pageTitle": "MimoDoku",
+  "metaDesc": "A calming cat-placement logic puzzle with colorful regions and daily challenges.",
+  "readme": "MimoDoku • A cozy, browser-based cat-placement Sudoku puzzle built with TanStack Start, React, and Cloudflare Workers. •   •  Play online: https://sudoku.mksaas.link • Features • - 80 handcrafted logic puzzles - Deterministic daily puzzle - English and Chinese interfaces - Mouse, touch, and keyboard-friendly controls - Automatic marking, hints, undo, and session restore - Local progress, completion history, and ranking - Music, sound, haptics, and reduced-motion preferences - Responsive desktop and mobile layouts • Tech stack • - TanStack Start - TanStack Router - React 19 - TypeScript - Cloudflare Workers - Playwright - Biome • Development • Requirements: • - Node.js 22+ - pnpm 10+ •   • The local application is available at http://localhost:3000 . • Test •   • Deployment • Log in to Cloudflare once: •   • Deploy the production Worker: •   • Routes •  Route Purpose   --- ---   / Game me"
+ },
+ {
+  "slug": "monster-2",
+  "title": "Monster 2",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "Zlib",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Monster 2 - A JRPG-style game",
+  "description": "Monster 2 - A JRPG-style game. Open source under Zlib, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "moonsbox",
+  "title": "Moonsbox",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A falling sand game written in C++",
+  "description": "A falling sand game written in C++. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "WebMoonsbox",
+  "metaDesc": "",
+  "readme": "moonsbox •   • A falling sand game written in C++. Inspired by established falling sand games, moonsbox lets you experiment with different materials and their interactions in a 2D grid world with great performance. • The main inspiration for moonsbox is sand:box by smellymoo, along with Sandboxels, Powder Game and The Powder Toy. • Web version • Play web version! No need to download any executables, just click and play . • Desktop version • You can play it by building the SDL3 frontend from sources. It's slightly less functional, many things are configured only by modifying the source code. But it's being run natively, thus, faster than the web version. • Desktop controls •  Action Control   :-------------------------------------------------- :-----------------------   Draw with the selected material LMB, Ctrl   Move the camera RMB, Shift   Zoom camera Mouse Wheel   Open the material pal"
+ },
+ {
+  "slug": "naituan",
+  "title": "Little Red Panda",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "pet",
+   "cozy",
+   "raising",
+   "casual"
+  ],
+  "pitch": "Look after a small red panda: feed it, pet it, play games.",
+  "description": "A pet-raising game where you feed, pet and play with a white red panda and arrange its little room.",
+  "pageTitle": "奶团小屋",
+  "metaDesc": "",
+  "readme": "•   • 奶团小屋 •  一只白色小熊猫，住在你的手机里。  • 摸摸它、喂它小鱼、陪它玩小游戏，攒小鱼干给它的窝换上新家具。 • 🐾 点这里直接玩 • 手机打开 → 浏览器菜单里「添加到主屏幕」，奶团就会像一个 App 一样住在桌面上。 •   •               • 奶团会做什么 • - 摸哪里都有回应 ：摸头开心，挠肚子打滚，碰鼻尖眨眼，长按脸颊会蹭蹭你。连着快摸，叫声会一路升高。 - 它有自己的生活 ：会饿、会困、会钻纸箱。你不理它时，它会自己在房间里走走停停，去闻闻家具、在窗下发呆。 - 三个小游戏赚小鱼干   - 🎵 躲猫猫 ：5 个短关卡加无尽模式，每关是写好的固定谱子。哪个纸箱的盖子先抖一下，下一拍奶团就从那里探头；点中、漏掉、点错、点空，箱子上都有不一样的反馈。插在小棍上、摇摇晃晃的是纸片猫，别点它。  - 📦 堆纸箱 ：一层一层往上叠，看你能堆多高。  - 🎂 猫猫蛋糕店 ：40 关排序谜题，19 种猫、16 款蛋糕。后排纸袋猫靠近队首才揭晓，整列进店时其他猫仍能继续移动。后段最多 12 种猫挤在一格周转位里；另有 限时营业 和 无限闯关 ，持续生成有解的新棋盘，越往后限时限步越紧、通关奖励越多。 - 给它戴小饰品 ：奶团捡到的小白花会跟着它的每个动作一起动，摸头、打滚、走路都戴得稳稳的。 - 布置自己的窝 ：日式榻榻米、海边小屋、森林树屋、星月阁楼……近百件手绘家具，可以拖动、缩放、镜像，自由混搭。 - 陪你过日子 ：生活页有单词打卡、饮食记录、日历待办和自习室。 - 记得你陪了它多久 ：进度存在你自己的浏览器里，也可以导出存档带到别的设备。 • 一起建设奶团小屋 🧶 • 奶团还在长大，想做但还没做的事情都写在 Issues 里：更抓人的互动反馈、新小游戏、新饰品、回窝时的新鲜事…… • - 有想法、发现 bug：直接开一个 issue 告诉我 - 想动手：挑一个 issue 留言认领，然后提 PR - 只是喜欢奶团：点一下右上角的 ⭐，就是对它最好的支持 • 一点技术小档案 • - 纯静态网页， 没有构建步骤，没有依赖 ，"
+ },
+ {
+  "slug": "neon-dungeon",
+  "title": "Neon Dungeon",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Neon Dungeon — a js13kGames 2017 game by @attilahorvath",
+  "description": "Neon Dungeon — a js13kGames 2017 game by @attilahorvath. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Neon Dungeon - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Neon Dungeon A tiny procedural Roguelike. • Lost in a vibrant labyrinth illuminated just by its glowing neon walls, you must search for a way out - but beware, you are not alone in here. • Do you have what it takes to escape the Neon Dungeon? • Launch latest build • I have originally created the game for the js13kGames JavaScript coding competition in 2017 for the theme 'lost'. • This repo will contain an improved, post-compo version but you will be able to try the original build submitted to the compo at this permalink: • Launch compo build • Controls - Move around: arrows / WASD / HJKL - Attack: space / X / F • Supported browsers The game should work fine in recent builds of any modern desktop browser. Proper ES6 and WebGL support is required but these are fortunately commonplace these days. • I have successfully tested it under the latest releases of: - Chrome (Linux and macOS) - Fire"
+ },
+ {
+  "slug": "newtons-unicorn",
+  "title": "Newtons Unicorn",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Newton's Unicorn — a js13kGames 2026 game by @mxingweb",
+  "description": "Newton's Unicorn — a js13kGames 2026 game by @mxingweb. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Newton's Unicorn - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Newton's Unicorn •  Newton had a prism. You have a unicorn.  • An optics puzzle for js13kGames 2026 (theme: Unicorns and Rainbows ). The sky has lost its colors. Your unicorn's horn emits white light; bend it through prisms, raindrops, mirrors and filters to bring color back to grey flowers. The rainbow is never drawn as an image: every colored beam is computed live from Snell's law with wavelength-dependent refraction, and the final level reproduces the physics of a real rainbow, sunlight through a single raindrop with the colors emerging at about 42 degrees. • Entry page: (js13kgames.com link placeholder)  • How to play • Each level shows the unicorn, a few optical elements and grey flowers. Every flower has a thin ring in the color it needs. Light a flower with exactly that color (a red flower is not satisfied by white light, because white still contains the other six bands). When eve"
+ },
+ {
+  "slug": "nexus-overload",
+  "title": "Nexus Overload",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Nexus overload — a js13kGames 2016 game by @PixelJerry",
+  "description": "Nexus overload — a js13kGames 2016 game by @PixelJerry. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Nexus overload - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "JS13K - Nexus overload ====================== • Game entry for the JS13K Game challenge • Nexus overload # Nexus overload is a survival top down shooter. The player plays as a data-packet stuck in a looped network. As the player moves deeper through the network he unlocks upgrades that helps him to survive longer and go deeper. The aim of the game is to go as far as possible. • The theme was glitch and I decided to go a bit more thematic. The player ‘glitches’ himself with upgrades. This is reinforced visually, as he upgrades he becomes unstable – visually. The background also becomes more and more unstable as the player moves deeper into the network. • Controls # The player moves with WASD, aims with the mouse and shoots with left click. ESC will pause the game, and will return to the main menu when not in the game window. • Credits #  Jeremy de Reuck - Programming, Art and Game design "
+ },
+ {
+  "slug": "nfshp2-web",
+  "title": "Need for Speed: Hot Pursuit 2 (Browser)",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "racing",
+   "police",
+   "classic",
+   "wasm"
+  ],
+  "pitch": "Race and escape the police in a recompiled classic racer.",
+  "description": "Need for Speed: Hot Pursuit 2 from the PlayStation 2, recompiled to WebAssembly and drawn with WebGPU.",
+  "pageTitle": "Hot Pursuit 2 Web",
+  "metaDesc": "Need for Speed: Hot Pursuit 2 (2002) in the browser, the PlayStation 2 and the PC versions: the game",
+  "readme": "Need for Speed: Hot Pursuit 2 in the browser • A fan project that runs the PlayStation 2 game Need for Speed: Hot Pursuit 2 (2002) in Google Chrome and Microsoft Edge. The game's own code is translated to C++ ahead of time and compiled to WebAssembly. The PS2's graphics run on WebGPU and the sound on Web Audio. You bring your own copy of the game. • Made by Vitorini (GitHub, YouTube). Built on ZloiKILLER's nfshp2-port-win, the static recompilation of the game for Windows; the browser side follows th0mk's nfsu2-web. •  Not affiliated with or endorsed by Electronic Arts. This repository contains none of the game's code or data, and none  of nfshp2-port-win: setup.sh fetches it, and this repository's changes to it are a patch. •   • What you need • - The game: your own disc image ( .iso ) of the USA release, SLUS-20362 (Europe v1.00 has the same program). setup.sh   checks it: the boot prog"
+ },
+ {
+  "slug": "nomis",
+  "title": "Nomis",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Nomis — a js13kGames 2015 game by @NickBranstein",
+  "description": "Nomis — a js13kGames 2015 game by @NickBranstein. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Nomis - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "Nomis A new take on an endless classic...plus mechs! Nomis is a HTML5 game created for the 2015 js1k3games competition. •  Near the end of the cold war, the Russians commissioned an engineer, code-named Simon, to make a brain-washing device in the form of a toy.  The engineer was successful and deployed his device to millions of children the world over.   We've recently uncovered this plot and are now trying to capture Simon. Our latest intel shows us that he built a mech-suit that can only be destroyed using various sounds. •  Your job, Nomis, is to deprogram the mech-suit by working the sequence in reverse. •  Good luck. • Special Thanks Nomis was created by Nick Branstein, David Bjarnson, and Justin Tindle • Running   • Credits  Background music comes from SoundBox by Marcus Geelnard (http://sb.bitsnbites.eu/)  Sound Effects are created by jsfxr (http://github.grumdrig.com/jsfxr/)  Us"
+ },
+ {
+  "slug": "not-found",
+  "title": "Not Found",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Not Found",
+  "description": "A js13kGames entry, Not Found. Open source under BSD-3-Clause, with a browser build from its own repository.",
+  "pageTitle": "Not Found - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13k-2020"
+ },
+ {
+  "slug": "of-all-trades",
+  "title": "of All Trades",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, of All Trades",
+  "description": "A js13kGames entry, of All Trades. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Of All Trades - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "• Play the game Of All Trades • Of All Trades Of all trades is a game made for the 2023 JSK13 competition and is about information sharing in the 13th century. Today we don't think about how easy and ubiquitous skill sharing is due books, internet, etc. The game's goal was to focus on how difficult it would have been to find an apprentice under trade masters at the time. • Instructions Click on the isometric image to move around. When your character is over the next tradesperson in your apprenticeship list you automatically learn that skill. Some skills let you traverse different terrains. When you complete the entire list and meet the lord of the lands you win the game. There are 25 fiefdoms in a grid and each fiefdom is 200 x 200 blocks. Trades people will be out wandering the countryside but generally you will find them in settlements (homesteads, farms, villages, towns, and the main "
+ },
+ {
+  "slug": "off-my-garden",
+  "title": "Off MY Garden",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Off My Garden — a js13kGames 2026 game by @michelts",
+  "description": "Off My Garden — a js13kGames 2026 game by @michelts. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Off My Garden - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Unicorns Off My Lawn • A js13kGames 2026 entry (theme: \"Unicorns and Rainbows\" ). You are a leprechaun tending a rainbow garden while careless, easily-distracted unicorns wander in and trample your flowers. They aren't evil, they're just big, dumb, and clumsy. Herd them away, harvest your blooms, and paint a rainbow before the garden is mulch. • Core loop • 1. Flowers grow in three loose beds through sprout → bud → bloom. 2. Unicorns enter from the screen edges, wander, then notice a flower and  walk over to stomp it. 3. The player taps the ground to send the leprechaun places, taps (or walks over)  mature flowers to harvest them, and spends coins on four tools that fire  wherever the leprechaun stands. 4. Harvests fill the rainbow meter. Fill it and the run is won. • Screen & layout • - Mobile-first, desktop-friendly. Portrait phone is the canonical viewport. - Fixed logical viewport (3"
+ },
+ {
+  "slug": "offline-pizza",
+  "title": "Offline Pizza",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Offline Pizza",
+  "description": "A js13kGames entry, Offline Pizza. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Offline Pizza - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13k2018 Entry in the JS13K Games Competition • Plot The internet DIED! Everyone is OFFLINE!! But they still need their PIZZA!!! As the only PSYCHIC in town, only you can save them. Divine the customer. Take their order. Deliver the pizza. Keep the market share. • Controls Arrow keys (or WASD) to move. Drive to a customer and press [spacebar] to take an order. Return to the pizzeria and wait for the pizzas. Refueling is automatic at the pizzeria. Return to the customer and press [spacebar] to deliver the order (and earn $20). Watch your fuel - 0 means gameover. Watch your customer satisfaction: more lost customers than happy or satisfied customers is also gameover. • Strategy Clients close by are more impatient - but you use less fuel getting to them. Faraway clients are much more patient, you need more fuel but can combine orders better."
+ },
+ {
+  "slug": "omega-glitch",
+  "title": "Omega Glitch",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Omega Glitch — a js13kGames 2016 game by @carsonbarlow",
+  "description": "Omega Glitch — a js13kGames 2016 game by @carsonbarlow. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Omega Glitch - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "omega-glitch js13k Games 2016"
+ },
+ {
+  "slug": "open-party-lab",
+  "title": "Open Party Lab",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "party",
+   "local-multiplayer",
+   "mini-games",
+   "phones"
+  ],
+  "pitch": "Play party mini-games with everyone on their own phone.",
+  "description": "An open-source party game platform with a shared host screen, phone controllers and a set of mini-games.",
+  "pageTitle": "Open Party Lab — One screen. Everyone plays.",
+  "metaDesc": "An open-source party-game collection for a shared screen and your phones. Play online, host on Windows, or help build the next game.",
+  "readme": "Open Party Lab • Project website — screenshots, ways to play and how to get involved. • Try the public test server · Download for Windows · Report an issue • Open Party Lab is a browser-based party-game platform for a shared screen and players’ phones. Run it on your local network or use the hosted test server. The platform and its games are actively developed; most games are in alpha or beta. • The Render service is for testing, not production. It can take about a minute to wake after inactivity, and rooms are kept in memory rather than saved permanently. •   • Games • The catalog includes 21 optional game projects. Twelve are currently recommended for playtesting; the others include social games and smaller prototypes, and Dungeon Party is an early development build. All are subject to change. •  Recommended games Style   --- ---   Arena Survivor Cooperative arena survival   Buzzwort W"
+ },
+ {
+  "slug": "operation-cleanaholeic",
+  "title": "Operation Cleanaholeic",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Operation Cleanaholeic — a js13kGames 2021 game by @gheja",
+  "description": "Operation Cleanaholeic — a js13kGames 2021 game by @gheja. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Operation Cleanaholeic - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k2021"
+ },
+ {
+  "slug": "overrun",
+  "title": "Overrun",
+  "genre": "Action",
+  "players": "both",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "shooter",
+   "arena",
+   "multiplayer",
+   "waves"
+  ],
+  "pitch": "Hold an arena against waves, teams and squad royale rounds.",
+  "description": "A browser arena shooter with co-op waves, 4v4 team deathmatch and a 2v2v2v2 squad royale, built with no asset files.",
+  "pageTitle": "OVERRUN — a browser arena shooter that installs like an app",
+  "metaDesc": "A top-down arena shooter that runs in a browser tab. Co-op waves for four, 4v4 team deathmatch, 2v2v2v2 squad royale. No asset files, 67 kB of game code, authoritative servers on the edge. Free, no ads, no tracking.",
+  "readme": "• OVERRUN •  A browser arena shooter that installs like an app, plays with the network cut, and takes eight people online.  •         •  Play · About · Deployment guide  •   •   • --- • What it is • OVERRUN is a top-down arena shooter written as a small monorepo of plain ES modules. It runs three game modes over one simulation, plays offline as a progressive web app, ships as a sideloadable Android APK, and hosts its multiplayer on Cloudflare Workers with one Durable Object per match. • The parts that are actually interesting: • - There are no asset files. Every mesh, texture, character rig, animation  and sound effect is generated in code at runtime. See  below. - One simulation, three homes. packages/shared has no DOM, no renderer  and no network. The browser steps it at 60 Hz; a Durable Object steps the  same file at 20 Hz and is the sole authority on what happened. - Enemies have to "
+ },
+ {
+  "slug": "pegacorn-blood",
+  "title": "Pegacorn Blood",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Pegacorn Blood — a js13kGames 2026 game by @arikwex",
+  "description": "Pegacorn Blood — a js13kGames 2026 game by @arikwex. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Pegacorn Blood - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "PEGACORN BLOOD •   •  Play it in your browser  • Your blood belongs in a pegacorn, not a dungeon's chalices. Take it back. • A tiny browser dungeon crawler with pinball momentum: fling your winged unicorn through twisting halls, ram enemies, smash treasure chests, and dodge volleys of ooze. Reclaim every blood chalice and survive any active battle to win. • Features • - 3 enemy types: small grubs spit single shots, winged orbs fire three-shot spreads, and large orbs unleash eight-way volleys. - A fresh dungeon every run: seeded generation connects scattered rooms with maze-like corridors, treasure, and gated combat arenas. - 5 permanent upgrades: Battle Armor adds health, Valkyrie Wings boosts launch power, Mithril Horn increases damage, Chromatic Hoof chains lightning, and Oracle Eyes reveals the minimap. - Loot worth crashing into: break chests for upgrades, health potions, and stackab"
+ },
+ {
+  "slug": "pop-pop-win",
+  "title": "Pop, Pop, Win!",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play Pop, Pop, Win! in your browser, straight from its open-source repository.",
+  "description": "Play Pop, Pop, Win! in your browser, straight from its open-source repository.. Open source under BSD-3-Clause, with a browser build from its own repository.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "An implementation of  Minesweeper  in Dart. •               • Interaction •  Click on hidden squares to reveal them.  Shift-click on squares to flag them.  Shift-click on revealed numbers to go fast--but be careful. If you've flagged  incorrectly, you'll hit a bomb. • Assets  Art - Pete Parisi, fuzzycube software  Sound Effects - Alistair Hirst,  OMNI Audio  Winning Sax Riff - Brian Moore • Running and building •  Clone the repository.  Run pub get .  To run locally with dartdevc:     •  To build with dart2js and minified output:"
+ },
+ {
+  "slug": "population-404",
+  "title": "Population 404",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "POPULATION: 404 — a js13kGames 2020 game by @felladrin",
+  "description": "POPULATION: 404 — a js13kGames 2020 game by @felladrin. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "POPULATION: 404 - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "POPULATION: 404 • Game created for the 2020 Js13kGames competition. • NPM Scripts •  Npm Run Action   ------- ---------------------------------------------------   start Starts the game in development mode.   build Compiles, compress and zip the game for submission."
+ },
+ {
+  "slug": "prismhoof",
+  "title": "Prismhoof",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "PRISMHOOF — a js13kGames 2026 game by @belubruh123",
+  "description": "PRISMHOOF — a js13kGames 2026 game by @belubruh123. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "Prismhoof - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "PRISMHOOF •  PRISMHOOF is my entry for js13kGames 2026, whose theme was  Unicorns and Rainbows . It is a 2D precision platformer: desktop, keyboard only, one canvas, 13,259 of the 13,312 bytes allowed — everything zipped, nothing streamed in. There is no DOM UI anywhere in it and no image, audio or font assets. Every pixel and every sound is generated at runtime. •  The Gloom has drained the colour from the Skyward Meadows. You are the last unicorn, and  your horn still holds the seven colours. • Play • Hold the paint key and your horn hoses out a rainbow. The head of the stream flies forward, falls under its own gravity, and leaves a solid rainbow behind it until it hits something. Where you fire from is what decides what you get: •  Fired from What you get   --- ---   Flat ground A sweep that purifies the Gloom in front of you   The edge of a drop An arc across the gap — a bridge   A r"
+ },
+ {
+  "slug": "project-ascent",
+  "title": "Project Ascent",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "platformer",
+   "pixel",
+   "bosses",
+   "hard",
+   "roguelite"
+  ],
+  "pitch": "Climb forty levels that rebuild themselves every time you die.",
+  "description": "A hard pixel-art platformer with forty levels and eight bosses, where the level layout changes after each death.",
+  "pageTitle": "Project Ascent by p4inz",
+  "metaDesc": "",
+  "readme": "Project Ascent •   • Made by Atharva Patil (@p4inz) at P4INZ Interactive Labs . • Project Ascent is a free, open-source (GPL-3.0) 2D precision platformer with 40 levels. The controls are tight, retries are instant, and the game is hard on purpose. From level 6 on, each level rebuilds itself every time you die, and a bot plays every new roll first to prove it can be beaten. PIP, the AI in your suit, comments on how you are doing. You can donate if you like the game (Buy Me a Coffee, UPI for India), but nothing is locked behind it. • Current status •  v0.18.0 is out. Play it in your browser on itch.io at p4inz-code.itch.io/project-ascent, or download it for Windows, macOS or Linux from the release page. Work toward v1.0.0 continues; docs/ROADMAP STATUS.md lists what is done, what is tested and what is still open. • The game plays offline. It has no accounts, backend, ads or tracking. Its o"
+ },
+ {
+  "slug": "puzzlescript",
+  "title": "PuzzleScript",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free browser game: PuzzleScript",
+  "description": "A free browser game: PuzzleScript. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "PuzzleScript",
+  "metaDesc": "PuzzleScript game editor.",
+  "readme": ""
+ },
+ {
+  "slug": "qqt-bun6",
+  "title": "QQ Tang",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "multiplayer",
+   "arena",
+   "bomber",
+   "remake"
+  ],
+  "pitch": "Bomb your friends in a two to eight player arena.",
+  "description": "A browser remake of QQ Tang with real-time online matches for two to eight players, and no download.",
+  "pageTitle": "QQ堂· 星空复刻版 - 抢包山 6 网页版，免下载在线联机",
+  "metaDesc": "《QQ堂》经典玩法「抢包山 6」的网页复刻版。无需下载客户端，浏览器打开即可与朋友 2–8 人实时联机对战，另含水面 11 的 1–5 人 PVE 合作模式。",
+  "readme": "• QQ堂· 星空复刻版 •  《QQ堂》经典玩法「抢包山 6 和 水面11」的网页复刻 —— 浏览器打开即玩，支持 2–8 人实时联机  • ▶ 在线试玩 · qqt.starovo.top •  无需下载客户端 · 打开链接即可与朋友联机  •         •   •   • --- • ⚠️ 免责声明 •  本项目是 非商业性质的同人技术复刻 ，仅供 学习与技术交流 使用。 • - 《QQ堂》及其美术、音频、字体素材的 著作权归腾讯公司所有 。本项目与腾讯 无任何关联 ，未获其授权、认可或赞助。 - public/assets/ 下的素材取自原版客户端文件， 不适用 本项目的代码开源许可，详见素材与许可。 - 本项目 不含任何广告、打赏、付费或商业功能 。 - 若权利人认为本项目侵犯其权益，请提 Issue 联系，将 立即删除 相关素材或整个仓库。 •  请勿将本项目用于任何商业用途。  • --- • 目录 • - 这是什么 - 截图 - 玩法规则 - 特色功能 - 快速开始 - 项目结构 - 技术实现 - 测试 - 部署 - 已知边界 - 素材与许可 - 参考资料 - 贡献者 • --- • 这是什么 •  QQ堂网页版 —— 免下载、免安装，打开浏览器就能玩。  • 《QQ堂》是腾讯 2004 年上线的休闲竞技网游，已于 2022 年 4 月停服。本项目把它最经典的玩法重制成了浏览器版本：不用下载客户端、不用装模拟器，发一条链接就能和朋友联机对战。 •  「抢包山 6」 是其中的经典地图玩法：双方各守一间包子房，进入对方房内夺取包子并背回自家，先抢齐对方全部包子的一方获胜。另含 「水面 11」 的 1–5 人 PVE 合作模式。 •  English: a browser-based remake of QQ Tang 's classic \"Bump Battle / 抢包山\" mode — no client download, real-time multiplayer in the browser.  • 本项目把它完整重制成了网页版： • - "
+ },
+ {
+  "slug": "rainbow-assault",
+  "title": "Rainbow Assault",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbow Assault — a js13kGames 2026 game by @DAgustin0002",
+  "description": "Rainbow Assault — a js13kGames 2026 game by @DAgustin0002. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Rainbow Assault - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "A simple game where you are a unicorn soldier and must eliminate dark unicorns. Use the joystick to move, the \"🌈\" button to shoot, and the \"⬆️\" button to jump."
+ },
+ {
+  "slug": "rainbow-in-the-dark",
+  "title": "Rainbow IN The Dark",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbow in the Dark — a js13kGames 2026 game by @sebadorn",
+  "description": "Rainbow in the Dark — a js13kGames 2026 game by @sebadorn. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rainbow in the Dark - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "js13k 2026: Rainbow in the Dark •   • Entry for the js13k competition of 2026.  Theme: Unicorns and Rainbows  • Description • When the Darkness swallowed everything, it seemed like an end.  But some motes of magic still stirred.  Colorful unicorn magic, painting on a dark canvas. • Select a color to draw towers and fighters to defend against incoming waves of enemies. • Colors have different effects: - For towers they are applied in a radius in a regular interval - For fighters they are applied as a boost to their base stats - For tower projectiles and fighter weapons they trigger on attack • For what the colors actually do: Play around to find out! • Controls • Use your mouse to click and draw. •  [Esc] to pause and unpause. • Resources •  ZzFX – Zuper Zmall Zound Zynth"
+ },
+ {
+  "slug": "rainbow-ranch",
+  "title": "Rainbow Ranch",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rainbow Ranch — a js13kGames 2026 game by @lynchbyte",
+  "description": "Rainbow Ranch — a js13kGames 2026 game by @lynchbyte. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rainbow Ranch - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "js13k Rainbow Ranch Source code for js13k 2026 game"
+ }
+]

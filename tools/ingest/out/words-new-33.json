@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "spacecompany",
+  "pitch": "Start with one miner on Earth and work up to travelling between star systems. Research machines, build Dyson spheres and colonise the galaxy.",
+  "tags": ["incremental", "space", "mining", "management"]
+ },
+ {
+  "slug": "spacewrecked",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "superboar",
+  "pitch": "Guide a boar past turkeys and horses, and react to the princess. A small arcade game made at the first MDBootstrap hackathon.",
+  "tags": ["arcade", "boar", "animals", "hackathon"]
+ },
+ {
+  "slug": "the-forest",
+  "pitch": "Wake up in a forest with no map and find your way out. Move with WASD or the arrow keys in this 2017 js13k entry on the theme Lost.",
+  "tags": ["exploration", "forest", "lost", "action"]
+ },
+ {
+  "slug": "the-walls-are-lasers",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "they-will-find-you",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "threes-ai",
+  "pitch": "Slide numbered tiles together in a browser version of Threes, built so a Go program can play it too. Compare your score with the AI's runs.",
+  "tags": ["threes", "numbers", "sliding", "ai"]
+ },
+ {
+  "slug": "vendredi",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "antimatter",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "archaicquest",
+  "pitch": "Create a character and type commands in a text MUD that runs in the browser. It follows the 90s tradition: kill monsters, level up, talk to players.",
+  "tags": ["mud", "text", "mmorpg", "role-playing"]
+ },
+ {
+  "slug": "atomsgame",
+  "pitch": "Catch the falling block whose chemical symbol matches the element shown on screen. An educational game made to teach the periodic table.",
+  "tags": ["education", "chemistry", "atoms", "learning"]
+ },
+ {
+  "slug": "be-the-wind",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "blitz-tactics",
+  "pitch": "Solve chess puzzles against a clock, in modes such as Haste, where right moves gain time, or Countdown, where you race the timer.",
+  "tags": ["chess", "tactics", "puzzles", "speed"]
+ },
+ {
+  "slug": "broken-bounty",
+  "pitch": "Clear cities of robots that turned on humans, one bounty at a time. Move with WASD, turn with the arrow keys and fire with space.",
+  "tags": ["robots", "bounty-hunter", "arcade", "shooter"]
+ },
+ {
+  "slug": "c4",
+  "pitch": "Drop discs into one of seven columns and line up four before your opponent does. The computer opponent plays with minimax search.",
+  "tags": ["connect-four", "board", "ai", "multiplayer"]
+ },
+ {
+  "slug": "classicube",
+  "pitch": "Join Minecraft Classic servers with a client rebuilt from scratch in C. It keeps the 2009 game and runs on desktop, phone and browser.",
+  "tags": ["minecraft", "voxel", "building", "multiplayer"]
+ },
+ {
+  "slug": "cybergrid-13",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "elemental-rts",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "euphrosine-wants-ten-dots",
+  "pitch": "Run, jump, climb and float as Euphrosine the ladybug, and finish each level with ten dots. Made for a game jam on the theme of the number ten.",
+  "tags": ["platformer", "ladybug", "insects", "levels"]
+ },
+ {
+  "slug": "evil-glitch",
+  "pitch": "Shoot glitches that invade your dimension in a 2D shoot 'em up with neon sprites. The enemies and lore borrow from 80s arcade art and sacred geometry.",
+  "tags": ["shooter", "retro", "neon", "shmup"]
+ },
+ {
+  "slug": "evolve",
+  "pitch": "Take a species from primordial ooze to a space empire by choosing what to research and build. A slow incremental game with heavy micromanagement.",
+  "tags": ["incremental", "civilisation", "management", "evolution"]
+ },
+ {
+  "slug": "factors-game",
+  "pitch": "Move your number down a board where factors divide it and other numbers add to it, aiming for 1. Levels are generated, so the score is your average.",
+  "tags": ["maths", "numbers", "logic", "puzzle"]
+ },
+ {
+  "slug": "flip-flop",
+  "pitch": "Claim territory on a circuit board and push your luck as far as it goes. The starting layout sets the difficulty, and high scores can be shared.",
+  "tags": ["territory", "push-your-luck", "circuit-board", "grid"]
+ },
+ {
+  "slug": "gl1tchexe",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "glitch-cube",
+  "pitch": "Solve a Rubik's cube drawn in WebGL, turning its sides with the mouse. Drag the background to orbit the camera and use the wheel to zoom.",
+  "tags": ["rubiks-cube", "3d", "webgl", "puzzle"]
+ }
+]

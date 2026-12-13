@@ -1,0 +1,474 @@
+[
+ {
+  "slug": "spacecompany",
+  "title": "Space Company",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "incremental",
+   "space",
+   "mining",
+   "management"
+  ],
+  "pitch": "Build a space company from one miner.",
+  "description": "Mine, research and expand from a single machine to a fleet of spaceships. An incremental game with a lot of branches.",
+  "pageTitle": "Space Company",
+  "metaDesc": "Space Company is a science-fiction incremental game where you start from humble beginnings on Earth, working your way up to travelling between star systems and building Dyson Spheres and pretty much colonising the entire galaxy(ies?)",
+  "readme": "Overview: Space Company is a science-fiction incremental game where you start from humble beginnings on Earth, working your way up to travelling between star systems and building Dyson Spheres and pretty much colonising the entire galaxy(ies?) • Development has stopped, however, several projects have been created based on this you may wish to try. • Derived projects from members in the community - https://play.google.com/store/apps/details?id=com.freddecgames.ngsc Mobile Port by Freddec - https://ngspacecompany.freddecgames.com/ V1 Web uptaken by Freddec - https://ngsc.freddecgames.com/ V2 Web Freddec - https://github.com/migue1s/SpaceCompanyNative Mobile Port by migue1s - https://github.com/SpiderGamin/SpaceCompany-Desktop Desktop Application by SpiderGamin -  Former Plans for the Future - Check https://www.reddit.com/r/SpaceCompany/wiki/futureplans - When loading game, the tab you left"
+ },
+ {
+  "slug": "spacewrecked",
+  "title": "Spacewrecked",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "voxel",
+   "space",
+   "explore"
+  ],
+  "pitch": "Explore a voxel space wreck and find your way out.",
+  "description": "A js13kGames 2017 entry by @sorskoot built from blocks in a small 3D world.",
+  "pageTitle": "Spacewrecked - js13kGames 2017",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "superboar",
+  "title": "Super Boar",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "Unlicense",
+  "tags": [
+   "arcade",
+   "animal",
+   "browser",
+   "small"
+  ],
+  "pitch": "Guide a boar through a small arcade challenge.",
+  "description": "A small arcade game about a boar, published to GitHub Pages.",
+  "pageTitle": "Super Boar",
+  "metaDesc": "",
+  "readme": "Super Boar Watch out the turkeys and horses and react to the princess • Superboar was created on the 1st ever Hackathon at MDBootstrap • Created by: - @mattonit - @AdrianSaw"
+ },
+ {
+  "slug": "the-forest",
+  "title": "The Forest",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "You awake in the forest",
+  "description": "You awake in the forest. js13kGames 2017, by Alex Porter. Open source under MIT.",
+  "pageTitle": "The Forest - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "JS13KGames 2017 Entry - The Forest Theme: Lost Created By: Alex Porter @streetalchemist • Instructions: - Use W,A,S,D or Arrows to move around the world. Find your way. - Tested in latest versions of Chrome and Firefox. • Resources Used: • - JS13KGames Boilerplate - For initial structure and build process. - SoundBox Audio Tracker - For background music creation and playback in game. - JSFXR - For sound effect creation and playback. •"
+ },
+ {
+  "slug": "the-walls-are-lasers",
+  "title": "The Walls Are Lasers",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "The Walls Are Lasers — a js13kGames 2017 game by @inlbe.",
+  "description": "The Walls Are Lasers is an action entry from js13kGames 2017. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "The Walls Are Lasers - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "The-Walls-Are-Lasers My entry into js13kgames 2017 javascript coding competition."
+ },
+ {
+  "slug": "they-will-find-you",
+  "title": "They Will Find You",
+  "genre": "Action",
+  "players": "single",
+  "year": 2017,
+  "licence": "MIT",
+  "tags": [
+   "stealth",
+   "js13k",
+   "3d",
+   "horror"
+  ],
+  "pitch": "Slip through a dark station while something hunts you.",
+  "description": "A js13kGames 2017 game by @razh set in a dark 3D station with a red figure that follows.",
+  "pageTitle": "they will find you - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "js13k-2017"
+ },
+ {
+  "slug": "threes-ai",
+  "title": "Threes! AI",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2017,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "numbers",
+   "sliding",
+   "ai",
+   "browser"
+  ],
+  "pitch": "Merge numbered tiles in a sliding puzzle, with an AI to spar against.",
+  "description": "A playable Threes clone that also ships deck-aware expectimax and AlphaZero style solvers.",
+  "pageTitle": "Threes-AI",
+  "metaDesc": "",
+  "readme": "•   🤖 AI for the Threes! game. 🎮      •                   • Web Live Demo 地址在 这里  • 灵感来源 • 1 个月前和另外二位小伙伴一起参加了一个 AI 的比赛。虽然比赛结果不理想，至少我享受到了编程过程中的乐趣。从这次比赛中让我认识到 Go 除了写服务端，写游戏模拟器，写 AI 都是拿手好戏。最近微信跳一跳的辅助，冲顶大会的辅助基本也都是 Go 写的。于是我更坐不住了，也写一个来纪念我们那次比赛。 • 由于本人也是客户端出身，所以这个 AI 必须也能在手机上刷分。所以要找一个手机游戏，三个人可以玩的，或者名字带“三”字的，由此： •  Threes preson join one AI competition --- Threes-AI • “炫耀”分数 • 目前这个 Go 版本的 AI 在 3 个地方跑了分，都分别跑了 200 盘。拿到高分的比例差不多就 20% 左右。所以也希望能在项目第二阶段——机器学习阶段，能把跑高分的比率提高到 100%  • 1. play threes game 官方网站 • 这个网站就是官方游戏的 web 版了。 •       •       •       • 这个高分视频在这里，腾讯视频链接 • 2. threes Android 客户端 • 这里之所以没有跑 iOS 客户端的游戏截图，是因为 iOS 客户端需要越狱才能运行，笔者手头上的机器都在 iOS 11.2+，等以后越狱了可以再重新来跑跑分。 •       •       • 3. threes game 自建网站 • 为了能自己通过机器学习训练模型，也为了能公开展示这个 AI 的实力，于是按照官方的游戏规则，原汁原味的复刻了一个 web 版。 •       •       • 这个高分视频在这里，腾讯视频链接 • (上面这个视频有人问怎么感觉是快放了的，其实没有，因为旁边时间可以看出来是标准的。那为什么会很快，当前线上的版本是加了 400 ms 移动动画的，我在本地训练的过程中，去掉了 4"
+ },
+ {
+  "slug": "vendredi",
+  "title": "Vendredi",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2017,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "minimal",
+   "js13k",
+   "geometry",
+   "movement"
+  ],
+  "pitch": "Guide a dot around a diamond track on a clean white field.",
+  "description": "A js13kGames 2017 game by @woshilapin with a simple geometric level and a single moving marker.",
+  "pageTitle": "Vendredi - js13kGames 2017",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "antimatter",
+  "title": "Antimatter Dimensions",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "incremental",
+   "numbers",
+   "clicker",
+   "long"
+  ],
+  "pitch": "Numbers go up, then they go up faster.",
+  "description": "An incremental game about dimensions, galaxies and infinity. It looks simple and then eats your evening.",
+  "pageTitle": "Antimatter Dimensions",
+  "metaDesc": "",
+  "readme": "Antimatter Dimensions • Run • To run the game locally, you will need to install Node.js (LTS suggested). • First, run the following command in your terminal (or command line) while being inside the checked out repository: •   • After all the packages are installed, start up the game: •   • This will make the game served via your localhost, and the playable link will be displayed in your terminal. The server doesn't need to be restarted after you've made changes - just reload the page. The server can  occasionally crash, so check your terminal from time to time and run serve  again if needed."
+ },
+ {
+  "slug": "archaicquest",
+  "title": "ArchaicQuest",
+  "genre": "RPG",
+  "players": "multi",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "mud",
+   "text",
+   "mmorpg",
+   "old school"
+  ],
+  "pitch": "A text MUD that runs in the browser.",
+  "description": "A multi-user dungeon in the old tradition: type commands, kill monsters, level up and talk to other players. Open source and still online.",
+  "pageTitle": "ArchaicquestWeb",
+  "metaDesc": "",
+  "readme": "[M]edieval [I]mmersive [M]ulti User Dungeon      • A text based MMORPG inspired by the MUDs of the 90s built in C# using ASP.net MVC, SignalR and MongoDB. Unlike a traditional MUD MIM runs in the browser instead of Telnet. Telnet support could be added so make a pull request :wink: • Prerequisities 1. The project is using C# 6 so you will need Visual Studio 2015 or add the Roslyn compiler to Visual Studio 2013 • 2. Internet connection to connect to mongoDB • Run the site With the above steps completed, hitting the start button in Visual Studio should successfully run the application. Your URL should show /Home and you should see the Create Character Wizard. Once you have created a character you will be in the game. You can log in again using the same character name. • In game commands Here are the commands currently supported, all commands are checked using starts with which allows you t"
+ },
+ {
+  "slug": "atomsgame",
+  "title": "Atom's Game",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "education",
+   "chemistry",
+   "atoms",
+   "learning"
+  ],
+  "pitch": "Match atoms and learn the periodic table as you play.",
+  "description": "An educational game about the elements, built to help younger players learn atomic symbols and numbers.",
+  "pageTitle": "Atoms Game - The Periodic Table Saga",
+  "metaDesc": "A game developed with JavaScript that can help children improve their chemistry skills!",
+  "readme": "Atom's Game • Overview •  Atom's Game is an educational web-based game designed to help children and teenagers learn the elements of the Periodic Table. The game challenges players to identify chemical elements based on their symbols. • The project was originally presented at the National Institute of Amazon Researchers (INPA) science fair for public school teachers and students in Manaus, AM - Brazil. • You can play the game in your browser here. • How to Play • 1. Click the \"Play\" button on the splash screen. 2. A chemical element name will appear on the left side of the screen (the \"cat\"). 3. Falling blocks with chemical symbols will descend from the top. 4. Click on the falling block that matches the element name shown. 5. You have 3 lives . Selecting the wrong symbol or letting the correct symbol fall off the screen will cost you a life. 6. The game speeds up as you score more point"
+ },
+ {
+  "slug": "be-the-wind",
+  "title": "Be The Wind!",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "ISC",
+  "tags": [
+   "action",
+   "short",
+   "js13k"
+  ],
+  "pitch": "Just be the wind!",
+  "description": "Just be the wind! Glitch of the nature is waiting for these leaves :). js13kGames 2016, by Viktor Uhryn. Open source under ISC.",
+  "pageTitle": "Be The Wind! - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Be The Wind! • A small game..."
+ },
+ {
+  "slug": "blitz-tactics",
+  "title": "Blitz Tactics",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "chess",
+   "tactics",
+   "training",
+   "puzzles"
+  ],
+  "pitch": "Solve fast chess tactics against the clock.",
+  "description": "A chess tactics trainer that gives you positions to solve at speed.",
+  "pageTitle": "Blitz Tactics - Free Fast-Paced Chess Puzzles",
+  "metaDesc": "Play free, fast-paced chess tactics puzzles with over 500k+ Lichess puzzles. Race the clock in Haste, Countdown, and Speedrun, or practice Repetition and endgames.",
+  "readme": "Blitz Tactics • A free and open-source website for playing fast-paced chess puzzles! • If you want to play random puzzles each time: •  Three - three minutes, three lives, three hints.  Haste - correct moves gain time, mistakes lose time. • These puzzles change daily: •  Countdown - solve puzzles before time runs out  Speedrun - solve puzzles as quickly as you can • For more ways to play: •  Repetition - solve every puzzle quickly and precisely to unlock the next level  Infinity - play through endless puzzles and set your own difficulty •               • Development • The backend uses Rails 6, Ruby 2.7.3, and Node 12.x LTS. Postgres 9 is used for the database. Chess puzzle data is imported into the database from JSON data files. • The frontend uses a modified version of Chessground for the interactive chessboard and chess.js for chess logic. User interfaces are implemented with Vue 3 and"
+ },
+ {
+  "slug": "broken-bounty",
+  "title": "Broken Bounty",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "robots",
+   "bounty",
+   "arcade",
+   "indie"
+  ],
+  "pitch": "Hunt robots for the bounty on their heads.",
+  "description": "A robot bounty hunting game for the browser, published as a static build you can play in the tab.",
+  "pageTitle": "Broken Bounty",
+  "metaDesc": "",
+  "readme": "Broken Bounty ============= • Robots have glitched and become aggressive to humans. As a bounty hunter, you must go city by city, eliminating the dangerous robots. • Originally developed for js13kGames 2016. • Controls • - Use W , A , S , and D to move - Turn with left and right arrow keys - Fire with space bar • Play Online •   • Development • 1. Fork the repo 2. Create a branch off of the dev branch 3. npm install  4. npm run build-dev  • Make a pull request to the dev branch. Changes on the dev branch will be merged into master when a release is made."
+ },
+ {
+  "slug": "c4",
+  "title": "C4",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "connect four",
+   "board",
+   "ai",
+   "multiplayer"
+  ],
+  "pitch": "Connect Four against a person or the computer.",
+  "description": "Drop discs and build a line of four. Plays locally, against an AI, or online.",
+  "pageTitle": "c4 - Connect Four",
+  "metaDesc": "Connect Four game in JS + Canvas. Play against artificial intelligence or with other human offline or online!",
+  "readme": "c4 •   •  c4 , stands for Connect Four , is a browser game written in TypeScript and utilizes HTML's canvas . Player is playing against an AI that uses Minimax algorithm and alpha-beta pruning. The evaluation function is hard-coded, and hence the AI may not be moving using the most optimal move. • Play • - kenrick95.github.io/c4 • Gameplay •   • Objective •  Connect four of your game pieces vertically, horizontally, or diagonally before the other player do so. • How to move? • At each turn, player will drop a game piece in one of the seven columns by clicking on the chosen column. • More info • Read Wikipedia page on Connect Four • Browser compatibility • Should be good in latest Firefox, Edge, Chrome, and Safari. • Contributing • Contributions are welcome! I'm happy to accept any kind of contributions, pull requests, or bug reports. • Developing • 1. Fork and clone this repository 2. In"
+ },
+ {
+  "slug": "classicube",
+  "title": "ClassiCube",
+  "genre": "Simulation",
+  "players": "both",
+  "year": 2016,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "minecraft",
+   "voxel",
+   "building",
+   "multiplayer"
+  ],
+  "pitch": "Minecraft Classic in your browser.",
+  "description": "A fast client for Minecraft Classic servers, rebuilt from scratch. Build with friends in a world of blocks.",
+  "pageTitle": "Play - ClassiCube.net",
+  "metaDesc": "Free multiplayer sandbox block game",
+  "readme": "ClassiCube is a custom Minecraft Classic compatible client written in C from scratch.  • You can download ClassiCube here and the very latest builds here. •  [!IMPORTANT]  ClassiCube is not affiliated with (or supported by) Mojang AB, Minecraft, or Microsoft in any way.   ClassiCube is not trying to replicate modern Minecraft.   It will never support survival, Minecraft accounts, or modern Minecraft servers.  • What ClassiCube is • ClassiCube aims to replicate the 2009 Minecraft Classic client while offering optional enhancements to improve gameplay. ClassiCube can run on many systems, including desktop, web, mobile, and even some consoles.    Features (click to expand)  •  Much better performance and minimal memory usage compared to original Minecraft Classic  Optional enhancements including custom blocks, models, and environment colors  Partially supports some features of Minecraft Cla"
+ },
+ {
+  "slug": "cybergrid-13",
+  "title": "Cybergrid 13",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "Apache-2.0",
+  "tags": [
+   "hacking",
+   "neon",
+   "grid",
+   "js13k"
+  ],
+  "pitch": "Hack a glowing city grid by rewriting the code blocks that hold it.",
+  "description": "A js13kGames 2016 entry by @invadium. You move through a neon grid of code and city blocks.",
+  "pageTitle": "Cybergrid-13 - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "cybergrid-13 • = Building Toolchain • Note: npm should be installed to obtain the toolchain • Run ./install-toolchain •"
+ },
+ {
+  "slug": "elemental-rts",
+  "title": "Elemental RTS",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2016,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "rts",
+   "units",
+   "phaser",
+   "experiment"
+  ],
+  "pitch": "Build and command elemental units on a real-time battlefield.",
+  "description": "A real-time strategy experiment in PhaserJS, played on a single map with elemental units.",
+  "pageTitle": "Elemental RTS",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "euphrosine-wants-ten-dots",
+  "title": "Euphrosine Wants Ten Dots",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "platformer",
+   "ladybug",
+   "levels",
+   "pixel"
+  ],
+  "pitch": "Guide a ladybug through a level to collect ten dots.",
+  "description": "A small platform game about Euphrosine the ladybug, who has to reach the end of each level with ten dots.",
+  "pageTitle": "Euphrosine wants ten dots",
+  "metaDesc": "Run, jump, climb and float after dice to collect their dots in this cute action platformer.",
+  "readme": "Because everyone loves dots... • Euphrosine wants ten dots • [![Play Euphrosine wants ten dots][screenshot]][screenshotlink]     • Play the game • Briefing • A game for the [10th Anniversary] ★ Kongregate Game Jam • Theme: The Number 10  • Game Jam Link: Forum thread • Optional modifiers • Modifier #1 - No Violence • Modifier #2 - Mouth Sounds • Modifier #3 - Two Buttons • Bonus Modifier - This Vine • I only used the No Violence modifier. • The game had to be made in 7 days . But after the jam i fixed some bugs and added some extra features like support for touch devices and gamepads. • Simple Final Concept • You play as the ladybug Euphrosine. She can run, jump, climb and float. • Euphrosine likes dice and wants to collect their dots. When she catches a dice, a dot will appear on her back. The game ends when she collected 10 dots. • Where/how to play • You can play the sweet full browse"
+ },
+ {
+  "slug": "evil-glitch",
+  "title": "Evil Glitch",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2016,
+  "licence": "ISC",
+  "tags": [
+   "simulation",
+   "long",
+   "js13k"
+  ],
+  "pitch": "Strange glitches appear in your dimension, could you stop them to assimilate your world?",
+  "description": "Strange glitches appear in your dimension, could you stop them to assimilate your world?. js13kGames 2016, by Giovanny Beltrán. Open source under ISC.",
+  "pageTitle": "Evil Glitch - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Evil glitch   ==== • Play it now: http://js13kgames.com/entries/evil-glitch Recent Arcade Version with Global Scores: http://evilglitch.io • Stranger glitches appear in your dimension, could you stop them to assimilate your world? •   • Compressed size: 13225bytes 12.92Kb 99.35% // thanks advzip • I had this obsession about creating a game with sprites like neon, finally using webgl I found a way to made it. • The game is an arcade shoot 'em up 2d with a retro aesthetics inspired in 80's media, lore and enemies are inspired in the crazy sacred geometry stuff. •   • Acknowledgments I recieve a lot of feedback and advices from friends and communities, this game was possible because of their comments. • Lorena Marquez (https://www.behance.net/prinfrexita) <3 helps me with game style: color and visual references, game logo is made by her. • David Roncancio (https://twitter.com/kuryaki), my f"
+ },
+ {
+  "slug": "evolve",
+  "title": "Evolve",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MPL-2.0",
+  "tags": [
+   "incremental",
+   "civilization",
+   "management",
+   "long"
+  ],
+  "pitch": "An incremental game about a civilisation.",
+  "description": "Guide a species from the stone age to space, choosing what to research and what to build. Deep, slow and very long.",
+  "pageTitle": "Evolve",
+  "metaDesc": "",
+  "readme": "Evolve • Play • https://pmotschmann.github.io/Evolve/ • About • An incremental game about evolving a civilization from primordial ooze into a space faring empire. Evolve combines elements of a clicker with an idler and has lots of micromanagement. • What will you evolve into? • Submitting Issues If you think you have discovered a bug or have some other issue with the game then you can open an issue here on Github. Please do not open Github issues to ask gameplay questions, use Reddit or Discord for that. Links for both can be found in the footer of the game. • Contributing a Language file If you are interested in a contributing a new language for Evolve the process is fairly straight forward (although a bit tedious). • Make a copy of strings/strings.json and name the copy as strings/strings.\\ .json (EX: strings.es US.json). The locale format is the language alpha-2 code joined with the c"
+ },
+ {
+  "slug": "factors-game",
+  "title": "Factors Game",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "maths",
+   "numbers",
+   "logic",
+   "puzzle"
+  ],
+  "pitch": "Build numbers from their factors on a grid.",
+  "description": "A maths puzzle game about factors. Place numbers so that each one is built from the factors around it.",
+  "pageTitle": "Factors Game - The 🐐 of Fun Math Games",
+  "metaDesc": "Twisting the very rules of math and increasingly challenging your skills, use addition and division to get your number as close to 1 as possible. Can you get to 1? Find out now right in your browser!",
+  "readme": "Factors Game • The 🐐 of fun math games, twisting the very rules of math and increasingly challenging your skills • Screenshot •   • The Concept • The Goal Move your number down through the number board to get as close to 1 as possible. • The Rules  If your number encounters a factor, it will be divided by that factor.  All other numbers will add to your number. • The Caveat • The levels are procedurally generated, so you may not be able to get to 1 on some levels. However, these levels further challenge you to find the best solution: the lowest number with the least amount of moves. Your overarching goal is to keep your average as low as possible. • Basic Initialization • Get your canvas and go! •   • Author • Michael P. Nitowski   (Twitter: @mikenitowski,  Web: mnito.co) • License • Factors Game is licensed under the MIT license."
+ },
+ {
+  "slug": "flip-flop",
+  "title": "Flip Flop",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "grid",
+   "dots",
+   "minimal",
+   "puzzle"
+  ],
+  "pitch": "Flip the field to match the dots and keep the character moving.",
+  "description": "A small grid game with a character on a green field and scattered dots.",
+  "pageTitle": "flip-flop - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "flip-flop # • flip-flop is a press your luck game about territory control on a PCB. Built for an iPhone, it should run in most browsers. High scores are sharable and accessibility is baked in. Things glow when you win, cross out when you lose, and the difficulty is as hard as you make it. Have fun. • Made on a Mac for the [2016 js13kGames competition][js13k]. • Features ## • flip-flop has the following bits of awesomeness: •  play on any device with sweet scaling graphics  get social bragging rights with tweetable high scores  choose your own difficulty with dynamic starting layouts • Credits ## • flip-flop is based on the solitaire variant of P.D. Magnus and Jack Neal's [Decktet][] game [Jacynth][]. Chips function as cards, with colored LEDs for the suits. The starting layout is left up to the player and the probability of a chip changing when played is shown. Every fourth chip is autom"
+ },
+ {
+  "slug": "gl1tchexe",
+  "title": "Gl1tchexe",
+  "genre": "Action",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "gl1tch.exe — a js13kGames 2016 game by @razh.",
+  "description": "Gl1tchexe is an action entry from js13kGames 2016. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "gl1tch.exe - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "js13k-2016"
+ },
+ {
+  "slug": "glitch-cube",
+  "title": "Glitch Cube",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2016,
+  "licence": "MIT",
+  "tags": [
+   "cube",
+   "colours",
+   "3d",
+   "js13k"
+  ],
+  "pitch": "Turn a giant coloured cube until every face matches.",
+  "description": "A js13kGames 2016 entry by @andyps. A large multi-coloured cube puzzle on a white field.",
+  "pageTitle": "Glitch Cube - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "WebGL Rubik's Cube Simple WebGL Rubik's Cube game done during js13kGames competition. The fun part of the compo was limitations on build size. • Some code were cut to fit into filesize limits. • Tested in Firefox, Chrome, Edge, IE 11. • How to play Use right/middle mouse buttons to rotate camera. You can also use left mouse button to rotate camera but outside the cube. • To zoom camera use mouse wheel. • Use left mouse button on cube to rotate its sides. Middle doesn't move! • Happy solving!"
+ }
+]

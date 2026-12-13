@@ -1,0 +1,173 @@
+[
+ {
+  "slug": "megafauna-not-found",
+  "pitch": "A short game about the extinction of Australia's megafauna at the hands of humans. It was made for the js13kGames 2020 theme, 404.",
+  "tags": ["extinction", "australia", "history", "open source"]
+ },
+ {
+  "slug": "michi-neko-the-cat-philosophers-path",
+  "pitch": "Wander a Kyoto valley as a tabby cat, with no enemies, timers or fail states. Climb machiya roofs, wade after koi and meet the other cats.",
+  "tags": ["cat", "exploration", "cosy", "3d"]
+ },
+ {
+  "slug": "micropolisjs",
+  "pitch": "Build and run a city in the browser in this port of Micropolis, the open release of the 1989 SimCity. Zone land, set budgets and watch the map react.",
+  "tags": ["city-building", "simulation", "classic", "open source"],
+  "description": "A hand-written HTML5 port of Micropolis, the open-source release of the 1989 SimCity. You zone land, set budgets and watch the map and its traffic respond."
+ },
+ {
+  "slug": "mins-max-vs-unicorp",
+  "pitch": "Run a family farm with a crew of little Mins and 15 days to buy it back from UniCorp. Send them to plant, water and harvest, then spend on tools.",
+  "tags": ["farming", "management", "time-limit", "open source"],
+  "description": "Max has 15 days to earn back her grandfather's farm from UniCorp. You deploy small Mins to plant, water, harvest and clear land, then spend the money on tools and more Mins."
+ },
+ {
+  "slug": "mirrormove",
+  "pitch": "Copy the dancer's poses in front of your webcam and keep the rhythm. The camera image stays on your device, and nothing needs installing.",
+  "tags": ["dance", "webcam", "poses", "rhythm", "open source"]
+ },
+ {
+  "slug": "mission-darkwhite",
+  "pitch": "Fly a ship with mouse and keyboard and spend points on aim, bullets, crits and spin damage. Countering with a spin is how you survive the volleys.",
+  "tags": ["shooter", "upgrades", "space", "arcade", "open source"]
+ },
+ {
+  "slug": "mkgame-sudoku",
+  "pitch": "Solve cat-placement sudoku on a coloured grid, from 80 handmade boards or the daily one. Hints, undo and progress that waits for your next visit.",
+  "tags": ["sudoku", "logic", "cats", "daily"]
+ },
+ {
+  "slug": "monster-2",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "moonsbox",
+  "pitch": "Drop sand, water and other materials into a 2D grid and watch them react. A falling sand game written in C++ that also runs in the browser.",
+  "tags": ["sandbox", "simulation", "falling-sand", "materials", "open source"]
+ },
+ {
+  "slug": "naituan",
+  "pitch": "Look after a white red panda in its little room: stroke it, feed it fish and play three mini games. Fish buy furniture you can drag around the den.",
+  "tags": ["pet", "cosy", "raising", "mini-games"]
+ },
+ {
+  "slug": "neon-dungeon",
+  "pitch": "Find the way out of a neon labyrinth in a tiny procedural roguelike. Move with the arrow keys, fight with space, and watch for what else is down there.",
+  "tags": ["roguelike", "procedural", "neon", "dungeon", "open source"]
+ },
+ {
+  "slug": "newtons-unicorn",
+  "pitch": "Bend your unicorn's white light through prisms, raindrops and mirrors to bring colour back to grey flowers. Every beam follows real refraction.",
+  "tags": ["optics", "puzzle", "physics", "rainbows", "open source"],
+  "description": "The sky has lost its colours, and only your unicorn's horn still gives white light. You send that light through prisms, raindrops, mirrors and filters so each grey flower gets exactly the colour it needs. The beams are computed from Snell's law with wavelength-dependent refraction."
+ },
+ {
+  "slug": "nexus-overload",
+  "pitch": "Survive as a data packet stuck in a looped network, going deeper and picking up upgrades. A top-down shooter where every upgrade makes you less stable.",
+  "tags": ["shooter", "top-down", "survival", "upgrades", "open source"]
+ },
+ {
+  "slug": "nfshp2-web",
+  "pitch": "Run the 2002 PlayStation 2 racer in Chrome, if you bring your own disc image. The game code is recompiled to WebAssembly and drawn with WebGPU.",
+  "tags": ["racing", "police", "wasm", "classic"]
+ },
+ {
+  "slug": "nomis",
+  "pitch": "Deprogram a mech suit by working its sound sequence in reverse. A take on the classic memory game, wrapped in a cold war story.",
+  "tags": ["memory", "mechs", "sound", "arcade", "open source"]
+ },
+ {
+  "slug": "not-found",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "of-all-trades",
+  "pitch": "Cross 25 fiefdoms in the 13th century and learn each trade from the master who teaches it. Some skills open new ground, and the lord waits at the end.",
+  "tags": ["isometric", "exploration", "history", "open source"]
+ },
+ {
+  "slug": "off-my-garden",
+  "pitch": "Herd clumsy unicorns off your rainbow garden and harvest the flowers before they are trampled. Fill the rainbow meter with your blooms to win the run.",
+  "tags": ["herding", "gardening", "unicorns", "arcade", "open source"]
+ },
+ {
+  "slug": "offline-pizza",
+  "pitch": "Deliver pizza in a town where the internet has died, taking orders and watching your fuel. Close customers are impatient, far ones pay if you plan the trip.",
+  "tags": ["delivery", "driving", "resource-management", "arcade", "open source"]
+ },
+ {
+  "slug": "omega-glitch",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "open-party-lab",
+  "pitch": "Play party mini games on a shared screen while everyone uses their own phone as a controller. Host it on your network or join the test server.",
+  "tags": ["party", "local-multiplayer", "mini-games", "phones"]
+ },
+ {
+  "slug": "operation-cleanaholeic",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "overrun",
+  "pitch": "Hold a top-down arena against waves, or join 4v4 team matches and a 2v2v2v2 squad royale. Every model, texture and sound is generated in code.",
+  "tags": ["shooter", "arena", "multiplayer", "waves"]
+ },
+ {
+  "slug": "pegacorn-blood",
+  "pitch": "Fling a winged unicorn through a dungeon like a pinball, ramming enemies and smashing chests. Take back every blood chalice and survive the fights.",
+  "tags": ["dungeon", "pinball", "upgrades", "arcade", "open source"]
+ },
+ {
+  "slug": "pop-pop-win",
+  "pitch": "Play Minesweeper in the browser: click to open a square, shift-click to flag it, shift-click a number to clear fast. One wrong flag and you hit a bomb.",
+  "tags": ["minesweeper", "puzzle", "classic", "logic", "open source"],
+  "description": "A version of Minesweeper written in Dart. Click hidden squares to open them, shift-click to flag a mine, and shift-click a revealed number to clear around it while you take the risk. Pete Parisi drew the art."
+ },
+ {
+  "slug": "population-404",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "prismhoof",
+  "pitch": "Spray rainbow from your horn to paint solid platforms across the Skyward Meadows. A keyboard-only platformer where where you fire decides the shape.",
+  "tags": ["platformer", "precision", "rainbows", "open source"]
+ },
+ {
+  "slug": "project-ascent",
+  "pitch": "Climb forty hard platform levels that rebuild after each death, with a bot playing every new roll first. Eight bosses and instant retries.",
+  "tags": ["platformer", "precision", "bosses", "hard", "roguelite"]
+ },
+ {
+  "slug": "puzzlescript",
+  "pitch": "Write small tile puzzles in a plain rules language and play them on the same page. The editor ships with example games you can open and change.",
+  "tags": ["puzzle", "editor", "tiles", "open source"],
+  "description": "A puzzle game editor and player: you write the rules in plain text, and the page runs them as a tile puzzle. It comes with example games to open, change and share."
+ },
+ {
+  "slug": "qqt-bun6",
+  "pitch": "Break into the other team's bun room and carry their buns home, with two to eight players online. A browser remake of a QQ Tang mode.",
+  "tags": ["multiplayer", "arena", "bomber", "remake"],
+  "description": "A fan remake of the QQ Tang bun-stealing mode, which shut down in 2022. Two teams guard their own bun room and raid the other, and the first side to carry every bun home wins. Matches run for two to eight players with no client to install."
+ },
+ {
+  "slug": "rainbow-assault",
+  "pitch": "Play a unicorn soldier who clears out dark unicorns with a rainbow shot and a jump. A simple action game with an on-screen joystick.",
+  "tags": ["shooter", "unicorns", "arcade", "open source"]
+ },
+ {
+  "slug": "rainbow-in-the-dark",
+  "pitch": "Draw towers and fighters in colour on a dark map to stop waves of enemies. Each colour changes what a tower, a fighter or a shot does.",
+  "tags": ["tower-defence", "drawing", "colour", "waves", "open source"]
+ },
+ {
+  "slug": "rainbow-ranch",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ }
+]

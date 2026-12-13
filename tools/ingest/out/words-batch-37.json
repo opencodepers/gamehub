@@ -1,0 +1,475 @@
+[
+ {
+  "slug": "luanti",
+  "title": "Luanti (Minetest)",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2010,
+  "licence": "LGPL-2.1-only",
+  "tags": [
+   "voxel",
+   "building",
+   "mining",
+   "mods"
+  ],
+  "pitch": "A blocky sandbox you can build anything in.",
+  "description": "The engine behind Minetest: dig, craft and build in a voxel world, with mods and texture packs. The browser build loads the Minetest Game world.",
+  "pageTitle": "Luanti: Play the Voxel Sandbox Game Online | wasmga.me",
+  "metaDesc": "Play Luanti (formerly Minetest) free in your browser with Minetest Game, nothing to install. Explore a blocky world, mine stone and ore, craft tools and…",
+  "readme": "Luanti (formerly Minetest)            • Luanti is a free open-source voxel game engine with easy modding and game creation. • Copyright (C) 2010-2026 Perttu Ahola  and contributors (see source file comments and the version control log) • Table of Contents ------------------ • 1. Further Documentation 2. Default Controls 3. Paths 4. Configuration File 5. Command-line Options 6. Compiling 7. Docker 8. Version Scheme • Further documentation ---------------------- - Website: https://www.luanti.org/ - Luanti Documentation: https://docs.luanti.org/ - Forum: https://forum.luanti.org/ - GitHub: https://github.com/luanti-org/luanti/ - Developer documentation - doc/ directory of source distribution • Default controls ---------------- All controls are re-bindable using settings. Some can be changed in the key config dialog in the settings tab. •  Button Action   ------------------------------- ----"
+ },
+ {
+  "slug": "pychess",
+  "title": "PyChess",
+  "genre": "Board & Cards",
+  "players": "multi",
+  "year": 2010,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "chess",
+   "variants",
+   "multiplayer",
+   "board"
+  ],
+  "pitch": "Chess and a dozen chess variants.",
+  "description": "Live chess, correspondence games and variants like Crazyhouse and Shogi. Play people or the built-in engines.",
+  "pageTitle": "PyChess • Free Online Chess Variants",
+  "metaDesc": "Free Online Chess Variants",
+  "readme": "www.pychess.org •         • ---   • Pychess-variants is a free, open-source chess server designed to play chess variants. • Currently supported games are listed on https://www.pychess.org/variants • For move generation, validation, analysis and engine play it uses: - Fairy-Stockfish - fairy-stockfish.wasm - fairyfishnet fork of fishnet • On client side it is based on chessgroundx fork of chessground • As you know, pychess-variants is a free server and it will remain free forever. However, maintaining and improving the server costs time and money. • If you like our work and find our server useful, please donate through Patreon or directly through paypal !! Your contribution will be greatly appreciated and help me continue to develop this awesome server. • Installation • Prerequisites  You need MongoDB up and running. Mongo daemon • Project setup   • All Python commands below should be run"
+ },
+ {
+  "slug": "brogue",
+  "title": "Brogue",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2009,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "dungeon",
+   "minimal",
+   "permadeath",
+   "tiles"
+  ],
+  "pitch": "A beautiful, minimal roguelike with no classes.",
+  "description": "Brogue strips the genre down to twenty-six dungeon levels, one character and clever item interactions. Every level is generated and every death is your own fault.",
+  "pageTitle": "WebBrogue",
+  "metaDesc": "",
+  "readme": "Brogue CE ========= •  Countless adventurers before you have descended this torch-lit staircase,  seeking the promised riches below. As you reach the bottom and step into  the wide cavern, the doors behind you seal with a powerful magic...     Welcome to the Dungeons of Doom!  •  Brogue is a single-player strategy game set in the halls of a mysterious and randomly-generated dungeon. The objective is simple enough -- retrieve the fabled Amulet of Yendor from the 26th level -- but the dungeon is riddled with danger. Horrifying creatures and devious, trap-ridden terrain await. Yet it is also riddled with weapons, potions, and artifacts of forgotten power. Survival demands strength and cunning in equal measure as you descend, making the most of what the dungeon gives you. You will make sacrifices, narrow escapes, and maybe even some friends along the way -- but will you be one of the lucky f"
+ },
+ {
+  "slug": "openra",
+  "title": "OpenRA",
+  "genre": "Strategy",
+  "players": "both",
+  "year": 2007,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "rts",
+   "command and conquer",
+   "retro",
+   "military"
+  ],
+  "pitch": "Classic Command and Conquer battles, rebuilt.",
+  "description": "An updated engine for Red Alert, Tiberian Dawn and Dune 2000. The web client plays the original missions with modern controls.",
+  "pageTitle": "lanhouse.app - OpenRA",
+  "metaDesc": "",
+  "readme": "OpenRA • A Libre/Free Real Time Strategy game engine supporting early Westwood classics. •  Website: https://www.openra.net  Chat: #openra on Libera (web) or Discord   Repository: https://github.com/OpenRA/OpenRA  • Please read the FAQ in our Wiki and report problems at https://github.com/OpenRA/OpenRA/issues. • Join the Forum for discussion. • Play • Distributed mods include a reimagining of •  Command & Conquer: Red Alert  Command & Conquer: Tiberian Dawn  Dune 2000 • EA has not endorsed and does not support this product. • Check our Playing the Game Guide to win multiplayer matches. • Contribute •  Please read INSTALL.md and Compiling on how to set up an OpenRA development environment.  See Hacking for a (now very outdated) overview of the engine.  Read and follow our Code of Conduct.  To get your patches merged, please adhere to the Contributing guidelines. • Mapping •  We offer a Ma"
+ },
+ {
+  "slug": "teeworlds",
+  "title": "Teeworlds",
+  "genre": "Action",
+  "players": "multi",
+  "year": 2007,
+  "licence": "Zlib",
+  "tags": [
+   "2d",
+   "multiplayer",
+   "grappling hook",
+   "fast"
+  ],
+  "pitch": "Tiny 2D shooters with grappling hooks.",
+  "description": "A fast 2D multiplayer shooter with a grappling hook and a lot of maps. The web client joins the public server list.",
+  "pageTitle": "Teeworlds Web",
+  "metaDesc": "",
+  "readme": "Teeworlds Web Edition • This is the homepage of the unofficial web version of Teeworlds, compiled with Cheerp. • You can play the game at https://teeworlds.leaningtech.com/. • Teeworlds originally is a C++ multiplayer desktop game, what it means for it to have a web version? • + The original C++ code has been compiled to a combination of Javascript and WebAssembly, so to be executable inside any (modern) browser while maintaining the original logic + Players connect directly with each other through WebRTC. One player takes double duty as player and server, and anyone connecting through the unique server link joins the game + The game itself works without centralized servers. Listing the servers and WebRTC signaling happens over a cloud database. • Known limitations: + Decent connection + mouse + keyboard will allow the best playing experience + This game is not designed to run on mobile "
+ },
+ {
+  "slug": "pk2",
+  "title": "Pekka Kana 2",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2006,
+  "licence": "MIT",
+  "tags": [
+   "chicken",
+   "classic",
+   "level editor",
+   "retro"
+  ],
+  "pitch": "A chicken platformer with a level editor.",
+  "description": "A Finnish freeware classic about a chicken on a mission, ported to the browser. Jump, stomp and explore, or build your own levels.",
+  "pageTitle": "Pekka Kana 2",
+  "metaDesc": "",
+  "readme": "Pekka Kana 2 ============ • This is a WebAssembly port of Pekka Kana 2. • Play the game in your browser here. • Screenshots ----------- •   • Desktop Support --------------- • This version should run on almost any desktop platform with a modern web browser, such as: • - Windows - Linux - Mac OS - ChromeOS - ...and more • Keyboard Controls • Use the following keyboard and mouse controls, which can be redefined in the menu: •  Left/Right Cursors - Move  Up Cursor Key - Jump  Down Cursor Key - Duck  Left Shift - Doodle attack  Left Ctrl - Egg attack  Left Alt - Walk  Space - Use item  Esc - Open in-game menu • Gamepad / Joystick Controls • If you want to use a physical game controller, you can toggle this feature on or off in Controls Use Keyboard or Use Game Controller . • Once enabled, you can then attach and use physical gamepads at any time. Activate the controller you want to use by pr"
+ },
+ {
+  "slug": "supertuxkart",
+  "title": "SuperTuxKart",
+  "genre": "Action",
+  "players": "both",
+  "year": 2006,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "kart",
+   "3d",
+   "multiplayer",
+   "arcade"
+  ],
+  "pitch": "Kart racing with penguins, tanks and nitro.",
+  "description": "A cartoon kart racer with a dozen cups, split-screen racing and unlockable characters. The web build runs on WebAssembly and starts from the menu.",
+  "pageTitle": "SuperTuxKart",
+  "metaDesc": "",
+  "readme": "SuperTuxKart           • SuperTuxKart is a free kart racing game. It focuses on fun and not on realistic kart physics. Instructions can be found on the in-game help page. • The SuperTuxKart homepage can be found at . There is also our FAQ and information on how get in touch with the community. • The latest release binaries can be found here, and those of preview releases here. • Hardware Requirements Any hardware that supports OpenGL = 3.3 or OpenGL ES = 3.0 should be able to run SuperTuxKart. For Android, Android 5.0 or greater is required. • This includes dedicated GPUs from Nvidia or AMD released after 2010, integrated GPUs released after 2012 and Android phones released after 2014. • The game will run on some very weak devices, but a better GPU allows to run smoothly using higher quality graphics and a higher resolution, and a better CPU helps to keep a smooth playing experience in o"
+ },
+ {
+  "slug": "cavestory",
+  "title": "Cave Story",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2004,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "classic",
+   "metroidvania",
+   "story",
+   "retro"
+  ],
+  "pitch": "The indie platformer classic, in a browser tab.",
+  "description": "NXEngine Evo running Cave Story on WebAssembly: explore the cave, collect weapons and follow Quote through the story. The full game, no download.",
+  "pageTitle": "Cave Story",
+  "metaDesc": "Platform-adventure Cave Story by Daisuke Amaya ported for the web",
+  "readme": "NXEngine-evo A somewhat upgraded/refactored version of NXEngine by Caitlin Shaw. •   •   • Running the game  Check the wiki for Linux, macOS, and Windows-specific instructions if you'd like to build from source.  Check the Releases page and download the latest version if you'd rather not build it yourself. • Differences from the original version of NXEngine:  Port to SDL2 (thanks to PIlin)  More resolutions and proper widescreen support up to Full HD (thanks to EXL)  Animated character portraits  Modern main menu  Credits graphics specific to the Mimiga Mask ending  Localization support  Force feedback support  Custom soundtrack support  Initial mod support  Vita/Switch versions  Cleaner and partly-refactored code  Tons of gameplay-related bugfixes  Removed built-in data extractor  Removed replays, as they were buggy/not implemented anyway • Vita icon based on art by ClockWorkInc"
+ },
+ {
+  "slug": "doom3",
+  "title": "Doom 3",
+  "genre": "Action",
+  "players": "single",
+  "year": 2004,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "fps",
+   "horror",
+   "3d",
+   "id tech 4"
+  ],
+  "pitch": "The 2004 horror shooter, now in the browser.",
+  "description": "A WebAssembly port of the id Tech 4 engine with the Doom 3 demo. It is heavy, so expect a long first load.",
+  "pageTitle": "idTech 4 WebAssembly port - Doom 3 Demo",
+  "metaDesc": "",
+  "readme": "ABOUT •  d3wasm is a port of the Doom 3 video game to WebAssembly, with a full WebGL renderer backend. • The goal of d3wasm is to demonstrate the power of WebAssembly, while bringing the idTech4 engine to the web. • Full technical details and online demonstration here: • http://www.continuation-labs.com/projects/d3wasm/ • See BUILD.md for build instructions. • Enjoy!"
+ },
+ {
+  "slug": "sauerbraten",
+  "title": "Cube 2: Sauerbraten",
+  "genre": "Action",
+  "players": "both",
+  "year": 2004,
+  "licence": "Zlib",
+  "tags": [
+   "fps",
+   "arena",
+   "editing",
+   "multiplayer"
+  ],
+  "pitch": "Fast arena shooting with a built-in level editor.",
+  "description": "A long-running free arena shooter where the map editor ships with the game. The WebAssembly build runs a match in the browser.",
+  "pageTitle": "Cube 2: Sauerbraten — WebAssembly",
+  "metaDesc": "",
+  "readme": "Cube 2: Sauerbraten — Web (WebAssembly + WebGL2) • A browser port of the Cube 2: Sauerbraten engine (2020-12-29 release), compiled from the original C++ to WebAssembly with Emscripten and rendered with  WebGL2 / OpenGL ES 3.0 — no plugins. •   • ▶ Play (single-player): https://sauerbraten.pages.dev • Navigable main menu → bot match → pick mode/map → play. Direct map:  https://sauerbraten.pages.dev/?map=curvy castle . 20 textured stock maps, fighting bots, 60 fps (~509 MB on first load, then browser-cached). • What works • - Full engine in WebAssembly (client + server + ENet). - WebGL2 renderer, GLSL ES 3.00 shaders, HUD, particles, sound, music. - Single-player : deathmatch vs 5 bots (waypointed), 20 textured maps, full menu. - Multiplayer : browser clients join a native server through a WebSocket↔UDP relay  (browsers have no raw UDP/broadcast, so this replaces classic LAN). •   • Engine"
+ },
+ {
+  "slug": "wesnoth",
+  "title": "The Battle for Wesnoth",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2003,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "turn based",
+   "fantasy",
+   "hex",
+   "campaign"
+  ],
+  "pitch": "Turn-based fantasy battles on a hex map.",
+  "description": "A tactical strategy game with six factions and hundreds of hand-made scenarios. Units level up between missions, so every battle changes your army.",
+  "pageTitle": "Play Battle for Wesnoth - Free Online Game | Rosebud",
+  "metaDesc": "Forked from undefined",
+  "readme": "•  Branch CI status   ------ ---------   Master   1.20  • About ===== •  The Battle for Wesnoth is an Open Source, turn-based tactical strategy game with a high fantasy theme, featuring both singleplayer and online/hotseat multiplayer combat. Fight a desperate battle to reclaim the throne of Wesnoth, search for the key to immortality, or take part in any number of other adventures. • Community --------- • The official Battle for Wesnoth Forums:   • Discord:   • IRC:   • Mastodon:   • Steam forums:   • Features -------- •  A variety of different campaigns, each with their own tactical challenges, emotionally charged story, and multiple difficulty levels.  A detailed world and storytelling with hundreds of sprites, animations, and characters.  Many different unit skills and traits across several factions.  A map editor with multiple tools, hundreds types of terrain, and the ability for you"
+ },
+ {
+  "slug": "widelands",
+  "title": "Widelands",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2001,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "rts",
+   "economy",
+   "settlers",
+   "campaign"
+  ],
+  "pitch": "Settle a frontier and build a working economy.",
+  "description": "A real-time strategy game about tribes, wood, ore and supply chains. Every building needs workers and goods, and the map runs on real logistics.",
+  "pageTitle": "Widelands",
+  "metaDesc": "",
+  "readme": "Widelands •         • Widelands is a free, open source real-time strategy game with singleplayer campaigns and a multiplayer mode. The game was inspired by Settlers II™ (© Bluebyte) but has significantly more variety and depth to it. •   • License  • GPL v2+. Some assets are released under various Creative Commons licenses – see the respective folders. • Download • On how to download Widelands, see https://www.widelands.org/wiki/Download/ • Compiling • We support compiling Widelands for Linux, Windows under MSys2 and MSVC, and MacOS with GCC = 8 or Clang/LLVM = 7, though it might work with other compilers too. We have more detailed documentation available at: https://www.widelands.org/wiki/BuildingWidelands/ • Dependencies • You will need to install the following dependencies: •  libSDL =2.0  libSDL image  libSDL mixer = 2.0  libSDL ttf = 2.0  gettext  libiconv (on same mirrors as gettex"
+ },
+ {
+  "slug": "supertux",
+  "title": "SuperTux",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2000,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "platformer",
+   "penguin",
+   "jump and run",
+   "family"
+  ],
+  "pitch": "A penguin platformer in the Mario tradition.",
+  "description": "Run and jump through ice worlds, collect coins and fight bosses. The official site plays the latest release straight in the browser.",
+  "pageTitle": "Play SuperTux online",
+  "metaDesc": "Play the official online version of SuperTux, directly in your browser. No installation required.",
+  "readme": "SuperTux •               • SuperTux is a jump'n'run game with strong inspiration from the Super Mario Bros. games for the various Nintendo platforms. • Run and jump through multiple worlds, fighting off enemies by jumping on them, bumping them from below or tossing objects at them, grabbing power-ups and other stuff on the way. •   • Story: Penny gets captured! • Tux and Penny were out having a nice picnic on the ice fields of Antarctica. Suddenly, a creature jumped from behind an ice bush, there was a flash, and Tux fell asleep! • When Tux wakes up, he finds that Penny is missing. Where she lay before now lies a letter:  Tux, my arch enemy! I have captured your beautiful Penny and have  taken her to my fortress. The path to my fortress is littered with my  minions. Give up on the thought of trying to reclaim her, you haven't  got a chance!    -Nolok • Tux looks and sees Nolok's fortress"
+ },
+ {
+  "slug": "jazz2",
+  "title": "Jazz Jackrabbit 2",
+  "genre": "Platformer",
+  "players": "both",
+  "year": 1998,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "classic",
+   "90s",
+   "run and gun",
+   "multiplayer"
+  ],
+  "pitch": "A green rabbit with a big gun, in the browser.",
+  "description": "The Jazz² Resurrection engine running Jazz Jackrabbit 2 in WebAssembly. Run, jump and blast through the original levels with the original music.",
+  "pageTitle": "Jazz² Resurrection",
+  "metaDesc": "Play Jazz² Resurrection (open-source Jazz Jackrabbit 2 reimplementation) directly in the browser",
+  "readme": "•    Open-source Jazz Jackrabbit 2 reimplementation   •      Brought to you by @deathkiller        • Introduction  🚧 The game was fully rewritten since version 1.0.0, please visit deathkiller/jazz2-native to build it instead. This repository will contain only new Releases. For more information, visit the official website. • Jazz² Resurrection is reimplementation of the game Jazz Jackrabbit 2 released in 1998. Supports various versions of the game (Shareware Demo, Holiday Hare '98, The Secret Files and Christmas Chronicles). Also, it partially supports some features of JJ2+ extension and MLLE. Further information can be found here. •             • Preview       •  :tv: Watch gameplay videos  • Running the application Windows  Install Microsoft Visual C++ Redistributable  Download the game  Copy contents of original Jazz Jackrabbit 2 directory to ‹Game›\\Source\\   Run ‹Game›\\Jazz2.exe , ‹G"
+ },
+ {
+  "slug": "zangband",
+  "title": "ZAngband",
+  "genre": "RPG",
+  "players": "single",
+  "year": 1997,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "dungeon",
+   "variant",
+   "classic",
+   "permadeath"
+  ],
+  "pitch": "Angband with a wild, chaotic wilderness.",
+  "description": "A classic Angband variant with an overworld, new monsters and strange magic. The browser build runs the whole game in one tab.",
+  "pageTitle": "Zangband",
+  "metaDesc": "",
+  "readme": "ZangbandTK •  Rebuilding the spirit of Zangband on a modern Angband.  •  The name is the original's, deliberately. ZangbandTK was Tim Baker's Tcl/Tk front end to Zangband, and this is a rebuild of that game rather than a different one wearing its coat. Where the 2005 version is meant, it is called  the original below. • From one source it builds two applications. ZangbandTK has the original's kind of interface, rebuilt in Tcl/Tk. Zangband is every other build — the Mac application, the terminal builds, Windows, Linux, the browser and the rest — and up to 3.128.0 it was called ZangbandTK too, though it has no Tk in it. • Zangband was one of the great Angband variants — a wilderness to cross, towns to visit, mutations, pets, chaos patrons, and a bestiary drawn from Roger Zelazny's Amber and H. P. Lovecraft's Mythos as much as from Tolkien. Its development stopped in 2005, at version 2.7.5-"
+ },
+ {
+  "slug": "freeciv",
+  "title": "Freeciv",
+  "genre": "Strategy",
+  "players": "both",
+  "year": 1996,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "4x",
+   "civilization",
+   "turn based",
+   "empire"
+  ],
+  "pitch": "Build an empire from the stone age to space.",
+  "description": "A turn-based empire builder in the spirit of Civilization, with dozens of nations and rulesets. freeciv-web keeps your game on the server so you can come back to it.",
+  "pageTitle": "Freeciv-web",
+  "metaDesc": "Freeciv-Web allows you to play Civ on the web for free. Single and multi-player! Can you build an empire that stands the test of time?",
+  "readme": "THE FREECIV-WEB PROJECT ----------------------- •     • Freeciv-web is an open-source turn-based strategy game. It can be played in any HTML5 capable web-browser and features in-depth game-play and a wide variety of game modes and options. Your goal is to build cities, collect resources, organize your government, and build an army, with the ultimate goal of creating the best civilization. You can play online against other players (multiplayer) or play by yourself against the computer. There is both a HTML5 2D version with isometric graphics and a 3D WebGL version of Freeciv-web. • Freeciv-web is free and open source software. The Freeciv C server is released under the GNU General Public License, while the Freeciv-web client is released under the GNU Affero General Public License. See License for the full license document. • Live servers ------------ Currently known servers based on Freec"
+ },
+ {
+  "slug": "quake",
+  "title": "Quake",
+  "genre": "Action",
+  "players": "both",
+  "year": 1996,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "fps",
+   "classic",
+   "deathmatch",
+   "id software"
+  ],
+  "pitch": "Fast, dark and still one of the best shooters.",
+  "description": "id's 1996 classic, running on the ioquake3 engine in WebAssembly. Deathmatch, rockets and the shareware maps, straight in the tab.",
+  "pageTitle": "Redirecting to https://qwasm.m-h.org.uk",
+  "metaDesc": "",
+  "readme": "Qwasm ===== • This is an unofficial WebAssembly port of the engine behind the famous 3D first-person shooter Quake . • Run Qwasm in your browser here. • Qwasm supports the technology from: • - Quake -- software rendering, sometimes known as WinQuake . - GLQuake -- hardware-accelerated rendering, through WebGL. • Also available are: • - Qwasm2 (source based on Yamagi Quake II ) - Dwasm (source based on PrBoom+ and the DOOM engine) • Playing a Free Version ---------------------- • You can play a free version (with bots) using the link at the top of this file. • This runs entirely in your browser and doesn't require anything from the original game. • PAK Files --------- • This project needs resource files to run. These are usually embedded in PAK containers, and can be maps, textures, models, sounds, compiled QuakeC code, and more. It is also possible to use raw files instead. • Playing an "
+ },
+ {
+  "slug": "wolf3d",
+  "title": "Wolfenstein 3D",
+  "genre": "Action",
+  "players": "single",
+  "year": 1992,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "fps",
+   "classic",
+   "retro",
+   "ww2"
+  ],
+  "pitch": "Escape Castle Wolfenstein, one guard at a time.",
+  "description": "The original first-person shooter, running on the open Wolf4SDL engine with the shareware levels. Sneak, shoot and find the elevator.",
+  "pageTitle": "Simple Wolfenstein Game",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "angband",
+  "title": "Angband",
+  "genre": "RPG",
+  "players": "single",
+  "year": 1990,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "dungeon",
+   "tolkien",
+   "permadeath",
+   "classic"
+  ],
+  "pitch": "A hundred dungeon levels of Tolkien-inspired monsters.",
+  "description": "A long-running roguelike about diving into Angband, killing Morgoth's minions and coming back alive. angband.live hosts it in the browser with all the variants.",
+  "pageTitle": "Angband Live",
+  "metaDesc": "A home for angband on the web. Play games, upload characters, join discussions.",
+  "readme": "Angband 4.2.6 •         • Angband is a graphical dungeon adventure game that uses textual characters to represent the walls and floors of a dungeon and the inhabitants therein, in the vein of games like NetHack and Rogue. If you need help in-game, press ? . • - Installing Angband: See the Official Website or compile it yourself. - How to Play: The Angband Manual - Getting Help: Angband Forums • Enjoy! • -- The Angband Dev Team"
+ },
+ {
+  "slug": "nethack",
+  "title": "NetHack",
+  "genre": "RPG",
+  "players": "single",
+  "year": 1987,
+  "licence": "NGPL",
+  "tags": [
+   "dungeon",
+   "classic",
+   "permadeath",
+   "ascii"
+  ],
+  "pitch": "The original dungeon roguelike, still unforgiving.",
+  "description": "Descend fifty levels for the Amulet of Yendor and learn the rules the hard way. The WebTiles build is the real game, running on a public server.",
+  "pageTitle": "NetHack Live",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "aelbahkat-the-lost-islands",
+  "title": "Aelbahkat The Lost Islands",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Ælbahkat: The Lost Islands — a js13kGames 2017 game by @Lukenickerson",
+  "description": "Ælbahkat: The Lost Islands — a js13kGames 2017 game by @Lukenickerson. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Ælbahkat: The Lost Islands - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "AELBAHKAT: The Lost Islands • Retro-inspired exploration game made for the js13k game jam competition 2017 • Current Features •  Randomly generated map, based on a weighted voronoi diagram  Exploration to uncover the \"fog of war\"  Shrines for meditating on virtues  Teleportation with moon gates  NPCs that can be traded with  Various trade items and travel-enhancing items • Version 1.0 Submission for js13k 2017 • Originally made for js13k competition 2017 over the course of about 2 weeks •  JS13k Rules: Make a game with a package size less than 13k (13,312 bytes)  See all the entries for the competition at http://2017.js13kgames.com/ • Size:  Source: 43.3 KB (44,367 bytes)  - images 1.76 KB  - scripts 36.6 KB  - styles 2.24 KB  - index.html 2.66 KB  Minified: 29.7 KB (30,433 bytes)  Minified and Zipped: 12.9 KB (13,221 bytes) - 91 bytes free!  • Play it:  v1.0 (13k)  Latest version • &cop"
+ },
+ {
+  "slug": "age-of-ai",
+  "title": "Age of AI",
+  "genre": "Strategy",
+  "players": "multi",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "rts",
+   "multiplayer",
+   "base-building",
+   "history"
+  ],
+  "pitch": "Build a base and fight for resources in a multiplayer RTS.",
+  "description": "A browser real-time strategy game in the style of Age of Empires, playable in English, Portuguese and Spanish.",
+  "pageTitle": "Age of AI",
+  "metaDesc": "",
+  "readme": "Age of AI • 🌍 Playable in 🇺🇸 English · 🇧🇷 Português · 🇪🇸 Español • A browser-based multiplayer real-time strategy (RTS) game inspired by the classics of the genre (Age of Empires / Age of Mythology): resource gathering, base building, advancing through the ages, training units, and combat. All content is original — art and soundtrack generated by AI, with custom code and balancing. An open source project, made for fun with the help of AI. • 🎮 Play now: playageofai.com   (live demo — may be offline when the server isn't running)  •  Runs 100% in the browser, on an isometric 2D Canvas. No downloads, no plugins. • 🌍 Languages: the whole game — menus, in-game HUD, and messages — is available in English, Portuguese, and Spanish . It's auto-detected by your region and can be switched anytime from the in-game Options menu (the gear icon). • Requirements • - Node.js 20+  - npm 10+ • Run"
+ },
+ {
+  "slug": "agent-8-ball",
+  "title": "Agent 8-Ball",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free browser game: Agent 8-Ball",
+  "description": "A free browser game: Agent 8-Ball. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Agent 008 Ball",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "ai-death-game",
+  "title": "AI Death Game",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "ai",
+   "simulation",
+   "agents",
+   "text"
+  ],
+  "pitch": "Watch five AI agents debate and vote each other out, and step in as game master.",
+  "description": "A browser simulator where AI agents argue and eliminate each other while you intervene as the game master.",
+  "pageTitle": "AIデスゲーム | GMとして介入せよ",
+  "metaDesc": "AIたちが命をかけて議論するデスゲーム。GMとして介入し、展開を揺らせ。無料でプレイ・ブラウザで即プレイ",
+  "readme": "AIデスゲーム / AI Death Game •  5人のAIによる心理戦を観測し、GMとして介入せよ    Watch 5 AI agents debate, betray, and eliminate each other — and intervene as Game Master •         •       •  [!IMPORTANT]  2026-10-23: Next.js 16 / React 19 へ移行しました。 Next.js 14 系には修正版が提供されないセキュリティ脆弱性があるため、フォークして運用している方は最新版の取り込みをおすすめします。Node.js 20.19 以上（22 系は 22.13 以上）が必要です。    2026-10-23: Upgraded to Next.js 16 / React 19. Next.js 14 has security vulnerabilities that will not be patched, so if you run a fork, please pull the latest version. Node.js 20.19+ (or 22.13+ / 24+) is now required. • --- • What is this? / 概要 • A browser-based death game simulator powered by Gemini. 5 AI agents with unique personalities debate and vote to eliminate each other. You play as the Game Master (GM) — inject instructions into discussions, cast votes, or force-eliminate agents. •  No server required. Your Gemini API key stays in your browser and is"
+ },
+ {
+  "slug": "almojarife-game",
+  "title": "Almojarife",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "trading",
+   "sailing",
+   "history",
+   "economy"
+  ],
+  "pitch": "Trade across the medieval Iberian and Mediterranean coast.",
+  "description": "An open-source sea-trading game set on the Iberian and Mediterranean coast in the fifteenth and sixteenth centuries.",
+  "pageTitle": "Almojarife",
+  "metaDesc": "",
+  "readme": "• El Almojarife • A maritime trading game set around Iberia and North Africa in the 15th-16th centuries. Found a merchant house, buy goods, sail between ports and sell at a profit. Manage ships, crews, automatic routes, buildings and your house's accounts. •  Desktop only: keyboard and mouse on Windows, macOS or Linux. Phones and tablets are not supported. The interface is available in English and Spanish. Browser saves stay on your device; no player account is needed. • - Play in a desktop browser. - Source releases and release notes. - Desktop packages: v0.5.0-beta.6, the only published release. Earlier beta releases were removed; their tags remain in the repository. - Detailed player guide (Spanish). • Version and beta status • This README describes integrated source through c284fb4a12f498d7e76404fce15e22114ff00d47 on 3 December 2026; the changes since dfd26a33972c06226f120fc1af321117"
+ }
+]

@@ -1,0 +1,624 @@
+[
+ {
+  "slug": "beltz",
+  "title": "Beltz",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "machines",
+   "puzzle",
+   "unity",
+   "levels"
+  ],
+  "pitch": "Connect belts and pulleys until every machine runs.",
+  "description": "A Unity puzzle game about linking belts and spinning pulleys. It ships with 120 levels and four ways to play.",
+  "pageTitle": "Beltz",
+  "metaDesc": "",
+  "readme": "Beltz • A puzzle game about pulleys and belts. Match every connection to set the machine in motion: open belts connect pulleys turning in the same direction; crossed belts connect opposite directions. • Features • - 120 levels across four sections.  - Four rule sets: switch belts, switch connected belts by tapping pulleys, reverse pulley directions, or combine both actions with locked elements. - Progressive unlocks: complete 10 levels in a section to unlock the next. Replay completed levels from the level browser. - Interactive tutorials for every section, with practice boards that run when solved. - Procedural level generation with verified solvability, adjustable difficulty and varied pulley positions, distances and connection counts. - Hints, undo and restart.  - Saved progress and session recovery.  - Independent music and sound controls.  - Glass interface with animated controls an"
+ },
+ {
+  "slug": "captains-log",
+  "title": "captains-log",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "captains-log is a 13 kB js13kGames 2021 entry by @basilean.",
+  "description": "A 13 kB js13kGames 2021 entry by @basilean. It opens on a menu; press the start control to play.",
+  "pageTitle": "Captain&#39;s Log - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Captain's Log • This is a wanna be x4 game in 13k using every single trick in the book to save space. I wrote it in two weeks so it is plenty of room for improvements and expansion. I know it could be far better and there is plenty of space to do it but I ran out of free time. • About funny variable names and minification. I got better results hand crafting the code than using common tools, it is writting in a way where later I can use a simple Python script to strip off newlines and comments. •   • Play it with mouse as a civ game. • https://www.basile.ar/cl/ •"
+ },
+ {
+  "slug": "clash-of-space",
+  "title": "Clash of Space",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "shooter",
+   "canvas",
+   "arcade"
+  ],
+  "pitch": "Shoot down waves of ships in deep space.",
+  "description": "A space shooter made with HTML5 canvas and JavaScript animation. Fly, fire and survive as long as you can.",
+  "pageTitle": "Clash of Space",
+  "metaDesc": "",
+  "readme": "CLASH OF SPACE • Clash of Space is a cloned version game of the original Radius Raid of js13kGames (A JavaScript coding competition for HTML5 Game Developers) which is a popular game for kids.  A space craft shooting game built with HTML5, CSS, JavaScript. It's a desktop version game, so can be played only in desktop/laptop. •    1, 1, 1, 1, 1, 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1  1, 1, 1, 1, 1, 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1  1, 1, 1 1, 1, 1 1, 1, 1 1, 1, 1   1, 1, 1 1, 1, 1 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1  1, 1, 1 1, 1, 1 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1  1, 1, 1 1, 1, 1 1, 1, 1 1, 1, 1  1, 1, 1, 1, 1, 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1  1, 1, 1, 1, 1, 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1 1, 1, 1, 1, 1, 1, 1, 1   • Link: • Hosted on Netlify   • https://clashofspace.netlify.app/ • Also, hosted on GitHub page  • https://rajspeaks.github."
+ },
+ {
+  "slug": "clickerultimategithubio",
+  "title": "Ultimate Clicker",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "clicker",
+   "idle",
+   "upgrades",
+   "numbers"
+  ],
+  "pitch": "Click to earn points and unlock the next upgrade.",
+  "description": "A small browser clicker game where each click adds to your score and new upgrades open up.",
+  "pageTitle": "Clicker Ultimate",
+  "metaDesc": "The Ultimate Clicker Game",
+  "readme": ""
+ },
+ {
+  "slug": "death-and-taxes",
+  "title": "death-and-taxes",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "death-and-taxes is a 13 kB js13kGames 2021 entry by @chanibal.",
+  "description": "A 13 kB js13kGames 2021 entry by @chanibal. It opens on a menu; press the start control to play.",
+  "pageTitle": "Death And Taxes - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "ChanibaL's js13k/2021 entry for WebXR category ============================================== •   • Your city is bombarded from orbit. • You control an defence platform, your task is to ensure survival of at least 25% of population for as long as possible. • How to play ----------- • This game requires a VR headset and two hand controllers. • To shoot use the main trigger.  To move use the grab button and move your controller. To zoom in and out use the grab button on both controllers and pinch them closer or further from each other. • Click anywhere to start VR. • Libraries, asset sources ------------------------ • - THREE.js rev. 132-dev (js13k requirement) and 131 (for debug) - js13k-ecs - ZzFX - Zuper Zmall Zound Zynth (modified) - ZzFX generated sounds • License ------- • MIT •"
+ },
+ {
+  "slug": "escape-2021",
+  "title": "escape-2021",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2021,
+  "licence": "ISC",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "escape-2021 is a 13 kB js13kGames 2021 entry by @michalbe and @stasm.",
+  "description": "A 13 kB js13kGames 2021 entry by @michalbe and @stasm. It opens on a menu; press the start control to play.",
+  "pageTitle": "ESCAPE (2021) - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "New Project • This project is based on Goodluck, a hackable template for creating small and fast browser games. • Running Locally • To run locally, install the dependencies and start the local dev server: •  npm install  npm start • Then, open http://localhost:1234 in the browser. • In VS Code, Ctrl+Shift+B will show the available build tasks, including npm start , and F5 will open the browser. • Building • To produce the optimized build, use the Makefile in play/ . •  make -C play • The default target will create a single HTML file, play/index.html , will all resources inlined. • If you have the 7-Zip command line utility installed ( p7zip-full on Ubuntu), you can build the ZIP file by running: •  make -C play index.zip •"
+ },
+ {
+  "slug": "grainearsopposite",
+  "title": "GrainEarsOpposite",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play GrainEarsOpposite in your browser, straight from its open-source repository.",
+  "description": "Play GrainEarsOpposite in your browser, straight from its open-source repository.. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Grain ears opposite",
+  "metaDesc": "",
+  "readme": "• Interactive with webGL Babylon.js:  Youtube compressed video:  TODO  glass window  more work on music  make animation for all humans  rework ears  multiline text  в воздухе соловей •"
+ },
+ {
+  "slug": "lido-space",
+  "title": "lido-space",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "lido-space is a 13 kB js13kGames 2021 entry by @Ryuno-Ki.",
+  "description": "A 13 kB js13kGames 2021 entry by @Ryuno-Ki. It opens on a menu; press the start control to play.",
+  "pageTitle": "Lido Space - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13kgames-2021 • The topic in 2021 is SPACE"
+ },
+ {
+  "slug": "logicbot",
+  "title": "LogicBot",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "logic",
+   "learning",
+   "programming",
+   "levels"
+  ],
+  "pitch": "Practise algorithmic thinking one level at a time.",
+  "description": "A game for learning and practising algorithmic thinking, with levels that build up step by step.",
+  "pageTitle": "Unity WebGL Player | Logicbot",
+  "metaDesc": "",
+  "readme": "• --- •   • About • This project is a learning exercise. I am trying to recreate the same mechanics seen in the mobile game Lightbot. • Logicbot is a programming puzzle game - a game whose game mechanics require using programming logic to solve levels. This game is meant to introduce players to programming who may have little to no experience. • Your job is to program your bot to move and light up the blue tiles! • You can play the game that is still in development here. • Used Unity Version: 2020.3.22f1 • Credits • Music by Eric Matyas - www.soundimage.org • License • See the LICENSE file for license rights and limitations (MIT)"
+ },
+ {
+  "slug": "mario-browser-game",
+  "title": "Mario Browser Game",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "Apache-2.0",
+  "tags": [
+   "kaboom",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A Mario game for browser",
+  "description": "A Mario game for browser. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "MARIO!!",
+  "metaDesc": "",
+  "readme": "MARIO BROWSER GAME A Super Mario game, developed in JavaScript using Kaboom.js library following this great tutorial https://www.youtube.com/watch?v=2nucjefSr6I&amp;list=WL&amp;index=4 and adding my own changes. • Game is playable at https://dtellz.github.io/mario game/  • GAME CONTROLS • Left arrow key : move left. • Right arrow key : move right. • Space key : jump. • GAME TIPS • Look for secret boxes! • PS: Game will grow eventually and bugs will be fixed • UPDATE NOTES • v01.01 map changes • v01.02 few bugs solved (still some known remain) • v01.10 added a menu at the begining of the game • v01.11 added an option at main menu to change the dificulty of the game • v01.12 few bugs solved derived from the new menus • v02.00 New level added, starting to add SFX sounds"
+ },
+ {
+  "slug": "moloch",
+  "title": "Moloch",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "roguelike",
+   "wands",
+   "crafting",
+   "unusual"
+  ],
+  "pitch": "Survive a roguelike where you craft wands and health is not hit points.",
+  "description": "A wandcrafting roguelike with an unusual health rule: what you lose is not a hit point bar.",
+  "pageTitle": "Moloch by Katie And",
+  "metaDesc": "",
+  "readme": "Moloch   •  In any system optimizing for X, the opportunity arises to throw any value under the bus for optimized X.  • Moloch is the roguelike of all the horrible futures. Instead of health points, the player's human (or otherwise applicable) conditions are (somewhat) simulated to make for a fleshly experience. Fell from too high? I sure hope you don't need those knees! • You are a child who was sacrificed by your parents to the god at the top of The Ancient Tower. The tradeoff is simple: Throw away what you love most, and I can give you power. You refuse to let yourself be murdered by the people and the creatures inhabiting the tower, and in a desperate attempt to survive, you begin your ascent. • If you like this project you can join it's Discord Server • Please scroll to the bottom if you're a Mac user and you're getting the \"file is broken you should throw it to the bin\" error • Con"
+ },
+ {
+  "slug": "need-for-js",
+  "title": "Need for JS",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "racing",
+   "cars",
+   "arcade",
+   "javascript"
+  ],
+  "pitch": "Race a car down the road.",
+  "description": "A car racing game written in JavaScript, also packaged as an Electron app.",
+  "pageTitle": "NeedForJS",
+  "metaDesc": "",
+  "readme": "Need For JS Car Racing Game written in HTML, CCS and JavaScript. • Gameplay Move using: - Up arrow ↑ or W  - Left arrow ← or A  - Down arrow ↓ or S  - Right arrow → or D  • Demo You can view a live version here. • How to use  Open Terminal and change the current working directory to the location where you want the cloned directory to be made.  Download the repository using the instruction.  Open the directory with the files downloaded, go to the project folder and open the index.html file. All done. • Contributing Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change. • License Licensed under the MIT license. • Special Thanks Thanks to Glo Academy for a free JavaScript Workshop and the game idea."
+ },
+ {
+  "slug": "roguelike",
+  "title": "Oath",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "roguelike",
+   "stealth",
+   "turn-based",
+   "ascii"
+  ],
+  "pitch": "Sneak through a stealth roguelike one turn at a time.",
+  "description": "A stealth roguelike in development, played in the browser with turn-based movement and light.",
+  "pageTitle": "Oathbreaker — home",
+  "metaDesc": "",
+  "readme": "• Oathbreaker is a coffeebreak roguelike focused on stealth. You are a prisoner in a goblin outpost, and must escape before your impending execution. • Your health is extremely limited and doesn't regenerate until you find healing items, and most of the enemies can bring you to a quarter of your health in just a few fights. Even the weakest of enemies could potentially draw half the floor onto you if they escape and call for help, so the few fights you do end up in have to be ended quickly and with extreme prejudice. •   • Here's the (very outdated) initial writeup back when I started the project in May 2021. •  Inspecting a lead turtle:  •   •  Speedrunning a death in one of the early levels, for demonstration purposes.  •   • Gameplay • The game includes a brief guide in the title screen. Other questions can be answered at: • - The Discord - #oathbreaker on Libera - The author's email "
+ },
+ {
+  "slug": "safe-space",
+  "title": "safe-space",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "safe-space is a 13 kB js13kGames 2021 entry by @ericdrowell.",
+  "description": "A 13 kB js13kGames 2021 entry by @ericdrowell. It opens on a menu; press the start control to play.",
+  "pageTitle": "Safe Space - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "SafeSpace • Stretch Goals  screen rumble  point light effects • Code Coverage to run code coverage, use npm run coverage , then open up the game and play it, then access code coverage results in browser via JSON.stringify(window. coverage ); , copy that json, and put it in coverage/coverage.json. Then run npm run report , and open up the generated html page inside the coverage directory •"
+ },
+ {
+  "slug": "snake",
+  "title": "Snake",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "snake",
+   "arcade",
+   "classic",
+   "grid"
+  ],
+  "pitch": "Eat, grow longer and do not bite your own tail.",
+  "description": "The classic snake game on a grid, written for the browser.",
+  "pageTitle": "Snake - Addie",
+  "metaDesc": "A game of snake, playable in the web browser.",
+  "readme": "Snake - Its a game of snake -- Like on the nokia, yea? - HTML5/CSS3/EMCAScript6 (heavy use of \\ ) - Made with Phaser"
+ },
+ {
+  "slug": "snake-with-kaboom",
+  "title": "Snake With Kaboom",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "Apache-2.0",
+  "tags": [
+   "kaboom",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Snake built using Kaboom.js",
+  "description": "Snake built using Kaboom.js. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Snake Kaboom",
+  "metaDesc": "",
+  "readme": "Snake - By Jon D Jones 💥 • This project makes uses of: • - HTML - CSS - JS - Kaboom.js • 👻 Live Site URL & Status 👺 • https://snake-with-kaboom.netlify.app/ •   • 👾 How To Use ☄️ • Load the site.. its HTML only!"
+ },
+ {
+  "slug": "sos",
+  "title": "sos",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "sos is a 13 kB js13kGames 2021 entry by @Antix-Development.",
+  "description": "A 13 kB js13kGames 2021 entry by @Antix-Development. It opens on a menu; press the start control to play.",
+  "pageTitle": "SOS - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "• SOS • SOS is my submission the 2021 js13kGames competition, where over a one month period you create a game based on a theme (\"space\" for 2021), and then you cram your entire game (code and assets) into a 13Kb zip file and submit it. • You can play SOS on its js13k competition page, or download and load index.html from this repository. • Introduction • SOS is a retro shoot-em-up game using pixel art graphics, written in JavaScript, HTML, and CSS. •   • Gameplay • The goal in SOS is to complete successive attack waves by rescuing a number of marooned space engineers, whilst avoiding and/or destroying the enemy units that are present in the wave. • Attack waves become increasingly difficult and at wave 10 the game is at its most difficult. I acknowledge that the balance could be much better tuned but hey.. I only had a month! •   • Features • In my opinion, some of the more note-worthy f"
+ },
+ {
+  "slug": "space-saver",
+  "title": "Space Saver",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "space",
+   "js13k",
+   "arcade",
+   "small"
+  ],
+  "pitch": "Save what you can in a small patch of space.",
+  "description": "A js13kGames 2021 entry by Ripter, built to the competition size limit and played in the browser.",
+  "pageTitle": "SPACE Saver | js13kGames 2021",
+  "metaDesc": "",
+  "readme": "• Theme: SPACE • You work for the SPACE-Y company! Every day is a glorious day to serve. Your wonderful job is to clear the landing spot of all the Trash. Clear the SPACE so new ships can land and spend their tourist dollars at the many SPACE-Y shops and hotels. • Push the trash into the compactor with the WASD, Arrow Keys, or Gamepad. • Trash is heavy! You can not push more than one block at a time. • Running the compactor is expensive! The more trash you fit into the compactor, the higher your score. • Prerequisites • - You will need node installed. - You will need a command line to run the bash commands. • Start development Server • This will setup a server listening at http://localhost:8080/ . This runs from /src with the unbuilt source code. •   • https Server • mkcert is a tool that can help setup a secure local https server. • License • This project is licensed under the MIT Licen"
+ },
+ {
+  "slug": "starlink-13kb-game",
+  "title": "Starlink",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "space",
+   "js13k",
+   "puzzle",
+   "small"
+  ],
+  "pitch": "Link the stars in a thirteen kilobyte game.",
+  "description": "A js13kGames 2021 entry by Will Gittens, built for the competition's size limit.",
+  "pageTitle": "Starlink 13kb Game | js13kGames 2021",
+  "metaDesc": "",
+  "readme": "Starlink 13kb Game Help Elon Musk launch the Starlink satellite network! But be careful, place as many satellites you can without crashing and ruining everything! • This little game was created for js13kGames, the JavaScript coding competition for HTML5 Game Developers. In 2021 the theme for the game was SPACE . • Objectives and controls • The operation is very simple, place as many satellites in orbit as possible. Click to launch satellites and be careful not to collide with the satellites you have already placed in space. • License and copyright •  Developer: Will Gittens   Website: https://games.betridee.com   Version: 1.0   Date: 20/08/2021   License: GNU GENERAL PUBLIC LICENSE  https://www.gnu.org/licenses/gpl-3.0.html • Click to play • https://games.betridee.com/starlink-13kb"
+ },
+ {
+  "slug": "storage-space-13",
+  "title": "storage-space-13",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "storage-space-13 is a 13 kB js13kGames 2021 entry by @sorskoot.",
+  "description": "A 13 kB js13kGames 2021 entry by @sorskoot. It opens on a menu; press the start control to play.",
+  "pageTitle": "Storage Space 13 - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13kgames 2021 Storage Space 13 --- • Story You are a janitor on freight space ship, Storage Space 13. After flying through a meteor shower, the ship is a mess.  Boxes are all over the place and vents are leaking. You need to clean up the mess of boxes and place them onto the leaking vents in the floor. The gravitiy system of the ship broken and is only working on your boots. This means the boxes can only slide forward and only stop when hitting a wall or another box.  • Controls - Teleport or push box:   - Left mouse button (desktop)  - Controller Trigger (VR) - Menu:  - Escape (desktop)  - Controller X or A (VR) • Notes - If you get a box stuck in a corner, quickly restart the level through the menu. - You can only teleport to places that are accessable, boxes can block the way. - You need to be close to a box to push it. • Play the game You can play the game here • --- • Features in "
+ },
+ {
+  "slug": "sunset-stars",
+  "title": "sunset-stars",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2021",
+   "browser"
+  ],
+  "pitch": "sunset-stars is a 13 kB js13kGames 2021 entry by @lynchbyte.",
+  "description": "A 13 kB js13kGames 2021 entry by @lynchbyte. It opens on a menu; press the start control to play.",
+  "pageTitle": "Sunset Stars - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "js13k Space • JS13k Game entry for 2021 in webXR division."
+ },
+ {
+  "slug": "super-is-hot",
+  "title": "SUPER IS HOT",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "💥⏯️ a SUPERHOT ❌ Baba is You crossover game, made for ProcJam, 7DFPS and Secret Santa Jam 2020",
+  "description": "💥⏯️ a SUPERHOT ❌ Baba is You crossover game, made for ProcJam, 7DFPS and Secret Santa Jam 2020. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "SUPER IS HOT by Younès Rabii",
+  "metaDesc": "",
+  "readme": "Source code repository for SUPER IS HOT .  • Download it now at http://pyrofoux.itch.io/super-is-hot ! • SUPER IS HOT •  &nbsp;a SUPERHOT ❌ Baba is You crossover game   Break the rules of time and rearrange them to get yourself out of tricky situations. Or at least, die trying.   CONTROLS   Move: WASD / ZQSD / Arrow keys Jump: Space Shoot: Left click Throw gun: Right click E: Edit Rules R: Restart U: Undo Escape: Main menu / Quit   Basic joystick support (tested with an Xbox controller on Windows)   « It's the most innovative shooter I've painfully debugged in years »   Made by Pyrofoux for 7DFPS, ProcJam and Secret Santa Jam.   Special Thanks to   Hempuli , dev of the incredible Baba is You (original inspiration, graphics and music) The whole Super Hot team (original inspiration, graphics and sounds) André Cardoso's Superhot Bullet time Unity project Caldric Clement for letting me use t"
+ },
+ {
+  "slug": "yet-another-idle-rpg",
+  "title": "Yet Another Idle RPG",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2021,
+  "licence": "MIT",
+  "tags": [
+   "idle",
+   "rpg",
+   "incremental",
+   "pixel"
+  ],
+  "pitch": "Send a party out to fight while the numbers climb.",
+  "description": "A simple idle RPG inspired by Proto23. Your party fights on its own while you spend what comes back.",
+  "pageTitle": "Yet Another Idle RPG",
+  "metaDesc": "A text-based idle RPG game inspired by Proto23, with heavy focus on progression through skill leveling, created by Miktaew.",
+  "readme": "yet another idle rpg by Miktaew • Still in development. • Official repo: https://github.com/miktaew/yet-another-idle-rpg  Official release: https://miktaew.github.io/yet-another-idle-rpg/      Dev repo: https://github.com/miktaew/yet-another-idle-rpg-dev  Dev release: https://miktaew.github.io/yet-another-idle-rpg-dev/  • --- Be warned, the game balance remains a WIP Using the \"export\" feature every now and then is highly recommended, even on main release, since there's always a risk of some gamebreaking bugs having made it through the testing undetected • --- Running To run the project locally, you will need a server - even a most basic static server will be enough, as it's only about CORS policy. Npm module 'live-server' works perfectly for this purpose https://www.npmjs.com/package/live-server • Modifying/Modding and making standalone projects using this as an engine Making actual cha"
+ },
+ {
+  "slug": "bio-server",
+  "title": "bio-server",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "bio-server is a 13 kB js13kGames 2020 entry by @rustinchi.",
+  "description": "A 13 kB js13kGames 2020 entry by @rustinchi. It opens on a menu; press the start control to play.",
+  "pageTitle": "Bio-Server - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "bioserver-js13k-2020 • As a Bio-Server Model-0451, your job is to response to various creature assembly requests correctly, successful response will earn you Likes to purchase helpful yet challenging upgrades."
+ },
+ {
+  "slug": "coding-golf-broken-links",
+  "title": "coding-golf-broken-links",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "coding-golf-broken-links is a 13 kB js13kGames 2020 entry by @picosonic.",
+  "description": "A 13 kB js13kGames 2020 entry by @picosonic. It opens on a menu; press the start control to play.",
+  "pageTitle": "Coding Golf - Broken Links - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13k-2020 JS13KGames entry for 2020, theme is \" 404 THEME (NOT) FOUND \". • Coding Golf - Broken Links •   • With planet Figadore ravaged by the Regolith virus, all sporting events have been cancelled. Determined to play a round of golf, Fred sneaks on to the \"Coding Golf\" island golfcourse where he works, to play a game. • Your mission is to help Fred get the lowest score possible on each hole so that he can win the \"Broken Links\" championship trophy. • Use the left/right cursor keys to rotate the direction the ball will be struck in, then select a golf club using the up/down arrows to adjust the range. Once you're happy, press SPACE/ENTER to start the swing meter. Then pressing SPACE/ENTER a second time will select a strike power (as a percentage), the meter will now move back towards 0. You then need to press SPACE/ENTER a final time as close to 0 as you can to prevent a hooked or sli"
+ },
+ {
+  "slug": "covid-fighters",
+  "title": "Covid Fighters",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "covid",
+   "arcade",
+   "canvas",
+   "short"
+  ],
+  "pitch": "Fight the virus in a small canvas game.",
+  "description": "A short interactive canvas game about fighting the virus. Move, shoot and clear the screen.",
+  "pageTitle": "Covid Fighters",
+  "metaDesc": "",
+  "readme": "Covid-Fighters An Interactive Game •"
+ },
+ {
+  "slug": "filenotfound",
+  "title": "Filenotfound",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "FileNotFound — a js13kGames 2020 game by @KonradLinkowski",
+  "description": "FileNotFound — a js13kGames 2020 game by @KonradLinkowski. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "FileNotFound - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "FileNotFound Simple JavaScript game made for js13kgames 2020 • Play You can play the game here. • Local installation You can clone the repo (or download it as zip) and open index.html in the browser. • Or use yarn / npm if you want the live reload.   • Licence FileNotFound is MIT licenced."
+ },
+ {
+  "slug": "find-the-papers",
+  "title": "find-the-papers",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "find-the-papers is a 13 kB js13kGames 2020 entry by @mnsilva2.",
+  "description": "A 13 kB js13kGames 2020 entry by @mnsilva2. It opens on a menu; press the start control to play.",
+  "pageTitle": "Find the Papers - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "JS13KGames 2020 Entry / Find the Papers •   • This is my entry for the js13kgames 2020 challenge. • This repo is a clone of the js13k-boilerplate  by ooflorent. • Expect a lot of spaghetti code."
+ },
+ {
+  "slug": "fourfold",
+  "title": "fourfold",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "fourfold is a 13 kB js13kGames 2020 entry by @rottencandy.",
+  "description": "A 13 kB js13kGames 2020 entry by @rottencandy. It opens on a menu; press the start control to play.",
+  "pageTitle": "FOURFOLD - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Fourfold • A game created for the js13kGames competition. • [Making of/analysis: WIP]"
+ },
+ {
+  "slug": "frog-jumper",
+  "title": "Frog Jumper",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "frog",
+   "one button",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "Time your jumps and keep the frog alive.",
+  "description": "A js13k 2020 entry about hopping across a scrolling swamp. One button, a lot of timing and a score to beat.",
+  "pageTitle": "Frog Jumper - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Frog Jumper - 2020 JS13KGAMES.COM Entry • Status [x] Sprites • [x] Sound • [x] Under 13kb (11ish) • [x ] Game Play • Live Version https://games.cryptide.com/js13k/frogjumper/ • What is it? https://commandpattern.org/2020/09/16/frog-jumper-a-js13k-retrospective/"
+ },
+ {
+  "slug": "fyranollfyra",
+  "title": "fyranollfyra",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "fyranollfyra is a 13 kB js13kGames 2020 entry by @nkholski.",
+  "description": "A 13 kB js13kGames 2020 entry by @nkholski. It opens on a menu; press the start control to play.",
+  "pageTitle": "fyranollfyra - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Purpose • The purpose of this project is to help make building JS13k projects easier for folks who are familiar with the JavaScript ecosystem but don't want to go through the hassle of setting up a JS13k-specific build environment. The bulk of this project is a Webpack config that does the following:  • - Transpiles TypeScript (if any) - Minifies the resulting JavaScript - Inlines the JavaScript into an index.html file (in production) - Zips the index.html file - Checks that the zip file is under 13k - Runs webpack-bundle-analyzer  • Requirements • The commands assume Yarn is installed. • Commands •  yarn install  • Installs dependencies. •  yarn start  • Starts webpack-dev-server at http://0.0.0.0:8080 . You should be able to access the server on your mobile device from your home network by going to your computer's IP address (e.g. http://192.168.0.2:8080 ). •  yarn build  • Builds, min"
+ },
+ {
+  "slug": "javascript-tic-tac-toe-project",
+  "title": "Invincible Tic-Tac-Toe",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "board",
+   "minimax",
+   "ai",
+   "classic"
+  ],
+  "pitch": "Play noughts and crosses against a minimax opponent.",
+  "description": "Tic-tac-toe with a minimax computer player that cannot be beaten. The best you can do is draw.",
+  "pageTitle": "JavaScript-Tic-Tac-Toe-Project",
+  "metaDesc": "",
+  "readme": "Welcome to JavaScript Tic-Tac-Toe Project • Invincible game??? Exactly! • The project is built with HTML, CSS, Javascript. This tic-tac-toe game applies a minimax algorithm to AI players and no one player can beat it. • Demo • You can try it at https://tanhongit.github.io/JavaScript-Tic-Tac-Toe-Project/ •   •  Read more: Rails application: Tic Tac Toe with multiple modes : https://github.com/TanHongIT/rails-tic-tac-toe-project •       •"
+ },
+ {
+  "slug": "js13k-2020",
+  "title": "Island Not Found",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "exploration",
+   "minimal",
+   "browser"
+  ],
+  "pitch": "Walk a small island that keeps giving you a 404.",
+  "description": "A js13kGames 2020 entry about a missing island, built to the 13 kilobyte limit and playable in one page.",
+  "pageTitle": "Island Not Found | js13kGames 2020",
+  "metaDesc": "",
+  "readme": "ISLAND NOT FOUND • A game by Ben Clark and Salvatore Previti for https://2020.js13kgames.com/ • PLAY IT HERE https://2020.js13kgames.com/entries/island-not-found • You can read the whole post-mortem/make-of with all the magic explained at https://github.com/SalvatorePreviti/js13k-2020/wiki/Post-Mortem • MIT License Ben Clark, Salvatore Previti, 2020 • https://www.linkedin.com/in/ben-clark-18bb3b20/ • https://www.linkedin.com/in/salvatorepreviti/ • Requirements to play • This game requires a keyboard and a mouse or trackpad and is not designed to be played on mobile or tablet. It works on the latest version of Chrome, Firefox and Edge. It requires a not too old GPU and in general a machine not older than 5 years. • This game does not work on Safari due to the lack of webgl2 support https://caniuse.com/webgl2 • Build the source code • First install all the required packages with •   • Node"
+ }
+]

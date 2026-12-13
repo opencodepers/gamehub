@@ -1,0 +1,133 @@
+[
+ {
+  "slug": "an-http-story",
+  "pitch": "Guide Zyra through a hostile web, block by block, in a 13 kB game built for desktop and VR. Use the arrow keys, or aim a controller and pull the trigger.",
+  "tags": ["webxr", "vr", "exploration", "blocks", "open source"],
+  "description": "A 13 kB js13kGames 2020 entry for the WebXR and Web Monetization categories. You guide a character called Zyra across blocks in a hostile web, with the keyboard on desktop or a controller in VR."
+ },
+ {
+  "slug": "an-offline-life",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "angle",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "apex-formula-2026",
+  "pitch": "Race 24 circuits against 21 rivals in an open-wheel championship that runs in the browser. Pit stops, a career mode and time trials come with it.",
+  "tags": ["racing", "motorsport", "career", "three.js", "3d"]
+ },
+ {
+  "slug": "armor-alley",
+  "pitch": "Play Armor Alley, the RTS-style game, in a web browser. This remastered build comes from the game's own open repository.",
+  "tags": ["rts", "remaster", "strategy", "open source"]
+ },
+ {
+  "slug": "at-journeys-end",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "audio-dash",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "awesome-learning-resource",
+  "pitch": "Play Tetris, written with React, Redux and Immutable, on a small Chinese-language page. The blocks fall and the lines clear, and that is the whole of it.",
+  "tags": ["tetris", "puzzle", "blocks", "react", "open source"]
+ },
+ {
+  "slug": "axiom",
+  "pitch": "Guess the hidden rule that sorts strings of a, b and c into accept or reject. Probe it with test strings, then write your own rule; each probe scores a point.",
+  "tags": ["deduction", "logic", "strings", "puzzle"]
+ },
+ {
+  "slug": "b1t-5-gamejam",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "bartender-en",
+  "pitch": "Mix cocktails to order: choose the ingredients, add ice and shake. Customers come from all kinds of jobs and want their drink exactly right.",
+  "tags": ["bartender", "cocktails", "customers", "casual"]
+ },
+ {
+  "slug": "beans-of-power",
+  "pitch": "Roll along as a body full of magic beans that can no longer walk upright. Hold the power in, roll with A and D, and see how far you get.",
+  "tags": ["rolling", "physics", "comedy", "rage", "open source"]
+ },
+ {
+  "slug": "beyonder",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "big-bang-incremental",
+  "pitch": "Grow the universe from the Big Bang in an incremental game. The author describes it as a game about the expansion of the universe, played in the browser.",
+  "tags": ["incremental", "space", "idle", "open source"],
+  "description": "An incremental game by AdeptusCode about the expansion of the universe, starting at the Big Bang. It runs in the browser."
+ },
+ {
+  "slug": "billionaire-space-golf",
+  "pitch": "Play nine holes of golf across nine worlds, because a billionaire needs a new challenge. A father and his two children, aged eight and five, made it.",
+  "tags": ["golf", "space", "physics", "arcade", "open source"],
+  "description": "A js13kGames 2021 entry in which billionaires take up space golf across nine worlds. It was made by Niklas Berg with his children Nelson, 8, and Mio, 5."
+ },
+ {
+  "slug": "blasting-shrapnel",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "block-crasher",
+  "pitch": "Aim a shot, launch it and smash through stacks of blocks in a one-page arcade game. There is no account, no advert and nothing to buy.",
+  "tags": ["arcade", "blocks", "physics", "public-domain", "open source"]
+ },
+ {
+  "slug": "book-of-death",
+  "pitch": "Write the names of lost souls into a book to send them back to the realm of death. It is a bullet hell, so you write and dodge at the same time.",
+  "tags": ["bullet-hell", "typing", "egypt", "souls", "open source"],
+  "description": "A js13kGames 2022 bullet hell in which you write the names of the dead into a book, after the Egyptian Book of the Dead. Arrow keys move, letters write, Enter turns the page."
+ },
+ {
+  "slug": "buggytar",
+  "pitch": "A guitar crossed with an 80s synth plays two songs at once, and you guess the mix. The author says the bug is part of the design.",
+  "tags": ["music", "quiz", "mashup", "synth", "open source"],
+  "description": "A js13kGames 2016 entry by Piotr Bogdan. A deliberately buggy guitar-synth plays two songs together, and you work out which two."
+ },
+ {
+  "slug": "cadenza",
+  "pitch": "Hear a short classical clip and name the composer in up to six tries. Each guess compares birth year, era and nationality, Wordle style.",
+  "tags": ["music", "wordle", "daily", "classical"]
+ },
+ {
+  "slug": "cant-find-the-page",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "changing-world",
+  "pitch": "Steer through a maze to reach decision points and settle the fate of the world's socks. The controller rotates as you go, so watch which way is up.",
+  "tags": ["maze", "socks", "rotation", "comedy", "open source"],
+  "description": "A js13kGames 2015 entry by Aditya Gabai. A maze run decides what happens to the world's socks, and the controls turn under you as you move."
+ },
+ {
+  "slug": "chime-valley",
+  "pitch": "Live a year in a quiet valley: 56 days across four seasons, with potatoes, blueberries, pumpkins and beetroot to plant and pick. Nothing can fail.",
+  "tags": ["farming", "cozy", "seasons", "valley"]
+ },
+ {
+  "slug": "citadel-game",
+  "pitch": "Build a citadel, then fire new buildings out of it in ballistic arcs. Two to four players grow bases joined by conduits on a map that wraps at every edge.",
+  "tags": ["artillery", "base-building", "hot-seat", "multiplayer", "open source"]
+ },
+ {
+  "slug": "cla-go",
+  "pitch": "Play a tactical shooter with a burst slide and heavy recoil, against bots or a friend on the same network. It runs from one page, with no install.",
+  "tags": ["fps", "tactical", "lan", "sliding"]
+ }
+]

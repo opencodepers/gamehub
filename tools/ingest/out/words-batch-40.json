@@ -1,0 +1,602 @@
+[
+ {
+  "slug": "hayan-mara",
+  "title": "Hayan Mara",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "shooter",
+   "itch",
+   "horror",
+   "short"
+  ],
+  "pitch": "Fight through a dark corridor with a gun and a health bar.",
+  "description": "A short browser action game with weapons, a health counter and a support page on itch.io.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "hayan-mara gdevelop 3d boomer shooter game project"
+ },
+ {
+  "slug": "hn-commando",
+  "title": "Hn Commando",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "littlejsengine",
+   "open source",
+   "browser"
+  ],
+  "pitch": "HN Commando - a free retro run-and-gun browser game by Hobbyist Nirvana",
+  "description": "HN Commando - a free retro run-and-gun browser game by Hobbyist Nirvana. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "HN Commando",
+  "metaDesc": "HN Commando: a free retro run-and-gun game by Hobbyist Nirvana. Clear alien outposts across random planets.",
+  "readme": "HN Commando • A retro run-and-gun browser game for hobbyistnirvana.com, meant to live at /pages/play  and send players to the HN-R36S-WiFi product page. Inspired by the style of Space Huggers; no Space Huggers code or art is used (its author does not allow redistribution). • Built on the LittleJS platformer example (MIT, Frank Force, see LICENSE-LittleJS.txt ). Engine: src/littlejs.esm.min.js v1.19.4. • Run •   • Open http://127.0.0.1:8765/. Add ?debug to expose window.hnDebug for tests. • Test • With the server running, from this folder (needs the playwright npm package): •   • Runs headless Chromium: generates 36 levels, plays a desktop mission (run, shoot, grenade, clear, game over, replay), and drives the touch controls in phone portrait and landscape. Prints a JSON report and saves screenshots to . • Game rules • - Every mission is a new random planet ( src/gameLevel.js ); clear all"
+ },
+ {
+  "slug": "hoosdere",
+  "title": "Hoosdere",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Hoosdere — a js13kGames 2017 game by @lopis",
+  "description": "Hoosdere — a js13kGames 2017 game by @lopis. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Hoosdere - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "hoosdere entry to js13kgames.com 2017 • Thanks • Thanks to these people who either contributed to the game or helped me by providing nice open code: • https://github.com/b0dz1o/buggytar (for the gulp file)"
+ },
+ {
+  "slug": "how-to-send-back",
+  "title": "How to Send Back",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "How to send back… — a js13kGames 2019 game by @sebadorn",
+  "description": "How to send back… — a js13kGames 2019 game by @sebadorn. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "How to send back… - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "How to send back… • Entry for the js13k competition of 2019.  Theme: Back  • Description • The new season of \"How to send back…\" airs! The first show was not well received, maybe it was too boring. So the producers thought of something new. • As alternative for the [W] and [A] button prompts, the up and left arrow keys can be used too. • [Esc] – Pause. • Third-party libraries •  CPlayer (player-small.js) – https://github.com/mbitsnbites/soundbox – zlib/libpng License"
+ },
+ {
+  "slug": "idle-necromancer",
+  "title": "Idle Necromancer",
+  "genre": "Idle",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Idle Necromancer",
+  "description": "A js13kGames entry, Idle Necromancer. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Idle Necromancer - js13kGames 2022",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "internet-quest",
+  "title": "Internet Quest",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Internet Quest",
+  "description": "A js13kGames entry, Internet Quest. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Internet Quest - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "js13k2018 • My js13k 2018 entry."
+ },
+ {
+  "slug": "island-hopper",
+  "title": "Island Hopper",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Island Hopper — a js13kGames 2017 game by @loganfranken",
+  "description": "Island Hopper — a js13kGames 2017 game by @loganfranken. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Island Hopper - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Island Hopper • Entry for the 2017 JS13K competition • Play it"
+ },
+ {
+  "slug": "jam-base-code",
+  "title": "jam base code",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play jam base code in your browser, straight from its open-source repository.",
+  "description": "Play jam base code in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Stasis Doodle by supernapie",
+  "metaDesc": "",
+  "readme": "Jam Base Code • Jummy! • This base code is written for Gamedevjs Jam 2026 and adapted from my previous entry for Gamedevjs Jam 2025: Stasis Doodle. • Development code is in src . • Make sure to have node.js and npm installed. •   • Install the dependencies. •   • Run a local development server on http://localhost:4000 serving src directly. There is no need to build or watch the code. • There is no hot reloading, so you will need to refresh the page after making changes to the code. • Build • Production code is built to dist . •   • Build the production code in src with Parcel and output it to dist . The dist folder is what you will deploy. • See https://parceljs.org/ for more details. • Clean the dist folder. •   • Public test server • During the Jam you can deploy to GitHub pages to share your game with others. Or to test it in different browsers and devices. •  .github/workflows/deploy"
+ },
+ {
+  "slug": "jka-web",
+  "title": "Jka Web",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Star Wars Jedi Knight: Jedi Academy ported to WebAssembly — runs in the browser",
+  "description": "Star Wars Jedi Knight: Jedi Academy ported to WebAssembly — runs in the browser. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Jedi Academy",
+  "metaDesc": "Play Jedi Knight: Jedi Academy in your browser - the GPL Jedi Academy engine compiled to WebAssembly. Start the free demo, or bring your own Jedi Academy data; nothing is uploaded. Desktop Chrome/Chromium.",
+  "readme": "jka-web •  Star Wars Jedi Knight: Jedi Academy, single-player, running in a browser tab.  •    ▶ Play now ·  Discord ·  YouTube ·  Releases ·  Issues    • A WebAssembly port of Raven Software's original 2003 GPL source release , compiled with Emscripten. It runs entirely on your machine: the engine is WebAssembly, the game data is read from your own disk or from the free demo, and nothing is uploaded or streamed. Ghoul2 skeletal characters, the saber, and Force powers all work; the campaign runs end to end. • The port is deliberately conservative — games/jka/ is Raven's pristine drop, and every browser adaptation is a separate reviewable commit on top, so git diff -- games/jka is the port. No code is copied from OpenJK or iortcw. The engineering log, including theories that turned out to be wrong, is in docs/WASM ADAPTATIONS.md . • Playing • Open in desktop Chrome, Chromium, Edge or Brav"
+ },
+ {
+  "slug": "kazukis-escape",
+  "title": "Kazukis Escape",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Kazukis Escape",
+  "description": "A js13kGames entry, Kazukis Escape. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Kazuki&#39;s escape - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "Kazuki's escape =============== • On a summer night , after five years in prison for an uncommitted murder, Kazuki finnaly found a way to escape and return to his family. However, when he reached the courtyard he heard the alarm going off! Help Kazuki fight his way through security and stay out of the lights! • Features ======== • - 4 different mobs - 4 types of bosses with unique names - the mobs are getting stronger with the level increase - effects ( blood ) - the character's stats are getting better with the level increase • Controls ======== • - WASD to move - Mouse to look around - Left click to kill"
+ },
+ {
+  "slug": "kings-valley-2",
+  "title": "King's Valley 2",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "msx",
+   "remake",
+   "retro",
+   "level-editor"
+  ],
+  "pitch": "Dig through 60 MSX-style stages to collect treasure and find the exit.",
+  "description": "An open-source remake of King's Valley II with native MSX graphics, a level editor and an edit contest.",
+  "pageTitle": "King's Valley 2 — MSX2 remake for PC (open source)",
+  "metaDesc": "Faithful King",
+  "readme": "King's Valley II — The Seal of El Giza •   • 🇧🇷 Leia em português • A C# reconstruction of Konami's 1988 MSX puzzle platformer King's Valley II: The Seal of El Giza , also written King's Valley 2 , supporting MSX1 , MSX2 and the Edit Contest edition. Built with .NET 10, MonoGame, Nez and Gum. •     • Explore connected pyramid rooms, collect every soulstone and reach the exit. Tools, thrown weapons, mummies, rotating doors and collapsing terrain turn each stage into a puzzle. The project reconstructs behavior from cartridge routines and extracts graphics, stages and audio from a supported ROM supplied by the player. •  Why I built it: this is the game I played the most as a kid, and its editor is where I built my first pyramids. The story is in King's Valley 2: The Game That Taught Me Level Design, and all my MSX projects live at msx.wagenheimer.com. •       •  No cartridge ROM is inclu"
+ },
+ {
+  "slug": "kit-cidade-lowpoly",
+  "title": "Kit Cidade Lowpoly",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2026,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Low Poly City Kit: 207 free CC0 low poly 3D models in glTF/GLB for city builders (houses, shops, transport, farms, mod…",
+  "description": "Low Poly City Kit: 207 free CC0 low poly 3D models in glTF/GLB for city builders (houses, shops, transport, farms, mod…. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "Low Poly City Kit - 207 Free CC0 glTF Models by kkyqr",
+  "metaDesc": "",
+  "readme": "Low Poly City Kit: 207 free CC0 low poly 3D models for city builders • 🇬🇧 English · 🇧🇷 Português · 🇪🇸 Español •   • https://github.com/user-attachments/assets/9e1bd911-9ffb-4aa4-b0b1-4a5edbcdbd48 • ▶️ Watch the video on YouTube · Download on itch.io (free, optional donation) •  Short answer: the Low Poly City Kit ( Kit Cidade Low Poly ) is a free, public domain (CC0 1.0) pack of  207 low poly 3D models in glTF/GLB for building cities in games and visualizations: houses, shops, public  services, leisure and sports, transport (bus and train stations, airport, railway tiles), industry and  construction sites, farming and extraction, water and sanitation, renewable energy, waste and recycling, parks,  modular road and terrain tiles (2 × 2), lot extras (garages, pools, barbecue kiosks), vehicles, street furniture,  Brazilian native trees (yellow ipê, araucaria, buriti palm) and riversid"
+ },
+ {
+  "slug": "labyio",
+  "title": "Labyio",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "LabyIO — a js13kGames 2017 game by @NoNiMad",
+  "description": "LabyIO — a js13kGames 2017 game by @NoNiMad. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "LabyIO - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "js13kgames.com Game Server • Game server for the js13kGames Competition. • Install • Download the skeleton. Extract the files and install the third party libraries with npm .  •  npm install • Runinng • You can run the server locally with the following command: •  npm start • You can reach the test server at http://localhost:3000 • Code structure • All your code must be in the public folder. Put your server side code into  the server.js file. The shared.js file is loaded at the begining of the  server.js file. You can also use this code on the client side. • Deploy to Heroku • 1. Push your files to your GitHub repository 2. Create new WebApp on heroku 3. Connect your WebApp with the GitHub repository 4. Deploy your code  • Submit your entry • 1. Zip all files in the public folder. 2. Submit your entry on the js13kgames.com site. 3. Add contact@js13kgames.com games as collaborator to your"
+ },
+ {
+  "slug": "last-stand",
+  "title": "Last Stand",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "survival",
+   "waves",
+   "3d",
+   "action rpg"
+  ],
+  "pitch": "Survive the waves, then bank or risk your loot.",
+  "description": "A 3D wave-survival action RPG in the browser. Bank your spoils between waves or risk them for more, in fully procedural Three.js scenes.",
+  "pageTitle": "Last Stand",
+  "metaDesc": "Last Stand — a 3D wave-survival action RPG arena that runs in your browser.",
+  "readme": "Last Stand •   • A 3D wave-survival action RPG that runs in your browser, alone or with up to three friends. Hold the arena against endless waves, and after every wave make the call: bank your spoils and walk away, or push on for better loot — knowing that if you fall, everything you haven't banked is lost. •  ▶ Play in your browser  •   •  The Crypt, from above Wave cleared: bank or continue?   --- ---    •  A party of four A partner down: hold E to raise them   --- ---    • Nearly everything is made by code as the game runs: the models, their animation, the effects, the sound effects and most textures. What isn't: the painted skill icons ( src/ui/skillArt/ ), the optional party portraits ( src/ui/portraits/ ), the music ( src/audio/music/ ) and a few small CC0 photos (ground, bark) the maps take their colours from ( src/core/photos/ ). There are no downloaded 3D models. • How to play •"
+ },
+ {
+  "slug": "ld38",
+  "title": "LD38",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play LD38 in your browser, straight from its open-source repository.",
+  "description": "Play LD38 in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "LD38",
+  "metaDesc": "",
+  "readme": "About • The game is about a tiny ghost living in small but multi-layered fantasy world. The goal is to travel into different areas to gather gems. Unfortunately for our little friend, those gems are scattered into different layers of the world. • Lack of time being a steep obstacle for a rookie dev team like ours, it didn’t allow us to bring as much life as we wanted into our little world (music, sound FX, narration…) , but would it really be a 2017 game without a day one patch and some (free) juicy DLCs ^^ • Dev process • A world can be small but it doesn’t mean it couldn’t be complex. With this idea in sight we decided that we could try to add depth to our tiny world. That’s why we decided to gift a cool power to our little yokai, the ability to travel through different layers of reality. A simple click on the map will make those hidden layers appear and help our little friend in his m"
+ },
+ {
+  "slug": "ld44",
+  "title": "ld44",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Entry for Ludum Dare 44",
+  "description": "Entry for Ludum Dare 44. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Faustian Sands",
+  "metaDesc": "",
+  "readme": "Faustian Sands • Entry for Ludum Dare 44. Written in C, using SDL2 (v2.0.9). Developed on Arch Linux using Vim. Compiled on Windows with Visual Studio 2017. • About • When I first saw the theme, I spent some time thinking and then wrote the following: •  'Life' is not just our physical body or our conscious mind - it is everything we interactive with too. Even the stars in the sky are a part of our life.    Would you give one of these things for another?    How much would you give up? • This was the interpretation of the theme that I had in mind going into the compo, and hopefully this idea is reflected in the game. • Installation • Windows • Simply download one of the builds, extract the zip file, and run the executable. • Linux • Clone this repo into a location of your choice. • Install the SDL2 dev package from your system's package manager, or compile it yourself. •  cd into the clon"
+ },
+ {
+  "slug": "ld45-sabotage",
+  "title": "ld45 Sabotage",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "\"You are Colonel Jean-François Hubert from the French army",
+  "description": "\"You are Colonel Jean-François Hubert from the French army. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Deepnight Games | Sabotage (72h version)",
+  "metaDesc": "",
+  "readme": "About •  You are Colonel Jean-François Hubert from the French army. As the most badass colonel ever, you take on your missions naked, without any weapon.   Improvise, adapt, overcome.  •  Sabotage is my Ludum Dare 45 entry. It was created in about 72h using Haxe language. The theme was “Start with nothing” . • You can play/download it here: https://deepnight.net/games/sabotage/"
+ },
+ {
+  "slug": "lemmicorns",
+  "title": "Lemmicorns",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lemmicorns — a js13kGames 2026 game by @DerBenniBanni",
+  "description": "Lemmicorns — a js13kGames 2026 game by @DerBenniBanni. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lemmicorns - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "Lemmicorns A Lemmings-like game for js13kgames jam 2026 \"Unicorns and Rainbows\" • Overview LEMMICORNS is loveletter to the classic game Lemmings. Built for the JS13k game jam, it fits all gameplay, graphics, and music into a 13KB zipped package. • Controls: Mouse or Touch (if you are precise) - use the action-buttons  • How to Play - really? Lemmings? - ok: guide he Lemmicorns to the rainbow  - dont let them fall too high or touch the bottom of the screen - use tunnels, explosions and bridges to guide them • Technical Details - Engine : Custom JavaScript, no frameworks - Graphics : One tiny spritesheet for the Lemmicorns, the rast is procedurally generated - Audio : SoundBox-generated music and SFX (the SFX are in one audiotrack, and splitted into multiple FXlike a Spritesheet) - File size : Under 13KB zipped (JS13k rules) • Credits - Code, art, and design : DerBenniBanni - Music & SFX :"
+ },
+ {
+  "slug": "linkwalk",
+  "title": "Linkwalk",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "This is a Virtual 3D museum done in Three.js using data from Wikipedia",
+  "description": "This is a Virtual 3D museum done in Three.js using data from Wikipedia. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "LinkWalk | Virtual museum powered by Wikipedia data",
+  "metaDesc": "",
+  "readme": "☼ linkwalk ☼ This is a Virtual 3D museum done in Three.js using data from Wikipedia. If you ever wanted to take a stroll through Wikipedia articles, well now you can :) • --- • Check it out at: https://notbigmuzzy.github.io/linkwalk/ • --- •   • --- •"
+ },
+ {
+  "slug": "lost-in-font",
+  "title": "Lost in Font",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lost in Font — a js13kGames 2017 game by @jamesmeister14",
+  "description": "Lost in Font — a js13kGames 2017 game by @jamesmeister14. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lost in Font - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "JS13K Lost in Font My submission for JS13K 2017 game jam"
+ },
+ {
+  "slug": "lost-island",
+  "title": "Lost Island",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lost Island — a js13kGames 2017 game by @floriico",
+  "description": "Lost Island — a js13kGames 2017 game by @floriico. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lost Island - js13kGames 2017",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "lost-square",
+  "title": "Lost Square",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lost Square — a js13kGames 2017 game by Steven Copeland",
+  "description": "Lost Square — a js13kGames 2017 game by Steven Copeland. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lost Square - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "lost-square Entry for game contest"
+ },
+ {
+  "slug": "lost-tab-the-evil-autoplaying-video-strikes-again",
+  "title": "Lost Tab The Evil Autoplaying Video Strikes Again",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Lost Tab: The Evil Autoplaying Video Strikes Again — a js13kGames 2017 game by @arcadiogarcia",
+  "description": "Lost Tab: The Evil Autoplaying Video Strikes Again — a js13kGames 2017 game by @arcadiogarcia. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lost Tab: The Evil Autoplaying Video Strikes Again - js13kGames 2017",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "lost-vision",
+  "title": "Lost Vision",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Lost Vision",
+  "description": "A js13kGames entry, Lost Vision. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Lost Vision - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Lost Vision • This is my submission for the JS13k 2020 game jam. • It is a platformer where you don't see the level, because your character lost their vision. You can temporarily reveal the space around you using echolocating (similar to what bats do). With that power, you need to reach the exit of the level. • Controls • Walking/jumping = WASD/ZWSD/Arrow keys • Perform echo = Space • Requirements • The commands assume Yarn is installed. • Commands •  yarn install  • Installs dependencies. •  yarn start  • Starts webpack-dev-server at http://0.0.0.0:8080 . •  yarn build  • Builds, minifies, and inlines the game to ./dist/index.html . •  yarn party  • Builds, minifies, inlines, and zips the game to ./zipped/game.zip ."
+ },
+ {
+  "slug": "ludum-dare-44",
+  "title": "ludum dare 44",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "🎲 Ludum Dare Game Jam Entry",
+  "description": "🎲 Ludum Dare Game Jam Entry. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "ALIEN, e x p a n s i o n . | Jaxson Van Doorn",
+  "metaDesc": "All-around developer, half-designer and tinkerer.",
+  "readme": "• ALIEN, e x p a n s i o n . • Small game created in under 48 hours for Ludum Dare 44 with the theme of Your life is currency . • Game is built using Lua and MoonScript, with the PICO-8 Fantasy Console. • Entered as a Ludum Dare 44 compo game. •  Ludum Dare Page  •  Play Updated Game  •  Play Original Version entered in Ludum Dare 44 •  Lexaloffle BBS Page  •   •   • Instructions • Play as an alien bounty hunter attempting to amass a small fortune by capturing human manned ships using a state-of-the-art vortex laser. • You will be payed by some of the galaxies top scientists who aim to study these humans. • Be careful as hitting human ships will deplete your life meter and more importantly will lead to unwarranted attention and hence will detract from your score/pay. • However capturing a human will restore a small amount of life and the increase your score. Additionally flying past huma"
+ },
+ {
+  "slug": "ludumdare45",
+  "title": "LudumDare45",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Super Colonize Bot: A smol game for a Ludum Dare 45",
+  "description": "Super Colonize Bot: A smol game for a Ludum Dare 45. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Unity WebGL Player | LudumDare45",
+  "metaDesc": "",
+  "readme": "Super Colonize Bot: A smol game for a Ludum Dare 45"
+ },
+ {
+  "slug": "ludumdare51",
+  "title": "ludumdare51",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play ludumdare51 in your browser, straight from its open-source repository.",
+  "description": "Play ludumdare51 in your browser, straight from its open-source repository.. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "It's Dug Dirt!",
+  "metaDesc": "",
+  "readme": "Ludum Dare 51 - It's Doug Dirt! •   • Development Setup •   • Packaging • The filepaths you specify will be copied into the package app directly, so copying this exactly matters. From the root directory, run •   •  pyxel will generate an app file named ..pyxapp . So far, I don't know how to give it a sane name, so rename that file to whatever you like with the .pyxapp extension. You know, something like doug dirt.pyxapp .. • Deployment • We use github pages to host, so the game is hosted at https://rhroberts.github.io/ludumdare51/ . To deploy, package up the game and push it to the gh-pages branch. That's it! • Gameplay •   • Find the buried treasure! Memorize the terrain and avoid obstacles! Use the radar to your advantage! • Utilize WASD for movement and R to restart."
+ },
+ {
+  "slug": "maligna-kodera-classic",
+  "title": "Maligna Kodera",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "puzzle",
+   "bevy",
+   "jam",
+   "prototype"
+  ],
+  "pitch": "A small puzzle prototype from Bevy Jam 7.",
+  "description": "A puzzle game prototype built in Bevy for Bevy Jam #7, playable in the browser through its itch.io page.",
+  "pageTitle": "::maligna kodera; by Krzyhau",
+  "metaDesc": "",
+  "readme": "::maligna kodera; • This is a repository containing a source code for a game prototype I've created in Bevy 0.18 for Bevy Jam #7. Please forgive all the sins I may have commited through this repository, intentionally and unintentionally, as this is the first project I have ever created in Bevy or Rust in general. 🙃"
+ },
+ {
+  "slug": "matching-pairs",
+  "title": "Matching Pairs",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Matching Pairs - Made in HTML5 using Phaser as the framework, original assets and generated music",
+  "description": "Matching Pairs - Made in HTML5 using Phaser as the framework, original assets and generated music. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Matching Pairs - Game Dolphin",
+  "metaDesc": "",
+  "readme": "matching-pairs ============== • Matching Pairs - HTML5 Game • Based on the old and popular mechanic of matching similar shapes to score points, Matching Pairs tests how fast you can do this by measuring your time taken as your score.  • This game was made as part of learning how to make games in HTML5 and uses Phaser as the framework, original assets and generated music.  • Feel free to use this game,its code and assets for whatever you please. Just do not be evil."
+ },
+ {
+  "slug": "maxpayne-re",
+  "title": "Max Payne (Browser)",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "shooter",
+   "third-person",
+   "wasm",
+   "classic"
+  ],
+  "pitch": "Play the 2001 shooter in a browser tab.",
+  "description": "Max Payne recompiled from x86 to WebAssembly so the original game runs in the browser.",
+  "pageTitle": "Play Max Payne (PC 2001) Online, Free in Your Browser",
+  "metaDesc": "The real Max Payne PC game from 2001, not the GBA version, free in Chrome or Safari on a computer or phone. The whole story, bullet time, graphic-novel panels and saves. No download, no install, no account.",
+  "readme": "maxpayne-re • Static x86-32 / x87 / MMX to C to WebAssembly recompiler and browser runtime for Max Payne (PC, 2001, v1.05) . Live build: maxpayne.cc (Chrome and Safari, desktop and phone, solo and 2-player online co-op). • All 10 original PE binaries ( MaxPayne.exe , 5 Remedy MAX-FX engine DLLs, and 4 Visual C++ 6.0 runtime DLLs) are rebased into one flat 32-bit guest address space below 0x11000000 , IAT-linked, and lifted by tools/recomp/lift.py into C functions ( void f (Ctx c) , 63,347 functions, 0 failed), then compiled with Emscripten ( -pthread ) into a single ~12.8 MB Brotli WebAssembly module. Direct calls become direct C calls; indirect calls and COM vtables go through rn call into C host stubs ( host/ ) implementing Win32, Direct3D 8 (fixed-function lowered to Shader Model 1 tokens and translated to WGSL for WebGPU, with a WebGL 2 fallback), DirectInput, and DirectSound. No gam"
+ },
+ {
+  "slug": "mazeren",
+  "title": "Mazeren",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Mazeren — a js13kGames 2017 game by @gjeck",
+  "description": "Mazeren — a js13kGames 2017 game by @gjeck. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Mazeren - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "js13k-lost Js13kGames is a JavaScript coding competition for HTML5 game developers. The fun part of the compo is the file size limit set to 13 kilobytes. This repo is for my 2017 entry. I'm not really an HTML5 game developer, but I had fun with this and learned a lot. Details of the game are below. • Mazeren Escape three mazes to beat the game. Play here • Getting started install dependencies   • run local development server   • build production assets   • run tests   • Resources + Inspiration - Fun game extreme-mini-massacre - Dungeon generation techniques - 2d ray visibility - Sound synth jsfxr and as3fxr"
+ },
+ {
+  "slug": "mcd-rogue",
+  "title": "McRogue",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "roguelike",
+   "jam",
+   "food",
+   "short"
+  ],
+  "pitch": "Run a McDonald's lunch rush as a one-day roguelike.",
+  "description": "A short roguelike about serving three meals a day, made for a McDonald's China developer contest.",
+  "pageTitle": "麦门开饭 McRogue · 一局打完今天吃什么",
+  "metaDesc": "用麦当劳真实菜单、真实营养数据玩一局一日三餐的肉鸽小游戏。",
+  "readme": "• 麦门开饭 · McRogue •  把「今天吃什么」变成一局 60 秒的肉鸽。  • 打开首页先「 摇一份 」——点一下，一份真实套餐的食材从天上掉下来： 落定就给你这份套餐的真价、热量、能省的钱，和麦当劳 今天真在发的券 ，还能生成分享图。 想认真算一局，再展开「经典模式」：用真实菜单、真实的券、真实的核价打完一日三餐， 结算出一张可以晒的战报。 •   • 麦当劳程序员创意开发大赛参赛作品 · 非麦当劳官方产品 •   • --- • 这是什么 • 一个基于 麦当劳中国 MCP 的 WorkBuddy Skill，外加一个 不用装任何东西就能玩的网页版 。 • 它把每天最难的决定——「这顿吃什么、怎么点最划算、能不能顺手用掉快过期的券」——设计成一局有三回合的小游戏： •  回合 对应 你要做的选择   :---: --- ---   ① 早上 早餐 预算优先，还是留额度给午餐？   ② 中午 正餐 用掉临期券，还是留到晚上？   ③ 晚上 晚餐 到店自取省配送费，还是叫麦乐送？  • 每回合会抽一个 今日事件 （当月活动、联名、加价购……），改变这一天的约束。 三回合打完，结算 省钱率 / 热量达成 / 券利用率 ，生成一张战报。 •  核心主张： 别的工具帮你「算完这一单」，它让你「打完这一天」。  •  目标用户 ：预算和午休时间都有限的上班族与学生——每天要在一分钟内决定「吃什么、怎么点最划算」； 也包括手握临期券、想顺手尝新品的麦当劳常客。 • --- • 30 秒上手 •  🎮 就想直接玩？ 打开首页先「 摇一份 」——点一下，真实套餐食材从天而降，  落定给出真价 / 热量 / 今日真券，可存分享图；想认真算一局，展开「 经典模式 」（三回合点餐）。  仓库里还有两个单文件小游戏：  - 麦门幸存者 McSurvivor —— 幸存者类：自动开火 + 走位 + 三选一构筑，  所有敌人都是真实餐品的立绘 （44 种餐品 → 12 张手绘食物图，血量/体型/速度由官方 kcal 派生，  越顶饱越肉越大越慢）；子弹 自动瞄准最近敌人 （带预判提前量"
+ },
+ {
+  "slug": "mecha-mayhem",
+  "title": "mecha mayhem",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play mecha mayhem in your browser, straight from its open-source repository.",
+  "description": "Play mecha mayhem in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "mecha-mayhem",
+  "metaDesc": "",
+  "readme": "MechaMayhem •  Your Mech has malfunctioned!!!  •  Regain control by enabling the terminals to unleash its power.  • --- •   • About This game was made during the GMTK Jam 2020, from 07/10/2020 to 07/12/2020. You can see the official submission page here, the jam version is 0.0.1-alpha.4. • Play it now on itch.io or Github Pages (latest build). • Brought to you by: - Sound/Music by @themajorbruno - Trailer/Gifs by @mattstracktv - Arts by @8bitalo - Code by @shamps and @blopa • Controls  WASD or Arrow Keys to Move  Press P for helpful tips • Turn the crank to destroy UFOs! • Mash the button to topple buildings! • Enter the code to stop the bombs! • Description In  MechaMayhem , you play as an incredibly smart scientist. Some would say the smartest - except Mrs. Danewood - she never called you smart.  • After she flunked you out of fifth grade for creating a self-propelled robot instead of "
+ }
+]

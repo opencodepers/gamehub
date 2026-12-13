@@ -1,0 +1,622 @@
+[
+ {
+  "slug": "sunniesnow",
+  "title": "Sunniesnow",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "rhythm",
+   "music",
+   "editor",
+   "anime"
+  ],
+  "pitch": "A rhythm game with a level editor.",
+  "description": "Tap notes to the beat, or make your own charts and share them. Built in HTML5 and open source.",
+  "pageTitle": "Sunniesnow",
+  "metaDesc": "Sunniesnow is a web rhythm game",
+  "readme": "Sunniesnow • A web rhythm game. Play the game online: stable branch, master branch. • Browser recommendations • On desktop, any modern browser should work, and any browser-specific issues are considered bugs and should be reported. • On Android, any modern browser should largely work but may not have good enough WebGL performance for the game to run smoothly. Recommended browsers are WebView-based browsers, and examples include Fulguris, Via, Opera GX, etc. • On iOS, any browser that you can get from App Store probably have good enough performance for the game to run smoothly, but there is a bug in the WebKit engine used by Safari and most browsers on iOS that makes the game hardly playable (to elaborate, when a touchend event and a touchstart event should happen at roughly the same time, the touchstart event may not be fired at all). Fortunately, some of the WebView-based browsers on iO"
+ },
+ {
+  "slug": "the-cat-jumper",
+  "title": "the-cat-jumper",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "Apache-2.0",
+  "tags": [
+   "js13k",
+   "jam",
+   "2023",
+   "browser"
+  ],
+  "pitch": "the-cat-jumper is a 13 kB js13kGames 2023 entry by @384cz.",
+  "description": "A 13 kB js13kGames 2023 entry by @384cz. It opens on a menu; press the start control to play.",
+  "pageTitle": "The Cat Jumper - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13-23 Js13k Games 2023 - The Cat Jumper"
+ },
+ {
+  "slug": "the-horde-the-horde-the-horde",
+  "title": "The Horde The Horde The Horde",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Horde! The Horde! The Horde! — a js13kGames 2023 game by @anthonycosgrave…",
+  "description": "The Horde! The Horde! The Horde! — a js13kGames 2023 game by @anthonycosgrave…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Horde! The Horde! The Horde! - js13kGames 2023",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "the-treasure-of-the-nibelungs",
+  "title": "The Treasure OF The Nibelungs",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Treasure of the Nibelungs — a js13kGames 2023 game by @sebadorn",
+  "description": "The Treasure of the Nibelungs — a js13kGames 2023 game by @sebadorn. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Treasure of the Nibelungs - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13k 2023: The Treasure of the Nibelungs •   • Entry for the js13k competition of 2023.  Theme: 13th Century  • Description • Spurred on by The Songs of the Nibelungs, many set off searching for the legendary treasure said to still lay hidden in the Rhine river. • Controls keyboard •  [W][A][S][D] or arrows keys to move  [Enter] or [Space] to attack  [E] to pick up items  [Shift] to dodge roll  [Escape] to pause/unpause • GAMEPAD is also supported."
+ },
+ {
+  "slug": "toadallyawesome",
+  "title": "ToadallyAwesome",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "CC0-1.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A game involving a ninja frog",
+  "description": "A game involving a ninja frog. Open source under CC0-1.0, with a browser build from its own repository.",
+  "pageTitle": "Toadally Awesome by Jeremy Morgan",
+  "metaDesc": "",
+  "readme": "Toadally Awesome A game involving a ninja toad. There isn't much to say yet.  • This is project we're building live on Twitch every week • You can play it here •   • This uses the Phaser Game Framework • We're using the Pixel Adventure asset set from Pixel Frog.  •"
+ },
+ {
+  "slug": "trado-polo-explores",
+  "title": "Trado Polo Explores",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Trado Polo explores — a js13kGames 2023 game by @gheja",
+  "description": "Trado Polo explores — a js13kGames 2023 game by @gheja. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Trado Polo explores - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "js13k2023"
+ },
+ {
+  "slug": "trench-fisher",
+  "title": "trench-fisher",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "js13k",
+   "jam",
+   "2023",
+   "browser"
+  ],
+  "pitch": "trench-fisher is a 13 kB js13kGames 2023 entry by @swashvirus.",
+  "description": "A 13 kB js13kGames 2023 entry by @swashvirus. It opens on a menu; press the start control to play.",
+  "pageTitle": "Trench Fisher - js13kGames 2023",
+  "metaDesc": "",
+  "readme": "Trench Fisher     Prologue • In the 13th century, within the rugged lands of Livingstone, there lived a curious caveman named Jim. He defied fate's unkind hand, driven by an insatiable urge to explore. Lake Kariba, an enigmatic expanse, lay before him, separated by the Eight Gorges, challenging all who dared. • Armed with a humble fishing rod and boundless determination, Jim embarked on a quest to conquer the treacherous gorges, unveiling Lake Kariba's secrets. You, as Jim, must navigate these rocky trenches, battling nature's fury and discovering ancient mysteries. • Guide Jim, and relive the legend of the caveman who defied destiny. The 13th century beckons; how far will you go in Trench Fisher? • Controls  Tap to press and use arrow keys to move left and right."
+ },
+ {
+  "slug": "tretas-navais",
+  "title": "Tretas Navais",
+  "genre": "Action",
+  "players": "single",
+  "year": 2023,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "naval",
+   "unity",
+   "battle",
+   "ships"
+  ],
+  "pitch": "Command ships in a small naval battle made in Unity.",
+  "description": "A naval combat game for the web, made in Unity and exported to WebGL.",
+  "pageTitle": "Unity WebGL Player | barcos",
+  "metaDesc": "",
+  "readme": "tretas-navais Projeto de jogo para Web feito em Unity."
+ },
+ {
+  "slug": "try-harder",
+  "title": "Try Harder",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2023,
+  "licence": "MIT",
+  "tags": [
+   "hard",
+   "precision",
+   "platformer",
+   "indie"
+  ],
+  "pitch": "A precision platformer that expects failure.",
+  "description": "Short levels, tight jumps and instant restarts. The name is the advice.",
+  "pageTitle": "TRY HARDER by zabojeb",
+  "metaDesc": "",
+  "readme": "• \"It's easy, isn't it?\" - Me • Русский English • TRY HARDER  TRY HARDER is a web arcade game, written in p5.js with crazy visual effects and procedural generation, in which you just have to move the square. • Move the square fast, clever and strategic. • Your task is to control a square and reach the exit, avoiding collisions with walls. You need to simply guide it through the maze to the exit. But be careful, the walls can be treacherous! •  [!WARNING]  There are a lot of flashes and shimmering elements in the game! • I just want to play! Game is available on itch.io : TRY HARDER  • Also, you can play the game on GitHub Pages • Controls The controls are simple and intuitive: • - WASD/keyboard arrows : Move the square up, down, left and right. - Spacebar/Enter : Restarting the game after losing or winning. • Superpower There is a superpower in the game that will help you in difficult si"
+ },
+ {
+  "slug": "backshooter",
+  "title": "backshooter",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "backshooter is a 13 kB js13kGames 2022 entry by @eguneys.",
+  "description": "A 13 kB js13kGames 2022 entry by @eguneys. It opens on a menu; press the start control to play.",
+  "pageTitle": "Backshooter - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "How to make a jumping 2D Platformer in vanilla JS = • To follow along see Setting Up The Workflow. • Level Design • Setting Up The Workflow • References • How to render 3d in 2d canvas • js1k demo the making of • flatuicolors.com color palette • platformer physics • markdown anchor link"
+ },
+ {
+  "slug": "bouncing-button",
+  "title": "bouncing-button",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "bouncing-button is a 13 kB js13kGames 2022 entry by @tricsi.",
+  "description": "A 13 kB js13kGames 2022 entry by @tricsi. It opens on a menu; press the start control to play.",
+  "pageTitle": "Bouncing Button - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "BouncingButton ============== • HTML5 game for the js13kGames competition"
+ },
+ {
+  "slug": "bye-roll",
+  "title": "bye-roll",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "bye-roll is a 13 kB js13kGames 2022 entry by @michaelprimo.",
+  "description": "A 13 kB js13kGames 2022 entry by @michaelprimo. It opens on a menu; press the start control to play.",
+  "pageTitle": "Bye Roll! - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Bye Roll  This is a repository for the JS13KGames entry called: Bye Roll! . The code is ugly, repetitive, really bad and barely functional because I am still a beginner rusty in Javascript. You have been warned."
+ },
+ {
+  "slug": "cryonics-inc",
+  "title": "cryonics-inc",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2022,
+  "licence": "Apache-2.0",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "cryonics-inc is a 13 kB js13kGames 2022 entry by @rottencandy.",
+  "description": "A 13 kB js13kGames 2022 entry by @rottencandy. It opens on a menu; press the start control to play.",
+  "pageTitle": "Cryonics Inc - js13kGames 2022",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "death-hole",
+  "title": "Escape from Death Hole",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "hard",
+   "spikes",
+   "climb",
+   "js13k"
+  ],
+  "pitch": "Climb out of a hole that wants you dead.",
+  "description": "A js13k 2022 entry about a vertical escape full of spikes and timing. Short, sharp and built to be retried.",
+  "pageTitle": "Escape from Death Hole - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Escape from Death Hole • Repository for my submit in js13kgames 2022 competition themed \"Death\" • The game • The player falls down a sewer and needs your help to escape from the dark catacombs of the rich medieval city. • The news of the week is that an accident has occurred underground in the city and some tourists have been trapped. • Avoid un DEATH , if they catch you you will transform into one of them • There are 10 levels to beat and you have to find the key to unlock the mechanism to level up and finally get out. • Controls • - Use WASD or arrow keys to move player - Espace or mouse click to action - Enter to start or retry • Share your Speedrun • Powerups: - Glasses make you see in the dark - Navigator with zombie radar - GrowUp make you immune to zombie bites • Coil members can change player color and get extra powerups • Thumbnail Art DALL-E (https://labs.openai.com) • \"a green"
+ },
+ {
+  "slug": "deathkeeper",
+  "title": "deathkeeper",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "deathkeeper is a 13 kB js13kGames 2022 entry by @sorskoot.",
+  "description": "A 13 kB js13kGames 2022 entry by @sorskoot. It opens on a menu; press the start control to play.",
+  "pageTitle": "Deathkeeper - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "js13kgames 2022"
+ },
+ {
+  "slug": "hideandseek",
+  "title": "Hide and Seek",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "hidden-object",
+   "levels",
+   "browser",
+   "casual"
+  ],
+  "pitch": "Find what is hidden in the scene across three levels and themes.",
+  "description": "A browser hide-and-seek game written in plain JavaScript and jQuery, with three levels and three themes.",
+  "pageTitle": "Hide and Seek",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "meow-meow-fuzzyface",
+  "title": "Meow Meow Fuzzyface",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "survivors",
+   "waves",
+   "cats",
+   "auto-shooter"
+  ],
+  "pitch": "Survive growing waves of enemies with a cat that shoots.",
+  "description": "A Vampire Survivors style auto-shooter starring a cat, made with Phaser.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "meow-meow-fuzzyface •   • meow-meow-fuzzyface는 게임 뱀파이어 서바이벌(Vampire Survivors)에 영감을 받아 만들어진 게임입니다. • - Player  - 방향키 및 wasd 키로 이동이 가능합니다.  - 공격은 자동으로 이루어집니다.  - 기본 공격은 자동으로 가장 가까운 Enemy 방향으로 생성됩니다. - Enemy  - 1초마다 화면 바깥에서 자동 생성됩니다.  - Player를 향해 이동합니다.  - 공격을 받아 처치된 후, 일정 확률로 ExpUp 아이템을 생성합니다. (확률은 Enemy 종류에 따라 다릅니다.) - Level up  - Player가 ExpUp 아이템을 획득하면 경험치가 올라가고, 해당 레벨의 경험치를 모두 채우면 Level up이 됩니다.  - Level up을 할 때마다 새로운 Enemy가 생성되며, 점점 더 강한 Enemy가 생성됩니다. - Pause  - ESC를 눌러 게임을 일시정지 및 해제할 수 있습니다. • - 배포 링크 - 관련 포스팅 - 강의 제작 중 (링크) • Tech Stack  JavaScript , Phaser 3  • - Phaser 3 project template 사용 • Available Commands •  Command Description   --------- -------------   npm install Install project dependencies   npm start Build project and open web server running project   npm run build Builds code bundle with production settings (minification, uglification, etc..)  • development •   • M"
+ },
+ {
+  "slug": "mitternacht",
+  "title": "mitternacht",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "mitternacht is a 13 kB js13kGames 2022 entry by @gabboraron.",
+  "description": "A 13 kB js13kGames 2022 entry by @gabboraron. It opens on a menu; press the start control to play.",
+  "pageTitle": "Mitternacht - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "JS13K2022 My game for this year. • names from:  - https://www.ssa.gov/oact/babynames/ - https://www.ssa.gov/cgi-bin/popularnames.cgi - https://www.peanut-app.io/blog/european-baby-names - https://www.familyminded.com/s/exotic-baby-names-girls-boys-d34debe8de734fe4 • jobs from: https://www.careerprofiles.info/top-100-careers.html • weaknesses from: https://mystrengthsandweaknesses.com/list-of-weaknesses-examples-of-personal-weaknesses/ • Using low poly lib by Alvin Wan from https://github.com/alvinwan/aframe-low-poly"
+ },
+ {
+  "slug": "monsterio",
+  "title": "Monsterio",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "mobile",
+   "monsters",
+   "casual",
+   "browser"
+  ],
+  "pitch": "A small monster game made for phones.",
+  "description": "A simple HTML, CSS and JavaScript game designed for mobile screens.",
+  "pageTitle": "Monsterio",
+  "metaDesc": "",
+  "readme": "Monsterio is a simple HTML, CSS, and JavaScript-enabled web game, mainly designed for mobile screen. This game is about fight between a hero and a red monster. The main character of this game has three buttons: attack, strong attack, and heal. In this game, you also get the facility to choose different avatars of the hero, view the game history, change the theme color, etc. • Demo  Click here to Play Now  • Screenshots •   • Tutorial & features - Monsterio game starts with a simple loading screen and it fade-out within a few seconds. - Then a start game button will pop up in the center of your device screen. After clicking on it the game will start and background music will also start. - Now you can see a battlefield, Control with three buttons, logo, and setting button. - Now you can play the game. But note that you only have 10 Strong Attack and 3 Heal . - If you click the 'Settings bu"
+ },
+ {
+  "slug": "noxious-nebula",
+  "title": "Noxious Nebula",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Noxious Nebula — a js13kGames 2022 game by @dwhiffing",
+  "description": "Noxious Nebula — a js13kGames 2022 game by @dwhiffing. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Noxious Nebula - js13kGames 2022",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "putt-till-you-die",
+  "title": "putt-till-you-die",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "putt-till-you-die is a 13 kB js13kGames 2022 entry by @Antix-Development.",
+  "description": "A 13 kB js13kGames 2022 entry by @Antix-Development. It opens on a menu; press the start control to play.",
+  "pageTitle": "Putt Till You Die - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "• Putt Till You Die •   •   • Putt Till You Die is my first submission for the 2022 js13kGames competition, where over a one month period you create a game based on a theme (death for 2022) and then you cram your entire game (code and assets) into a 13Kb zip file and submit it. • You can play Putt Till You Die on its js13k competition page, or download and load index.html from this repository in your web browser. •   • Introduction • Putt Till You Die is a 2 dimensional bird's eye view mini-putt golf game written in JavaScript, HTML, and CSS. • The game its self doesn't really fit in with the theme but hey, you could literally die whilst playing the game.. as you could any other game ;) • Also during the production of this game, my dear friend Ewook passed away after a short battle with cancer. He loved golf and up until a month before his passing was playing 4 rounds a week. He was 84 a"
+ },
+ {
+  "slug": "reapers",
+  "title": "The Reapers: Tournament of Destiny",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "Apache-2.0",
+  "tags": [
+   "fighting",
+   "js13k",
+   "tournament",
+   "arcade"
+  ],
+  "pitch": "Fight your way through a tournament of destiny.",
+  "description": "A browser fighting game made for the js13kGames 2022 competition, with rounds of one-on-one combat.",
+  "pageTitle": "The Reapers: Tournament of Destiny",
+  "metaDesc": "",
+  "readme": "The Reapers: Tournament of Destiny • Reapers is a fighting game made in TypeScript for the js13kGames 2022 competition. The main goal is to create a game in less than 13KB! The theme for this year was \"death\". • Go to karjona.github.io/reapers/ to play the game! • If you want to play the game with additional assets that couldn't fit in the 13KB limit, go to itch.io! • Backstory • On the green fields near Mount Serrat, two otherworldly entities, Omiquiel, the devourer of souls, and Nomiquiel, the bestower of breath, come together once every thousand years to fight for the dominion of the living realms. • In a battle known as The Tournament of Destiny, they fight... • About the game • This 2D fighting game is based on fighting game fundamentals known as footsies or neutral game . I wanted to recreate some of the handled fighting games of old, like Street Fighter on the Game Boy or the SNK "
+ },
+ {
+  "slug": "republic-of-rome-online",
+  "title": "Republic of Rome Online",
+  "genre": "Board & Cards",
+  "players": "multi",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "board",
+   "politics",
+   "rome",
+   "multiplayer"
+  ],
+  "pitch": "Run Rome with other players in a game of politics.",
+  "description": "An online adaptation of The Republic of Rome, a board game about senators, factions and the fate of the republic.",
+  "pageTitle": "Republic of Rome Online",
+  "metaDesc": "",
+  "readme": "Republic of Rome Online • An online multiplayer adaptation of the board game The Republic of Rome for 3 to 6 players. Play it at www.roronline.com. • This semi-cooperative political strategy game is set in the historical Roman Republic. Rival factions of senators compete for influence and prestige within a corrupt oligarchy, while collectively holding together a republic perpetually on the brink of collapse. If Rome falls, everyone loses — though that never seems to stop factions from stabbing each other in the back anyway, sometimes literally. Every faction is ultimately angling for the same thing: seizing power as Rome's first emperor in all but name. • Republic of Rome Online is a free, non-commercial hobby project made purely for the enjoyment of fans of the game. It runs on a small budget and is designed to stay that way. It will never have ads or a subscription. It is licensed unde"
+ },
+ {
+  "slug": "river-of-woe",
+  "title": "river-of-woe",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "river-of-woe is a 13 kB js13kGames 2022 entry by @Pink-Flag and @Kristinna97.",
+  "description": "A 13 kB js13kGames 2022 entry by @Pink-Flag and @Kristinna97. It opens on a menu; press the start control to play.",
+  "pageTitle": "River of Woe - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "RIVER OF WOE • Code by Matthew Johnson and Kristina Petrova • Art by Tom McGlynn • Sound by Matthew Johnson •   • This is our entry for the js13k games competition 2022. The theme this year is DEATH. • You are Charon, ferryman of Hades, and you are tasked with transporting souls across the river form the land of living to the land of the dead. • You collect the souls from the right bank of the game and take them to the dock on the left. Avoid the monsters and ghost ships! Collect boosts to regain energy. •   • Controls • Press up/ to row forwards • Press left/right to turn your boat • WASD controls are also enabled • Play the game! •   • The game was built using the LittleJS library and sound was designed using ZzFX and ZzFXM."
+ },
+ {
+  "slug": "satirogue",
+  "title": "SatiRogue",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "roguelike",
+   "grid",
+   "turn-based",
+   "godot"
+  ],
+  "pitch": "Crawl a turn-based dungeon in a grid, one step at a time.",
+  "description": "A turn-based dungeon-crawler roguelike role-playing game made with Godot 3 and the RelEcs entity system.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "SatiRogue • A turn-based dungeon-crawler roguelike RPG, made with Godot 3.x C# + RelEcs •  I've heard it said that you've only 7 rebirths remaining, from  entering the stream, to the  final extinguishment.  •  My conclusive 7 lifetimes, and with them the conclusion of my hard-earned equanimity, are threatened by the  ever-looming danger of the hindrances: murky mental poisons that lurk in the cerebral depths of this self-proliferating prison, this dungeon I now find myself in, in this turn-based, roguelike, dungeon-crawler RPG inspired by the Early Buddhist Texts.  • --- • Open source code - but no assets! • The C# source code and Godot resource structure of this project is open-source and MIT licensed - but the art, sound,  fonts and other resources have been licensed from artists separately and can't be redistributed except in the  published binary. You won't be able to build and run t"
+ },
+ {
+  "slug": "senshi",
+  "title": "senshi",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "senshi is a 13 kB js13kGames 2022 entry by @Zolmeister.",
+  "description": "A 13 kB js13kGames 2022 entry by @Zolmeister. It opens on a menu; press the start control to play.",
+  "pageTitle": "戦士 - Senshi - js13kGames 2013",
+  "metaDesc": "",
+  "readme": "戦士 - Senshi (an MMO Battle-Royale inspired game)   https://senshi.zolmeister.com/ Blog post: https://www.zolmeister.com/2013/09/senshi-mmo-battle-royale-inspired-html5.html • License: MIT (except artwork, which is under Creative Commons)"
+ },
+ {
+  "slug": "stand-by-me",
+  "title": "stand-by-me",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "stand-by-me is a 13 kB js13kGames 2022 entry by @herebefrogs.",
+  "description": "A 13 kB js13kGames 2022 entry by @herebefrogs. It opens on a menu; press the start control to play.",
+  "pageTitle": "Stand By Me - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "Stand by me ==================== • Getting Started --------------- •   • Web Monetization ---------------- To enable Web Monetization, uncomment the call to checkMonetization in onload . This will add listeners to handle monetization events. At the appropriate time in your code, check isMonetizationEnabled to decide if extra features should be accessible or not. Remember to update the value of the monetization meta tag in src/index.html to your payment pointer. • Special Thanks & Credits ------------------------ - CarelessCoder for his function getting x,y from an angle - Steven Lambert for his Pseudo Random Number Generator from Kontra.js - Frank Force and Keith Clark for their über smoll sound & music players, ZzFX and ZzFX Music respectively - Matt for pointing out the existence of advzip-bin  - Florent Cailhol for suggesting Terser in place of UglifyJS - Maxime Euziere for his switch"
+ },
+ {
+  "slug": "texas-holdem",
+  "title": "Texas Hold'em",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "poker",
+   "cards",
+   "simulator",
+   "casino"
+  ],
+  "pitch": "Play a hand of Texas Hold'em against the table.",
+  "description": "A JavaScript Texas Hold'em simulator. Deal the cards, bet the streets and see who wins the pot.",
+  "pageTitle": "TEXAS HOLDEM",
+  "metaDesc": "Free Poker. Play for free. No login. No app to install.",
+  "readme": "texas-holdem (beta testing currently) • I wrote poker for the public to play here: https://aaronrs2002.github.io/texas-holdem/ • View 57 second demo video here: https://www.youtube.com/watch?v=BhLFB6ZxLMA • Video walkthrough of code: https://youtu.be/XIoI6AsUcoE • In an attempt to drum up business I have written \"Texas holdem\" and \"Five card draw\" for the public to play free online. There's no app to install. These games work on any device and are hosted for free on my gitHub account, so special thanks to them. Other games include Black Jack, Trivia, Craps and a Slot Machine web application."
+ },
+ {
+  "slug": "the-unavoidable",
+  "title": "the-unavoidable",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2022",
+   "browser"
+  ],
+  "pitch": "the-unavoidable is a 13 kB js13kGames 2022 entry by @codyebberson.",
+  "description": "A 13 kB js13kGames 2022 entry by @codyebberson. It opens on a menu; press the start control to play.",
+  "pageTitle": "The Unavoidable - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "The Unavoidable • js13kgames competition 2022! • \"Tis impossible to be sure of anything but Death and Taxes.\" • Tax day is here, and our brave hero ventures to the local tax authority to collect a tax refund. What horrors will you find? • Controls: - Arrow keys to move - Z to attack - X to dash • Upon death, you will be presented with bonus options to strengthen your character. - Press 1 to increase max health - Press 2 to increase attack power - Press 3 to increase stamina • Gamepad controllers are also supported. • Acknowledgements • Kang Seonghoon for Roadroller • jarble for the lava shader • Tom Brinton for the music from Nadir • Matt Thorson for the sound effects from Celeste • Andrzej Mazur for organizing js13k • License • MIT"
+ },
+ {
+  "slug": "threecraft",
+  "title": "ThreeCraft",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2022,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "voxel",
+   "sandbox",
+   "building",
+   "three.js"
+  ],
+  "pitch": "Walk a blocky world and place blocks, made in Three.js.",
+  "description": "A Minecraft-style voxel world in the browser, built on Three.js, with walking and building.",
+  "pageTitle": "ThreeCraft",
+  "metaDesc": "MineCraft Release Based on Three.js",
+  "readme": "•  ThreeCraft  •    ⛏ MineCraft Release Based on Three.js    •           •   •    Live Demo     English     简体中文      • ✨ Feature • - Multiplayer online game support - Efficient collision detection method - Multiple ways to save and load archive - Efficient multi-threaded dynamic infinite map generation and partial refresh method - 30 random character skins (in multiplayer mode) - 5 random game scenes (Classic / Ice / Beach Melon Field / Pumpkin Field / Bizarre) - Multi-terminal and multi-control mode support (PC, mobile, VR, PS4/5 joy stick, Xbox joy stick support) - Multiple parameters can be adjusted(FOV / Fog factor / Simulate range / Operation range / Volume / Number of threads / Operation sensitivity / Language / Operation mode / Crosshair color / Backpack mode / Cheat mode) - Dual language support (Chinese / English) - Original sound - PWA support • 🎮️ Operation • - PC  •  - Spac"
+ },
+ {
+  "slug": "trifle-psychotic",
+  "title": "Trifle Psychotic",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2022,
+  "licence": "Zlib",
+  "tags": [
+   "retro",
+   "sci-fi",
+   "platformer",
+   "c"
+  ],
+  "pitch": "Jump and shoot through a retro sci-fi platformer.",
+  "description": "A retro science-fiction platformer written in C, with a playable web build.",
+  "pageTitle": "Trifle Psychotic by Jan",
+  "metaDesc": "",
+  "readme": "Trifle Psychotic • About • Trifle Psychotic is a retro sci-fi platformer written in C99. • The game can be played and/or downloaded here: itch.io • My main website: janorzechowski.com • Overview of the game's architecture can be found here: ARCHITECTURE.md. • Screenshots •         • License • The game's code is released under the zlib license. • The game's assets are under different licenses. Levels' data (.tmx files in data folder) is under Creative Commmons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0) license, with attribution to Jan Orzechowski, 2022. Graphical and audio assets are under licenses chosen by their creators - check credits files in audio and gfx folders. • Building process • Windows version • Windows version is built using Visual Studio 2022. Solution files are provided in the repository. • The project uses SDL2 (2.42.1), SDL2 image (2.6.2), and SD"
+ },
+ {
+  "slug": "wanderers-inevitable",
+  "title": "Wanderers Inevitable",
+  "genre": "Action",
+  "players": "single",
+  "year": 2022,
+  "licence": "MIT",
+  "tags": [
+   "littlejsengine",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A Wanderers Cycle game for LD50",
+  "description": "A Wanderers Cycle game for LD50. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "WC: Inevitable",
+  "metaDesc": "",
+  "readme": "Description • A Wanderers Cycle game • How to Play • TBD • About the Wanderers Cycle • TBD • Technical • Building WC:Inevitable • Wanderers: Inevitable is based on this Starter Kit for LittleJS. Please see the starter kit for more information. •"
+ },
+ {
+  "slug": "babylonjs-editor-webxr-app",
+  "title": "Babylonjs Editor Webxr App",
+  "genre": "Action",
+  "players": "single",
+  "year": 2021,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "trials to develop WebXR App in BabylonJs Editor",
+  "description": "trials to develop WebXR App in BabylonJs Editor. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Babylon.js Generated Template",
+  "metaDesc": "",
+  "readme": "• BabylonJs Editor WebXR App •   • About • BabylonJs EditorでWebXR対応アプリを作るサンプルプロジェクトです。 • BabylonJs EditorはUnityのようなGUIエディタ上でシーンを構築し、VSCodeを用いでデバッグできるようなエコシステムを持つプラットフォームです。これを使うことで、開発者は目で確認しながらXR空間を創ることができるだけでなく、pushするだけでWebpackビルドが走り、GitHub PagesによってクロスデバイスなXRアプリがインストール不要で実行できるようになります。 • なお本プロジェクトはまだ試行段階にあるため、動作が安定しないことがあります。 • Environment •  Env   :--: :--:   BabylonJs Editor 4.0.0(Preview)   ビルドシステム Webpack4   Tested Devices Oculus Quest2, NEXUS 5X   Tested Browser Firefox Reality, Oculus Browser, Chrome for Android, WebXR API Emulator  • Setup • リポジトリをクローンし、BabylonJs EditorでOpen Workspaceから workspace.editorworkspace を指定することでプロジェクトを開くことができます。 •  ~~※現時点ではエディタでビルドしたときに /src/scenes/scene/index.ts が書き変わってしまうことによりパフォーマンスが極端に低下してしまいます。 WebXRデバイスでデバッグする際はshell上でビルドするようにしてください。~~  解決。 • Build & Run • ビルドと実行はEditorとシェル上で行うことができますが、現時点ではシェル上でないとWebXR APIが呼び出せません......。 WebXR APIはlocalhostであってもh"
+ }
+]

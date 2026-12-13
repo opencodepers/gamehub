@@ -1,0 +1,602 @@
+[
+ {
+  "slug": "raptor",
+  "title": "Raptor",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "\"Raptor: Call of the Shadows\" OpenSource Web Remake",
+  "description": "\"Raptor: Call of the Shadows\" OpenSource Web Remake. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Raptor: Call of the Void",
+  "metaDesc": "",
+  "readme": "Raptor: Call of the Void • A web remake of the 1994 MS-DOS vertical shooter Raptor: Call of the Shadows (Cygnus Studios / Apogee / Scott Host). Moved theme to space and redrawn with modern procedural art and sound. Logic, weapons, enemy formations, and flight paths are ported 1:1 from the released DOS source code. • - Play at entorb.net/raptor/ - Play in web browser or install as (PWA) app - Play by keyboard on desktop or by touch on phone  (for gamepad support use a tool like AntiMicroX) - Local Coop: 2 players on one keyboard (desktop) and up to 4 players using Gamepads. •   • Share / Promote • If you like the game, please spread the word, see promo/ for posts in social media. •   • Privacy • - All data on your device: no login, no database, no payment, no advertisement - Anonymous usage stats are collected via global play counter and a local Matomo instance • Changes with respect to o"
+ },
+ {
+  "slug": "retrocycles-io",
+  "title": "Retrocycles.io",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Armagetron Advanced in the browser: WebAssembly client, WebRTC/WebSocket transport, optional platform layer",
+  "description": "Armagetron Advanced in the browser: WebAssembly client, WebRTC/WebSocket transport, optional platform layer. Open source under GPL-2.0-only, with a browser build from its own repository.",
+  "pageTitle": "Retrocycles - Free Online Multiplayer Light Cycle Game",
+  "metaDesc": "Play Retrocycles free in your browser: online light cycle battles in Quick Play, 1v1 challenges with friends and training against the AI. No download, no sign-up.",
+  "readme": "Retrocycles.io: Armagetron Advanced in the browser • This is a fork of Armagetron Advanced that lets people play in a web browser. It is the source of the game client, the web page and the servers at retrocycles.io. • Branches • - main : the browser client and its page, on top of upstream legacy 0.2.9 .  - a WebAssembly build of the client ( web/wasm ) with an OpenGL ES 2 / WebGL renderer;  - the web page that hosts it ( web/page );  - a WebRTC and WebSocket transport so servers can accept browser players;  - an optional platform layer for accounts and chat moderation ( --enable-platform , off by  default). •  See web/deploy/README.md for building the client and page and hosting them. - server : the dedicated server we run, on top of upstream hack-0.2.8-sty+ct+ap   (version 0.2.9-sty+ct+ap+io ). It has the same transport and platform layer, plus  server-side changes such as respawn death"
+ },
+ {
+  "slug": "reverse-ground-battle",
+  "title": "Reverse Ground Battle",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Reverse Ground Battle — a js13kGames 2015 game by @MattiaFortunati",
+  "description": "Reverse Ground Battle — a js13kGames 2015 game by @MattiaFortunati. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Reverse Ground Battle - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "RGB: Reverse Ground Battle Fast paced survival space shooter in which enemies have the same color of the background. Reverse the background color to reveal hidden enemies, and avoid their bullets. • HOW TO PLAY - Desktop: arrow keys to move, spacebar to reverse background color. M to toggle mute. - Mobile: tilt device to move, tap to reverse background color. • COMPATIBILITY Browser compatibilities tested:  - Desktop: Chrome, Firefox, Opera - Mobile: Firefox (recommended), Chrome, Opera  • On Chrome Mobile, if you have audio issues, please enable the media autoplay option by going to: chrome://flags/#disable-gesture-requirement-for-media-playback • GOAL Developed with the aim of learning, experimenting and having fun with fellow developers :)  Developed for the 2015 edition of js13kGames competition.  The final game package file size limit is 13,312 bytes.  2015 theme is \"Reversed\".  TEC"
+ },
+ {
+  "slug": "right",
+  "title": "Right",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "right — a js13kGames 2018 game by @ellenbboe",
+  "description": "right — a js13kGames 2018 game by @ellenbboe. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "right - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "right Casual game(休闲小游戏) • rules • Judge the consistency of color and word • if right press right otherwies left •   ---------------------------------------- 希望你能获得乐趣 I hope you can have fun."
+ },
+ {
+  "slug": "river-morning",
+  "title": "River Morning",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "fishing",
+   "relaxing",
+   "3d",
+   "nature"
+  ],
+  "pitch": "Cast for trout on a quiet mountain river.",
+  "description": "A calm fishing scene built with three.js and WebGPU. Cast into the pool, play a trout and let it go, from dawn to a moonlit night.",
+  "pageTitle": "River Morning",
+  "metaDesc": "A quiet morning of fishing by a clear mountain river: walk the bank, cast into the pool, play a trout and let it go, from dawn to a moonlit night.",
+  "readme": "River Morning • A quiet morning of fishing by a clear mountain river, built in three.js with WebGPU. You are a lone angler on a gravel bar below a log cabin: walk the bank, cast a float into the deep pool or the riffle, wait for a trout to take it, play the fish on a split-cane rod, then lift it out of the water, look at it and let it go. There is nothing to win; the only tally is how many fish you caught and the biggest one. The aim is the look and pace of Red Dead Redemption 2's quiet moments: a low sun through mist and conifers, a campfire with a coffee pot, a cabin you can walk into, four times of day from dawn to a moonlit night, and above all the river itself, clear enough to see the stones and the trout under the surface. •   •  Play it: https://starknightt.github.io/river-morning/  • It needs a browser with WebGPU, a keyboard and a mouse; Chrome or Edge is recommended. It was bui"
+ },
+ {
+  "slug": "rock-raiders-remake",
+  "title": "rock-raiders-remake",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free browser game: rock-raiders-remake",
+  "description": "A free browser game: rock-raiders-remake. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rock Raiders HTML5 Remake",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "roll-tanks",
+  "title": "Roll Tanks",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Roll Tanks",
+  "description": "A js13kGames entry, Roll Tanks. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Roll Tanks - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Roll Tanks Browser Game for JS13K 2020 • Overview This game was made for the 2020 JS13K contest which had the theme 404. The zipped package is less than 13k. • Working on the Project • - Make sure Node is installed • - Make sure Grunt is installed globally (i.e. ensure it's added to the PATH variable on your system). • - Run 'npm install' from the project root directory to install project dependencies.  • - Run 'grunt' to build the project into the 'dist' folder"
+ },
+ {
+  "slug": "run-chicken-run",
+  "title": "Run Chicken Run",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Run Chicken Run — a js13kGames 2017 game by @hemartin",
+  "description": "Run Chicken Run — a js13kGames 2017 game by @hemartin. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Run Chicken Run - js13kGames 2017",
+  "metaDesc": "",
+  "readme": "Run Chicken Run, a Js13kGames entry • Run Chicken Run is a JavaScript game that runs in the browser. You can play it here. • Game Description A chicken is lost in the woods. The fox is after it. Try to run from the fox as long as you can. Pick up yellow grains on the way. The more grains you pick up each round, the higher your multiplier gets. •   • About This game is an entry to the 2017 Js13kGames competition. For this, the game must be zipped into a zip file that is 13 kilobytes or less. The size of the zip file is currently 9.7kB, including the favicon gif image. • The underlying physics engine is physicsplain, a simple 2D physics library written in JavaScript. • Acknowledgments - Colors from Paletton"
+ },
+ {
+  "slug": "rush-to-the-rainbow",
+  "title": "Rush TO The Rainbow",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Rush to the Rainbow — a js13kGames 2026 game by @picosonic",
+  "description": "Rush to the Rainbow — a js13kGames 2026 game by @picosonic. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Rush to the Rainbow - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "js13k-2026 JS13KGames entry for 2026, theme is \" Unicorns and Rainbows \" • Rush to the Rainbow •   • 🦄 You play as a unicorn, but your rainbow trail is fading. You need to gather all the golden coins then rush to put them back into the pot at the end of each rainbow. • ⏲️ But you'll need to be quick because the timer at the top shows how long you've got until the storm comes. As it approaches the sky gets darker. • 🌧️ When half your time has gone it'll start raining, then once the storm has arrived you'll see lightning which slowly destroys the level. •  Action Keys   --- ---   Start game Enter   Movement W A S D or Z Q S D or ↑ ← ↓ → or 🎮 Gamepad   Back to menu Escape  • Tools used  Ubuntu OS  vim text editor (also gedit a bit)  meld visual diff/merge  GIMP image editor  TinyPNG image minifier  YUI Compressor JS/CSS compressor  Google closure compiler JS minifier  advzip (uses 7-Zip "
+ },
+ {
+  "slug": "scam-friends",
+  "title": "Scam With Your Friends",
+  "genre": "Simulation",
+  "players": "both",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "co-op",
+   "comedy",
+   "calls",
+   "multiplayer"
+  ],
+  "pitch": "Run a call centre with your friends.",
+  "description": "A co-op game about a scam call centre, with AI callers on the other end of the line. Pick a script, work the phones and split the takings.",
+  "pageTitle": "Scam With Your Friends — Web | Online Co-op AI Call Center Party Game",
+  "metaDesc": "Online co-op browser job simulator and dark comedy party game. Run a fictional call center with friends: answer AI callers, use voice chat, manage time, hit the daily quota and survive the performance review. Unofficial fan project.",
+  "readme": "• Scam With Your Friends — Web •  Run a scam call center with your friends. Use increasingly ridiculous schemes to trick AI callers out of their life savings. Hit your daily quota, cause chaos around the office, and survive a brutal performance review from your rageaholic boss. •  Original game description · Steam  • Scam With Your Friends Web is an open-source, unofficial browser remake inspired by Scam With Your Friends. Play a co-op AI call center game with a 3D office, fictional callers, voice chat and daily quotas. Built with React, Three.js and Cloudflare Workers; run it locally or self-host it. •  Is \"Scam With Your Friends\" out yet? Release date & playtest: the official game is by its original developers and is published on Steam — check the store page for the current release date, Early Access and playtest status, as dates may change. This repo is a free, unofficial fan-made bro"
+ },
+ {
+  "slug": "sciara-of-colors",
+  "title": "Sciara of Colors",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Sciara of Colors",
+  "description": "A js13kGames entry, Sciara of Colors. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "Sciara of Colors - js13kGames 2013",
+  "metaDesc": "Sciara of Colors-  A space and colourful puzzle game",
+  "readme": "SCIARA OF COLORS • Sciara of Colors is a frenetic mobile Puzzle Game. Tap on the moving coloured squares of the same colour specified on the left of the screen. Every time you destroy a correct coloured square the timer will be incremented; otherwise you loose preciuos time! And pay attenction, because every square that go off the screen the timer will be decreased! Good luck, and be faster, before the timer is done, or you loose the game! • The game was designed to work on mobile phone; works best on tablet like iPad. • TL;DR; \"Sciara di fuoco\" is an italian (sicilian) locution to point the famous magma's flow in the beautiful island of Stromboli. • AUTHOR Gabriele D'Arrigo - @acirdesign - acirdesign.com •"
+ },
+ {
+  "slug": "scrap-arena",
+  "title": "scrap arena",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Play scrap arena in your browser, straight from its open-source repository.",
+  "description": "Play scrap arena in your browser, straight from its open-source repository.. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "SCRAP ARENA: THE FRACTURE",
+  "metaDesc": "",
+  "readme": "🎮 SCRAP ARENA: THE FRACTURE •  🏆 Gamedev.js Jam 2026 — Theme: ⚙️ MACHINES — Built with Phaser 3 + TypeScript  •   • --- • 🎮 About the Game •  SCRAP ARENA: THE FRACTURE is an intense top-down arena shooter where you battle endless waves of killer machines across a corrupted laboratory complex. Explore 9 interconnected rooms , master adaptive AI enemies, defeat the multi-phase boss , and unlock powerful upgrades to survive the onslaught! • --- • ✨ Key Features •  Feature Description   --------- -------------   🏭 9-Room Lab Hub, Bio Lab, Armory, Data Lab, Reactor Core, Quarantine, Cmd Center, Supply Depot, Vault   🧠 Adaptive AI Predictive targeting (150ms sampling), flanking behaviors, lead-shot mechanics   ⚡ Boss Battle Multi-phase Reactor Man boss with dynamic attack patterns   🛒 Upgrade Shop Speed, Damage, HP, Fire Rate, Projectile Speed, Pickup Range   🎵 Original Soundtrack Custo"
+ },
+ {
+  "slug": "scriptfox13k",
+  "title": "Scriptfox13k",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Scriptfox13k",
+  "description": "A js13kGames entry, Scriptfox13k. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "ScriptFox13k - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "ScriptFox13k • A Starfox-inspired space shooter made for the 2021 JS13k Games competition. • How To Play • - Move your ship with WASD. - Rotate left/right with QE. - Fire with Spacebar. - Pause with P. • Try to get a high score! • Credit • This game wouldn't have been possible without the following excellent guides/resources/software: • David Rousset's guide to 3D software engines Maxime Euziere's WebGL guide  Chinedu Francis Nwafili's guide to WebGL shadow mapping  Soundbox for generating audio/music • License • MIT licensed"
+ },
+ {
+  "slug": "shapewars",
+  "title": "Shapewars",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Shapewars — a js13kGames 2015 game by @ajakubo1",
+  "description": "Shapewars — a js13kGames 2015 game by @ajakubo1. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "Shapewars - js13kGames 2015",
+  "metaDesc": "",
+  "readme": "shapewars • Shapewars is a HTML5 game for http://js13kgames.com/ competition. • Welcome to Flatland, a world in peril and war. A world of changes. Be the conqueror. The leader. The warchief. Order brave Shapes to victory, or embrace cold grip of dissemination. Lines to lines, corners to corners. • Mechanics explanation: • When you start a game, the screen will be centered on your little Flatland kingdom. You can move through Flatlands by click & drag/touch & drag/wasd/arrow keys. Attack neighbour squares by clicking them. Every click is an order to attack for nearest Shapes in region. • Every flatland region has a maximum amount of Shapes it can hold (white boxes). Take that into consideration when you conquer additional lands. One shape is generated every couple of seconds when a region is at peace. • Every Shape has a health indicator (white little squares above the Shape). It does not"
+ },
+ {
+  "slug": "shutdown",
+  "title": "Shutdown",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Shutdown — a js13kGames 2018 game by @goldins",
+  "description": "Shutdown — a js13kGames 2018 game by @goldins. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Shutdown - js13kGames 2018",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "skifree-js",
+  "title": "skifree.js",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free browser game: skifree.js",
+  "description": "A free browser game: skifree.js. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Skifree.js",
+  "metaDesc": "A JavaScript port of Chris Pirih",
+  "readme": ""
+ },
+ {
+  "slug": "snake-vs-invaders",
+  "title": "Snake vs Invaders",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Snake vs Invaders",
+  "description": "A js13kGames entry, Snake vs Invaders. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Snake vs Invaders - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Snake-vs-invaders A game for js13kgames."
+ },
+ {
+  "slug": "socom-legacy",
+  "title": "SOCOM Legacy",
+  "genre": "Action",
+  "players": "both",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "shooter",
+   "tactical",
+   "third-person",
+   "classic"
+  ],
+  "pitch": "Play SOCOM II matches in the browser with your own game files.",
+  "description": "SOCOM II rebuilt for the browser, using assets from a copy of the original game disc.",
+  "pageTitle": "SOCOM II Legacy Launcher",
+  "metaDesc": "",
+  "readme": "•                 •    Quickstart ·  Current focus ·  Calling for owners &amp; contributors ·  How it fits together ·  Community Forks ·  Modding wiki ( modding.socomlegacy.com , being set up) ·  Discord    • --- • An open-source, faithful re-implementation of SOCOM II U.S. Navy SEALs, rebuilt in TypeScript and three.js to run in your browser. Our focus is multiplayer: the online game SOCOM II was built around, from the briefing rooms to the last round, played on SOCOM Legacy's own servers and the community's hosts. • SOCOM Legacy is a community project, built by a growing team of passionate SOCOM fans. It is not an emulator and contains no game data: you bring your own disc, and the page reads it. •  The original is the specification. The game itself is rebuilt one to one: its values are read from the disc  and the game's code, not tuned by feel, and anything not yet read is a named pla"
+ },
+ {
+  "slug": "space-garden",
+  "title": "Space Garden",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Space Garden",
+  "description": "A js13kGames entry, Space Garden. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Space Garden - js13kGames 2021",
+  "metaDesc": "",
+  "readme": "JS13K 2021 Untitled Space Game • Built using @herebefrogs gamejam boilerplate for build automation. • https://github.com/herebefrogs/gamejam-boilerplate • Getting Started --------------- •   • Special Thanks -------------- - Eoin McGrath for his original build script - Peters and flo- for their pixel font from Glitch Hunter - Ryan Malm for sharing his Twitter message code - Maxime Euziere for his switch/case approach to handling game screens in update/render/input handlers - Florent Cailhol for suggesting Terser in place of UglifyJS"
+ },
+ {
+  "slug": "space-shooter-c",
+  "title": "Space Shooter C",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A free browser game: Space Shooter C",
+  "description": "A free browser game: Space Shooter C. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "space-shooter.c",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "spacepi",
+  "title": "Spacepi",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, Spacepi",
+  "description": "A js13kGames entry, Spacepi. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "SpacePi - js13kGames 2012",
+  "metaDesc": "",
+  "readme": "SpacePi js13k  Created by Jack Rugile for js13kGames  • SpacePi is a mouse accuracy/agility game revolving around the defense of 13 bases in the most desolate regions of space. •  Objective: Create lines to defend against enemy lines. Protect your base until it has grown to its target radius. Collect coins to purchase upgrades. Collect powerups to gain benefits. •  Recommended Browsers: Chrome, Firefox, Opera •  Play SpacePi: http://js13kgames.com/entries/spacepi/"
+ },
+ {
+  "slug": "spaceships",
+  "title": "Spaceships",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "SPACESHIPS! — a js13kGames 2014 game by @SomeKittens.…",
+  "description": "SPACESHIPS! — a js13kGames 2014 game by @SomeKittens.…. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "SPACESHIPS! - js13kGames 2014",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "spectral-horn",
+  "title": "Spectral Horn",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Spectral Horn — a js13kGames 2026 game by @ingSlonik",
+  "description": "Spectral Horn — a js13kGames 2026 game by @ingSlonik. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Spectral Horn - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "✨ Spectral Horn 🦄🔬  When theoretical optics, procedural rendering, crystal unicorns, and an unforgiving 13-kilobyte limit collide.  •    -brightgreen.svg?style=flat-square)       • --- • 🧐 What's the Big Idea? • In 1666, Sir Isaac Newton stuck a glass prism into a sunbeam and discovered that white light is secretly a chaotic party of rainbow colors combined.  • Naturally, we asked the only logical follow-up question of modern science: What if, instead of a prism, we used a unicorn horn?  •  Spectral Horn is a 2D optical physics puzzle game handcrafted for the js13kGames competition. No bloated game engines, zero megabytes of textures, zero pre-recorded audio files, and strictly zero pre-rendered fakery. Every single ray of light—from Cauchy wavelength dispersion to Total Internal Reflection (TIR), Dove prism inversions, and spherical lens focusing—is computed analytically in real time"
+ },
+ {
+  "slug": "spinhook",
+  "title": "SpinHook",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "arcade",
+   "one-button",
+   "orbit",
+   "casual"
+  ],
+  "pitch": "Swing a hook round a circle and stay in orbit.",
+  "description": "A hyper-casual arcade game about orbiting a spinning hook, made with Phaser.",
+  "pageTitle": "SpinHook: A Hyper-Casual Orbit Arcade Game",
+  "metaDesc": "SpinHook is a fast-paced hyper-casual orbit arcade game where you launch, swing, and hook between rotating orbits to survive, earn points, and beat your personal best.",
+  "readme": "🎮 SpinHook: A Hyper-Casual Orbit Arcade Game            • Overview •  SpinHook is a fast-paced hyper-casual arcade game built with Phaser 3. • Launch from one rotating orbit to another with perfect timing. Each successful hook increases your score while the game gradually becomes more challenging. • Easy to learn but difficult to master, SpinHook rewards precision, rhythm, and quick decision-making. • 🌐 Live Game: https://spinhook.ir •      Code Quality          • Features • - Endless arcade gameplay - One-touch controls - Procedurally generated orbit layouts - Increasing difficulty - Mobile and desktop support - Leaderboard - Smooth camera movement - Neon-inspired visuals - Built with Phaser 3 • How to Play • 1. Press Play . 2. Your hook rotates around the current orbit. 3. Click or tap to launch. 4. Reach the next rotating orbit. 5. Continue hooking from orbit to orbit. 6. Missing th"
+ },
+ {
+  "slug": "splat-walkthrough",
+  "title": "Splat Walkthrough",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Apache-2.0",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Direct your gaussian splat into a completely controllable video",
+  "description": "Direct your gaussian splat into a completely controllable video. Open source under Apache-2.0, with a browser build from its own repository.",
+  "pageTitle": "- YouTube",
+  "metaDesc": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+  "readme": "splat-walkthrough • A skill for AI coding agents that turns a Gaussian splat scan of a real place into a video that looks like someone walked through it holding a phone. • It is free and open source (Apache 2.0). •           •  Watch the video: how it works and what it makes •  A walk down a street A walk through an abandoned building   --- ---    • What it can make • Every picture here was rendered from a splat scan by this skill. None of it is filmed video. •  Effect: day falls to night and a sign lights up Effect: the steel dissolves to dust and re-forms   --- ---    •  The phone camera: focus and depth of field  •   • The walk is rendered through a simulated phone camera. It focuses on what the walker looks at, so as the camera comes up to the table the dessert turns sharp and the kitchen behind it goes soft. You can ask for a stronger or weaker blur, or none. •  Graphics placed insi"
+ },
+ {
+  "slug": "star-hopper-glitch-jump",
+  "title": "Star Hopper Glitch Jump",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Star Hopper: Glitch Jump — a js13kGames 2016 game by @Lukenickerson",
+  "description": "Star Hopper: Glitch Jump — a js13kGames 2016 game by @Lukenickerson. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "Star Hopper: Glitch Jump - js13kGames 2016",
+  "metaDesc": "",
+  "readme": "Star Hopper: Glitch Jump Space exploration game made for js13k competition over the course of about 3 days • Description: A space exploration game featuring physics-based starship piloting across dozens of systems. Land on planets, mine fuel, jump to the next system, avoid flying into the sun, and try to make it make it \"home\". • Current Features •  Simple space flight  Physics  Planetary Mining  System-to-system jumping  ...and more • Version 1.0 Submission for js13k 2016 •  JS13k Rules: Make a game with a package size less than 13k  See all the entries for the competition at http://2016.js13kgames.com/ • Size:  Source: 42.4 KB (52.0 KB on disk)  Zipped source: 14.1 KB (16.0 KB on disk)  Minified and Zipped: 10.0 KB (12.0 KB on disk) • &copy; 2016, Code released under the MIT License"
+ },
+ {
+  "slug": "subsandpubs",
+  "title": "SubsAndPubs",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "Unlicense",
+  "tags": [
+   "godot-web-export",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Post Apocalypse Submarine Game That Answers Where All The Rum Has Gone",
+  "description": "Post Apocalypse Submarine Game That Answers Where All The Rum Has Gone. Open source under Unlicense, with a browser build from its own repository.",
+  "pageTitle": "NookNook's Subs & Pubs",
+  "metaDesc": "",
+  "readme": "NookNook's Subs & Pubs • A post-apocalyptic nuclear submarine pirate RPG built in Godot 4.7.2. • Premise • Nuclear war melted the ice caps and drowned the continents. You are a submarine pirate captain. Hunt ships and rival subs for gold, find islands with pubs to trade rum for gold, and spend gold on torpedoes, nuke missiles, upgrades, and a parrot that helps you find more pubs. Beware trap islands — pirate coves where you must fight. • Run • - Open project.godot in Godot 4.7.2, or run make run . - LSP: make lsp (starts Godot LSP on port 6005). • Tests •   • Web export •   • License • Public domain (Unlicense)."
+ },
+ {
+  "slug": "tennis",
+  "title": "tennis",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "Brick breaker like game",
+  "description": "Brick breaker like game. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "Bounce House",
+  "metaDesc": "",
+  "readme": "A remake of an old game for Ludum Dare. Original version can be played here • Decided to try and recreate it with phaser, still a work in progress. Try it out here •   • Building & Running •"
+ },
+ {
+  "slug": "th08-web",
+  "title": "Touhou 8 in the Browser",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "bullet-hell",
+   "danmaku",
+   "shooter",
+   "wasm"
+  ],
+  "pitch": "Dodge bullet patterns through an endless night of danmaku.",
+  "description": "A WebAssembly port of Touhou 8 that runs in one browser tab and reads your own game data files.",
+  "pageTitle": "TH08 Web — Imperishable Night",
+  "metaDesc": "",
+  "readme": "•  TH08 Web  •    One browser tab. Two legal DAT files. One endless night.    •    Touhou Eiyashou ~ Imperishable Night, source-built for the Web.    •    Enter the endless night   ·  Latest release   ·  How we brought TH08 to the Web   ·  Architecture and verification    •         •       • The false moon is up, the clock is moving, and Gensokyo has found one more window: your browser. •  TH08 Web brings the original Japanese TH08 version 1.00d across the browser boundary. The reconstructed C++ game code runs as WebAssembly; a small JavaScript layer handles browser file access, input, audio, saves, and the canvas. This is the game logic compiled for the Web, not a TypeScript remake or an executable running inside an emulator. •  [!IMPORTANT]  This project does not distribute th08.dat , thbgm.dat , th08.exe , or  extracted retail assets. You must provide the two DAT files from your own  "
+ },
+ {
+  "slug": "the-browsing-of-isaac",
+  "title": "The Browsing OF Isaac",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Binding of Isaac: Repentance+ recompiled to WebAssembly, playable in the browser",
+  "description": "The Binding of Isaac: Repentance+ recompiled to WebAssembly, playable in the browser. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "The Binding of Isaac: Repentance+ – unofficial browser port",
+  "metaDesc": "Play The Binding of Isaac: Repentance+ in a browser tab with nothing to install. An unofficial fan port with mods, gamepad support and touch controls.",
+  "readme": "•   •  The Binding of Isaac: Repentance+, playable in a browser tab.  •       •   •   • This is the real Repentance+ game code, recompiled from the Windows executable to WebAssembly. It's not a remake and not an emulator, so every item, synergy and bug works the way it does on PC. • It runs on desktop and on phones, keeps your saves in the browser, and can install mods from the game's own MODS menu. • On a phone •   • There are no extra buttons on screen; you play by touching the game. •    --- ---   Move, shoot Left thumb, right thumb   Active item, card or pill, bomb Tap it in the bar under the room   Swap items Tap the small second item   Drop a card or trinket Hold it   Map Tap the minimap, or hold it to peek   Pause The paper icon next to the map   Menus Tap a row to pick it, tap it again to choose it; swipe to scroll   Back The BACK note in the corner, or two fingers   Cutscenes Ta"
+ },
+ {
+  "slug": "the-fast-and-the-furious-unicorn-drift",
+  "title": "The Fast And The Furious Unicorn Drift",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "The Fast and the Furious: Unicorn Drift — a js13kGames 2026 game by @BenjaminWFox",
+  "description": "The Fast and the Furious: Unicorn Drift — a js13kGames 2026 game by @BenjaminWFox. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "The Fast and the Furious: Unicorn Drift - js13kGames 2026",
+  "metaDesc": "",
+  "readme": "UniCARn • A js13kGames 2026 time trial. Drive a unicorn-with-tires around a concave rainbow circuit, hop into a power-slide, and race the ghost of the world's best run. •   • Open http://localhost:5173/ •   • See SPEC.md and SIZE LOG.md. The original js13k-starter platformer is archived in src/ demo/ and is not part of the game."
+ },
+ {
+  "slug": "the-hallway",
+  "title": "The Hallway",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "idle",
+   "mowing",
+   "upgrades",
+   "godot"
+  ],
+  "pitch": "Mow the lawn, sell the clippings and buy a better mower.",
+  "description": "A small Godot game about mowing grass forever: sell clippings, upgrade the mower and repeat.",
+  "pageTitle": "THE HALLWAY",
+  "metaDesc": "",
+  "readme": "THE HALLWAY •  find the keycard. don't make a sound.  • a first-person, doors-inspired escape loop: one corridor, a row of doors, and a keycard that is never where you left it. the hallway remembers every run. clear a floor, get another one. •  status: early. the repo currently holds the playable v1 slice (the hallway floors + the old office as a classic mode), the godot base, and the SILLYSOFT asset formats + tooling. more floors are being built. • download •  the-silly-team.github.io/the-hallway ← the download page. click there to grab the windows build. •  direct link to releases — zips land here, no steam, no $100 fee, no launcher. just unzip and run. • the pitch • - walk the hallway, try the doors, find the keycard, reach the exit - the old office is still in there as a classic mode if you want the original loop - floors stack as you clear them — the hallway gets less friendly every"
+ },
+ {
+  "slug": "the-hidden-death",
+  "title": "The Hidden Death",
+  "genre": "Action",
+  "players": "single",
+  "year": 2026,
+  "licence": "MIT",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A js13kGames entry, The Hidden Death",
+  "description": "A js13kGames entry, The Hidden Death. Open source under MIT, with a browser build from its own repository.",
+  "pageTitle": "the-hidden-death - js13kGames 2022",
+  "metaDesc": "",
+  "readme": "js13k-2022 a entry for the js13k game competition in 2022"
+ }
+]

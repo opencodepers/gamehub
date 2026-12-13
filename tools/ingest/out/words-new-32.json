@@ -1,0 +1,139 @@
+[
+ {
+  "slug": "a-tourist-in-paris",
+  "pitch": "You have two minutes to find as many Paris monuments as you can before the tour bus leaves. Move with the keys or swipe, and watch the counter of stops.",
+  "tags": ["exploration", "city", "time-limit", "paris"],
+  "description": "A js13kGames 2017 entry by @herebefrogs on the theme Lost. A blocky map of Paris, a two-minute timer and a counter of the monuments you reached, with keys or a swipe as controls."
+ },
+ {
+  "slug": "alter",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "buoing-black-hole",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "dungeon-something",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "explorer-camp",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "fly-south",
+  "pitch": "Fly south as a goose and find the way with a map. The 2017 js13k entry is a first-person scene built with A-Frame, so it runs in the browser.",
+  "tags": ["first-person", "flight", "goose", "map"]
+ },
+ {
+  "slug": "gnomedom",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "gridgarden",
+  "pitch": "Water the carrots by writing CSS grid rules. Each level adds one more idea, and the plants only grow when the water lands where it should.",
+  "tags": ["css", "grid", "learning", "puzzle"],
+  "description": "A game for learning CSS grid layout, made by Thomas Park and translated into 30 languages or more. You write grid properties to water the carrots, and each level adds one more idea."
+ },
+ {
+  "slug": "ive-lost-my-parents",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "javascript-gobang",
+  "pitch": "Take turns placing stones on a board and be first to line up five in a row. Two browser builds of the same gobang game, one drawn by the DOM and one on canvas.",
+  "tags": ["gobang", "gomoku", "board", "two-player"],
+  "description": "A gobang game in plain JavaScript, in two builds: one draws the board with the DOM, the other on a canvas. You click to place a stone and the first line of five wins."
+ },
+ {
+  "slug": "just-go-straight",
+  "pitch": "Find the treasure by going straight down a jungle path, and the game bets you will turn. Each screen after you wander gives a better chance to reach the beach.",
+  "tags": ["jungle", "exploration", "treasure", "paths"],
+  "description": "A js13kGames 2017 entry by @Gimond. The treasure lies straight ahead, and the game is built on the bet that you will not walk there on the first try. Wander off and you are lost in the jungle, with each screen offering a new chance to reach the beach."
+ },
+ {
+  "slug": "lazer-car",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "legacy-of-space-travelers",
+  "pitch": "Pilot a spaceship home and land on other planets on the way to collect resources. It was built for the 2017 js13k competition, which set the theme Lost.",
+  "tags": ["space", "flight", "resources", "exploration"],
+  "description": "A js13kGames 2017 entry by Thiago Romão Barcala. You control a spaceship and must reach your home planet, landing on other planets along the way to collect resources."
+ },
+ {
+  "slug": "lil-square-of-eight",
+  "pitch": "Click the sides of a grid of squares and close the last line to claim one, which earns another turn. The most squares when the grid is full wins.",
+  "tags": ["dots-and-boxes", "two-player", "grid", "local"],
+  "description": "A two-player game in the dots and boxes family, in English and Portuguese. Each click takes a side of a square, closing the last side wins the square and another turn, and the most squares wins the game."
+ },
+ {
+  "slug": "lost-and-angry",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "lost-compass",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "lost-cruise",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "lost-in-obstacles",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "lost-in-the-maze",
+  "pitch": "Walk a first-person maze on a grid and find the way out. The 2017 js13k entry is an FPS built to fit in 13 kilobytes, and the walls are red.",
+  "tags": ["first-person", "maze", "grid", "exploration"],
+  "description": "A js13kGames 2017 entry by Joao B. Pereira. A first-person maze game on a grid, drawn in red and black and built to fit in 13 kilobytes."
+ },
+ {
+  "slug": "lost-soul",
+  "pitch": "No description from the author yet.",
+  "tags": []
+ },
+ {
+  "slug": "matchimalsfun",
+  "pitch": "Connect the top card of the deck to the cards already on the table, and pass when nothing fits. One to four players take turns until every card is placed.",
+  "tags": ["cards", "matching", "animals", "family"],
+  "description": "An animal matching card game built on the boardgame.io turn engine, inspired by a 1959 card game called Busy Bee. One to four players connect the top card of the deck to the table and pass when no card fits, until the deck runs out."
+ },
+ {
+  "slug": "phaser-cat",
+  "pitch": "Fly a cat fighter over a small arena, fire with the space bar and swap weapons with E. Hold fire to charge a fireball through three levels of power.",
+  "tags": ["shooter", "arcade", "cats", "phaser"],
+  "description": "A 2D top-down shooter for the browser, built on Phaser and its Box2D physics plugin. Arrow keys move, the space bar fires, E changes weapon, and holding fire charges a fireball in three steps."
+ },
+ {
+  "slug": "redrunner",
+  "pitch": "Run, jump and slide through hand-drawn ninja obstacle courses. The Unity platformer was made free and open source, and its full source is on GitHub.",
+  "tags": ["platformer", "ninja", "unity", "running"],
+  "description": "A side-scrolling platformer in Unity by Bayat Games, where a red ninja runs through hand-drawn obstacle courses. The game is free and open source, and the project files are on GitHub."
+ },
+ {
+  "slug": "river-raid-2k",
+  "pitch": "Fly a plane up a river, stay over the water and shoot what comes at you. A browser remake of the Atari River Raid, with a map that never ends.",
+  "tags": ["shooter", "retro", "remake", "river"],
+  "description": "A remake of the Atari classic River Raid by Joao Neto. The plane stays over the water, the banks and bridges are in the way, and the map is generated in an endless loop."
+ },
+ {
+  "slug": "shifted-dimensions",
+  "pitch": "Find lost energy stones in a weightless universe where they stay invisible. Hold the trigger to light one up and pull it in, but the light drains your energy.",
+  "tags": ["gravity", "exploration", "space", "energy"],
+  "description": "A js13kGames 2017 entry by @nylki. You drift in a weightless universe and must find the stones that give you energy. They are invisible until you hold the trigger to raise a magic light that pulls them closer, and the light spends the energy you are trying to save."
+ }
+]

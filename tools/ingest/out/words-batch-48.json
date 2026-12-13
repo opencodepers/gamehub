@@ -1,0 +1,628 @@
+[
+ {
+  "slug": "js13kgames2020winwin",
+  "title": "WinWin",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "small",
+   "minimal"
+  ],
+  "pitch": "A 2020 jam game where everybody can win.",
+  "description": "A js13kGames 2020 submission built to the thirteen kilobyte limit and played in the browser.",
+  "pageTitle": "Win Win - FoumartGames",
+  "metaDesc": "Minimalistic shoot&#039;em up.",
+  "readme": "JS.13kGames.2020 WinWin • In WinWin you control a spaceship and fight alien invaders. Each time you destroy an enemy you restore a deleted file from the hard drive. Some files from the game itself are missing too, so you have to search throughout the 12 stages to find the missing data. When you do so, a new spaceship will be unlocked, giving you the opportunity to try a new weapon. • Controls: [Arrow Keys] [A] [D] Movement; [Space] Shoot; [C] Toggle shooting • Shortcuts: [R] Reset game, [F] Fullscreen, [P][Esc] Pause • Inspired by Lose/Lose by Zach Gage - a game that randomly deletes files from your machine on every killed invader. • How to set up build on Windows: • Execute gulp install.bat  • Installs the following packages: gulp, gulp-minify, gulp-concat, gulp-htmlmin, gulp-html-replace, gulp-string-replace, gulp-clean-css, gulp-load-plugins, imagemin-webp, gulp-imagemin, gulp-zip, gu"
+ },
+ {
+  "slug": "magik-404",
+  "title": "magik-404",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "CC0-1.0",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "magik-404 is a 13 kB js13kGames 2020 entry by @ElementalSystems.",
+  "description": "A 13 kB js13kGames 2020 entry by @ElementalSystems. It opens on a menu; press the start control to play.",
+  "pageTitle": "Magik - 404 - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "MageDuel JS13k 2020 Project"
+ },
+ {
+  "slug": "marthasrescueshootergame",
+  "title": "Martha's Rescue",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "shooter",
+   "aircraft",
+   "arcade",
+   "rescue"
+  ],
+  "pitch": "Fly Martha's aircraft and shoot through enemy lines.",
+  "description": "A shooter featuring Martha, a battle aircraft pilot flying to rescue her father.",
+  "pageTitle": "Martha's Rescue",
+  "metaDesc": "",
+  "readme": "• Martha's Rescue - Shooter Game •   • First of all, you can find this project's requirements here. • Video Presentation • Kindly check the Game Design Document I made before starting out: GDD • In this project I: • - Used Javascript and Phaser 3 to implement a Shooter Game; - Used the following packages apart from the standard ones:  - phaser  - phaser3-rex-plugins  - webpack  - jest - Set up ESlint in the repository; - Created effective JavaScript code, that solved the problem; - Used Webpack; - Used ES6+; - Dealt with async code; - Tested the code using Jest; - Sent and received data from a back-end endpoint; - Used JSON format; - Deployed the app to Netlify; - Translated business requirements into software solutions; - Multitasked and effectively manage time and prioritization; - Used strong English verbal communication; - Used strong English written communication; - Communicated inf"
+ },
+ {
+  "slug": "nilo",
+  "title": "nilo",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "nilo is a 13 kB js13kGames 2020 entry by @rojen11.",
+  "description": "A 13 kB js13kGames 2020 entry by @rojen11. It opens on a menu; press the start control to play.",
+  "pageTitle": "NILO - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "JS13K-2020 • https://js13kgames.com/ •  Made with Ash Blue  •  Theme : 404 • In this game, the player find the web page. The player is in a virtual internet explorer which they can refresh to make certain platforms disappear for a short time in order to pass through them. Complete all levels in both chapters to finish the game! •  Controls  • Use ARROW KEYS or WASD or ZQSD to move Use SPACE BAR to refresh the page (or the refresh icon on the virtual browser) Use R to reset the level • Getting Started •   • Credits • - ZzFx by Frank Force"
+ },
+ {
+  "slug": "office-404",
+  "title": "office-404",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "office-404 is a 13 kB js13kGames 2020 entry by @tricsi.",
+  "description": "A 13 kB js13kGames 2020 entry by @tricsi. It opens on a menu; press the start control to play.",
+  "pageTitle": "OFFICE 404! - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "OFFICE 404! • Dear Office Manager! • You have 404 days to the next performance review. Keep the office clean and find place for the newcomers. The company counts on you. • Yours sincerely • The Boss • PS: No Pinata parties please! • Coil subscribers have golden logo and discount on every buy. • [[PLAY]](https://tricsi.github.io/office/build)"
+ },
+ {
+  "slug": "os13k",
+  "title": "os13k",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2020,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "os13k is a 13 kB js13kGames 2020 entry by @KilledByAPixel.",
+  "description": "A 13 kB js13kGames 2020 entry by @KilledByAPixel. It opens on a menu; press the start control to play.",
+  "pageTitle": "OS13k - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Welcome to OS13k! OS13k is a tiny operating system that fits in a 13 kb zip file. • It includes native support for Shadertoys, Dweets, ZzFX sounds, music, trophies, touch input, and much more. • Live Demo - JS13k Build - Discord • What is OS13k? - OS13k is a tiny web based pseudo OS and game engine designed for creative coding purposes - The core of OS13k is around 10k zipped including all the system apps - OS13k can connect with other JS13k games via local storage to add music and trophies - Users can extend OS13k by addinng their own programs and shaders • Features - ZzFX sound effects with support for sound seeds - ZzFXM music system, player, and visualizer - Trophy system and viewer - Centralized input system - Custom user programs - Dwitter, ShaderToy, and WebGL support - GUI with window manger, taskbar, tray and settings - Mobile/touch support • Programming Info - OS13k stores it's"
+ },
+ {
+  "slug": "pixel",
+  "title": "Pixel",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "maze",
+   "maker",
+   "pixel",
+   "puzzle"
+  ],
+  "pitch": "Draw your own maze and walk it as the little pixel.",
+  "description": "A maker-style puzzle game: build the maze around the pixel, then guide it to the exit.",
+  "pageTitle": "Pixel Maze",
+  "metaDesc": "Pixel Maze",
+  "readme": "Pixel Maze • My son is still into maze games nowadays (September 2020). So... As I needed to put WebAssembly and WebGL2 into practice, I decided to continue the game I created for him in 2019! Cucumbers must be collected in some levels because he enjoys a certain cucumber from a famous cartoon! By the way, he created Level 1 on his own 😁 • You can play the game online, or install an Android wrapper (just to keep the screen on even without touching it). • This project is licensed under the MIT License. • The game uses the physics engine Chipmunk2D, licensed under the MIT License, and also uses the font Press Start 2P, licensed under the SIL Open Font License. • In old browsers the game uses the es6-promise polyfill, licensed under the MIT License. • The game was tested in several different devices and browsers thanks to the infrastructure kindly provided, for free, by BrowserStack ❤"
+ },
+ {
+  "slug": "raccoon-transport-404",
+  "title": "raccoon-transport-404",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "raccoon-transport-404 is a 13 kB js13kGames 2020 entry by @gheja.",
+  "description": "A 13 kB js13kGames 2020 entry by @gheja. It opens on a menu; press the start control to play.",
+  "pageTitle": "Raccoon Transport 404 - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13k2020 • A js13kgames 2020 entry."
+ },
+ {
+  "slug": "react-snake-game",
+  "title": "Snake in React",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "snake",
+   "arcade",
+   "react",
+   "keyboard"
+  ],
+  "pitch": "Steer a growing snake to eat apples without biting yourself.",
+  "description": "Classic Snake built in React with keyboard and touch controls, a saved high score and a GitHub Pages build.",
+  "pageTitle": "React Snake Game | Browser Arcade",
+  "metaDesc": "A modern React Snake game with keyboard controls, score tracking, collision logic, responsive UI, and GitHub Pages deployment.",
+  "readme": "• React Snake Game • Classic Snake gameplay built with React, Vite, keyboard controls, touch buttons, persistent high score, and GitHub Pages deployment. •           •   • Gameplay • - Explicit ready, playing, paused, and game-over states. - Arrow-key movement with reverse-direction blocking. - Spacebar start/pause flow. - Direction buttons for touch devices. - Score, level, and high score stored in localStorage . - Food placement avoids the snake body. - The game pauses automatically when the tab is hidden. • Tech Stack •  Area Tools   ---------- ----------------------------------------------------   Framework React 19   Build tool Vite   Testing Vitest   Hosting GitHub Pages   Automation GitHub Actions  • Local Workflow •   • Open http://localhost:3000 . • Scripts • Scripts are defined in react-snake/package.json . •  Command Purpose   --------------- -------------------------   npm st"
+ },
+ {
+  "slug": "snake-monochrome",
+  "title": "404 Snake Monochrome",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "snake",
+   "monochrome",
+   "classic",
+   "js13k"
+  ],
+  "pitch": "Snake, in one colour, on one screen.",
+  "description": "A js13k 2020 entry that strips Snake down to a black and white grid. Eat, grow, do not turn into yourself.",
+  "pageTitle": "404 Snake Monochrome - js13kGames 2020",
+  "metaDesc": "Ssss snakes but why did it have to be snakes.",
+  "readme": "snake-monochrome Snake monochrome is a classic nokia snake game of a snake that feeds on dots to grow"
+ },
+ {
+  "slug": "star-race",
+  "title": "Star Race",
+  "genre": "Action",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "racing",
+   "space",
+   "html5",
+   "small"
+  ],
+  "pitch": "Race through space in a small HTML5 game.",
+  "description": "A small game built with HTML, CSS and JavaScript, with the source on GitHub.",
+  "pageTitle": "Star Race",
+  "metaDesc": "Star Race. The Video Game. An game created using HTML5, CSS3 and JavaScript.",
+  "readme": "• Getting Started • Prerequisites • NodeJs is required. I used the package serve to run it in the browser through a node server. • Cloning the Repository •   • Installing •   •  and  •   •  or  •   • Open the game on localhost or your network address. • License • MIT License"
+ },
+ {
+  "slug": "teapot-not-found-poker",
+  "title": "teapot-not-found-poker",
+  "genre": "Board & Cards",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "teapot-not-found-poker is a 13 kB js13kGames 2020 entry by @serglider.",
+  "description": "A 13 kB js13kGames 2020 entry by @serglider. It opens on a menu; press the start control to play.",
+  "pageTitle": "Teapot Not Found Poker - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "Teapot Not Found Poker • The game is a variation of video poker, and an entry for the 2020 Js13kGames coding golf. The 2020 theme is \"404\". That's where it took its name and slightly tweaked rules.  • Gameplay • As the game related to 404 , it's quite logical 🙂 that pair of Fours or less don't count. Your initial balance is 411 , and you need to reach 418 and officially become a teapot. If you get down to 404 , your balance is not found and you lose. • Paytable - Fours or Better - 1 - Two Pair - 2 - Three of a Kind - 3 - Straight - 4 - Flush - 6 - Full House - 9 - Four of a Kind - 12 - Straight Flush - immediate win - Royal Flush - immediate win • Controls - select a card to draw - click/tap the card or press 1 to 5 - place a bet or confirm selection - click/tap the button or press your space bar - toggle the help panel - desktop: press ESC, mobile: long press - restart the game - click"
+ },
+ {
+  "slug": "universe-not-found",
+  "title": "universe-not-found",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "2020",
+   "browser"
+  ],
+  "pitch": "universe-not-found is a 13 kB js13kGames 2020 entry by @camsjams.",
+  "description": "A 13 kB js13kGames 2020 entry by @camsjams. It opens on a menu; press the start control to play.",
+  "pageTitle": "Universe Not Found - js13kGames 2020",
+  "metaDesc": "",
+  "readme": "js13k game: Universe Not Found Universe Not Found: An HTML5 + Canvas Game for js13k 2020 • For the js13k game challenge as part of the 2020 competition. •   • Gameplay This game is a memory-game mixed with puzzle exploration game, where black holes transport your ship to new universes on a trek to find a place to call home. • Current Version v0.1.0 • Demo Link • Platforms / Technologies  [JavaScript] Primary language for this project 🚀  [Node.js] a JavaScript runtime built on Chrome's V8 JavaScript engine 🏎️  [TypeScript] to reduce the need for debugging or testing for a game challenge 💜  [ESLint] to maintain a consistent code style in JavaScript 🤝  [Canvas] to create a 2D context for the game ⚡  [webpack] to help keep this project under the required 13kb 📦  [OscillatorNode] for fancy space music and sound effects 🎶 - via [TinyMusic] (Thanks to Kevin Ennis)"
+ },
+ {
+  "slug": "znax",
+  "title": "Znax",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2020,
+  "licence": "MIT",
+  "tags": [
+   "match",
+   "blocks",
+   "arcade",
+   "sdl"
+  ],
+  "pitch": "Clear matching blocks before the board closes in.",
+  "description": "Znax is a puzzle arcade game built on SDL2 and ported to the browser. Match blocks on the grid to clear them.",
+  "pageTitle": "Znax | Znax is a cross platform puzzle / arcade game using SDL2 libraries",
+  "metaDesc": "Znax is a cross platform puzzle / arcade game using SDL2 libraries",
+  "readme": "Znax   • Znax is a cross platform puzzle / arcade game using SDL2 libraries. It has skin support and can be played using a keyboard, mouse or touchscreen •   • Latest Release • Buy me a \"koffie\" if you feel like supporting  I do everything in my spare time for free, if you feel something aided you and you want to support me, you can always buy me a \"koffie\" as we say in dutch, no obligations whatsoever... •   • What is Znax • Znax is a remake of a game by Nick Kouvaris. It is a sort of puzzle / arcade game where you as the player need to select 4 blocks of the same color and form rectangles as big as you can. By doing this you will erase all blocks in this rectangle and they will be replaced by new blocks. You keep on doing this till the time runs out, and try to gain your highest score possible. There are two game modes, Relative timer and fixed Timer, in the first mode you'll also gain"
+ },
+ {
+  "slug": "back-in-black",
+  "title": "Back In Black",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Back in Black — a js13kGames 2019 game by @jameswilddev.",
+  "description": "Back In Black is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Back in Black - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "junk-kit  • This repository is intended to be a \"one-stop shop\" for building a subset of types of Js13kGames entries. It features: • - A \"watch\" pipeline including minification, zipping and size checking for  realtime feedback on how your changes affect artifact size. • - Game-specific and shared codebases combined during the build pipeline. • - Code generation from content, for better minification and build-time type  checks. • - Hot reload. • - Continuous integration. • See an example game! • Usage • First steps • - If you don't have a GitHub account, sign up for free. • - Fork this repository. This makes your own copy which you can edit to your  heart's content. To do this, click Fork in the top right corner of this  repository's page on GitHub. • - Update all the license link in this file to point to your fork (change  jameswilddev to your GitHub name). • Development • First time • -"
+ },
+ {
+  "slug": "baghchal",
+  "title": "Baghchal",
+  "genre": "Board & Cards",
+  "players": "both",
+  "year": 2019,
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "board",
+   "tigers",
+   "goats",
+   "ai",
+   "nepal"
+  ],
+  "pitch": "Move four tigers against twenty goats on a Nepali board.",
+  "description": "A browser version of Baghchal, the Nepali tiger-and-goat board game, with an AI opponent for either side.",
+  "pageTitle": "Bagh Chal",
+  "metaDesc": "",
+  "readme": "Bagchal: The Hunt for Goats ====== •         •  Bagh-Chal (बाघ चाल) is a traditional strategic board game that originated in Nepal. The name translates to \"Tiger's Move\" in Nepali. This asymmetric two-player game pits four tigers against twenty goats in a battle of wits and strategy. The game is also played in southern India as Aadu Puli Aatam (ஆடு புலி ஆட்டம்), typically on a different board layout, though the core rules remain identical. •   •                               • This project was initially built for Community Challenge hackathon by Facebook Developers Community and submitted as a baghchal-nepali-board-game. • 🎯 Game Concept • - Tigers (बाघ) : Hunt the goats by jumping over them (similar to checkers) - Goats (बाख्रा) : Block the tigers' movements and trap them - Asymmetric gameplay : Different win conditions for each side - Strategic depth : Simple rules but complex tactica"
+ },
+ {
+  "slug": "bring-the-number-back",
+  "title": "Bring The Number Back",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Bring The Number Back — a js13kGames 2019 game by @serglider.",
+  "description": "Bring The Number Back is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Bring The Number Back - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Bring The Number Back! • The game is yet another implementation of the good old Bulls'&'Cows. The challenge though is that it's an entry for the 2019 Js13kGames coding competition and hence has to be under 13 kb.   Gameplay   You and Robot make a four-digit number with no digit duplication. Then you both score the opponent's guess and try to guess the opponent's number in turns. • The score here is a two-digit number with the first digit representing a total of guessed digits and the second one representing a number of the guessed digits in the right positions. • The applied algorithm is proven to get your number in seven steps or less. So, good luck! • Installation • 1. Clone the repo 2.  3.  4. Enjoy • Credits • The ambient background animation - https://github.com/crnacura/AmbientCanvasBackgrounds • License • The MIT License (MIT) • Copyright (c) 2019 Sergey Chernykh"
+ },
+ {
+  "slug": "byte-rider",
+  "title": "Byte Rider",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Byte Rider — a js13kGames 2019 game by @onefrankguy.",
+  "description": "Byte Rider is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Byte Rider - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "Byte Rider # •  \"What do you call an eight bit jockey? ... A byte rider.\" • Byte Rider is a two player card game, you against an AI. On your turn you may take one action... • 1. Draw a card and add it to your hand. 2. Play a point card and score its value. 3. Discard a point card to trigger an effect. 4. Play a non-point card to trigger a permanent effect. 5. Play a point card on an equal or lower value point card. Discard both cards. • ...then it's the AI's turn. The first to reach 21 points wins. • Byte Rider was built for [js13kGames 2019][js13k]. • Inspiration ## • Byte Rider is a digital version of [Cuttle][], a combat card game from the 1970s. I started with a set of [rule revisiosns][bgg] by Brian Wirsing, and tweaked them until I had something that worked for touch screens and AI. • Graphics ## • The background graphic and logo design are from [Playing w/ Retro Typography][mk] by"
+ },
+ {
+  "slug": "comeback",
+  "title": "Comeback",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Comeback — a js13kGames 2019 game by @acamara.",
+  "description": "Comeback is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Comeback - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "comeback game"
+ },
+ {
+  "slug": "electro",
+  "title": "Electro",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Electro — a js13kGames 2019 game by @jonathan-vallet.",
+  "description": "Electro is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Electro - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "JS13K 2019 • This repository allow you to quick start your JS13K project to develop, compile, minify and zip you JS13K project. • Uses adfab-gulp-boilerplate to compile sass or less, concat you JS, minify your assets...with additional tasks to zip and improve minification • You can play the game here thanks to the GitHub Pages. • Installing • Run npm install in the project directory to install all needed packages. • Compile game •  gulp to compile your files • Project will be generated in /www folder. • Generate final game • run gulp --production && gulp zip  • Your game.zip file will be generated in /dist folder. • TODO list • Gameplay •  Add monetisation  Add customize game options (speed, ghost on/off, grid size...) for accessibility  Improve randomization (increase chances if player has a line almost completed) • UI •  Improve resize, add mobile support and orientation detection • \"J"
+ },
+ {
+  "slug": "harmonist",
+  "title": "Harmonist",
+  "genre": "RPG",
+  "players": "single",
+  "year": 2019,
+  "licence": "ISC",
+  "tags": [
+   "browser",
+   "open source",
+   "arcade"
+  ],
+  "pitch": "Sneak through dungeons in a stealth roguelike.",
+  "description": "Harmonist: Dayoriah Clan Infiltration is a stealth roguelike game.",
+  "pageTitle": "Harmonist: Dayoriah Clan Infiltration",
+  "metaDesc": "",
+  "readme": "Migrated to https://codeberg.org/anaseto/gofrundis  • Harmonist: Dayoriah Clan Infiltration ------------------------------------- • Harmonist is a stealth coffee-break roguelike game. The game has a heavy focus on tactical positioning, light and noise mechanisms, making use of various terrain types and cones of view for monsters. Aiming for a replayable streamlined experience, the game avoids complex inventory management and character building, relying on items and player adaptability for character progression. •  Your friend Shaedra got captured by nasty people from the Dayoriah Clan while she was trying to retrieve a powerful magara artifact that was stolen from the great magara-specialist Marevor Helith.  •  As a gawalt monkey, you don't understand much why people complicate so much their lives caring about artifacts and the like, but one thing is clear: you have to rescue your friend"
+ },
+ {
+  "slug": "hero-academy",
+  "title": "Action Hero Academy",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "shooting",
+   "score attack",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "A shooting range with a score to beat.",
+  "description": "A js13k 2019 entry about hitting targets under time pressure. Aim, reload and keep the combo alive.",
+  "pageTitle": "Action Hero Academy Shooting Range - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "VR Backwards Shooting Range •  js13k 2019 entry • Thank You • - js13k, of course - Mozilla's AFrame - Three.js for your tutorials - Boris Smus for WebAudioAPI.com which provided the gun sound effect in the game - The Villanova Commons TechZone for letting me borrow their Oculus Quest... a lot... - and my wife for getting me a DK1 all those years ago 💜. • Plan • 1. Finish before deadline 1. Release and tag submitted version 1. Expand documentation • Premise • Coming soon • TIL • WebVR on Oculus Quest • 1. Install Firefox Reality 1. Go to URL 1. Bookmark • To refresh page from fullscreen (annoying) • 1. Oculus Home 1. Resume Firefox 1. Hit refresh 1. Return to fullscreen • Oculus Quest Debugging • I couldn't find any official way to get debugging info from the Oculus Quest since it only connects over Wi-Fi (if at all) and the SteamVR logs don't pick up anything. • So I dropped a text elem"
+ },
+ {
+  "slug": "jewelsback",
+  "title": "Jewelsback",
+  "genre": "Platformer",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "climbing",
+   "jewels",
+   "arcade",
+   "js13k"
+  ],
+  "pitch": "Climb back up a collapsing jewel mine.",
+  "description": "A js13k 2019 entry about going back the way you came. Grab what you can while the route closes above you.",
+  "pageTitle": "Jewelsback",
+  "metaDesc": "",
+  "readme": "• Jewelsback •  A match-3 inspired game created for the js13kGames 2019 competition. • Yes, falling jewels are back... Again. • Play now   Competition entry • How to play •  Didn't you played a match-3 game? Where did you lived until today? 🤣 • You just need to click and drag jewels (or touch in case of mobile devices) to create horizontally or vertically matches of the same shape. The game has 13 levels and the win is achieved when reaching score 13000 . • Versions • The live version served here at Github Pages is improved with some webp images and some mp3 and ogg sounds, all retrieved from opengameart.org. • Since the competition rules consider external assets as part of the 13KB limit, the competition version wiped them out. If you're puritane about the size limit, play the competition version. • Technologies • The game was created with open Web technologies in mind for the distribu"
+ },
+ {
+  "slug": "ordinary-puzzles-app",
+  "title": "Ordinary Puzzles",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "logic",
+   "puzzle",
+   "mobile",
+   "minimal"
+  ],
+  "pitch": "Solve small logic puzzles on phone or web.",
+  "description": "A puzzle game built with React Native that runs on mobile and in the browser.",
+  "pageTitle": "Ordinary Puzzles | Free minimalistic puzzle game",
+  "metaDesc": "Ordinary Puzzles: a free and open-source minimalistic puzzle game",
+  "readme": "Ordinary Puzzles: A minimalistic puzzle game built with React-Native.                          •       •                 • Overview • Ordinary Puzzles is a minimalistic puzzle game build with React Native, React Native for Web, TypeScript and MobX.  Ordinary Puzzles is free, has no ads, and no in-app purchases.  You can download it on the Google Play Store, on the Apple App Store, or play it directly on the web as a Progressive Web App. • Some Background • Ordinary Puzzles is a game inspired by Juho Snellman's Linjat.  I discovered Linjat a while ago on Hacker News. I liked the concept of its Picross-like puzzles, so after a quick chat with Juho I decided to port it to a mobile game. • The font used across the entire app is Averta, by Kostas Bartsokas. • Contributing • See CONTRIBUTING.md.  Pull requests are welcome. File an issue for ideas, conversation or feedback."
+ },
+ {
+  "slug": "qualitycampusthegame",
+  "title": "Quality Campus",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "campus",
+   "building",
+   "management",
+   "chinese"
+  ],
+  "pitch": "Build a campus and turn it into a top university.",
+  "description": "A browser management game about building a campus and growing it into a top university. Made in Chinese.",
+  "pageTitle": "Cocos Creator | QualityCampusSimulator",
+  "metaDesc": "",
+  "readme": "Quality Campus Simulator •   • Game Introduction • 《品质校园模拟器》是一个极简的策略类模拟游戏，你的任务是规划一所中国大学的建设与发展，规划学校政策，建设品质校园，力争为师生打造能够高效学习与科研的环境，为世界一流大学的建设添砖加瓦！你的合理建设能使得师生全身心投入学习与科研，国际排名不断上升，最终成为世界一流大学！不过，如果你的建设有问题的话，会发生什么就不得而知了... • Play this Game • 1. Web Mobile 2. Web Desktop • Development Environment • Cocos Creator 2.1.3 • The project uses npm for package management, ESLint for linting JavaScript code, and mocha for unit testing. To install all the dependencies •   • To run linting and unit testing, use •   • Game Design Overview • See GameDesignDocument.md. • Contributing • See CONTRIBUTING.md. • Screenshots •           •"
+ },
+ {
+  "slug": "round-robin",
+  "title": "Round Robin",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Round Robin — a js13kGames 2019 game by @JackOatley & @scorp200.",
+  "description": "Round Robin is an action entry from js13kGames 2019. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Round Robin - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "JS13K2019 • Running: Running from source is as simple as spinning up a webserver with the index.html at the root. Easiest way would be with NPM, go to the project /src directory and run \"http-server\" then go to the given port on localhost in your browser. • Building: To build a final index.html. You need to have a version of Google Closure Compiler (The Java version), and NodeJS. Make sure the Compiler version written in the compile.js script is the same as the version you have. Then, while in the project directory, open a Terminal and run \"node compile.js\". Let it do it's magic, and viola, there will be a new index.html in the /bin folder. • Working Mockup:   • Summary: The basic game concept is a mix of Tiny Wings, Luftrausers and Robin Hood. The player plays as a robin (the bird) and must use the hills to propel themselves into the sky, where they can shoot arrows at enemy birds (like"
+ },
+ {
+  "slug": "sandspiel",
+  "title": "Sandspiel",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "falling sand",
+   "physics",
+   "toy",
+   "experiment"
+  ],
+  "pitch": "A falling-sand sandbox with fire and water.",
+  "description": "Paint elements onto a grid and watch them react: fire spreads, water flows, plants grow. A calm toy for people who like physics.",
+  "pageTitle": "sandspiel",
+  "metaDesc": "Sandspiel is a falling sand game that provides a relaxing and creative place to play with elements like sand, water, plant, and fire. Enjoy on your phone, tablet or computer, and share your creations with your friends!",
+  "readme": "• sandspiel • \"Imagine the cool phenomenon when the wind blows the falling leaves. This game simulates the phenomenon with powder (dots)!\" -DAN-BALL •   • This is a falling sand game built in rust (via wasm), webgl, and some JS glueing things together. • You can play online or read a longer post on the project • The goal was to produce an cellular automata environment that's interesting to play with and supports the sharing and forking of fun creations with other players. Ultimately, I want the platform to support editing and uploading of your own elements via a programmable cellular automata API. • 🛠️ Build: •   • a successor to my previous efforts in javascript and lua • Fluid simulation code adopted from https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"
+ },
+ {
+  "slug": "super-backpacking",
+  "title": "Super Backpacking Adventure",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "hiking",
+   "packing",
+   "puzzle",
+   "js13k"
+  ],
+  "pitch": "Pack the bag, then carry it up the mountain.",
+  "description": "A js13k 2019 entry about a hike with too much gear. Choose what goes in the backpack and what stays behind.",
+  "pageTitle": "Super Backpacking Adventure - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "js13k2019 js13k Game Jam 2019 entry by David Brad"
+ },
+ {
+  "slug": "tinydefence2",
+  "title": "Tinydefence2",
+  "genre": "Strategy",
+  "players": "single",
+  "year": 2019,
+  "licence": "GPL-3.0-only",
+  "tags": [
+   "jam",
+   "open source",
+   "browser"
+  ],
+  "pitch": "A simple TowerDefence clone which is playable in browser",
+  "description": "A simple TowerDefence clone which is playable in browser. Open source under GPL-3.0-only, with a browser build from its own repository.",
+  "pageTitle": "TinyDefence 2",
+  "metaDesc": "",
+  "readme": ""
+ },
+ {
+  "slug": "trapped",
+  "title": "Trapped",
+  "genre": "Puzzle",
+  "players": "single",
+  "year": 2019,
+  "licence": "MIT",
+  "tags": [
+   "escape",
+   "puzzle",
+   "short",
+   "indie"
+  ],
+  "pitch": "One room, one way out, a lot of tries.",
+  "description": "A small escape puzzle where the solution is in the room all along. Look closely, then try the obvious thing.",
+  "pageTitle": "",
+  "metaDesc": "",
+  "readme": "trapped • Created for the GitHub Game Off 2021. A survival game about a fly trying to survive after mysteriously being sucked into a phone. Tilt your phone to move the fly around to avoid colliding with the various shapes on screen. • This game features a minimalistic atmosphere and artwork, combined with originally composed/performed music. • Built using HTML, CSS, and JS on top of the p5.js framework, as well as some p5.js plugins."
+ },
+ {
+  "slug": "we-fight-back",
+  "title": "We Fight Back!",
+  "genre": "Action",
+  "players": "single",
+  "year": 2019,
+  "licence": "AGPL-3.0-only",
+  "tags": [
+   "js13k",
+   "arcade",
+   "tiny",
+   "jam"
+  ],
+  "pitch": "Fight back against the wave in a tiny jam game.",
+  "description": "A js13kGames 2019 entry about holding your ground. Small, fast and built in thirteen kilobytes.",
+  "pageTitle": "We fight back! - js13kGames 2019",
+  "metaDesc": "",
+  "readme": "An apocalyptic typing game created for JS13kGames 2019. Correctly typing the displayed words will fight off the monster invading your town. • Play here: https://jaller94.gitlab.io/we-fight-back/ • You can read my progress updates here. • How to play Giant monsters are roaming through the world, threatening your town and family. In this typing game, you're defending your city against a giant monster by typing the displayed story. • Select a level by pressing 1, 2 or 3. From now on type the highlighted words. Include spaces, full stops, exclamation marks and question marks. Finish the texts before the monster reaches your base! • On the success and failure screen, press space to return to the main menu. Pressing H on the failure screen will give you insights in how close you got to the goal (spoiler alert). • The extras for monetized subscribers are a mode where the texts of the story got "
+ },
+ {
+  "slug": "aerofoil",
+  "title": "Aerofoil",
+  "genre": "Simulation",
+  "players": "single",
+  "year": 2018,
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "flying",
+   "gliding",
+   "chill",
+   "3d"
+  ],
+  "pitch": "Fly a glider through floating islands.",
+  "description": "A relaxed flying game about catching thermals and gliding between ruins. Aerofoil was released as a js13k entry and later expanded into a larger browser build.",
+  "pageTitle": "Aerofoil by Gale Force Games",
+  "metaDesc": "",
+  "readme": "About Aerofoil • Aerofoil is a port of John Calhoun's Glider PRO, the classic paper airplane game for Apple Macintosh computers released in 1994. • The port features a 90's-style GUI, gamepad support, high-quality upscaling and color correction, a full port of the level editor, a set of import tools for unpacking and converting the vast majority of existing community content, and a new touchscreen interface for mobile devices. • To play: • Windows, macOS: Download from the Releases page, or from https://galeforcegames.itch.io/aerofoil • Browser (HTML5): Visit https://galeforcegames.itch.io/aerofoil • Android: Unfortunately, the Android version has been discontinued due to high maintenance requirements. The Google Play Store listing will be retired in August, 2025. You can try downloading an APK from the Releases page, but it may not work on newer devices."
+ },
+ {
+  "slug": "cat-out",
+  "title": "Cat Out",
+  "genre": "Action",
+  "players": "single",
+  "year": 2018,
+  "licence": "MIT",
+  "tags": [
+   "js13k",
+   "jam",
+   "browser",
+   "action"
+  ],
+  "pitch": "Keep the cat inside the room for as long as you can.",
+  "description": "Cat Out is an action entry from js13kGames 2018. It is built to fit in 13 kilobytes and runs in the browser.",
+  "pageTitle": "Cat Out! - js13kGames 2018",
+  "metaDesc": "",
+  "readme": "Cat Out! A modern Calico touch on the most played game in the world. • Tama, the Calico kitten is scared of too big cucumbers and yucky water but loves delicious fishy! • Help her avoid the scary things and Cat Out of here! • Originally created for the js13kGames competition in 2018 for the theme 'offline'. • Launch compo version • Launch dev version"
+ }
+]
