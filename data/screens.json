@@ -1082,7 +1082,7 @@
   {
     "slug": "apex-formula-2026",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "archaicquest",
@@ -1122,7 +1122,7 @@
   {
     "slug": "baghchal",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "bartender-en",
@@ -1147,7 +1147,7 @@
   {
     "slug": "beltz",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "bittrip-js13kgame",
@@ -1167,7 +1167,7 @@
   {
     "slug": "blockninja",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "boingkat",
@@ -1177,7 +1177,7 @@
   {
     "slug": "bomberman-js",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "brain-training-app",
@@ -1222,7 +1222,7 @@
   {
     "slug": "cadenza",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "cant-get-back",
@@ -1247,7 +1247,7 @@
   {
     "slug": "chime-valley",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "civic-nightmare",
@@ -1267,12 +1267,12 @@
   {
     "slug": "clash-of-space",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "classic-pool-game",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "claude-of-legends",
@@ -1296,8 +1296,8 @@
   },
   {
     "slug": "cosmic-dash-jam-2025",
-    "status": "menu",
-    "reason": "stays on a menu"
+    "status": "recaptured",
+    "reason": "play field after the menu pass"
   },
   {
     "slug": "cotfly",
@@ -1307,7 +1307,7 @@
   {
     "slug": "covid-fighters",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "cube-wars",
@@ -1321,8 +1321,8 @@
   },
   {
     "slug": "cuboidaldrift",
-    "status": "menu",
-    "reason": "stays on a menu"
+    "status": "recaptured",
+    "reason": "play field after the menu pass"
   },
   {
     "slug": "cut-the-string",
@@ -1337,7 +1337,7 @@
   {
     "slug": "death-hole",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "deep-space",
@@ -1487,7 +1487,7 @@
   {
     "slug": "geoguessr-clone",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "glob2",
@@ -1542,7 +1542,7 @@
   {
     "slug": "hero-academy",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "hexgl",
@@ -1552,7 +1552,7 @@
   {
     "slug": "hideandseek",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "horse-racing-game-javascript",
@@ -1567,7 +1567,7 @@
   {
     "slug": "html5platformer",
     "status": "menu",
-    "reason": "blocked by a consent wall"
+    "reason": "menuOnly"
   },
   {
     "slug": "hunt-shadow",
@@ -1607,7 +1607,7 @@
   {
     "slug": "jewelsback",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "js13k-13th-century",
@@ -1627,17 +1627,17 @@
   {
     "slug": "js13k-2023-13th-century",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "js13k-2024",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "js13k-glitch",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "js13k-space",
@@ -1732,12 +1732,12 @@
   {
     "slug": "littlejsworld",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "logicbot",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "lopda",
@@ -1752,22 +1752,22 @@
   {
     "slug": "lowrezjam2024motionparadox",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "maligna-kodera-classic",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "mari0",
-    "status": "menu",
-    "reason": "stays on a menu"
+    "status": "recaptured",
+    "reason": "play field after the menu pass"
   },
   {
     "slug": "marthasrescueshootergame",
     "status": "menu",
-    "reason": "stays on a menu"
+    "reason": "menuOnly"
   },
   {
     "slug": "matchimalsfun",
@@ -1776,8 +1776,8 @@
   },
   {
     "slug": "material-snake",
-    "status": "menu",
-    "reason": "stays on a menu"
+    "status": "recaptured",
+    "reason": "play field after the menu pass"
   },
   {
     "slug": "maxpayne-re",
@@ -1791,8 +1791,8 @@
   },
   {
     "slug": "medievalwar",
-    "status": "menu",
-    "reason": "stays on a menu"
+    "status": "recaptured",
+    "reason": "play field after the menu pass"
   },
   {
     "slug": "mega-man-battle-network-cyberworld-endless",
