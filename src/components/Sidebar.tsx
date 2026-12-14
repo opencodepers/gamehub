@@ -65,7 +65,7 @@ export function Sidebar({ route }: { route: Route }) {
       </nav>
 
       <div className="sidebar-foot">
-        <span className="sidebar-note">{meta.total.toLocaleString('en-GB')} open-source games.</span>
+        <span className="sidebar-note">{meta.total.toLocaleString('en-GB')} free browser games.</span>
         <a
           className="nav-link"
           href={href('/about')}
