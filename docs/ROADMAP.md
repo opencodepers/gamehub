@@ -16,6 +16,13 @@ itch.io and Archive pages take about 40 to 60 seconds each here, and the browser
 keeps about one page in two, so 60 games is a few hours of wall clock in one
 sitting.
 
+## Tick: the capture cap (1.11.0)
+
+A page now has 40 seconds. Past that it is closed, the browser is replaced and
+the row goes back in the queue once. Three hangs end the run and keep what is
+done. The queue file is written after every page, so a stopped run loses one
+page.
+
 ## Blocked: the browser on heavy pages
 
 The 729 GitHub rows that passed the gate still need a picture. Chromium dies on

@@ -5,6 +5,36 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.11.0] - 2026-12-14
+
+Six more games from the itch.io queue, and a capture that cannot hang for ever.
+The catalogue holds **2,251 games**, live at
+<https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.11.0-site.zip` and `gamehub-v1.11.0-catalogue.zip`.
+
+### Added
+
+- A hard cap of 40 seconds per page in the capture. Past that the page is
+  closed, the browser is replaced and the row goes back in the queue once; the
+  queue file is written after every page. Three hangs end the run, so one bad
+  page cannot cost a whole turn.
+- 6 games, all from the itch.io queue: 2 narrative games, 2 simulators and 2
+  arcade games.
+
+### Notes
+
+- Per source: **6 from itch.io**, 0 from the Internet Archive, 0 from the
+  sliced GitHub search, 0 from the js13kGames archive, 0 from the jam topics, 0
+  from the code search.
+- The target for this turn was 30 games and the turn reached 6. The capture ran
+  15 pages and hit the cap three times, which ended the run as the rule says.
+  85 itch.io candidates are still waiting in the queue, so the next turn starts
+  from a full queue and does no discovery.
+- The 10-minute drain at the start of the turn ran as before and kept what it
+  could.
+- Cards and play pages keep the framing rule from 1.10.0: picture, **Play on
+  <site>** in a new tab, and one line that says why.
+
 ## [1.10.0] - 2026-12-14
 
 The Internet Archive joins as the sixth source, itch.io goes deeper, and 18

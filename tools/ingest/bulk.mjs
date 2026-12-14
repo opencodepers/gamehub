@@ -1110,6 +1110,9 @@ async function gate() {
 // Step 3: capture. One browser, two pages, one page per game, closed at once.
 // ---------------------------------------------------------------------------
 
+// A page that has not drawn in forty seconds will not draw for a picture.
+const PAGE_CAP_MS = 40000;
+
 const CLICK_TEXT = [/play now/i, /start game/i, /^start$/i, /^play$/i, /^play now/i, /new game/i, /continue/i, /^begin$/i, /^enter$/i, /click to (play|start)/i, /^tap to (play|start)/i];
 const CONSENT_TEXT = [/accept/i, /agree/i, /got it/i, /allow all/i, /^ok$/i, /consent/i];
 
@@ -1238,6 +1241,9 @@ async function capture() {
       let browser = await startBrowser();
       let timeouts = 0;
       let deaths = 0;
+      // A page gets forty seconds. Past that the page is closed, the browser is
+      // replaced and the run carries on; three hangs end the run.
+      let hangs = 0;
       while (queue.length && (!target || kept < target) && !stopped) {
         if (deadline && Date.now() > deadline) {
           stopped = true;
@@ -1254,6 +1260,8 @@ async function capture() {
           }
         }
         let page;
+        let capped = false;
+        let watchdog;
         try {
           const slug = slugOf(row);
           if (usedSlugs.has(slug)) {
@@ -1262,6 +1270,11 @@ async function capture() {
           }
           page = await browser.newPage({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
           page.setDefaultTimeout(4000);
+          // The hard cap. Closing the page makes every pending call fail at once.
+          watchdog = setTimeout(() => {
+            capped = true;
+            void page?.close().catch(() => {});
+          }, PAGE_CAP_MS);
           // `commit` returns as soon as the response arrives; the game gets its
           // time to draw below, which is what matters for the picture.
           // The itch frame holds the game; the page around it holds the pitch.
@@ -1325,6 +1338,29 @@ async function capture() {
           kept += 1;
         } catch (error) {
           const message = String(error?.message ?? error);
+          if (capped) {
+            // A hung page is one page's fault, so the browser is replaced and
+            // the row goes back in the queue once.
+            hangs += 1;
+            console.log(`capture: page cap ${PAGE_CAP_MS / 1000}s reached (hang ${hangs}) at ${new Date().toISOString()}`);
+            await Promise.race([
+              browser?.close().catch(() => {}),
+              new Promise((resolve) => setTimeout(resolve, 8000)),
+            ]);
+            browser = await startBrowser();
+            progress.restarts += 1;
+            restarts += 1;
+            writeProgress();
+            const count = (tries.get(row.repo) ?? 0) + 1;
+            tries.set(row.repo, count);
+            if (count <= 2) queue.push(row);
+            else remember(row, 'reject', 'page hung twice');
+            if (hangs >= 3) {
+              stopped = true;
+              console.log(`capture: three hangs; stopping after ${done} pages, ${kept} kept`);
+            }
+            continue;
+          }
           const died = /browser has been closed|Target page, context or browser|browser\.newPage|Target crashed|Protocol error/i.test(message);
           const timedOut = /Timeout|timed out/i.test(message);
           if (died || timedOut) {
@@ -1360,6 +1396,7 @@ async function capture() {
             remember(row, 'reject', `page error ${message.slice(0, 40)}`);
           }
         } finally {
+          clearTimeout(watchdog);
           done += 1;
           // The page is closed as soon as the game is done with it.
           if (page) {

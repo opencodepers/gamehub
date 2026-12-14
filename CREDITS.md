@@ -5,7 +5,7 @@ The table lists each game with the licence recorded in `data/games.json` and its
 A game from itch.io is credited to the author named on its page, and itch.io hosts it and serves the build.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2245.
+Games: 2251.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -501,6 +501,7 @@ Games: 2245.
 | Courier for the King | MIT | [matthijsgroen/tekst-avontuur](https://github.com/matthijsgroen/tekst-avontuur) |
 | Covid Fighters | MIT | [sagnikghoshcr7/Covid-Fighters](https://github.com/sagnikghoshcr7/Covid-Fighters) |
 | Cozy Cat Sudoku | MIT | [MkThingsHQ/mkgame-sudoku](https://github.com/MkThingsHQ/mkgame-sudoku) |
+| Cozy Coco Catcher | free | [FeatureKreep on itch.io](https://featurekreep.itch.io/cozy-coco-catcher) |
 | crab escape | Unlicense | [Melchizedek6809/crab-escape](https://github.com/Melchizedek6809/crab-escape) |
 | Crabs in a Bucket | MIT | [sasoder/crabs-in-a-bucket](https://github.com/sasoder/crabs-in-a-bucket) |
 | Crack Attack Web | GPL-2.0-or-later | [mishan/crack-attack-web](https://github.com/mishan/crack-attack-web) |
@@ -587,6 +588,7 @@ Games: 2245.
 | Desk Defense | MIT | [Owlbay/desk-defense](https://github.com/Owlbay/desk-defense) |
 | Desrever | MIT | [js13kGames/desrever1](https://github.com/js13kGames/desrever1) |
 | Destiny Echo Web | AGPL-3.0-or-later | [KnowSky404/destiny-echo-web](https://github.com/KnowSky404/destiny-echo-web) |
+| Deus x Machina | free | [artchive on itch.io](https://artchive.itch.io/deus-x-machina) |
 | Dewdrop Farm | MIT | [js13kGames/dewdrop-farm](https://github.com/js13kGames/dewdrop-farm) |
 | DGS | MIT | [Dominux/DGS](https://github.com/Dominux/DGS) |
 | diablo-js | MIT | [mitallast/diablo-js.git](https://github.com/mitallast/diablo-js.git) |
@@ -730,6 +732,7 @@ Games: 2245.
 | Factorish | MIT | [msakuta/FactorishJS](https://github.com/msakuta/FactorishJS) |
 | Factors Game | MIT | [mnito/factors-game](https://github.com/mnito/factors-game) |
 | Factory Flow: First Shift | MIT | [sammarich/factory-flow-first-shift](https://github.com/sammarich/factory-flow-first-shift) |
+| Failed State | free | [VoltekPlay on itch.io](https://voltekplay.itch.io/failed-state) |
 | FALL BACK HERO | MIT | [tricsi/back](https://github.com/tricsi/back) |
 | Fall Down | GPL-3.0-only | [js13kGames/fall-down](https://github.com/js13kGames/fall-down) |
 | Fallen Memoir | MIT | [kraewon7422/fallen-memoir](https://github.com/kraewon7422/fallen-memoir) |
@@ -882,6 +885,7 @@ Games: 2245.
 | godot wild jam 29 | MIT | [Mateus-Carmo31/godot-wild-jam-29](https://github.com/Mateus-Carmo31/godot-wild-jam-29) |
 | Golf Solitaire | GPL-2.0-only | [milsaware/Javascript-Golf-Solitaire](https://github.com/milsaware/Javascript-Golf-Solitaire) |
 | goodbye, doggy | free | [Picogram on itch.io](https://picogram.itch.io/goodbye-doggy) |
+| Gourdlets | free | [aunty games on itch.io](https://aunty-games.itch.io/gourdlets) |
 | GrainEarsOpposite | GPL-3.0-only | [pavel-b-kr12/GrainEarsOpposite](https://github.com/pavel-b-kr12/GrainEarsOpposite) |
 | Grandma Gta | MIT | [andyhuo520/grandma-gta](https://github.com/andyhuo520/grandma-gta) |
 | Grav Bot | MIT | [dgoemans/js13k_2015](https://github.com/dgoemans/js13k_2015) |
@@ -1190,6 +1194,7 @@ Games: 2245.
 | Mavi | MIT | [eguneys/mavi-js2022](https://github.com/eguneys/mavi-js2022) |
 | Mawlight | Apache-2.0 | [js13kGames/mawlight](https://github.com/js13kGames/mawlight) |
 | Max Damage: Crisis Mode | ISC | [roblouie/max-damage-crisis-mode](https://github.com/roblouie/max-damage-crisis-mode) |
+| May I Take Your Order | free | [AlexisRoyce on itch.io](https://alexisroyce.itch.io/may-i-take-your-order) |
 | Maz | ISC | [madmaw/maz](https://github.com/madmaw/maz) |
 | Maze Runner | AGPL-3.0-only | [BharathKumarRavichandran/maze-runner](https://github.com/BharathKumarRavichandran/maze-runner) |
 | Mazebert Simulation | MIT | [casid/mazebert-simulation](https://github.com/casid/mazebert-simulation) |
@@ -1490,6 +1495,7 @@ Games: 2245.
 | Poopicorn | MIT | [js13kGames/poopicorn](https://github.com/js13kGames/poopicorn) |
 | Popnoid | GPL-3.0-only | [js13kGames/popnoid](https://github.com/js13kGames/popnoid) |
 | Population 404 | MIT | [js13kGames/population-404](https://github.com/js13kGames/population-404) |
+| Porcelain Heart | free | [cinnamew on itch.io](https://cinnamew.itch.io/porcelain-heart) |
 | PoryDrive 2.0 | MIT | [mrbid/PoryDrive-2.0](https://github.com/mrbid/PoryDrive-2.0) |
 | Potion Master | free | [ome6a1717 on itch.io](https://ome6a1717.itch.io/potion-master) |
 | Poust | ISC | [madmaw/LD33](https://github.com/madmaw/LD33) |
