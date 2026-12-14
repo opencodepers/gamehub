@@ -32,9 +32,11 @@ The pass tried the repository first: README images, the `screenshots`, `docs`,
 `assets` and `images` folders, and the page's social image. Every candidate had
 to be at least 640 px wide. Pictures were rejected when they showed a start
 screen, a menu, a logo, cover art, a sprite sheet, an editor, a store page or a
-nearly blank canvas, so the drawn tile stayed. Of the 572 left, 114 have an
-empty canvas, 24 never finish loading, 12 answer with a 429 error page, and the
-rest stay on a title, menu, instructions or store page.
+nearly blank canvas, so the drawn tile stayed. Of the 572 left, 114 show an
+empty canvas, 16 never finish loading, 6 sit behind a consent wall, 9 only link
+out to a store page, and the other 427 stay on a title, menu, instructions or
+another screen with no clear play frame. `review/no-picture.md` gives one reason
+per game, and `data/screens.json` records the same words.
 
 ## [1.2.0] - 2026-12-13
 
