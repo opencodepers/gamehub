@@ -1,6 +1,11 @@
 node_modules
 dist
 .review
+.scratch
+# the bulk cache grows with every batch and is rebuilt by a new run
+tools/ingest/out/bulk-cache.json
+tools/ingest/out/bulk-candidates.json
+tools/ingest/out/bulk-sheets/
 *.log
 .DS_Store
 gamehub-v*-site.zip

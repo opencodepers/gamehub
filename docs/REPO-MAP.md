@@ -6,11 +6,11 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 2,066 of them. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 2,087 of them. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
-| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,505 cards use one. |
-| Pipeline scratch files | `tools/ingest/out/` | `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
+| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,526 cards use one. |
+| Pipeline scratch files | `tools/ingest/out/` | `bulk-cache.json` (every repository the bulk pipeline has checked), `bulk-candidates.json`, `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
 | Release notes | `CHANGELOG.md` | Keep a Changelog format, one section per version. The release workflow copies the top section into the GitHub Release. |
@@ -24,6 +24,7 @@ Harvest: find candidate games and write `out/candidates-*.json`.
 
 | Script | What it does |
 | --- | --- |
+| `bulk.mjs` | The current machine: `harvest` asks the GitHub API over 40 topics and 30 keyword phrases, `gate` checks licence, demo URL and that the repository is a game, `capture` opens the play page in a browser and keeps a picture of the play field, `add` writes the entry. One cache, `out/bulk-cache.json`, so a later run only checks what is new. See [the pipeline](#the-bulk-pipeline). |
 | `harvest.mjs` | Reads GitHub search topics, writes `out/candidates.json`. No token needed. |
 | `harvest-repos.mjs` | Reads more GitHub topics plus two curated lists, keeps repos with a live web build. |
 | `harvest-topics.mjs` | Reads GitHub topics and keeps only repos whose live web build answers. |
@@ -102,9 +103,42 @@ Audit and prune: keep the catalogue honest.
 
 Support files: `README.md` (the pipeline in short), `fonts/` and `fonts.conf` (fonts for the review sheets), `out/` (scratch output, not committed except where noted).
 
+## The bulk pipeline
+
+`tools/ingest/bulk.mjs` is the machine that grows the catalogue. One run has
+four steps, each with its own file, so a stopped run keeps its work.
+
+| Step | Gate | Output |
+| --- | --- | --- |
+| `harvest` | none: it only collects | `out/bulk-candidates.json` and the cache: repo, stars, last push, licence, homepage, topics, description |
+| `gate` | a licence file with an SPDX id the catalogue records; a demo or Pages link in the README that answers 200 as HTML with a canvas or a game script; a repository that is a game, not an engine, tool, tutorial, asset pack or remake | the demo URL and the `embed` answer |
+| `capture` | one Chromium, two pages at a time, a page per game closed at once; a canvas of 320 by 240 or more, a frame that is not blank or flat, and a frame that changed after input | `public/shots/<slug>.webp`, 880 by 495 |
+| `add` | no duplicate slug, title, play URL or repository; a description of ten to twenty words from the repository | one row in `games.json`, `screens.json` (`ok`) and `frames.json` |
+
+```bash
+node tools/ingest/bulk.mjs harvest --pages=3
+node tools/ingest/bulk.mjs gate --limit=6000
+node tools/ingest/bulk.mjs capture --limit=1100
+node tools/ingest/bulk.mjs add --target=400 --dry
+node tools/ingest/bulk.mjs report
+```
+
+The browser needs the shared libraries the cloud VM leaves out. Unpack the
+Ubuntu 24.04 packages into a local prefix and set
+`LD_LIBRARY_PATH=/tmp/browserlibs/usr/lib/x86_64-linux-gnu` with
+`PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS=1`. `tools/ingest/README.md` has
+the short version.
+
+Every repository the pipeline has seen stays in `out/bulk-cache.json` with the
+answer of each step, so a second run costs only the new rows. A game that
+fails a gate is not added: the card keeps the Meridian cover and the catalogue
+counts stay honest.
+
 ## How one game gets to a card
 
-Take `08800-space-organizer`, a js13kGames entry.
+Take `08800-space-organizer`, a js13kGames entry. The bulk pipeline follows
+the same route, with `bulk.mjs harvest` and `bulk.mjs gate` in place of the
+older harvesters.
 
 1. **Source.** `harvest-js13k.mjs` reads the archive and writes the entry into `tools/ingest/out/candidates-js13k-archive.json`, with the jam's own description.
 2. **Check.** `verify-fresh.mjs` fetches the play page and writes a row into `out/fresh-verified.jsonl`: status, final URL, whether the page holds a canvas or a script, and the meta description.

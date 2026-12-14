@@ -5,6 +5,48 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2026-12-14
+
+A new machine for growing the catalogue, and the first batch it found. The
+catalogue holds **2,087 games**, live at <https://opencodepers.github.io/gamehub/>.
+The release comes with `gamehub-v1.5.0-site.zip` for the built site and
+`gamehub-v1.5.0-catalogue.zip` for the data only.
+
+### Added
+
+- `tools/ingest/bulk.mjs`, a repeatable pipeline with four steps: `harvest`
+  asks the GitHub API over 55 topics and 80 keyword phrases, `gate` checks the
+  licence, the demo link and the repository without a browser, `capture`
+  opens the play page in Chromium and keeps only a page that draws and reacts,
+  and `add` writes the entry. Every answer is cached in
+  `tools/ingest/out/bulk-cache.json`, so a later run only checks what is new.
+- 21 games, each with a picture of its play field, a description of ten to
+  twenty words from the repository, a genre, tags, an SPDX licence and its
+  source. 20 of them allow framing and play inside GameHub; one opens in a new
+  tab.
+- `tools/ingest/bulk-sheets.mjs`, contact sheets for a batch, so a reviewer can
+  judge many pictures at once.
+- `tools/ingest/README.md` now leads with the pipeline and how to run the next
+  batch; `docs/REPO-MAP.md` follows it step by step.
+
+### Changed
+
+- The catalogue counts follow the data: 2,087 games, 1,526 real screenshots
+  and 561 designed covers, in `README.md`, `docs/REPO-MAP.md`,
+  `data/meta.json`, `data/first-slice.json` and `public/catalogue.json`.
+- `data/frames.json` and `CREDITS.md` are rebuilt for the whole catalogue.
+
+### Notes
+
+Every new entry was checked three times: the gate refused anything without a
+licence file, a demo that answers 200 and a repository that is a game; the
+capture kept only a page with a canvas that draws a picture and changes after
+a click; and every picture was looked at before the entry was written. A game
+without a picture is not added. The batch stopped short of the 400 asked for:
+of 30,370 repositories harvested, 761 reached a play page in the browser, and
+most of those turned out to be libraries, editors, demos and portfolios rather
+than games. The next batch needs fresh queries and more pages per query.
+
 ## [1.4.0] - 2026-12-14
 
 A second picture pass over the cards that still showed a designed cover. The

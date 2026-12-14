@@ -1,57 +1,71 @@
 # Ingest
 
-The catalogue is grown by one pipeline, not by hand. Each step writes a file
-the next step reads, so a run can stop and resume.
+The catalogue grows by machine: one script, four steps, one JSON cache. Each
+step writes what the next reads, so a run can stop and pick up where it left
+off.
 
+## `bulk.mjs` — the pipeline
+
+```bash
+export github=<your GitHub token>                        # never printed, never written
+node tools/ingest/bulk.mjs harvest --pages=3             # GitHub -> out/bulk-candidates.json
+node tools/ingest/bulk.mjs gate --limit=6000             # licence, demo URL, is it a game
+node tools/ingest/bulk.mjs capture --limit=1100          # browser: plays? picture? -> shots
+node tools/ingest/bulk.mjs add --target=400              # -> data/*.json
+node tools/ingest/bulk.mjs report                        # what the cache holds
+node tools/ingest/bulk.mjs all --target=400               # all four, in order
 ```
-node tools/ingest/harvest.mjs   # GitHub topics -> out/candidates.json
-node tools/ingest/filter.mjs    # licence + https + live build -> out/verified.json
-node tools/ingest/capture.mjs   # plan -> out/capture-queue.json (or run Chromium)
-node tools/ingest/capture.mjs --convert       # PNG -> WebP, rejects blank frames
-node tools/ingest/append.mjs    # out/entries/*.json -> data/games.json
+
+| Step | What it does | Writes |
+| --- | --- | --- |
+| `harvest` | Asks the GitHub search API for repositories under 40 topics (`html5-game`, `canvas-game`, `phaser`, `pixi`, `kaboom`, `threejs`, `babylonjs`, `godot`, `love2d`, `gdevelop`, `construct`, …) and 30 keyword phrases, three pages of 100 each. It pages, waits for the search window when the rate limit is spent, and records repo, stars, last push, licence, homepage, topics and description. | `out/bulk-candidates.json`, the cache |
+| `gate` | No browser. Rejects engines, tools, tutorials, asset packs, archived and empty repositories, and remakes of commercial titles. It requires a licence file with an SPDX id the catalogue records, reads the README for a demo or Pages link, and keeps the candidate only when that link answers 200 as HTML and holds a canvas or a game script. | the cache, with the demo URL and the `embed` answer |
+| `capture` | One Chromium, at most two pages at a time, one page per game, closed the moment it is done. It clicks past a consent wall and a start control, presses Enter, Space and an arrow key, then takes two frames. It keeps the game only when a canvas of at least 320 by 240 is on the page, the frame is neither blank nor flat, and the frame changed after the input. The kept frame becomes `public/shots/<slug>.webp`, 880 by 495, quality 84. | the cache, the WebP files |
+| `add` | Writes the survivors into `data/games.json` (description of ten to twenty words from the repository, genre, tags, licence, repo link), one `ok` row into `data/screens.json` and one `allowed` or `blocked` row into `data/frames.json`. It refuses a duplicate slug, title, play URL or repository. | `data/`, `out/bulk-added.json` |
+
+Every answer is kept in `out/bulk-cache.json`, keyed by repository, so a later
+run only checks what is new. `report` prints what the cache holds.
+
+## Run the next batch
+
+1. `node tools/ingest/bulk.mjs harvest --pages=3` — add more pages or more
+   queries in `TOPICS` and `KEYWORDS` when the pool runs thin.
+2. `node tools/ingest/bulk.mjs gate --limit=6000`
+3. `node tools/ingest/bulk.mjs capture --limit=1100` — add
+   `--workers=1` on a small machine. Two is the maximum by design.
+4. `node tools/ingest/bulk.mjs add --target=400 --dry` to read the entries
+   first, then without `--dry` to write them.
+5. `node tools/site/make-catalogue.mjs && npm test && npm run build`, then
+   update the counts in `README.md`, `docs/REPO-MAP.md` and `CHANGELOG.md`,
+   run `node tools/ingest/credits.mjs`, and commit.
+
+The browser needs shared libraries that the cloud VM does not install. Unpack
+the Ubuntu 24.04 packages into a local prefix and point the loader at them:
+
+```bash
+# the libraries Chromium links against, from the noble package index
+export LD_LIBRARY_PATH=/tmp/browserlibs/usr/lib/x86_64-linux-gnu
+export PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS=1
 ```
 
-`npm run ingest` runs harvest, filter and the capture plan. `npm run check:links`
-re-checks every play URL and writes `data/links.json` for the About page.
+A frame is refused when it shows a menu, a logo, a 404 page or a blank canvas,
+so the card keeps the Meridian cover and the game is not added. That is the
+same bar as the picture pass: **never add a game without a picture of it
+playing**, because the catalogue counts every card honestly.
 
-## Sources, in order
+## The older harvest scripts
 
-1. GitHub topics: `browser-game`, `html5-game`, `javascript-game`, `phaser-game`,
-   `godot-html5`, `webgl-game`, `roguelike`, `js13kgames`, `js13k`, `gamedev`,
-   plus `topic:game` filtered to repositories with a Pages website.
-2. js13kGames entries with a public source repo and a licence.
-3. itch.io open-source pages whose repository is public.
-4. GitHub Pages sites of classic open-source games and remakes.
-5. Open-source text and word games with a web build.
-6. Collections (`awesome` lists, OpenGameArt) — opened one entry at a time.
-
-## Rules every entry must pass
-
-- An OSI or free licence with an SPDX id (`harvest.mjs` holds the allow list).
-- A source repository.
-- An `https` play URL that answers `curl -sIL` with 200 to 399.
-- A screenshot taken from that build that shows the play field. A menu, a
-  consent banner or a repository page is a reject.
-- No duplicate slug, title or play URL.
+`harvest-*.mjs`, `verify-fresh.mjs`, `add-harvested.mjs` and the capture
+runners in this folder built the first 2,066 games, one source at a time:
+js13kGames, itch.io, the jam archives, the Internet Archive and the curated
+lists. They still work and each has a header comment. `cards-fill.mjs`,
+`og-shots.mjs` and `readme-shots.mjs` are the picture passes and are finished.
 
 ## Where things land
 
-- `out/candidates.json`: everything the harvest saw.
-- `out/verified.json`: licences and links that pass.
-- `out/rejects.json`: what failed, with the reason. Kept for the report.
-- `out/capture-queue.json`: games that still need a screenshot.
-- `out/entries/`: authored entries, one file per batch.
-- `out/append-rejects.json`: entries refused at the last gate.
-
-## Capture
-
-`capture.mjs` drives Chromium when `playwright` is installed. Where it is not,
-`capture.inpage.cjs` runs inside the chat browser sandbox:
-
-```js
-const capture = require('<repo>/tools/ingest/capture.inpage.cjs');
-await capture({ page, batch: 0, size: 24 });
-```
-
-Then `node tools/ingest/capture.mjs --convert` turns the PNGs into 880x495 WebP
-and rejects frames that are blank or one flat colour.
+- `out/bulk-cache.json`: every repository the pipeline has seen, with the
+  answer of each step.
+- `out/bulk-candidates.json`: the same rows, read-only, for a look with `jq`.
+- `out/bulk-added.json`: the entries the last `add` run wrote.
+- `out/fresh-verified.jsonl`, `out/audit.jsonl`, `out/pruned-all.json`: the
+  older harvest and audit passes. A pruned slug never comes back.

@@ -1,0 +1,436 @@
+[
+ {
+  "slug": "sinerider",
+  "title": "Sinerider",
+  "pitch": "Game about love and graphing, built by teenagers. Sinerider plays in the browser, and the source is on GitHub.",
+  "description": "Game about love and graphing, built by teenagers. Action game for the browser, AGPL-3.0-only source at hackclub/sinerider.",
+  "genre": "Action",
+  "tags": [
+   "action",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/hackclub/sinerider",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://sinerider.com/",
+  "embed": true,
+  "thumbnail": "shots/sinerider.webp",
+  "year": 2020,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "smooth-snake",
+  "title": "Smooth Snake",
+  "pitch": "Snake written in Pure C and compilable to WebAssembly. Smooth Snake plays in the browser, and the source is on GitHub.",
+  "description": "Snake written in Pure C and compilable to WebAssembly. Puzzle game for the browser, MIT source at tsoding/smooth-snake.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/tsoding/smooth-snake",
+  "licence": "MIT",
+  "playUrl": "https://tsoding.github.io/smooth-snake/",
+  "embed": true,
+  "thumbnail": "shots/smooth-snake.webp",
+  "year": 2022,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "kars",
+  "title": "Kars",
+  "pitch": "Three.js game for survival of the fittest (driver). Kars plays in the browser, and the source is on GitHub.",
+  "description": "Three.js game for survival of the fittest (driver). Simulation game for the browser, Apache-2.0 source at alvinwan/kars.",
+  "genre": "Simulation",
+  "tags": [
+   "racing",
+   "survival",
+   "simulation"
+  ],
+  "repo": "https://github.com/alvinwan/kars",
+  "licence": "Apache-2.0",
+  "playUrl": "https://alvinwan.github.io/kars/",
+  "embed": true,
+  "thumbnail": "shots/kars.webp",
+  "year": 2018,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "equal-to-p",
+  "title": "Equal To P",
+  "pitch": "Puzzle game inspired by boolean expressions. The name of the game. Equal To P plays in the browser, and the source is on GitHub.",
+  "description": "Puzzle game inspired by boolean expressions. The name of the game. Puzzle game for the browser, GPL-3.0-only source at ligen131/equal_to_p.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/ligen131/equal_to_p",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://ligen131.github.io/equal_to_p/",
+  "embed": true,
+  "thumbnail": "shots/equal-to-p.webp",
+  "year": 2024,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "csnake",
+  "title": "Csnake",
+  "pitch": "Classical snake on a circular field. Csnake plays in the browser, and the source is on GitHub.",
+  "description": "Classical snake on a circular field. Puzzle game for the browser, GPL-3.0-only source at michelebucelli/csnake.",
+  "genre": "Puzzle",
+  "tags": [
+   "retro",
+   "arcade",
+   "puzzle"
+  ],
+  "repo": "https://github.com/michelebucelli/csnake",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://michelebucelli.github.io/csnake/",
+  "embed": true,
+  "thumbnail": "shots/csnake.webp",
+  "year": 2018,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "eid-blessing-hunter-game",
+  "title": "Eid Blessing Hunter",
+  "pitch": "Eid Blessing Hunter is a casual arcade game themed around the. Eid Blessing Hunter plays in the browser, and the source is on GitHub.",
+  "description": "Eid Blessing Hunter is a casual arcade game themed around the. Action game for the browser, MIT source at fikrinotes/eid-blessing-hunter-game.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "arcade",
+   "simulation",
+   "action"
+  ],
+  "repo": "https://github.com/fikrinotes/eid-blessing-hunter-game",
+  "licence": "MIT",
+  "playUrl": "https://fikrinotes.github.io/eid-blessing-hunter-game/",
+  "embed": true,
+  "thumbnail": "shots/eid-blessing-hunter-game.webp",
+  "year": 2025,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "outpace",
+  "title": "Outpace",
+  "pitch": "Claude-themed typing runner: type to run, space to jump, outrun an. Outpace plays in the browser, and the source is on GitHub.",
+  "description": "Claude-themed typing runner: type to run, space to jump, outrun an. Action game for the browser, MIT source at ethanplusai/outpace.",
+  "genre": "Action",
+  "tags": [
+   "space",
+   "pixel-art",
+   "platformer",
+   "action"
+  ],
+  "repo": "https://github.com/ethanplusai/outpace",
+  "licence": "MIT",
+  "playUrl": "https://outpace.ethanplus.ai/",
+  "embed": false,
+  "thumbnail": "shots/outpace.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "snake-xenzia",
+  "title": "Snake Xenzia",
+  "pitch": "Snake-Xenzia game in dark mode. Snake Xenzia plays in the browser, and the source is on GitHub.",
+  "description": "Snake-Xenzia game in dark mode. Puzzle game for the browser, MIT source at jaikarans/snake-xenzia.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/jaikarans/snake-xenzia",
+  "licence": "MIT",
+  "playUrl": "https://jaikarans.github.io/snake-xenzia/",
+  "embed": true,
+  "thumbnail": "shots/snake-xenzia.webp",
+  "year": 2022,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "warrior-x-horde",
+  "title": "Warrior X Horde",
+  "pitch": "Survivor-like action game where you command an army against zombie hordes. Warrior X Horde plays in the browser, and the source is on GitHub.",
+  "description": "Survivor-like action game where you command an army against zombie hordes. Action game for the browser, ISC source at juninmd/warrior-x-horde.",
+  "genre": "Action",
+  "tags": [
+   "horror",
+   "action",
+   "browser"
+  ],
+  "repo": "https://github.com/juninmd/warrior-x-horde",
+  "licence": "ISC",
+  "playUrl": "https://juninmd.github.io/warrior-x-horde/",
+  "embed": true,
+  "thumbnail": "shots/warrior-x-horde.webp",
+  "year": 2025,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "ascii-typescript-shooter",
+  "title": "Ascii Typescript Shooter",
+  "pitch": "Glyph: an original 1990s-style first-person shooter (FPS) for the browser, its. Ascii Typescript Shooter plays in the browser, and the source is on GitHub.",
+  "description": "Glyph: an original 1990s-style first-person shooter (FPS) for the browser, its. Action game for the browser, MIT source at battle-slug/ascii-typescript-shooter.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "shooter",
+   "simulation",
+   "3d",
+   "action"
+  ],
+  "repo": "https://github.com/battle-slug/ascii-typescript-shooter",
+  "licence": "MIT",
+  "playUrl": "https://battle-slug.github.io/ascii-typescript-shooter/",
+  "embed": true,
+  "thumbnail": "shots/ascii-typescript-shooter.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "boredom-blaster-v2",
+  "title": "Boredom Blaster V2",
+  "pitch": "Fast, neon space shooter for the browser: bosses, power-ups and anti-cheat. Boredom Blaster V2 plays in the browser, and the source is on GitHub.",
+  "description": "Fast, neon space shooter for the browser: bosses, power-ups and anti-cheat. Action game for the browser, MIT source at maumoya/boredom-blaster-v2.",
+  "genre": "Action",
+  "tags": [
+   "space",
+   "shooter",
+   "action"
+  ],
+  "repo": "https://github.com/maumoya/boredom-blaster-v2",
+  "licence": "MIT",
+  "playUrl": "https://maumoya.github.io/boredom-blaster-v2/",
+  "embed": true,
+  "thumbnail": "shots/boredom-blaster-v2.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "tower-defence-game",
+  "title": "Tower Defence",
+  "pitch": "Tower defence game implemented with Typescript and Canvas. Tower Defence plays in the browser, and the source is on GitHub.",
+  "description": "Tower defence game implemented with Typescript and Canvas. Strategy game for the browser, ISC source at Protonko/tower-defence-game.",
+  "genre": "Strategy",
+  "tags": [
+   "tower-defence",
+   "strategy",
+   "browser"
+  ],
+  "repo": "https://github.com/Protonko/tower-defence-game",
+  "licence": "ISC",
+  "playUrl": "https://protonko.github.io/tower-defence-game/",
+  "embed": true,
+  "thumbnail": "shots/tower-defence-game.webp",
+  "year": 2021,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "omarchy-arrowmancer-game",
+  "title": "Omarchy Arrowmancer",
+  "pitch": "Your spellbook is four arrow keys. Chain rune combos, hurl lightning. Omarchy Arrowmancer plays in the browser, and the source is on GitHub.",
+  "description": "Your spellbook is four arrow keys. Chain rune combos, hurl lightning. Strategy game for the browser, MIT source at BraedenKilburn/omarchy-arrowmancer-game.",
+  "genre": "Strategy",
+  "tags": [
+   "tower-defence",
+   "pixel-art",
+   "retro",
+   "arcade",
+   "strategy"
+  ],
+  "repo": "https://github.com/BraedenKilburn/omarchy-arrowmancer-game",
+  "licence": "MIT",
+  "playUrl": "https://braedenkilburn.github.io/omarchy-arrowmancer-game/",
+  "embed": true,
+  "thumbnail": "shots/omarchy-arrowmancer-game.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "match-3-bubble-game",
+  "title": "Match 3 Bubble",
+  "pitch": "Match 3 bubble game for the browser and phone: swap bubbles. Match 3 Bubble plays in the browser, and the source is on GitHub.",
+  "description": "Match 3 bubble game for the browser and phone: swap bubbles. Puzzle game for the browser, MIT source at DareDev256/match-3-bubble-game.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/DareDev256/match-3-bubble-game",
+  "licence": "MIT",
+  "playUrl": "https://passion-pop.vercel.app/",
+  "embed": true,
+  "thumbnail": "shots/match-3-bubble-game.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "neon-drift-86",
+  "title": "Neon Drift 86",
+  "pitch": "Retro pseudo-3D arcade racer in one self-contained HTML5 file - a. Neon Drift 86 plays in the browser, and the source is on GitHub.",
+  "description": "Retro pseudo-3D arcade racer in one self-contained HTML5 file - a. Simulation game for the browser, MIT source at 83079Vermont/neon-drift-86.",
+  "genre": "Simulation",
+  "tags": [
+   "pixel-art",
+   "retro",
+   "arcade",
+   "racing",
+   "simulation"
+  ],
+  "repo": "https://github.com/83079Vermont/neon-drift-86",
+  "licence": "MIT",
+  "playUrl": "https://83079vermont.github.io/neon-drift-86/",
+  "embed": true,
+  "thumbnail": "shots/neon-drift-86.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "space-defender-game",
+  "title": "Space Defender",
+  "pitch": "Classic arcade-style space shooter game built with vanilla JavaScript and HTML5. Space Defender plays in the browser, and the source is on GitHub.",
+  "description": "Classic arcade-style space shooter game built with vanilla JavaScript and HTML5. Action game for the browser, MIT source at navaranjithsai/Space-Defender-Game.",
+  "genre": "Action",
+  "tags": [
+   "space",
+   "retro",
+   "shooter",
+   "arcade",
+   "action"
+  ],
+  "repo": "https://github.com/navaranjithsai/Space-Defender-Game",
+  "licence": "MIT",
+  "playUrl": "https://navaranjithsai.github.io/Space-Defender-Game/",
+  "embed": true,
+  "thumbnail": "shots/space-defender-game.webp",
+  "year": 2025,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "slop-dungeon",
+  "title": "Slop Dungeon",
+  "pitch": "Chaotic 1-6 player roguelike dungeon crawler built with pure HTML5 Canvas. Slop Dungeon plays in the browser, and the source is on GitHub.",
+  "description": "Chaotic 1-6 player roguelike dungeon crawler built with pure HTML5 Canvas. Role-playing game for the browser, MIT source at felixpalingan/Slop-dungeon.",
+  "genre": "RPG",
+  "tags": [
+   "roguelike",
+   "dungeon",
+   "multiplayer",
+   "rpg"
+  ],
+  "repo": "https://github.com/felixpalingan/Slop-dungeon",
+  "licence": "MIT",
+  "playUrl": "https://slop-dungeon.vercel.app/",
+  "embed": true,
+  "thumbnail": "shots/slop-dungeon.webp",
+  "year": 2026,
+  "players": "both",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "roomwright",
+  "title": "Roomwright",
+  "pitch": "Survivors-like where every level-up is a room. Draft the dungeon behind. Roomwright plays in the browser, and the source is on GitHub.",
+  "description": "Survivors-like where every level-up is a room. Draft the dungeon behind. Role-playing game for the browser, MIT source at pyros-projects/roomwright.",
+  "genre": "RPG",
+  "tags": [
+   "roguelike",
+   "dungeon",
+   "pixel-art",
+   "cards",
+   "rpg"
+  ],
+  "repo": "https://github.com/pyros-projects/roomwright",
+  "licence": "MIT",
+  "playUrl": "https://pyros-projects.github.io/roomwright/",
+  "embed": true,
+  "thumbnail": "shots/roomwright.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "snake-word-hunt",
+  "title": "Snake Word Hunt",
+  "pitch": "Snake Word Hunt is a web-based game that combines classic snake. Snake Word Hunt plays in the browser, and the source is on GitHub.",
+  "description": "Snake Word Hunt is a web-based game that combines classic snake. Puzzle game for the browser, MIT source at MesutKaval/snake_word_hunt.",
+  "genre": "Puzzle",
+  "tags": [
+   "retro",
+   "puzzle",
+   "browser"
+  ],
+  "repo": "https://github.com/MesutKaval/snake_word_hunt",
+  "licence": "MIT",
+  "playUrl": "https://mesutkaval.github.io/snake_word_hunt/",
+  "embed": true,
+  "thumbnail": "shots/snake-word-hunt.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "mini-space-shooter",
+  "title": "Mini Space Shooter",
+  "pitch": "Modern space shooter game built with JavaScript and HTML5 Canvas. Features. Mini Space Shooter plays in the browser, and the source is on GitHub.",
+  "description": "Modern space shooter game built with JavaScript and HTML5 Canvas. Features. Action game for the browser, MIT source at Rahul-Sahani04/Mini-Space-Shooter.",
+  "genre": "Action",
+  "tags": [
+   "space",
+   "shooter",
+   "action"
+  ],
+  "repo": "https://github.com/Rahul-Sahani04/Mini-Space-Shooter",
+  "licence": "MIT",
+  "playUrl": "https://stellar-conlict.vercel.app/",
+  "embed": true,
+  "thumbnail": "shots/mini-space-shooter.webp",
+  "year": 2025,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
+  "slug": "dungeon-maze",
+  "title": "Dungeon Maze",
+  "pitch": "Maze game in HTML Canvas with pixel graphic. Play in the. Dungeon Maze plays in the browser, and the source is on GitHub.",
+  "description": "Maze game in HTML Canvas with pixel graphic. Play in the. Platform game for the browser, MIT source at raihankr/dungeon-maze.",
+  "genre": "Platformer",
+  "tags": [
+   "dungeon",
+   "pixel-art",
+   "puzzle",
+   "platformer"
+  ],
+  "repo": "https://github.com/raihankr/dungeon-maze",
+  "licence": "MIT",
+  "playUrl": "https://raihankr.github.io/dungeon-maze/",
+  "embed": true,
+  "thumbnail": "shots/dungeon-maze.webp",
+  "year": 2022,
+  "players": "single",
+  "added": "2026-12-14"
+ }
+]

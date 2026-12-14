@@ -2570,6 +2570,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "ascii-typescript-shooter",
+    "title": "ASCII TypeScript Shooter",
+    "pitch": "A first-person shooter drawn entirely with ASCII glyphs.",
+    "description": "A 1990s-style first-person shooter drawn with ASCII glyphs in the browser. MIT source on GitHub.",
+    "genre": "Action",
+    "tags": [
+      "shooter",
+      "ascii",
+      "retro",
+      "fps",
+      "open source"
+    ],
+    "repo": "https://github.com/battle-slug/ascii-typescript-shooter",
+    "licence": "MIT",
+    "playUrl": "https://battle-slug.github.io/ascii-typescript-shooter/",
+    "embed": true,
+    "thumbnail": "shots/ascii-typescript-shooter.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "asdf",
     "title": "asdf",
     "pitch": "Repeat the growing sequence of four keys, like the Simon toy from 1978. The whole game is played on the keyboard, with no clicking needed.",
@@ -5693,6 +5715,28 @@
     "players": "single",
     "added": "2026-12-12",
     "year": 2026
+  },
+  {
+    "slug": "boredom-blaster-v2",
+    "title": "Boredom Blaster V2",
+    "pitch": "A fast neon space shooter with bosses and power-ups.",
+    "description": "A fast neon space shooter with bosses, power-ups and global scores. Action game, MIT source on GitHub.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "shooter",
+      "neon",
+      "arcade",
+      "open source"
+    ],
+    "repo": "https://github.com/maumoya/boredom-blaster-v2",
+    "licence": "MIT",
+    "playUrl": "https://maumoya.github.io/boredom-blaster-v2/",
+    "embed": true,
+    "thumbnail": "shots/boredom-blaster-v2.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "botnet-empire-idle",
@@ -9455,6 +9499,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "csnake",
+    "title": "CSnake",
+    "pitch": "Classic snake on a circular field, so the walls never end.",
+    "description": "Classic snake on a circular field, so the walls never end. Puzzle game, GPL-3.0-only on GitHub.",
+    "genre": "Puzzle",
+    "tags": [
+      "snake",
+      "retro",
+      "arcade",
+      "puzzle",
+      "open source"
+    ],
+    "repo": "https://github.com/michelebucelli/csnake",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://michelebucelli.github.io/csnake/",
+    "embed": true,
+    "thumbnail": "shots/csnake.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "ctfbourgpalette",
     "title": "CTF BourgPalette",
     "pitch": "Play a new hacker who captures flags instead of monsters in a Pokémon-style world. Every level is a small security puzzle to break into.",
@@ -12040,6 +12106,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "dungeon-maze",
+    "title": "Dungeon Maze",
+    "pitch": "Find the exit of a pixel maze that is different every run.",
+    "description": "A pixel maze in canvas: find the exit in a random layout. Puzzle game, MIT source on GitHub.",
+    "genre": "Puzzle",
+    "tags": [
+      "maze",
+      "pixel-art",
+      "puzzle",
+      "dungeon",
+      "open source"
+    ],
+    "repo": "https://github.com/raihankr/dungeon-maze",
+    "licence": "MIT",
+    "playUrl": "https://raihankr.github.io/dungeon-maze/",
+    "embed": true,
+    "thumbnail": "shots/dungeon-maze.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "dungeon-of-souls",
     "title": "Dungeon OF Souls",
     "pitch": "Dungeon OF Souls is a card and board game you can play in the browser. A turn-based roguelike deck-builder game.",
@@ -12392,6 +12480,28 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-13"
+  },
+  {
+    "slug": "eid-blessing-hunter-game",
+    "title": "Eid Blessing Hunter",
+    "pitch": "Catch the blessings of Eid before they slip past the hunter.",
+    "description": "A casual arcade game for Eid: catch the blessings and keep the hunter moving. MIT source on GitHub.",
+    "genre": "Action",
+    "tags": [
+      "arcade",
+      "casual",
+      "eid",
+      "action",
+      "open source"
+    ],
+    "repo": "https://github.com/fikrinotes/eid-blessing-hunter-game",
+    "licence": "MIT",
+    "playUrl": "https://fikrinotes.github.io/eid-blessing-hunter-game/",
+    "embed": true,
+    "thumbnail": "shots/eid-blessing-hunter-game.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "electro",
@@ -12940,6 +13050,28 @@
     "year": 2023,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "equal-to-p",
+    "title": "Equal To P",
+    "pitch": "Rearrange a boolean statement until it is equal to P.",
+    "description": "A boolean-expression puzzle: make the statement equal P. Puzzle game, GPL-3.0-only source on GitHub.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "logic",
+      "maths",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/ligen131/equal_to_p",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://ligen131.github.io/equal_to_p/",
+    "embed": true,
+    "thumbnail": "shots/equal-to-p.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "ergoudan",
@@ -19785,6 +19917,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "kars",
+    "title": "Kars",
+    "pitch": "Steer a driver through a three.js survival race.",
+    "description": "Steer a driver in a three.js survival race. Simulation game, Apache-2.0 licence, source on GitHub.",
+    "genre": "Simulation",
+    "tags": [
+      "racing",
+      "survival",
+      "3d",
+      "simulation",
+      "open source"
+    ],
+    "repo": "https://github.com/alvinwan/kars",
+    "licence": "Apache-2.0",
+    "playUrl": "https://alvinwan.github.io/kars/",
+    "embed": true,
+    "thumbnail": "shots/kars.webp",
+    "year": 2018,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "kazukis-escape",
     "title": "Kazukis Escape",
     "pitch": "Break out of prison as Kazuki and fight past security without stepping into the spotlights. Four kinds of mobs, four bosses, and stats that improve each level.",
@@ -22737,6 +22891,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "match-3-bubble-game",
+    "title": "Match 3 Bubble",
+    "pitch": "Swap bubbles, chain cascades and clear the board.",
+    "description": "Swap bubbles, chain cascades and use power-ups on a small board. Puzzle game, MIT source on GitHub.",
+    "genre": "Puzzle",
+    "tags": [
+      "match-3",
+      "puzzle",
+      "bubbles",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/DareDev256/match-3-bubble-game",
+    "licence": "MIT",
+    "playUrl": "https://passion-pop.vercel.app/",
+    "embed": true,
+    "thumbnail": "shots/match-3-bubble-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "match3",
     "title": "Match3",
     "pitch": "Swap emoji tiles to line up three or more and let the cascades come. Three modes, from set levels to a timed attack, in pastel rainbow colours.",
@@ -23643,6 +23819,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "mini-space-shooter",
+    "title": "Mini Space Shooter",
+    "pitch": "A small space shooter with particles and power-ups.",
+    "description": "A small space shooter with particles and power-ups for the browser. Action game, MIT source on GitHub.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "shooter",
+      "arcade",
+      "canvas",
+      "open source"
+    ],
+    "repo": "https://github.com/Rahul-Sahani04/Mini-Space-Shooter",
+    "licence": "MIT",
+    "playUrl": "https://stellar-conlict.vercel.app/",
+    "embed": true,
+    "thumbnail": "shots/mini-space-shooter.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "minigolf",
@@ -24736,6 +24934,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-13"
+  },
+  {
+    "slug": "neon-drift-86",
+    "title": "Neon Drift 86",
+    "pitch": "A retro pseudo-3D arcade racer in a single HTML5 file.",
+    "description": "A retro pseudo-3D arcade racer in one HTML5 file. Simulation game, MIT source on GitHub.",
+    "genre": "Simulation",
+    "tags": [
+      "racing",
+      "retro",
+      "pixel-art",
+      "arcade",
+      "open source"
+    ],
+    "repo": "https://github.com/83079Vermont/neon-drift-86",
+    "licence": "MIT",
+    "playUrl": "https://83079vermont.github.io/neon-drift-86/",
+    "embed": true,
+    "thumbnail": "shots/neon-drift-86.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "neon-dungeon",
@@ -25891,6 +26111,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "omarchy-arrowmancer-game",
+    "title": "Omarchy Arrowmancer",
+    "pitch": "Four arrow keys are your spellbook: chain runes and slay dragons.",
+    "description": "Four arrow keys are your spellbook: chain runes and slay dragons. Action game, MIT source on GitHub.",
+    "genre": "Action",
+    "tags": [
+      "one-button",
+      "pixel-art",
+      "dragon",
+      "arcade",
+      "open source"
+    ],
+    "repo": "https://github.com/BraedenKilburn/omarchy-arrowmancer-game",
+    "licence": "MIT",
+    "playUrl": "https://braedenkilburn.github.io/omarchy-arrowmancer-game/",
+    "embed": true,
+    "thumbnail": "shots/omarchy-arrowmancer-game.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "omega-glitch",
     "title": "Omega Glitch",
     "pitch": "No description from the author yet.",
@@ -26515,6 +26757,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "outpace",
+    "title": "Outpace",
+    "pitch": "Type to run, press space to jump, and stay ahead of the wave.",
+    "description": "A typing runner: type to run, space to jump, and outrun the wave. MIT source on GitHub.",
+    "genre": "Action",
+    "tags": [
+      "typing",
+      "runner",
+      "one-button",
+      "action",
+      "open source"
+    ],
+    "repo": "https://github.com/ethanplusai/outpace",
+    "licence": "MIT",
+    "playUrl": "https://outpace.ethanplus.ai/",
+    "embed": false,
+    "thumbnail": "shots/outpace.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "outpostsiegetd",
@@ -31725,6 +31989,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "roomwright",
+    "title": "Roomwright",
+    "pitch": "Every level-up is a room you draft behind the next door.",
+    "description": "A survivors-like where every level-up is a room you draft. RPG, MIT source on GitHub.",
+    "genre": "RPG",
+    "tags": [
+      "roguelike",
+      "dungeon",
+      "pixel-art",
+      "rpg",
+      "open source"
+    ],
+    "repo": "https://github.com/pyros-projects/roomwright",
+    "licence": "MIT",
+    "playUrl": "https://pyros-projects.github.io/roomwright/",
+    "embed": true,
+    "thumbnail": "shots/roomwright.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "rot-magus",
     "title": "Rot Magus",
     "pitch": "Go down into the Dark One's realm as an unknown hero and fight through his endless army. An 8-bit turn-based roguelike with an infinite map.",
@@ -33789,6 +34075,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "sinerider",
+    "title": "Sinerider",
+    "pitch": "Draw a curve across the graph and watch the sleigh ride it.",
+    "description": "Draw a line to guide the sleigh through the graph. A cosy puzzle game, AGPL-3.0-only source on GitHub.",
+    "genre": "Puzzle",
+    "tags": [
+      "puzzle",
+      "maths",
+      "drawing",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/hackclub/sinerider",
+    "licence": "AGPL-3.0-only",
+    "playUrl": "https://sinerider.com/",
+    "embed": true,
+    "thumbnail": "shots/sinerider.webp",
+    "year": 2020,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "sir-coadalot-and-the-holy-grail",
     "title": "sir-coadalot-and-the-holy-grail",
     "pitch": "No description from the author yet.",
@@ -34000,6 +34308,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "slop-dungeon",
+    "title": "Slop Dungeon",
+    "pitch": "A chaotic one-to-six player dungeon crawl over WebRTC.",
+    "description": "A chaotic one-to-six player roguelike dungeon crawler over WebRTC. RPG, MIT source on GitHub.",
+    "genre": "RPG",
+    "tags": [
+      "roguelike",
+      "dungeon",
+      "multiplayer",
+      "rpg",
+      "open source"
+    ],
+    "repo": "https://github.com/felixpalingan/Slop-dungeon",
+    "licence": "MIT",
+    "playUrl": "https://slop-dungeon.vercel.app/",
+    "embed": true,
+    "thumbnail": "shots/slop-dungeon.webp",
+    "year": 2026,
+    "players": "both",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "slotjs",
     "title": "SlotJS",
     "pitch": "Spin a round slot machine made of emoji and watch the symbols line up for the jackpot. Built for phones first, with sound and vibration.",
@@ -34041,6 +34371,28 @@
     "year": 2024,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "smooth-snake",
+    "title": "Smooth Snake",
+    "pitch": "Snake in pure C, compiled to WebAssembly, with a smooth turn.",
+    "description": "Snake in pure C, compiled to WebAssembly. Slide, grow and turn on a smooth grid; MIT source on GitHub.",
+    "genre": "Puzzle",
+    "tags": [
+      "snake",
+      "puzzle",
+      "webassembly",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/tsoding/smooth-snake",
+    "licence": "MIT",
+    "playUrl": "https://tsoding.github.io/smooth-snake/",
+    "embed": true,
+    "thumbnail": "shots/smooth-snake.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "snack-hole-game",
@@ -34291,6 +34643,50 @@
     "year": 2021,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "snake-word-hunt",
+    "title": "Snake Word Hunt",
+    "pitch": "Snake meets word building: collect letters and spell the target.",
+    "description": "Snake meets word building: collect letters and spell the target. Puzzle game, MIT source on GitHub.",
+    "genre": "Puzzle",
+    "tags": [
+      "snake",
+      "word",
+      "puzzle",
+      "letters",
+      "open source"
+    ],
+    "repo": "https://github.com/MesutKaval/snake_word_hunt",
+    "licence": "MIT",
+    "playUrl": "https://mesutkaval.github.io/snake_word_hunt/",
+    "embed": true,
+    "thumbnail": "shots/snake-word-hunt.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
+    "slug": "snake-xenzia",
+    "title": "Snake Xenzia",
+    "pitch": "Snake in dark mode: eat, grow, and avoid your own tail.",
+    "description": "Snake in dark mode: eat, grow, and avoid your own tail. Puzzle game, MIT source on GitHub.",
+    "genre": "Puzzle",
+    "tags": [
+      "snake",
+      "retro",
+      "dark",
+      "puzzle",
+      "open source"
+    ],
+    "repo": "https://github.com/jaikarans/snake-xenzia",
+    "licence": "MIT",
+    "playUrl": "https://jaikarans.github.io/snake-xenzia/",
+    "embed": true,
+    "thumbnail": "shots/snake-xenzia.webp",
+    "year": 2022,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "snapdragon",
@@ -34711,6 +35107,28 @@
     "year": 2021,
     "players": "single",
     "added": "2026-12-13"
+  },
+  {
+    "slug": "space-defender-game",
+    "title": "Space Defender",
+    "pitch": "A classic arcade space shooter with waves of enemies.",
+    "description": "A classic arcade space shooter with waves of enemies in canvas. Action game, MIT source on GitHub.",
+    "genre": "Action",
+    "tags": [
+      "space",
+      "shooter",
+      "arcade",
+      "canvas",
+      "open source"
+    ],
+    "repo": "https://github.com/navaranjithsai/Space-Defender-Game",
+    "licence": "MIT",
+    "playUrl": "https://navaranjithsai.github.io/Space-Defender-Game/",
+    "embed": true,
+    "thumbnail": "shots/space-defender-game.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "space-dude-platformer",
@@ -39674,6 +40092,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "tower-defence-game",
+    "title": "Tower Defence",
+    "pitch": "Build towers along the path and stop every wave.",
+    "description": "Build towers along the path and stop every wave. Strategy game, ISC source on GitHub.",
+    "genre": "Strategy",
+    "tags": [
+      "tower-defence",
+      "strategy",
+      "canvas",
+      "browser",
+      "open source"
+    ],
+    "repo": "https://github.com/Protonko/tower-defence-game",
+    "licence": "ISC",
+    "playUrl": "https://protonko.github.io/tower-defence-game/",
+    "embed": true,
+    "thumbnail": "shots/tower-defence-game.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "tower-game",
     "title": "Tower Game",
     "pitch": "Stack blocks on a tower and lose a heart each time one falls. A perfect stack pays double, and consecutive perfect stacks pay more again.",
@@ -41723,6 +42163,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "warrior-x-horde",
+    "title": "Warrior X Horde",
+    "pitch": "Command a small army against zombie hordes across ten chapters.",
+    "description": "Command a small army against zombie hordes across ten chapters. Action game, ISC source on GitHub.",
+    "genre": "Action",
+    "tags": [
+      "survival",
+      "zombie",
+      "army",
+      "action",
+      "open source"
+    ],
+    "repo": "https://github.com/juninmd/warrior-x-horde",
+    "licence": "ISC",
+    "playUrl": "https://juninmd.github.io/warrior-x-horde/",
+    "embed": true,
+    "thumbnail": "shots/warrior-x-horde.webp",
+    "year": 2025,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "warriorjs",
