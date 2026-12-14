@@ -6,7 +6,7 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 2,338 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 2,346 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
 | Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,772 cards use one. |

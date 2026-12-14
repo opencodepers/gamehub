@@ -5,7 +5,7 @@ The table lists each game with the licence recorded in `data/games.json` and its
 A game from itch.io is credited to the author named on its page, and itch.io hosts it and serves the build.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2338.
+Games: 2346.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -373,6 +373,7 @@ Games: 2338.
 | Cadence | ISC | [js13kGames/cadence](https://github.com/js13kGames/cadence) |
 | Cadenza | MIT | [SamCao920/cadenza](https://github.com/SamCao920/cadenza) |
 | Cafe Rush | MIT | [engincanklmci/cafe-rush](https://github.com/engincanklmci/cafe-rush) |
+| Calculords | free | [richjoslin on itch.io](https://richjoslin.itch.io/calculords) |
 | Calculuser | GPL-3.0-only | [biyuehu/calculuser](https://github.com/biyuehu/calculuser) |
 | Can you hear me | MIT | [fbedussi/can-you-hear-me](https://github.com/fbedussi/can-you-hear-me) |
 | Can't Get Back | MIT | [js13kGames/cant-get-back](https://github.com/js13kGames/cant-get-back) |
@@ -415,6 +416,7 @@ Games: 2338.
 | Catculus | MIT | [anttihaavikko/catculus](https://github.com/anttihaavikko/catculus) |
 | Cathar | Apache-2.0 | [js13kGames/cathar](https://github.com/js13kGames/cathar) |
 | Cathedral Builder | MIT | [js13kGames/cathedral-builder](https://github.com/js13kGames/cathedral-builder) |
+| Cats are assholes | free | [Deepnight Games on itch.io](https://deepnight.itch.io/cats-are-assholes) |
 | Cave Story | GPL-3.0-only | [midzer/nxengine-evo](https://github.com/midzer/nxengine-evo) |
 | Caviardeul | MIT | [julienc91/caviardeul](https://github.com/julienc91/caviardeul) |
 | Cayley | MIT | [lauramionel/cayley-flight-simulator](https://github.com/lauramionel/cayley-flight-simulator) |
@@ -717,6 +719,7 @@ Games: 2338.
 | Endless Death | MIT | [js13kGames/endless-death](https://github.com/js13kGames/endless-death) |
 | Endless Sky | GPL-3.0-only | [endless-sky/endless-sky](https://github.com/endless-sky/endless-sky) |
 | Energy Drink | MIT | [js13kGames/energy-drink](https://github.com/js13kGames/energy-drink) |
+| Engine Tuning Factory | free | [linosa-games on itch.io](https://linosa-games.itch.io/engine-tuning-factory) |
 | Enmeshed | MIT | [js13kGames/enmeshed](https://github.com/js13kGames/enmeshed) |
 | Entangolf | MIT | [js13kGames/entangolf](https://github.com/js13kGames/entangolf) |
 | Entitled | MIT | [js13kGames/entitled](https://github.com/js13kGames/entitled) |
@@ -968,6 +971,7 @@ Games: 2338.
 | Himawari CATASTROPHE! | free | [CROW'S NEST on itch.io](https://crows-nest.itch.io/himawari-catastrophe) |
 | HiveNova | AGPL-3.0-only | [Hive-Pizza-Team/HiveNova](https://github.com/Hive-Pizza-Team/HiveNova) |
 | Hn Commando | MIT | [adecentrai/hn-commando](https://github.com/adecentrai/hn-commando) |
+| Hold Still, Skeleton | free | [modhanami on itch.io](https://modhanami.itch.io/hold-still-skeleton) |
 | Holder of Place | free | [Zitta on itch.io](https://zittacheng.itch.io/holder-of-place) |
 | Hollow Pines Farm | MIT | [ctbot000/hollow-pines-farm](https://github.com/ctbot000/hollow-pines-farm) |
 | Honey Dress Up | free | [bun_tired on itch.io](https://bun-tired.itch.io/honey-dress-up) |
@@ -1026,6 +1030,7 @@ Games: 2338.
 | Ink and Thread | AGPL-3.0-only | [brianh014/inkandthread](https://github.com/brianh014/inkandthread) |
 | Inner Self | BSD-3-Clause | [xls101/innerself-daily-3d-mind-maze](https://github.com/xls101/innerself-daily-3d-mind-maze) |
 | Inside Cat | CC0-1.0 | [js13kGames/inside-cat](https://github.com/js13kGames/inside-cat) |
+| Inside Job | free | [FeatureKreep on itch.io](https://featurekreep.itch.io/inside-job) |
 | Interlocking Puzzle | MIT | [anig1scur/interlocking-puzzle](https://github.com/anig1scur/interlocking-puzzle) |
 | Internet Quest | GPL-3.0-only | [js13kGames/internet-quest](https://github.com/js13kGames/internet-quest) |
 | Interplanetary Postal Service | GPL-3.0-only | [js13kGames/interplanetary-postal-service](https://github.com/js13kGames/interplanetary-postal-service) |
@@ -1434,6 +1439,7 @@ Games: 2338.
 | Orbital Golfing | MIT | [benjamin-t-brown/orbital-golfing](https://github.com/benjamin-t-brown/orbital-golfing) |
 | Orbital Survivor | MIT | [Elpiu/space-war](https://github.com/Elpiu/space-war) |
 | Orbitaldelta | GPL-3.0-or-later | [MartinFournier/orbitaldelta](https://github.com/MartinFournier/orbitaldelta) |
+| Orbles | free | [bippinbits on itch.io](https://bippinbits.itch.io/orbles) |
 | Orchard Slots | Unlicense | [jesuslovestyler/Orchard-slots](https://github.com/jesuslovestyler/Orchard-slots) |
 | Order of the Crimson Dot | MIT | [analoguerls/js13k2025](https://github.com/analoguerls/js13k2025) |
 | Ordinary Puzzles | MIT | [mmazzarolo/ordinary-puzzles-app](https://github.com/mmazzarolo/ordinary-puzzles-app) |
@@ -1521,6 +1527,7 @@ Games: 2338.
 | Pizza Delivery | MIT | [Hamschter-HSB/mi-game](https://github.com/Hamschter-HSB/mi-game) |
 | Planet B | MIT | [js13kGames/planet-b](https://github.com/js13kGames/planet-b) |
 | Planet Express | MIT | [gitInLoserWereGoingShopping/planet-express](https://github.com/gitInLoserWereGoingShopping/planet-express) |
+| Planet Slooper | free | [Rad Codex on itch.io](https://radcodex.itch.io/planet-slooper) |
 | Planet: Offline | ISC | [benjamin-t-brown/planet-offline](https://github.com/benjamin-t-brown/planet-offline) |
 | Plank | MIT | [cuixiping/plank-puzzle-game](https://github.com/cuixiping/plank-puzzle-game) |
 | Plant Watering Game | Unlicense | [spetterman66/plant-watering-game](https://github.com/spetterman66/plant-watering-game) |
@@ -2076,6 +2083,7 @@ Games: 2338.
 | The Melon Man | MIT | [who-is-apo/The-Melon-Man](https://github.com/who-is-apo/The-Melon-Man) |
 | The Mongol Horde | MIT | [reece-bennett/js13k2023](https://github.com/reece-bennett/js13k2023) |
 | The Neatness | GPL-3.0-only | [js13kGames/the-neatness](https://github.com/js13kGames/the-neatness) |
+| The Not Very Golden Age Of Piracy | free | [SeaDads on itch.io](https://seadads.itch.io/the-not-very-golden-age-of-piracy) |
 | The Orchid's Edge | free | [CornflowerBlue on itch.io](https://cornflowerblue.itch.io/the-orchids-edge) |
 | The Prey Who Prayed | free | [Kivu on itch.io](https://kiv7u.itch.io/the-prey-who-prayed) |
 | The Qubit Factory | Apache-2.0 | [awslabs/the-qubit-factory](https://github.com/awslabs/the-qubit-factory) |

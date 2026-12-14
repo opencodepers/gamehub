@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T20:11:40.042Z",
- "restarts": 214,
+ "updated": "2026-12-14T22:09:34.163Z",
+ "restarts": 268,
  "rows": {
   "Aveek-Saha/Chrome-dinosaur-game-clone": {
    "repo": "Aveek-Saha/Chrome-dinosaur-game-clone",
@@ -5593,6 +5593,718 @@
    "slug": null,
    "shot": null,
    "at": "2026-12-14T20:11:39.677Z"
+  },
+  "itch:kevinfu510.itch.io/idle-directive": {
+   "repo": "itch:kevinfu510.itch.io/idle-directive",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:24:34.683Z"
+  },
+  "itch:darthmigue28.itch.io/deep-seam": {
+   "repo": "itch:darthmigue28.itch.io/deep-seam",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:26:03.713Z"
+  },
+  "itch:bippinbits.itch.io/tristram": {
+   "repo": "itch:bippinbits.itch.io/tristram",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:26:55.016Z"
+  },
+  "itch:sujingxian.itch.io/under-the-sand": {
+   "repo": "itch:sujingxian.itch.io/under-the-sand",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:27:36.317Z"
+  },
+  "itch:kclu.itch.io/plants-vs-zombies-ds": {
+   "repo": "itch:kclu.itch.io/plants-vs-zombies-ds",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:47:19.600Z"
+  },
+  "itch:builderbot.itch.io/tiny-tower-defense": {
+   "repo": "itch:builderbot.itch.io/tiny-tower-defense",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:47:20.741Z"
+  },
+  "itch:blackthornprod-games.itch.io/evolution": {
+   "repo": "itch:blackthornprod-games.itch.io/evolution",
+   "status": "keep",
+   "why": "best of 6 frames (score 23.88)",
+   "slug": "evolution",
+   "shot": "shots/evolution.webp",
+   "at": "2026-12-14T20:47:54.288Z"
+  },
+  "itch:lekosuwi.itch.io/think-up-house": {
+   "repo": "itch:lekosuwi.itch.io/think-up-house",
+   "status": "keep",
+   "why": "best of 6 frames (score 22.37)",
+   "slug": "think-up-house",
+   "shot": "shots/think-up-house.webp",
+   "at": "2026-12-14T20:48:25.816Z"
+  },
+  "itch:saizonic.itch.io/hfi": {
+   "repo": "itch:saizonic.itch.io/hfi",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:49:06.884Z"
+  },
+  "itch:adeptus7.itch.io/dominion": {
+   "repo": "itch:adeptus7.itch.io/dominion",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:49:38.983Z"
+  },
+  "itch:voltekplay.itch.io/diapers-please": {
+   "repo": "itch:voltekplay.itch.io/diapers-please",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:49:39.387Z"
+  },
+  "itch:auranym.itch.io/leaves-and-stars": {
+   "repo": "itch:auranym.itch.io/leaves-and-stars",
+   "status": "keep",
+   "why": "best of 6 frames (score 12.46)",
+   "slug": "leaves-and-stars",
+   "shot": "shots/leaves-and-stars.webp",
+   "at": "2026-12-14T20:50:20.871Z"
+  },
+  "itch:rarykos.itch.io/winter-falling-price-of-life": {
+   "repo": "itch:rarykos.itch.io/winter-falling-price-of-life",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:50:45.746Z"
+  },
+  "itch:marxel1.itch.io/crown-and-steel": {
+   "repo": "itch:marxel1.itch.io/crown-and-steel",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:51:28.860Z"
+  },
+  "itch:bcat112a.itch.io/impossible-chess": {
+   "repo": "itch:bcat112a.itch.io/impossible-chess",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:51:53.304Z"
+  },
+  "itch:jontopielski.itch.io/into-the-deep-web": {
+   "repo": "itch:jontopielski.itch.io/into-the-deep-web",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:52:22.260Z"
+  },
+  "itch:aldamami-games.itch.io/bloodletter": {
+   "repo": "itch:aldamami-games.itch.io/bloodletter",
+   "status": "keep",
+   "why": "best of 6 frames (score 7.37)",
+   "slug": "bloodletter",
+   "shot": "shots/bloodletter.webp",
+   "at": "2026-12-14T20:54:55.495Z"
+  },
+  "itch:dogma322.itch.io/headkeeper": {
+   "repo": "itch:dogma322.itch.io/headkeeper",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:55:36.635Z"
+  },
+  "itch:aplovestudio.itch.io/poker-night-at-aploves": {
+   "repo": "itch:aplovestudio.itch.io/poker-night-at-aploves",
+   "status": "keep",
+   "why": "best of 6 frames (score 8.93)",
+   "slug": "poker-night-at-aploves",
+   "shot": "shots/poker-night-at-aploves.webp",
+   "at": "2026-12-14T20:55:38.572Z"
+  },
+  "itch:lekosuwi.itch.io/six-sided-streets": {
+   "repo": "itch:lekosuwi.itch.io/six-sided-streets",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:56:02.060Z"
+  },
+  "itch:flygogo.itch.io/drain-it-all": {
+   "repo": "itch:flygogo.itch.io/drain-it-all",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T20:56:57.885Z"
+  },
+  "itch:crescentyr.itch.io/relics-of-the-fallen": {
+   "repo": "itch:crescentyr.itch.io/relics-of-the-fallen",
+   "status": "keep",
+   "why": "best of 6 frames (score 13)",
+   "slug": "relics-of-the-fallen",
+   "shot": "shots/relics-of-the-fallen.webp",
+   "at": "2026-12-14T21:25:11.401Z"
+  },
+  "itch:hasamentalist117.itch.io/tetrationally": {
+   "repo": "itch:hasamentalist117.itch.io/tetrationally",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:25:32.463Z"
+  },
+  "itch:emabolo.itch.io/super-star-trek-25th": {
+   "repo": "itch:emabolo.itch.io/super-star-trek-25th",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:25:53.562Z"
+  },
+  "itch:softbite-studio.itch.io/feast-duel": {
+   "repo": "itch:softbite-studio.itch.io/feast-duel",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:26:16.308Z"
+  },
+  "itch:poppants.itch.io/lost-settlers": {
+   "repo": "itch:poppants.itch.io/lost-settlers",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:26:38.273Z"
+  },
+  "itch:comaybay.itch.io/the-battle-dogs-web": {
+   "repo": "itch:comaybay.itch.io/the-battle-dogs-web",
+   "status": "keep",
+   "why": "best of 6 frames (score 3.33)",
+   "slug": "the-battle-dogs-web",
+   "shot": "shots/the-battle-dogs-web.webp",
+   "at": "2026-12-14T21:27:41.197Z"
+  },
+  "itch:uzabiart.itch.io/demon-bluff": {
+   "repo": "itch:uzabiart.itch.io/demon-bluff",
+   "status": "keep",
+   "why": "best of 6 frames (score 10.29)",
+   "slug": "demon-bluff",
+   "shot": "shots/demon-bluff.webp",
+   "at": "2026-12-14T21:28:18.243Z"
+  },
+  "itch:firlik.itch.io/step-of-fate-post-jam": {
+   "repo": "itch:firlik.itch.io/step-of-fate-post-jam",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:28:58.519Z"
+  },
+  "itch:whalesandgames.itch.io/art-fight-duel": {
+   "repo": "itch:whalesandgames.itch.io/art-fight-duel",
+   "status": "keep",
+   "why": "best of 6 frames (score 18.88)",
+   "slug": "art-fight-duel",
+   "shot": "shots/art-fight-duel.webp",
+   "at": "2026-12-14T21:29:21.385Z"
+  },
+  "itch:richjoslin.itch.io/calculords": {
+   "repo": "itch:richjoslin.itch.io/calculords",
+   "status": "keep",
+   "why": "best of 6 frames (score 22.18)",
+   "slug": "calculords",
+   "shot": "shots/calculords.webp",
+   "at": "2026-12-14T21:29:43.292Z"
+  },
+  "itch:jrob774.itch.io/grow-your-guarden": {
+   "repo": "itch:jrob774.itch.io/grow-your-guarden",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:30:05.452Z"
+  },
+  "itch:zizaco.itch.io/mecha-genesis": {
+   "repo": "itch:zizaco.itch.io/mecha-genesis",
+   "status": "keep",
+   "why": "best of 6 frames (score 2.6)",
+   "slug": "mecha-genesis",
+   "shot": "shots/mecha-genesis.webp",
+   "at": "2026-12-14T21:30:26.554Z"
+  },
+  "itch:blueeagle421.itch.io/tic-tac-what": {
+   "repo": "itch:blueeagle421.itch.io/tic-tac-what",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:30:50.637Z"
+  },
+  "itch:barribob.itch.io/feed-the-void": {
+   "repo": "itch:barribob.itch.io/feed-the-void",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:31:30.958Z"
+  },
+  "itch:jorotyn.itch.io/acies": {
+   "repo": "itch:jorotyn.itch.io/acies",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:32:02.799Z"
+  },
+  "itch:shibeyfacegames.itch.io/alices-awakening": {
+   "repo": "itch:shibeyfacegames.itch.io/alices-awakening",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:32:23.975Z"
+  },
+  "itch:jontopielski.itch.io/candy-bag": {
+   "repo": "itch:jontopielski.itch.io/candy-bag",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:32:44.956Z"
+  },
+  "itch:deepnight.itch.io/cats-are-assholes": {
+   "repo": "itch:deepnight.itch.io/cats-are-assholes",
+   "status": "keep",
+   "why": "best of 6 frames (score 9.73)",
+   "slug": "cats-are-assholes",
+   "shot": "shots/cats-are-assholes.webp",
+   "at": "2026-12-14T21:33:07.053Z"
+  },
+  "itch:jontopielski.itch.io/echo-chamber": {
+   "repo": "itch:jontopielski.itch.io/echo-chamber",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:33:29.728Z"
+  },
+  "itch:beardybard.itch.io/geopolitics": {
+   "repo": "itch:beardybard.itch.io/geopolitics",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:33:53.263Z"
+  },
+  "itch:mymadnessworks.itch.io/guesthour": {
+   "repo": "itch:mymadnessworks.itch.io/guesthour",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:34:15.548Z"
+  },
+  "itch:featurekreep.itch.io/inside-job": {
+   "repo": "itch:featurekreep.itch.io/inside-job",
+   "status": "keep",
+   "why": "best of 6 frames (score 13.66)",
+   "slug": "inside-job",
+   "shot": "shots/inside-job.webp",
+   "at": "2026-12-14T21:34:38.024Z"
+  },
+  "itch:cheesebaron2.itch.io/live-devotion": {
+   "repo": "itch:cheesebaron2.itch.io/live-devotion",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:35:01.262Z"
+  },
+  "itch:amarravi.itch.io/my-fire-is-bigger": {
+   "repo": "itch:amarravi.itch.io/my-fire-is-bigger",
+   "status": "keep",
+   "why": "best of 6 frames (score 21.46)",
+   "slug": "my-fire-is-bigger",
+   "shot": "shots/my-fire-is-bigger.webp",
+   "at": "2026-12-14T21:35:33.221Z"
+  },
+  "itch:twistedcandiesllc.itch.io/prism-tcg": {
+   "repo": "itch:twistedcandiesllc.itch.io/prism-tcg",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:35:54.641Z"
+  },
+  "itch:protzz.itch.io/chark": {
+   "repo": "itch:protzz.itch.io/chark",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:38:56.020Z"
+  },
+  "itch:lomaz.itch.io/corruption": {
+   "repo": "itch:lomaz.itch.io/corruption",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:39:16.966Z"
+  },
+  "itch:outstar.itch.io/dark-roast-cafe": {
+   "repo": "itch:outstar.itch.io/dark-roast-cafe",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:39:39.168Z"
+  },
+  "itch:aznoqmous.itch.io/dune-keepers": {
+   "repo": "itch:aznoqmous.itch.io/dune-keepers",
+   "status": "keep",
+   "why": "best of 6 frames (score 5.69)",
+   "slug": "dune-keepers",
+   "shot": "shots/dune-keepers.webp",
+   "at": "2026-12-14T21:40:01.968Z"
+  },
+  "itch:apthomson.itch.io/little-beetle-bottle-battle": {
+   "repo": "itch:apthomson.itch.io/little-beetle-bottle-battle",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:40:23.100Z"
+  },
+  "itch:saasse.itch.io/ruler-of-the-seven-climes": {
+   "repo": "itch:saasse.itch.io/ruler-of-the-seven-climes",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:41:25.996Z"
+  },
+  "itch:twotinydice.itch.io/shaken-not-stirred": {
+   "repo": "itch:twotinydice.itch.io/shaken-not-stirred",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:41:46.944Z"
+  },
+  "itch:zizaco.itch.io/solus-sector": {
+   "repo": "itch:zizaco.itch.io/solus-sector",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:42:08.681Z"
+  },
+  "itch:team-potato.itch.io/tiny-tactics": {
+   "repo": "itch:team-potato.itch.io/tiny-tactics",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:42:29.878Z"
+  },
+  "itch:modhanami.itch.io/hold-still-skeleton": {
+   "repo": "itch:modhanami.itch.io/hold-still-skeleton",
+   "status": "keep",
+   "why": "best of 6 frames (score 22.44)",
+   "slug": "hold-still-skeleton",
+   "shot": "shots/hold-still-skeleton.webp",
+   "at": "2026-12-14T21:43:17.140Z"
+  },
+  "itch:leftquadrilateral.itch.io/quadrilateral-breakers": {
+   "repo": "itch:leftquadrilateral.itch.io/quadrilateral-breakers",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:43:47.200Z"
+  },
+  "itch:moonbunsgames.itch.io/seabun": {
+   "repo": "itch:moonbunsgames.itch.io/seabun",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:44:21.365Z"
+  },
+  "itch:aircu.itch.io/aetheria-tac": {
+   "repo": "itch:aircu.itch.io/aetheria-tac",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:46:21.839Z"
+  },
+  "itch:bippinbits.itch.io/karawan": {
+   "repo": "itch:bippinbits.itch.io/karawan",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:47:23.896Z"
+  },
+  "itch:red-autumn.itch.io/petrograd-1917": {
+   "repo": "itch:red-autumn.itch.io/petrograd-1917",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:47:44.943Z"
+  },
+  "itch:red-autumn.itch.io/popular-front": {
+   "repo": "itch:red-autumn.itch.io/popular-front",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:48:05.903Z"
+  },
+  "itch:lukaglavonjic.itch.io/tavern-master": {
+   "repo": "itch:lukaglavonjic.itch.io/tavern-master",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:48:30.167Z"
+  },
+  "itch:squared-games.itch.io/battle-factory": {
+   "repo": "itch:squared-games.itch.io/battle-factory",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:48:53.255Z"
+  },
+  "itch:warrrkus.itch.io/crystalon": {
+   "repo": "itch:warrrkus.itch.io/crystalon",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:49:14.762Z"
+  },
+  "itch:enigmadragons.itch.io/deep-cover": {
+   "repo": "itch:enigmadragons.itch.io/deep-cover",
+   "status": "keep",
+   "why": "best of 6 frames (score 10.78)",
+   "slug": "deep-cover",
+   "shot": "shots/deep-cover.webp",
+   "at": "2026-12-14T21:49:37.338Z"
+  },
+  "itch:patsui.itch.io/everythings-fine": {
+   "repo": "itch:patsui.itch.io/everythings-fine",
+   "status": "keep",
+   "why": "best of 6 frames (score 4.5)",
+   "slug": "everythings-fine",
+   "shot": "shots/everythings-fine.webp",
+   "at": "2026-12-14T21:50:02.520Z"
+  },
+  "itch:magludo.itch.io/gramax": {
+   "repo": "itch:magludo.itch.io/gramax",
+   "status": "keep",
+   "why": "best of 6 frames (score 23.49)",
+   "slug": "gramax",
+   "shot": "shots/gramax.webp",
+   "at": "2026-12-14T21:50:38.167Z"
+  },
+  "itch:via415.itch.io/greater-diplomacy-5": {
+   "repo": "itch:via415.itch.io/greater-diplomacy-5",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:51:01.748Z"
+  },
+  "itch:dino0040.itch.io/grimstone": {
+   "repo": "itch:dino0040.itch.io/grimstone",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:51:28.309Z"
+  },
+  "itch:demda-games-llc.itch.io/lineage-enhanced-graphic": {
+   "repo": "itch:demda-games-llc.itch.io/lineage-enhanced-graphic",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:51:52.238Z"
+  },
+  "itch:dejobaan.itch.io/mmm": {
+   "repo": "itch:dejobaan.itch.io/mmm",
+   "status": "keep",
+   "why": "best of 6 frames (score 13.45)",
+   "slug": "mmm",
+   "shot": "shots/mmm.webp",
+   "at": "2026-12-14T21:52:13.971Z"
+  },
+  "itch:radcodex.itch.io/planet-slooper": {
+   "repo": "itch:radcodex.itch.io/planet-slooper",
+   "status": "keep",
+   "why": "best of 6 frames (score 14.83)",
+   "slug": "planet-slooper",
+   "shot": "shots/planet-slooper.webp",
+   "at": "2026-12-14T21:52:39.497Z"
+  },
+  "itch:krea-studio.itch.io/simulator-of-the-state": {
+   "repo": "itch:krea-studio.itch.io/simulator-of-the-state",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:53:00.819Z"
+  },
+  "itch:seadads.itch.io/the-not-very-golden-age-of-piracy": {
+   "repo": "itch:seadads.itch.io/the-not-very-golden-age-of-piracy",
+   "status": "keep",
+   "why": "best of 6 frames (score 23.99)",
+   "slug": "the-not-very-golden-age-of-piracy",
+   "shot": "shots/the-not-very-golden-age-of-piracy.webp",
+   "at": "2026-12-14T21:53:22.998Z"
+  },
+  "itch:sheepolution.itch.io/vox-regis": {
+   "repo": "itch:sheepolution.itch.io/vox-regis",
+   "status": "keep",
+   "why": "best of 6 frames (score 5.93)",
+   "slug": "vox-regis",
+   "shot": "shots/vox-regis.webp",
+   "at": "2026-12-14T21:53:45.023Z"
+  },
+  "itch:bippinbits.itch.io/orbles": {
+   "repo": "itch:bippinbits.itch.io/orbles",
+   "status": "keep",
+   "why": "best of 6 frames (score 18.08)",
+   "slug": "orbles",
+   "shot": "shots/orbles.webp",
+   "at": "2026-12-14T21:54:19.974Z"
+  },
+  "itch:ben-cardino.itch.io/paxastra": {
+   "repo": "itch:ben-cardino.itch.io/paxastra",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:54:46.687Z"
+  },
+  "itch:pillowcastle.itch.io/pedigreed": {
+   "repo": "itch:pillowcastle.itch.io/pedigreed",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T21:55:12.563Z"
+  },
+  "itch:st1sdan.itch.io/when-the-clock-stops": {
+   "repo": "itch:st1sdan.itch.io/when-the-clock-stops",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:02:31.733Z"
+  },
+  "itch:thepaperpilot.itch.io/advent-incremental": {
+   "repo": "itch:thepaperpilot.itch.io/advent-incremental",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:03:40.563Z"
+  },
+  "itch:chaostheorygames.itch.io/stoneheart-archive": {
+   "repo": "itch:chaostheorygames.itch.io/stoneheart-archive",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:04:04.276Z"
+  },
+  "itch:papacorps.itch.io/wizards-of-lezama": {
+   "repo": "itch:papacorps.itch.io/wizards-of-lezama",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:04:26.903Z"
+  },
+  "itch:bearsharktopus.itch.io/ritual-cleanup-crew": {
+   "repo": "itch:bearsharktopus.itch.io/ritual-cleanup-crew",
+   "status": "reject",
+   "why": "every frame is blank",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:06:10.581Z"
+  },
+  "itch:linosa-games.itch.io/engine-tuning-factory": {
+   "repo": "itch:linosa-games.itch.io/engine-tuning-factory",
+   "status": "keep",
+   "why": "best of 6 frames (score 14.05)",
+   "slug": "engine-tuning-factory",
+   "shot": "shots/engine-tuning-factory.webp",
+   "at": "2026-12-14T22:06:36.408Z"
+  },
+  "itch:kornel.itch.io/nethercard-kingdom": {
+   "repo": "itch:kornel.itch.io/nethercard-kingdom",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:07:16.675Z"
+  },
+  "itch:stark52.itch.io/mad": {
+   "repo": "itch:stark52.itch.io/mad",
+   "status": "reject",
+   "why": "browser died three times",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:07:25.112Z"
+  },
+  "itch:kranerr.itch.io/ascendant-dao": {
+   "repo": "itch:kranerr.itch.io/ascendant-dao",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:08:51.657Z"
+  },
+  "itch:doodlewarestudios.itch.io/there-is-a-war-in-my-notebook": {
+   "repo": "itch:doodlewarestudios.itch.io/there-is-a-war-in-my-notebook",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T22:09:32.424Z"
   }
  }
 }

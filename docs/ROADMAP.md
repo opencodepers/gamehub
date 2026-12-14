@@ -42,6 +42,23 @@ Six frames a game, scored and written to the capture file. A copy of a
 commercial game and a page that links a shop are refused by rule. 15 copies and
 1 shop front never reached the browser.
 
+## Tried and failed: a learned picture picker, second measure (1.18.0)
+
+The set grew from 97 to 261 pictures (150 gameplay, 111 menu), all judged on
+numbered contact sheets and all kept in `data/frame-labelled/`. The same five
+folds, grouped by page, gave:
+
+| Rule | Right | Wrong | Accuracy |
+| --- | ---: | ---: | ---: |
+| Logistic regression | 126 | 135 | 48.3% |
+| Five nearest neighbours | 157 | 104 | 60.2% |
+| The old rule (frame score 0.5) | 129 | 132 | 49.4% |
+| Always saying the common label | 150 | 111 | 57.5% |
+
+The model beats the old rule by 11 points and always-menu by 2.7 points. Seven
+pictures out of 261 is not a real margin, so the pick keeps the old rule. The
+folds were not tuned: same folds, same k, no second try.
+
 ## Tried and failed: a learned picture picker (1.17.0)
 
 Three cheap signals had failed, so the picker was taught from the pictures
@@ -88,17 +105,22 @@ the games draw their start prompt on the canvas inside an itch.io iframe.
 Centre motion does not separate a menu with an animated middle from a game.
 The hit rate fell from 9 of 29 to 5 of 28.
 
-## Next: the scorer still keeps menus
+## Next: the browser, and the click rule
 
-On a sample of 26 picks, 4 showed the game running. A menu with an animated
-background scores like a game, and the learned model of 1.17.0 does not beat
-the old rule by enough to help. Two ways forward, both cheap to try:
+Two limits showed up in 1.18.0, and both are now bigger than the picture picker.
 
-1. More labels. Every capture run adds about ten judged pictures; at 300 the
-   same model can be measured again on the same folds.
-2. A picture of the page, not only the frame: the itch.io page shows the game's
-   own cover and its tags, and a game with a `Play` button still on screen has
-   not started.
+1. **The browser.** Five capture runs read 203 pages and needed 11 restarts in
+   one of them. A run that keeps 19 of 80 pages is a good run. The next step is
+   a fresh browser every 20 pages, or a second machine, not a better walk.
+2. **The click rule.** Seven pages in one run were refused because the middle
+   did not change after a click. Idle and card games often wait for a key or a
+   card, not a click, so the rule turns away the two shelves that are thinnest.
+   The fix is to accept a page when the click moves the middle **or** two frames
+   after the click differ anywhere, and to measure that change on the same 261
+   labelled pictures before it goes in.
+
+On a sample of 25 picks, 8 showed the game running. A menu with an animated
+background still scores like a game.
 
 ## Blocked: the browser on heavy pages
 

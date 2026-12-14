@@ -73,7 +73,7 @@ const GENRE_WORDS = [
  * The two thin shelves: Idle (about 47 games) and Board & Cards (84). When the
  * walk can choose, it walks these lists first and one page deeper.
  */
-const PREFERRED = /(tag-idle|tag-clicker|tag-incremental|tag-idle-game|genre-card|tag-board-game|tag-card-game|tag-boardgames)/i;
+const PREFERRED = /(tag-idle|tag-clicker|tag-incremental|tag-idle-game|genre-card|tag-board-game|tag-card-game|tag-boardgames|genre-simulation|tag-simulation|genre-strategy|tag-strategy|tag-tycoon|tag-management|tag-city-builder)/i;
 const ordered = [...BROWSE].sort((a, b) => Number(PREFERRED.test(b)) - Number(PREFERRED.test(a)));
 const pagesFor = (url) => (PREFERRED.test(url) ? PAGES + 4 : PAGES);
 

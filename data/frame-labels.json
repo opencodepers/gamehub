@@ -1,8 +1,57 @@
 [
  {
+  "slug": "08800-space-organizer",
+  "page": "https://play.js13kgames.com/08800-space-organizer",
+  "frame": "data/frame-labelled/08800-space-organizer.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "13kars",
+  "page": "https://play.js13kgames.com/13kars",
+  "frame": "data/frame-labelled/13kars.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "2ap-backyard-assault",
+  "page": "https://play.js13kgames.com/2ap-backyard-assault",
+  "frame": "data/frame-labelled/2ap-backyard-assault.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "404-orbiting-asteroids",
+  "page": "https://play.js13kgames.com/404-orbiting-asteroids",
+  "frame": "data/frame-labelled/404-orbiting-asteroids.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "a-box-invaders",
+  "page": "https://play.js13kgames.com/a-box-invaders",
+  "frame": "data/frame-labelled/a-box-invaders.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "a-voiding-your-problems",
+  "page": "https://play.js13kgames.com/a-voiding-your-problems",
+  "frame": "data/frame-labelled/a-voiding-your-problems.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "about-time",
   "page": "https://ameblohsh.itch.io/about-time",
   "frame": "data/frame-labelled/about-time.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "admiral-schiffchen",
+  "page": "https://play.js13kgames.com/admiral-schiffchen",
+  "frame": "data/frame-labelled/admiral-schiffchen.webp",
   "label": "menu",
   "at": null
  },
@@ -21,9 +70,86 @@
   "at": 7000
  },
  {
+  "slug": "ai-begone",
+  "page": "https://play.js13kgames.com/ai-begone/",
+  "frame": "data/frame-labelled/ai-begone.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "alter",
+  "page": "https://play.js13kgames.com/alter",
+  "frame": "data/frame-labelled/alter.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "another-day-at-the-website-factory",
+  "page": "https://play.js13kgames.com/another-day-at-the-website-factory",
+  "frame": "data/frame-labelled/another-day-at-the-website-factory.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "around-the-world",
+  "page": "https://jesuslovestyler.github.io/Around-the-world",
+  "frame": "data/frame-labelled/around-the-world.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "artificer",
   "page": "https://purejamgames.itch.io/artificer",
   "frame": "data/frame-labelled/artificer.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "asteroids-extended",
+  "page": "https://play.js13kgames.com/asteroids-extended",
+  "frame": "data/frame-labelled/asteroids-extended.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "audio-dash",
+  "page": "https://play.js13kgames.com/audio-dash",
+  "frame": "data/frame-labelled/audio-dash.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "babybouncingballgame",
+  "page": "https://woutervanwijk.github.io/babybouncingballgame",
+  "frame": "data/frame-labelled/babybouncingballgame.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "back-to-game",
+  "page": "https://play.js13kgames.com/back-to-game/",
+  "frame": "data/frame-labelled/back-to-game.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "backlit-treasure-escape",
+  "page": "https://play.js13kgames.com/backlit-treasure-escape",
+  "frame": "data/frame-labelled/backlit-treasure-escape.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "baghchal",
+  "page": "https://sumn2u.github.io/baghchal",
+  "frame": "data/frame-labelled/baghchal.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "battlechoc",
+  "page": "https://battlechoc.com",
+  "frame": "data/frame-labelled/battlechoc.webp",
   "label": "menu",
   "at": null
  },
@@ -42,11 +168,46 @@
   "at": null
  },
  {
+  "slug": "belly-flop",
+  "page": "https://play.js13kgames.com/belly-flop",
+  "frame": "data/frame-labelled/belly-flop.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "berserker-and-thumbnail-maker",
   "page": "https://andretchen.itch.io/berserker-and-thumbnail-maker",
   "frame": "data/frame-labelled/berserker-and-thumbnail-maker.webp",
   "label": "menu",
   "at": 3600
+ },
+ {
+  "slug": "binding-isaac",
+  "page": "https://yisa.codefather.cn/",
+  "frame": "data/frame-labelled/binding-isaac.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "bitty-jump",
+  "page": "https://play.js13kgames.com/bitty-jump/",
+  "frame": "data/frame-labelled/bitty-jump.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "black-zen-white",
+  "page": "https://boodbarbak.github.io/black-zen-white",
+  "frame": "data/frame-labelled/black-zen-white.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "blitz-tactics",
+  "page": "https://blitztactics.com",
+  "frame": "data/frame-labelled/blitz-tactics.webp",
+  "label": "gameplay",
+  "at": null
  },
  {
   "slug": "bloom",
@@ -56,9 +217,37 @@
   "at": null
  },
  {
+  "slug": "boingkat",
+  "page": "https://js13kgames.com/2025/games/boing-kat",
+  "frame": "data/frame-labelled/boingkat.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "bounce-back",
+  "page": "https://play.js13kgames.com/bounce-back",
+  "frame": "data/frame-labelled/bounce-back.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "brewing-disaster",
+  "page": "https://play.js13kgames.com/brewing-disaster",
+  "frame": "data/frame-labelled/brewing-disaster.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "bru-boegie-get-da-sugar",
   "page": "https://mikdog.itch.io/bru-boegie-get-da-sugar",
   "frame": "data/frame-labelled/bru-boegie-get-da-sugar.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "buggytar",
+  "page": "https://play.js13kgames.com/buggytar",
+  "frame": "data/frame-labelled/buggytar.webp",
   "label": "menu",
   "at": null
  },
@@ -77,11 +266,39 @@
   "at": 3600
  },
  {
+  "slug": "bye-roll",
+  "page": "https://play.js13kgames.com/bye-roll",
+  "frame": "data/frame-labelled/bye-roll.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "can-you-hear-me",
+  "page": "https://play.js13kgames.com/can-you-hear-me",
+  "frame": "data/frame-labelled/can-you-hear-me.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "cardice",
+  "page": "https://play.js13kgames.com/cardice",
+  "frame": "data/frame-labelled/cardice.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "cat-fish-catfish",
   "page": "https://parsenoire.itch.io/cat-fish-catfish",
   "frame": "data/frame-labelled/cat-fish-catfish.webp",
   "label": "menu",
   "at": 3600
+ },
+ {
+  "slug": "cat-goric-escape-from-the-warp-chamber",
+  "page": "https://play.js13kgames.com/cat-goric-escape-from-the-warp-chamber",
+  "frame": "data/frame-labelled/cat-goric-escape-from-the-warp-chamber.webp",
+  "label": "gameplay",
+  "at": null
  },
  {
   "slug": "catburglar",
@@ -91,9 +308,23 @@
   "at": 13000
  },
  {
+  "slug": "cathedral-builder",
+  "page": "https://play.js13kgames.com/cathedral-builder",
+  "frame": "data/frame-labelled/cathedral-builder.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "cherry-rescue",
   "page": "https://grafxkid.itch.io/cherry-rescue",
   "frame": "data/frame-labelled/cherry-rescue.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "chinesechessonline",
+  "page": "https://frei-x.github.io/ChineseChessOnline/",
+  "frame": "data/frame-labelled/chinesechessonline.webp",
   "label": "gameplay",
   "at": null
  },
@@ -112,6 +343,27 @@
   "at": null
  },
  {
+  "slug": "civic-nightmare",
+  "page": "https://daniele-cangi.github.io/civic-nightmare/",
+  "frame": "data/frame-labelled/civic-nightmare.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "clawz",
+  "page": "https://play.js13kgames.com/clawz",
+  "frame": "data/frame-labelled/clawz.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "coinpusher",
+  "page": "https://seapusher.com",
+  "frame": "data/frame-labelled/coinpusher.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "colormuse",
   "page": "https://thejohnyfeed.itch.io/colormuse",
   "frame": "data/frame-labelled/colormuse.webp",
@@ -119,9 +371,37 @@
   "at": 9000
  },
  {
+  "slug": "connect4",
+  "page": "https://iammanish17.github.io/Connect4",
+  "frame": "data/frame-labelled/connect4.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "cosmic-dash-jam-2025",
+  "page": "https://insality.itch.io/cosmic-dash",
+  "frame": "data/frame-labelled/cosmic-dash-jam-2025.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "cottagecore-dress-up",
   "page": "https://annaglin.itch.io/cottagecore-dress-up",
   "frame": "data/frame-labelled/cottagecore-dress-up.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "crappybird",
+  "page": "https://varunpant.com/resources/CrappyBird/index.html",
+  "frame": "data/frame-labelled/crappybird.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "cube-13",
+  "page": "https://play.js13kgames.com/cube-13/",
+  "frame": "data/frame-labelled/cube-13.webp",
   "label": "gameplay",
   "at": null
  },
@@ -133,10 +413,59 @@
   "at": 5400
  },
  {
+  "slug": "cyber-game-architecture",
+  "page": "https://cyber-game-architecture-game-client.vercel.app",
+  "frame": "data/frame-labelled/cyber-game-architecture.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "darkline-paws",
+  "page": "https://play.js13kgames.com/darkline-paws",
+  "frame": "data/frame-labelled/darkline-paws.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "death-golf",
+  "page": "https://play.js13kgames.com/death-golf",
+  "frame": "data/frame-labelled/death-golf.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "deep-space",
+  "page": "https://dp.eray.top",
+  "frame": "data/frame-labelled/deep-space.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "demonettes",
   "page": "https://onelevelstudio.itch.io/demonettes",
   "frame": "data/frame-labelled/demonettes.webp",
   "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "deus-x-machina",
+  "page": "https://artchive.itch.io/deus-x-machina",
+  "frame": "data/frame-labelled/deus-x-machina.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "distant-friends",
+  "page": "https://play.js13kgames.com/distant-friends/",
+  "frame": "data/frame-labelled/distant-friends.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "dodos-escaping-from-extinction",
+  "page": "https://play.js13kgames.com/dodos-escaping-from-extinction",
+  "frame": "data/frame-labelled/dodos-escaping-from-extinction.webp",
+  "label": "gameplay",
   "at": null
  },
  {
@@ -161,6 +490,13 @@
   "at": 3600
  },
  {
+  "slug": "doom2d-forever",
+  "page": "https://doom2d.org",
+  "frame": "data/frame-labelled/doom2d-forever.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "dracunite",
   "page": "https://securas.itch.io/dracunite",
   "frame": "data/frame-labelled/dracunite.webp",
@@ -175,9 +511,51 @@
   "at": 9000
  },
  {
+  "slug": "dream-arcade",
+  "page": "https://ritrls.github.io/dream-arcade-demo/",
+  "frame": "data/frame-labelled/dream-arcade.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "duelo",
+  "page": "https://play.js13kgames.com/duelo",
+  "frame": "data/frame-labelled/duelo.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "dwarfs-there-and-back-again",
+  "page": "https://play.js13kgames.com/dwarfs-there-and-back-again",
+  "frame": "data/frame-labelled/dwarfs-there-and-back-again.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "efcm",
   "page": "https://mausimus.itch.io/efcm",
   "frame": "data/frame-labelled/efcm.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "element-war",
+  "page": "https://play.js13kgames.com/element-war",
+  "frame": "data/frame-labelled/element-war.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "emergency-mode",
+  "page": "https://richteaman.itch.io/emergency-mode",
+  "frame": "data/frame-labelled/emergency-mode.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "equal-to-p",
+  "page": "https://ligen131.github.io/equal_to_p/",
+  "frame": "data/frame-labelled/equal-to-p.webp",
   "label": "gameplay",
   "at": null
  },
@@ -189,10 +567,45 @@
   "at": 3600
  },
  {
+  "slug": "euphrosine-wants-ten-dots",
+  "page": "https://quinten.github.io/euphrosine-wants-ten-dots",
+  "frame": "data/frame-labelled/euphrosine-wants-ten-dots.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "extremely-extreme-sports",
+  "page": "https://kuviman.itch.io/extremely-extreme-sports",
+  "frame": "data/frame-labelled/extremely-extreme-sports.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "fallen-memoir",
+  "page": "https://kraewon7422.github.io/fallen-memoir/",
+  "frame": "data/frame-labelled/fallen-memoir.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "feast-night",
+  "page": "https://play.js13kgames.com/feast-night",
+  "frame": "data/frame-labelled/feast-night.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "feed-my-vampire-girlfriend",
   "page": "https://blushrelay.itch.io/feed-my-vampire-girlfriend",
   "frame": "data/frame-labelled/feed-my-vampire-girlfriend.webp",
   "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "find-all-pages",
+  "page": "https://play.js13kgames.com/find-all-pages",
+  "frame": "data/frame-labelled/find-all-pages.webp",
+  "label": "gameplay",
   "at": null
  },
  {
@@ -203,6 +616,13 @@
   "at": 1800
  },
  {
+  "slug": "flappy-ball",
+  "page": "https://johndev19.github.io/Flappy-Ball",
+  "frame": "data/frame-labelled/flappy-ball.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "floe",
   "page": "https://the-mountain.itch.io/floe",
   "frame": "data/frame-labelled/floe.webp",
@@ -210,11 +630,32 @@
   "at": 5400
  },
  {
+  "slug": "flour-oh-flour",
+  "page": "https://platane.github.io/flour-oh-flour",
+  "frame": "data/frame-labelled/flour-oh-flour.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "forest-nothing",
   "page": "https://quantumgames-studio.itch.io/forest-nothing",
   "frame": "data/frame-labelled/forest-nothing.webp",
   "label": "gameplay",
   "at": 5400
+ },
+ {
+  "slug": "fortuna-dice-show",
+  "page": "https://jeiel85.github.io/fortuna-dice-show/",
+  "frame": "data/frame-labelled/fortuna-dice-show.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "frog-jumper",
+  "page": "https://play.js13kgames.com/frog-jumper/",
+  "frame": "data/frame-labelled/frog-jumper.webp",
+  "label": "gameplay",
+  "at": null
  },
  {
   "slug": "from-below",
@@ -231,10 +672,38 @@
   "at": 1500
  },
  {
+  "slug": "fusegrid",
+  "page": "https://hmarzban.github.io/fusegrid/",
+  "frame": "data/frame-labelled/fusegrid.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "game-off-2026-2",
+  "page": "https://vladimirli.github.io/game-off-2026",
+  "frame": "data/frame-labelled/game-off-2026-2.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "genesis-2",
   "page": "https://user0x7f.itch.io/genesis-2",
   "frame": "data/frame-labelled/genesis-2.webp",
   "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "get-back-up",
+  "page": "https://play.js13kgames.com/get-back-up",
+  "frame": "data/frame-labelled/get-back-up.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "glidiebirdie",
+  "page": "https://0thernes.github.io/glidiebirdie",
+  "frame": "data/frame-labelled/glidiebirdie.webp",
+  "label": "gameplay",
   "at": null
  },
  {
@@ -245,11 +714,25 @@
   "at": null
  },
  {
+  "slug": "gnomedom",
+  "page": "https://play.js13kgames.com/gnomedom",
+  "frame": "data/frame-labelled/gnomedom.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "go-blo",
   "page": "https://huindie.itch.io/go-blo",
   "frame": "data/frame-labelled/go-blo.webp",
   "label": "menu",
   "at": 3600
+ },
+ {
+  "slug": "gourdlets",
+  "page": "https://aunty-games.itch.io/gourdlets",
+  "frame": "data/frame-labelled/gourdlets.webp",
+  "label": "gameplay",
+  "at": null
  },
  {
   "slug": "grand-fix",
@@ -266,6 +749,13 @@
   "at": 9000
  },
  {
+  "slug": "growquickly",
+  "page": "https://tic80.com/dev/congusbongus/grow_quickly",
+  "frame": "data/frame-labelled/growquickly.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "halloween-scrooge",
   "page": "https://hamiltonhour.itch.io/halloween-scrooge",
   "frame": "data/frame-labelled/halloween-scrooge.webp",
@@ -273,10 +763,31 @@
   "at": null
  },
  {
+  "slug": "hang-by-a-thread",
+  "page": "https://play.js13kgames.com/hang-by-a-thread/",
+  "frame": "data/frame-labelled/hang-by-a-thread.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "hellhuntgb",
   "page": "https://t19gs.itch.io/hellhuntgb",
   "frame": "data/frame-labelled/hellhuntgb.webp",
   "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "hellshard",
+  "page": "https://hellshard.vercel.app",
+  "frame": "data/frame-labelled/hellshard.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "highway-404",
+  "page": "https://play.js13kgames.com/highway-404",
+  "frame": "data/frame-labelled/highway-404.webp",
+  "label": "gameplay",
   "at": null
  },
  {
@@ -308,6 +819,27 @@
   "at": 3600
  },
  {
+  "slug": "housefly",
+  "page": "https://dacap.itch.io/housefly",
+  "frame": "data/frame-labelled/housefly.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "hunt-shadow",
+  "page": "https://bluestreak0.itch.io/hunt-for-the-shadow-rider",
+  "frame": "data/frame-labelled/hunt-shadow.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern",
+  "page": "https://play.js13kgames.com/i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern",
+  "frame": "data/frame-labelled/i-want-to-help-fight-the-demon-overlord-but-im-just-an-intern.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "icy-porch",
   "page": "https://jebouin.itch.io/icy-porch",
   "frame": "data/frame-labelled/icy-porch.webp",
@@ -322,6 +854,20 @@
   "at": null
  },
  {
+  "slug": "infinite-pokemon",
+  "page": "https://infinite-pokemon-blond.vercel.app",
+  "frame": "data/frame-labelled/infinite-pokemon.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "invaderz",
+  "page": "https://victorribeiro.com/invaderz",
+  "frame": "data/frame-labelled/invaderz.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "irori",
   "page": "https://pomepomelo.itch.io/irori",
   "frame": "data/frame-labelled/irori.webp",
@@ -332,6 +878,55 @@
   "slug": "its-a-promise",
   "page": "https://foxpancakes.itch.io/its-a-promise",
   "frame": "data/frame-labelled/its-a-promise.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "iyellowballweb",
+  "page": "https://vidipt89.github.io/iYellowBallWeb/",
+  "frame": "data/frame-labelled/iyellowballweb.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "jazz",
+  "page": "https://play.js13kgames.com/jazz/",
+  "frame": "data/frame-labelled/jazz.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "js13k-13th-century",
+  "page": "https://js13kgames.com/2023/games/meandering-medieval-merchant",
+  "frame": "data/frame-labelled/js13k-13th-century.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "js13k-glitch",
+  "page": "https://js13kgames.com/2016/games/glitchformer",
+  "frame": "data/frame-labelled/js13k-glitch.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "jumpso",
+  "page": "https://play.js13kgames.com/jumpso",
+  "frame": "data/frame-labelled/jumpso.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "keepem-404",
+  "page": "https://play.js13kgames.com/keepem-404",
+  "frame": "data/frame-labelled/keepem-404.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "knight",
+  "page": "https://play.js13kgames.com/knight",
+  "frame": "data/frame-labelled/knight.webp",
   "label": "menu",
   "at": null
  },
@@ -350,11 +945,53 @@
   "at": 3600
  },
  {
+  "slug": "labyio",
+  "page": "https://play.js13kgames.com/labyio",
+  "frame": "data/frame-labelled/labyio.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "last-viking",
+  "page": "https://play.js13kgames.com/last-viking",
+  "frame": "data/frame-labelled/last-viking.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "laszlovania",
   "page": "https://edward-la-barbera.itch.io/laszlovania",
   "frame": "data/frame-labelled/laszlovania.webp",
   "label": "gameplay",
   "at": 1800
+ },
+ {
+  "slug": "ldjam38",
+  "page": "https://grena.itch.io/pod2000",
+  "frame": "data/frame-labelled/ldjam38.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "librehold",
+  "page": "https://librehold.org",
+  "frame": "data/frame-labelled/librehold.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "linjat",
+  "page": "https://linjat.snellman.net/",
+  "frame": "data/frame-labelled/linjat.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "logic-shooter",
+  "page": "https://play.js13kgames.com/logic-shooter",
+  "frame": "data/frame-labelled/logic-shooter.webp",
+  "label": "menu",
+  "at": null
  },
  {
   "slug": "looper",
@@ -364,11 +1001,81 @@
   "at": 3600
  },
  {
+  "slug": "lost-in-metaverse",
+  "page": "https://play.js13kgames.com/lost-in-metaverse/",
+  "frame": "data/frame-labelled/lost-in-metaverse.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "lost-time",
+  "page": "https://play.js13kgames.com/lost-time",
+  "frame": "data/frame-labelled/lost-time.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "luna-adventures",
+  "page": "https://xnt.github.io/luna-adventures",
+  "frame": "data/frame-labelled/luna-adventures.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "marble-race-generator",
   "page": "https://hawslc.itch.io/marble-race-generator",
   "frame": "data/frame-labelled/marble-race-generator.webp",
   "label": "menu",
   "at": 13000
+ },
+ {
+  "slug": "marco",
+  "page": "https://play.js13kgames.com/marco",
+  "frame": "data/frame-labelled/marco.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "material-snake",
+  "page": "https://snake.atanas.info",
+  "frame": "data/frame-labelled/material-snake.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "mazex",
+  "page": "https://lobhaskul.github.io/MazeX/",
+  "frame": "data/frame-labelled/mazex.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "meoq-n-shadow",
+  "page": "https://play.js13kgames.com/meoq-n-shadow",
+  "frame": "data/frame-labelled/meoq-n-shadow.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "midfightmasses",
+  "page": "https://gamejolt.com/games/midfightmasses/646339",
+  "frame": "data/frame-labelled/midfightmasses.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "mineworld",
+  "page": "https://evedensity.github.io/MineWorld/",
+  "frame": "data/frame-labelled/mineworld.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "mission-darkwhite",
+  "page": "https://play.js13kgames.com/mission-darkwhite",
+  "frame": "data/frame-labelled/mission-darkwhite.webp",
+  "label": "gameplay",
+  "at": null
  },
  {
   "slug": "mona-slime-adventure",
@@ -378,9 +1085,23 @@
   "at": null
  },
  {
+  "slug": "mongol-march",
+  "page": "https://play.js13kgames.com/mongol-march",
+  "frame": "data/frame-labelled/mongol-march.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "moonwatch",
   "page": "https://thejaspel.itch.io/moonwatch",
   "frame": "data/frame-labelled/moonwatch.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "mouline-the-rouge",
+  "page": "https://neopolis.itch.io/mouline-the-rouge",
+  "frame": "data/frame-labelled/mouline-the-rouge.webp",
   "label": "gameplay",
   "at": null
  },
@@ -406,11 +1127,39 @@
   "at": null
  },
  {
+  "slug": "n-gon",
+  "page": "https://landgreen.github.io/n-gon",
+  "frame": "data/frame-labelled/n-gon.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "neon-ledger",
+  "page": "https://jeiel85.github.io/neon-ledger",
+  "frame": "data/frame-labelled/neon-ledger.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "network-hell",
+  "page": "https://play.js13kgames.com/network-hell",
+  "frame": "data/frame-labelled/network-hell.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "nezukorun",
   "page": "https://nostradamon.itch.io/nezukorun",
   "frame": "data/frame-labelled/nezukorun.webp",
   "label": "gameplay",
   "at": 12000
+ },
+ {
+  "slug": "non-mewtonian-cat",
+  "page": "https://play.js13kgames.com/non-mewtonian-cat",
+  "frame": "data/frame-labelled/non-mewtonian-cat.webp",
+  "label": "menu",
+  "at": null
  },
  {
   "slug": "novena",
@@ -427,6 +1176,13 @@
   "at": null
  },
  {
+  "slug": "odoakersaquariumspiel",
+  "page": "https://marcelpetrick.github.io/OdoakersAquariumSpiel/",
+  "frame": "data/frame-labelled/odoakersaquariumspiel.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "off-day",
   "page": "https://viv-url.itch.io/off-day",
   "frame": "data/frame-labelled/off-day.webp",
@@ -434,9 +1190,37 @@
   "at": null
  },
  {
+  "slug": "oggys-curse",
+  "page": "https://play.js13kgames.com/oggys-curse",
+  "frame": "data/frame-labelled/oggys-curse.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "one-more-launch",
   "page": "https://feliperfeit0.itch.io/one-more-launch",
   "frame": "data/frame-labelled/one-more-launch.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "open-party-lab",
+  "page": "https://hartwich.github.io/Open-Party-Lab",
+  "frame": "data/frame-labelled/open-party-lab.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "orbit-jump",
+  "page": "https://play.js13kgames.com/orbit-jump",
+  "frame": "data/frame-labelled/orbit-jump.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "overclockexe",
+  "page": "https://play.js13kgames.com/overclockexe",
+  "frame": "data/frame-labelled/overclockexe.webp",
   "label": "gameplay",
   "at": null
  },
@@ -469,11 +1253,46 @@
   "at": 3500
  },
  {
+  "slug": "pawfect-stack-oracle-of-order",
+  "page": "https://play.js13kgames.com/pawfect-stack-oracle-of-order",
+  "frame": "data/frame-labelled/pawfect-stack-oracle-of-order.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "pbs-2d",
   "page": "https://randgamedev.itch.io/pbs-2d",
   "frame": "data/frame-labelled/pbs-2d.webp",
   "label": "gameplay",
   "at": 3500
+ },
+ {
+  "slug": "phaser-1942-clone",
+  "page": "https://codewritingcow.github.io/phaser-1942-clone",
+  "frame": "data/frame-labelled/phaser-1942-clone.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "pig-game",
+  "page": "https://gouri-panda.github.io/Pig-game/",
+  "frame": "data/frame-labelled/pig-game.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "pixel-platformer",
+  "page": "https://stonedhawk.github.io/pixel-platformer/",
+  "frame": "data/frame-labelled/pixel-platformer.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "planet-b",
+  "page": "https://play.js13kgames.com/planet-b",
+  "frame": "data/frame-labelled/planet-b.webp",
+  "label": "gameplay",
+  "at": null
  },
  {
   "slug": "play-catastrophe-crow",
@@ -483,10 +1302,38 @@
   "at": 13000
  },
  {
+  "slug": "pocketmaine",
+  "page": "https://jamesccupps.github.io/PocketMaine",
+  "frame": "data/frame-labelled/pocketmaine.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "pong-game-html5-canvas-javascript-browser-game",
+  "page": "https://mdjamin.github.io/pong-game-html5-canvas-javascript-browser-game/",
+  "frame": "data/frame-labelled/pong-game-html5-canvas-javascript-browser-game.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "princess-of-corinium",
+  "page": "https://play.js13kgames.com/princess-of-corinium",
+  "frame": "data/frame-labelled/princess-of-corinium.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "project-earth",
   "page": "https://anstabo.itch.io/project-earth",
   "frame": "data/frame-labelled/project-earth.webp",
   "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "projectpark2",
+  "page": "https://jas-singh-code.github.io/ProjectPark2/",
+  "frame": "data/frame-labelled/projectpark2.webp",
+  "label": "gameplay",
   "at": null
  },
  {
@@ -511,9 +1358,100 @@
   "at": null
  },
  {
+  "slug": "putt-till-you-die",
+  "page": "https://play.js13kgames.com/putt-till-you-die",
+  "frame": "data/frame-labelled/putt-till-you-die.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "qqt-bun6",
+  "page": "https://qqt.starovo.top",
+  "frame": "data/frame-labelled/qqt-bun6.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "radiospace-failure",
+  "page": "https://play.js13kgames.com/radiospace-failure",
+  "frame": "data/frame-labelled/radiospace-failure.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "rainbow-drift",
+  "page": "https://andreagriffiths11.github.io/rainbow-drift/game",
+  "frame": "data/frame-labelled/rainbow-drift.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "raining-sky",
+  "page": "https://clemix37.github.io/raining-sky",
+  "frame": "data/frame-labelled/raining-sky.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "react-roguelike",
+  "page": "https://react-roguelike-demo.netlify.app",
+  "frame": "data/frame-labelled/react-roguelike.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "red-handed",
   "page": "https://badpiggy.itch.io/red-handed",
   "frame": "data/frame-labelled/red-handed.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "reversed-sandwich-maker",
+  "page": "https://play.js13kgames.com/reversed-sandwich-maker/",
+  "frame": "data/frame-labelled/reversed-sandwich-maker.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "right",
+  "page": "https://play.js13kgames.com/right",
+  "frame": "data/frame-labelled/right.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "road-the-game",
+  "page": "https://play.js13kgames.com/road-the-game",
+  "frame": "data/frame-labelled/road-the-game.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "rocketpult",
+  "page": "https://parsenoire.itch.io/rocketpult",
+  "frame": "data/frame-labelled/rocketpult.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "rotten-soup",
+  "page": "https://rotten-soup.larkenx.me/#",
+  "frame": "data/frame-labelled/rotten-soup.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "ruggrogue",
+  "page": "https://tungtn.itch.io/ruggrogue",
+  "frame": "data/frame-labelled/ruggrogue.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "safe-space",
+  "page": "https://play.js13kgames.com/safe-space",
+  "frame": "data/frame-labelled/safe-space.webp",
   "label": "gameplay",
   "at": null
  },
@@ -525,9 +1463,37 @@
   "at": null
  },
  {
+  "slug": "scam-friends",
+  "page": "https://scam.gamefun.world",
+  "frame": "data/frame-labelled/scam-friends.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "seating-space-planner",
+  "page": "https://play.js13kgames.com/seating-space-planner",
+  "frame": "data/frame-labelled/seating-space-planner.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "second-sight-dead-reckoning",
   "page": "https://spoiledsweet.itch.io/second-sight-dead-reckoning",
   "frame": "data/frame-labelled/second-sight-dead-reckoning.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "seven-balls",
+  "page": "https://piecioshka.github.io/7balls/",
+  "frame": "data/frame-labelled/seven-balls.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "shippedtoosoon",
+  "page": "https://geekymoose.itch.io/shippedtoosoon",
+  "frame": "data/frame-labelled/shippedtoosoon.webp",
   "label": "gameplay",
   "at": null
  },
@@ -536,6 +1502,20 @@
   "page": "https://mrkogamedev.itch.io/shredoka-magical-girl-skateboarding",
   "frame": "data/frame-labelled/shredoka-magical-girl-skateboarding.webp",
   "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "signal-lost",
+  "page": "https://vuvko.itch.io/signal-lost",
+  "frame": "data/frame-labelled/signal-lost.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "skeleathon",
+  "page": "https://play.js13kgames.com/skeleathon",
+  "frame": "data/frame-labelled/skeleathon.webp",
+  "label": "gameplay",
   "at": null
  },
  {
@@ -560,9 +1540,65 @@
   "at": 1500
  },
  {
+  "slug": "smash-n-dab",
+  "page": "https://grey2scale.itch.io/smash-n-dab",
+  "frame": "data/frame-labelled/smash-n-dab.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "snake-with-kaboom",
+  "page": "https://snake-with-kaboom.netlify.app",
+  "frame": "data/frame-labelled/snake-with-kaboom.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "social-democracy",
   "page": "https://red-autumn.itch.io/social-democracy",
   "frame": "data/frame-labelled/social-democracy.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "soldier-run",
+  "page": "https://play.js13kgames.com/soldier-run",
+  "frame": "data/frame-labelled/soldier-run.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "space-cowboy",
+  "page": "https://play.js13kgames.com/space-cowboy",
+  "frame": "data/frame-labelled/space-cowboy.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "space-jam",
+  "page": "https://play.js13kgames.com/space-jam",
+  "frame": "data/frame-labelled/space-jam.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "space-wizard-toast-spinning",
+  "page": "https://play.js13kgames.com/space-wizard-toast-spinning",
+  "frame": "data/frame-labelled/space-wizard-toast-spinning.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "spaceminer",
+  "page": "https://mrbid.github.io/spaceminer",
+  "frame": "data/frame-labelled/spaceminer.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "spatial-poker",
+  "page": "https://play.js13kgames.com/spatial-poker",
+  "frame": "data/frame-labelled/spatial-poker.webp",
   "label": "gameplay",
   "at": null
  },
@@ -572,6 +1608,27 @@
   "frame": "data/frame-labelled/spolous.webp",
   "label": "menu",
   "at": 3600
+ },
+ {
+  "slug": "star-crasher",
+  "page": "https://play.js13kgames.com/star-crasher",
+  "frame": "data/frame-labelled/star-crasher.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "steamshot-13",
+  "page": "https://play.js13kgames.com/steamshot-13",
+  "frame": "data/frame-labelled/steamshot-13.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "strider",
+  "page": "https://gamejolt.com/games/platformer/strider/60063/",
+  "frame": "data/frame-labelled/strider.webp",
+  "label": "gameplay",
+  "at": null
  },
  {
   "slug": "sub-dragon",
@@ -585,6 +1642,13 @@
   "page": "https://zanthous.itch.io/suika-shapes",
   "frame": "data/frame-labelled/suika-shapes.webp",
   "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "super-backpacking",
+  "page": "https://play.js13kgames.com/super-backpacking-adventure/",
+  "frame": "data/frame-labelled/super-backpacking.webp",
+  "label": "menu",
   "at": null
  },
  {
@@ -602,9 +1666,51 @@
   "at": 5400
  },
  {
+  "slug": "supercold",
+  "page": "https://import-this.github.io/supercold",
+  "frame": "data/frame-labelled/supercold.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
   "slug": "sword-banner",
   "page": "https://bitrotgames.itch.io/sword-banner",
   "frame": "data/frame-labelled/sword-banner.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "tanky-mc-tankface",
+  "page": "https://js13kgames.com/entries/tanky-mctankface",
+  "frame": "data/frame-labelled/tanky-mc-tankface.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "terraform",
+  "page": "https://play.js13kgames.com/terraform",
+  "frame": "data/frame-labelled/terraform.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "the-dead-dont-die",
+  "page": "https://play.js13kgames.com/the-dead-dont-die/",
+  "frame": "data/frame-labelled/the-dead-dont-die.webp",
+  "label": "gameplay",
+  "at": null
+ },
+ {
+  "slug": "the-hidden-death",
+  "page": "https://play.js13kgames.com/the-hidden-death",
+  "frame": "data/frame-labelled/the-hidden-death.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "the-matr13k",
+  "page": "https://play.js13kgames.com/the-matr13k",
+  "frame": "data/frame-labelled/the-matr13k.webp",
   "label": "menu",
   "at": null
  },
@@ -623,9 +1729,37 @@
   "at": null
  },
  {
+  "slug": "the-unavoidable",
+  "page": "https://play.js13kgames.com/the-unavoidable",
+  "frame": "data/frame-labelled/the-unavoidable.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "thearrowgame",
+  "page": "https://the-arrow-game-1bbc9552076c.herokuapp.com",
+  "frame": "data/frame-labelled/thearrowgame.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "three-nights-lobotomized",
   "page": "https://spoonzard.itch.io/three-nights-lobotomized",
   "frame": "data/frame-labelled/three-nights-lobotomized.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "threecraft",
+  "page": "https://mc.liukairui.me/en",
+  "frame": "data/frame-labelled/threecraft.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "tim-e-scape",
+  "page": "https://tim-e-scape.vercel.app",
+  "frame": "data/frame-labelled/tim-e-scape.webp",
   "label": "menu",
   "at": null
  },
@@ -637,9 +1771,23 @@
   "at": null
  },
  {
+  "slug": "toontown-anywhere",
+  "page": "https://toontown.puffsco.com",
+  "frame": "data/frame-labelled/toontown-anywhere.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
   "slug": "toss-office",
   "page": "https://ravenous-den.itch.io/toss-office",
   "frame": "data/frame-labelled/toss-office.webp",
+  "label": "menu",
+  "at": null
+ },
+ {
+  "slug": "trapped",
+  "page": "https://starzonmyarmz.itch.io/trapped",
+  "frame": "data/frame-labelled/trapped.webp",
   "label": "menu",
   "at": null
  },
