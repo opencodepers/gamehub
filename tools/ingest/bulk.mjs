@@ -1758,7 +1758,9 @@ async function add() {
   const merged = [...games, ...entries].sort((a, b) => a.slug.localeCompare(b.slug));
   for (const entry of entries) {
     screens.push({ slug: entry.slug, status: 'ok', reason: `play field capture, ${entry.genre.toLowerCase()}` });
-    frames[entry.slug] = entry.embed ? 'allowed' : 'blocked';
+    // An itch.io game page never allows a frame, whatever its frame build does:
+    // the play page opens it on itch.io instead of showing a refusal.
+    frames[entry.slug] = !entry.outsite && entry.embed ? 'allowed' : 'blocked';
   }
   fs.writeFileSync('data/games.json', `${JSON.stringify(merged, null, 2)}\n`);
   fs.writeFileSync('data/screens.json', `${JSON.stringify(screens, null, 2)}\n`);
