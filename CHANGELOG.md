@@ -5,6 +5,39 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.13.0] - 2026-12-14
+
+**35 more games**, from a fresh walk of itch.io. The catalogue holds **2,316
+games**, live at <https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.13.0-site.zip` and `gamehub-v1.13.0-catalogue.zip`.
+
+### Added
+
+- A second itch.io walk, deeper than the first: pages 1 to 11 of the browse
+  lists, the genre and tag lists, and two new lists, **newest** and
+  **top-rated**. It continued from `out/itch-progress.json`. Two passes, 45 and
+  37 minutes, 12-second gap, no block.
+- 35 games from the queue: 9 puzzles, 7 action games, 5 platformers, 4
+  simulators, 3 strategy games, 3 narrative games, 2 RPGs and 2 idle games.
+
+### Notes
+
+- Per source: **35 from itch.io**, 0 from the Internet Archive, 0 from the
+  sliced GitHub search, 0 from the js13kGames archive, 0 from the jam topics, 0
+  from the code search.
+- Walk time: the first pass used all 45 minutes and 226 requests for 72 keeps.
+  The second pass reached 51 keeps in 37 minutes before it was stopped at a
+  page boundary, because a single listing page held 72 games.
+- Capture: 77 pages and 55 keeps in the first pass, then 48 pages and 28 keeps,
+  then the ten pages left at the end hung three times in a row and stopped the
+  run, as the rule says.
+- The queue holds **10** gated candidates. They hung on every try, so the next
+  turn needs a new walk more than a longer capture.
+- About half of the kept pictures were refused in the eye review: studio
+  logos, loading screens, plain menus and fan games of commercial titles.
+- Cards and play pages keep the framing from 1.10.0: picture, **Play on
+  <site>** in a new tab, and one line that says why.
+
 ## [1.12.0] - 2026-12-14
 
 **30 more games**, and a hang now costs one page, not the run. The catalogue

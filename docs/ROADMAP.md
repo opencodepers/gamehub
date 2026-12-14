@@ -29,6 +29,13 @@ A browser restart no longer counts toward a stop. Only three hangs in a row
 end a capture run. With that rule 30 games came from the queue, against 6 in
 1.11.0 with the same page cap.
 
+## Tick: a deeper walk (1.13.0)
+
+The walk now covers pages 1 to 11 of every browse list, plus the **newest** and
+**top-rated** lists. Two passes kept 123 games for the queue and did not block.
+The queue's weak point is not the walk but the eye review: about half of the
+kept pictures are logos, menus or loading screens.
+
 ## Blocked: the browser on heavy pages
 
 The 729 GitHub rows that passed the gate still need a picture. Chromium dies on

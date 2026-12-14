@@ -49,6 +49,9 @@ const BROWSE = [
   'https://itch.io/games/tag-arcade/html5',
   'https://itch.io/games/tag-retro/html5',
   'https://itch.io/games/tag-pixel-art/html5',
+  // The lists the queue is thinnest on: what is new and what is popular now.
+  'https://itch.io/games/newest/html5',
+  'https://itch.io/games/top-rated/html5',
 ];
 
 const PART_OF_SITE = /\b(awesome|list of|collection of|curated|showcase|asset pack|starter (kit|template)|game engine|level editor|map editor|tutorial|documentation)\b/i;

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T11:56:30.785Z",
- "restarts": 102,
+ "updated": "2026-12-14T14:13:01.505Z",
+ "restarts": 126,
  "rows": {
   "Aveek-Saha/Chrome-dinosaur-game-clone": {
    "repo": "Aveek-Saha/Chrome-dinosaur-game-clone",
@@ -3177,6 +3177,926 @@
    "slug": "frasier-fantasy",
    "shot": "shots/frasier-fantasy.webp",
    "at": "2026-12-14T11:55:09.879Z"
+  },
+  "itch:dedjo0.itch.io/cuphead-game-and-watch-edition": {
+   "repo": "itch:dedjo0.itch.io/cuphead-game-and-watch-edition",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "cuphead-game-and-watch-edition",
+   "shot": "shots/cuphead-game-and-watch-edition.webp",
+   "at": "2026-12-14T12:48:34.698Z"
+  },
+  "itch:varunramesh.itch.io/feedvid": {
+   "repo": "itch:varunramesh.itch.io/feedvid",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T12:48:43.632Z"
+  },
+  "itch:berickcook.itch.io/pacman": {
+   "repo": "itch:berickcook.itch.io/pacman",
+   "status": "reject",
+   "why": "blank or flat frame (sd 19)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T12:48:52.644Z"
+  },
+  "itch:tony123f.itch.io/dungeon-durban": {
+   "repo": "itch:tony123f.itch.io/dungeon-durban",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T12:49:00.630Z"
+  },
+  "itch:f0revermason.itch.io/five-nights-at-freddys-4-se": {
+   "repo": "itch:f0revermason.itch.io/five-nights-at-freddys-4-se",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "five-nights-at-freddys-4-se",
+   "shot": "shots/five-nights-at-freddys-4-se.webp",
+   "at": "2026-12-14T12:49:12.471Z"
+  },
+  "itch:graebor.itch.io/nxtwpn10": {
+   "repo": "itch:graebor.itch.io/nxtwpn10",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "nxtwpn10",
+   "shot": "shots/nxtwpn10.webp",
+   "at": "2026-12-14T12:49:36.906Z"
+  },
+  "itch:dodoot.itch.io/beetles-tower": {
+   "repo": "itch:dodoot.itch.io/beetles-tower",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "beetles-tower",
+   "shot": "shots/beetles-tower.webp",
+   "at": "2026-12-14T12:49:53.899Z"
+  },
+  "itch:rujogames.itch.io/protektor": {
+   "repo": "itch:rujogames.itch.io/protektor",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "protektor",
+   "shot": "shots/protektor.webp",
+   "at": "2026-12-14T12:50:02.563Z"
+  },
+  "itch:unlimited-trees.itch.io/unitres-dreams": {
+   "repo": "itch:unlimited-trees.itch.io/unitres-dreams",
+   "status": "reject",
+   "why": "blank or flat frame (sd 9)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T12:50:14.692Z"
+  },
+  "itch:badpiggy.itch.io/red-handed": {
+   "repo": "itch:badpiggy.itch.io/red-handed",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "red-handed",
+   "shot": "shots/red-handed.webp",
+   "at": "2026-12-14T12:50:55.856Z"
+  },
+  "itch:studiohammergames.itch.io/rogue-sergeant-the-final-operation": {
+   "repo": "itch:studiohammergames.itch.io/rogue-sergeant-the-final-operation",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "rogue-sergeant-the-final-operation",
+   "shot": "shots/rogue-sergeant-the-final-operation.webp",
+   "at": "2026-12-14T12:51:06.912Z"
+  },
+  "itch:neuroticfly.itch.io/scp-refinarium": {
+   "repo": "itch:neuroticfly.itch.io/scp-refinarium",
+   "status": "reject",
+   "why": "blank or flat frame (sd 23)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T12:51:18.818Z"
+  },
+  "itch:ravenous-den.itch.io/toss-office": {
+   "repo": "itch:ravenous-den.itch.io/toss-office",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "toss-office",
+   "shot": "shots/toss-office.webp",
+   "at": "2026-12-14T12:52:35.600Z"
+  },
+  "itch:kyouru-dope-art.itch.io/the-otherworld-museum": {
+   "repo": "itch:kyouru-dope-art.itch.io/the-otherworld-museum",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "the-otherworld-museum",
+   "shot": "shots/the-otherworld-museum.webp",
+   "at": "2026-12-14T12:52:56.696Z"
+  },
+  "itch:kyuuu19.itch.io/thecatnextdoor": {
+   "repo": "itch:kyuuu19.itch.io/thecatnextdoor",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "thecatnextdoor",
+   "shot": "shots/thecatnextdoor.webp",
+   "at": "2026-12-14T12:53:12.494Z"
+  },
+  "itch:ameblohsh.itch.io/about-time": {
+   "repo": "itch:ameblohsh.itch.io/about-time",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "about-time",
+   "shot": "shots/about-time.webp",
+   "at": "2026-12-14T12:53:28.656Z"
+  },
+  "itch:bippinbits.itch.io/dome-romantik": {
+   "repo": "itch:bippinbits.itch.io/dome-romantik",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "dome-romantik",
+   "shot": "shots/dome-romantik.webp",
+   "at": "2026-12-14T12:54:45.601Z"
+  },
+  "itch:atovange.itch.io/dreamcore95idle": {
+   "repo": "itch:atovange.itch.io/dreamcore95idle",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "dreamcore95idle",
+   "shot": "shots/dreamcore95idle.webp",
+   "at": "2026-12-14T12:55:06.279Z"
+  },
+  "itch:endoblance.itch.io/fnafnes": {
+   "repo": "itch:endoblance.itch.io/fnafnes",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "fnafnes",
+   "shot": "shots/fnafnes.webp",
+   "at": "2026-12-14T12:55:17.406Z"
+  },
+  "itch:justabdi.itch.io/hellevy": {
+   "repo": "itch:justabdi.itch.io/hellevy",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "hellevy",
+   "shot": "shots/hellevy.webp",
+   "at": "2026-12-14T12:55:34.032Z"
+  },
+  "itch:studiohammergames.itch.io/marine-showdown-standoff-in-afghanistan": {
+   "repo": "itch:studiohammergames.itch.io/marine-showdown-standoff-in-afghanistan",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "marine-showdown-standoff-in-afghanistan",
+   "shot": "shots/marine-showdown-standoff-in-afghanistan.webp",
+   "at": "2026-12-14T12:56:30.576Z"
+  },
+  "itch:wednesday888.itch.io/morningbelle": {
+   "repo": "itch:wednesday888.itch.io/morningbelle",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "morningbelle",
+   "shot": "shots/morningbelle.webp",
+   "at": "2026-12-14T12:56:44.336Z"
+  },
+  "itch:being-brin.itch.io/obb-demo": {
+   "repo": "itch:being-brin.itch.io/obb-demo",
+   "status": "reject",
+   "why": "blank or flat frame (sd 2)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T12:56:54.521Z"
+  },
+  "itch:krystman.itch.io/sanki": {
+   "repo": "itch:krystman.itch.io/sanki",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sanki",
+   "shot": "shots/sanki.webp",
+   "at": "2026-12-14T12:57:03.893Z"
+  },
+  "itch:npjarcade.itch.io/sharpest-spear": {
+   "repo": "itch:npjarcade.itch.io/sharpest-spear",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sharpest-spear",
+   "shot": "shots/sharpest-spear.webp",
+   "at": "2026-12-14T12:57:14.606Z"
+  },
+  "itch:last-ninja-6502.itch.io/solomons-quest-c64": {
+   "repo": "itch:last-ninja-6502.itch.io/solomons-quest-c64",
+   "status": "reject",
+   "why": "blank or flat frame (sd 4)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T12:57:32.331Z"
+  },
+  "itch:bitrotgames.itch.io/sword-banner": {
+   "repo": "itch:bitrotgames.itch.io/sword-banner",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sword-banner",
+   "shot": "shots/sword-banner.webp",
+   "at": "2026-12-14T12:57:57.040Z"
+  },
+  "itch:dubiousrooster.itch.io/tiny-trenches": {
+   "repo": "itch:dubiousrooster.itch.io/tiny-trenches",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "tiny-trenches",
+   "shot": "shots/tiny-trenches.webp",
+   "at": "2026-12-14T12:58:14.382Z"
+  },
+  "itch:cake-logic.itch.io/ultrakill-web-port": {
+   "repo": "itch:cake-logic.itch.io/ultrakill-web-port",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "ultrakill-web-port",
+   "shot": "shots/ultrakill-web-port.webp",
+   "at": "2026-12-14T12:58:36.163Z"
+  },
+  "itch:studiohammergames.itch.io/volunteer-to-the-darkness": {
+   "repo": "itch:studiohammergames.itch.io/volunteer-to-the-darkness",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "volunteer-to-the-darkness",
+   "shot": "shots/volunteer-to-the-darkness.webp",
+   "at": "2026-12-14T12:58:46.561Z"
+  },
+  "itch:leafthief.itch.io/autumn": {
+   "repo": "itch:leafthief.itch.io/autumn",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "autumn",
+   "shot": "shots/autumn.webp",
+   "at": "2026-12-14T12:58:54.759Z"
+  },
+  "itch:thepottus.itch.io/cinco-noitadas-com-eduardo": {
+   "repo": "itch:thepottus.itch.io/cinco-noitadas-com-eduardo",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "cinco-noitadas-com-eduardo",
+   "shot": "shots/cinco-noitadas-com-eduardo.webp",
+   "at": "2026-12-14T12:59:04.619Z"
+  },
+  "itch:3di70r.itch.io/crusty-proto": {
+   "repo": "itch:3di70r.itch.io/crusty-proto",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "crusty-proto",
+   "shot": "shots/crusty-proto.webp",
+   "at": "2026-12-14T12:59:15.947Z"
+  },
+  "itch:neofidstudios.itch.io/demons-of-asteborg-dx": {
+   "repo": "itch:neofidstudios.itch.io/demons-of-asteborg-dx",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "demons-of-asteborg-dx",
+   "shot": "shots/demons-of-asteborg-dx.webp",
+   "at": "2026-12-14T12:59:24.146Z"
+  },
+  "itch:suitntie22.itch.io/far-after": {
+   "repo": "itch:suitntie22.itch.io/far-after",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "far-after",
+   "shot": "shots/far-after.webp",
+   "at": "2026-12-14T12:59:32.418Z"
+  },
+  "itch:solroo.itch.io/foxes-heads-tails": {
+   "repo": "itch:solroo.itch.io/foxes-heads-tails",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "foxes-heads-tails",
+   "shot": "shots/foxes-heads-tails.webp",
+   "at": "2026-12-14T12:59:48.154Z"
+  },
+  "itch:elvies.itch.io/hungry-knight-gameboy": {
+   "repo": "itch:elvies.itch.io/hungry-knight-gameboy",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "hungry-knight-gameboy",
+   "shot": "shots/hungry-knight-gameboy.webp",
+   "at": "2026-12-14T12:59:56.573Z"
+  },
+  "itch:forgedbyyeshua.itch.io/light-of-the-altar": {
+   "repo": "itch:forgedbyyeshua.itch.io/light-of-the-altar",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "light-of-the-altar",
+   "shot": "shots/light-of-the-altar.webp",
+   "at": "2026-12-14T13:00:05.572Z"
+  },
+  "itch:hmn3rrr.itch.io/merge-devour": {
+   "repo": "itch:hmn3rrr.itch.io/merge-devour",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "merge-devour",
+   "shot": "shots/merge-devour.webp",
+   "at": "2026-12-14T13:00:29.580Z"
+  },
+  "itch:magellanicgames.itch.io/pointrescue-arcade": {
+   "repo": "itch:magellanicgames.itch.io/pointrescue-arcade",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "pointrescue-arcade",
+   "shot": "shots/pointrescue-arcade.webp",
+   "at": "2026-12-14T13:00:40.814Z"
+  },
+  "itch:team-bugulon.itch.io/pullywog": {
+   "repo": "itch:team-bugulon.itch.io/pullywog",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "pullywog",
+   "shot": "shots/pullywog.webp",
+   "at": "2026-12-14T13:00:50.372Z"
+  },
+  "itch:pixel-boy.itch.io/ruins-of-mitriom": {
+   "repo": "itch:pixel-boy.itch.io/ruins-of-mitriom",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "ruins-of-mitriom",
+   "shot": "shots/ruins-of-mitriom.webp",
+   "at": "2026-12-14T13:01:28.422Z"
+  },
+  "itch:jontopielski.itch.io/the-lesser-evil": {
+   "repo": "itch:jontopielski.itch.io/the-lesser-evil",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "the-lesser-evil",
+   "shot": "shots/the-lesser-evil.webp",
+   "at": "2026-12-14T13:02:44.290Z"
+  },
+  "itch:flanne.itch.io/10-minutes-till-dawn": {
+   "repo": "itch:flanne.itch.io/10-minutes-till-dawn",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "10-minutes-till-dawn",
+   "shot": "shots/10-minutes-till-dawn.webp",
+   "at": "2026-12-14T13:02:56.622Z"
+  },
+  "itch:mattlawr.itch.io/enchainclassic": {
+   "repo": "itch:mattlawr.itch.io/enchainclassic",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "enchainclassic",
+   "shot": "shots/enchainclassic.webp",
+   "at": "2026-12-14T13:03:22.855Z"
+  },
+  "itch:judes-ifs.itch.io/excellent-cadavers": {
+   "repo": "itch:judes-ifs.itch.io/excellent-cadavers",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T13:03:31.889Z"
+  },
+  "itch:developernoah.itch.io/grandpas-garage": {
+   "repo": "itch:developernoah.itch.io/grandpas-garage",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "grandpas-garage",
+   "shot": "shots/grandpas-garage.webp",
+   "at": "2026-12-14T13:03:46.669Z"
+  },
+  "itch:jamwitch.itch.io/hildas-familiars": {
+   "repo": "itch:jamwitch.itch.io/hildas-familiars",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "hildas-familiars",
+   "shot": "shots/hildas-familiars.webp",
+   "at": "2026-12-14T13:03:57.446Z"
+  },
+  "itch:studiohammergames.itch.io/lost-winter-flesh-and-frost": {
+   "repo": "itch:studiohammergames.itch.io/lost-winter-flesh-and-frost",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "lost-winter-flesh-and-frost",
+   "shot": "shots/lost-winter-flesh-and-frost.webp",
+   "at": "2026-12-14T13:04:54.732Z"
+  },
+  "itch:themilitarysimularper.itch.io/ragdoll-sandbox": {
+   "repo": "itch:themilitarysimularper.itch.io/ragdoll-sandbox",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "ragdoll-sandbox",
+   "shot": "shots/ragdoll-sandbox.webp",
+   "at": "2026-12-14T13:05:03.297Z"
+  },
+  "itch:eric666o.itch.io/ranfren-not-lucid-swap": {
+   "repo": "itch:eric666o.itch.io/ranfren-not-lucid-swap",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "ranfren-not-lucid-swap",
+   "shot": "shots/ranfren-not-lucid-swap.webp",
+   "at": "2026-12-14T13:05:12.559Z"
+  },
+  "itch:pierre-vandermaesen.itch.io/roots": {
+   "repo": "itch:pierre-vandermaesen.itch.io/roots",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "roots",
+   "shot": "shots/roots.webp",
+   "at": "2026-12-14T13:05:23.997Z"
+  },
+  "itch:deepnight.itch.io/sabotage": {
+   "repo": "itch:deepnight.itch.io/sabotage",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sabotage",
+   "shot": "shots/sabotage.webp",
+   "at": "2026-12-14T13:05:34.125Z"
+  },
+  "itch:zhooonightasobu.itch.io/site-burial": {
+   "repo": "itch:zhooonightasobu.itch.io/site-burial",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "site-burial",
+   "shot": "shots/site-burial.webp",
+   "at": "2026-12-14T13:05:44.784Z"
+  },
+  "itch:grey2scale.itch.io/smash-n-dab": {
+   "repo": "itch:grey2scale.itch.io/smash-n-dab",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "smash-n-dab",
+   "shot": "shots/smash-n-dab.webp",
+   "at": "2026-12-14T13:06:00.705Z"
+  },
+  "itch:waldorf.itch.io/something-is-wrong-with-my-world-map": {
+   "repo": "itch:waldorf.itch.io/something-is-wrong-with-my-world-map",
+   "status": "reject",
+   "why": "blank or flat frame (sd 0)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T13:06:08.786Z"
+  },
+  "itch:bun-tired.itch.io/special-order": {
+   "repo": "itch:bun-tired.itch.io/special-order",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "special-order",
+   "shot": "shots/special-order.webp",
+   "at": "2026-12-14T13:06:16.868Z"
+  },
+  "itch:pistachoduck.itch.io/superdrome-bugs": {
+   "repo": "itch:pistachoduck.itch.io/superdrome-bugs",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "superdrome-bugs",
+   "shot": "shots/superdrome-bugs.webp",
+   "at": "2026-12-14T13:06:35.307Z"
+  },
+  "itch:atavistgames.itch.io/the-fallen-crown": {
+   "repo": "itch:atavistgames.itch.io/the-fallen-crown",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "the-fallen-crown",
+   "shot": "shots/the-fallen-crown.webp",
+   "at": "2026-12-14T13:06:44.010Z"
+  },
+  "itch:poncle.itch.io/vampire-survivors": {
+   "repo": "itch:poncle.itch.io/vampire-survivors",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "vampire-survivors",
+   "shot": "shots/vampire-survivors.webp",
+   "at": "2026-12-14T13:06:55.185Z"
+  },
+  "itch:coria.itch.io/coria": {
+   "repo": "itch:coria.itch.io/coria",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "coria",
+   "shot": "shots/coria.webp",
+   "at": "2026-12-14T13:07:03.617Z"
+  },
+  "itch:oddly-shaped-pixels.itch.io/alpine": {
+   "repo": "itch:oddly-shaped-pixels.itch.io/alpine",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "alpine",
+   "shot": "shots/alpine.webp",
+   "at": "2026-12-14T13:07:13.673Z"
+  },
+  "itch:parsenoire.itch.io/rocketpult": {
+   "repo": "itch:parsenoire.itch.io/rocketpult",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "rocketpult",
+   "shot": "shots/rocketpult.webp",
+   "at": "2026-12-14T13:07:27.308Z"
+  },
+  "itch:lumpytouch.itch.io/gar-type": {
+   "repo": "itch:lumpytouch.itch.io/gar-type",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "gar-type",
+   "shot": "shots/gar-type.webp",
+   "at": "2026-12-14T13:07:35.897Z"
+  },
+  "itch:pixel-boy.itch.io/quest-of-graal": {
+   "repo": "itch:pixel-boy.itch.io/quest-of-graal",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "quest-of-graal",
+   "shot": "shots/quest-of-graal.webp",
+   "at": "2026-12-14T13:44:32.488Z"
+  },
+  "itch:lonebot.itch.io/grand-fix": {
+   "repo": "itch:lonebot.itch.io/grand-fix",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "grand-fix",
+   "shot": "shots/grand-fix.webp",
+   "at": "2026-12-14T13:44:42.060Z"
+  },
+  "itch:overboy.itch.io/overgame": {
+   "repo": "itch:overboy.itch.io/overgame",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "overgame",
+   "shot": "shots/overgame.webp",
+   "at": "2026-12-14T13:44:54.992Z"
+  },
+  "itch:iced-lemon.itch.io/ballet-of-steel": {
+   "repo": "itch:iced-lemon.itch.io/ballet-of-steel",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "ballet-of-steel",
+   "shot": "shots/ballet-of-steel.webp",
+   "at": "2026-12-14T13:45:06.167Z"
+  },
+  "itch:booleet.itch.io/station-saturn": {
+   "repo": "itch:booleet.itch.io/station-saturn",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "station-saturn",
+   "shot": "shots/station-saturn.webp",
+   "at": "2026-12-14T13:45:35.164Z"
+  },
+  "itch:donitz.itch.io/sweet-hell": {
+   "repo": "itch:donitz.itch.io/sweet-hell",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sweet-hell",
+   "shot": "shots/sweet-hell.webp",
+   "at": "2026-12-14T13:45:46.371Z"
+  },
+  "itch:locus-motion.itch.io/wicked-plague": {
+   "repo": "itch:locus-motion.itch.io/wicked-plague",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "wicked-plague",
+   "shot": "shots/wicked-plague.webp",
+   "at": "2026-12-14T13:45:55.765Z"
+  },
+  "itch:funday-games.itch.io/battle-healer-hildegard": {
+   "repo": "itch:funday-games.itch.io/battle-healer-hildegard",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "battle-healer-hildegard",
+   "shot": "shots/battle-healer-hildegard.webp",
+   "at": "2026-12-14T13:47:19.799Z"
+  },
+  "itch:user0x7f.itch.io/genesis-2": {
+   "repo": "itch:user0x7f.itch.io/genesis-2",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "genesis-2",
+   "shot": "shots/genesis-2.webp",
+   "at": "2026-12-14T13:47:29.639Z"
+  },
+  "itch:ghostjuicegames.itch.io/ghost-kings-revenge": {
+   "repo": "itch:ghostjuicegames.itch.io/ghost-kings-revenge",
+   "status": "reject",
+   "why": "blank or flat frame (sd 25)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T13:47:40.378Z"
+  },
+  "itch:t19gs.itch.io/hellhuntgb": {
+   "repo": "itch:t19gs.itch.io/hellhuntgb",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "hellhuntgb",
+   "shot": "shots/hellhuntgb.webp",
+   "at": "2026-12-14T13:47:58.826Z"
+  },
+  "itch:arlagames.itch.io/paper-planes-c64": {
+   "repo": "itch:arlagames.itch.io/paper-planes-c64",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "paper-planes-c64",
+   "shot": "shots/paper-planes-c64.webp",
+   "at": "2026-12-14T13:48:50.625Z"
+  },
+  "itch:deepnight.itch.io/sub-dragon": {
+   "repo": "itch:deepnight.itch.io/sub-dragon",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sub-dragon",
+   "shot": "shots/sub-dragon.webp",
+   "at": "2026-12-14T13:49:50.366Z"
+  },
+  "itch:crows-nest.itch.io/himawari-catastrophe": {
+   "repo": "itch:crows-nest.itch.io/himawari-catastrophe",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "himawari-catastrophe",
+   "shot": "shots/himawari-catastrophe.webp",
+   "at": "2026-12-14T13:53:58.969Z"
+  },
+  "itch:thejohnyfeed.itch.io/scarlet-prism": {
+   "repo": "itch:thejohnyfeed.itch.io/scarlet-prism",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "scarlet-prism",
+   "shot": "shots/scarlet-prism.webp",
+   "at": "2026-12-14T13:54:09.868Z"
+  },
+  "itch:zanthous.itch.io/suika-shapes": {
+   "repo": "itch:zanthous.itch.io/suika-shapes",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "suika-shapes",
+   "shot": "shots/suika-shapes.webp",
+   "at": "2026-12-14T13:54:24.990Z"
+  },
+  "itch:barryfans-games.itch.io/barryware": {
+   "repo": "itch:barryfans-games.itch.io/barryware",
+   "status": "reject",
+   "why": "blank or flat frame (sd 14)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T13:54:58.405Z"
+  },
+  "itch:leusyth.itch.io/aatw": {
+   "repo": "itch:leusyth.itch.io/aatw",
+   "status": "reject",
+   "why": "blank or flat frame (sd 9)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T13:56:25.220Z"
+  },
+  "itch:oroshibu.itch.io/birdmo": {
+   "repo": "itch:oroshibu.itch.io/birdmo",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "birdmo",
+   "shot": "shots/birdmo.webp",
+   "at": "2026-12-14T13:56:33.815Z"
+  },
+  "itch:echerryart.itch.io/burrilka": {
+   "repo": "itch:echerryart.itch.io/burrilka",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "burrilka",
+   "shot": "shots/burrilka.webp",
+   "at": "2026-12-14T13:56:58.009Z"
+  },
+  "itch:ddrkirbyisq.itch.io/chickie-catchers": {
+   "repo": "itch:ddrkirbyisq.itch.io/chickie-catchers",
+   "status": "reject",
+   "why": "blank or flat frame (sd 32)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T13:57:08.980Z"
+  },
+  "itch:kirikabu.itch.io/inflation-fusen-chance": {
+   "repo": "itch:kirikabu.itch.io/inflation-fusen-chance",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "inflation-fusen-chance",
+   "shot": "shots/inflation-fusen-chance.webp",
+   "at": "2026-12-14T13:57:19.768Z"
+  },
+  "itch:kirikabu.itch.io/inflation-fusen-pump": {
+   "repo": "itch:kirikabu.itch.io/inflation-fusen-pump",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "inflation-fusen-pump",
+   "shot": "shots/inflation-fusen-pump.webp",
+   "at": "2026-12-14T13:57:30.417Z"
+  },
+  "itch:thejaspel.itch.io/moonwatch": {
+   "repo": "itch:thejaspel.itch.io/moonwatch",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "moonwatch",
+   "shot": "shots/moonwatch.webp",
+   "at": "2026-12-14T13:57:43.702Z"
+  },
+  "itch:feliperfeit0.itch.io/one-more-launch": {
+   "repo": "itch:feliperfeit0.itch.io/one-more-launch",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "one-more-launch",
+   "shot": "shots/one-more-launch.webp",
+   "at": "2026-12-14T13:57:52.214Z"
+  },
+  "itch:overboy.itch.io/overdisk": {
+   "repo": "itch:overboy.itch.io/overdisk",
+   "status": "reject",
+   "why": "blank or flat frame (sd 35)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T13:58:00.654Z"
+  },
+  "itch:team-bugulon.itch.io/swapwood-quest-r": {
+   "repo": "itch:team-bugulon.itch.io/swapwood-quest-r",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "swapwood-quest-r",
+   "shot": "shots/swapwood-quest-r.webp",
+   "at": "2026-12-14T13:58:09.480Z"
+  },
+  "itch:deepnight.itch.io/tenjutsu-48h": {
+   "repo": "itch:deepnight.itch.io/tenjutsu-48h",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "tenjutsu-48h",
+   "shot": "shots/tenjutsu-48h.webp",
+   "at": "2026-12-14T13:58:24.082Z"
+  },
+  "itch:recanto.itch.io/wurst-case-scenario": {
+   "repo": "itch:recanto.itch.io/wurst-case-scenario",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "wurst-case-scenario",
+   "shot": "shots/wurst-case-scenario.webp",
+   "at": "2026-12-14T13:58:39.225Z"
+  },
+  "itch:aslangames.itch.io/clown-house": {
+   "repo": "itch:aslangames.itch.io/clown-house",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "clown-house",
+   "shot": "shots/clown-house.webp",
+   "at": "2026-12-14T13:59:53.235Z"
+  },
+  "itch:bombsequiturgames.itch.io/electoral-carnage": {
+   "repo": "itch:bombsequiturgames.itch.io/electoral-carnage",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "electoral-carnage",
+   "shot": "shots/electoral-carnage.webp",
+   "at": "2026-12-14T14:00:03.026Z"
+  },
+  "itch:bilgetbd.itch.io/gun-night": {
+   "repo": "itch:bilgetbd.itch.io/gun-night",
+   "status": "reject",
+   "why": "blank or flat frame (sd 7)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:00:13.100Z"
+  },
+  "itch:jegneg.itch.io/john-wick-vs-lario": {
+   "repo": "itch:jegneg.itch.io/john-wick-vs-lario",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "john-wick-vs-lario",
+   "shot": "shots/john-wick-vs-lario.webp",
+   "at": "2026-12-14T14:00:29.986Z"
+  },
+  "itch:totter87.itch.io/kudzu": {
+   "repo": "itch:totter87.itch.io/kudzu",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "kudzu",
+   "shot": "shots/kudzu.webp",
+   "at": "2026-12-14T14:00:38.145Z"
+  },
+  "itch:anstabo.itch.io/project-earth": {
+   "repo": "itch:anstabo.itch.io/project-earth",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "project-earth",
+   "shot": "shots/project-earth.webp",
+   "at": "2026-12-14T14:01:10.836Z"
+  },
+  "itch:capy-tag.itch.io/red-chamber": {
+   "repo": "itch:capy-tag.itch.io/red-chamber",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "red-chamber",
+   "shot": "shots/red-chamber.webp",
+   "at": "2026-12-14T14:01:19.902Z"
+  },
+  "itch:lamedeveloper.itch.io/the-rifle": {
+   "repo": "itch:lamedeveloper.itch.io/the-rifle",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "the-rifle",
+   "shot": "shots/the-rifle.webp",
+   "at": "2026-12-14T14:01:29.845Z"
+  },
+  "itch:crescence-studio.itch.io/intertwine": {
+   "repo": "itch:crescence-studio.itch.io/intertwine",
+   "status": "reject",
+   "why": "blank or flat frame (sd 7)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:01:39.757Z"
+  },
+  "itch:teamrumblebee.itch.io/lisvn": {
+   "repo": "itch:teamrumblebee.itch.io/lisvn",
+   "status": "reject",
+   "why": "blank or flat frame (sd 28)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:01:49.240Z"
+  },
+  "itch:hydezeke.itch.io/choochoo": {
+   "repo": "itch:hydezeke.itch.io/choochoo",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "choochoo",
+   "shot": "shots/choochoo.webp",
+   "at": "2026-12-14T14:02:24.986Z"
+  },
+  "itch:yanghoejin.itch.io/emd": {
+   "repo": "itch:yanghoejin.itch.io/emd",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "emd",
+   "shot": "shots/emd.webp",
+   "at": "2026-12-14T14:02:35.287Z"
+  },
+  "itch:nulledwine.itch.io/hickory": {
+   "repo": "itch:nulledwine.itch.io/hickory",
+   "status": "reject",
+   "why": "blank or flat frame (sd 21)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:02:43.437Z"
+  },
+  "itch:benjames171.itch.io/incinerator": {
+   "repo": "itch:benjames171.itch.io/incinerator",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "incinerator",
+   "shot": "shots/incinerator.webp",
+   "at": "2026-12-14T14:02:52.619Z"
+  },
+  "itch:zenlaeth.itch.io/jojorune-vs-dio": {
+   "repo": "itch:zenlaeth.itch.io/jojorune-vs-dio",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "jojorune-vs-dio",
+   "shot": "shots/jojorune-vs-dio.webp",
+   "at": "2026-12-14T14:03:11.963Z"
+  },
+  "itch:transmutrix.itch.io/linovictus": {
+   "repo": "itch:transmutrix.itch.io/linovictus",
+   "status": "reject",
+   "why": "blank or flat frame (sd 12)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:03:29.731Z"
+  },
+  "itch:enchae.itch.io/portaboyplus": {
+   "repo": "itch:enchae.itch.io/portaboyplus",
+   "status": "reject",
+   "why": "blank or flat frame (sd 33)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:04:20.538Z"
+  },
+  "itch:emlise.itch.io/purple-tentacle": {
+   "repo": "itch:emlise.itch.io/purple-tentacle",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "purple-tentacle",
+   "shot": "shots/purple-tentacle.webp",
+   "at": "2026-12-14T14:04:29.690Z"
+  },
+  "itch:7stus7.itch.io/symbiote": {
+   "repo": "itch:7stus7.itch.io/symbiote",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "symbiote",
+   "shot": "shots/symbiote.webp",
+   "at": "2026-12-14T14:04:45.265Z"
+  },
+  "itch:jebouin.itch.io/icy-porch": {
+   "repo": "itch:jebouin.itch.io/icy-porch",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "icy-porch",
+   "shot": "shots/icy-porch.webp",
+   "at": "2026-12-14T14:04:55.087Z"
+  },
+  "itch:fortythreesam.itch.io/upset-crab": {
+   "repo": "itch:fortythreesam.itch.io/upset-crab",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "upset-crab",
+   "shot": "shots/upset-crab.webp",
+   "at": "2026-12-14T14:05:11.352Z"
+  },
+  "itch:hempuli.itch.io/mamono-mower": {
+   "repo": "itch:hempuli.itch.io/mamono-mower",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "mamono-mower",
+   "shot": "shots/mamono-mower.webp",
+   "at": "2026-12-14T14:05:24.763Z"
   }
  }
 }
