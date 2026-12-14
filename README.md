@@ -48,7 +48,7 @@ Every game keeps its own licence. GameHub only records it and links to the sourc
 
 ## How the catalogue is built
 
-1. **Harvest.** `tools/ingest/bulk.mjs harvest` asks the GitHub API for candidates over 40 topics and 55 keyword phrases, paged and rate-limit aware. Older scripts in `tools/ingest/` read the js13kGames archive, itch.io pages, game jams, the Internet Archive and the big curated lists. Both write to `tools/ingest/out/`.
+1. **Harvest.** `tools/ingest/bulk.mjs harvest` asks the GitHub API for candidates over 114 topics and 79 keyword phrases, paged and rate-limit aware. Older scripts in `tools/ingest/` read the js13kGames archive, itch.io pages, game jams, the Internet Archive and the big curated lists. Both write to `tools/ingest/out/`.
 2. **Gate.** `bulk.mjs gate` reads the repository, not the page: a licence file has to be there, the demo or Pages link in the README has to answer 200, and the repository has to be a game. `verify-fresh.mjs` does the same for the older harvest. Every answer is cached in `out/bulk-cache.json`, so a later run only checks what is new.
 3. **Play check.** `bulk.mjs capture` opens the survivors in Chromium, two pages at a time, clicks past the start screen and keeps the game only when a canvas draws and the frame changes after input. `bulk.mjs add` then writes the entry. `add-harvested.mjs` does the same for the older harvest and refuses lists, editors, starter projects and other pages that are not games.
 4. **Picture pass.** `og-shots.mjs` reads the page's own `og:image`; `readme-shots.mjs` reads the images in the repository README. A logo, badge, social card, avatar or banner is refused, and so is anything under 300 px wide.

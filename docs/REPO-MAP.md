@@ -24,7 +24,7 @@ Harvest: find candidate games and write `out/candidates-*.json`.
 
 | Script | What it does |
 | --- | --- |
-| `bulk.mjs` | The current machine: `harvest` asks the GitHub API over 40 topics and 30 keyword phrases, `gate` checks licence, demo URL and that the repository is a game, `capture` opens the play page in a browser and keeps a picture of the play field, `add` writes the entry. One cache, `out/bulk-cache.json`, so a later run only checks what is new. See [the pipeline](#the-bulk-pipeline). |
+| `bulk.mjs` | The current machine: `harvest` asks the GitHub API over 114 topics and 79 keyword phrases, `gate` checks licence, demo URL and that the repository is a game, `capture` opens the play page in a browser and keeps a picture of the play field, `add` writes the entry. One cache, `out/bulk-cache.json`, so a later run only checks what is new. See [the pipeline](#the-bulk-pipeline). |
 | `harvest.mjs` | Reads GitHub search topics, writes `out/candidates.json`. No token needed. |
 | `harvest-repos.mjs` | Reads more GitHub topics plus two curated lists, keeps repos with a live web build. |
 | `harvest-topics.mjs` | Reads GitHub topics and keeps only repos whose live web build answers. |

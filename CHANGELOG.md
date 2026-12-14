@@ -15,7 +15,7 @@ The release comes with `gamehub-v1.5.0-site.zip` for the built site and
 ### Added
 
 - `tools/ingest/bulk.mjs`, a repeatable pipeline with four steps: `harvest`
-  asks the GitHub API over 55 topics and 80 keyword phrases, `gate` checks the
+  asks the GitHub API over 114 topics and 79 keyword phrases, `gate` checks the
   licence, the demo link and the repository without a browser, `capture`
   opens the play page in Chromium and keeps only a page that draws and reacts,
   and `add` writes the entry. Every answer is cached in
