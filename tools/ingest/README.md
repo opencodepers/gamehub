@@ -9,6 +9,8 @@ off.
 ```bash
 export github=<your GitHub token>                        # never printed, never written
 node tools/ingest/bulk.mjs harvest --source=all          # every source -> out/bulk-candidates.json
+node tools/ingest/harvest-itch.mjs --minutes=20           # itch.io HTML5 pages -> out/candidates-itch.json
+node tools/ingest/bulk.mjs import                        # those rows join the same cache
 node tools/ingest/bulk.mjs gate --limit=6000             # build, licence, demo URL, is it a game
 node tools/ingest/bulk.mjs capture --limit=1100          # browser: plays? picture? -> shots
 node tools/ingest/bulk.mjs add --target=400              # -> data/*.json
@@ -19,6 +21,7 @@ node tools/ingest/bulk.mjs all --target=400               # all four, in order
 | Step | What it does | Writes |
 | --- | --- | --- |
 | `harvest` | Four sources, one cache, and every row records the source it came from. `search` asks the repository search API under 114 topics, 79 keyword phrases and 6 description phrases (`"html5 game"`, `"browser game"`, `"playable in your browser"`, `"canvas game"`, `"made in 48 hours"`, `"game jam entry"`). The API stops at 1,000 results per query, so a capped query is asked again in six star bands (`0`, `1..2`, `3..9`, `10..49`, `50..499`, `>=500`), and a band that is still capped is asked again per year of the last push, 2013 to now. Each slice is its own search, so one topic can give many thousand rows. `org` lists the js13kGames organisation, where each repository is a jam entry, and adds the jam's own play page. `jam` asks the jam topics `js13k`, `js13kgames`, `ludum-dare`, `ggj`, `game-jam` and `gamedevjs`. `build` uses the code search API for an `index.html` under `dist/` with a canvas or a loop. `--source=all` runs every source. | `out/bulk-candidates.json`, the cache |
+| `import` | Reads `out/candidates-itch.json` and puts every itch.io game in the cache with the game page as its source and play URL and the frame build as `embedUrl`. The gate then checks the frame answers and the capture takes the picture from it. | the cache |
 | `gate` | No browser, and resumable: `out/gate-progress.json` records every repository and its answer, and a later run skips it. It works in batches of 200 and writes the file after each batch. Before a batch it reads the rate limit and, when fewer than 100 calls are left, sleeps until the reset and counts the wait. A first cheap pass judges the repository from its description, topics, size and a build at the root, `dist/` or `docs/`; the repository tree costs an API call, so only a repository whose own words say it is a game gets one. Then it asks for a real build: an `index.html` at the root, in `dist/`, `build/`, `docs/` or a subfolder the tree finds, with a canvas and a game engine or a game loop in the page or its scripts. It rejects engines, the engine's own examples, templates, tools, tutorials, asset packs, portfolios, archived and empty repositories, and remakes or remasters of commercial titles. Then it requires a licence file with an SPDX id the catalogue records, reads the README for a demo or Pages link, and keeps the candidate only when that link answers 200 as HTML and holds a canvas element. | the cache, with the demo URL, the `embed` answer and the build path |
 | `capture` | One Chromium, at most two pages at a time, one page per game, closed the moment it is done. It writes `out/capture-progress.json` after every page (the repository, the answer and the shot file), so a later run skips what is done. Three pages in a row that stop answering mean the browser is spent: it closes that browser, starts a new one, logs the restart and carries on. `--minutes=40` stops cleanly at the wall clock. It clicks past a consent wall and a start control, presses Enter, Space and an arrow key, then takes two frames. It keeps the game only when a canvas of at least 320 by 240 is on the page, the frame is neither blank nor flat, and the frame changed after the input. The kept frame becomes `public/shots/<slug>.webp`, 880 by 495, quality 84. | the cache, the WebP files |
 | `add` | Writes the survivors into `data/games.json` (description of ten to twenty words from the repository, genre, tags, licence, repo link), one `ok` row into `data/screens.json` and one `allowed` or `blocked` row into `data/frames.json`. It refuses a duplicate slug, title, play URL or repository. | `data/`, `out/bulk-added.json` |
@@ -30,6 +33,31 @@ The 1.5.0 search pool is mined out: 30,370 repositories there gave 21 real
 games, because the pool is mostly engines and demos. The 1.6.0 sources start
 where the games are. The js13kGames organisation alone holds more than 2,600
 entries, and a jam entry is a game by definition.
+
+## `harvest-itch.mjs` — the fifth source
+
+itch.io states what a page is, so the walk trusts the page and checks it twice:
+
+```bash
+node tools/ingest/harvest-itch.mjs --minutes=20 --pages=3 --max=60
+node tools/ingest/harvest-itch.mjs --list          # the browse pages it walks
+```
+
+- **Where it walks.** itch.io's own HTML5 browse pages — the free listing first,
+then genres (action, platformer, puzzle, strategy, RPG, simulation, card) and
+tags (roguelike, tower defense, idle, clicker, shooter, arcade, retro, pixel
+art), each with paging.
+- **What it keeps.** A game only when the listing states free, the page names an
+author, the page plays in a browser (a frame build, not a download), and the
+page has a description. Every entry keeps the author, the licence the page
+states or `free`, its genres mapped to our eight, and the game page as the play
+URL.
+- **What it refuses, and logs.** A fan remake of a commercial title, a paid page,
+a demo or prototype, an adult page, a page with no play field, a page that reads
+like a list or a tool.
+- **Politeness.** One request at a time with a twelve-second gap and our own
+user agent. A 429 or a 403 is a block: the walk stops, counts it and says so in
+`out/itch-stats.json`. It resumes from `out/itch-progress.json`.
 
 ## Run the next batch
 

@@ -3,41 +3,45 @@
 What the catalogue needs next, in the order that gives the most honest games for
 the least time.
 
-## Now: finish the gated pool
+## Done in 1.9.0: itch.io
 
-1,079 rows have passed the gate and are waiting for a browser. At 10 to 15 pages
-a minute one 40-minute turn opens about 400 of them and keeps 100 to 150. Each
-turn ends with an eye review and an add, never less than 20 games.
+itch.io is now the fifth source. `tools/ingest/harvest-itch.mjs` walks its own
+HTML5 browse pages at one request every twelve seconds, and 20 games came from
+158 pages. The source is worth a second run: its builds are lighter than the
+GitHub Pages builds, so the browser keeps far more of them, and the free listing
+goes deeper than one turn can walk.
 
-The capture is resumable: `tools/ingest/out/capture-progress.json` holds every
-page and its answer, so a turn stops with `--minutes=40` and the next one starts
-where it stopped. Three bad pages in a row replace the browser; each restart is
-logged and counted.
+## Blocked: the browser on this machine
 
-## Next: a better source
+729 rows passed the gate and still need a picture. Chromium dies on the heavy
+WebGL pages here — three pages in a row kill it — so a run keeps about one page
+in twenty from that pool. itch.io builds do not have this problem.
 
-The sliced search pool is close to exhausted for games: 8,914 rows gave 346 gate
-passes, and the eye keeps about one in ten of the pictures they produce. More
-slices would mostly find the same repositories again.
+Two ways out, in order of cost:
 
-A different source is worth more than more slicing:
+1. Run the capture on a machine with more memory, or in short runs with
+   `--workers=1 --minutes=15` and accept the slow rate.
+2. Skip the browser for a row whose play page is a still picture only: the same
+   `og:image` pass the catalogue already uses for a card.
 
-- **itch.io**: a game page already names the game, the author and the licence,
-  and the HTML5 filter is a real game filter. The API is public.
-- **GitHub Pages sites**: a `*.github.io` site with a canvas is a built game
-  even when the repository is a build folder only.
-- **Game jam archives with a JSON index**: js13kGames has one; Ludum Dare and
-  Gamedev.js publish entry lists with play links.
-- **The Internet Archive** HTML5 collection, for games whose repository is gone.
+## Next source: the Internet Archive
 
-## Then: the picture pass
+`tools/ingest/harvest-archive.mjs` already reads the Archive's HTML5 collection,
+where each item states its licence and its play link. A build there is a game
+with a frame, not a repository to judge. This is the next source to walk, and it
+answers the licence question better than itch.io does.
 
-561 cards show a designed cover. The pass is closed until a source gives a
-picture of the play field for those games. Do not reopen it for a redesign: open
-it only when a real frame can replace a cover, and keep the count honest.
+After that, the jam archives with a JSON index — Gamedev.js and Ludum Dare
+publish entry lists with play links — then `*.github.io` sites with a canvas.
+
+## The picture pass
+
+561 cards show a designed cover. The pass stays closed until a source gives a
+picture of the play field for those games.
 
 ## Never
 
-- No game without a picture of it playing.
-- No padding to a round number. A batch that finds 22 games says 22.
+- No game without a picture of it, or a designed cover when the picture is a
+  menu the game itself drew.
+- No padding to a round number. A batch that finds 20 games says 20.
 - No card style change. Meridian stays as it is.

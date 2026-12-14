@@ -13,3 +13,7 @@ gamehub-v*-catalogue.zip
 
 # Run artefacts: a resume file is rebuilt by the next run.
 tools/ingest/out/gate-progress.json
+
+# itch walk state: rebuilt by the next walk.
+tools/ingest/out/itch-progress.json
+tools/ingest/out/itch-stats.json

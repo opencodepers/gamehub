@@ -161,6 +161,16 @@ function saveCache(cache) {
   fs.writeFileSync(CACHE_FILE, `${JSON.stringify(cache, null, 1)}\n`);
 }
 
+/**
+ * An itch.io row has a game page, not a repository. It is keyed by that page,
+ * so the progress files, the duplicate checks and the credit line all work on
+ * the one URL a reader can open.
+ */
+const isItch = (row) => row.source === 'itch';
+
+/** The source a reader can check: a repository, or the itch.io page. */
+const sourceUrl = (row) => (isItch(row) ? row.playUrl ?? row.page : `https://github.com/${row.repo}`);
+
 function loadCandidates() {
   return fs.existsSync(CANDIDATE_FILE) ? JSON.parse(fs.readFileSync(CANDIDATE_FILE, 'utf8')) : [];
 }
@@ -902,7 +912,7 @@ async function gate() {
     // A rule change makes every old answer worth a second look, except for the
     // repositories the catalogue already holds.
     for (const row of Object.values(cache.repos)) {
-      if (known.repo.has(normUrl(`https://github.com/${row.repo}`))) continue;
+      if (known.repo.has(normUrl(sourceUrl(row)))) continue;
       row.gate = null;
       row.capture = null;
     }
@@ -916,7 +926,7 @@ async function gate() {
         !row.gate ||
         (retry && row.gate.status === 'reject' && (!retryWhy || row.gate.why === retryWhy)),
     )
-    .filter((row) => !known.repo.has(normUrl(`https://github.com/${row.repo}`)))
+    .filter((row) => !known.repo.has(normUrl(sourceUrl(row))))
     // A row the progress file already holds is done, whatever the cache says.
     .filter((row) => retry || !progress.rows[row.repo])
     // --source keeps a batch to the pools it was harvested from.
@@ -937,6 +947,35 @@ async function gate() {
       progress.rows[row.repo] = { repo: row.repo, status: 'reject', why, at: row.gate.at };
     };
     try {
+      // An itch.io row has no repository. The page states the author and the
+      // licence or "free"; the frame is the game itself, so the canvas check
+      // runs on the frame and the entry keeps the page as its play URL.
+      if (isItch(row)) {
+        if (!row.licence) return reject('no licence stated');
+        if (!row.author) return reject('no named author');
+        if (String(row.description ?? '').length < 25) return reject('no description to write from');
+        const frame = await probe(row.embedUrl ?? row.playUrl);
+        if (!frame.ok) return reject(`no demo url answers (${row.playUrl} ${frame.why})`);
+        // An itch build often adds its canvas from script, so the frame only
+        // has to answer; the browser proves the play field in the capture.
+        row.demo = row.playUrl;
+        row.gate = {
+          status: 'pass',
+          why: 'free HTML5 page, play field, named author',
+          embed: frame.embed,
+          style: String(row.title).slice(0, 80),
+          at: new Date().toISOString(),
+        };
+        progress.rows[row.repo] = {
+          repo: row.repo,
+          status: 'pass',
+          why: row.gate.why,
+          demo: row.demo,
+          at: row.gate.at,
+        };
+        passed += 1;
+        return;
+      }
       if (row.archived) return reject('archived repository');
       // A code-search hit does not carry a size; only a known small size counts.
       if (row.size > 0 && row.size < 20) return reject('repository is nearly empty');
@@ -1137,7 +1176,7 @@ async function capture() {
     // A row the progress file already holds is done, whatever the cache says.
     .filter((row) => !progress.rows[row.repo])
     .filter((row) => !source || row.source === source)
-    .filter((row) => !known.repo.has(normUrl(`https://github.com/${row.repo}`)))
+    .filter((row) => !known.repo.has(normUrl(sourceUrl(row))))
     .filter((row) => !known.url.has(normUrl(row.demo)))
     // Stars are a poor guide: the most-starred repository under a game topic
     // is usually the engine. A game-shaped row is captured first.
@@ -1222,7 +1261,9 @@ async function capture() {
           page.setDefaultTimeout(4000);
           // `commit` returns as soon as the response arrives; the game gets its
           // time to draw below, which is what matters for the picture.
-          await page.goto(row.demo, { waitUntil: 'commit', timeout: 9000 });
+          // The itch frame holds the game; the page around it holds the pitch.
+          const playTarget = isItch(row) ? row.embedUrl ?? row.demo : row.demo;
+          await page.goto(playTarget, { waitUntil: 'commit', timeout: 9000 });
           await page.waitForTimeout(2200);
           // A page that says chart, editor or documentation in its title is not
           // a game, whatever its canvas does.
@@ -1560,7 +1601,7 @@ async function add() {
   const pool = Object.values(cache.repos)
     .filter((row) => row.capture?.status === 'keep')
     .filter((row) => !only || only.has(row.capture.slug))
-    .filter((row) => !known.repo.has(normUrl(`https://github.com/${row.repo}`)))
+    .filter((row) => !known.repo.has(normUrl(sourceUrl(row))))
     .filter((row) => !known.url.has(normUrl(row.capture.demo)))
     .filter((row) => fs.existsSync(path.join(SHOTS, `${row.capture.slug}.webp`)))
     .sort((a, b) => b.stars - a.stars);
@@ -1574,7 +1615,7 @@ async function add() {
       skipped.push({ repo: row.repo, why: 'duplicate slug' });
       continue;
     }
-    const title = titleOf(row);
+    const title = isItch(row) ? clean(row.title) : titleOf(row);
     if (known.title.has(titleKey(title))) {
       skipped.push({ repo: row.repo, why: `duplicate title ${title}` });
       continue;
@@ -1589,27 +1630,44 @@ async function add() {
     }
     const genre = pickGenre(`${title} ${row.description}`, row.topics);
     const text = `${title} ${row.description} ${row.topics.join(' ')}`;
-    const tags = pickTags(text, genre);
+    // Itch.io games are free but not open source, and the card says so.
+    const tags = isItch(row)
+      ? [...new Set(['itch.io', 'free', 'browser', genre.toLowerCase().replace(/[^a-z]+/g, '-')])].slice(0, 5)
+      : pickTags(text, genre);
     const licence = row.licence;
-    const repoUrl = `https://github.com/${row.repo}`;
+    const repoUrl = sourceUrl(row);
 
-    // Ten to twenty words, all of them true and taken from the repository.
-    const blurb = blurbOf(row);
+    // Ten to twenty words, all of them true and taken from the source. An
+    // itch.io entry names its author and the site, because it has no repository.
+    // An itch.io description carries kaomoji and emoji; a card does not.
+    const blurb = isItch(row)
+      ? clean(row.description)
+          .replace(/[^\x20-\x7E]/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim()
+      : blurbOf(row);
     const phrase = GENRE_PHRASE[genre] ?? 'browser';
-    const budget = 20 - (words(phrase).length + words(licence).length + 7);
+    const tail = isItch(row)
+      ? `game by ${row.author} on itch.io, free to play.`
+      : `${sentence(phrase)} game for the browser, ${licence} source at ${row.repo}.`;
+    const budget = 20 - words(tail).length;
     const body = cut(sentence(blurb), Math.max(6, budget));
     if (!body) {
       skipped.push({ repo: row.repo, why: 'no description' });
       continue;
     }
-    const description = `${body}. ${sentence(phrase)} game for the browser, ${licence} source at ${row.repo}.`;
+    const description = `${body}. ${tail}`;
     const count = words(description).length;
     if (count < 10 || count > 20) {
       skipped.push({ repo: row.repo, why: `description is ${count} words` });
       continue;
     }
-    const pitch = `${body}. ${title} plays in the browser, and the source is on GitHub.`.slice(0, 220);
-    const year = Number(String(row.createdAt).slice(0, 4)) || Number(String(row.pushedAt).slice(0, 4)) || 2024;
+    const pitch = isItch(row)
+      ? `${body}. ${title} is free to play in the browser on itch.io, by ${row.author}.`.slice(0, 220)
+      : `${body}. ${title} plays in the browser, and the source is on GitHub.`.slice(0, 220);
+    const year = isItch(row)
+      ? Number(row.year) || 2024
+      : Number(String(row.createdAt).slice(0, 4)) || Number(String(row.pushedAt).slice(0, 4)) || 2024;
     const players = /\b(two.?player|2.?player|multiplayer|co.?op|pvp|versus)\b/i.test(text) ? 'both' : 'single';
 
     entries.push({
@@ -1627,6 +1685,8 @@ async function add() {
       year,
       players,
       added: DAY,
+      // The catalogue credits an itch.io game by the name the page gives.
+      ...(isItch(row) ? { author: row.author } : {}),
     });
     known.slug.add(slug);
     known.title.add(titleKey(title));
@@ -1650,6 +1710,55 @@ async function add() {
   fs.writeFileSync('data/frames.json', `${JSON.stringify(frames, null, 1)}\n`);
   fs.writeFileSync(path.join(OUT, 'bulk-added.json'), `${JSON.stringify(entries, null, 1)}\n`);
   console.log(`catalogue now ${merged.length}`);
+}
+
+/**
+ * Step 0b: put the itch.io walk into the same pipeline. The walk writes
+ * candidates-itch.json; this step turns each one into a cache row that the
+ * gate, the capture and the add step treat like any other, with the game page
+ * as its source and its play URL.
+ */
+async function importItch() {
+  const file = path.join(OUT, 'candidates-itch.json');
+  if (!fs.existsSync(file)) {
+    console.log(`import: ${file} is missing; run harvest-itch.mjs first`);
+    return;
+  }
+  const list = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const cache = loadCache();
+  const known = taken();
+  const seen = new Set(Object.values(cache.repos).filter(isItch).map((row) => normUrl(sourceUrl(row))));
+  let added = 0;
+  let skipped = 0;
+  for (const candidate of list) {
+    const key = `itch:${String(candidate.page).replace(/^https?:\/\//, '')}`;
+    if (cache.repos[key] || seen.has(normUrl(candidate.playUrl)) || known.url.has(normUrl(candidate.playUrl))) {
+      skipped += 1;
+      continue;
+    }
+    cache.repos[key] = {
+      repo: key,
+      source: 'itch',
+      page: candidate.page,
+      playUrl: candidate.playUrl,
+      embedUrl: candidate.embedUrl,
+      name: candidate.slug,
+      title: candidate.title,
+      author: candidate.author,
+      description: candidate.description,
+      topics: [...candidate.genres, ...candidate.tags],
+      licence: candidate.licence,
+      year: candidate.year,
+      stars: 0,
+      size: 0,
+      createdAt: `${candidate.year}-01-01T00:00:00Z`,
+      pushedAt: `${candidate.year}-01-01T00:00:00Z`,
+    };
+    seen.add(normUrl(candidate.playUrl));
+    added += 1;
+  }
+  saveCache(cache);
+  console.log(`import: ${added} itch.io games added, ${skipped} already here, ${list.length} in the file`);
 }
 
 /**
@@ -1694,7 +1803,7 @@ async function report() {
   console.log(`  capture reject ${count((row) => row.capture?.status === 'reject')}`);
   console.log(`  capture waiting ${count((row) => row.gate?.status === 'pass' && !row.capture)}`);
   const inGames = new Set(JSON.parse(fs.readFileSync('data/games.json', 'utf8')).map((row) => normUrl(row.repo)));
-  console.log(`  already in the catalogue ${count((row) => inGames.has(normUrl(`https://github.com/${row.repo}`)))}`);
+  console.log(`  already in the catalogue ${count((row) => inGames.has(normUrl(sourceUrl(row))))}`);
 }
 
 async function all() {
@@ -1704,9 +1813,9 @@ async function all() {
   await add();
 }
 
-const STEPS = { harvest, gate, capture, add, report, recover, all };
+const STEPS = { harvest, gate, capture, add, report, recover, import: importItch, all };
 if (!STEPS[step]) {
-  console.error(`bulk: unknown step ${step}. Try harvest, gate, capture, add, report or all.`);
+  console.error(`bulk: unknown step ${step}. Try harvest, import, gate, capture, add, report, recover or all.`);
   process.exit(1);
 }
 await STEPS[step]();

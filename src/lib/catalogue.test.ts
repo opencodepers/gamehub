@@ -55,7 +55,13 @@ const LICENCES = new Set([
   'LGPL-2.1-or-later',
   'LGPL-3.0-or-later',
   'AGPL-3.0-or-later',
+  // itch.io states a price, not a licence, for most of its free games. The
+  // entry names the page and the author, and 'free' is what that page says.
+  'free',
 ]);
+
+/** A source is a GitHub repository or an itch.io game page, never a store. */
+const SOURCE_URL = /^(https:\/\/github\.com\/[^/\s]+\/[^/\s]+\/?|https:\/\/[a-z0-9-]+\.itch\.io\/[a-z0-9-]+\/?)$/;
 
 const GENRES = new Set([
   'Action',
@@ -187,9 +193,16 @@ describe('catalogue', () => {
 
   it('links to secure, well-formed URLs', () => {
     for (const game of games) {
-      expect(game.repo, game.slug).toMatch(/^https:\/\/github\.com\/[^/\s]+\/[^/\s]+\/?$/);
+      expect(game.repo, game.slug).toMatch(SOURCE_URL);
       expect(game.playUrl, game.slug).toMatch(/^https:\/\/[^\s]+$/);
     }
+  });
+
+  it('takes an itch.io game page as a source and nothing else', () => {
+    expect('https://veltes.itch.io/von-neumann').toMatch(SOURCE_URL);
+    expect('https://github.com/opencodepers/gamehub').toMatch(SOURCE_URL);
+    expect('https://example.com/a-game').not.toMatch(SOURCE_URL);
+    expect('https://itch.io/embed-upload/123').not.toMatch(SOURCE_URL);
   });
 
   it('has a local screenshot for every game with a real shot', () => {

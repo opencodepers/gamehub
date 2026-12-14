@@ -1,3 +1,4382 @@
 {
- "licences": {}
+ "licences": {},
+ "pages": {
+  "https://itch.io/games/html5": {
+   "cells": 36,
+   "at": "2026-12-14T08:32:04.879Z",
+   "list": [
+    {
+     "page": "https://coolom-games.itch.io/datingkillmulator",
+     "author": "Coolom Games",
+     "title": "Dating Killmulator",
+     "price": ""
+    },
+    {
+     "page": "https://veltes.itch.io/von-neumann",
+     "author": "veltes",
+     "title": "Von Neumann",
+     "price": ""
+    },
+    {
+     "page": "https://shishkin-blog.itch.io/poliklinika",
+     "author": "shishkin_blog",
+     "title": "Poliklinika: Physician Simulator (Demo)",
+     "price": ""
+    },
+    {
+     "page": "https://arghbulous.itch.io/the-muzeum",
+     "author": "Arghbulous",
+     "title": "The MuZeum",
+     "price": ""
+    },
+    {
+     "page": "https://garula.itch.io/the-freak-circus",
+     "author": "Garula",
+     "title": "The Freak Circus",
+     "price": ""
+    },
+    {
+     "page": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
+     "author": "Mcryx",
+     "title": "Insomnia",
+     "price": ""
+    },
+    {
+     "page": "https://xlyph.itch.io/love-is-everywhere",
+     "author": "Xlyph Bara Games",
+     "title": "Love is Everywhere",
+     "price": ""
+    },
+    {
+     "page": "https://ajaxdoesshit.itch.io/muppet",
+     "author": "turumisu",
+     "title": "M.U.P.P.E.T",
+     "price": ""
+    },
+    {
+     "page": "https://soberanart.itch.io/mythos-last-summer",
+     "author": "soberanart",
+     "title": "MYTHOS LAST SUMMER (DEMO)",
+     "price": ""
+    },
+    {
+     "page": "https://echo0bat.itch.io/hiwhi",
+     "author": "echobat",
+     "title": "Home Is Where He Is (DAY 2 AVAILABLE)",
+     "price": ""
+    },
+    {
+     "page": "https://snowyrey.itch.io/fnaf-daybreak",
+     "author": "Snowyrey",
+     "title": "FNaF: DAYBREAK",
+     "price": ""
+    },
+    {
+     "page": "https://ninja-muffin24.itch.io/funkin",
+     "author": "ninjamuffin99",
+     "title": "Friday Night Funkin'",
+     "price": ""
+    },
+    {
+     "page": "https://itsbumblebear.itch.io/the-devils-in-the-details",
+     "author": "It'sBumbleBear",
+     "title": "The Devil's in the Details",
+     "price": ""
+    },
+    {
+     "page": "https://count10.itch.io/undercard",
+     "author": "COUNT10",
+     "title": "Undercard Physics Boxing",
+     "price": ""
+    },
+    {
+     "page": "https://glowtoxgames.itch.io/skinator",
+     "author": "GlowtoxGames",
+     "title": "SKINATOR - Official Demo",
+     "price": ""
+    },
+    {
+     "page": "https://neesacomplex.itch.io/fear-me-jeff-the-killers-dating-sim",
+     "author": "Neesa",
+     "title": "Fear Me [Jeff the Killer's Dating Sim]",
+     "price": ""
+    },
+    {
+     "page": "https://ubaepeach.itch.io/diagnosis-lovesick",
+     "author": "ubaepeach",
+     "title": "diagnosis lovesick (demo)",
+     "price": ""
+    },
+    {
+     "page": "https://ronkad.itch.io/welcome-dear-human",
+     "author": "Ronkad",
+     "title": "Welcome, Dear Human [Demo]",
+     "price": ""
+    },
+    {
+     "page": "https://thefoxknocks.itch.io/the-evertree-must-live",
+     "author": "The Fox Knocks",
+     "title": "The Evertree Must Live",
+     "price": ""
+    },
+    {
+     "page": "https://qeresi.itch.io/a-tale-of-crowns",
+     "author": "qeresî",
+     "title": "A Tale of Crowns",
+     "price": ""
+    },
+    {
+     "page": "https://mookichuu.itch.io/overdose",
+     "author": "Mooki !!",
+     "title": "OVERD0SE",
+     "price": ""
+    },
+    {
+     "page": "https://gdquest.itch.io/learn-godot-gdscript",
+     "author": "GDQuest",
+     "title": "Learn Godot's GDScript From Zero",
+     "price": ""
+    },
+    {
+     "page": "https://comfortkuma.itch.io/heartstop-tour",
+     "author": "Comfort Kuma Studios",
+     "title": "Heartstop Tour [FULL GAME]",
+     "price": ""
+    },
+    {
+     "page": "https://paranoidhawk.itch.io/lookouts",
+     "author": "paranoidhawk",
+     "title": "Lookouts",
+     "price": ""
+    },
+    {
+     "page": "https://yorubox.itch.io/dont-pick-up-stray-aliens",
+     "author": "YoruBox",
+     "title": "Don't Pick Up Stray Aliens!",
+     "price": ""
+    },
+    {
+     "page": "https://waxwing0.itch.io/fbc",
+     "author": "io",
+     "title": "Flesh, Blood, & Concrete",
+     "price": ""
+    },
+    {
+     "page": "https://ant-san.itch.io/jester",
+     "author": "Anta",
+     "title": "Trapped with Jester",
+     "price": ""
+    },
+    {
+     "page": "https://digitarium.itch.io/peggys-post",
+     "author": "digitarium",
+     "title": "Peggy's Post",
+     "price": ""
+    },
+    {
+     "page": "https://xlaucifer.itch.io/remember",
+     "author": "Laucifer",
+     "title": "Remember",
+     "price": ""
+    },
+    {
+     "page": "https://soodarong.itch.io/twisty-infinity",
+     "author": "soodarong",
+     "title": "Twisty Infinity",
+     "price": "class=\"price_tag meta_tag\"> $2"
+    },
+    {
+     "page": "https://walfie.itch.io/walfies-nonograms",
+     "author": "walfie",
+     "title": "Walfie's Nonograms",
+     "price": ""
+    },
+    {
+     "page": "https://fizzd.itch.io/a-dance-of-fire-and-ice",
+     "author": "fizzd",
+     "title": "A Dance of Fire and Ice",
+     "price": "class=\"price_tag meta_tag\"> $3.99"
+    },
+    {
+     "page": "https://skinhate.itch.io/sorting-order",
+     "author": "skinhate",
+     "title": "Sorting Order",
+     "price": ""
+    },
+    {
+     "page": "https://objetdiscret.itch.io/tai-fab-museum",
+     "author": "objetdiscret",
+     "title": "Taiyaki Fabulous Museum of Fish",
+     "price": ""
+    },
+    {
+     "page": "https://isattt.itch.io/gentle-fall",
+     "author": "Isa, Isa",
+     "title": "Gentle Fall [Demo]",
+     "price": ""
+    },
+    {
+     "page": "https://sm-pantokrator.itch.io/sinner-maker",
+     "author": "Pantokrator",
+     "title": "Sinner Maker (demo)",
+     "price": ""
+    }
+   ],
+   "done": true
+  },
+  "https://itch.io/games/html5?page=2": {
+   "cells": 72,
+   "at": "2026-12-14T08:47:56.576Z",
+   "list": [
+    {
+     "page": "https://meiri.itch.io/the-wormchelor",
+     "author": "meiri",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://meiri.itch.io/the-wormchelor",
+     "author": "Meiri",
+     "title": "The Wormchelor: A Dating Show for Worms",
+     "price": ""
+    },
+    {
+     "page": "https://coolom-games.itch.io/dating-killmulator-2",
+     "author": "coolom-games",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://coolom-games.itch.io/dating-killmulator-2",
+     "author": "Coolom Games",
+     "title": "Dating Killmulator 2",
+     "price": ""
+    },
+    {
+     "page": "https://miaomarue.itch.io/your-other-half",
+     "author": "miaomarue",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://miaomarue.itch.io/your-other-half",
+     "author": "miao",
+     "title": "Your Other Half [DAY 2]",
+     "price": ""
+    },
+    {
+     "page": "https://samandev.itch.io/tamaweb",
+     "author": "samandev",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://samandev.itch.io/tamaweb",
+     "author": "SamanDev",
+     "title": "Tamaweb: Virtual Pet Game",
+     "price": ""
+    },
+    {
+     "page": "https://fluuen.itch.io/i-became-an-evil-witch-that-cursed-the-male-lead",
+     "author": "fluuen",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://fluuen.itch.io/i-became-an-evil-witch-that-cursed-the-male-lead",
+     "author": "fluuen",
+     "title": "I Became an Evil Witch that Cursed the Male Lead",
+     "price": ""
+    },
+    {
+     "page": "https://alfredncy.itch.io/serenitrove",
+     "author": "alfredncy",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://alfredncy.itch.io/serenitrove",
+     "author": "Scoot",
+     "title": "Serenitrove",
+     "price": ""
+    },
+    {
+     "page": "https://teambeanloop.itch.io/six-cats-under",
+     "author": "teambeanloop",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://teambeanloop.itch.io/six-cats-under",
+     "author": "Team Bean Loop",
+     "title": "Six Cats Under",
+     "price": ""
+    },
+    {
+     "page": "https://qwook.itch.io/last-seen-online",
+     "author": "qwook",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://qwook.itch.io/last-seen-online",
+     "author": "qwook",
+     "title": "last seen online",
+     "price": ""
+    },
+    {
+     "page": "https://joystickventures.itch.io/candlewood",
+     "author": "joystickventures",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://joystickventures.itch.io/candlewood",
+     "author": "Joystick Ventures",
+     "title": "Dark Cards of Candlewood",
+     "price": ""
+    },
+    {
+     "page": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
+     "author": "strimps-kitchen",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
+     "author": "Strimp's Kitchen",
+     "title": "Kirby ~ Soft & Wet",
+     "price": ""
+    },
+    {
+     "page": "https://miaomarue.itch.io/envelope-my-heart",
+     "author": "miaomarue",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://miaomarue.itch.io/envelope-my-heart",
+     "author": "miao",
+     "title": "Envelope My Heart!",
+     "price": ""
+    },
+    {
+     "page": "https://oddley.itch.io/turned-on",
+     "author": "oddley",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://oddley.itch.io/turned-on",
+     "author": "Oddley",
+     "title": "TURNED ON!",
+     "price": ""
+    },
+    {
+     "page": "https://nivrad00.itch.io/purrgatory",
+     "author": "nivrad00",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nivrad00.itch.io/purrgatory",
+     "author": "Niv",
+     "title": "purrgatory",
+     "price": ""
+    },
+    {
+     "page": "https://sharwisxh.itch.io/the-wonderful-puppet-circus",
+     "author": "sharwisxh",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://sharwisxh.itch.io/the-wonderful-puppet-circus",
+     "author": "Sharwis",
+     "title": "The Wonderful Puppet Circus",
+     "price": ""
+    },
+    {
+     "page": "https://junekazoo.itch.io/i-tried-to-summon-the-perfect-boyfriend-and-messed-up",
+     "author": "junekazoo",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://junekazoo.itch.io/i-tried-to-summon-the-perfect-boyfriend-and-messed-up",
+     "author": "AKA Space",
+     "title": "HELP! I Tried to Summon the Perfect Boyfriend and Messed Up so I Summoned a Demon Instead!?!?",
+     "price": ""
+    },
+    {
+     "page": "https://sfour-s4.itch.io/how-to-date-an-entity",
+     "author": "sfour-s4",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://sfour-s4.itch.io/how-to-date-an-entity",
+     "author": "SFour",
+     "title": "How to Date an Entity (and stay alive)",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/syrup-and-the-ultimate-sweet",
+     "author": "nomnomnami",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/syrup-and-the-ultimate-sweet",
+     "author": "NomnomNami",
+     "title": "Syrup and the Ultimate Sweet",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/contract-demon",
+     "author": "nomnomnami",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/contract-demon",
+     "author": "NomnomNami",
+     "title": "Contract Demon",
+     "price": ""
+    },
+    {
+     "page": "https://comfortkuma.itch.io/next-station-the-moon",
+     "author": "comfortkuma",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://comfortkuma.itch.io/next-station-the-moon",
+     "author": "Comfort Kuma Studios",
+     "title": "Next Station: The Moon [DEMO]",
+     "price": ""
+    },
+    {
+     "page": "https://saltiepng.itch.io/you-stole-my-heart",
+     "author": "saltiepng",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://saltiepng.itch.io/you-stole-my-heart",
+     "author": "Saltie",
+     "title": "You Stole my Heart!",
+     "price": ""
+    },
+    {
+     "page": "https://zephyo.itch.io/an-average-day-at-the-cat-cafe",
+     "author": "zephyo",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://zephyo.itch.io/an-average-day-at-the-cat-cafe",
+     "author": "angela he",
+     "title": "an average day at the cat cafe",
+     "price": ""
+    },
+    {
+     "page": "https://chattercap.itch.io/mindmindmind",
+     "author": "chattercap",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://chattercap.itch.io/mindmindmind",
+     "author": "Chattercap",
+     "title": "MindMindMind",
+     "price": ""
+    },
+    {
+     "page": "https://deby-studio.itch.io/the-cursed-box",
+     "author": "deby-studio",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://deby-studio.itch.io/the-cursed-box",
+     "author": "Deby's Studio",
+     "title": "The Cursed Box",
+     "price": ""
+    },
+    {
+     "page": "https://junekazoo.itch.io/bleeding-in-ink",
+     "author": "junekazoo",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://junekazoo.itch.io/bleeding-in-ink",
+     "author": "AKA Space",
+     "title": "Bleeding In Ink",
+     "price": ""
+    },
+    {
+     "page": "https://rakqoi.itch.io/kittytoy",
+     "author": "rakqoi",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://rakqoi.itch.io/kittytoy",
+     "author": "Rakqoi",
+     "title": "KittyToy",
+     "price": ""
+    },
+    {
+     "page": "https://abho.itch.io/cobb-can-move",
+     "author": "abho",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://abho.itch.io/cobb-can-move",
+     "author": "abho",
+     "title": "COBB CAN MOVE",
+     "price": ""
+    },
+    {
+     "page": "https://red-sauce.itch.io/prerolled",
+     "author": "red-sauce",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://red-sauce.itch.io/prerolled",
+     "author": "Jack | Red Sauce Games",
+     "title": "Prerolled",
+     "price": "class=\"price_tag meta_tag\" title=\"Pay $11.99 or more for this game\"> $11.99"
+    },
+    {
+     "page": "https://honeybunny-of.itch.io/the-judgment",
+     "author": "honeybunny-of",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://honeybunny-of.itch.io/the-judgment",
+     "author": "Honey Bunny",
+     "title": "The Devil's Judgment",
+     "price": ""
+    },
+    {
+     "page": "https://truebiger.itch.io/little-chef",
+     "author": "truebiger",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://truebiger.itch.io/little-chef",
+     "author": "Julien",
+     "title": "Little Chef: Prototype",
+     "price": ""
+    },
+    {
+     "page": "https://kadabura.itch.io/soul-void",
+     "author": "kadabura",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kadabura.itch.io/soul-void",
+     "author": "Kadabura",
+     "title": "Soul Void",
+     "price": ""
+    },
+    {
+     "page": "https://mintychew.itch.io/by-the-last-petal",
+     "author": "mintychew",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://mintychew.itch.io/by-the-last-petal",
+     "author": "Mintychew",
+     "title": "By the Last Petal",
+     "price": ""
+    },
+    {
+     "page": "https://cinnamew.itch.io/dermimis",
+     "author": "cinnamew",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://cinnamew.itch.io/dermimis",
+     "author": "cinnamew",
+     "title": "Dermimi's!",
+     "price": ""
+    },
+    {
+     "page": "https://kodub.itch.io/polytrack",
+     "author": "kodub",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kodub.itch.io/polytrack",
+     "author": "Kodub",
+     "title": "PolyTrack",
+     "price": ""
+    },
+    {
+     "page": "https://paulandviv.itch.io/b-e-e-t-l-e",
+     "author": "paulandviv",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://paulandviv.itch.io/b-e-e-t-l-e",
+     "author": "Paul and Viv",
+     "title": "b-e-e-t-l-e",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/first-kiss-at-a-spooky-soiree",
+     "author": "nomnomnami",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/first-kiss-at-a-spooky-soiree",
+     "author": "NomnomNami",
+     "title": "First Kiss at a Spooky Soiree",
+     "price": ""
+    },
+    {
+     "page": "https://spicaze.itch.io/silver-thread",
+     "author": "spicaze",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://spicaze.itch.io/silver-thread",
+     "author": "Spica",
+     "title": "Silver Thread : Episode I",
+     "price": ""
+    }
+   ]
+  },
+  "https://itch.io/games/free/html5": {
+   "cells": 36,
+   "at": "2026-12-14T08:49:07.443Z",
+   "list": [
+    {
+     "page": "https://coolom-games.itch.io/datingkillmulator",
+     "author": "Coolom Games",
+     "title": "Dating Killmulator",
+     "price": ""
+    },
+    {
+     "page": "https://veltes.itch.io/von-neumann",
+     "author": "veltes",
+     "title": "Von Neumann",
+     "price": ""
+    },
+    {
+     "page": "https://shishkin-blog.itch.io/poliklinika",
+     "author": "shishkin_blog",
+     "title": "Poliklinika: Physician Simulator (Demo)",
+     "price": ""
+    },
+    {
+     "page": "https://arghbulous.itch.io/the-muzeum",
+     "author": "Arghbulous",
+     "title": "The MuZeum",
+     "price": ""
+    },
+    {
+     "page": "https://garula.itch.io/the-freak-circus",
+     "author": "Garula",
+     "title": "The Freak Circus",
+     "price": ""
+    },
+    {
+     "page": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
+     "author": "Mcryx",
+     "title": "Insomnia",
+     "price": ""
+    },
+    {
+     "page": "https://xlyph.itch.io/love-is-everywhere",
+     "author": "Xlyph Bara Games",
+     "title": "Love is Everywhere",
+     "price": ""
+    },
+    {
+     "page": "https://ajaxdoesshit.itch.io/muppet",
+     "author": "turumisu",
+     "title": "M.U.P.P.E.T",
+     "price": ""
+    },
+    {
+     "page": "https://soberanart.itch.io/mythos-last-summer",
+     "author": "soberanart",
+     "title": "MYTHOS LAST SUMMER (DEMO)",
+     "price": ""
+    },
+    {
+     "page": "https://echo0bat.itch.io/hiwhi",
+     "author": "echobat",
+     "title": "Home Is Where He Is (DAY 2 AVAILABLE)",
+     "price": ""
+    },
+    {
+     "page": "https://snowyrey.itch.io/fnaf-daybreak",
+     "author": "Snowyrey",
+     "title": "FNaF: DAYBREAK",
+     "price": ""
+    },
+    {
+     "page": "https://ninja-muffin24.itch.io/funkin",
+     "author": "ninjamuffin99",
+     "title": "Friday Night Funkin'",
+     "price": ""
+    },
+    {
+     "page": "https://itsbumblebear.itch.io/the-devils-in-the-details",
+     "author": "It'sBumbleBear",
+     "title": "The Devil's in the Details",
+     "price": ""
+    },
+    {
+     "page": "https://count10.itch.io/undercard",
+     "author": "COUNT10",
+     "title": "Undercard Physics Boxing",
+     "price": ""
+    },
+    {
+     "page": "https://glowtoxgames.itch.io/skinator",
+     "author": "GlowtoxGames",
+     "title": "SKINATOR - Official Demo",
+     "price": ""
+    },
+    {
+     "page": "https://neesacomplex.itch.io/fear-me-jeff-the-killers-dating-sim",
+     "author": "Neesa",
+     "title": "Fear Me [Jeff the Killer's Dating Sim]",
+     "price": ""
+    },
+    {
+     "page": "https://ubaepeach.itch.io/diagnosis-lovesick",
+     "author": "ubaepeach",
+     "title": "diagnosis lovesick (demo)",
+     "price": ""
+    },
+    {
+     "page": "https://ronkad.itch.io/welcome-dear-human",
+     "author": "Ronkad",
+     "title": "Welcome, Dear Human [Demo]",
+     "price": ""
+    },
+    {
+     "page": "https://thefoxknocks.itch.io/the-evertree-must-live",
+     "author": "The Fox Knocks",
+     "title": "The Evertree Must Live",
+     "price": ""
+    },
+    {
+     "page": "https://qeresi.itch.io/a-tale-of-crowns",
+     "author": "qeresî",
+     "title": "A Tale of Crowns",
+     "price": ""
+    },
+    {
+     "page": "https://mookichuu.itch.io/overdose",
+     "author": "Mooki !!",
+     "title": "OVERD0SE",
+     "price": ""
+    },
+    {
+     "page": "https://gdquest.itch.io/learn-godot-gdscript",
+     "author": "GDQuest",
+     "title": "Learn Godot's GDScript From Zero",
+     "price": ""
+    },
+    {
+     "page": "https://comfortkuma.itch.io/heartstop-tour",
+     "author": "Comfort Kuma Studios",
+     "title": "Heartstop Tour [FULL GAME]",
+     "price": ""
+    },
+    {
+     "page": "https://paranoidhawk.itch.io/lookouts",
+     "author": "paranoidhawk",
+     "title": "Lookouts",
+     "price": ""
+    },
+    {
+     "page": "https://yorubox.itch.io/dont-pick-up-stray-aliens",
+     "author": "YoruBox",
+     "title": "Don't Pick Up Stray Aliens!",
+     "price": ""
+    },
+    {
+     "page": "https://waxwing0.itch.io/fbc",
+     "author": "io",
+     "title": "Flesh, Blood, & Concrete",
+     "price": ""
+    },
+    {
+     "page": "https://ant-san.itch.io/jester",
+     "author": "Anta",
+     "title": "Trapped with Jester",
+     "price": ""
+    },
+    {
+     "page": "https://digitarium.itch.io/peggys-post",
+     "author": "digitarium",
+     "title": "Peggy's Post",
+     "price": ""
+    },
+    {
+     "page": "https://xlaucifer.itch.io/remember",
+     "author": "Laucifer",
+     "title": "Remember",
+     "price": ""
+    },
+    {
+     "page": "https://walfie.itch.io/walfies-nonograms",
+     "author": "walfie",
+     "title": "Walfie's Nonograms",
+     "price": ""
+    },
+    {
+     "page": "https://skinhate.itch.io/sorting-order",
+     "author": "skinhate",
+     "title": "Sorting Order",
+     "price": ""
+    },
+    {
+     "page": "https://objetdiscret.itch.io/tai-fab-museum",
+     "author": "objetdiscret",
+     "title": "Taiyaki Fabulous Museum of Fish",
+     "price": ""
+    },
+    {
+     "page": "https://isattt.itch.io/gentle-fall",
+     "author": "Isa, Isa",
+     "title": "Gentle Fall [Demo]",
+     "price": ""
+    },
+    {
+     "page": "https://sm-pantokrator.itch.io/sinner-maker",
+     "author": "Pantokrator",
+     "title": "Sinner Maker (demo)",
+     "price": ""
+    },
+    {
+     "page": "https://meiri.itch.io/the-wormchelor",
+     "author": "Meiri",
+     "title": "The Wormchelor: A Dating Show for Worms",
+     "price": ""
+    },
+    {
+     "page": "https://coolom-games.itch.io/dating-killmulator-2",
+     "author": "Coolom Games",
+     "title": "Dating Killmulator 2",
+     "price": ""
+    }
+   ],
+   "done": true
+  },
+  "https://itch.io/games/free/html5?page=2": {
+   "cells": 72,
+   "at": "2026-12-14T08:49:19.334Z",
+   "list": [
+    {
+     "page": "https://miaomarue.itch.io/your-other-half",
+     "author": "miaomarue",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://miaomarue.itch.io/your-other-half",
+     "author": "miao",
+     "title": "Your Other Half [DAY 2]",
+     "price": ""
+    },
+    {
+     "page": "https://samandev.itch.io/tamaweb",
+     "author": "samandev",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://samandev.itch.io/tamaweb",
+     "author": "SamanDev",
+     "title": "Tamaweb: Virtual Pet Game",
+     "price": ""
+    },
+    {
+     "page": "https://fluuen.itch.io/i-became-an-evil-witch-that-cursed-the-male-lead",
+     "author": "fluuen",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://fluuen.itch.io/i-became-an-evil-witch-that-cursed-the-male-lead",
+     "author": "fluuen",
+     "title": "I Became an Evil Witch that Cursed the Male Lead",
+     "price": ""
+    },
+    {
+     "page": "https://alfredncy.itch.io/serenitrove",
+     "author": "alfredncy",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://alfredncy.itch.io/serenitrove",
+     "author": "Scoot",
+     "title": "Serenitrove",
+     "price": ""
+    },
+    {
+     "page": "https://teambeanloop.itch.io/six-cats-under",
+     "author": "teambeanloop",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://teambeanloop.itch.io/six-cats-under",
+     "author": "Team Bean Loop",
+     "title": "Six Cats Under",
+     "price": ""
+    },
+    {
+     "page": "https://qwook.itch.io/last-seen-online",
+     "author": "qwook",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://qwook.itch.io/last-seen-online",
+     "author": "qwook",
+     "title": "last seen online",
+     "price": ""
+    },
+    {
+     "page": "https://joystickventures.itch.io/candlewood",
+     "author": "joystickventures",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://joystickventures.itch.io/candlewood",
+     "author": "Joystick Ventures",
+     "title": "Dark Cards of Candlewood",
+     "price": ""
+    },
+    {
+     "page": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
+     "author": "strimps-kitchen",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
+     "author": "Strimp's Kitchen",
+     "title": "Kirby ~ Soft & Wet",
+     "price": ""
+    },
+    {
+     "page": "https://miaomarue.itch.io/envelope-my-heart",
+     "author": "miaomarue",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://miaomarue.itch.io/envelope-my-heart",
+     "author": "miao",
+     "title": "Envelope My Heart!",
+     "price": ""
+    },
+    {
+     "page": "https://oddley.itch.io/turned-on",
+     "author": "oddley",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://oddley.itch.io/turned-on",
+     "author": "Oddley",
+     "title": "TURNED ON!",
+     "price": ""
+    },
+    {
+     "page": "https://nivrad00.itch.io/purrgatory",
+     "author": "nivrad00",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nivrad00.itch.io/purrgatory",
+     "author": "Niv",
+     "title": "purrgatory",
+     "price": ""
+    },
+    {
+     "page": "https://sharwisxh.itch.io/the-wonderful-puppet-circus",
+     "author": "sharwisxh",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://sharwisxh.itch.io/the-wonderful-puppet-circus",
+     "author": "Sharwis",
+     "title": "The Wonderful Puppet Circus",
+     "price": ""
+    },
+    {
+     "page": "https://junekazoo.itch.io/i-tried-to-summon-the-perfect-boyfriend-and-messed-up",
+     "author": "junekazoo",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://junekazoo.itch.io/i-tried-to-summon-the-perfect-boyfriend-and-messed-up",
+     "author": "AKA Space",
+     "title": "HELP! I Tried to Summon the Perfect Boyfriend and Messed Up so I Summoned a Demon Instead!?!?",
+     "price": ""
+    },
+    {
+     "page": "https://sfour-s4.itch.io/how-to-date-an-entity",
+     "author": "sfour-s4",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://sfour-s4.itch.io/how-to-date-an-entity",
+     "author": "SFour",
+     "title": "How to Date an Entity (and stay alive)",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/syrup-and-the-ultimate-sweet",
+     "author": "nomnomnami",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/syrup-and-the-ultimate-sweet",
+     "author": "NomnomNami",
+     "title": "Syrup and the Ultimate Sweet",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/contract-demon",
+     "author": "nomnomnami",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/contract-demon",
+     "author": "NomnomNami",
+     "title": "Contract Demon",
+     "price": ""
+    },
+    {
+     "page": "https://comfortkuma.itch.io/next-station-the-moon",
+     "author": "comfortkuma",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://comfortkuma.itch.io/next-station-the-moon",
+     "author": "Comfort Kuma Studios",
+     "title": "Next Station: The Moon [DEMO]",
+     "price": ""
+    },
+    {
+     "page": "https://saltiepng.itch.io/you-stole-my-heart",
+     "author": "saltiepng",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://saltiepng.itch.io/you-stole-my-heart",
+     "author": "Saltie",
+     "title": "You Stole my Heart!",
+     "price": ""
+    },
+    {
+     "page": "https://zephyo.itch.io/an-average-day-at-the-cat-cafe",
+     "author": "zephyo",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://zephyo.itch.io/an-average-day-at-the-cat-cafe",
+     "author": "angela he",
+     "title": "an average day at the cat cafe",
+     "price": ""
+    },
+    {
+     "page": "https://chattercap.itch.io/mindmindmind",
+     "author": "chattercap",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://chattercap.itch.io/mindmindmind",
+     "author": "Chattercap",
+     "title": "MindMindMind",
+     "price": ""
+    },
+    {
+     "page": "https://deby-studio.itch.io/the-cursed-box",
+     "author": "deby-studio",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://deby-studio.itch.io/the-cursed-box",
+     "author": "Deby's Studio",
+     "title": "The Cursed Box",
+     "price": ""
+    },
+    {
+     "page": "https://junekazoo.itch.io/bleeding-in-ink",
+     "author": "junekazoo",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://junekazoo.itch.io/bleeding-in-ink",
+     "author": "AKA Space",
+     "title": "Bleeding In Ink",
+     "price": ""
+    },
+    {
+     "page": "https://rakqoi.itch.io/kittytoy",
+     "author": "rakqoi",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://rakqoi.itch.io/kittytoy",
+     "author": "Rakqoi",
+     "title": "KittyToy",
+     "price": ""
+    },
+    {
+     "page": "https://abho.itch.io/cobb-can-move",
+     "author": "abho",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://abho.itch.io/cobb-can-move",
+     "author": "abho",
+     "title": "COBB CAN MOVE",
+     "price": ""
+    },
+    {
+     "page": "https://kadabura.itch.io/soul-void",
+     "author": "kadabura",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kadabura.itch.io/soul-void",
+     "author": "Kadabura",
+     "title": "Soul Void",
+     "price": ""
+    },
+    {
+     "page": "https://honeybunny-of.itch.io/the-judgment",
+     "author": "honeybunny-of",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://honeybunny-of.itch.io/the-judgment",
+     "author": "Honey Bunny",
+     "title": "The Devil's Judgment",
+     "price": ""
+    },
+    {
+     "page": "https://truebiger.itch.io/little-chef",
+     "author": "truebiger",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://truebiger.itch.io/little-chef",
+     "author": "Julien",
+     "title": "Little Chef: Prototype",
+     "price": ""
+    },
+    {
+     "page": "https://mintychew.itch.io/by-the-last-petal",
+     "author": "mintychew",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://mintychew.itch.io/by-the-last-petal",
+     "author": "Mintychew",
+     "title": "By the Last Petal",
+     "price": ""
+    },
+    {
+     "page": "https://cinnamew.itch.io/dermimis",
+     "author": "cinnamew",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://cinnamew.itch.io/dermimis",
+     "author": "cinnamew",
+     "title": "Dermimi's!",
+     "price": ""
+    },
+    {
+     "page": "https://kodub.itch.io/polytrack",
+     "author": "kodub",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kodub.itch.io/polytrack",
+     "author": "Kodub",
+     "title": "PolyTrack",
+     "price": ""
+    },
+    {
+     "page": "https://paulandviv.itch.io/b-e-e-t-l-e",
+     "author": "paulandviv",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://paulandviv.itch.io/b-e-e-t-l-e",
+     "author": "Paul and Viv",
+     "title": "b-e-e-t-l-e",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/first-kiss-at-a-spooky-soiree",
+     "author": "nomnomnami",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/first-kiss-at-a-spooky-soiree",
+     "author": "NomnomNami",
+     "title": "First Kiss at a Spooky Soiree",
+     "price": ""
+    },
+    {
+     "page": "https://spicaze.itch.io/silver-thread",
+     "author": "spicaze",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://spicaze.itch.io/silver-thread",
+     "author": "Spica",
+     "title": "Silver Thread : Episode I",
+     "price": ""
+    },
+    {
+     "page": "https://kenforest.itch.io/rotten-machines",
+     "author": "kenforest",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kenforest.itch.io/rotten-machines",
+     "author": "kenforest",
+     "title": "Rotten Machines",
+     "price": ""
+    },
+    {
+     "page": "https://endysis.itch.io/it-paints-me",
+     "author": "endysis",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://endysis.itch.io/it-paints-me",
+     "author": "ENDYSIS",
+     "title": "It Paints Me",
+     "price": ""
+    },
+    {
+     "page": "https://itslamba.itch.io/wreckbox",
+     "author": "itslamba",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://itslamba.itch.io/wreckbox",
+     "author": "ItsLamba",
+     "title": "Wreckbox",
+     "price": ""
+    }
+   ],
+   "done": true
+  },
+  "https://itch.io/games/free/html5?page=3": {
+   "cells": 72,
+   "at": "2026-12-14T08:56:07.476Z",
+   "list": [
+    {
+     "page": "https://ncase.itch.io/wbwwb",
+     "author": "ncase",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://ncase.itch.io/wbwwb",
+     "author": "Nicky Case!",
+     "title": "We Become What We Behold",
+     "price": ""
+    },
+    {
+     "page": "https://traumalab.itch.io/trauma-lab",
+     "author": "traumalab",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://traumalab.itch.io/trauma-lab",
+     "author": "TraumaLab",
+     "title": "Trauma lab",
+     "price": ""
+    },
+    {
+     "page": "https://syllphana.itch.io/sweetest-valentine",
+     "author": "syllphana",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://syllphana.itch.io/sweetest-valentine",
+     "author": "sylvan",
+     "title": "Sweetest Valentine",
+     "price": ""
+    },
+    {
+     "page": "https://danielben.itch.io/dragonsweeper",
+     "author": "danielben",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://danielben.itch.io/dragonsweeper",
+     "author": "Daniel Benmergui",
+     "title": "Dragonsweeper",
+     "price": ""
+    },
+    {
+     "page": "https://ii-p.itch.io/ii-ii-ii-i-i-i-i-ii",
+     "author": "ii-p",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://ii-p.itch.io/ii-ii-ii-i-i-i-i-ii",
+     "author": "II-P",
+     "title": "II II II I I I I II",
+     "price": ""
+    },
+    {
+     "page": "https://solarshine-studios.itch.io/super-mario-127",
+     "author": "solarshine-studios",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://solarshine-studios.itch.io/super-mario-127",
+     "author": "Solarshine Studios",
+     "title": "Super Mario 127",
+     "price": ""
+    },
+    {
+     "page": "https://thronior.itch.io/ygo-rogue",
+     "author": "thronior",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://thronior.itch.io/ygo-rogue",
+     "author": "Thronior",
+     "title": "Yu-Gi-Oh! Rogue Duelist",
+     "price": ""
+    },
+    {
+     "page": "https://mors-games.itch.io/midas-crutch",
+     "author": "mors-games",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://mors-games.itch.io/midas-crutch",
+     "author": "mors",
+     "title": "Midas Crutch",
+     "price": ""
+    },
+    {
+     "page": "https://benjelter.itch.io/opossum-country",
+     "author": "benjelter",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://benjelter.itch.io/opossum-country",
+     "author": "BenJelter",
+     "title": "Opossum Country",
+     "price": ""
+    },
+    {
+     "page": "https://idrellegames.itch.io/wayfarer",
+     "author": "idrellegames",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://idrellegames.itch.io/wayfarer",
+     "author": "Idrelle Games",
+     "title": "Wayfarer",
+     "price": ""
+    },
+    {
+     "page": "https://voidfaekat.itch.io/you-and-me",
+     "author": "voidfaekat",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://voidfaekat.itch.io/you-and-me",
+     "author": "Kat",
+     "title": "You And Me",
+     "price": ""
+    },
+    {
+     "page": "https://sephazon.itch.io/the-forests-end",
+     "author": "sephazon",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://sephazon.itch.io/the-forests-end",
+     "author": "Robert Sephazon",
+     "title": "The Forest's End",
+     "price": ""
+    },
+    {
+     "page": "https://unsigneddoublecollective.itch.io/fossil-quest",
+     "author": "unsigneddoublecollective",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://unsigneddoublecollective.itch.io/fossil-quest",
+     "author": "Unsigned Double",
+     "title": "Fossil Quest",
+     "price": ""
+    },
+    {
+     "page": "https://jjohnstongames.itch.io/the-roottrees-are-dead",
+     "author": "jjohnstongames",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://jjohnstongames.itch.io/the-roottrees-are-dead",
+     "author": "jjohnstongames",
+     "title": "The Roottrees are Dead",
+     "price": ""
+    },
+    {
+     "page": "https://algebrafalcon.itch.io/time-is-solid-here",
+     "author": "algebrafalcon",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://algebrafalcon.itch.io/time-is-solid-here",
+     "author": "AlgebraFalcon",
+     "title": "Time is Solid Here",
+     "price": ""
+    },
+    {
+     "page": "https://nonala.itch.io/my-sweet-pets-demo",
+     "author": "nonala",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nonala.itch.io/my-sweet-pets-demo",
+     "author": "Nonala",
+     "title": "MY SWEET PETS[Demo]",
+     "price": ""
+    },
+    {
+     "page": "https://eduardscarpato.itch.io/broken-repair",
+     "author": "eduardscarpato",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://eduardscarpato.itch.io/broken-repair",
+     "author": "Eduardo Scarpato",
+     "title": "Broken, Repair!",
+     "price": ""
+    },
+    {
+     "page": "https://hirorck.itch.io/my-buddy-did-something-weird",
+     "author": "hirorck",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://hirorck.itch.io/my-buddy-did-something-weird",
+     "author": "HiroRCK",
+     "title": "My Buddy Did Something Weird And Now I Have Feelings For Him??!?!?",
+     "price": ""
+    },
+    {
+     "page": "https://intiti.itch.io/super-idle-chess",
+     "author": "intiti",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://intiti.itch.io/super-idle-chess",
+     "author": "IntitiDev",
+     "title": "Super Idle Chess",
+     "price": ""
+    },
+    {
+     "page": "https://kodiqi.itch.io/idle-breakout",
+     "author": "kodiqi",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kodiqi.itch.io/idle-breakout",
+     "author": "Kodiqi",
+     "title": "Idle Breakout",
+     "price": ""
+    },
+    {
+     "page": "https://noelcody.itch.io/moss-moss",
+     "author": "noelcody",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://noelcody.itch.io/moss-moss",
+     "author": "Noel Cody",
+     "title": "Moss Moss",
+     "price": ""
+    },
+    {
+     "page": "https://tarkovsky.itch.io/picohot",
+     "author": "tarkovsky",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://tarkovsky.itch.io/picohot",
+     "author": "tarkovsky",
+     "title": "PICOHOT",
+     "price": ""
+    },
+    {
+     "page": "https://varia.itch.io/transparent-girl",
+     "author": "varia",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://varia.itch.io/transparent-girl",
+     "author": "VARIA",
+     "title": "Transparent Girl",
+     "price": ""
+    },
+    {
+     "page": "https://astrobardgames.itch.io/generic-fighter-maybe",
+     "author": "astrobardgames",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://astrobardgames.itch.io/generic-fighter-maybe",
+     "author": "Astrobard Games",
+     "title": "Generic Fighter Maybe",
+     "price": ""
+    },
+    {
+     "page": "https://luvby-proxy.itch.io/in-your-virtue",
+     "author": "luvby-proxy",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://luvby-proxy.itch.io/in-your-virtue",
+     "author": "LuvByProxy",
+     "title": "IN y/OUR VIRTUE",
+     "price": ""
+    },
+    {
+     "page": "https://fluuen.itch.io/the-wolf-wears-red",
+     "author": "fluuen",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://fluuen.itch.io/the-wolf-wears-red",
+     "author": "fluuen",
+     "title": "The Wolf Wears Red",
+     "price": ""
+    },
+    {
+     "page": "https://kyouru-dope-art.itch.io/the-otherworld-museum",
+     "author": "kyouru-dope-art",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kyouru-dope-art.itch.io/the-otherworld-museum",
+     "author": "Kyouru_dope_art",
+     "title": "The Otherworld Museum-异界博物馆",
+     "price": ""
+    },
+    {
+     "page": "https://arghbulous.itch.io/a-cup-of-eternity",
+     "author": "arghbulous",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://arghbulous.itch.io/a-cup-of-eternity",
+     "author": "Arghbulous",
+     "title": "A cup of eternity",
+     "price": ""
+    },
+    {
+     "page": "https://piripiripiri.itch.io/overnight-interview",
+     "author": "piripiripiri",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://piripiripiri.itch.io/overnight-interview",
+     "author": "piripiripiri",
+     "title": "Overnight Interview",
+     "price": ""
+    },
+    {
+     "page": "https://gpe-sb3.itch.io/take-care-of-smc-remastered",
+     "author": "gpe-sb3",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://gpe-sb3.itch.io/take-care-of-smc-remastered",
+     "author": "GPE_sb3",
+     "title": "Take care of SMC (REMASTERED)",
+     "price": ""
+    },
+    {
+     "page": "https://datlc.itch.io/the-last-court",
+     "author": "datlc",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://datlc.itch.io/the-last-court",
+     "author": "DATLC",
+     "title": "The Last Court: A Dragon Age Adaptation",
+     "price": ""
+    },
+    {
+     "page": "https://spelkollektivet.itch.io/syntaxia",
+     "author": "spelkollektivet",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://spelkollektivet.itch.io/syntaxia",
+     "author": "Spelkollektivet",
+     "title": "SYNTAXIA",
+     "price": ""
+    },
+    {
+     "page": "https://wings-of-ink.itch.io/god-cursed",
+     "author": "wings-of-ink",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://wings-of-ink.itch.io/god-cursed",
+     "author": "Lunan",
+     "title": "God-Cursed: Demo",
+     "price": ""
+    },
+    {
+     "page": "https://azurextwilight.itch.io/low-effort-romance-prototype",
+     "author": "azurextwilight",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://azurextwilight.itch.io/low-effort-romance-prototype",
+     "author": "azureXtwilight",
+     "title": "Low Effort Romance [Prototype]",
+     "price": ""
+    },
+    {
+     "page": "https://truebiger.itch.io/little-chef-demo",
+     "author": "truebiger",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://truebiger.itch.io/little-chef-demo",
+     "author": "Julien",
+     "title": "Little Chef: Demo",
+     "price": ""
+    },
+    {
+     "page": "https://oddly-shaped-pixels.itch.io/alpine",
+     "author": "oddly-shaped-pixels",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://oddly-shaped-pixels.itch.io/alpine",
+     "author": "Oddly Shaped Pixels",
+     "title": "Alpine",
+     "price": ""
+    }
+   ],
+   "done": true
+  },
+  "https://itch.io/games/free/html5?page=4": {
+   "cells": 72,
+   "at": "2026-12-14T09:03:07.182Z",
+   "list": [
+    {
+     "page": "https://cookiecrayon.itch.io/pikwip",
+     "author": "cookiecrayon",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://cookiecrayon.itch.io/pikwip",
+     "author": "Cookiecrayon",
+     "title": "Pikwip",
+     "price": ""
+    },
+    {
+     "page": "https://moshimoru.itch.io/balloon-pump-simulator",
+     "author": "moshimoru",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://moshimoru.itch.io/balloon-pump-simulator",
+     "author": "moshimoru",
+     "title": "Balloon Pump Simulator",
+     "price": ""
+    },
+    {
+     "page": "https://couriercatstudio.itch.io/happy-cat-tavern",
+     "author": "couriercatstudio",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://couriercatstudio.itch.io/happy-cat-tavern",
+     "author": "Courier Cat Studio",
+     "title": "Happy Cat Tavern: Typing Challenge",
+     "price": ""
+    },
+    {
+     "page": "https://dalichrome.itch.io/house-rules",
+     "author": "dalichrome",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://dalichrome.itch.io/house-rules",
+     "author": "Dalichrome",
+     "title": "Rulehouse",
+     "price": ""
+    },
+    {
+     "page": "https://nusan.itch.io/combo-pool",
+     "author": "nusan",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nusan.itch.io/combo-pool",
+     "author": "NuSan",
+     "title": "Combo Pool",
+     "price": ""
+    },
+    {
+     "page": "https://khydra98.itch.io/pokepath",
+     "author": "khydra98",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://khydra98.itch.io/pokepath",
+     "author": "Khydra",
+     "title": "PokéPath TD",
+     "price": ""
+    },
+    {
+     "page": "https://ossuario.itch.io/my-own-sweet-dionaea",
+     "author": "ossuario",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://ossuario.itch.io/my-own-sweet-dionaea",
+     "author": "Ossuario",
+     "title": "My Own Sweet Dionaea",
+     "price": ""
+    },
+    {
+     "page": "https://maddymakesgamesinc.itch.io/celesteclassic",
+     "author": "maddymakesgamesinc",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://maddymakesgamesinc.itch.io/celesteclassic",
+     "author": "Maddy Makes Games",
+     "title": "CELESTE Classic",
+     "price": ""
+    },
+    {
+     "page": "https://algorat.itch.io/the-ratchelor-a-rat-dating-sim",
+     "author": "algorat",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://algorat.itch.io/the-ratchelor-a-rat-dating-sim",
+     "author": "Algorat",
+     "title": "The Ratchelor: A Rat Dating Sim",
+     "price": ""
+    },
+    {
+     "page": "https://jaysgame.itch.io/vanguard-monsters",
+     "author": "jaysgame",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://jaysgame.itch.io/vanguard-monsters",
+     "author": "Jay",
+     "title": "Vanguard Monsters",
+     "price": ""
+    },
+    {
+     "page": "https://khywae.itch.io/stay-with-me",
+     "author": "khywae",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://khywae.itch.io/stay-with-me",
+     "author": "khywae",
+     "title": "Stay With Me",
+     "price": ""
+    },
+    {
+     "page": "https://jontopielski.itch.io/1000000-shrimp",
+     "author": "jontopielski",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://jontopielski.itch.io/1000000-shrimp",
+     "author": "Jon Topielski",
+     "title": "1,000,000 shrimp",
+     "price": ""
+    },
+    {
+     "page": "https://stonetreebook.itch.io/her-trees",
+     "author": "stonetreebook",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://stonetreebook.itch.io/her-trees",
+     "author": "stone",
+     "title": "HER TREES : First Puzzle",
+     "price": ""
+    },
+    {
+     "page": "https://antkarlov.itch.io/zombotron-reboot",
+     "author": "antkarlov",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://antkarlov.itch.io/zombotron-reboot",
+     "author": "AntKarlov",
+     "title": "Zombotron Re-Boot",
+     "price": ""
+    },
+    {
+     "page": "https://firfireweed.itch.io/cantata",
+     "author": "firfireweed",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://firfireweed.itch.io/cantata",
+     "author": "Fir & Fireweed",
+     "title": "Cantata",
+     "price": ""
+    },
+    {
+     "page": "https://owlskip-games.itch.io/family",
+     "author": "owlskip-games",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://owlskip-games.itch.io/family",
+     "author": "Owlskip Games",
+     "title": "Family",
+     "price": ""
+    },
+    {
+     "page": "https://korbohned.itch.io/another-night-at-the-archive",
+     "author": "korbohned",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://korbohned.itch.io/another-night-at-the-archive",
+     "author": "KorbohneD",
+     "title": "Another Night at the Archive",
+     "price": ""
+    },
+    {
+     "page": "https://freinicke.itch.io/swordbird",
+     "author": "freinicke",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://freinicke.itch.io/swordbird",
+     "author": "freinicke",
+     "title": "Swordbird Song: The Iron Owl Tower",
+     "price": ""
+    },
+    {
+     "page": "https://goodboygalaxy.itch.io/goodboy-galaxy-demo",
+     "author": "goodboygalaxy",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://goodboygalaxy.itch.io/goodboy-galaxy-demo",
+     "author": "Goodboy Galaxy",
+     "title": "Goodboy Galaxy DEMO",
+     "price": ""
+    },
+    {
+     "page": "https://viniflores.itch.io/my-own-hero-party",
+     "author": "viniflores",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://viniflores.itch.io/my-own-hero-party",
+     "author": "ViniFlores",
+     "title": "My Own Hero Party",
+     "price": ""
+    },
+    {
+     "page": "https://2druin.itch.io/clean-the-carpet",
+     "author": "2druin",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://2druin.itch.io/clean-the-carpet",
+     "author": "2DRuin",
+     "title": "Clean the Carpet",
+     "price": ""
+    },
+    {
+     "page": "https://femboyashy.itch.io/floppyscryption",
+     "author": "femboyashy",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://femboyashy.itch.io/floppyscryption",
+     "author": "Femb⚧yAshy~",
+     "title": "FloppyScryption (Inscryption demake)",
+     "price": ""
+    },
+    {
+     "page": "https://saucekye.itch.io/sonic-escape",
+     "author": "saucekye",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://saucekye.itch.io/sonic-escape",
+     "author": "Saucek",
+     "title": "Sonic Escape V0.999",
+     "price": ""
+    },
+    {
+     "page": "https://try-froggery.itch.io/bite-your-tongue",
+     "author": "try-froggery",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://try-froggery.itch.io/bite-your-tongue",
+     "author": "Frogcake",
+     "title": "Bite Your Tongue",
+     "price": ""
+    },
+    {
+     "page": "https://m-iden.itch.io/electric-trains",
+     "author": "m-iden",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://m-iden.itch.io/electric-trains",
+     "author": "m_iden",
+     "title": "Electric Trains",
+     "price": ""
+    },
+    {
+     "page": "https://bun-tired.itch.io/purarger-collector",
+     "author": "bun-tired",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://bun-tired.itch.io/purarger-collector",
+     "author": "bun_tired",
+     "title": "PURARGER COLLECTOR!!",
+     "price": ""
+    },
+    {
+     "page": "https://evertides.itch.io/when-twilight-strikes",
+     "author": "evertides",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://evertides.itch.io/when-twilight-strikes",
+     "author": "evertides",
+     "title": "When Twilight Strikes",
+     "price": ""
+    },
+    {
+     "page": "https://cookiecrayon.itch.io/snug",
+     "author": "cookiecrayon",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://cookiecrayon.itch.io/snug",
+     "author": "Cookiecrayon",
+     "title": "Snug",
+     "price": ""
+    },
+    {
+     "page": "https://kyuuu19.itch.io/thecatnextdoor",
+     "author": "kyuuu19",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kyuuu19.itch.io/thecatnextdoor",
+     "author": "kyuuu19",
+     "title": "The Cat Next Door[Full Game]",
+     "price": ""
+    },
+    {
+     "page": "https://digitarium.itch.io/lockpicks-11",
+     "author": "digitarium",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://digitarium.itch.io/lockpicks-11",
+     "author": "digitarium",
+     "title": "Lockpicks-11",
+     "price": ""
+    },
+    {
+     "page": "https://kingcrib.itch.io/dystopia-the-jesters-obsession",
+     "author": "kingcrib",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://kingcrib.itch.io/dystopia-the-jesters-obsession",
+     "author": "kingcrib/kris",
+     "title": "Dystopia: The Jester's Obsession",
+     "price": ""
+    },
+    {
+     "page": "https://oliver-kuso.itch.io/every-last-grain",
+     "author": "oliver-kuso",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://oliver-kuso.itch.io/every-last-grain",
+     "author": "Workify Games",
+     "title": "Every Last Grain",
+     "price": ""
+    },
+    {
+     "page": "https://natitawrites.itch.io/costa-sul",
+     "author": "natitawrites",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://natitawrites.itch.io/costa-sul",
+     "author": "natitawrites",
+     "title": "Costa Sul",
+     "price": ""
+    },
+    {
+     "page": "https://lxgically-speaking.itch.io/dont-axe-the-messenger",
+     "author": "lxgically-speaking",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://lxgically-speaking.itch.io/dont-axe-the-messenger",
+     "author": "Lxgically_Speaking",
+     "title": "Don't Axe the Messenger",
+     "price": ""
+    },
+    {
+     "page": "https://messymoonmad.itch.io/hearts-before-the-arrow",
+     "author": "messymoonmad",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://messymoonmad.itch.io/hearts-before-the-arrow",
+     "author": "messymoonmess",
+     "title": "Hearts Before The Arrow (DEMO)",
+     "price": ""
+    },
+    {
+     "page": "https://graebor.itch.io/sort-the-court",
+     "author": "graebor",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://graebor.itch.io/sort-the-court",
+     "author": "Graeme Borland",
+     "title": "Sort the Court!",
+     "price": ""
+    }
+   ],
+   "done": true
+  },
+  "https://itch.io/games/free/html5?page=5": {
+   "cells": 72,
+   "at": "2026-12-14T09:10:31.221Z",
+   "list": [
+    {
+     "page": "https://messymoonmad.itch.io/hearts-before-the-arrow",
+     "author": "messymoonmad",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://messymoonmad.itch.io/hearts-before-the-arrow",
+     "author": "messymoonmess",
+     "title": "Hearts Before The Arrow (DEMO)",
+     "price": ""
+    },
+    {
+     "page": "https://graebor.itch.io/sort-the-court",
+     "author": "graebor",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://graebor.itch.io/sort-the-court",
+     "author": "Graeme Borland",
+     "title": "Sort the Court!",
+     "price": ""
+    },
+    {
+     "page": "https://celia14.itch.io/nothing-to-say",
+     "author": "celia14",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://celia14.itch.io/nothing-to-say",
+     "author": "Celia",
+     "title": "Nothing to Say",
+     "price": ""
+    },
+    {
+     "page": "https://sfour-s4.itch.io/how-to-date-a-sleep-paralysis-demon",
+     "author": "sfour-s4",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://sfour-s4.itch.io/how-to-date-a-sleep-paralysis-demon",
+     "author": "SFour",
+     "title": "How to date a Sleep Paralysis Demon- Part 2(Demo)",
+     "price": ""
+    },
+    {
+     "page": "https://marrowed-yuu.itch.io/kidnapped-for-a-date",
+     "author": "marrowed-yuu",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://marrowed-yuu.itch.io/kidnapped-for-a-date",
+     "author": "Marrowed_Yuu",
+     "title": "Kidnapped For A Date",
+     "price": ""
+    },
+    {
+     "page": "https://tatsumelon.itch.io/warm-like-flesh",
+     "author": "tatsumelon",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://tatsumelon.itch.io/warm-like-flesh",
+     "author": "Tatsumelon",
+     "title": "WARM LIKE FLESH",
+     "price": ""
+    },
+    {
+     "page": "https://featurekreep.itch.io/sleigh-the-spire",
+     "author": "featurekreep",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://featurekreep.itch.io/sleigh-the-spire",
+     "author": "FeatureKreep",
+     "title": "Sleigh the Spire 🎄🎁",
+     "price": ""
+    },
+    {
+     "page": "https://no-one-answers.itch.io/whisper-behind-the-wall-demo",
+     "author": "no-one-answers",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://no-one-answers.itch.io/whisper-behind-the-wall-demo",
+     "author": "No One Answers",
+     "title": "Whisper Behind The Wall",
+     "price": ""
+    },
+    {
+     "page": "https://meowdy-nio.itch.io/i-can-fix-him",
+     "author": "meowdy-nio",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://meowdy-nio.itch.io/i-can-fix-him",
+     "author": "Meowdy Nio",
+     "title": "I Can Fix Him!",
+     "price": ""
+    },
+    {
+     "page": "https://jbodah.itch.io/admin-play",
+     "author": "jbodah",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://jbodah.itch.io/admin-play",
+     "author": "jbodah",
+     "title": "Admin",
+     "price": ""
+    },
+    {
+     "page": "https://doriana-gray-games.itch.io/the-adventures-of-sherlock-holmes-an-affair-of-the-heart",
+     "author": "doriana-gray-games",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://doriana-gray-games.itch.io/the-adventures-of-sherlock-holmes-an-affair-of-the-heart",
+     "author": "Doriana Gray",
+     "title": "The Adventures of Sherlock Holmes - An Affair of the Heart",
+     "price": ""
+    },
+    {
+     "page": "https://genomeia-project.itch.io/genomeia",
+     "author": "genomeia-project",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://genomeia-project.itch.io/genomeia",
+     "author": "genomeia_project",
+     "title": "Genomeia",
+     "price": ""
+    },
+    {
+     "page": "https://devourfish.itch.io/perfect-roommate",
+     "author": "devourfish",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://devourfish.itch.io/perfect-roommate",
+     "author": "Mich",
+     "title": "Perfect Roommate",
+     "price": ""
+    },
+    {
+     "page": "https://fnife-games.itch.io/emo",
+     "author": "fnife-games",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://fnife-games.itch.io/emo",
+     "author": "Fnife Games",
+     "title": "Small Town Emo (demo)",
+     "price": ""
+    },
+    {
+     "page": "https://puyoo.itch.io/condemned-hearts",
+     "author": "puyoo",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://puyoo.itch.io/condemned-hearts",
+     "author": "puyoo",
+     "title": "Condemned Hearts",
+     "price": ""
+    },
+    {
+     "page": "https://night-fox-works.itch.io/hauoli",
+     "author": "night-fox-works",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://night-fox-works.itch.io/hauoli",
+     "author": "Night Fox Works",
+     "title": "Hau'oli",
+     "price": ""
+    },
+    {
+     "page": "https://redux-team.itch.io/sm63redux",
+     "author": "redux-team",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://redux-team.itch.io/sm63redux",
+     "author": "Redux Team",
+     "title": "Super Mario 63 Redux [Tiny Demo]",
+     "price": ""
+    },
+    {
+     "page": "https://okhhen.itch.io/tiny-worlds-under-glass",
+     "author": "okhhen",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://okhhen.itch.io/tiny-worlds-under-glass",
+     "author": "okhhen",
+     "title": "Tiny Worlds Under Glass",
+     "price": ""
+    },
+    {
+     "page": "https://william-rous.itch.io/type-help",
+     "author": "william-rous",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://william-rous.itch.io/type-help",
+     "author": "William Rous",
+     "title": "Type Help",
+     "price": ""
+    },
+    {
+     "page": "https://talos0248.itch.io/biotomata",
+     "author": "talos0248",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://talos0248.itch.io/biotomata",
+     "author": "Talos0248",
+     "title": "BIOTOMATA",
+     "price": ""
+    },
+    {
+     "page": "https://anaissalla.itch.io/nomnom",
+     "author": "anaissalla",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://anaissalla.itch.io/nomnom",
+     "author": "anaïs",
+     "title": "NOM NOM - Great Autumn Jam",
+     "price": ""
+    },
+    {
+     "page": "https://nearlydonegames.itch.io/idlecraft",
+     "author": "nearlydonegames",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nearlydonegames.itch.io/idlecraft",
+     "author": "Nearly Done Games",
+     "title": "Idlecraft",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/astras-garden",
+     "author": "nomnomnami",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nomnomnami.itch.io/astras-garden",
+     "author": "NomnomNami",
+     "title": "Astra's Garden",
+     "price": ""
+    },
+    {
+     "page": "https://ncase.itch.io/anxiety",
+     "author": "ncase",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://ncase.itch.io/anxiety",
+     "author": "Nicky Case!",
+     "title": "Adventures With Anxiety!",
+     "price": ""
+    },
+    {
+     "page": "https://dodoot.itch.io/welcome-googoo",
+     "author": "dodoot",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://dodoot.itch.io/welcome-googoo",
+     "author": "Doot",
+     "title": "Welcome Googoo",
+     "price": ""
+    },
+    {
+     "page": "https://nikel-le.itch.io/welcome-to-the-liminal-hotel",
+     "author": "nikel-le",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://nikel-le.itch.io/welcome-to-the-liminal-hotel",
+     "author": "NIKEL_LE",
+     "title": "Welcome to The LIMINAL HOTEL | DEMO",
+     "price": ""
+    },
+    {
+     "page": "https://thiori.itch.io/deep-fry",
+     "author": "thiori",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://thiori.itch.io/deep-fry",
+     "author": "thiori",
+     "title": "Deep Fry",
+     "price": ""
+    },
+    {
+     "page": "https://jetamp.itch.io/boba-simulator",
+     "author": "jetamp",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://jetamp.itch.io/boba-simulator",
+     "author": "Cuddle Code",
+     "title": "Boba Simulator",
+     "price": ""
+    },
+    {
+     "page": "https://meiri.itch.io/one-last-goodbye",
+     "author": "meiri",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://meiri.itch.io/one-last-goodbye",
+     "author": "Meiri",
+     "title": "One Last Goodbye",
+     "price": ""
+    },
+    {
+     "page": "https://eric666o.itch.io/ranfren-not-lucid-swap",
+     "author": "eric666o",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://eric666o.itch.io/ranfren-not-lucid-swap",
+     "author": "Dumb eric666o",
+     "title": "Ranfren: Not Lucid Swap",
+     "price": ""
+    },
+    {
+     "page": "https://ln404.itch.io/blank-01",
+     "author": "ln404",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://ln404.itch.io/blank-01",
+     "author": "ln404",
+     "title": "blank_01",
+     "price": ""
+    },
+    {
+     "page": "https://digitarium.itch.io/bobbys-bugs",
+     "author": "digitarium",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://digitarium.itch.io/bobbys-bugs",
+     "author": "digitarium",
+     "title": "Bobby's Beautiful Bugs",
+     "price": ""
+    },
+    {
+     "page": "https://mors-games.itch.io/sploob",
+     "author": "mors-games",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://mors-games.itch.io/sploob",
+     "author": "mors",
+     "title": "SPLOOB",
+     "price": ""
+    },
+    {
+     "page": "https://tenshistudios.itch.io/ex-change",
+     "author": "tenshistudios",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://tenshistudios.itch.io/ex-change",
+     "author": "tenshideve",
+     "title": "Ex Change",
+     "price": ""
+    },
+    {
+     "page": "https://teamrumblebee.itch.io/lisvn",
+     "author": "teamrumblebee",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://teamrumblebee.itch.io/lisvn",
+     "author": "Team Rumblebee",
+     "title": "Love is Strange",
+     "price": ""
+    },
+    {
+     "page": "https://alijaya.itch.io/the-chefs-shift",
+     "author": "alijaya",
+     "title": "",
+     "price": ""
+    },
+    {
+     "page": "https://alijaya.itch.io/the-chefs-shift",
+     "author": "alijaya",
+     "title": "The Chef's Shift",
+     "price": ""
+    }
+   ],
+   "done": true
+  }
+ },
+ "games": {
+  "https://ronkad.itch.io/welcome-dear-human": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:35:41.039Z"
+  },
+  "https://coolom-games.itch.io/datingkillmulator": {
+   "status": "keep",
+   "slug": "datingkillmulator",
+   "licence": "free",
+   "at": "2026-12-14T08:41:20.681Z",
+   "record": {
+    "page": "https://coolom-games.itch.io/datingkillmulator",
+    "slug": "datingkillmulator",
+    "title": "Dating Killmulator",
+    "author": "Coolom Games",
+    "authorUrl": "https://coolom-games.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21316597/index.html?v=1797012725",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "About the game Dating Killmulator is an award-winning romantic comedy game that joins romance with murder, memes and divorce papers. Step into the shoes of a female protagonist in a world where dating isn’t just about roses and romance-it’s a wild ride through a surreal, darkly humorous universe. Dating Killmulator is not your standard dating simulator, it's a romantic comedy that plays with commo",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://coolom-games.itch.io/datingkillmulator"
+   }
+  },
+  "https://veltes.itch.io/von-neumann": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:41:32.930Z"
+  },
+  "https://shishkin-blog.itch.io/poliklinika": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:41:44.601Z"
+  },
+  "https://arghbulous.itch.io/the-muzeum": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:41:57.012Z"
+  },
+  "https://garula.itch.io/the-freak-circus": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:42:08.561Z"
+  },
+  "https://mcryxstudios.itch.io/insomnia-jeff-the-killer": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:42:20.684Z"
+  },
+  "https://xlyph.itch.io/love-is-everywhere": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:42:32.532Z"
+  },
+  "https://ajaxdoesshit.itch.io/muppet": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:42:44.591Z"
+  },
+  "https://soberanart.itch.io/mythos-last-summer": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:42:56.644Z"
+  },
+  "https://echo0bat.itch.io/hiwhi": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:43:08.576Z"
+  },
+  "https://snowyrey.itch.io/fnaf-daybreak": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:43:20.505Z"
+  },
+  "https://ninja-muffin24.itch.io/funkin": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T08:43:32.443Z"
+  },
+  "https://itsbumblebear.itch.io/the-devils-in-the-details": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:43:44.517Z"
+  },
+  "https://count10.itch.io/undercard": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:43:56.621Z"
+  },
+  "https://glowtoxgames.itch.io/skinator": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:44:08.543Z"
+  },
+  "https://neesacomplex.itch.io/fear-me-jeff-the-killers-dating-sim": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:44:20.933Z"
+  },
+  "https://ubaepeach.itch.io/diagnosis-lovesick": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:44:32.585Z"
+  },
+  "https://thefoxknocks.itch.io/the-evertree-must-live": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:44:44.575Z"
+  },
+  "https://qeresi.itch.io/a-tale-of-crowns": {
+   "status": "keep",
+   "slug": "a-tale-of-crowns",
+   "licence": "free",
+   "at": "2026-12-14T08:44:56.647Z",
+   "record": {
+    "page": "https://qeresi.itch.io/a-tale-of-crowns",
+    "slug": "a-tale-of-crowns",
+    "title": "A Tale of Crowns",
+    "author": "qeresî",
+    "authorUrl": "https://qeresi.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21397358/A Tale of Crowns/index.html?v=1797195047",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Chapter Sixteen has been released! A Tale of Crowns is a high fantasy romance with Middle Eastern roots, both on pc as well as mobile! It’s an entirely text-based novel, with choices throughout to shape both your main character’s personality and skills as well as influence their relationships with others. There are four love interests for you to choose from, both female as well as male, each with ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://qeresi.itch.io/a-tale-of-crowns"
+   }
+  },
+  "https://mookichuu.itch.io/overdose": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:45:08.804Z"
+  },
+  "https://gdquest.itch.io/learn-godot-gdscript": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:45:21.122Z"
+  },
+  "https://comfortkuma.itch.io/heartstop-tour": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:45:32.684Z"
+  },
+  "https://paranoidhawk.itch.io/lookouts": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:45:44.632Z"
+  },
+  "https://yorubox.itch.io/dont-pick-up-stray-aliens": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:45:56.639Z"
+  },
+  "https://waxwing0.itch.io/fbc": {
+   "status": "keep",
+   "slug": "fbc",
+   "licence": "free",
+   "at": "2026-12-14T08:46:09.454Z",
+   "record": {
+    "page": "https://waxwing0.itch.io/fbc",
+    "slug": "fbc",
+    "title": "Flesh, Blood, & Concrete",
+    "author": "io",
+    "authorUrl": "https://waxwing0.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/8062890/www/index.html?v=1782253915",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "controls:  open/close menu: esc move: arrow keys  Content warnings: (highlight for potential spoilers)  meat and disembodied gore, general horror elements (unsettling images and sounds), an allusion to suicide, and some existential dread. Please go send the translators your love, each one of them put an incredible amount of work into their translation and it's impossible to explain how grateful I ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://waxwing0.itch.io/fbc"
+   }
+  },
+  "https://ant-san.itch.io/jester": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:46:20.570Z"
+  },
+  "https://digitarium.itch.io/peggys-post": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:46:32.744Z"
+  },
+  "https://xlaucifer.itch.io/remember": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:46:44.567Z"
+  },
+  "https://soodarong.itch.io/twisty-infinity": {
+   "status": "reject",
+   "why": "paid listing",
+   "at": "2026-12-14T08:46:44.571Z"
+  },
+  "https://walfie.itch.io/walfies-nonograms": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:46:56.604Z"
+  },
+  "https://fizzd.itch.io/a-dance-of-fire-and-ice": {
+   "status": "reject",
+   "why": "paid listing",
+   "at": "2026-12-14T08:46:56.605Z"
+  },
+  "https://skinhate.itch.io/sorting-order": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:47:08.555Z"
+  },
+  "https://objetdiscret.itch.io/tai-fab-museum": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:47:20.633Z"
+  },
+  "https://isattt.itch.io/gentle-fall": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:47:32.572Z"
+  },
+  "https://sm-pantokrator.itch.io/sinner-maker": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:47:44.589Z"
+  },
+  "https://meiri.itch.io/the-wormchelor": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T08:48:08.610Z"
+  },
+  "https://coolom-games.itch.io/dating-killmulator-2": {
+   "status": "keep",
+   "slug": "dating-killmulator-2",
+   "licence": "free",
+   "at": "2026-12-14T08:48:20.605Z",
+   "record": {
+    "page": "https://coolom-games.itch.io/dating-killmulator-2",
+    "slug": "dating-killmulator-2",
+    "title": "Dating Killmulator 2",
+    "author": "coolom-games",
+    "authorUrl": "https://coolom-games.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/20971672/index.html?v=1796067959",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "About the game Dating Killmulator 2 is the sequel to Dating Killmulator 1. If you've not played the first game, please PLAY IT HERE! Step into the shoes of a female protagonist in an even crazier sequel that starts right where the last one ended: in the middle of chaos. Enjoy the new plot twists, romance scenes, and already outdated memes we've prepared just for you. We're so happy to see you agai",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://coolom-games.itch.io/dating-killmulator-2"
+   }
+  },
+  "https://miaomarue.itch.io/your-other-half": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:48:32.608Z"
+  },
+  "https://samandev.itch.io/tamaweb": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T08:48:44.605Z"
+  },
+  "https://fluuen.itch.io/i-became-an-evil-witch-that-cursed-the-male-lead": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:48:56.692Z"
+  },
+  "https://alfredncy.itch.io/serenitrove": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T08:49:31.409Z"
+  },
+  "https://teambeanloop.itch.io/six-cats-under": {
+   "status": "keep",
+   "slug": "six-cats-under",
+   "licence": "free",
+   "at": "2026-12-14T08:49:43.372Z",
+   "record": {
+    "page": "https://teambeanloop.itch.io/six-cats-under",
+    "slug": "six-cats-under",
+    "title": "Six Cats Under",
+    "author": "teambeanloop",
+    "authorUrl": "https://teambeanloop.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/2267583/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "A little point-and-click puzzle game where you rescue your herd of cats by directing them with your poltergeist powers. Made as a game jam. Credits: Miles Äijälä @qwertyprophecy , Robin Swift @SwiftSketches , Tomas Beržinskas, and Alex Martin.",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://teambeanloop.itch.io/six-cats-under"
+   }
+  },
+  "https://qwook.itch.io/last-seen-online": {
+   "status": "keep",
+   "slug": "last-seen-online",
+   "licence": "free",
+   "at": "2026-12-14T08:49:55.428Z",
+   "record": {
+    "page": "https://qwook.itch.io/last-seen-online",
+    "slug": "last-seen-online",
+    "title": "last seen online",
+    "author": "qwook",
+    "authorUrl": "https://qwook.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/19480086-2047391/index.html?v=1790871920",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You were always a snoop, weren’t you? That’s why you bought an old computer you saw lying among piles of junk at a garage sale. You didn’t even bother to format the computer before you turned it on. You were curious. After all,  a personal computer is an extension of another person’s soul, all their secrets, projects, interactions. “last seen online” is a psychological horror escape room , based o",
+    "licence": "free",
+    "year": 2023,
+    "playUrl": "https://qwook.itch.io/last-seen-online"
+   }
+  },
+  "https://joystickventures.itch.io/candlewood": {
+   "status": "keep",
+   "slug": "candlewood",
+   "licence": "free",
+   "at": "2026-12-14T08:50:07.398Z",
+   "record": {
+    "page": "https://joystickventures.itch.io/candlewood",
+    "slug": "candlewood",
+    "title": "Dark Cards of Candlewood",
+    "author": "joystickventures",
+    "authorUrl": "https://joystickventures.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21259000/Candlewood/index.html?v=1796854174",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "❄️Winter Contests Now Live! I'm running two new contests where you can win free copies of the game now through December 15th . Check out this devlog or the #contests channel in my Discord for details. ⚠️ Important Note ⚠️ This browser demo has no saves . To download the latest build, check out the Steam demo ! Greetings, Traveller Candlewood is a solo collectible card game with the soul of a class",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://joystickventures.itch.io/candlewood"
+   }
+  },
+  "https://strimps-kitchen.itch.io/kirby-soft-and-wet": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T08:50:19.433Z"
+  },
+  "https://miaomarue.itch.io/envelope-my-heart": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:50:31.426Z"
+  },
+  "https://oddley.itch.io/turned-on": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T08:50:43.407Z"
+  },
+  "https://nivrad00.itch.io/purrgatory": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:50:55.436Z"
+  },
+  "https://sharwisxh.itch.io/the-wonderful-puppet-circus": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:51:07.459Z"
+  },
+  "https://junekazoo.itch.io/i-tried-to-summon-the-perfect-boyfriend-and-messed-up": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:51:19.479Z"
+  },
+  "https://sfour-s4.itch.io/how-to-date-an-entity": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:51:31.562Z"
+  },
+  "https://nomnomnami.itch.io/syrup-and-the-ultimate-sweet": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:51:43.885Z"
+  },
+  "https://nomnomnami.itch.io/contract-demon": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:51:55.441Z"
+  },
+  "https://comfortkuma.itch.io/next-station-the-moon": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:52:07.598Z"
+  },
+  "https://saltiepng.itch.io/you-stole-my-heart": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:52:19.598Z"
+  },
+  "https://zephyo.itch.io/an-average-day-at-the-cat-cafe": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:52:31.504Z"
+  },
+  "https://chattercap.itch.io/mindmindmind": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:52:43.494Z"
+  },
+  "https://deby-studio.itch.io/the-cursed-box": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:52:55.498Z"
+  },
+  "https://junekazoo.itch.io/bleeding-in-ink": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:53:07.464Z"
+  },
+  "https://rakqoi.itch.io/kittytoy": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:53:19.489Z"
+  },
+  "https://abho.itch.io/cobb-can-move": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:53:31.629Z"
+  },
+  "https://kadabura.itch.io/soul-void": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:53:43.683Z"
+  },
+  "https://honeybunny-of.itch.io/the-judgment": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:53:55.658Z"
+  },
+  "https://truebiger.itch.io/little-chef": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:54:07.535Z"
+  },
+  "https://mintychew.itch.io/by-the-last-petal": {
+   "status": "keep",
+   "slug": "by-the-last-petal",
+   "licence": "free",
+   "at": "2026-12-14T08:54:19.468Z",
+   "record": {
+    "page": "https://mintychew.itch.io/by-the-last-petal",
+    "slug": "by-the-last-petal",
+    "title": "By the Last Petal",
+    "author": "mintychew",
+    "authorUrl": "https://mintychew.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/18148156/index.html?v=1782792920",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "˚₊‧꒰ა 𓂋 ໒꒱ ‧₊˚ It’s always hard being reminded of your exes, but it’s even harder when your ex of two years is a big-time celebrity!  It's already been four years since your heartbreak, and you desperately want to get your love life back together. The only issue is that you soon realize it's not that easy, and by the 5th date, you're over it! Could it be because your dating game sucks, or is some",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://mintychew.itch.io/by-the-last-petal"
+   }
+  },
+  "https://cinnamew.itch.io/dermimis": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:54:31.589Z"
+  },
+  "https://kodub.itch.io/polytrack": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:54:43.761Z"
+  },
+  "https://paulandviv.itch.io/b-e-e-t-l-e": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:54:55.482Z"
+  },
+  "https://nomnomnami.itch.io/first-kiss-at-a-spooky-soiree": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:55:07.532Z"
+  },
+  "https://spicaze.itch.io/silver-thread": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:55:19.568Z"
+  },
+  "https://kenforest.itch.io/rotten-machines": {
+   "status": "keep",
+   "slug": "rotten-machines",
+   "licence": "free",
+   "at": "2026-12-14T08:55:31.481Z",
+   "record": {
+    "page": "https://kenforest.itch.io/rotten-machines",
+    "slug": "rotten-machines",
+    "title": "Rotten Machines",
+    "author": "kenforest",
+    "authorUrl": "https://kenforest.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/20020749/index.html?v=1792927460",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "An atmospheric driving game set in a dark, decaying future. Stranded far beyond your own time, you discover an old time machine buried in a forgotten cave. Search for fuel, get the engine running, and find your way home. Just watch out for the local fauna. The game was made in 72 hours for Ludum Dare 60  on the theme Old Tech",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://kenforest.itch.io/rotten-machines"
+   }
+  },
+  "https://endysis.itch.io/it-paints-me": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:55:43.557Z"
+  },
+  "https://itslamba.itch.io/wreckbox": {
+   "status": "keep",
+   "slug": "wreckbox",
+   "licence": "free",
+   "at": "2026-12-14T08:55:55.839Z",
+   "record": {
+    "page": "https://itslamba.itch.io/wreckbox",
+    "slug": "wreckbox",
+    "title": "Wreckbox",
+    "author": "itslamba",
+    "authorUrl": "https://itslamba.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21216540/index.html?v=1796742531",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Wreckbox - 2D-песочница разрушения зданий в разрезе. Здания не заскриптованы: в реальном времени считается, как вес передаётся от каждой ячейки до фундамента, и всё, что перегружено, трескается и рушится само. Новое в 2.2 2.2.1: вернули прежние значки панели - спасибо за отзывы; рисованные включаются в Настройках. «Фронт» (бета). Новая карта: синие против красных. Две базы-крепости, три точки поср",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://itslamba.itch.io/wreckbox"
+   }
+  },
+  "https://ncase.itch.io/wbwwb": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T08:56:19.595Z"
+  },
+  "https://traumalab.itch.io/trauma-lab": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:56:31.644Z"
+  },
+  "https://syllphana.itch.io/sweetest-valentine": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:56:43.586Z"
+  },
+  "https://danielben.itch.io/dragonsweeper": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:56:55.539Z"
+  },
+  "https://ii-p.itch.io/ii-ii-ii-i-i-i-i-ii": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:57:07.720Z"
+  },
+  "https://solarshine-studios.itch.io/super-mario-127": {
+   "status": "reject",
+   "why": "fan remake of a commercial game",
+   "at": "2026-12-14T08:57:19.574Z"
+  },
+  "https://thronior.itch.io/ygo-rogue": {
+   "status": "keep",
+   "slug": "ygo-rogue",
+   "licence": "free",
+   "at": "2026-12-14T08:57:32.181Z",
+   "record": {
+    "page": "https://thronior.itch.io/ygo-rogue",
+    "slug": "ygo-rogue",
+    "title": "Yu-Gi-Oh! Rogue Duelist",
+    "author": "thronior",
+    "authorUrl": "https://thronior.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/20919281-2704178/index.html?v=1797206900",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Yu-Gi-Oh! Rogue Duelist is a free, fan-made Yu-Gi-Oh! roguelike deckbuilder. Play it in your browser on PC or phone, or install the Android app. Pick a duelist, open booster packs, build a deck from what you pull, and fight through runs of duels against CPU opponents and curse-stacking bosses. Then take your cards online in Tag Duels, Draft Duels and Ultimate Collector. Firefox note: the game can ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://thronior.itch.io/ygo-rogue"
+   }
+  },
+  "https://mors-games.itch.io/midas-crutch": {
+   "status": "keep",
+   "slug": "midas-crutch",
+   "licence": "free",
+   "at": "2026-12-14T08:57:43.595Z",
+   "record": {
+    "page": "https://mors-games.itch.io/midas-crutch",
+    "slug": "midas-crutch",
+    "title": "Midas Crutch",
+    "author": "mors-games",
+    "authorUrl": "https://mors-games.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/19676497/index.html?v=1794257008",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Turn obstacles into gold, push them into place, and use them to find your way out. Keep an eye out for Midas's lost totems along the way too! Brought to you by: Pixels:   Tetraminose  - datagoblin  - Batfeula Sounds:   Olive Code & Design:   Mors Controls: In-Game Keyboard Controller D-Pad Left Left arrow D-Pad left D-Pad Right Right arrow D-Pad right D-Pad Up Up arrow D-Pad up D-Pad Down Down arr",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://mors-games.itch.io/midas-crutch"
+   }
+  },
+  "https://benjelter.itch.io/opossum-country": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:57:55.662Z"
+  },
+  "https://idrellegames.itch.io/wayfarer": {
+   "status": "keep",
+   "slug": "wayfarer",
+   "licence": "free",
+   "at": "2026-12-14T08:58:08.112Z",
+   "record": {
+    "page": "https://idrellegames.itch.io/wayfarer",
+    "slug": "wayfarer",
+    "title": "Wayfarer",
+    "author": "idrellegames",
+    "authorUrl": "https://idrellegames.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/16228044/game/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Marked by immunity to magic in a world that prizes it, Wayfarers travelled the continent of Rhesainia, protecting its people from horrifying beasts and enchantments gone awry. But their Order, once strong, is now broken and torn asunder. Their destruction left behind only a handful of survivors still bound by their creed.  You are one such survivor.  When your mercenary work backs you into a corne",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://idrellegames.itch.io/wayfarer"
+   }
+  },
+  "https://voidfaekat.itch.io/you-and-me": {
+   "status": "keep",
+   "slug": "you-and-me",
+   "licence": "free",
+   "at": "2026-12-14T08:58:19.700Z",
+   "record": {
+    "page": "https://voidfaekat.itch.io/you-and-me",
+    "slug": "you-and-me",
+    "title": "You And Me",
+    "author": "voidfaekat",
+    "authorUrl": "https://voidfaekat.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/11997169/www/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You're visiting an old temple. Do you wish to make an offering? --------------------------------------------------------------- A short puzzle RPG-Maker Game made with washitape graphics. This was made in a week. More examples of my washitape art can be found on my socials!! I also made a kinda prequel to this game! Content Warning:  occasional screen shakes and flashes  an abstract depiction of a",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://voidfaekat.itch.io/you-and-me"
+   }
+  },
+  "https://sephazon.itch.io/the-forests-end": {
+   "status": "keep",
+   "slug": "the-forests-end",
+   "licence": "free",
+   "at": "2026-12-14T08:58:31.582Z",
+   "record": {
+    "page": "https://sephazon.itch.io/the-forests-end",
+    "slug": "the-forests-end",
+    "title": "The Forest's End",
+    "author": "sephazon",
+    "authorUrl": "https://sephazon.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/16825961/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Developed within 30 days for Metroidvania Month 31 x Magical Girl Game Jam 13 , The Forest's End  is a modern take on the Metroidvania genre set in a futuristic and mysterious forest! Construct the ultimate magical girl robot in a far-off forest! Controls: Keyboard Gamepad (Xbox) Move WASD Left Stick/DPad Jump SPACE A Attack O X Hover SHIFT RT Drill (Mid-air) S + O Down + X Saw Blade P B Pan Camer",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://sephazon.itch.io/the-forests-end"
+   }
+  },
+  "https://unsigneddoublecollective.itch.io/fossil-quest": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:58:43.615Z"
+  },
+  "https://jjohnstongames.itch.io/the-roottrees-are-dead": {
+   "status": "keep",
+   "slug": "the-roottrees-are-dead",
+   "licence": "free",
+   "at": "2026-12-14T08:58:55.606Z",
+   "record": {
+    "page": "https://jjohnstongames.itch.io/the-roottrees-are-dead",
+    "slug": "the-roottrees-are-dead",
+    "title": "The Roottrees are Dead",
+    "author": "jjohnstongames",
+    "authorUrl": "https://jjohnstongames.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/9473605/Roottrees_WebGL_MinorPatch/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "The year is 1998. A private jet belonging to the Roottree Corporation has crashed. On it were The Roottree Sisters and their parents. Combined, they were worth over a billion dollars. Now, due to the eccentricities of their great, great grandfather, Elias their money must be redistributed to the rest of the family. But who's actually a BLOOD RELATIVE? That's where you come in. Armed only with the ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://jjohnstongames.itch.io/the-roottrees-are-dead"
+   }
+  },
+  "https://algebrafalcon.itch.io/time-is-solid-here": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:59:07.785Z"
+  },
+  "https://nonala.itch.io/my-sweet-pets-demo": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T08:59:19.639Z"
+  },
+  "https://eduardscarpato.itch.io/broken-repair": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T08:59:31.692Z"
+  },
+  "https://hirorck.itch.io/my-buddy-did-something-weird": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:59:43.654Z"
+  },
+  "https://intiti.itch.io/super-idle-chess": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T08:59:55.713Z"
+  },
+  "https://kodiqi.itch.io/idle-breakout": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:00:07.716Z"
+  },
+  "https://noelcody.itch.io/moss-moss": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:00:19.817Z"
+  },
+  "https://tarkovsky.itch.io/picohot": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:00:32.139Z"
+  },
+  "https://varia.itch.io/transparent-girl": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T09:00:43.693Z"
+  },
+  "https://astrobardgames.itch.io/generic-fighter-maybe": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T09:00:55.769Z"
+  },
+  "https://luvby-proxy.itch.io/in-your-virtue": {
+   "status": "keep",
+   "slug": "in-your-virtue",
+   "licence": "free",
+   "at": "2026-12-14T09:01:07.754Z",
+   "record": {
+    "page": "https://luvby-proxy.itch.io/in-your-virtue",
+    "slug": "in-your-virtue",
+    "title": "IN y/OUR VIRTUE",
+    "author": "luvby-proxy",
+    "authorUrl": "https://luvby-proxy.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/17296522/IYOV-1.0-web/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You don’t know who you are.  Only under the guidance of a mysterious witch, can you be led towards a life of normalcy&hellip;. Unless you stray from the path destined before you, and search for what you truly desire. WHAT'S IN THE CURRENT DEMO? THE CURRENT DEMO FOLLOWS A PROLOGUE FOR THE GAME. THE GAME IS CURRENTLY IN EARLY DEMO/PLAYTESTING. REPORT BUGS AND ISSUES IN THE DISCORD . ~20K WORDS OF TO",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://luvby-proxy.itch.io/in-your-virtue"
+   }
+  },
+  "https://fluuen.itch.io/the-wolf-wears-red": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T09:01:19.919Z"
+  },
+  "https://kyouru-dope-art.itch.io/the-otherworld-museum": {
+   "status": "keep",
+   "slug": "the-otherworld-museum",
+   "licence": "free",
+   "at": "2026-12-14T09:01:32.078Z",
+   "record": {
+    "page": "https://kyouru-dope-art.itch.io/the-otherworld-museum",
+    "slug": "the-otherworld-museum",
+    "title": "The Otherworld Museum-异界博物馆",
+    "author": "kyouru-dope-art",
+    "authorUrl": "https://kyouru-dope-art.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21129429/TheOtherworldMuseum-dists-DEMO_1.1-web/index.html?v=1796507973",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "☩ THE OTHERWORLD MUSEUM ☩ 《异界博物馆》 -- 欢迎来到异界。 “你终于来了，我的小探灵者。” ━━━━━━━━━━━━━━━━━━━━ ✦ 01. 关于游戏（ABOUT THE GAME） 《The Otherworld Museum》（异界博物馆） 是一款原创剧情驱动型游戏，融合了恐怖探索、悬疑解谜、黑暗奇幻、超自然传说与恋爱元素。 故事发生在一座与异界相互连接的神秘博物馆。古老的传说、奇异的遗物与危险的存在，共同构成了一个充满未知与秘密的世界。 随着探索的深入，你将遇见七位身份成谜的男性角色。他们各自拥有不同的身份、鲜为人知的过去，以及不愿轻易向他人透露的秘密。 ━━━━━━━━━━━━━━━━━━━━ ✦ 02. 游戏特色（GAME FEATURES） 本游戏以剧情探索、沉浸式恐怖体验及角色互动为主要开发方向。 ◆ 恐怖探索（Horror Explorat",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://kyouru-dope-art.itch.io/the-otherworld-museum"
+   }
+  },
+  "https://arghbulous.itch.io/a-cup-of-eternity": {
+   "status": "reject",
+   "why": "paid page",
+   "at": "2026-12-14T09:01:43.786Z"
+  },
+  "https://piripiripiri.itch.io/overnight-interview": {
+   "status": "keep",
+   "slug": "overnight-interview",
+   "licence": "free",
+   "at": "2026-12-14T09:01:55.757Z",
+   "record": {
+    "page": "https://piripiripiri.itch.io/overnight-interview",
+    "slug": "overnight-interview",
+    "title": "Overnight Interview",
+    "author": "piripiripiri",
+    "authorUrl": "https://piripiripiri.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/14488253-1386396/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "If your browser is taking too long to load the game or mouse sensitivity feels weird, please give the downloadable file below a try Hell is empty and all the devils are here, they are opening a convenience store. There is an open position, interview starts midnight. “We might be talking game of the history of entire planet” - Caseoh (8:00)",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://piripiripiri.itch.io/overnight-interview"
+   }
+  },
+  "https://gpe-sb3.itch.io/take-care-of-smc-remastered": {
+   "status": "keep",
+   "slug": "take-care-of-smc-remastered",
+   "licence": "free",
+   "at": "2026-12-14T09:02:07.955Z",
+   "record": {
+    "page": "https://gpe-sb3.itch.io/take-care-of-smc-remastered",
+    "slug": "take-care-of-smc-remastered",
+    "title": "Take care of SMC (REMASTERED)",
+    "author": "gpe-sb3",
+    "authorUrl": "https://gpe-sb3.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21128595/index.html?v=1796505975",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Take care of a little Shadow Milk, give them the best life you can, and keep them happy, healthy, and hopefully alive! Click the green circle to check his needs/moods. Hover over the icons to see what they indicate, a list of further requirements will show! Feed and quench shadow guy's hunger and thirst. Check the fridge for ingredients and cook something up for him on the stove.  Prepare quick me",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://gpe-sb3.itch.io/take-care-of-smc-remastered"
+   }
+  },
+  "https://cookiecrayon.itch.io/pikwip": {
+   "status": "keep",
+   "slug": "pikwip",
+   "licence": "free",
+   "at": "2026-12-14T09:03:19.126Z",
+   "record": {
+    "page": "https://cookiecrayon.itch.io/pikwip",
+    "slug": "pikwip",
+    "title": "Pikwip",
+    "author": "cookiecrayon",
+    "authorUrl": "https://cookiecrayon.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/6774401/Pikwip/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Make your way to the summit. Will you go it alone, or with a friend? Play co-op on the same screen, or take on the challenge of playing both characters yourself. Pikwip  was created in 72 hours as part of the  Mini Jam: Summit  based on the theme   'Summit',  with the limitation   ‘You  can only use WASD and the Arrow keys'. Pikwip  is currently a prototype that we are developing into a full game.",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://cookiecrayon.itch.io/pikwip"
+   }
+  },
+  "https://moshimoru.itch.io/balloon-pump-simulator": {
+   "status": "keep",
+   "slug": "balloon-pump-simulator",
+   "licence": "free",
+   "at": "2026-12-14T09:03:31.107Z",
+   "record": {
+    "page": "https://moshimoru.itch.io/balloon-pump-simulator",
+    "slug": "balloon-pump-simulator",
+    "title": "Balloon Pump Simulator",
+    "author": "moshimoru",
+    "authorUrl": "https://moshimoru.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21345705/index.html?v=1797090139",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "WASD - move SPACE - jump TAB - tool select E / RMB - USE tool ARROW KEY / LMB - camera Z - balloon select R - reload V - POV mode C - Posture Control H - Hide UI ESC - exit You can put any image you like on the simple balloons! Commissions are open! I'll add your character as a balloon for $50! Please note: - OCs only, please. Be mindful of copyright! - Naturally, I'll be using AI tools for this. ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://moshimoru.itch.io/balloon-pump-simulator"
+   }
+  },
+  "https://couriercatstudio.itch.io/happy-cat-tavern": {
+   "status": "keep",
+   "slug": "happy-cat-tavern",
+   "licence": "free",
+   "at": "2026-12-14T09:03:43.133Z",
+   "record": {
+    "page": "https://couriercatstudio.itch.io/happy-cat-tavern",
+    "slug": "happy-cat-tavern",
+    "title": "Happy Cat Tavern: Typing Challenge",
+    "author": "couriercatstudio",
+    "authorUrl": "https://couriercatstudio.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/7154139/HappyCatTavernWebGL_V3/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Description Welcome to Happy Cat Tavern!  Batou wants to drink as many milkshakes as he can while the tavern patrons cheer him on. Each word is one milkshake for Batou to drink - Type quickly and accurately to gain points and unlock achievements! Credits Artist - Miyaulait  ( Twitter  /  Etsy ) Programmer - OakHeart ( Twitter )",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://couriercatstudio.itch.io/happy-cat-tavern"
+   }
+  },
+  "https://dalichrome.itch.io/house-rules": {
+   "status": "keep",
+   "slug": "house-rules",
+   "licence": "free",
+   "at": "2026-12-14T09:03:55.177Z",
+   "record": {
+    "page": "https://dalichrome.itch.io/house-rules",
+    "slug": "house-rules",
+    "title": "Rulehouse",
+    "author": "dalichrome",
+    "authorUrl": "https://dalichrome.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/19867562/index.html?v=1792382658",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Master a new form of chess across the globe! Fifteen different levels, all with different rules, locations, and funny characters!",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://dalichrome.itch.io/house-rules"
+   }
+  },
+  "https://nusan.itch.io/combo-pool": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:04:07.157Z"
+  },
+  "https://khydra98.itch.io/pokepath": {
+   "status": "keep",
+   "slug": "pokepath",
+   "licence": "free",
+   "at": "2026-12-14T09:04:19.132Z",
+   "record": {
+    "page": "https://khydra98.itch.io/pokepath",
+    "slug": "pokepath",
+    "title": "PokéPath TD",
+    "author": "khydra98",
+    "authorUrl": "https://khydra98.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21382046/pokepath-web/index.html?v=1797171698",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "If the game is having trouble loading, reload the page (F5). It may fail several times the first time the game is launched. Old version of the game: https://khydra98.itch.io/pokepath-legacy Join our Discord Server PokéPath TD is a Pokémon Tower Defense game where you manage your team and defend different routes against waves of enemies. Level up and evolve your Pokémon to make them stronger and su",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://khydra98.itch.io/pokepath"
+   }
+  },
+  "https://ossuario.itch.io/my-own-sweet-dionaea": {
+   "status": "keep",
+   "slug": "my-own-sweet-dionaea",
+   "licence": "free",
+   "at": "2026-12-14T09:04:31.179Z",
+   "record": {
+    "page": "https://ossuario.itch.io/my-own-sweet-dionaea",
+    "slug": "my-own-sweet-dionaea",
+    "title": "My Own Sweet Dionaea",
+    "author": "ossuario",
+    "authorUrl": "https://ossuario.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/15246546/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You're a botanist and a biotech engineer. As such, for the greatest exhibition of your life, you prepared for it your latest experiment: your own Dionaea species. Maybe it's the stress of your competitive workplace, or the complicated state of your relationship with your husband, that has driven you to this impossible situation. Because what do you mean you accidentally dropped undefined DNA into ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://ossuario.itch.io/my-own-sweet-dionaea"
+   }
+  },
+  "https://maddymakesgamesinc.itch.io/celesteclassic": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:04:43.116Z"
+  },
+  "https://algorat.itch.io/the-ratchelor-a-rat-dating-sim": {
+   "status": "keep",
+   "slug": "the-ratchelor-a-rat-dating-sim",
+   "licence": "free",
+   "at": "2026-12-14T09:04:55.220Z",
+   "record": {
+    "page": "https://algorat.itch.io/the-ratchelor-a-rat-dating-sim",
+    "slug": "the-ratchelor-a-rat-dating-sim",
+    "title": "The Ratchelor: A Rat Dating Sim",
+    "author": "algorat",
+    "authorUrl": "https://algorat.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/3388686/ratchelorItch/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "[Desktop only, works best in Chrome/Firefox!] Play as The Ratchelor, an eligible single rat looking for love. You'll get to know each of our 21 lovely contestants through intimate conversation. Round after round, you will choose who to eliminate, leaving only your most compatible rat suitors. Finally, at the end of your emotional journey, you will find your rat soulmate.  Follow us on Instagram fo",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://algorat.itch.io/the-ratchelor-a-rat-dating-sim"
+   }
+  },
+  "https://jaysgame.itch.io/vanguard-monsters": {
+   "status": "keep",
+   "slug": "vanguard-monsters",
+   "licence": "free",
+   "at": "2026-12-14T09:05:07.225Z",
+   "record": {
+    "page": "https://jaysgame.itch.io/vanguard-monsters",
+    "slug": "vanguard-monsters",
+    "title": "Vanguard Monsters",
+    "author": "jaysgame",
+    "authorUrl": "https://jaysgame.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21172204/VanguardMonstersDemoWeb/index.html?v=1796616934",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "DEMO VERSION, Standalone download below! Vanguard Monsters Discord:  https://discord.gg/Qs8Vb3AEdF Vanguard Monsters is a Roguelite Autobattler where you raise a party of monsters, collect treasure, and do battle to fend off the invading forces of the Void.   Battles happen automatically, with anywhere between 1 to 6 monsters on either side of the field. Each monster attacks or uses their ability ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://jaysgame.itch.io/vanguard-monsters"
+   }
+  },
+  "https://khywae.itch.io/stay-with-me": {
+   "status": "keep",
+   "slug": "stay-with-me",
+   "licence": "free",
+   "at": "2026-12-14T09:05:19.197Z",
+   "record": {
+    "page": "https://khywae.itch.io/stay-with-me",
+    "slug": "stay-with-me",
+    "title": "Stay With Me",
+    "author": "khywae",
+    "authorUrl": "https://khywae.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/13649962/StayWithMe_web/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "♡ ABOUT ♡  Nanami wasn’t supposed to make it out of Shibuya. But he did. And now, on a quiet stretch of coastline no one’s looking for, he’s learning how to live again - with you. You were only meant to keep him company while he recovered. But days turn to weeks, and the space between you keeps closing. He dreams of a soft, ordinary life. Peace. You listen, and make sure he rests. Because this tim",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://khywae.itch.io/stay-with-me"
+   }
+  },
+  "https://jontopielski.itch.io/1000000-shrimp": {
+   "status": "keep",
+   "slug": "1000000-shrimp",
+   "licence": "free",
+   "at": "2026-12-14T09:05:31.184Z",
+   "record": {
+    "page": "https://jontopielski.itch.io/1000000-shrimp",
+    "slug": "1000000-shrimp",
+    "title": "1,000,000 shrimp",
+    "author": "jontopielski",
+    "authorUrl": "https://jontopielski.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/16050565/1000000shrimp/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "catch 1,000,000 shrimp. hover with your mouse. press 'f' for fullscreen. download build is recommended for best performance. --- music by Seth Cardinal , sound design by Mafgar , additional art by Wesley Olmsted. special thanks to everyone in GS1 :)",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://jontopielski.itch.io/1000000-shrimp"
+   }
+  },
+  "https://stonetreebook.itch.io/her-trees": {
+   "status": "keep",
+   "slug": "her-trees",
+   "licence": "free",
+   "at": "2026-12-14T09:05:43.274Z",
+   "record": {
+    "page": "https://stonetreebook.itch.io/her-trees",
+    "slug": "her-trees",
+    "title": "HER TREES : First Puzzle",
+    "author": "stonetreebook",
+    "authorUrl": "https://stonetreebook.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/16690123/HerTreesFirstPuzzleWebGL/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "HER TREES : First Puzzle is a unique point-and-click puzzle game where you move and combine objects to solve puzzles. Uncover the mysteries of this peculiar room. This is the first work in the HER TREES series. ハーツリーズ：ファーストパズル は、 物を動かし組み合わせてパズルを解く、 独創的なポイント＆クリック・パズルゲームです。 この奇妙な部屋の謎を解き明かそう。 今作はHER TREESシリーズ１作目です。 ▼Credits クレジット ・Music 「エラー領域」 のる ・Sound effects ZapSplat https://www.zapsplat.com ▼Cha",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://stonetreebook.itch.io/her-trees"
+   }
+  },
+  "https://antkarlov.itch.io/zombotron-reboot": {
+   "status": "keep",
+   "slug": "zombotron-reboot",
+   "licence": "free",
+   "at": "2026-12-14T09:05:55.342Z",
+   "record": {
+    "page": "https://antkarlov.itch.io/zombotron-reboot",
+    "slug": "zombotron-reboot",
+    "title": "Zombotron Re-Boot",
+    "author": "antkarlov",
+    "authorUrl": "https://antkarlov.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/13200376/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Welcome to the abandoned planet Zombotron. This planet was once colonized by people, but after some time people abandoned and forgot about it for unknown reasons. The main character Blaze Rush is a freelance mercenary. One day, while drifting through space in his spaceship in search of a new order, Blaze received a distress call from a mysterious planet not marked on his galactic maps and went to ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://antkarlov.itch.io/zombotron-reboot"
+   }
+  },
+  "https://firfireweed.itch.io/cantata": {
+   "status": "keep",
+   "slug": "cantata",
+   "licence": "free",
+   "at": "2026-12-14T09:06:07.226Z",
+   "record": {
+    "page": "https://firfireweed.itch.io/cantata",
+    "slug": "cantata",
+    "title": "Cantata",
+    "author": "firfireweed",
+    "authorUrl": "https://firfireweed.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/20503902/index.html?v=1794620258",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Last updated November 13, 2026; total word count including code: 420k Synopsis The story is set in Saleste, a vast empire with a long history of expansionism and colonization. Within the empire, technically citizens but not, are the Iredicci. The Iredicci can hear and feel the cordis, the harmonic pulse that connects all living things, and they connect to it through song. Iredicci have excellent h",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://firfireweed.itch.io/cantata"
+   }
+  },
+  "https://owlskip-games.itch.io/family": {
+   "status": "keep",
+   "slug": "family",
+   "licence": "free",
+   "at": "2026-12-14T09:06:19.342Z",
+   "record": {
+    "page": "https://owlskip-games.itch.io/family",
+    "slug": "family",
+    "title": "Family",
+    "author": "owlskip-games",
+    "authorUrl": "https://owlskip-games.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/2537408/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Family is brilliant. The theme fits the mechanics perfectly, and the music is excellent. Really enjoyed it. Great work! - Lucas Pope, Papers Please, Return of the Obra Dinn. Want to talk about Family? Join the  Discord Want more? Check out Rivals , due on 21st of September. Reviews  As a piece of detective micro-fiction...t’s great, because it has what most attempts at detective games don’t really",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://owlskip-games.itch.io/family"
+   }
+  },
+  "https://korbohned.itch.io/another-night-at-the-archive": {
+   "status": "keep",
+   "slug": "another-night-at-the-archive",
+   "licence": "free",
+   "at": "2026-12-14T09:06:31.197Z",
+   "record": {
+    "page": "https://korbohned.itch.io/another-night-at-the-archive",
+    "slug": "another-night-at-the-archive",
+    "title": "Another Night at the Archive",
+    "author": "korbohned",
+    "authorUrl": "https://korbohned.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/11493468/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You are the new hire for the night shift at the dingy old archive in your city. But it turns out that there is information stored here that you can find nowhere else. So every couple of nights, you get a call by some weirdo government agent or private ghost hunter to find some very specific information for some very specific and weird questions they have.  Using the old card catalog, you look up n",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://korbohned.itch.io/another-night-at-the-archive"
+   }
+  },
+  "https://freinicke.itch.io/swordbird": {
+   "status": "keep",
+   "slug": "swordbird",
+   "licence": "free",
+   "at": "2026-12-14T09:06:43.210Z",
+   "record": {
+    "page": "https://freinicke.itch.io/swordbird",
+    "slug": "swordbird",
+    "title": "Swordbird Song: The Iron Owl Tower",
+    "author": "freinicke",
+    "authorUrl": "https://freinicke.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/6763730/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Follow the Bird Hero as they enter the lair of the Iron Owls in this Action RPG game for the Gameboy. Bird Hero's journey is interrupted when they are struck by lightning and fall onto a remote island. They learn that the island is ruled by the Owl King, an evil ruler who oppresses the islanders, forcing them to work in his tower. Find your way into the Iron Owl Tower, defeat the Owl King, and fre",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://freinicke.itch.io/swordbird"
+   }
+  },
+  "https://goodboygalaxy.itch.io/goodboy-galaxy-demo": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:06:55.207Z"
+  },
+  "https://viniflores.itch.io/my-own-hero-party": {
+   "status": "keep",
+   "slug": "my-own-hero-party",
+   "licence": "free",
+   "at": "2026-12-14T09:07:07.203Z",
+   "record": {
+    "page": "https://viniflores.itch.io/my-own-hero-party",
+    "slug": "my-own-hero-party",
+    "title": "My Own Hero Party",
+    "author": "viniflores",
+    "authorUrl": "https://viniflores.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/17938372-2675755/index.html?v=1797007921",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Kicked out? Build a better party. After being thrown out of the hero party, there is only one reasonable thing to do: start your own. My Own Hero Party  is a party-building casual incremental game about clearing dangerous dungeon expeditions, collecting gold, and turning each run into permanent progress. Push through room after room, survive the pressure of your stamina timer, and use every reward",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://viniflores.itch.io/my-own-hero-party"
+   }
+  },
+  "https://2druin.itch.io/clean-the-carpet": {
+   "status": "keep",
+   "slug": "clean-the-carpet",
+   "licence": "free",
+   "at": "2026-12-14T09:07:19.168Z",
+   "record": {
+    "page": "https://2druin.itch.io/clean-the-carpet",
+    "slug": "clean-the-carpet",
+    "title": "Clean the Carpet",
+    "author": "2druin",
+    "authorUrl": "https://2druin.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21401842/index.html?v=1797203277",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Enormous carpets. One toothbrush.  Millions of patches of dust to clean, and all you've got is a toothbrush. Scrub away the grime, uncover beautiful patterns and work your way towards ridiculously powerful cleaning equipment. Start scrubbing The toothbrush gets the job done. Eventually. As you reach the thicker layers, you’ll want something with a bit more bite. Turn dust into gold  Empty your bag",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://2druin.itch.io/clean-the-carpet"
+   }
+  },
+  "https://femboyashy.itch.io/floppyscryption": {
+   "status": "keep",
+   "slug": "floppyscryption",
+   "licence": "free",
+   "at": "2026-12-14T09:07:31.255Z",
+   "record": {
+    "page": "https://femboyashy.itch.io/floppyscryption",
+    "slug": "floppyscryption",
+    "title": "FloppyScryption (Inscryption demake)",
+    "author": "femboyashy",
+    "authorUrl": "https://femboyashy.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/20413778/index.html?v=1794302703",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Silly Inscryption: Kaycee's Mod demake/fangame in the style of Act II (pixel art) that actually manages to fit on a 1.44MB floppy disk like canon Inscryption, while adding a lot more content. This is a playtest, some bugs are to be expected, and a lot of content isn't available yet, join the developer's Discord server so you don't miss updates - discord.gg/FemboyAshy . ¡El juego ya está disponible",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://femboyashy.itch.io/floppyscryption"
+   }
+  },
+  "https://saucekye.itch.io/sonic-escape": {
+   "status": "reject",
+   "why": "fan remake of a commercial game",
+   "at": "2026-12-14T09:07:43.196Z"
+  },
+  "https://try-froggery.itch.io/bite-your-tongue": {
+   "status": "keep",
+   "slug": "bite-your-tongue",
+   "licence": "free",
+   "at": "2026-12-14T09:07:55.210Z",
+   "record": {
+    "page": "https://try-froggery.itch.io/bite-your-tongue",
+    "slug": "bite-your-tongue",
+    "title": "Bite Your Tongue",
+    "author": "try-froggery",
+    "authorUrl": "https://try-froggery.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/20201757/index.html?v=1793532375",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You can’t control what happens to you, but you can control how you react. How far will you go to protect the secret you want to forget? Your secret has fallen into the wrong hands, and now you're forced to obey a mysterious blackmailer's demands again and again. However, their requests keep on getting worse... Can you go against your instinct to run from your problems? THIS GAME IS CURRENTLY A DEM",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://try-froggery.itch.io/bite-your-tongue"
+   }
+  },
+  "https://m-iden.itch.io/electric-trains": {
+   "status": "keep",
+   "slug": "electric-trains",
+   "licence": "free",
+   "at": "2026-12-14T09:08:07.395Z",
+   "record": {
+    "page": "https://m-iden.itch.io/electric-trains",
+    "slug": "electric-trains",
+    "title": "Electric Trains",
+    "author": "m-iden",
+    "authorUrl": "https://m-iden.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21086471/index.html?v=1796394121",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Electric Trains  is an arcade train simulator game with subjective camera. The main idea is to make game more dynamic than train simulators. The game in which the completion of the level will take 10-20 minutes.  You could register to save the progress.  Controls:   Accelerate/Brake - Arrows Switch track - Z  Reverse train - X  Open/Close doors - C  Whistle - short V Horn - long V Map - B  Message",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://m-iden.itch.io/electric-trains"
+   }
+  },
+  "https://bun-tired.itch.io/purarger-collector": {
+   "status": "keep",
+   "slug": "purarger-collector",
+   "licence": "free",
+   "at": "2026-12-14T09:08:19.405Z",
+   "record": {
+    "page": "https://bun-tired.itch.io/purarger-collector",
+    "slug": "purarger-collector",
+    "title": "PURARGER COLLECTOR!!",
+    "author": "bun-tired",
+    "authorUrl": "https://bun-tired.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/15367572/WebExport2.5/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "' Purarger Collector ' is a puzzle-sandbox game, where you make burgers, that may or may not conquer the whole world. Also, there's a dog. ⭐️ Sandbox:  Make burgers, collect trophies, find secrets. 🍔 Puzzle:  Solve complicated burger recipies and progress through the game. 🐶 Starring:   Famous dog child.  (...that should be enough   ) ☆ ------------------------------------------------------- ☆ I",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://bun-tired.itch.io/purarger-collector"
+   }
+  },
+  "https://evertides.itch.io/when-twilight-strikes": {
+   "status": "keep",
+   "slug": "when-twilight-strikes",
+   "licence": "free",
+   "at": "2026-12-14T09:08:31.297Z",
+   "record": {
+    "page": "https://evertides.itch.io/when-twilight-strikes",
+    "slug": "when-twilight-strikes",
+    "title": "When Twilight Strikes",
+    "author": "evertides",
+    "authorUrl": "https://evertides.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/17269381/when twilight strikes (itch)/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Chapter 13 is out NOW! When Twilight Strikes  is a 700,000+ word interactive fiction novel set in a supernatural New York City. The game allows you to customize your main character's appearance, personality and motivations + romance one of five diverse options that act as your companions. It updates on a chapter-by-chapter basis and is playable on both desktop and mobile! For additional content, y",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://evertides.itch.io/when-twilight-strikes"
+   }
+  },
+  "https://cookiecrayon.itch.io/snug": {
+   "status": "reject",
+   "why": "no description",
+   "at": "2026-12-14T09:08:43.247Z"
+  },
+  "https://kyuuu19.itch.io/thecatnextdoor": {
+   "status": "keep",
+   "slug": "thecatnextdoor",
+   "licence": "free",
+   "at": "2026-12-14T09:08:55.223Z",
+   "record": {
+    "page": "https://kyuuu19.itch.io/thecatnextdoor",
+    "slug": "thecatnextdoor",
+    "title": "The Cat Next Door[Full Game]",
+    "author": "kyuuu19",
+    "authorUrl": "https://kyuuu19.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/20432670/index.html?v=1794367053",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "A grotesque yandere horror game: every night, you're brutally killed in your dreams. Why is it always him? ―――――――――― Why is it always him? ⚠ Content Warning (R-18) Please do not play if you are under 18. ・Graphic violence and gore (text), including cannibalism ・Disturbing, intimate violence and non-consensual contact ・Obsession, stalking and strangulation ・Sudden images and sounds, screen effects",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://kyuuu19.itch.io/thecatnextdoor"
+   }
+  },
+  "https://digitarium.itch.io/lockpicks-11": {
+   "status": "keep",
+   "slug": "lockpicks-11",
+   "licence": "free",
+   "at": "2026-12-14T09:09:07.219Z",
+   "record": {
+    "page": "https://digitarium.itch.io/lockpicks-11",
+    "slug": "lockpicks-11",
+    "title": "Lockpicks-11",
+    "author": "digitarium",
+    "authorUrl": "https://digitarium.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/19239494/lockpicks-11/index.html?v=1789406544",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Originally made in 72h for Ludum Dare 57 with the theme \"Depths\"(although we were thoroughly inspired by the controversial contender \"doors\"), with everything from sfx, music, art, and programming, all recorded, edited, drawn, and/or typed by our two-person team. You've been thrown into the depths of a heist. Help our thief prove they're not out of their depth when it comes to lockpicking their wa",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://digitarium.itch.io/lockpicks-11"
+   }
+  },
+  "https://kingcrib.itch.io/dystopia-the-jesters-obsession": {
+   "status": "keep",
+   "slug": "dystopia-the-jesters-obsession",
+   "licence": "free",
+   "at": "2026-12-14T09:09:19.245Z",
+   "record": {
+    "page": "https://kingcrib.itch.io/dystopia-the-jesters-obsession",
+    "slug": "dystopia-the-jesters-obsession",
+    "title": "Dystopia: The Jester's Obsession",
+    "author": "kingcrib",
+    "authorUrl": "https://kingcrib.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/16788516/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You awoke in a strange void with a mysterious funny-looking jester looming over you, acting as your friend. Is he a friend or foe? Are you going to be his friend, his enemy or more than just \"friends\"? In this world, you are the judge of your fate~ ENGLISH: Hello, and thank you for your patience for the release of Dystopia: The Jester's Obsession!  As for the information about the game, this is a ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://kingcrib.itch.io/dystopia-the-jesters-obsession"
+   }
+  },
+  "https://oliver-kuso.itch.io/every-last-grain": {
+   "status": "keep",
+   "slug": "every-last-grain",
+   "licence": "free",
+   "at": "2026-12-14T09:09:31.247Z",
+   "record": {
+    "page": "https://oliver-kuso.itch.io/every-last-grain",
+    "slug": "every-last-grain",
+    "title": "Every Last Grain",
+    "author": "oliver-kuso",
+    "authorUrl": "https://oliver-kuso.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21271535/index.html?v=1796893554",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "The new owner wants the desert gone. Every last grain. He pays by the kilo. Cash. Nobody asks about the last guy. So you brought a spoon. 14 finds. One of them is very special. Dig deep enough and you will know which. About half an hour of digging at the Lot Edge. Next up: oases, a shipwreck, a pyramid and a sandstorm. Best with mouse and keyboard, in fullscreen. Show off your finds, report bugs a",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://oliver-kuso.itch.io/every-last-grain"
+   }
+  },
+  "https://natitawrites.itch.io/costa-sul": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:09:43.335Z"
+  },
+  "https://lxgically-speaking.itch.io/dont-axe-the-messenger": {
+   "status": "keep",
+   "slug": "dont-axe-the-messenger",
+   "licence": "free",
+   "at": "2026-12-14T09:09:55.278Z",
+   "record": {
+    "page": "https://lxgically-speaking.itch.io/dont-axe-the-messenger",
+    "slug": "dont-axe-the-messenger",
+    "title": "Don't Axe the Messenger",
+    "author": "lxgically-speaking",
+    "authorUrl": "https://lxgically-speaking.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/18691084/index.html?v=1786243207",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Hey... yes, yes, it's out! You're walking home one day from grocery shopping, when you're confronted by the last face you'd ever expect to see. What will you do? If you have any questions, comments, concerns, bugs, or suggestions, I'm most easily accessible on my discord server. Discord:  https://discord.gg/uqgGkqsFQH August 7th, 2026: Chapters 1 and 2 released, with only English, Spanish, French,",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://lxgically-speaking.itch.io/dont-axe-the-messenger"
+   }
+  },
+  "https://messymoonmad.itch.io/hearts-before-the-arrow": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T09:10:07.330Z"
+  },
+  "https://graebor.itch.io/sort-the-court": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:10:19.260Z"
+  },
+  "https://celia14.itch.io/nothing-to-say": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:10:43.247Z"
+  },
+  "https://sfour-s4.itch.io/how-to-date-a-sleep-paralysis-demon": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:10:55.284Z"
+  },
+  "https://marrowed-yuu.itch.io/kidnapped-for-a-date": {
+   "status": "keep",
+   "slug": "kidnapped-for-a-date",
+   "licence": "free",
+   "at": "2026-12-14T09:11:07.260Z",
+   "record": {
+    "page": "https://marrowed-yuu.itch.io/kidnapped-for-a-date",
+    "slug": "kidnapped-for-a-date",
+    "title": "Kidnapped For A Date",
+    "author": "marrowed-yuu",
+    "authorUrl": "https://marrowed-yuu.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/17971244/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You're kidnapped by an actor you're not even a fan of. Not to take your money or to hurt you. He just wants one date. contains: 14,500 words 6 endings Music, art, writing, programming, all of it was done by Marrowed_Yuu Content warning: Murder, blood, and stalking.",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://marrowed-yuu.itch.io/kidnapped-for-a-date"
+   }
+  },
+  "https://tatsumelon.itch.io/warm-like-flesh": {
+   "status": "keep",
+   "slug": "warm-like-flesh",
+   "licence": "free",
+   "at": "2026-12-14T09:11:19.464Z",
+   "record": {
+    "page": "https://tatsumelon.itch.io/warm-like-flesh",
+    "slug": "warm-like-flesh",
+    "title": "WARM LIKE FLESH",
+    "author": "tatsumelon",
+    "authorUrl": "https://tatsumelon.itch.io",
+    "embedUrl": "https://html.itch.zone/html/15259686/WARM_LIKE_FLESH_1.03_web/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Love is just another peripheral... until the machine learns how to love you. WARM LIKE FLESH  is a short 2D rpg game with visual novel and point-and-click elements. You are a technician tasked with maintaining a sentient, humanoid computer named \"CATHODE\" who has the tendency to murmur cryptic and flirtatious lines. Your job? Keep Cathode \"alive\" by reconnecting their frayed neural pathways (wires",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://tatsumelon.itch.io/warm-like-flesh"
+   }
+  },
+  "https://featurekreep.itch.io/sleigh-the-spire": {
+   "status": "keep",
+   "slug": "sleigh-the-spire",
+   "licence": "free",
+   "at": "2026-12-14T09:11:32.213Z",
+   "record": {
+    "page": "https://featurekreep.itch.io/sleigh-the-spire",
+    "slug": "sleigh-the-spire",
+    "title": "Sleigh the Spire 🎄🎁",
+    "author": "featurekreep",
+    "authorUrl": "https://featurekreep.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/20473636/index.html?v=1794515841",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Putting \"advent\" in \"adventure\" ❄️🎁🎄🎅🎄🎁❄️ Santa's gone rogue! It is now up to Mrs. Claus to not only deliver all the gifts before Christmas but also return her rosy-cheeked husband to senses. Heavily inspired by Slay the Spire, this roguelike deckbuilder will put your skills to the test as you not only expand your deck but also give out gifts after every battle. Made in one week for a game de",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://featurekreep.itch.io/sleigh-the-spire"
+   }
+  },
+  "https://no-one-answers.itch.io/whisper-behind-the-wall-demo": {
+   "status": "keep",
+   "slug": "whisper-behind-the-wall-demo",
+   "licence": "free",
+   "at": "2026-12-14T09:11:43.478Z",
+   "record": {
+    "page": "https://no-one-answers.itch.io/whisper-behind-the-wall-demo",
+    "slug": "whisper-behind-the-wall-demo",
+    "title": "Whisper Behind The Wall",
+    "author": "no-one-answers",
+    "authorUrl": "https://no-one-answers.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21308311/index.html?v=1796994657",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "You thought you had woken up from a nightmare - but what if the nightmare is just beginning? When reality starts blurring with your worst fears, it becomes almost impossible to tell where the dream ends and the truth begins. Here, every shadow hides a secret, every word feels like a trap, and you will lose your mind faster than you can find the answers. To survive their twisted mind games, you hav",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://no-one-answers.itch.io/whisper-behind-the-wall-demo"
+   }
+  },
+  "https://meowdy-nio.itch.io/i-can-fix-him": {
+   "status": "keep",
+   "slug": "i-can-fix-him",
+   "licence": "free",
+   "at": "2026-12-14T09:11:55.448Z",
+   "record": {
+    "page": "https://meowdy-nio.itch.io/i-can-fix-him",
+    "slug": "i-can-fix-him",
+    "title": "I Can Fix Him!",
+    "author": "meowdy-nio",
+    "authorUrl": "https://meowdy-nio.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/16642167/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "❤︎I CAN FIX HIM!❤︎ After getting into huge debt and completing a shitty online coaching course, you decide to start coaching other men to become rich and pay off your debts. Will you be able to shape your first customer into the man he wants to be? Or... Will you romance him instead?... （づ￣3￣）づ╭❤️～ For a better experience it's recommended to download the game. ❤︎FEATURES❤︎ A major loser. Multiple ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://meowdy-nio.itch.io/i-can-fix-him"
+   }
+  },
+  "https://jbodah.itch.io/admin-play": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:12:07.534Z"
+  },
+  "https://doriana-gray-games.itch.io/the-adventures-of-sherlock-holmes-an-affair-of-the-heart": {
+   "status": "keep",
+   "slug": "the-adventures-of-sherlock-holmes-an-affair-of-the-heart",
+   "licence": "free",
+   "at": "2026-12-14T09:12:19.522Z",
+   "record": {
+    "page": "https://doriana-gray-games.itch.io/the-adventures-of-sherlock-holmes-an-affair-of-the-heart",
+    "slug": "the-adventures-of-sherlock-holmes-an-affair-of-the-heart",
+    "title": "The Adventures of Sherlock Holmes - An Affair of the Heart",
+    "author": "doriana-gray-games",
+    "authorUrl": "https://doriana-gray-games.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/16016395/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Play as your version of Sherlock Holmes in this romance detective game! THE ADVENTURES OF SHERLOCK HOLMES   AN AFFAIR OF THE HEART Chapter 6.2 is out now! Make an enemy of a friend and a lover out of an enemy. Solve the case of boredom. Have a pet bird-and best of all, play as a romantically and emotionally stunted genius detective! Explore London in the late 1800s Solve murders, hunt criminals, a",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://doriana-gray-games.itch.io/the-adventures-of-sherlock-holmes-an-affair-of-the-heart"
+   }
+  },
+  "https://genomeia-project.itch.io/genomeia": {
+   "status": "keep",
+   "slug": "genomeia",
+   "licence": "GPL-3.0-only",
+   "at": "2026-12-14T09:12:31.529Z",
+   "record": {
+    "page": "https://genomeia-project.itch.io/genomeia",
+    "slug": "genomeia",
+    "title": "Genomeia",
+    "author": "genomeia-project",
+    "authorUrl": "https://genomeia-project.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21407499/index.html?v=1797215796",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Build a living organism cell by cell, wire its nervous system, and watch it swim, feed and survive under a realistic microscope. Genomeia is a free, open-source biological simulation sandbox. Wiring a brain takes some logic (and a little math). What you can do Design organisms from many cell types: muscles, tails, eyes, pheromone sensors, neurons and more Wire their nervous system with delay cells",
+    "licence": "GPL-3.0-only",
+    "year": 2026,
+    "playUrl": "https://genomeia-project.itch.io/genomeia"
+   }
+  },
+  "https://devourfish.itch.io/perfect-roommate": {
+   "status": "keep",
+   "slug": "perfect-roommate",
+   "licence": "free",
+   "at": "2026-12-14T09:12:43.500Z",
+   "record": {
+    "page": "https://devourfish.itch.io/perfect-roommate",
+    "slug": "perfect-roommate",
+    "title": "Perfect Roommate",
+    "author": "devourfish",
+    "authorUrl": "https://devourfish.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/14346642/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Languages: English (Default) Simplified Chinese (简体中文) You needed a roommate. Marcus seemed perfect. He's clean, polite, and also considerate. He waters your plants, splits bills fairly, and never leaves dishes in the sink. Then you came home early one day and saw him covered in blood. He's a... serial killer ? Now you know the truth about your \"perfect\" roommate. The question is: what are you goi",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://devourfish.itch.io/perfect-roommate"
+   }
+  },
+  "https://fnife-games.itch.io/emo": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T09:12:55.580Z"
+  },
+  "https://puyoo.itch.io/condemned-hearts": {
+   "status": "keep",
+   "slug": "condemned-hearts",
+   "licence": "free",
+   "at": "2026-12-14T09:13:07.588Z",
+   "record": {
+    "page": "https://puyoo.itch.io/condemned-hearts",
+    "slug": "condemned-hearts",
+    "title": "Condemned Hearts",
+    "author": "puyoo",
+    "authorUrl": "https://puyoo.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/18420833/index.html?v=1784591138",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Condemned Hearts is a very short visual novel written for O2A2 2026 , a game jam with a strict limit on words and assets. -◈ - Content Warnings : dark themes, references to violence, captivity/interrogation setting, morally complex and unhealthy relationship dynamics. \"Justice is easy - until it wears a face you love.\" You are his judge. He is unrepentant. Somewhere between the verdict and the doo",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://puyoo.itch.io/condemned-hearts"
+   }
+  },
+  "https://night-fox-works.itch.io/hauoli": {
+   "status": "keep",
+   "slug": "hauoli",
+   "licence": "free",
+   "at": "2026-12-14T09:13:19.483Z",
+   "record": {
+    "page": "https://night-fox-works.itch.io/hauoli",
+    "slug": "hauoli",
+    "title": "Hau'oli",
+    "author": "night-fox-works",
+    "authorUrl": "https://night-fox-works.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/14851615/index.html",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "After a fatal car crash, you find yourself waking up in the body of a cat and found by Sialia, a Spotted Hyena. Over the course of 5 days, you learn about Sialia's life and help her through a difficult time. This short Visual Novel is an entirely SFW experience with a small amount of ecchi/suggestiveness while confronting themes like burnout, depression, and bigotry. In-Game Artwork by Poritan ( P",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://night-fox-works.itch.io/hauoli"
+   }
+  },
+  "https://redux-team.itch.io/sm63redux": {
+   "status": "reject",
+   "why": "demo or prototype",
+   "at": "2026-12-14T09:13:31.561Z"
+  },
+  "https://okhhen.itch.io/tiny-worlds-under-glass": {
+   "status": "keep",
+   "slug": "tiny-worlds-under-glass",
+   "licence": "free",
+   "at": "2026-12-14T09:13:43.507Z",
+   "record": {
+    "page": "https://okhhen.itch.io/tiny-worlds-under-glass",
+    "slug": "tiny-worlds-under-glass",
+    "title": "Tiny Worlds Under Glass",
+    "author": "okhhen",
+    "authorUrl": "https://okhhen.itch.io",
+    "embedUrl": "https://html-classic.itch.zone/html/21274563/index.html?v=1796902874",
+    "genre": "Action",
+    "genres": [],
+    "tags": [],
+    "description": "Tiny Worlds Under Glass A cozy pixel-art idle game about growing tiny worlds inside a glass jar. Tap the jar to gather drops of dew, grow moss and ferns, welcome snails and fireflies, and watch your little world come alive while rain taps on the window and the neon lights flicker on at night. No pressure, no rush. Just a warm lamp, soft music, and a jar that keeps growing even when you look away. ",
+    "licence": "free",
+    "year": 2026,
+    "playUrl": "https://okhhen.itch.io/tiny-worlds-under-glass"
+   }
+  },
+  "https://william-rous.itch.io/type-help": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:13:55.542Z"
+  },
+  "https://talos0248.itch.io/biotomata": {
+   "status": "reject",
+   "why": "no play field (download only)",
+   "at": "2026-12-14T09:14:07.564Z"
+  }
+ },
+ "requests": 206
 }

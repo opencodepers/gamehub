@@ -5,6 +5,56 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.9.0] - 2026-12-14
+
+itch.io joins as the fifth source, and 20 of its free browser games join the
+catalogue. The catalogue holds **2,227 games**, live at
+<https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.9.0-site.zip` and `gamehub-v1.9.0-catalogue.zip`.
+
+### Added
+
+- `tools/ingest/harvest-itch.mjs`: a walk of itch.io's own HTML5 browse pages —
+  the free listing first, then seven genres and eight tags, each with paging. It
+  keeps a game only when the listing says free, the page names its author, the
+  page plays in a browser and the page has a description. Every entry carries
+  the author, the licence the page states or `free`, its genre and the game page
+  as its play URL.
+- A list of refusals, each logged with a count: a fan remake of a commercial
+  title, a paid page, a demo or prototype, an adult page, a page with no play
+  field, a page that reads like a list or a tool.
+- Politeness: one request at a time with a twelve-second gap and our own user
+  agent. A 429 or a 403 stops the walk and is counted in `out/itch-stats.json`;
+  the walk resumes from `out/itch-progress.json`.
+- `bulk.mjs import` puts those rows in the same cache, so the same gate, the
+  same capture and the same eye review take them. An itch row has no
+  repository: the gate checks the frame answers, and the capture takes the
+  picture from the game itself, not from the page around it.
+- A `free` licence id, for the pages that state a price and no licence, and a
+  source rule that accepts a GitHub repository or an itch.io game page and
+  nothing else.
+- CREDITS.md credits an itch.io game to the author named on its page and to
+  itch.io, which hosts the build.
+- 20 games, all from itch.io: 12 narrative games, 4 arcade games, 4 puzzles and
+  simulators.
+
+### Notes
+
+- Per source: **20 from itch.io**, 0 from the sliced GitHub search, 0 from the
+  js13kGames archive, 0 from the jam topics, 0 from the code search.
+- The itch walk read **158 game pages**: 60 were paid, 14 had no play field, 10
+  were demos, 2 came from a paid listing, 1 was a fan remake of a commercial
+  title, and 59 passed the page checks. The browser kept 40 pictures; the eyes
+  kept 20. Two 429 answers came at the start of the work; at a twelve-second gap
+  no later request was blocked.
+- The 729 gated rows that were still waiting for the browser did not move this
+turn. Chromium dies on the heavy WebGL pages in this machine — three pages in a
+  row kill it, and it restarted 7 times in 20 pages — so 44 pages were tried and
+  none was kept. This is a limit of the machine, not a verdict on the games.
+- itch.io is worth a second run, slowly: its own pages are lighter than the
+  GitHub Pages builds (8 of 10 kept against 0 of 20 here), and the free listing
+  has more pages than this turn reached.
+
 ## [1.8.0] - 2026-12-14
 
 A gate that runs for hours without losing its place, and 22 more games. The
