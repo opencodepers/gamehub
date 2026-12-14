@@ -3,18 +3,18 @@
 [![Release](https://img.shields.io/github/v/release/opencodepers/gamehub?label=release)](https://github.com/opencodepers/gamehub/releases/latest)
 [![Deploy](https://github.com/opencodepers/gamehub/actions/workflows/deploy.yml/badge.svg)](https://github.com/opencodepers/gamehub/actions/workflows/deploy.yml)
 
-A catalogue of **2,251 free games that run in a browser** — 2,207 open source, 43 free on itch.io, 1 from the Internet Archive. No account, no ads, no store pages. Every entry links to a real web build and to the public repository it comes from.
+A catalogue of **2,281 free games that run in a browser** — 2,207 open source, 73 free on itch.io, 1 from the Internet Archive. No account, no ads, no store pages. Every entry links to a real web build and to the public repository it comes from.
 
 **Play it: <https://opencodepers.github.io/gamehub/>**
 
-**Download:** [the site as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.11.0-site.zip) for any static host, or [the catalogue data as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.11.0-catalogue.zip) to reuse the games list. The [release notes](https://github.com/opencodepers/gamehub/releases/latest) say what changed.
+**Download:** [the site as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.12.0-site.zip) for any static host, or [the catalogue data as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.12.0-catalogue.zip) to reuse the games list. The [release notes](https://github.com/opencodepers/gamehub/releases/latest) say what changed.
 
-![The Discover page: 2,251 games, one tab](docs/screens/discover-1440.png)
+![The Discover page: 2,281 games, one tab](docs/screens/discover-1440.png)
 
 ## What is in it
 
-- **2,251 games**, each with a genre, tags a licence (or `free` for itch.io), a source link and a card image.
-- **1,690 of them have a real screenshot** of the play field. The other 561 cards show a designed cover, and the reason for each one is recorded in `data/screens.json` and `review/no-picture.md`.
+- **2,281 games**, each with a genre, tags a licence (or `free` for itch.io), a source link and a card image.
+- **1,720 of them have a real screenshot** of the play field. The other 561 cards show a designed cover, and the reason for each one is recorded in `data/screens.json` and `review/no-picture.md`.
 - **Search, filters, collections, a Library and a Wishlist.** The URL keeps the search, the filters and the sort, so a link can be shared.
 - **A page per game** with the pitch, the facts, the licence, the source and four games with similar tags.
 
@@ -26,8 +26,8 @@ A catalogue of **2,251 free games that run in a browser** — 2,207 open source,
 
 | | |
 | --- | --- |
-| Games | 2,251 |
-| Genres | 8: Action 1,214 · Puzzle 325 · Platformer 162 · Simulation 161 · Strategy 139 · RPG 124 · Board & Cards 84 · Idle 42 |
+| Games | 2,281 |
+| Genres | 8: Action 1,237 · Puzzle 326 · Platformer 163 · Simulation 161 · Strategy 141 · RPG 125 · Board & Cards 84 · Idle 44 |
 | Collections | 11, each a rule over the data rather than a hand-written list |
 | Licences | 20 in use, listed below |
 
@@ -43,7 +43,7 @@ A catalogue of **2,251 free games that run in a browser** — 2,207 open source,
 | BSD-3-Clause, AGPL-3.0-or-later | 23 and 22 | | |
 | MPL-2.0 | 21 | | |
 | CC0-1.0 | 22 | | |
-| free (itch.io pages) | 43 | CC-PDM-1.0 (Internet Archive) | 1 |
+| free (itch.io pages) | 73 | CC-PDM-1.0 (Internet Archive) | 1 |
 
 Every game keeps its own licence. GameHub only records it and links to the source.
 An itch.io page states a price, not a licence, so its entry says `free` and names the author and the page.
@@ -66,7 +66,7 @@ The catalogue comes from five sources. Each one answers a different question, an
 3. **Play check.** `bulk.mjs capture` opens the survivors in Chromium, two pages at a time, clicks past the start screen and keeps the game only when a canvas draws and the frame changes after input. `bulk.mjs add` then writes the entry. `add-harvested.mjs` does the same for the older harvest and refuses lists, editors, starter projects and other pages that are not games.
 4. **Picture pass.** `og-shots.mjs` reads the page's own `og:image`; `readme-shots.mjs` reads the images in the repository README. A logo, badge, social card, avatar or banner is refused, and so is anything under 300 px wide.
 5. **Cook.** Each kept picture becomes WebP at 1280 px wide, quality 82, in `public/shots/<slug>.webp`.
-6. **Audit.** `audit-live.mjs` fetches all 2,251 play pages again, `audit-recheck.mjs` retries the ones that failed, and `prune-audit.mjs` removes what no longer plays, with a written reason per entry. A pruned slug can never come back through a later top-up.
+6. **Audit.** `audit-live.mjs` fetches all 2,281 play pages again, `audit-recheck.mjs` retries the ones that failed, and `prune-audit.mjs` removes what no longer plays, with a written reason per entry. A pruned slug can never come back through a later top-up.
 
 Tests guard the bar: no duplicate play URL, slug or title, no game without a licence, no card picture narrower than 300 px, no title that reads like a list or a repository handle, and never fewer than 2,000 games.
 

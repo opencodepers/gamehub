@@ -5,6 +5,40 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.12.0] - 2026-12-14
+
+**30 more games**, and a hang now costs one page, not the run. The catalogue
+holds **2,281 games**, live at <https://opencodepers.github.io/gamehub/>. The
+release carries `gamehub-v1.12.0-site.zip` and
+`gamehub-v1.12.0-catalogue.zip`.
+
+### Changed
+
+- A hang no longer counts toward a run. After a page hits the 40-second cap the
+  page is closed, its browser is replaced and the row goes back in the queue,
+  and the run carries on. Only **three hangs in a row** stop it. The queue file
+  is still written after every page.
+
+### Added
+
+- 30 games from the itch.io queue: 6 narrative games, 6 arcade games, 4
+  puzzles, 3 simulators, 2 platformers, 2 strategy games and the rest small
+  adventures.
+
+### Notes
+
+- Per source: **30 from itch.io**, 0 from the Internet Archive, 0 from the
+  sliced GitHub search, 0 from the js13kGames archive, 0 from the jam topics, 0
+  from the code search.
+- The 10-minute drain at the start of the turn ran as before and kept what it
+  could.
+- The old rule cost 3 hangs and 9 games in 1.11.0 (15 pages, 6 games). This
+  rule cost 8 single hangs and no early stop, and the same 15 pages gave 30
+  games over four passes.
+- The queue holds 3 gated itch.io candidates. No walk was needed.
+- Cards and play pages keep the framing from 1.10.0: picture, **Play on
+  <site>** in a new tab, and one line that says why.
+
 ## [1.11.0] - 2026-12-14
 
 Six more games from the itch.io queue, and a capture that cannot hang for ever.

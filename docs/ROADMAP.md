@@ -23,6 +23,12 @@ the row goes back in the queue once. Three hangs end the run and keep what is
 done. The queue file is written after every page, so a stopped run loses one
 page.
 
+## Tick: a hang is one page's fault (1.12.0)
+
+A browser restart no longer counts toward a stop. Only three hangs in a row
+end a capture run. With that rule 30 games came from the queue, against 6 in
+1.11.0 with the same page cap.
+
 ## Blocked: the browser on heavy pages
 
 The 729 GitHub rows that passed the gate still need a picture. Chromium dies on

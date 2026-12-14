@@ -1241,9 +1241,10 @@ async function capture() {
       let browser = await startBrowser();
       let timeouts = 0;
       let deaths = 0;
-      // A page gets forty seconds. Past that the page is closed, the browser is
-      // replaced and the run carries on; three hangs end the run.
-      let hangs = 0;
+      // A page gets forty seconds. Past that the page is closed and the browser
+      // is replaced, and the run carries on: a hang is one page's fault, not a
+      // verdict on the run. Only three hangs in a row end it.
+      let hangStreak = 0;
       while (queue.length && (!target || kept < target) && !stopped) {
         if (deadline && Date.now() > deadline) {
           stopped = true;
@@ -1341,8 +1342,10 @@ async function capture() {
           if (capped) {
             // A hung page is one page's fault, so the browser is replaced and
             // the row goes back in the queue once.
-            hangs += 1;
-            console.log(`capture: page cap ${PAGE_CAP_MS / 1000}s reached (hang ${hangs}) at ${new Date().toISOString()}`);
+            hangStreak += 1;
+            console.log(
+              `capture: page cap ${PAGE_CAP_MS / 1000}s reached (hang ${hangStreak} in a row) at ${new Date().toISOString()}`,
+            );
             await Promise.race([
               browser?.close().catch(() => {}),
               new Promise((resolve) => setTimeout(resolve, 8000)),
@@ -1355,9 +1358,9 @@ async function capture() {
             tries.set(row.repo, count);
             if (count <= 2) queue.push(row);
             else remember(row, 'reject', 'page hung twice');
-            if (hangs >= 3) {
+            if (hangStreak >= 3) {
               stopped = true;
-              console.log(`capture: three hangs; stopping after ${done} pages, ${kept} kept`);
+              console.log(`capture: three hangs in a row; stopping after ${done} pages, ${kept} kept`);
             }
             continue;
           }
@@ -1397,6 +1400,8 @@ async function capture() {
           }
         } finally {
           clearTimeout(watchdog);
+          // A page that finished, however it ended, breaks the streak.
+          if (!capped) hangStreak = 0;
           done += 1;
           // The page is closed as soon as the game is done with it.
           if (page) {
