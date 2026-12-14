@@ -5,6 +5,33 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] - 2026-12-14
+
+A second picture pass over the cards that still showed a designed cover. The
+catalogue stays at **2,066 games**, live at <https://opencodepers.github.io/gamehub/>.
+The release comes with `gamehub-v1.4.0-site.zip` for the built site and
+`gamehub-v1.4.0-catalogue.zip` for the data only.
+
+### Changed
+
+- 11 more cards now show a real picture: the play page was opened with WebGL
+  and audio flags, then given a click in the middle of the canvas, Enter,
+  Space, an arrow key and a click on any Play, Start, Begin, Continue or Tap
+  button, with two seconds after each try. A frame was kept only when it clearly
+  differs from the old title screen and shows the game itself.
+- The split is now 1,505 real pictures and 561 designed covers, down from 1,494
+  and 572. Both numbers come from `data/screens.json`.
+- `review/no-picture.md` is rebuilt for the 561 games that kept the drawn tile,
+  with one reason per game.
+
+### Notes
+
+Of the 561 left, 382 stay on a title, menu or instructions screen after every
+start try, 125 keep an empty canvas even with WebGL enabled, 34 never finish
+loading, 10 only link out to a store page, 9 have no usable play frame, and 1
+sits behind a consent wall. The crop and size of the new pictures match the old
+ones: 880 by 495, centre, WebP quality 84.
+
 ## [1.3.0] - 2026-12-14
 
 A picture pass over every card that still showed a designed cover. The

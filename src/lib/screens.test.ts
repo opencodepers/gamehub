@@ -19,12 +19,12 @@ const rows = screens as Entry[];
 const byslug = new Map(rows.map((row) => [row.slug, row]));
 const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 
-// 572 cards show a designed cover: a `placeholder` row or a `menu` row.
-// The 1.3.0 picture pass took the count down from 714: 69 repo screenshots,
-// 5 social images and 68 slow live frames replaced a drawn tile, and every
-// remaining game has its reason in review/no-picture.md. This number only goes
-// down. Raise it only when a capture is proven blank, and say why in the change.
-const DESIGNED_COVER_CEILING = 572;
+// 561 cards show a designed cover: a `placeholder` row or a `menu` row.
+// The 1.3.0 pass took the count from 714 to 572, and the 1.4.0 start-input
+// pass took it to 561. Every remaining game has its reason in
+// review/no-picture.md. This number only goes down. Raise it only when a
+// capture is proven blank, and say why in the change.
+const DESIGNED_COVER_CEILING = 561;
 
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {

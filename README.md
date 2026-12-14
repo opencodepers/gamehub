@@ -7,14 +7,14 @@ A catalogue of **2,066 free, open-source games that run in a browser**. No accou
 
 **Play it: <https://opencodepers.github.io/gamehub/>**
 
-**Download:** [the site as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.3.0-site.zip) for any static host, or [the catalogue data as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.3.0-catalogue.zip) to reuse the games list. The [release notes](https://github.com/opencodepers/gamehub/releases/latest) say what changed.
+**Download:** [the site as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.4.0-site.zip) for any static host, or [the catalogue data as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.4.0-catalogue.zip) to reuse the games list. The [release notes](https://github.com/opencodepers/gamehub/releases/latest) say what changed.
 
 ![The Discover page: 2,066 games, one tab](docs/screens/discover-1440.png)
 
 ## What is in it
 
 - **2,066 games**, each with a genre, tags, an SPDX licence, a source link and a card image.
-- **1,494 of them have a real screenshot** of the play field. The other 572 cards show a designed cover, and the reason for each one is recorded in `data/screens.json` and `review/no-picture.md`.
+- **1,505 of them have a real screenshot** of the play field. The other 561 cards show a designed cover, and the reason for each one is recorded in `data/screens.json` and `review/no-picture.md`.
 - **Search, filters, collections, a Library and a Wishlist.** The URL keeps the search, the filters and the sort, so a link can be shared.
 - **A page per game** with the pitch, the facts, the licence, the source and four games with similar tags.
 
