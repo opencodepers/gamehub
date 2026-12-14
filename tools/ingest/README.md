@@ -29,6 +29,7 @@ node tools/ingest/bulk.mjs all --target=400               # all four, in order
 | `train-frame-model.mjs` | Fits logistic regression and five nearest neighbours on `data/frame-labels.json`, with five folds grouped by page. `--write` saves the better model to `out/frame-model.json`. | `out/frame-model.json`, the accuracy in its head |
 | `frame-model.mjs` | Scores one picture with the saved model. The capture calls it for every frame and records `modelScore`; the pick does not read it, because the model did not beat the old rule. | `modelScore` in the capture file |
 | `contact-sheet.mjs` | 24 numbered pictures on one page with the title under each, plus a log with the same numbers. Needs a font: `FONTCONFIG_FILE` must point at a config that lists one. | `.jpg` sheets and a `.txt` log |
+| `click-measure.mjs` | Visits labelled pages and writes both click numbers to `data/click-measure.json`. `click-eval.mjs` then scores the old rule and the wider rule on the same five folds by page. | `data/click-measure.json` |
 | `add` | Writes the survivors into `data/games.json` (description of ten to twenty words from the repository, genre, tags, licence, repo link), one `ok` row into `data/screens.json` and one `allowed` or `blocked` row into `data/frames.json`. It refuses a duplicate slug, title, play URL or repository. | `data/`, `out/bulk-added.json` |
 
 Every answer is kept in `out/bulk-cache.json`, keyed by repository, so a later

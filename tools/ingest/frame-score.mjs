@@ -250,4 +250,37 @@ export function centreDifference(a, b) {
   return sum / count / 255;
 }
 
+/**
+ * The wider click measure: compare a 64 by 64 grey thumbnail of the whole
+ * picture and return the fraction of cells that changed by more than 12 grey
+ * levels. A game that reacts anywhere on its canvas changes more cells than a
+ * title screen that ignores the click.
+ */
+export function wholeDifference(a, b) {
+  const N = 64;
+  const cell = (raw, cx, cy) => {
+    const x0 = Math.floor((cx * W) / N);
+    const x1 = Math.max(x0 + 1, Math.floor(((cx + 1) * W) / N));
+    const y0 = Math.floor((cy * H) / N);
+    const y1 = Math.max(y0 + 1, Math.floor(((cy + 1) * H) / N));
+    let sum = 0;
+    let n = 0;
+    for (let y = y0; y < y1; y += 1) {
+      for (let x = x0; x < x1; x += 1) {
+        const i = (y * W + x) * 3;
+        sum += 0.299 * raw[i] + 0.587 * raw[i + 1] + 0.114 * raw[i + 2];
+        n += 1;
+      }
+    }
+    return sum / n;
+  };
+  let changed = 0;
+  for (let cy = 0; cy < N; cy += 1) {
+    for (let cx = 0; cx < N; cx += 1) {
+      if (Math.abs(cell(a, cx, cy) - cell(b, cx, cy)) > 12) changed += 1;
+    }
+  }
+  return changed / (N * N);
+}
+
 export const FRAME_SHAPE = { W, H };

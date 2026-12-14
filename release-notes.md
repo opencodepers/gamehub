@@ -1,50 +1,43 @@
-## [1.17.0] - 2026-12-14
+## [1.18.0] - 2026-12-14
 
-**The picker was taught from the pictures already judged, and it did not earn a
-place.** The catalogue holds **2,338 games**, live at
+**The judged set is big enough to teach, and the model still does not clear the
+bar.** The catalogue holds **2,346 games**, live at
 <https://opencodepers.github.io/gamehub/>. The release carries
-`gamehub-v1.17.0-site.zip` and `gamehub-v1.17.0-catalogue.zip`.
+`gamehub-v1.18.0-site.zip` and `gamehub-v1.18.0-catalogue.zip`.
 
 ### Added
 
-- **A labelled set of pictures.** `data/frame-labels.json` holds 97 pictures,
-  each with its page, its frame and the label `gameplay` or `menu` (41
-  gameplay, 56 menu). Every one was looked at by eye. A picture that was unsure
-  stayed out. The rejected pictures are deleted from `public/shots/` at each
-  ship, so 35 of them were captured again this turn and labelled again.
-- **Fixed descriptors for a picture**, in `tools/ingest/frame-features.mjs`: a
-  16 by 16 grey thumbnail, a 4 by 4 by 4 colour histogram, edge density in the
-  middle and at the edges, and the count and cover of large glyph-like blobs.
-  324 numbers, no GPU, the same code for an old picture and a new one.
-- **A trained classifier**, in `tools/ingest/train-frame-model.mjs`: logistic
-  regression and five nearest neighbours, with five folds grouped by page so
-  pictures of one game never sit on both sides.
-- **A numbered contact sheet**, in `tools/ingest/contact-sheet.mjs`: 24 picks on
-  one page, numbered, with the title under each, and the same numbers in a log.
-  One look now judges 24 picks instead of one.
-
-### Measured
-
-On the 97 labelled pictures, five-fold cross-validation by page:
+- **164 more judged pictures**, so `data/frame-labels.json` now holds **261**
+  (150 gameplay, 111 menu). They were judged on seven numbered contact sheets
+  of 24, and every picture is kept in `data/frame-labelled/`, so a ship no
+  longer deletes the set. Ten pictures were left out because the call was not
+  clear.
+- **A re-measure on the same five folds, grouped by page:**
 
 | Rule | Right | Wrong | Accuracy |
 | --- | ---: | ---: | ---: |
-| Logistic regression | 47 | 50 | 48.5% |
-| Five nearest neighbours | 53 | 44 | 54.6% |
-| The old rule (frame score 0.5 or more) | 46 | 51 | 47.4% |
-| Always saying the common label | 56 | 41 | 57.7% |
+| Logistic regression | 126 | 135 | 48.3% |
+| Five nearest neighbours | 157 | 104 | 60.2% |
+| The old rule (frame score 0.5 or more) | 129 | 132 | 49.4% |
+| Always saying the common label | 150 | 111 | 57.5% |
 
-The learned model beats the old rule by 7 points and still loses to a model
-that always says "menu". It is **not** used to pick a frame: the old rule stays
-in place. Its score is written for every frame as `modelScore` in the capture
-file, so a better model can be compared on the same rows.
+The model now beats the old rule by 11 points and beats always-menu by 2.7
+points, which is 7 pictures out of 261. That is not a real margin, so the pick
+still uses the old rule. The folds were not tuned: the same five folds, the same
+k of 5, and no second try at another k.
 
 ### Changed
 
-- Two walks of itch.io kept 84 games for the queue; the gate refused 5 store
-  listings, 1 fan game and 1 page whose demo did not answer. The capture read 85
-  pages and kept 18. Eye review called 5 of the 18 gameplay: Earth ReGen, Yip
-  Yap! You're a Kobold Now, Dice Incremental, Bumper to Billions and
-  Devil.Milk.Cry. The hit rate is 5 of 18, against 4 of 26 in 1.16.0.
-- Action 1,274 to 1,278, Board & Cards 84 to 85, Idle 48 unchanged.
-- 1,777 games now carry a real screenshot, 561 a designed cover.
+- Two walks of itch.io, with the Idle, Board & Cards, Simulation and Strategy
+  lists walked first and four pages deeper, kept 88 games for the queue. The
+  gate refused 4 store listings and 1 fan game. Five capture runs read 203
+  pages and kept 25, against 11 browser restarts in one run: the browser is the
+  limit now, not the walk.
+- Eye review called 8 of the 25 gameplay: Calculords, Cats are assholes, Inside
+  Job, Hold Still Skeleton, Planet Slooper, The Not Very Golden Age Of Piracy,
+  Orbles and Engine Tuning Factory. The hit rate is 8 of 25, against 5 of 18 in
+  1.17.0.
+- Action 1,278 to 1,282, Strategy 143 to 146, Simulation 163 to 164. Idle stays
+  at 48 and Board & Cards at 85: the thin lists were walked first, but the
+  capture kept no Idle or card game this turn.
+- 1,785 games now carry a real screenshot, 561 a designed cover.

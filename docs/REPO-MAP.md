@@ -6,7 +6,7 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 2,346 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 2,351 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
 | Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,772 cards use one. |
@@ -104,6 +104,9 @@ Audit and prune: keep the catalogue honest.
 | `train-frame-model.mjs` | Trains and measures the gameplay-versus-menu classifier on `data/frame-labels.json`, five folds grouped by page. `--write` saves the model to `out/frame-model.json`. |
 | `frame-model.mjs` | Scores one picture with the saved model. The capture records `modelScore` for every frame; the pick does not use it. |
 | `contact-sheet.mjs` | 24 numbered picks on one page with the title under each, and the same numbers in a log. Needs `FONTCONFIG_FILE` to point at a font config. |
+| `click.mjs` | The click step shared by the capture and the measurement: click the middle of the game canvas, never a link or a button. |
+| `click-measure.mjs` | Visits labelled pages and writes the old and the wider click numbers to `data/click-measure.json`, 45 s per page, fresh browser every 20 pages. |
+| `click-eval.mjs` | Scores the old and the wider click rule on the same five page-grouped folds, with the threshold curve and the always-accept and always-refuse lines. |
 
 Support files: `README.md` (the pipeline in short), `fonts/` and `fonts.conf` (fonts for the review sheets), `out/` (scratch output, not committed except where noted).
 

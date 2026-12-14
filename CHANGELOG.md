@@ -5,6 +5,53 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.19.0] - 2026-12-14
+
+**The two bottlenecks were fixed and measured, and the wider click rule did not
+clear the bar.** The catalogue holds **2,351 games**, live at
+<https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.19.0-site.zip` and `gamehub-v1.19.0-catalogue.zip`.
+
+### Added
+
+- **Both click numbers on every frame.** The capture now records `changeStart`
+  and `changeKeep` beside `clickStart` and `clickKeep`: the share of a 64 by 64
+  grey thumbnail of the whole picture that changes after each click.
+- **`click-measure.mjs` and `click-eval.mjs`.** The first visits labelled pages
+  and writes both numbers to `data/click-measure.json`; the second scores the
+  old rule and the wider rule on the same five folds, grouped by page.
+- **A fresh browser on purpose every 20 pages.** The capture closes the old
+  browser with all its pages and starts a new one, logged as a fresh browser.
+- **A clean stop after 35 minutes by default.** `--minutes=0` keeps the old
+  no-limit run. Rows read are written at once, so a later run skips them.
+
+### Measured: the click rule on 86 labelled pages
+
+| Rule | Right | Wrong | Accuracy |
+| --- | ---: | ---: | ---: |
+| Always accept | 41 | 45 | 47.7% |
+| Always refuse | 45 | 41 | 52.3% |
+| Old rule: the middle changes (0.002) | 59 | 27 | 68.6% |
+| Wider rule: the whole picture changes (0.007) | 60 | 26 | 69.8% |
+
+The wider rule gains 1.2 points, one picture in 86. Its threshold of 0.007 was
+chosen on the same set, so even that point is generous. It is not clearly
+better, so the old rule still decides. Gameplay pages wrongly refused: 21 by
+the old rule, 19 by the wider one.
+
+### Changed
+
+- One walk with the Idle, Board & Cards, Simulation and Strategy lists eight
+  pages deeper kept 42 games; the gate refused 3 store listings and 1 fan game.
+- Two capture runs read 70 pages and kept 15. The fresh browser came up twice in
+  each run as planned, but the browser still had to be replaced 17 and 16 times
+  and one run ended on three hangs in a row. The review called 5 of the 15
+  gameplay: Bug Boy Summer, Wrangle Ranch, Corntacular Spectacular, Critter
+  Switcher and Fluto. Hit rate 5 of 15 (33%), against 8 of 25 (32%) in 1.18.0.
+- Action 1,282 to 1,286, RPG 129 to 130. Idle stays at 48 and Board & Cards at
+  85: no Idle or card page reached the review this turn either.
+- 1,790 games now carry a real screenshot, 561 a designed cover.
+
 ## [1.18.0] - 2026-12-14
 
 **The judged set is big enough to teach, and the model still does not clear the

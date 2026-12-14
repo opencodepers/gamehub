@@ -42,6 +42,35 @@ Six frames a game, scored and written to the capture file. A copy of a
 commercial game and a page that links a shop are refused by rule. 15 copies and
 1 shop front never reached the browser.
 
+## Tried and failed: the wider click rule (1.19.0)
+
+The old click rule refuses a page when the middle of the picture does not change
+after a click. The wider rule compares a 64 by 64 grey thumbnail of the whole
+picture and accepts a page when the changed share is at least a threshold.
+Both were measured on 86 labelled pages (`data/click-measure.json`), five folds
+grouped by page:
+
+| Rule | Right | Wrong | Accuracy |
+| --- | ---: | ---: | ---: |
+| Always accept | 41 | 45 | 47.7% |
+| Always refuse | 45 | 41 | 52.3% |
+| Old rule: the middle changes (0.002) | 59 | 27 | 68.6% |
+| Wider rule: the whole picture changes (0.007) | 60 | 26 | 69.8% |
+
+The wider rule gains one picture in 86, and its threshold was picked on the same
+set. That is not clearly better, so the old rule still decides. Both numbers
+(`clickStart`, `clickKeep`, `changeStart`, `changeKeep`) are recorded on every
+frame either way.
+
+## The browser: a fresh one every 20 pages (1.19.0)
+
+The capture now closes its browser on purpose after 20 pages and starts a new
+one, and stops cleanly after 35 minutes by default. In two runs the fresh
+browser came up twice each time as planned. The browser still had to be
+replaced 17 times in one run and 16 in the other, and one run ended on three
+hangs in a row: a hang still costs a page, and two hangs in one run close a
+row. The walk is not the limit. The browser on itch.io's heavy frames is.
+
 ## Tried and failed: a learned picture picker, second measure (1.18.0)
 
 The set grew from 97 to 261 pictures (150 gameplay, 111 menu), all judged on
@@ -105,22 +134,19 @@ the games draw their start prompt on the canvas inside an itch.io iframe.
 Centre motion does not separate a menu with an animated middle from a game.
 The hit rate fell from 9 of 29 to 5 of 28.
 
-## Next: the browser, and the click rule
+## Next: why a hang still replaces the browser
 
-Two limits showed up in 1.18.0, and both are now bigger than the picture picker.
+A page that hits the 40 second cap closes the browser and starts a new one. In
+1.19.0 that happened 17 times in one run of 52 pages. Each hang also counts
+against the row, so two hangs close it. Two things to try next:
 
-1. **The browser.** Five capture runs read 203 pages and needed 11 restarts in
-   one of them. A run that keeps 19 of 80 pages is a good run. The next step is
-   a fresh browser every 20 pages, or a second machine, not a better walk.
-2. **The click rule.** Seven pages in one run were refused because the middle
-   did not change after a click. Idle and card games often wait for a key or a
-   card, not a click, so the rule turns away the two shelves that are thinnest.
-   The fix is to accept a page when the click moves the middle **or** two frames
-   after the click differ anywhere, and to measure that change on the same 261
-   labelled pictures before it goes in.
+1. Close only the page on a hang, and let the same browser take the next row;
+   start a new browser only when the page close itself fails.
+2. Measure how long itch.io's frame takes to draw its canvas on this machine,
+   so the cap is set from data, not from a habit.
 
-On a sample of 25 picks, 8 showed the game running. A menu with an animated
-background still scores like a game.
+The wider click rule and the learned picture picker both stay out: neither beat
+the bar on the labelled set.
 
 ## Blocked: the browser on heavy pages
 

@@ -5,7 +5,7 @@ The table lists each game with the licence recorded in `data/games.json` and its
 A game from itch.io is credited to the author named on its page, and itch.io hosts it and serves the build.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2346.
+Games: 2351.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -348,6 +348,7 @@ Games: 2346.
 | Bubble Jumper | MIT | [js13kGames/bubble-jumper](https://github.com/js13kGames/bubble-jumper) |
 | Bubble Shooter | MIT | [AmitDas4321/Bubble-Shooter](https://github.com/AmitDas4321/Bubble-Shooter) |
 | Bubbleverse | MIT | [fionnfuchs/bubbleverse](https://github.com/fionnfuchs/bubbleverse) |
+| Bug Boy Summer | free | [cutegamesclub on itch.io](https://cutegamesclub.itch.io/bug-boy-summer) |
 | Buggy SnAkE | ISC | [Calanthe/snake13k](https://github.com/Calanthe/snake13k) |
 | Buggytar | GPL-3.0-only | [js13kGames/buggytar](https://github.com/js13kGames/buggytar) |
 | Build A Bot | Unlicense | [jesuslovestyler/Build-a-bot](https://github.com/jesuslovestyler/Build-a-bot) |
@@ -506,6 +507,7 @@ Games: 2346.
 | Coop Co | GPL-3.0-only | [VoidCloud04/Coop-Co](https://github.com/VoidCloud04/Coop-Co) |
 | Cordite | MIT | [Bassman8K/cordite](https://github.com/Bassman8K/cordite) |
 | Coric's Quest | MIT | [tung/corics-quest](https://github.com/tung/corics-quest) |
+| Corntacular Spectacular | free | [Icoso on itch.io](https://icoso.itch.io/corntacular-spectacular) |
 | Corona Market | GPL-3.0-only | [dordchn/corona-market](https://github.com/dordchn/corona-market) |
 | Cosmic Dash | MIT | [Insality/cosmic-dash-jam-2025](https://github.com/Insality/cosmic-dash-jam-2025) |
 | Cosmic Shooters | MIT | [js13kGames/cosmic-shooters](https://github.com/js13kGames/cosmic-shooters) |
@@ -529,6 +531,7 @@ Games: 2346.
 | Crazy 8S | Unlicense | [jesuslovestyler/Crazy-8s](https://github.com/jesuslovestyler/Crazy-8s) |
 | Cricket Arena | MIT | [bhushanj71/crictrend](https://github.com/bhushanj71/crictrend) |
 | Critter Defense | MIT | [olsn/qmarks](https://github.com/olsn/qmarks) |
+| Critter Switcher | free | [torcado on itch.io](https://torcado.itch.io/critter-switcher) |
 | Crossy Road | MIT | [EvanBacon/Expo-Crossy-Road](https://github.com/EvanBacon/Expo-Crossy-Road) |
 | Crusaders and their Journeys | ISC | [RomanMiniv/js13k-2023-Crusaders-and-their-Journeys](https://github.com/RomanMiniv/js13k-2023-Crusaders-and-their-Journeys) |
 | Crush Factory | MIT | [JohnInWork/crush-factory](https://github.com/JohnInWork/crush-factory) |
@@ -812,6 +815,7 @@ Games: 2346.
 | Flour Oh Flour | MIT | [Platane/flour-oh-flour](https://github.com/Platane/flour-oh-flour) |
 | Flow of Four | Unlicense | [js13kGames/flow-of-four](https://github.com/js13kGames/flow-of-four) |
 | Fluid Table Tennis | MIT | [anirudhjoshi/fluid_table_tennis](https://github.com/anirudhjoshi/fluid_table_tennis) |
+| Fluto | free | [pataya on itch.io](https://pataya.itch.io/fluto) |
 | Fly South | MIT | [js13kGames/fly-south](https://github.com/js13kGames/fly-south) |
 | Focus Hunt | MIT | [dhmmasson/focusHunt](https://github.com/dhmmasson/focusHunt) |
 | Football Game | MIT | [pea1bee/football-game](https://github.com/pea1bee/football-game) |
@@ -2317,6 +2321,7 @@ Games: 2346.
 | Wormage | MIT | [fworks-tech/wormage-demo](https://github.com/fworks-tech/wormage-demo) |
 | Worst Ever | MIT | [isabellagreco1997/worst-game-ever](https://github.com/isabellagreco1997/worst-game-ever) |
 | wosu! | MIT | [Mostlime12195/wosu](https://github.com/Mostlime12195/wosu) |
+| Wrangle Ranch (Game Jam) | free | [BenBonk on itch.io](https://benbonk.itch.io/wrangle-ranch) |
 | Wreckbox | free | [itslamba on itch.io](https://itslamba.itch.io/wreckbox) |
 | Xiicur Surviivors | GPL-3.0-only | [js13kGames/xiicur-surviivors](https://github.com/js13kGames/xiicur-surviivors) |
 | Xiiivious | MIT | [beeglebug/js13k-21](https://github.com/beeglebug/js13k-21) |

@@ -28,8 +28,10 @@ import {
   metrics as frameMetrics,
   pick as pickFrame,
   centreDifference,
+  wholeDifference,
   FRAME_SHAPE,
 } from './frame-score.mjs';
+import { clickCanvas, SCHEDULE } from './click.mjs';
 import { blockWhy } from './blocklist.mjs';
 import { featuresOf } from './frame-features.mjs';
 import { modelScore } from './frame-model.mjs';
@@ -39,45 +41,6 @@ import { modelScore } from './frame-model.mjs';
  * after the click has not started the game, whatever its picture looks like.
  */
 const START_TEXT = /^(start|start game|new game|new|play|play now|click to play|tap to start|tap to play|press start|begin|enter|continue|play!)$/i;
-
-/**
- * Click the middle of the game canvas, and nothing else. Never a link, never a
- * button, never the page around an iframe: only a canvas element inside the
- * game's own frame. Returns false when no canvas is there to click.
- */
-async function clickCanvas(page) {
-  try {
-    // The game sits in an iframe. Reading inside that frame crashes the
-    // renderer on this machine, so only the top page is read: the iframe's own
-    // rectangle gives the point to click, and the click lands in the game.
-    const point = await page.evaluate(() => {
-      const pick = (el) => {
-        const r = el.getBoundingClientRect();
-        return r.width >= 160 && r.height >= 120 ? r : null;
-      };
-      const iframe = [...document.querySelectorAll('iframe')]
-        .map(pick)
-        .filter(Boolean)
-        .sort((a, b) => b.width * b.height - a.width * a.height)[0];
-      if (iframe) {
-        return { x: iframe.left + iframe.width / 2, y: iframe.top + iframe.height / 2 };
-      }
-      const canvas = [...document.querySelectorAll('canvas')]
-        .map(pick)
-        .filter(Boolean)
-        .sort((a, b) => b.width * b.height - a.width * a.height)[0];
-      if (canvas) {
-        return { x: canvas.left + canvas.width / 2, y: canvas.top + canvas.height / 2 };
-      }
-      return null;
-    });
-    if (!point) return false;
-    await page.mouse.click(point.x, point.y);
-    return true;
-  } catch {
-    return false;
-  }
-}
 
 /**
  * Read the page, not the picture: a visible start control, and a panel or
@@ -151,21 +114,14 @@ async function startControls(page, box) {
   return { controls: [...new Set(seen.controls)].slice(0, 6), overlay: seen.overlay };
 }
 
-// When the six frames are taken, in milliseconds after the game starts. The
-// second and third follow a click in the middle of the canvas, which is how a
-// game proves it is listening. A title screen does not answer.
-const SCHEDULE = [
-  { at: 0 },
-  { at: 1800, click: true },
-  { at: 3600, click: true },
-  // A click can pause a running game, so one more click puts it back to play
-  // before the later frames are taken.
-  { at: 5400, click: true, resume: true },
-  { at: 9000 },
-  { at: 13000, ui: true },
-];
 // A picture below this score is a logo, a menu or a loading screen.
 const FRAME_MIN_SCORE = Number(process.env.FRAME_MIN_SCORE ?? 0.5);
+// The click rule. 0 is the old rule: the middle of the picture must change
+// after a click. A value above 0 is the wider rule: this fraction of a 64 by 64
+// grey thumbnail of the whole picture must change after the click.
+const CLICK_ANY = Number(process.env.CLICK_ANY ?? 0);
+// A fresh browser on purpose after this many pages, before it falls over.
+const FRESH_AFTER = 20;
 
 const API = 'https://api.github.com';
 const OUT = 'tools/ingest/out';
@@ -1292,11 +1248,13 @@ async function capture() {
   const workers = Math.min(2, Number(arg('workers', '2')));
   // --source keeps a batch to the pools it was harvested from.
   const source = arg('source', '');
-  // --minutes stops the run cleanly, so a long batch can finish over two runs.
-  const minutes = Number(arg('minutes', '0'));
+    // A clean stop after 35 minutes unless the run asks for another limit, so a
+  // turn always ends with its work saved. --minutes=0 runs with no limit.
+  const minutes = Number(arg('minutes', '35'));
   const deadline = minutes ? Date.now() + minutes * 60000 : 0;
   const sharp = (await import('sharp')).default;
   const { chromium } = await import('playwright');
+
   const cache = loadCache();
   const known = taken();
 
@@ -1400,6 +1358,8 @@ async function capture() {
       // is replaced, and the run carries on: a hang is one page's fault, not a
       // verdict on the run. Only three hangs in a row end it.
       let hangStreak = 0;
+      let pagesOnBrowser = 0;
+      let fresh = 0;
       while (queue.length && (!target || kept < target) && !stopped) {
         if (deadline && Date.now() > deadline) {
           stopped = true;
@@ -1518,15 +1478,33 @@ async function capture() {
           if (clicks >= 2 && frames.length >= 3) {
             const clickStart = centreDifference(frames[0].raw, frames[1].raw);
             const clickKeep = centreDifference(frames[1].raw, frames[2].raw);
+            // The wider numbers: the share of a 64 by 64 grey thumbnail of the
+            // whole picture that changed after each click. Both are recorded
+            // on every frame, whichever rule decides.
+            const changeStart = wholeDifference(frames[0].raw, frames[1].raw);
+            const changeKeep = wholeDifference(frames[1].raw, frames[2].raw);
             for (const frame of frames.slice(2)) {
               frame.metrics.clickStart = clickStart;
               frame.metrics.clickKeep = clickKeep;
+              frame.metrics.changeStart = changeStart;
+              frame.metrics.changeKeep = changeKeep;
             }
-            if (clickStart < 0.002 && clickKeep < 0.002) {
-              remember(row, 'reject', 'the middle did not change after a click', {
-                clickStart: Number(clickStart.toFixed(4)),
-                clickKeep: Number(clickKeep.toFixed(4)),
-              });
+            const quiet =
+              CLICK_ANY > 0
+                ? changeStart < CLICK_ANY && changeKeep < CLICK_ANY
+                : clickStart < 0.002 && clickKeep < 0.002;
+            if (quiet) {
+              remember(
+                row,
+                'reject',
+                CLICK_ANY > 0 ? 'nothing on the canvas changed after a click' : 'the middle did not change after a click',
+                {
+                  clickStart: Number(clickStart.toFixed(4)),
+                  clickKeep: Number(clickKeep.toFixed(4)),
+                  changeStart: Number(changeStart.toFixed(4)),
+                  changeKeep: Number(changeKeep.toFixed(4)),
+                },
+              );
               continue;
             }
           }
@@ -1544,6 +1522,8 @@ async function capture() {
             edgeStep: Number((frame.metrics.edgeStep ?? 0).toFixed(4)),
             clickStart: frame.metrics.clickStart == null ? null : Number(frame.metrics.clickStart.toFixed(4)),
             clickKeep: frame.metrics.clickKeep == null ? null : Number(frame.metrics.clickKeep.toFixed(4)),
+            changeStart: frame.metrics.changeStart == null ? undefined : Number(frame.metrics.changeStart.toFixed(4)),
+            changeKeep: frame.metrics.changeKeep == null ? undefined : Number(frame.metrics.changeKeep.toFixed(4)),
             startUi: frame.metrics.startUi ?? null,
             modelScore: frame.metrics.modelScore ?? null,
             controls: frame.startControls ?? undefined,
@@ -1664,6 +1644,19 @@ async function capture() {
               page.close().catch(() => {}),
               new Promise((resolve) => setTimeout(resolve, 6000)),
             ]);
+          }
+          pagesOnBrowser += 1;
+          // A fresh browser on purpose after twenty pages: the old one is
+          // closed with all its pages, before it falls over on its own.
+          if (pagesOnBrowser >= FRESH_AFTER && queue.length && (!target || kept < target) && !stopped) {
+            await Promise.race([
+              browser?.close().catch(() => {}),
+              new Promise((resolve) => setTimeout(resolve, 8000)),
+            ]);
+            browser = await startBrowser();
+            pagesOnBrowser = 0;
+            fresh += 1;
+            console.log(`capture: fresh browser after ${FRESH_AFTER} pages (${fresh}) at ${new Date().toISOString()}`);
           }
           if (done % 10 === 0) {
             saveCache(cache);
