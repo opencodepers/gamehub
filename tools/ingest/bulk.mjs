@@ -24,6 +24,13 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { metrics as frameMetrics, pick as pickFrame, FRAME_SHAPE } from './frame-score.mjs';
+import { blockWhy } from './blocklist.mjs';
+
+// When the six frames are taken, in milliseconds after the game starts.
+const FRAME_AT = [0, 1500, 3500, 7000, 12000, 18000];
+// A picture below this score is a logo, a menu or a loading screen.
+const FRAME_MIN_SCORE = Number(process.env.FRAME_MIN_SCORE ?? 0.5);
 
 const API = 'https://api.github.com';
 const OUT = 'tools/ingest/out';
@@ -934,6 +941,8 @@ async function gate() {
     .filter((row) => retry || !progress.rows[row.repo])
     // --source keeps a batch to the pools it was harvested from.
     .filter((row) => !source || row.source === source)
+    // A page that hung twice in earlier runs is not worth a third try.
+    .filter((row) => (row.hangs ?? 0) < 2)
     // The most-starred repositories first: they are the ones people play.
     .sort((a, b) => b.stars - a.stars)
     .slice(0, limit || undefined);
@@ -957,6 +966,17 @@ async function gate() {
         if (!row.licence) return reject('no licence stated');
         if (!row.author) return reject('no named author');
         if (String(row.description ?? '').length < 25) return reject('no description to write from');
+        // A title that names a commercial game is a copy of it, and a page that
+        // links a store is a shop front, not a free game. Both are refused here
+        // so the eye review never sees them.
+        let pageHtml = '';
+        try {
+          pageHtml = await fetchText(row.playUrl);
+        } catch {
+          /* the probe below reports a page that does not answer */
+        }
+        const copy = blockWhy({ title: row.title, description: row.description }, pageHtml);
+        if (copy) return reject(copy);
         const frame = await probe(row.embedUrl ?? row.playUrl);
         if (!frame.ok) return reject(`no demo url answers (${row.playUrl} ${frame.why})`);
         // An itch build often adds its canvas from script, so the frame only
@@ -1290,9 +1310,6 @@ async function capture() {
             remember(row, 'reject', 'page title is not a game', { style: pageTitle.slice(0, 80) });
             continue;
           }
-          // The first frame: a consent banner or a title screen is fine here,
-          // because it only serves to prove that the picture changed.
-          const before = await page.screenshot({ type: 'png', timeout: 12000 });
           await start(page);
           await page.waitForTimeout(1300);
           let canvasBox = await biggestCanvas(page);
@@ -1303,38 +1320,73 @@ async function capture() {
               // An emulator whose canvas is rescaled draws across the page.
               { x: 0, y: 80, width: 1280, height: 640 };
           }
-          const after = await page.screenshot({ type: 'png', timeout: 12000 });
           if (!canvasBox) {
             remember(row, 'reject', 'no canvas on the page');
             continue;
           }
-          const motion = await difference(sharp, before, after);
-          const look = await sharp(after).resize(220, 124, { fit: 'cover' }).stats();
-          const stddev = look.channels.reduce((sum, c) => sum + c.stdev, 0) / look.channels.length;
-          const mean = look.channels.reduce((sum, c) => sum + c.mean, 0) / look.channels.length;
-          const flat = stddev < 7 || mean < 8 || mean > 248;
-          if (flat) {
-            remember(row, 'reject', `blank or flat frame (sd ${Math.round(stddev)})`);
+          // Up to six frames over the first twenty-five seconds of play, scored
+          // by frame-score.mjs. The game has time to leave its logo behind.
+          const frames = [];
+          let previous = null;
+          let first = null;
+          const sampleStart = Date.now();
+          for (const at of FRAME_AT) {
+            const wait = at - (Date.now() - sampleStart);
+            if (wait > 0) await page.waitForTimeout(wait);
+            const png = await page.screenshot({ type: 'png', timeout: 12000 });
+            const { data } = await sharp(png)
+              .resize(FRAME_SHAPE.W, FRAME_SHAPE.H, { fit: 'cover' })
+              .removeAlpha()
+              .raw()
+              .toBuffer({ resolveWithObject: true });
+            frames.push({ at, png, metrics: frameMetrics(data, previous, first) });
+            if (!first) first = data;
+            previous = data;
+            if (capped) break;
+          }
+          if (!frames.length) {
+            remember(row, 'reject', 'no frame taken');
             continue;
           }
-          if (motion < 0.002 && stddev < 22) {
-            remember(row, 'reject', 'nothing moved and the frame is plain');
+          const best = pickFrame(frames);
+          const brief = frames.map((frame) => ({
+            at: frame.at,
+            score: frame.score,
+            colours: frame.metrics.colours,
+            motion: Number(frame.metrics.motion.toFixed(4)),
+            why: frame.why,
+          }));
+          if (best.metrics.centreMean < 8 || best.metrics.centreMean > 248) {
+            remember(row, 'reject', 'every frame is blank', { frames: brief });
+            continue;
+          }
+          if (best.metrics.motion < 0.0025) {
+            remember(row, 'reject', 'the picture never moved (title or menu only)', { frames: brief });
+            continue;
+          }
+          if (best.score < FRAME_MIN_SCORE) {
+            remember(row, 'reject', `no frame worth keeping (best ${best.score})`, {
+              frames: brief,
+              why: best.why,
+            });
             continue;
           }
           // Crop to the play field when the canvas fills the viewport, else the page.
-          const shot = canvasBox.width >= 480 && canvasBox.height >= 320 ? await clip(page, canvasBox) : after;
+          const shot =
+            canvasBox.width >= 480 && canvasBox.height >= 320 ? await clip(page, canvasBox) : best.png;
           const webp = await sharp(shot)
             .resize(SHOT_WIDTH, SHOT_HEIGHT, { fit: 'cover', position: 'centre' })
             .webp({ quality: 84 })
             .toBuffer();
           fs.writeFileSync(path.join(SHOTS, `${slug}.webp`), webp);
           usedSlugs.add(slug);
-          remember(row, 'keep', 'play field capture', {
+          remember(row, 'keep', `best of ${frames.length} frames (score ${best.score})`, {
             slug,
             demo: row.demo,
             embed: row.gate.embed,
-            motion: Number(motion.toFixed(4)),
             canvas: `${Math.round(canvasBox.width)}x${Math.round(canvasBox.height)}`,
+            chosen: { at: best.at, score: best.score, colours: best.metrics.colours },
+            frames: brief,
           });
           kept += 1;
         } catch (error) {
@@ -1354,10 +1406,13 @@ async function capture() {
             progress.restarts += 1;
             restarts += 1;
             writeProgress();
-            const count = (tries.get(row.repo) ?? 0) + 1;
-            tries.set(row.repo, count);
-            if (count <= 2) queue.push(row);
+            // The count lives on the row, not in memory, so a page that hangs
+            // in one run is not tried again in the next one.
+            row.hangs = (row.hangs ?? 0) + 1;
+            tries.set(row.repo, row.hangs);
+            if (row.hangs <= 2) queue.push(row);
             else remember(row, 'reject', 'page hung twice');
+            saveCache(cache);
             if (hangStreak >= 3) {
               stopped = true;
               console.log(`capture: three hangs in a row; stopping after ${done} pages, ${kept} kept`);

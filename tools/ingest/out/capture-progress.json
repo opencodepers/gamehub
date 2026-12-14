@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T14:13:01.505Z",
- "restarts": 126,
+ "updated": "2026-12-14T15:23:19.997Z",
+ "restarts": 143,
  "rows": {
   "Aveek-Saha/Chrome-dinosaur-game-clone": {
    "repo": "Aveek-Saha/Chrome-dinosaur-game-clone",
@@ -4097,6 +4097,438 @@
    "slug": "mamono-mower",
    "shot": "shots/mamono-mower.webp",
    "at": "2026-12-14T14:05:24.763Z"
+  },
+  "itch:91nuggets.itch.io/abandonware": {
+   "repo": "itch:91nuggets.itch.io/abandonware",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:32:06.731Z"
+  },
+  "itch:mootvey.itch.io/theseus": {
+   "repo": "itch:mootvey.itch.io/theseus",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:32:47.510Z"
+  },
+  "itch:failboatcoding.itch.io/cata-bomb-v14": {
+   "repo": "itch:failboatcoding.itch.io/cata-bomb-v14",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:33:28.278Z"
+  },
+  "itch:parsenoire.itch.io/cat-fish-catfish": {
+   "repo": "itch:parsenoire.itch.io/cat-fish-catfish",
+   "status": "keep",
+   "why": "best of 6 frames (score 7.11)",
+   "slug": "cat-fish-catfish",
+   "shot": "shots/cat-fish-catfish.webp",
+   "at": "2026-12-14T14:46:40.138Z"
+  },
+  "itch:diablohead.itch.io/castlevania-circle-of-the-moon-gbc": {
+   "repo": "itch:diablohead.itch.io/castlevania-circle-of-the-moon-gbc",
+   "status": "keep",
+   "why": "best of 6 frames (score 2.49)",
+   "slug": "castlevania-circle-of-the-moon-gbc",
+   "shot": "shots/castlevania-circle-of-the-moon-gbc.webp",
+   "at": "2026-12-14T14:47:06.393Z"
+  },
+  "itch:joellikespigs.itch.io/ludum-dare-45-you-start-with-nothing": {
+   "repo": "itch:joellikespigs.itch.io/ludum-dare-45-you-start-with-nothing",
+   "status": "reject",
+   "why": "no frame worth keeping (best 0.2)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:50:11.254Z"
+  },
+  "itch:silviafoxgames.itch.io/thejerboagame": {
+   "repo": "itch:silviafoxgames.itch.io/thejerboagame",
+   "status": "keep",
+   "why": "best of 6 frames (score 5.08)",
+   "slug": "thejerboagame",
+   "shot": "shots/thejerboagame.webp",
+   "at": "2026-12-14T14:50:38.220Z"
+  },
+  "itch:ledoux.itch.io/moonbeam": {
+   "repo": "itch:ledoux.itch.io/moonbeam",
+   "status": "reject",
+   "why": "every frame is blank",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:51:32.206Z"
+  },
+  "itch:chkkll.itch.io/stuck": {
+   "repo": "itch:chkkll.itch.io/stuck",
+   "status": "reject",
+   "why": "every frame is blank",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:51:58.051Z"
+  },
+  "itch:pitiit.itch.io/agent-pyxel": {
+   "repo": "itch:pitiit.itch.io/agent-pyxel",
+   "status": "keep",
+   "why": "best of 6 frames (score 5.42)",
+   "slug": "agent-pyxel",
+   "shot": "shots/agent-pyxel.webp",
+   "at": "2026-12-14T14:52:26.444Z"
+  },
+  "itch:chaoclypse.itch.io/goreball": {
+   "repo": "itch:chaoclypse.itch.io/goreball",
+   "status": "keep",
+   "why": "best of 6 frames (score 4.62)",
+   "slug": "goreball",
+   "shot": "shots/goreball.webp",
+   "at": "2026-12-14T14:53:22.596Z"
+  },
+  "itch:lectvs.itch.io/grapple-the-abyss": {
+   "repo": "itch:lectvs.itch.io/grapple-the-abyss",
+   "status": "reject",
+   "why": "page title is not a game",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:53:27.954Z"
+  },
+  "itch:nostradamon.itch.io/nezukorun": {
+   "repo": "itch:nostradamon.itch.io/nezukorun",
+   "status": "keep",
+   "why": "best of 6 frames (score 6.74)",
+   "slug": "nezukorun",
+   "shot": "shots/nezukorun.webp",
+   "at": "2026-12-14T14:53:55.694Z"
+  },
+  "itch:slecornu.itch.io/paper-plane": {
+   "repo": "itch:slecornu.itch.io/paper-plane",
+   "status": "keep",
+   "why": "best of 6 frames (score 5.4)",
+   "slug": "paper-plane",
+   "shot": "shots/paper-plane.webp",
+   "at": "2026-12-14T14:54:23.248Z"
+  },
+  "itch:aslangames.itch.io/play-with-me": {
+   "repo": "itch:aslangames.itch.io/play-with-me",
+   "status": "reject",
+   "why": "no frame worth keeping (best 0.41)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:54:49.589Z"
+  },
+  "itch:ferociter.itch.io/temple-of-the-four-serpents": {
+   "repo": "itch:ferociter.itch.io/temple-of-the-four-serpents",
+   "status": "reject",
+   "why": "every frame is blank",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:55:15.838Z"
+  },
+  "itch:yogurtthehorse.itch.io/slugoborus": {
+   "repo": "itch:yogurtthehorse.itch.io/slugoborus",
+   "status": "keep",
+   "why": "best of 6 frames (score 4.45)",
+   "slug": "slugoborus",
+   "shot": "shots/slugoborus.webp",
+   "at": "2026-12-14T14:55:53.561Z"
+  },
+  "itch:hawslc.itch.io/marble-race-generator": {
+   "repo": "itch:hawslc.itch.io/marble-race-generator",
+   "status": "keep",
+   "why": "best of 6 frames (score 4.84)",
+   "slug": "marble-race-generator",
+   "shot": "shots/marble-race-generator.webp",
+   "at": "2026-12-14T14:56:49.428Z"
+  },
+  "itch:randgamedev.itch.io/pbs-2d": {
+   "repo": "itch:randgamedev.itch.io/pbs-2d",
+   "status": "keep",
+   "why": "best of 6 frames (score 3.91)",
+   "slug": "pbs-2d",
+   "shot": "shots/pbs-2d.webp",
+   "at": "2026-12-14T14:57:25.618Z"
+  },
+  "itch:hydezeke.itch.io/hedgerow": {
+   "repo": "itch:hydezeke.itch.io/hedgerow",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T14:59:26.821Z"
+  },
+  "itch:studiohammergames.itch.io/the-surreptitious-operation": {
+   "repo": "itch:studiohammergames.itch.io/the-surreptitious-operation",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:04:14.898Z"
+  },
+  "itch:grafxkid.itch.io/cherry-rescue": {
+   "repo": "itch:grafxkid.itch.io/cherry-rescue",
+   "status": "keep",
+   "why": "best of 6 frames (score 2.9)",
+   "slug": "cherry-rescue",
+   "shot": "shots/cherry-rescue.webp",
+   "at": "2026-12-14T15:04:57.468Z"
+  },
+  "itch:mausimus.itch.io/efcm": {
+   "repo": "itch:mausimus.itch.io/efcm",
+   "status": "keep",
+   "why": "best of 6 frames (score 12.05)",
+   "slug": "efcm",
+   "shot": "shots/efcm.webp",
+   "at": "2026-12-14T15:05:25.214Z"
+  },
+  "itch:yogurtthehorse.itch.io/glyph-tower": {
+   "repo": "itch:yogurtthehorse.itch.io/glyph-tower",
+   "status": "keep",
+   "why": "best of 6 frames (score 6.25)",
+   "slug": "glyph-tower",
+   "shot": "shots/glyph-tower.webp",
+   "at": "2026-12-14T15:05:59.840Z"
+  },
+  "itch:thejohnyfeed.itch.io/colormuse": {
+   "repo": "itch:thejohnyfeed.itch.io/colormuse",
+   "status": "keep",
+   "why": "best of 6 frames (score 7.74)",
+   "slug": "colormuse",
+   "shot": "shots/colormuse.webp",
+   "at": "2026-12-14T15:06:27.995Z"
+  },
+  "itch:johngabrieluk.itch.io/catburglar": {
+   "repo": "itch:johngabrieluk.itch.io/catburglar",
+   "status": "keep",
+   "why": "best of 6 frames (score 14.34)",
+   "slug": "catburglar",
+   "shot": "shots/catburglar.webp",
+   "at": "2026-12-14T15:06:56.225Z"
+  },
+  "itch:lunziestella.itch.io/zuis-witch-academy": {
+   "repo": "itch:lunziestella.itch.io/zuis-witch-academy",
+   "status": "keep",
+   "why": "best of 6 frames (score 6.32)",
+   "slug": "zuis-witch-academy",
+   "shot": "shots/zuis-witch-academy.webp",
+   "at": "2026-12-14T15:07:25.275Z"
+  },
+  "itch:rob1221.itch.io/plactions": {
+   "repo": "itch:rob1221.itch.io/plactions",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:08:56.024Z"
+  },
+  "itch:team-bugulon.itch.io/grabanakki": {
+   "repo": "itch:team-bugulon.itch.io/grabanakki",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:09:21.968Z"
+  },
+  "itch:mors-games.itch.io/overflow": {
+   "repo": "itch:mors-games.itch.io/overflow",
+   "status": "keep",
+   "why": "best of 6 frames (score 12.93)",
+   "slug": "overflow",
+   "shot": "shots/overflow.webp",
+   "at": "2026-12-14T15:09:49.506Z"
+  },
+  "itch:ddrkirbyisq.itch.io/colors-of-your-world": {
+   "repo": "itch:ddrkirbyisq.itch.io/colors-of-your-world",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:10:15.556Z"
+  },
+  "itch:craig-dolan.itch.io/pinfall": {
+   "repo": "itch:craig-dolan.itch.io/pinfall",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:10:41.433Z"
+  },
+  "itch:managore.itch.io/print-gallery-of-an-artist": {
+   "repo": "itch:managore.itch.io/print-gallery-of-an-artist",
+   "status": "keep",
+   "why": "best of 6 frames (score 13.51)",
+   "slug": "print-gallery-of-an-artist",
+   "shot": "shots/print-gallery-of-an-artist.webp",
+   "at": "2026-12-14T15:11:10.896Z"
+  },
+  "itch:havana24.itch.io/sisao": {
+   "repo": "itch:havana24.itch.io/sisao",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:11:37.157Z"
+  },
+  "itch:saturnyoshi.itch.io/tricky-keys": {
+   "repo": "itch:saturnyoshi.itch.io/tricky-keys",
+   "status": "keep",
+   "why": "best of 6 frames (score 11.52)",
+   "slug": "tricky-keys",
+   "shot": "shots/tricky-keys.webp",
+   "at": "2026-12-14T15:12:03.480Z"
+  },
+  "itch:aplovestudio.itch.io/mouse-mouse": {
+   "repo": "itch:aplovestudio.itch.io/mouse-mouse",
+   "status": "keep",
+   "why": "best of 6 frames (score 7.51)",
+   "slug": "mouse-mouse",
+   "shot": "shots/mouse-mouse.webp",
+   "at": "2026-12-14T15:13:13.511Z"
+  },
+  "itch:team-bugulon.itch.io/static-cling": {
+   "repo": "itch:team-bugulon.itch.io/static-cling",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:13:40.836Z"
+  },
+  "itch:squiggythings.itch.io/wonderflower": {
+   "repo": "itch:squiggythings.itch.io/wonderflower",
+   "status": "keep",
+   "why": "best of 6 frames (score 13.77)",
+   "slug": "wonderflower",
+   "shot": "shots/wonderflower.webp",
+   "at": "2026-12-14T15:14:08.679Z"
+  },
+  "itch:mors-games.itch.io/moon-child-fe": {
+   "repo": "itch:mors-games.itch.io/moon-child-fe",
+   "status": "reject",
+   "why": "every frame is blank",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:15:15.458Z"
+  },
+  "itch:neopolis.itch.io/mouline-the-rouge": {
+   "repo": "itch:neopolis.itch.io/mouline-the-rouge",
+   "status": "keep",
+   "why": "best of 6 frames (score 10.02)",
+   "slug": "mouline-the-rouge",
+   "shot": "shots/mouline-the-rouge.webp",
+   "at": "2026-12-14T15:15:43.424Z"
+  },
+  "itch:culture.itch.io/rococo": {
+   "repo": "itch:culture.itch.io/rococo",
+   "status": "keep",
+   "why": "best of 6 frames (score 12.06)",
+   "slug": "rococo",
+   "shot": "shots/rococo.webp",
+   "at": "2026-12-14T15:16:17.092Z"
+  },
+  "itch:ferociter.itch.io/cataractae": {
+   "repo": "itch:ferociter.itch.io/cataractae",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:16:45.156Z"
+  },
+  "itch:the-mountain.itch.io/floe": {
+   "repo": "itch:the-mountain.itch.io/floe",
+   "status": "keep",
+   "why": "best of 6 frames (score 8.77)",
+   "slug": "floe",
+   "shot": "shots/floe.webp",
+   "at": "2026-12-14T15:17:12.035Z"
+  },
+  "itch:krooltoys.itch.io/grimaces-birthday": {
+   "repo": "itch:krooltoys.itch.io/grimaces-birthday",
+   "status": "keep",
+   "why": "best of 6 frames (score 11.7)",
+   "slug": "grimaces-birthday",
+   "shot": "shots/grimaces-birthday.webp",
+   "at": "2026-12-14T15:17:38.077Z"
+  },
+  "itch:opuslegacy.itch.io/play-catastrophe-crow": {
+   "repo": "itch:opuslegacy.itch.io/play-catastrophe-crow",
+   "status": "keep",
+   "why": "best of 6 frames (score 12.89)",
+   "slug": "play-catastrophe-crow",
+   "shot": "shots/play-catastrophe-crow.webp",
+   "at": "2026-12-14T15:18:05.696Z"
+  },
+  "itch:zekiel.itch.io/shirou-day-online": {
+   "repo": "itch:zekiel.itch.io/shirou-day-online",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:18:34.239Z"
+  },
+  "itch:rarelikeaunicorn.itch.io/toastling": {
+   "repo": "itch:rarelikeaunicorn.itch.io/toastling",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:19:00.254Z"
+  },
+  "itch:rilem.itch.io/cuckoo-castle": {
+   "repo": "itch:rilem.itch.io/cuckoo-castle",
+   "status": "keep",
+   "why": "best of 6 frames (score 8.74)",
+   "slug": "cuckoo-castle",
+   "shot": "shots/cuckoo-castle.webp",
+   "at": "2026-12-14T15:19:26.293Z"
+  },
+  "itch:maxdigital.itch.io/mayasbigadventure": {
+   "repo": "itch:maxdigital.itch.io/mayasbigadventure",
+   "status": "keep",
+   "why": "best of 6 frames (score 7.94)",
+   "slug": "mayasbigadventure",
+   "shot": "shots/mayasbigadventure.webp",
+   "at": "2026-12-14T15:20:01.805Z"
+  },
+  "itch:kenney.itch.io/pixepal": {
+   "repo": "itch:kenney.itch.io/pixepal",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:20:27.913Z"
+  },
+  "itch:huindie.itch.io/go-blo": {
+   "repo": "itch:huindie.itch.io/go-blo",
+   "status": "keep",
+   "why": "best of 6 frames (score 6.72)",
+   "slug": "go-blo",
+   "shot": "shots/go-blo.webp",
+   "at": "2026-12-14T15:20:56.770Z"
+  },
+  "itch:team-bugulon.itch.io/stargrove-scramble": {
+   "repo": "itch:team-bugulon.itch.io/stargrove-scramble",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:21:23.421Z"
+  },
+  "itch:pies-dariusz.itch.io/black-resin": {
+   "repo": "itch:pies-dariusz.itch.io/black-resin",
+   "status": "keep",
+   "why": "best of 6 frames (score 4.59)",
+   "slug": "black-resin",
+   "shot": "shots/black-resin.webp",
+   "at": "2026-12-14T15:22:38.731Z"
+  },
+  "itch:pixpnd.itch.io/frog-king": {
+   "repo": "itch:pixpnd.itch.io/frog-king",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T15:23:18.852Z"
   }
  }
 }

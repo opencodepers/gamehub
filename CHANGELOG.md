@@ -5,6 +5,50 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.14.0] - 2026-12-14
+
+**The picture is chosen by a rule now, not by an eye.** The catalogue holds
+**2,325 games**, live at <https://opencodepers.github.io/gamehub/>. The release
+carries `gamehub-v1.14.0-site.zip` and `gamehub-v1.14.0-catalogue.zip`.
+
+### Added
+
+- **Six frames per game.** The capture takes a picture at 0, 1.5, 3.5, 7, 12
+  and 18 seconds of play and keeps the best one. `tools/ingest/frame-score.mjs`
+  scores each frame: change since the frame before, change in the middle since
+  the first frame, how many distinct colours, detail in the centre, a flat
+  border around one big shape, and a band of text or bars along the top and
+  bottom edges. Every frame's score and the reasons against it are written to
+  the capture file, so any choice can be read back.
+- **A blocklist for copies and shops.** `tools/ingest/blocklist.mjs` refuses a
+  title that names a commercial game, and a page that links a Steam, Epic, GOG,
+  Humble or Gumroad listing. `blocklist-scan.mjs` applies the same rule to rows
+  that were already in the queue.
+- 9 games: 7 action and arcade games, 1 narrative game and 1 puzzle.
+
+### Changed
+
+- The phone header wraps instead of scrolling, so the "New this week" label is
+  no longer cut at 430 px.
+- A page that hung twice in earlier runs is not tried again in a later one: the
+  count is kept on the row, so ten dead pages no longer stop every capture run
+  after three hangs.
+
+### Notes
+
+- Per source: **9 from itch.io**, 0 from the Internet Archive, 0 from the
+  sliced GitHub search, 0 from the js13kGames archive, 0 from the jam topics, 0
+  from the code search.
+- The walk ran its 45 minutes and 226 requests and kept 52 games.
+- The blocklist refused **15** candidates without a browser: 14 copies of
+  commercial titles and 1 page that linked a store listing. Every one of the 14
+  titles is a game an eye review refused in an earlier turn.
+- The frame scorer refused **15** candidates as blank, still or unscoreable.
+- The scorer is not yet a filter for menus. On a sample of 29 picked pictures,
+  **9** showed the game running. Menus and title cards whose background
+  animates still score well. The eye review is still needed, and that is the
+  next piece of work.
+
 ## [1.13.0] - 2026-12-14
 
 **35 more games**, from a fresh walk of itch.io. The catalogue holds **2,316

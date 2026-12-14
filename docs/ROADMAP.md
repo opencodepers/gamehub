@@ -36,6 +36,19 @@ The walk now covers pages 1 to 11 of every browse list, plus the **newest** and
 The queue's weak point is not the walk but the eye review: about half of the
 kept pictures are logos, menus or loading screens.
 
+## Tick: the picture is chosen by a rule (1.14.0)
+
+Six frames a game, scored and written to the capture file. A copy of a
+commercial game and a page that links a shop are refused by rule. 15 copies and
+1 shop front never reached the browser.
+
+## Next: the scorer still keeps menus
+
+On a sample of 29 picks, 9 showed the game running. A menu with an animated
+background scores like a game. The fix is to read the page as well as the
+picture: a start button that is still on screen, or a canvas that only changes
+at its edges, should count against a frame.
+
 ## Blocked: the browser on heavy pages
 
 The 729 GitHub rows that passed the gate still need a picture. Chromium dies on

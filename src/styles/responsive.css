@@ -27,8 +27,16 @@
     display: none;
   }
 
+  /* The bar wraps instead of scrolling: no label is ever cut at the edge. */
+  .sidebar {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    row-gap: var(--core-1);
+  }
+
   .sidebar .nav-group {
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--core-1);
   }

@@ -5,7 +5,7 @@ The table lists each game with the licence recorded in `data/games.json` and its
 A game from itch.io is credited to the author named on its page, and itch.io hosts it and serves the build.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2316.
+Games: 2325.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -103,6 +103,7 @@ Games: 2316.
 | afterlife | ISC | [js13kGames/afterlife](https://github.com/js13kGames/afterlife) |
 | Age of AI | MIT | [alexvilelabah/age-of-ai](https://github.com/alexvilelabah/age-of-ai) |
 | Agent 8-Ball | MIT | [thinkpixellab/agent8ball.git](https://github.com/thinkpixellab/agent8ball.git) |
+| Agent Pyxel | free | [PitiIT on itch.io](https://pitiit.itch.io/agent-pyxel) |
 | AI Death Game | MIT | [yami-inc/ai-death-game](https://github.com/yami-inc/ai-death-game) |
 | AI Rock Paper Scissors | GPL-3.0-only | [milsaware/Javascript-AI-Rock-Paper-Scissors](https://github.com/milsaware/Javascript-AI-Rock-Paper-Scissors) |
 | AI, Begone! | MIT | [js13kGames/ai-begone](https://github.com/js13kGames/ai-begone) |
@@ -719,6 +720,7 @@ Games: 2316.
 | Erlang Legacy | MIT | [2WolfGames/Erlang-Legacy](https://github.com/2WolfGames/Erlang-Legacy) |
 | Errands OF Iris | MIT | [js13kGames/errands-of-iris](https://github.com/js13kGames/errands-of-iris) |
 | Escape 13th Floor Dungeon | Apache-2.0 | [js13kGames/escape-13th-floor-dungeon](https://github.com/js13kGames/escape-13th-floor-dungeon) |
+| Escape From Castle Matsumoto | free | [mausimus on itch.io](https://mausimus.itch.io/efcm) |
 | Escape from Death Hole | MIT | [js13kGames/escape-from-death-hole](https://github.com/js13kGames/escape-from-death-hole) |
 | Escape from Flip City | MIT | [gamealchemist/Escape](https://github.com/gamealchemist/Escape) |
 | Escape from Maze 13 | ISC | [blueboxes/JS13K-2016](https://github.com/blueboxes/JS13K-2016) |
@@ -889,6 +891,7 @@ Games: 2316.
 | Glitchicken | MIT | [js13kGames/glitchicken](https://github.com/js13kGames/glitchicken) |
 | Globulation 2 | GPL-3.0-only | [Globulation2/glob2](https://github.com/Globulation2/glob2) |
 | Glowshift | MIT | [gabrimatic/glowshift](https://github.com/gabrimatic/glowshift) |
+| Glyph Tower | free | [Yogurt The Horse on itch.io](https://yogurtthehorse.itch.io/glyph-tower) |
 | Glyph-O-Tron | MIT | [js13kGames/glyph-o-tron](https://github.com/js13kGames/glyph-o-tron) |
 | Gnomedom | ISC | [jordanjwatkins/gnomedom](https://github.com/jordanjwatkins/gnomedom) |
 | Go Away | MIT | [MartinTale/go-away](https://github.com/MartinTale/go-away) |
@@ -1300,6 +1303,7 @@ Games: 2316.
 | MORT | MIT | [kmonkeyhead/MORT](https://github.com/kmonkeyhead/MORT) |
 | Moth Hour | MIT | [oryn-dev/babylonjs-bullet-hell](https://github.com/oryn-dev/babylonjs-bullet-hell) |
 | Motion Paradox | GPL-3.0-only | [constance012/LOWREZJAM_2024_Motion_Paradox](https://github.com/constance012/LOWREZJAM_2024_Motion_Paradox) |
+| Mouline the Rouge | free | [neopolis on itch.io](https://neopolis.itch.io/mouline-the-rouge) |
 | Mr Bb Game | MIT | [SergeiSysoev/mr-bb-game](https://github.com/SergeiSysoev/mr-bb-game) |
 | Mr13lackie | MIT | [js13kGames/mr13lackie](https://github.com/js13kGames/mr13lackie) |
 | Multiplayer X O | MIT | [CodingWithEnjoy/React-Multiplayer-X-O](https://github.com/CodingWithEnjoy/React-Multiplayer-X-O) |
@@ -1343,6 +1347,7 @@ Games: 2316.
 | New Yokosuka | GPL-3.0-only | [brynnb/new-yokosuka](https://github.com/brynnb/new-yokosuka) |
 | Newtons Unicorn | MIT | [js13kGames/newtons-unicorn](https://github.com/js13kGames/newtons-unicorn) |
 | Nexus Overload | GPL-3.0-only | [js13kGames/nexus-overload](https://github.com/js13kGames/nexus-overload) |
+| Nezuko Run | free | [NostraDamon on itch.io](https://nostradamon.itch.io/nezukorun) |
 | Ngx Snake | MIT | [SamirHodzic/ngx-snake](https://github.com/SamirHodzic/ngx-snake) |
 | Night At Hotel 13 | MIT | [js13kGames/night-at-hotel-13](https://github.com/js13kGames/night-at-hotel-13) |
 | Night City | BSD-3-Clause | [cyrus2281/night-city](https://github.com/cyrus2281/night-city) |
@@ -1445,6 +1450,7 @@ Games: 2316.
 | Pandemia | MIT | [satanas/pandemia](https://github.com/satanas/pandemia) |
 | Pangrum | MIT | [danielroe/pangrum](https://github.com/danielroe/pangrum) |
 | Panzercorn | MIT | [js13kGames/panzercorn](https://github.com/js13kGames/panzercorn) |
+| Paper Plane | free | [slecornu on itch.io](https://slecornu.itch.io/paper-plane) |
 | Paperback | ISC | [zalan24/Paperback](https://github.com/zalan24/Paperback) |
 | Paradise Isle | MIT | [appleweiping/paradise-isle](https://github.com/appleweiping/paradise-isle) |
 | Paratrooper | MIT | [begoon/paratrooper](https://github.com/begoon/paratrooper) |
@@ -1458,6 +1464,7 @@ Games: 2316.
 | Pawfect Stack Oracle OF Chaos | Apache-2.0 | [js13kGames/pawfect-stack-oracle-of-chaos](https://github.com/js13kGames/pawfect-stack-oracle-of-chaos) |
 | Pawfect Stack Oracle OF Order | Apache-2.0 | [js13kGames/pawfect-stack-oracle-of-order](https://github.com/js13kGames/pawfect-stack-oracle-of-order) |
 | Payload Synthesis | MIT | [fanquanpp/payload-synthesis](https://github.com/fanquanpp/payload-synthesis) |
+| PBS 2D | free | [randgamedev on itch.io](https://randgamedev.itch.io/pbs-2d) |
 | PCBArt Eagle | GPL-3.0-only | [alongruss/PCBArt_Eagle](https://github.com/alongruss/PCBArt_Eagle) |
 | Peep Break | MIT | [manunamz/peep-break](https://github.com/manunamz/peep-break) |
 | Pegacorn Blood | MIT | [js13kGames/pegacorn-blood](https://github.com/js13kGames/pegacorn-blood) |
@@ -1817,6 +1824,7 @@ Games: 2316.
 | Slop Dungeon | MIT | [felixpalingan/Slop-dungeon](https://github.com/felixpalingan/Slop-dungeon) |
 | Slot Tactics | free | [hmishatv on itch.io](https://hmishatv.itch.io/slot-tactics) |
 | SlotJS | MIT | [Danziger/slotjs](https://github.com/Danziger/slotjs) |
+| Slugoborus | free | [Yogurt The Horse on itch.io](https://yogurtthehorse.itch.io/slugoborus) |
 | Small Mahjong | AGPL-3.0-only | [js13kGames/small-mahjong](https://github.com/js13kGames/small-mahjong) |
 | Smash 'n Dab | free | [Will Herring on itch.io](https://grey2scale.itch.io/smash-n-dab) |
 | Smooth Snake | MIT | [tsoding/smooth-snake](https://github.com/tsoding/smooth-snake) |
@@ -2146,6 +2154,7 @@ Games: 2316.
 | trench-fisher | BSD-3-Clause | [js13kGames/trench-fisher](https://github.com/js13kGames/trench-fisher) |
 | Tretas Navais | AGPL-3.0-only | [SouVitorGabriel/tretas-navais](https://github.com/SouVitorGabriel/tretas-navais) |
 | Triangle Man: Escape | ISC | [vik-13/triangle-man-escape](https://github.com/vik-13/triangle-man-escape) |
+| Tricky Keys | free | [sarn on itch.io](https://saturnyoshi.itch.io/tricky-keys) |
 | Trifle Psychotic | Zlib | [jan-orzechowski/trifle-psychotic](https://github.com/jan-orzechowski/trifle-psychotic) |
 | Trigaea | free | [RynGM on itch.io](https://ryngm.itch.io/trigaea) |
 | Trimps | GPL-2.0-only | [Trimps/Trimps.github.io](https://github.com/Trimps/Trimps.github.io) |
