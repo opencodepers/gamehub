@@ -5,6 +5,44 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.16.0] - 2026-12-14
+
+**The click test is in, and it still does not lift the hit rate.** The
+catalogue holds **2,333 games**, live at
+<https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.16.0-site.zip` and `gamehub-v1.16.0-catalogue.zip`.
+
+### Added
+
+- **A click test.** After the first frame the capture clicks the middle of the
+  game canvas, waits 1.8 seconds, takes a frame, clicks again, waits, takes
+  another, then clicks once more to put a paused game back into play. It scores
+  how much the middle changed after the first click, how much it kept changing
+  after the second, and it refuses a page whose middle does not change at all.
+  A page that changes once and then freezes scores low.
+- **A safe click.** Only the game iframe or a canvas is clicked, never a link or
+  a button, and a click that takes the page to another URL drops the row.
+- **Genre balance in the walk.** The Idle and Board & Cards lists are walked
+  first and four pages deeper, because those two shelves are the thin ones.
+- 3 games: 2 action games and 1 puzzle.
+
+### Notes
+
+- Per source: **3 from itch.io**, 0 from the Internet Archive, 0 from the
+  sliced GitHub search, 0 from the js13kGames archive, 0 from the jam topics, 0
+  from the code search.
+- **The hit rate did not improve.** Before: 5 of 28 picks showed gameplay. After:
+  the 10 worst menus were captured again and **0** were refused, and 16 fresh
+  picks gave 4 gameplay frames. That is **4 of 26**.
+- The clicks now land: Cat Fish Catfish measured 0.23 and 0.19 of centre change,
+  Catburglar 0.06 and 0.04. The problem is that an animated title screen changes
+  its middle too, so the measure cannot tell it from play.
+- Reading inside the game iframe crashes the renderer on this machine
+  ("Target crashed"), so the click is aimed from the top page at the iframe
+  rectangle. That is also why the start-control check stays silent.
+- The walk ran 45 minutes with a 15 second gap and kept 33 games; the copy rule
+  refused 1 more fan game. 7 candidates are gated and waiting.
+
 ## [1.15.0] - 2026-12-14
 
 **Two more signals for the frame picker, and an honest result: they do not

@@ -42,6 +42,16 @@ Six frames a game, scored and written to the capture file. A copy of a
 commercial game and a page that links a shop are refused by rule. 15 copies and
 1 shop front never reached the browser.
 
+## Tried and failed: the click test (1.16.0)
+
+After the first frame the capture clicks the middle of the canvas twice, with a
+third click to resume, and measures how the middle changes. It refuses a page
+that does not react at all. It does not refuse a title screen whose own
+animation moves, and that is most of them: 4 of 26 picks were gameplay.
+
+Reading inside the game iframe crashes the renderer, so the click is aimed from
+the top page at the iframe rectangle.
+
 ## Tried and failed: reading the page and the centre (1.15.0)
 
 Two signals were added: a start control on the page, and motion in the middle

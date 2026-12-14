@@ -170,6 +170,10 @@ export function reasons(m) {
     why.push('only the edges moved (menu or title over a background)');
   }
   if (m.startUi) why.push('a start control is still on screen');
+  if (m.clickStart != null && m.clickStart < 0.002) why.push('the middle did not change after a click');
+  if (m.clickKeep != null && m.clickStart > 0.01 && m.clickKeep < 0.002) {
+    why.push('changed once after a click, then froze (a new screen, not play)');
+  }
   return why;
 }
 
@@ -203,6 +207,12 @@ export function score(m) {
     if (m.edgeStep > 0.004 && m.centreStep < m.edgeStep / 3) points -= 2.5;
   }
   if (m.startUi) points -= 4;
+  // The click test: a game answers a click in the middle and keeps moving.
+  if (m.clickStart != null && m.clickKeep != null) {
+    points += Math.min(m.clickStart, 0.09) * 40;
+    points += Math.min(m.clickKeep, 0.09) * 40;
+    if (m.clickStart > 0.01 && m.clickKeep < 0.002) points -= 2.5;
+  }
   if (m.centreMean < 8 || m.centreMean > 248) points -= 3;
   return Number(points.toFixed(2));
 }
@@ -218,6 +228,26 @@ export function pick(frames) {
     if (!best || value > best.score) best = frame;
   }
   return best;
+}
+
+/**
+ * How much the middle of the picture changed between two raw frames. Used by
+ * the click test: a game reacts in the middle, a title screen does not.
+ */
+export function centreDifference(a, b) {
+  let sum = 0;
+  let count = 0;
+  for (let y = Math.floor(H * 0.2); y < Math.floor(H * 0.8); y += 1) {
+    for (let x = Math.floor(W * 0.2); x < Math.floor(W * 0.8); x += 1) {
+      const i = y * W + x;
+      const p = i * 3;
+      const ga = 0.299 * a[p] + 0.587 * a[p + 1] + 0.114 * a[p + 2];
+      const gb = 0.299 * b[p] + 0.587 * b[p + 1] + 0.114 * b[p + 2];
+      sum += Math.abs(ga - gb);
+      count += 1;
+    }
+  }
+  return sum / count / 255;
 }
 
 export const FRAME_SHAPE = { W, H };

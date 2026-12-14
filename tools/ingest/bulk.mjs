@@ -24,7 +24,12 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { metrics as frameMetrics, pick as pickFrame, FRAME_SHAPE } from './frame-score.mjs';
+import {
+  metrics as frameMetrics,
+  pick as pickFrame,
+  centreDifference,
+  FRAME_SHAPE,
+} from './frame-score.mjs';
 import { blockWhy } from './blocklist.mjs';
 
 /**
@@ -32,6 +37,45 @@ import { blockWhy } from './blocklist.mjs';
  * after the click has not started the game, whatever its picture looks like.
  */
 const START_TEXT = /^(start|start game|new game|new|play|play now|click to play|tap to start|tap to play|press start|begin|enter|continue|play!)$/i;
+
+/**
+ * Click the middle of the game canvas, and nothing else. Never a link, never a
+ * button, never the page around an iframe: only a canvas element inside the
+ * game's own frame. Returns false when no canvas is there to click.
+ */
+async function clickCanvas(page) {
+  try {
+    // The game sits in an iframe. Reading inside that frame crashes the
+    // renderer on this machine, so only the top page is read: the iframe's own
+    // rectangle gives the point to click, and the click lands in the game.
+    const point = await page.evaluate(() => {
+      const pick = (el) => {
+        const r = el.getBoundingClientRect();
+        return r.width >= 160 && r.height >= 120 ? r : null;
+      };
+      const iframe = [...document.querySelectorAll('iframe')]
+        .map(pick)
+        .filter(Boolean)
+        .sort((a, b) => b.width * b.height - a.width * a.height)[0];
+      if (iframe) {
+        return { x: iframe.left + iframe.width / 2, y: iframe.top + iframe.height / 2 };
+      }
+      const canvas = [...document.querySelectorAll('canvas')]
+        .map(pick)
+        .filter(Boolean)
+        .sort((a, b) => b.width * b.height - a.width * a.height)[0];
+      if (canvas) {
+        return { x: canvas.left + canvas.width / 2, y: canvas.top + canvas.height / 2 };
+      }
+      return null;
+    });
+    if (!point) return false;
+    await page.mouse.click(point.x, point.y);
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 /**
  * Read the page, not the picture: a visible start control, and a panel or
@@ -105,8 +149,19 @@ async function startControls(page, box) {
   return { controls: [...new Set(seen.controls)].slice(0, 6), overlay: seen.overlay };
 }
 
-// When the six frames are taken, in milliseconds after the game starts.
-const FRAME_AT = [0, 1500, 3500, 7000, 12000, 18000];
+// When the six frames are taken, in milliseconds after the game starts. The
+// second and third follow a click in the middle of the canvas, which is how a
+// game proves it is listening. A title screen does not answer.
+const SCHEDULE = [
+  { at: 0 },
+  { at: 1800, click: true },
+  { at: 3600, click: true },
+  // A click can pause a running game, so one more click puts it back to play
+  // before the later frames are taken.
+  { at: 5400, click: true, resume: true },
+  { at: 9000 },
+  { at: 13000, ui: true },
+];
 // A picture below this score is a logo, a menu or a loading screen.
 const FRAME_MIN_SCORE = Number(process.env.FRAME_MIN_SCORE ?? 0.5);
 
@@ -1408,8 +1463,21 @@ async function capture() {
           let previous = null;
           let first = null;
           const sampleStart = Date.now();
-          for (const at of FRAME_AT) {
-            const wait = at - (Date.now() - sampleStart);
+          const startUrl = page.url();
+          let navigated = false;
+          let clicks = 0;
+          for (const step of SCHEDULE) {
+            if (step.click) {
+              const took = await clickCanvas(page);
+              if (took && !step.resume) clicks += 1;
+              // A click that took the page somewhere else means this row is not
+              // a playable frame we can trust.
+              if (page.url() !== startUrl) {
+                navigated = true;
+                break;
+              }
+            }
+            const wait = step.at - (Date.now() - sampleStart);
             if (wait > 0) await page.waitForTimeout(wait);
             const png = await page.screenshot({ type: 'png', timeout: 12000 });
             const { data } = await sharp(png)
@@ -1420,16 +1488,38 @@ async function capture() {
             const metrics = frameMetrics(data, previous, first);
             // From twelve seconds on, the page is asked whether a start
             // control is still there. One browser, one page, no reload.
-            if (at >= 12000) {
+            if (step.ui) {
               const ui = await startControls(page, canvasBox);
               metrics.startUi = ui.controls.length > 0 || ui.overlay;
-              frames.push({ at, png, metrics, startControls: ui.controls, overlay: ui.overlay });
+              frames.push({ at: step.at, png, raw: data, metrics, startControls: ui.controls, overlay: ui.overlay });
             } else {
-              frames.push({ at, png, metrics });
+              frames.push({ at: step.at, png, raw: data, metrics });
             }
             if (!first) first = data;
             previous = data;
             if (capped) break;
+          }
+          if (navigated) {
+            remember(row, 'reject', 'a click left the game page');
+            continue;
+          }
+          // The click test needs three frames: before, after one click, and
+          // after the second. Its two numbers go on every later frame, so the
+          // score and the reasons carry them.
+          if (clicks >= 2 && frames.length >= 3) {
+            const clickStart = centreDifference(frames[0].raw, frames[1].raw);
+            const clickKeep = centreDifference(frames[1].raw, frames[2].raw);
+            for (const frame of frames.slice(2)) {
+              frame.metrics.clickStart = clickStart;
+              frame.metrics.clickKeep = clickKeep;
+            }
+            if (clickStart < 0.002 && clickKeep < 0.002) {
+              remember(row, 'reject', 'the middle did not change after a click', {
+                clickStart: Number(clickStart.toFixed(4)),
+                clickKeep: Number(clickKeep.toFixed(4)),
+              });
+              continue;
+            }
           }
           if (!frames.length) {
             remember(row, 'reject', 'no frame taken');
@@ -1443,6 +1533,8 @@ async function capture() {
             motion: Number(frame.metrics.motion.toFixed(4)),
             centreStep: Number((frame.metrics.centreStep ?? 0).toFixed(4)),
             edgeStep: Number((frame.metrics.edgeStep ?? 0).toFixed(4)),
+            clickStart: frame.metrics.clickStart == null ? null : Number(frame.metrics.clickStart.toFixed(4)),
+            clickKeep: frame.metrics.clickKeep == null ? null : Number(frame.metrics.clickKeep.toFixed(4)),
             startUi: frame.metrics.startUi ?? null,
             controls: frame.startControls ?? undefined,
             why: frame.why,

@@ -69,6 +69,14 @@ const GENRE_WORDS = [
   [/action|shoot|arcade|beat|fight|runner|survival/i, 'Action'],
 ];
 
+/**
+ * The two thin shelves: Idle (about 47 games) and Board & Cards (84). When the
+ * walk can choose, it walks these lists first and one page deeper.
+ */
+const PREFERRED = /(tag-idle|tag-clicker|tag-incremental|tag-idle-game|genre-card|tag-board-game|tag-card-game|tag-boardgames)/i;
+const ordered = [...BROWSE].sort((a, b) => Number(PREFERRED.test(b)) - Number(PREFERRED.test(a)));
+const pagesFor = (url) => (PREFERRED.test(url) ? PAGES + 4 : PAGES);
+
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const norm = (value) => String(value ?? '').trim().replace(/\/+$/, '').toLowerCase();
 const unescape = (text) =>
@@ -290,9 +298,9 @@ async function main() {
 
   // A listing page is walked game by game before the next one is opened, so a
   // short run spends its time on games and not on a long queue of indexes.
-  for (const base of BROWSE) {
+  for (const base of ordered) {
     if (blocked || Date.now() > STOP_AT) break;
-    for (let page = 1; page <= PAGES; page += 1) {
+    for (let page = 1; page <= pagesFor(base); page += 1) {
       if (blocked || Date.now() > STOP_AT) break;
       const url = page === 1 ? base : `${base}?page=${page}`;
       if (progress.pages[url]?.done) continue;

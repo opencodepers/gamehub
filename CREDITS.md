@@ -5,7 +5,7 @@ The table lists each game with the licence recorded in `data/games.json` and its
 A game from itch.io is credited to the author named on its page, and itch.io hosts it and serves the build.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2330.
+Games: 2333.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -99,6 +99,7 @@ Games: 2330.
 | Aerofoil | GPL-2.0-only | [elasota/Aerofoil](https://github.com/elasota/Aerofoil) |
 | Aetherwing | MIT | [he-is-talha/aetherwing](https://github.com/he-is-talha/aetherwing) |
 | Aevi Dou Dizhu | MIT | [AurexloveU/doudizhu](https://github.com/AurexloveU/doudizhu) |
+| AFTER SUN | free | [No joy on itch.io](https://nojoy.itch.io/after-sun) |
 | Afterglow | MIT | [DLinacre/afterglow](https://github.com/DLinacre/afterglow) |
 | afterlife | ISC | [js13kGames/afterlife](https://github.com/js13kGames/afterlife) |
 | Age of AI | MIT | [alexvilelabah/age-of-ai](https://github.com/alexvilelabah/age-of-ai) |
@@ -809,6 +810,7 @@ Games: 2330.
 | Football Game | MIT | [pea1bee/football-game](https://github.com/pea1bee/football-game) |
 | For O'Foughr | MIT | [lopis/for-o-fourgh](https://github.com/lopis/for-o-fourgh) |
 | Force of Elementals | MIT | [js13kGames/force-of-elementals](https://github.com/js13kGames/force-of-elementals) |
+| Forest Nothing | free | [quantumgames-studio on itch.io](https://quantumgames-studio.itch.io/forest-nothing) |
 | Forgotten Island | MIT | [js13kGames/forgotten-island](https://github.com/js13kGames/forgotten-island) |
 | Forkbuild | MPL-2.0 | [bowo-prasetyo/forkbuild](https://github.com/bowo-prasetyo/forkbuild) |
 | Forsaken | MIT | [js13kGames/forsaken](https://github.com/js13kGames/forsaken) |
@@ -1979,6 +1981,7 @@ Games: 2330.
 | Super Boar | Unlicense | [mattonit/superboar](https://github.com/mattonit/superboar) |
 | Super Bunny Strikes Back | BSD-2-Clause | [js13kGames/super-bunny-strikes-back](https://github.com/js13kGames/super-bunny-strikes-back) |
 | Super Castle Game | GPL-3.0-only | [mvasilkov/super2023](https://github.com/mvasilkov/super2023) |
+| Super Coupon Club | free | [funday-games on itch.io](https://funday-games.itch.io/super-coupon-club) |
 | Super Dragon Rescue | MIT | [madmarcel/js13k-boilerplate-platformer](https://github.com/madmarcel/js13k-boilerplate-platformer) |
 | Super Gantt Runner | MIT | [teamgantt/gantt-runner](https://github.com/teamgantt/gantt-runner) |
 | Super Glitch Box | MIT | [Rybar/js13k2016](https://github.com/Rybar/js13k2016) |
