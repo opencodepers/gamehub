@@ -232,7 +232,7 @@ const KEYWORDS = [
   'raylib web game', 'pygame web game', 'love2d html5 game',
 ];
 
-async function harvest() {
+async function harvestSearch() {
   const pages = Number(arg('pages', '3'));
   const cache = loadCache();
   const seen = new Set(Object.keys(cache.repos));
@@ -282,6 +282,7 @@ async function harvest() {
           topics: item.topics ?? [],
           links: [],
           demo: '',
+          source: 'search',
           queries: [label],
           gate: null,
           capture: null,
@@ -297,6 +298,152 @@ async function harvest() {
   const rows = Object.values(cache.repos).sort((a, b) => b.stars - a.stars);
   fs.writeFileSync(CANDIDATE_FILE, `${JSON.stringify(rows, null, 1)}\n`);
   console.log(`harvest: ${rows.length} repositories in the pool, ${added} new this run`);
+}
+
+/**
+ * One row in the cache, from a GitHub repository object. Every source uses the
+ * same shape, so the gate and the capture do not care where a game came from.
+ * The source is kept, because the report counts games by where they were found.
+ */
+function record(cache, seen, item, { label, source, playUrl = '' }) {
+  const repo = item.full_name;
+  if (!repo) return false;
+  if (seen.has(repo)) {
+    const row = cache.repos[repo];
+    row.queries ??= [];
+    if (!row.queries.includes(label)) row.queries.push(label);
+    if (playUrl && !row.playHint) row.playHint = playUrl;
+    return false;
+  }
+  seen.add(repo);
+  cache.repos[repo] = {
+    repo,
+    name: item.name,
+    owner: item.owner?.login ?? repo.split('/')[0],
+    title: clean(item.name),
+    description: clean(item.description ?? ''),
+    stars: item.stargazers_count ?? 0,
+    pushedAt: item.pushed_at ?? '',
+    createdAt: item.created_at ?? '',
+    licence: LICENCE_ALIAS[item.license?.spdx_id] ?? item.license?.spdx_id ?? '',
+    licenceName: item.license?.name ?? '',
+    licenceFile: Boolean(item.license),
+    homepage: clean(item.homepage ?? ''),
+    archived: Boolean(item.archived),
+    fork: Boolean(item.fork),
+    size: item.size ?? 0,
+    topics: item.topics ?? [],
+    links: [],
+    demo: '',
+    playHint: playUrl,
+    source,
+    queries: [label],
+    gate: null,
+    capture: null,
+  };
+  return true;
+}
+
+/**
+ * Source 2a: the js13kGames organisation. Every repository under it is a jam
+ * entry, and the jam hosts the play page for each one.
+ */
+async function harvestOrg(cache, seen) {
+  let added = 0;
+  for (let page = 1; page <= 30; page += 1) {
+    const body = await api(`/orgs/js13kGames/repos?per_page=100&page=${page}&type=public`);
+    if (!body?.length) break;
+    for (const item of body) {
+      const slug = String(item.name).toLowerCase();
+      if (record(cache, seen, item, { label: 'js13k-org', source: 'js13k', playUrl: `https://play.js13kgames.com/${slug}/` })) {
+        added += 1;
+      }
+    }
+    console.log(`js13kGames org page ${page}: ${body.length} repositories, ${added} new`);
+    saveCache(cache);
+    if (body.length < 100) break;
+  }
+  return added;
+}
+
+/** Source 2b: jam topics, where a repository is an entry to a game jam. */
+const JAM_TOPICS = ['js13k', 'js13kgames', 'ludum-dare', 'ggj', 'game-jam', 'gamedevjs', 'game-jam-entry', 'ludumdare'];
+
+async function harvestJam(cache, seen, pages) {
+  let added = 0;
+  for (const topic of JAM_TOPICS) {
+    for (let page = 1; page <= pages; page += 1) {
+      const body = await api(`/search/repositories?q=${encodeURIComponent(`topic:${topic} fork:false`)}&sort=stars&order=desc&per_page=100&page=${page}`, { search: true });
+      if (!body?.items?.length) break;
+      for (const item of body.items) {
+        if (record(cache, seen, item, { label: `jam:${topic}`, source: 'jam' })) added += 1;
+      }
+      console.log(`jam topic ${topic} page ${page}: ${body.items.length} rows, ${added} new`);
+      if (body.items.length < 100) break;
+    }
+    saveCache(cache);
+  }
+  return added;
+}
+
+/**
+ * Source 2c: GitHub code search for a playable build. A repository with a
+ * `dist/`, `build/` or `docs/` index.html that holds a canvas is very likely a
+ * game with a published web build.
+ */
+const BUILD_QUERIES = [
+  'canvas path:dist',
+  'getContext path:dist',
+  'requestAnimationFrame path:dist',
+  'canvas path:"dist/index.html"',
+  'canvas path:"docs/index.html"',
+];
+
+async function harvestBuilds(cache, seen) {
+  let added = 0;
+  for (const query of BUILD_QUERIES) {
+    for (let page = 1; page <= 3; page += 1) {
+      const body = await api(
+        `/search/code?q=${encodeURIComponent(query)}&per_page=100&page=${page}`,
+        { search: true },
+      );
+      if (!body?.items?.length) {
+        console.log(`code search ${query} page ${page}: 0`);
+        break;
+      }
+      for (const hit of body.items) {
+        const item = hit.repository;
+        if (!item) continue;
+        if (record(cache, seen, item, { label: `code:${query.split(' ')[0]}`, source: 'build' })) added += 1;
+      }
+      console.log(`code search ${query} page ${page}: ${body.items.length} files, ${added} new repositories`);
+      if (body.items.length < 100) break;
+      await sleep(7000);
+    }
+    saveCache(cache);
+    await sleep(7000);
+  }
+  return added;
+}
+
+/** Ask every source, or only the one named by --source. */
+async function harvest() {
+  const mode = arg('source', 'search');
+  const pages = Number(arg('pages', '3'));
+  const cache = loadCache();
+  const seen = new Set(Object.keys(cache.repos));
+  const before = seen.size;
+  let added = 0;
+
+  if (mode === 'search' || mode === 'all') added += await harvestSearch();
+  if (mode === 'org' || mode === 'jam' || mode === 'all') added += await harvestOrg(cache, seen);
+  if (mode === 'jam' || mode === 'all') added += await harvestJam(cache, seen, pages);
+  if (mode === 'build' || mode === 'all') added += await harvestBuilds(cache, seen);
+
+  const rows = Object.values(cache.repos).sort((a, b) => b.stars - a.stars);
+  fs.writeFileSync(CANDIDATE_FILE, `${JSON.stringify(rows, null, 1)}\n`);
+  console.log(`harvest (${mode}): ${rows.length} repositories in the pool, ${seen.size - before} new in this call`);
+  void added;
 }
 
 // ---------------------------------------------------------------------------
@@ -337,6 +484,7 @@ const NOT_GAME_CATEGORY = new RegExp(
     '\\bdatabase\\b', '\\bapi\\b', '\\bcompiler\\b', '\\binterpreter\\b', '\\bterminal\\b',
     '\\bserver\\b', '\\bcli\\b', '\\bmodifier\\b', '\\bemulator\\b', '\\blibrary\\b',
     '\\bplatform\\b', '\\bwrapper\\b', '\\bextension\\b', '\\bresearch\\b', '\\bdeploy(ment)?\\b',
+    '\\bportfolio\\b', '\\bresume\\b', '\\bpersonal (site|website)\\b', '\\bwallpaper\\b',
   ].join('|'),
   'i',
 );
@@ -443,11 +591,9 @@ async function probe(url, depth = 0) {
       const html = (await res.text()).slice(0, 500000);
       const frame = `${res.headers.get('x-frame-options') ?? ''} ${res.headers.get('content-security-policy') ?? ''}`;
       const embed = !/deny|sameorigin|frame-ancestors\s+'none'/i.test(frame);
-      // A canvas element, or a script that loads a game runtime. Plain words
-      // like "engine" in body text prove nothing.
-      const hasCanvas =
-        /<canvas[\s>]/i.test(html) ||
-        /<script[^>]+src=["'][^"']*(phaser|pixi|three|babylon|kaboom|godot|unity|cocos|defold|love2d|love\.js|\.wasm)/i.test(html);
+      // The play page must draw on a canvas. A script tag that loads an engine
+      // is not enough: store pages and portfolios load those too.
+      const hasCanvas = /<canvas[\s>]/i.test(html);
       if (!hasCanvas && depth === 0) {
         // A store page or a wrapper page often frames the real build.
         const src = (/<iframe[^>]+src=["']([^"']+)["']/i.exec(html) ?? [])[1];
@@ -487,6 +633,172 @@ function decode(text) {
     .trim();
 }
 
+/**
+ * Where a web build usually sits in a game repository. js13k entries put the
+ * whole game in the root index.html; most other games build into dist/.
+ */
+const BUILD_PATHS = [
+  'index.html',
+  'dist/index.html',
+  'build/index.html',
+  'docs/index.html',
+  'public/index.html',
+  'game/index.html',
+  'src/index.html',
+  'www/index.html',
+];
+
+/** A script that is a game engine, or a loop that draws a frame. */
+const ENGINE_MARK =
+  /(phaser|pixi(js)?|babylon|three(\.min)?\.js|kaboom|melonjs|excalibur|kontra|impact\.js|crafty|enchant|createjs|coffee\.js|p5(\.min)?\.js|godot|unity|gdevelop|construct3|cocos|defold|turbulenz|whammy|chiptune|howler|zdog|oimo|ammo\.js|main\.js|littlejs|bitsy)/i;
+const LOOP_MARK =
+  /(requestAnimationFrame|getContext\s*\(\s*["']?(2d|webgl)|new\s+(Phaser|THREE|PIXI|kaboom)|kaboom\s*\(|createGame\s*\(|game ?loop|gameLoop|requestAnimFrame|setInterval\s*\()/i;
+
+/** A repository owned by a game engine project is its example, not a game. */
+const ENGINE_OWNER =
+  /^(phaserjs|pixijs|babylonjs|godotengine|pmndrs|melonjs|excaliburjs|kaboomjs|gdevelopapp|craftyjs|jakesgordon|kittykatattack|pixi-js|three-js|createjs|processing|kitware)$/i;
+
+/** A repository named like an example, sample or template is not a game. */
+const EXAMPLE_NAME =
+  /(^|[-_/.])(examples?|samples?|demos?|templates?|starter|boilerplate|tutorials?|quickstart|skeleton)([-_/.]|$)/i;
+
+const buildCache = new Map();
+
+/** A licence file in the repository, named by its own text. */
+async function licenceFromFiles(row) {
+  for (const file of ['LICENSE', 'LICENSE.md', 'LICENSE.txt', 'license', 'COPYING', 'COPYING.md', 'LICENSE-MIT', 'LICENCE']) {
+    const text = await fetchText(`https://raw.githubusercontent.com/${row.repo}/HEAD/${file}`);
+    if (!text || text.length < 20) continue;
+    if (/MIT License|Permission is hereby granted, free of charge/i.test(text)) return 'MIT';
+    if (/Apache License/i.test(text)) return 'Apache-2.0';
+    if (/GNU AFFERO/i.test(text)) return 'AGPL-3.0-only';
+    if (/GNU GENERAL PUBLIC LICENSE/i.test(text)) return /Version 3/i.test(text) ? 'GPL-3.0-only' : 'GPL-2.0-only';
+    if (/Mozilla Public License/i.test(text)) return 'MPL-2.0';
+    if (/BSD 3-Clause/i.test(text)) return 'BSD-3-Clause';
+    if (/BSD 2-Clause/i.test(text)) return 'BSD-2-Clause';
+    if (/ISC License|Permission to use, copy, modify, and\/or distribute/i.test(text)) return 'ISC';
+    if (/This is free and unencumbered software/i.test(text)) return 'Unlicense';
+    if (/CC0 1\.0/i.test(text)) return 'CC0-1.0';
+    return 'NOASSERTION';
+  }
+  return 'NOASSERTION';
+}
+
+/**
+ * The repository must hold a build the browser can open: an index.html with a
+ * canvas and a game engine or a game loop in it. The engine's own example and
+ * any template is refused before the fetch, so this only asks about games.
+ */
+const SCRIPT_SRC = /<script[^>]+src=["']([^"']+)["']/gi;
+
+/** One index.html, read with the scripts it names. */
+async function inspectBuild(repo, file) {
+  const html = await fetchText(`https://raw.githubusercontent.com/${repo}/HEAD/${file}`);
+  if (!html) return null;
+  // The loop is usually in a minified script the page loads by name, so the
+  // scripts the page names are read too.
+  const dir = file.includes('/') ? file.slice(0, file.lastIndexOf('/') + 1) : '';
+  const srcs = [...html.matchAll(SCRIPT_SRC)]
+    .map((match) => match[1])
+    .filter((src) => !/^https?:|^\/\//i.test(src))
+    .slice(0, 3);
+  let code = html;
+  for (const src of srcs) {
+    const path = src.startsWith('/') ? src.slice(1) : `${dir}${src.replace(/^\.\//, '')}`;
+    const text = await fetchText(`https://raw.githubusercontent.com/${repo}/HEAD/${path}`);
+    if (text) code += text;
+  }
+  // A canvas in the markup, or one the game creates before it draws.
+  const draws =
+    /<canvas[\s>]/i.test(code) ||
+    /createElement\s*\(\s*["']canvas|getContext\s*\(\s*["']?(2d|webgl)/i.test(code);
+  if (!draws) return null;
+  return { path: file, code, scripts: srcs.length, marked: ENGINE_MARK.test(code) || LOOP_MARK.test(code) };
+}
+
+/** How likely an index.html path is the built game. */
+function buildRank(file) {
+  if (/^(dist|build|out|public)\//i.test(file)) return 0;
+  if (/^docs?\//i.test(file)) return 1;
+  if (!file.includes('/')) return 2;
+  return 3;
+}
+
+const treeCache = new Map();
+
+/** The files of a repository, for a build that is not at a usual path. */
+async function treeOf(repo) {
+  if (treeCache.has(repo)) return treeCache.get(repo);
+  const tree = await api(`/repos/${repo}/git/trees/HEAD?recursive=1`);
+  const entries = (tree?.tree ?? []).filter((entry) => entry.type === 'blob');
+  treeCache.set(repo, entries);
+  return entries;
+}
+
+/**
+ * A jam repository hides its build in a subfolder, and a bundled build can
+ * name only a loader. The tree finds the page, and a script later in the
+ * repository proves the loop when the page itself names a stub.
+ */
+async function repoBuild(row) {
+  if (buildCache.has(row.repo)) return buildCache.get(row.repo);
+  const tried = new Set();
+  let best = null;
+
+  const look = async (file) => {
+    if (tried.has(file)) return null;
+    tried.add(file);
+    const build = await inspectBuild(row.repo, file);
+    if (!build) return null;
+    if (build.marked) best = build;
+    else best ??= build;
+    return build;
+  };
+
+  // The usual paths cost nothing but a raw fetch, so they go first.
+  for (const file of BUILD_PATHS) {
+    const build = await look(file);
+    if (build?.marked) break;
+  }
+
+  // A jam repository hides its build in a subfolder, and a bundled build can
+  // name only a loader. The tree finds the page and the script that loops.
+  if (!best || !best.marked) {
+    const entries = await treeOf(row.repo);
+    const pages = entries
+      .filter((entry) => /(^|\/)index\.html$/i.test(entry.path))
+      .map((entry) => entry.path)
+      .sort((a, b) => buildRank(a) - buildRank(b) || a.length - b.length)
+      .slice(0, 5);
+    for (const page of pages) {
+      const build = await look(page);
+      if (build?.marked) break;
+    }
+    if (best && !best.marked) {
+      const scripts = entries
+        .filter((entry) => /\.(js|mjs|jsx|ts|tsx)$/i.test(entry.path) && (entry.size ?? 0) > 400)
+        .sort((a, b) => (b.size ?? 0) - (a.size ?? 0))
+        .slice(0, 3);
+      for (const script of scripts) {
+        const text = await fetchText(`https://raw.githubusercontent.com/${row.repo}/HEAD/${script.path}`);
+        if (text && (LOOP_MARK.test(text) || ENGINE_MARK.test(text))) {
+          best = { ...best, marked: true };
+          break;
+        }
+      }
+    }
+  }
+
+  const found = best?.marked
+    ? { path: best.path, engine: ENGINE_MARK.test(best.code), scripts: best.scripts, bytes: best.code.length }
+    : null;
+  if (process.env.BULK_DEBUG) {
+    console.log(`build ${row.repo}: ${found ? found.path : 'none'} (tried ${[...tried].join(' ')}; best ${best ? best.path : '-'} ${best?.marked ? 'marked' : 'unmarked'})`);
+  }
+  buildCache.set(row.repo, found);
+  return found;
+}
+
 async function gate() {
   const limit = Number(arg('limit', '0'));
   const concurrency = Number(arg('concurrency', '6'));
@@ -494,6 +806,7 @@ async function gate() {
   const retryValue = arg('retry', '');
   const retry = process.argv.some((value) => value === '--retry' || value.startsWith('--retry='));
   const retryWhy = retryValue || '';
+  const source = arg('source', '');
   const cache = loadCache();
   const known = taken();
   if (flag('reset')) {
@@ -515,6 +828,8 @@ async function gate() {
         (retry && row.gate.status === 'reject' && (!retryWhy || row.gate.why === retryWhy)),
     )
     .filter((row) => !known.repo.has(normUrl(`https://github.com/${row.repo}`)))
+    // --source keeps a batch to the pools it was harvested from.
+    .filter((row) => !source || row.source === source)
     // The most-starred repositories first: they are the ones people play.
     .sort((a, b) => b.stars - a.stars)
     .slice(0, limit || undefined);
@@ -531,7 +846,8 @@ async function gate() {
     };
     try {
       if (row.archived) return reject('archived repository');
-      if (row.size < 20) return reject('repository is nearly empty');
+      // A code-search hit does not carry a size; only a known small size counts.
+      if (row.size > 0 && row.size < 20) return reject('repository is nearly empty');
       const text = `${row.title} ${row.description} ${row.topics.join(' ')}`;
       // A tool name alone is weak evidence: "game-engine" may be a real game.
       // It only counts when the description says nothing about a game either.
@@ -548,6 +864,16 @@ async function gate() {
       // page's own title can name the game. The browser decides after that.
       const weak = !GAME_WORD.test(text) && !gameTopic;
       if (COMMERCIAL.test(text)) return reject('remake of a commercial title');
+      if (/\bremaster(ed)?\b/i.test(text)) return reject('remaster of a commercial title');
+      if (ENGINE_OWNER.test(row.owner)) return reject('engine organisation example');
+      if (EXAMPLE_NAME.test(row.name) && row.source !== 'jam' && row.source !== 'js13k') {
+        return reject('example, sample or template repository');
+      }
+      // The build is the strongest sign that this repository is a game. It is
+      // checked before the licence, because it costs the same and refuses more.
+      const build = await repoBuild(row);
+      if (!build) return reject('no playable build in the repository');
+      row.build = build;
 
       // A licence file has to be there, and it has to be one the catalogue
       // records. GitHub names it in the search result; when it does not, the
@@ -559,13 +885,15 @@ async function gate() {
         licence = LICENCE_ALIAS[stated] ?? stated;
         if (/^(see|unlicensed|none|private)$/i.test(stated)) licence = '';
       }
+      if (!licence || licence === 'NOASSERTION') licence = await licenceFromFiles(row);
       if (!licence || licence === 'NOASSERTION') return reject('no licence file');
       if (!LICENCES.has(licence)) return reject(`licence ${licence}`);
       row.licence = licence;
 
-      // The README is where a small game keeps its play link.
+      // The README is where a small game keeps its play link. A jam archive
+      // knows the play page itself, so that link comes first.
       const raw = await fetchReadme(row.repo);
-      row.links = demoLinks(raw, row).slice(0, 6);
+      row.links = [...new Set([row.playHint, ...demoLinks(raw, row)].filter(Boolean))].slice(0, 6);
       if (!row.description) {
         const first = String(raw)
           .split('\n')
@@ -573,7 +901,10 @@ async function gate() {
           .find((line) => line.length > 40 && !/^(!?\[|http)/.test(line));
         if (first) row.description = first.slice(0, 300);
       }
-      if (row.description.length < 25) return reject('no description to write from');
+      // A jam entry often has one short line and a README; both are enough to
+      // write a description from.
+      const minDescription = row.source === 'jam' || row.source === 'js13k' ? 8 : 25;
+      if (row.description.length < minDescription) return reject('no description to write from');
 
       // The demo has to answer 200 before a browser is spent on it.
       let demo = null;
@@ -587,7 +918,7 @@ async function gate() {
         tried.push(`${url} ${result.why}`);
       }
       if (!demo) return reject(`no demo url answers${tried.length ? ` (${tried[0]})` : ''}`);
-      if (!demo.hasCanvas) return reject('demo page has no canvas or game script');
+      if (!demo.hasCanvas) return reject('demo page has no canvas');
       if (NOT_GAME_CATEGORY.test(demo.title ?? '') || NOT_A_GAME.test(demo.title ?? '')) {
         return reject('play page is not a game');
       }
@@ -644,6 +975,8 @@ async function capture() {
   // spend the whole day on the long tail of the pool.
   const target = Number(arg('target', '0'));
   const workers = Math.min(2, Number(arg('workers', '2')));
+  // --source keeps a batch to the pools it was harvested from.
+  const source = arg('source', '');
   const sharp = (await import('sharp')).default;
   const { chromium } = await import('playwright');
   const cache = loadCache();
@@ -666,6 +999,7 @@ async function capture() {
   }
   const todo = Object.values(cache.repos)
     .filter((row) => row.gate?.status === 'pass' && !row.capture)
+    .filter((row) => !source || row.source === source)
     .filter((row) => !known.repo.has(normUrl(`https://github.com/${row.repo}`)))
     .filter((row) => !known.url.has(normUrl(row.demo)))
     // Stars are a poor guide: the most-starred repository under a game topic

@@ -5,6 +5,57 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.0] - 2026-12-14
+
+A new source for the pipeline, and a stricter gate in front of the browser. The
+catalogue holds **2,153 games**, live at <https://opencodepers.github.io/gamehub/>.
+The release comes with `gamehub-v1.6.0-site.zip` for the built site and
+`gamehub-v1.6.0-catalogue.zip` for the data only.
+
+### Added
+
+- Three new harvest sources beside the GitHub topic and phrase search, and
+  every cached row now records the source it came from:
+  - the **js13kGames organisation**, where each of its 2,662 repositories is a
+    jam entry and the jam hosts the play page;
+  - the **jam topics** `js13k`, `js13kgames`, `ludum-dare`, `ggj`, `game-jam`
+    and `gamedevjs`;
+  - **code search** for an `index.html` under `dist/` that holds a canvas or a
+    loop.
+- `harvest --source=org|jam|build|all`, and `gate` and `capture` take the same
+  flag, so a batch stays inside the pool it came from.
+- 66 games, all js13kGames entries from the organisation archive, each with a
+  picture of its play field, a description of ten to twenty words, a genre,
+  tags, an SPDX licence and its source. All 66 allow framing, so each plays
+  inside GameHub.
+
+### Changed
+
+- The gate is now strict, and it runs before any browser opens. A repository
+  must hold a real build: an `index.html` at the root, in `dist/`, `build/`,
+  `docs/` or a subfolder the tree finds, with a canvas and a game engine or a
+  loop in the page or its scripts. The demo page must answer 200 and hold a
+  canvas element, not just a script that loads an engine. Engine
+  organisations, engine examples, templates, portfolios, remakes and remasters
+  are refused by name.
+- The 30,370 rows that the 1.5.0 search had cached were not sent to a browser
+  again. The new gate reads them as before: they are a pool of engines and
+  demos, and a stricter gate cannot turn them into games.
+
+### Notes
+
+- The batch target was 300 new games. It added 66. Of 3,248 new candidates,
+  288 passed the gate (283 from the js13kGames archive, 5 from the jam topics,
+  none from code search). The browser kept 92 pictures. 68 showed a real game
+  on review; two were refused for a duplicate title, and the rest showed a
+  title screen, a blank canvas or a page that is not a game.
+- Most repositories under the jam topics hold source only, with no build to
+  open, so the new gate refuses them. The code search hits were mostly
+  documentation sites with a canvas. The js13kGames archive is the source that
+  works: every entry there is a game, and 581 of its repositories were already
+  in the catalogue.
+- The picture pass was not reopened: 561 cards still show a designed cover.
+
 ## [1.5.0] - 2026-12-14
 
 A new machine for growing the catalogue, and the first batch it found. The

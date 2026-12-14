@@ -8,8 +8,8 @@ off.
 
 ```bash
 export github=<your GitHub token>                        # never printed, never written
-node tools/ingest/bulk.mjs harvest --pages=3             # GitHub -> out/bulk-candidates.json
-node tools/ingest/bulk.mjs gate --limit=6000             # licence, demo URL, is it a game
+node tools/ingest/bulk.mjs harvest --source=all          # every source -> out/bulk-candidates.json
+node tools/ingest/bulk.mjs gate --limit=6000             # build, licence, demo URL, is it a game
 node tools/ingest/bulk.mjs capture --limit=1100          # browser: plays? picture? -> shots
 node tools/ingest/bulk.mjs add --target=400              # -> data/*.json
 node tools/ingest/bulk.mjs report                        # what the cache holds
@@ -18,19 +18,26 @@ node tools/ingest/bulk.mjs all --target=400               # all four, in order
 
 | Step | What it does | Writes |
 | --- | --- | --- |
-| `harvest` | Asks the GitHub search API for repositories under 114 topics (`html5-game`, `canvas-game`, `phaser`, `pixi`, `kaboom`, `threejs`, `babylonjs`, `godot`, `love2d`, `gdevelop`, `construct`, …) and 79 keyword phrases, three pages of 100 each. It pages, waits for the search window when the rate limit is spent, and records repo, stars, last push, licence, homepage, topics and description. | `out/bulk-candidates.json`, the cache |
-| `gate` | No browser. Rejects engines, tools, tutorials, asset packs, archived and empty repositories, and remakes of commercial titles. It requires a licence file with an SPDX id the catalogue records, reads the README for a demo or Pages link, and keeps the candidate only when that link answers 200 as HTML and holds a canvas or a game script. | the cache, with the demo URL and the `embed` answer |
+| `harvest` | Four sources, one cache, and every row records the source it came from. `search` asks the repository search API under 114 topics and 79 keyword phrases. `org` lists the js13kGames organisation, where each repository is a jam entry, and adds the jam's own play page. `jam` asks the jam topics `js13k`, `js13kgames`, `ludum-dare`, `ggj`, `game-jam` and `gamedevjs`. `build` uses the code search API for an `index.html` under `dist/` with a canvas or a loop. `--source=all` runs every source. | `out/bulk-candidates.json`, the cache |
+| `gate` | No browser. It first asks for a real build: an `index.html` at the root, in `dist/`, `build/`, `docs/` or a subfolder the tree finds, with a canvas and a game engine or a game loop in the page or its scripts. It rejects engines, the engine's own examples, templates, tools, tutorials, asset packs, portfolios, archived and empty repositories, and remakes or remasters of commercial titles. Then it requires a licence file with an SPDX id the catalogue records, reads the README for a demo or Pages link, and keeps the candidate only when that link answers 200 as HTML and holds a canvas element. | the cache, with the demo URL, the `embed` answer and the build path |
 | `capture` | One Chromium, at most two pages at a time, one page per game, closed the moment it is done. It clicks past a consent wall and a start control, presses Enter, Space and an arrow key, then takes two frames. It keeps the game only when a canvas of at least 320 by 240 is on the page, the frame is neither blank nor flat, and the frame changed after the input. The kept frame becomes `public/shots/<slug>.webp`, 880 by 495, quality 84. | the cache, the WebP files |
 | `add` | Writes the survivors into `data/games.json` (description of ten to twenty words from the repository, genre, tags, licence, repo link), one `ok` row into `data/screens.json` and one `allowed` or `blocked` row into `data/frames.json`. It refuses a duplicate slug, title, play URL or repository. | `data/`, `out/bulk-added.json` |
 
 Every answer is kept in `out/bulk-cache.json`, keyed by repository, so a later
 run only checks what is new. `report` prints what the cache holds.
 
+The 1.5.0 search pool is mined out: 30,370 repositories there gave 21 real
+games, because the pool is mostly engines and demos. The 1.6.0 sources start
+where the games are. The js13kGames organisation alone holds more than 2,600
+entries, and a jam entry is a game by definition.
+
 ## Run the next batch
 
-1. `node tools/ingest/bulk.mjs harvest --pages=3` — add more pages or more
-   queries in `TOPICS` and `KEYWORDS` when the pool runs thin.
-2. `node tools/ingest/bulk.mjs gate --limit=6000`
+1. `node tools/ingest/bulk.mjs harvest --source=all --pages=3` — add more pages
+   or more queries in `TOPICS`, `KEYWORDS`, `JAM_TOPICS` and `BUILD_QUERIES`
+   when a pool runs thin. Use `--source=org`, `jam` or `build` for one pool.
+2. `node tools/ingest/bulk.mjs gate --source=js13k --limit=6000` — `--source`
+   keeps the gate and the capture to the pool that was just harvested.
 3. `node tools/ingest/bulk.mjs capture --limit=1100` — add
    `--workers=1` on a small machine. Two is the maximum by design.
 4. `node tools/ingest/bulk.mjs add --target=400 --dry` to read the entries
