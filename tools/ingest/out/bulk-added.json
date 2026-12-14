@@ -1,32 +1,9 @@
 [
  {
-  "slug": "mouline-the-rouge",
-  "title": "Mouline the Rouge",
-  "pitch": "Mouline wanted to be the most powerful rogue, but she might have. Mouline the Rouge is free to play in the browser on itch.io, by neopolis.",
-  "description": "Mouline wanted to be the most powerful rogue, but she might have. game by neopolis on itch.io, free to play.",
-  "genre": "RPG",
-  "tags": [
-   "itch.io",
-   "free",
-   "browser",
-   "rpg"
-  ],
-  "repo": "https://neopolis.itch.io/mouline-the-rouge",
-  "licence": "free",
-  "playUrl": "https://neopolis.itch.io/mouline-the-rouge",
-  "embed": true,
-  "thumbnail": "shots/mouline-the-rouge.webp",
-  "year": 2026,
-  "players": "single",
-  "added": "2026-12-14",
-  "author": "neopolis",
-  "outsite": true
- },
- {
-  "slug": "tricky-keys",
-  "title": "Tricky Keys",
-  "pitch": "Note: The above web build of the game has received minor updates. Tricky Keys is free to play in the browser on itch.io, by sarn.",
-  "description": "Note: The above web build of the game has received minor updates. game by sarn on itch.io, free to play.",
+  "slug": "cherry-rescue",
+  "title": "Cherry Rescue!",
+  "pitch": "CONTROLS: Z / J = A button (Talk to people) X /. Cherry Rescue! is free to play in the browser on itch.io, by GrafxKid.",
+  "description": "CONTROLS: Z / J = A button (Talk to people) X /. game by GrafxKid on itch.io, free to play.",
   "genre": "Action",
   "tags": [
    "itch.io",
@@ -34,15 +11,107 @@
    "browser",
    "action"
   ],
-  "repo": "https://saturnyoshi.itch.io/tricky-keys",
+  "repo": "https://grafxkid.itch.io/cherry-rescue",
   "licence": "free",
-  "playUrl": "https://saturnyoshi.itch.io/tricky-keys",
+  "playUrl": "https://grafxkid.itch.io/cherry-rescue",
   "embed": true,
-  "thumbnail": "shots/tricky-keys.webp",
+  "thumbnail": "shots/cherry-rescue.webp",
   "year": 2026,
   "players": "single",
   "added": "2026-12-14",
-  "author": "sarn",
+  "author": "GrafxKid",
+  "outsite": true
+ },
+ {
+  "slug": "wonderflower",
+  "title": "Wonderflower",
+  "pitch": "The last flower has just wilted, and now the city is devoid. Wonderflower is free to play in the browser on itch.io, by squiggythings.",
+  "description": "The last flower has just wilted, and now the city is devoid. game by squiggythings on itch.io, free to play.",
+  "genre": "Action",
+  "tags": [
+   "itch.io",
+   "free",
+   "browser",
+   "action"
+  ],
+  "repo": "https://squiggythings.itch.io/wonderflower",
+  "licence": "free",
+  "playUrl": "https://squiggythings.itch.io/wonderflower",
+  "embed": true,
+  "thumbnail": "shots/wonderflower.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14",
+  "author": "squiggythings",
+  "outsite": true
+ },
+ {
+  "slug": "fry-you-fool",
+  "title": "Fry, You Fool!",
+  "pitch": "Stack food pieces to escape the boiling oil, and go as high. Fry, You Fool! is free to play in the browser on itch.io, by Geegaz.",
+  "description": "Stack food pieces to escape the boiling oil, and go as high. game by Geegaz on itch.io, free to play.",
+  "genre": "Action",
+  "tags": [
+   "itch.io",
+   "free",
+   "browser",
+   "action"
+  ],
+  "repo": "https://geegaz.itch.io/fry-you-fool",
+  "licence": "free",
+  "playUrl": "https://geegaz.itch.io/fry-you-fool",
+  "embed": true,
+  "thumbnail": "shots/fry-you-fool.webp",
+  "year": 2026,
+  "players": "both",
+  "added": "2026-12-14",
+  "author": "Geegaz",
+  "outsite": true
+ },
+ {
+  "slug": "knucklehead",
+  "title": "Knucklehead",
+  "pitch": "Knucklehead is fast-paced platformer made during a no communication pass the game. Knucklehead is free to play in the browser on itch.io, by inboundshovel.",
+  "description": "Knucklehead is fast-paced platformer made during a no communication pass the game. game by inboundshovel on itch.io, free to play.",
+  "genre": "Platformer",
+  "tags": [
+   "itch.io",
+   "free",
+   "browser",
+   "platformer"
+  ],
+  "repo": "https://inboundshovel.itch.io/knucklehead",
+  "licence": "free",
+  "playUrl": "https://inboundshovel.itch.io/knucklehead",
+  "embed": true,
+  "thumbnail": "shots/knucklehead.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14",
+  "author": "inboundshovel",
+  "outsite": true
+ },
+ {
+  "slug": "paused",
+  "title": "PAUSED",
+  "pitch": "What do ducks have to do with rabbits? Exactly, adventure and. PAUSED is free to play in the browser on itch.io, by Hamdy Elzanqali.",
+  "description": "What do ducks have to do with rabbits? Exactly, adventure and. game by Hamdy Elzanqali on itch.io, free to play.",
+  "genre": "Action",
+  "tags": [
+   "itch.io",
+   "free",
+   "browser",
+   "action"
+  ],
+  "repo": "https://cyfo.itch.io/paused",
+  "licence": "free",
+  "playUrl": "https://cyfo.itch.io/paused",
+  "embed": true,
+  "thumbnail": "shots/paused.webp",
+  "year": 2023,
+  "players": "single",
+  "added": "2026-12-14",
+  "author": "Hamdy Elzanqali",
   "outsite": true
  }
 ]

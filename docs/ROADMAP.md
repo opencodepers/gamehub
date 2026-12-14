@@ -42,6 +42,14 @@ Six frames a game, scored and written to the capture file. A copy of a
 commercial game and a page that links a shop are refused by rule. 15 copies and
 1 shop front never reached the browser.
 
+## Tried and failed: reading the page and the centre (1.15.0)
+
+Two signals were added: a start control on the page, and motion in the middle
+against motion at the edges. The start check fired 0 times in 28 pages, because
+the games draw their start prompt on the canvas inside an itch.io iframe.
+Centre motion does not separate a menu with an animated middle from a game.
+The hit rate fell from 9 of 29 to 5 of 28.
+
 ## Next: the scorer still keeps menus
 
 On a sample of 29 picks, 9 showed the game running. A menu with an animated

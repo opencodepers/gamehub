@@ -5,7 +5,7 @@ The table lists each game with the licence recorded in `data/games.json` and its
 A game from itch.io is credited to the author named on its page, and itch.io hosts it and serves the build.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2325.
+Games: 2330.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -428,6 +428,7 @@ Games: 2325.
 | Character Simulator | GPL-3.0-only | [Steve245270533/character-simulator](https://github.com/Steve245270533/character-simulator) |
 | Checkers | Unlicense | [jesuslovestyler/Checkers](https://github.com/jesuslovestyler/Checkers) |
 | Checkmate | MIT | [ryancat/checkmate](https://github.com/ryancat/checkmate) |
+| Cherry Rescue! | free | [GrafxKid on itch.io](https://grafxkid.itch.io/cherry-rescue) |
 | Chess | Unlicense | [jesuslovestyler/Chess](https://github.com/jesuslovestyler/Chess) |
 | Chess Royale | MIT | [Nikhil-creat/chess-royale](https://github.com/Nikhil-creat/chess-royale) |
 | ChessPursuit | MIT | [Saturnyn/ChessPursuit](https://github.com/Saturnyn/ChessPursuit) |
@@ -835,6 +836,7 @@ Games: 2325.
 | Frozen Bubble Sdl3 | GPL-2.0-only | [dchau360/frozen-bubble-sdl3](https://github.com/dchau360/frozen-bubble-sdl3) |
 | Fruit Hopper | Unlicense | [jesuslovestyler/Fruit-hopper](https://github.com/jesuslovestyler/Fruit-hopper) |
 | Fruit Invaders | Unlicense | [jesuslovestyler/Fruit-invaders](https://github.com/jesuslovestyler/Fruit-invaders) |
+| Fry, You Fool! | free | [Geegaz on itch.io](https://geegaz.itch.io/fry-you-fool) |
 | Fryzen | MIT | [flasherxgapple/fryzen](https://github.com/flasherxgapple/fryzen) |
 | FS Hockey League | Unlicense | [Thorium/FsHockey](https://github.com/Thorium/FsHockey) |
 | FsLemming | Unlicense | [Thorium/FsLemming](https://github.com/Thorium/FsLemming) |
@@ -1095,6 +1097,7 @@ Games: 2325.
 | Knight | MIT | [js13kGames/knight](https://github.com/js13kGames/knight) |
 | Knights of Acre | MIT | [js13kGames/knights-of-acre](https://github.com/js13kGames/knights-of-acre) |
 | Knights Quest | MIT | [zjlabs/js13kgames2020-submission](https://github.com/zjlabs/js13kgames2020-submission) |
+| Knucklehead | free | [inboundshovel on itch.io](https://inboundshovel.itch.io/knucklehead) |
 | Konterball | MIT | [madebywild/konterball](https://github.com/madebywild/konterball) |
 | Krida | MIT | [shubhattin/krida](https://github.com/shubhattin/krida) |
 | Kristal Quest | MIT | [samme/kristal-quest](https://github.com/samme/kristal-quest) |
@@ -1460,6 +1463,7 @@ Games: 2325.
 | Path Of Summoner | CC0-1.0 | [pedryx/path-of-summoner](https://github.com/pedryx/path-of-summoner) |
 | Pathfinding Race | MIT | [vik-ma/pathfinding-race](https://github.com/vik-ma/pathfinding-race) |
 | Patrick's Hyperbox | MIT | [kevinychen/patricks-hyperbox](https://github.com/kevinychen/patricks-hyperbox) |
+| PAUSED | free | [Hamdy Elzanqali on itch.io](https://cyfo.itch.io/paused) |
 | Pawfect Stack | Apache-2.0 | [adrien-gueret/pawfect-stack](https://github.com/adrien-gueret/pawfect-stack) |
 | Pawfect Stack Oracle OF Chaos | Apache-2.0 | [js13kGames/pawfect-stack-oracle-of-chaos](https://github.com/js13kGames/pawfect-stack-oracle-of-chaos) |
 | Pawfect Stack Oracle OF Order | Apache-2.0 | [js13kGames/pawfect-stack-oracle-of-order](https://github.com/js13kGames/pawfect-stack-oracle-of-order) |
@@ -2287,6 +2291,7 @@ Games: 2325.
 | Wolf And Sheep | MIT | [js13kGames/wolf-and-sheep](https://github.com/js13kGames/wolf-and-sheep) |
 | Wolfenstein 3D | GPL-2.0-only | [midzer/wolf4sdl](https://github.com/midzer/wolf4sdl) |
 | wonder-wanderer-3 | AGPL-3.0-only | [js13kGames/wonder-wanderer-3](https://github.com/js13kGames/wonder-wanderer-3) |
+| Wonderflower | free | [squiggythings on itch.io](https://squiggythings.itch.io/wonderflower) |
 | Wonderfulness Is Mandatory | MIT | [js13kGames/wonderfulness-is-mandatory](https://github.com/js13kGames/wonderfulness-is-mandatory) |
 | Woom | GPL-2.0-only | [js13kGames/woom](https://github.com/js13kGames/woom) |
 | wor | MIT | [zacharymarshal/wor](https://github.com/zacharymarshal/wor) |

@@ -5,6 +5,45 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.15.0] - 2026-12-14
+
+**Two more signals for the frame picker, and an honest result: they do not
+raise the hit rate.** The catalogue holds **2,330 games**, live at
+<https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.15.0-site.zip` and `gamehub-v1.15.0-catalogue.zip`.
+
+### Added
+
+- **A start-control check.** At the 12 and 18 second frames the capture reads
+  the open page (and every frame in it) for a visible button or link whose text
+  is Start, Play, Begin and the like, and for a painted panel or dialog over
+  most of the play field. A frame with one loses 4 points; a page that still
+  shows one at both 12 and 18 seconds is refused.
+- **Centre-only motion.** Every frame now records how much its middle changed
+  since the frame before and how much its border changed. Middle motion adds up
+  to 4.5 points, border motion subtracts up to 1 point, and a frame whose border
+  moves three times faster than its middle loses 2.5 more.
+- 5 games: 3 platformers and 2 action games.
+
+### Notes
+
+- Per source: **5 from itch.io**, 0 from the Internet Archive, 0 from the
+  sliced GitHub search, 0 from the js13kGames archive, 0 from the jam topics, 0
+  from the code search.
+- **The hit rate went down, not up.** Of 29 picked pictures in 1.14.0, 9 showed
+  the game running. The same 21 pages, captured again with the new rule, gave
+  14 picks and **1** showed the game running. A fresh run of 14 picks gave 4.
+  That is **5 of 28 against 9 of 29**.
+- The reason is in the data: the start-control check fired **0 times in 28
+  pages**. The games run inside an itch.io iframe and draw their start prompt on
+  the canvas, so there is no button for the page to find. Menus also animate
+  their own middle, so centre motion scores them like gameplay.
+- The walk was rate limited once (429 after 6 games) with a 12 second gap, then
+  ran clean with a 15 second gap for 44 games.
+- The copy and shop blocklist refused **1** more page, a fan game, before the
+  browser.
+- 25 candidates are gated and waiting for the next capture run.
+
 ## [1.14.0] - 2026-12-14
 
 **The picture is chosen by a rule now, not by an eye.** The catalogue holds

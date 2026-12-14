@@ -86,6 +86,35 @@ export function metrics(raw, prevRaw, firstRaw) {
     changed = sum / (W * H) / 255;
   }
 
+  // Motion in the middle of the picture against motion at its edges, frame to
+  // frame. A running game moves in the middle; a menu animates its borders.
+  let centreStep = 0;
+  let edgeStep = 0;
+  if (prevRaw) {
+    let centreSum = 0;
+    let centreCount = 0;
+    let edgeSum = 0;
+    let edgeCount = 0;
+    for (let y = 0; y < H; y += 1) {
+      for (let x = 0; x < W; x += 1) {
+        const i = y * W + x;
+        const p = i * 3;
+        const g = 0.299 * prevRaw[p] + 0.587 * prevRaw[p + 1] + 0.114 * prevRaw[p + 2];
+        const d = Math.abs(grey[i] - g);
+        const middle = x > W * 0.2 && x < W * 0.8 && y > H * 0.2 && y < H * 0.8;
+        if (middle) {
+          centreSum += d;
+          centreCount += 1;
+        } else {
+          edgeSum += d;
+          edgeCount += 1;
+        }
+      }
+    }
+    centreStep = centreSum / centreCount / 255;
+    edgeStep = edgeSum / edgeCount / 255;
+  }
+
   // How much the middle of the picture changed since the first frame. A title
   // card or a menu keeps its middle still while its edges may animate.
   let centreChanged = 0;
@@ -111,6 +140,8 @@ export function metrics(raw, prevRaw, firstRaw) {
   return {
     motion: changed,
     centreChanged,
+    centreStep,
+    edgeStep,
     colours: colours.size,
     centre: stdev(centre),
     centreMean: mean(centre),
@@ -135,6 +166,10 @@ export function reasons(m) {
   if (m.colours < 20 && m.flatShare > 0.45 && m.topBand > 0.2 && m.centre < 30) why.push('small text on a plain background (menu or level select)');
   if (m.motion < 0.002) why.push('nothing moved');
   if (m.centreChanged != null && m.centreChanged < 0.004) why.push('middle never changed (title card)');
+  if (m.centreStep != null && m.edgeStep != null && m.edgeStep > 0.004 && m.centreStep < m.edgeStep / 3) {
+    why.push('only the edges moved (menu or title over a background)');
+  }
+  if (m.startUi) why.push('a start control is still on screen');
   return why;
 }
 
@@ -160,6 +195,14 @@ export function score(m) {
     points += Math.min(m.centreChanged, 0.08) * 26; // the game changed its own picture
     if (m.centreChanged < 0.004) points -= 3;
   }
+  // The middle matters more than the border: a menu with a moving background
+  // scores like a game on edge motion alone.
+  if (m.centreStep != null && m.edgeStep != null) {
+    points += Math.min(m.centreStep, 0.1) * 45;
+    points -= Math.min(m.edgeStep, 0.1) * 10;
+    if (m.edgeStep > 0.004 && m.centreStep < m.edgeStep / 3) points -= 2.5;
+  }
+  if (m.startUi) points -= 4;
   if (m.centreMean < 8 || m.centreMean > 248) points -= 3;
   return Number(points.toFixed(2));
 }

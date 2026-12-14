@@ -27,6 +27,84 @@ import path from 'node:path';
 import { metrics as frameMetrics, pick as pickFrame, FRAME_SHAPE } from './frame-score.mjs';
 import { blockWhy } from './blocklist.mjs';
 
+/**
+ * The words a start button uses. A page that still shows one eighteen seconds
+ * after the click has not started the game, whatever its picture looks like.
+ */
+const START_TEXT = /^(start|start game|new game|new|play|play now|click to play|tap to start|tap to play|press start|begin|enter|continue|play!)$/i;
+
+/**
+ * Read the page, not the picture: a visible start control, and a panel or
+ * dialog covering most of the play field. Runs in the page already open.
+ */
+async function startControls(page, box) {
+  const empty = { controls: [], overlay: false };
+  const read = async (target) => {
+    try {
+      return await target.evaluate(
+      ({ source, box }) => {
+        const re = new RegExp(source, 'i');
+        const shown = (el) => {
+          const r = el.getBoundingClientRect();
+          const style = getComputedStyle(el);
+          return (
+            r.width > 8 &&
+            r.height > 8 &&
+            style.visibility !== 'hidden' &&
+            style.display !== 'none' &&
+            Number(style.opacity) > 0.1 &&
+            r.bottom > 0 &&
+            r.top < innerHeight
+          );
+        };
+        const controls = [];
+        for (const el of document.querySelectorAll(
+          'button, a, [role="button"], input[type="button"], input[type="submit"]',
+        )) {
+          const label = (el.innerText || el.value || el.getAttribute('aria-label') || '')
+            .trim()
+            .replace(/\s+/g, ' ');
+          if (!label || label.length > 40) continue;
+          if (!re.test(label)) continue;
+          if (!shown(el)) continue;
+          controls.push(label);
+        }
+        // A painted panel or dialog over most of the play field is a menu too.
+        let overlay = false;
+        for (const el of document.querySelectorAll('div, section, dialog, [role="dialog"]')) {
+          const style = getComputedStyle(el);
+          if (style.position !== 'fixed' && style.position !== 'absolute' && el.tagName !== 'DIALOG') {
+            continue;
+          }
+          if (!shown(el)) continue;
+          const r = el.getBoundingClientRect();
+          if (r.width * r.height < box.width * box.height * 0.6) continue;
+          if (!(el.innerText || '').trim()) continue;
+          const background = style.backgroundColor || '';
+          if (!background || background === 'rgba(0, 0, 0, 0)' || background === 'transparent') continue;
+          if (Number(style.opacity) <= 0.5) continue;
+          overlay = true;
+          break;
+        }
+        return { controls: [...new Set(controls)].slice(0, 6), overlay };
+      },
+      { source: START_TEXT.source, box },
+    );
+    } catch {
+      return empty;
+    }
+  };
+  // The game usually runs in an iframe: read every frame, because that is
+  // where its own buttons live.
+  const seen = { controls: [], overlay: false };
+  for (const frame of page.frames()) {
+    const result = await read(frame);
+    seen.controls.push(...result.controls);
+    seen.overlay = seen.overlay || result.overlay;
+  }
+  return { controls: [...new Set(seen.controls)].slice(0, 6), overlay: seen.overlay };
+}
+
 // When the six frames are taken, in milliseconds after the game starts.
 const FRAME_AT = [0, 1500, 3500, 7000, 12000, 18000];
 // A picture below this score is a logo, a menu or a loading screen.
@@ -1339,7 +1417,16 @@ async function capture() {
               .removeAlpha()
               .raw()
               .toBuffer({ resolveWithObject: true });
-            frames.push({ at, png, metrics: frameMetrics(data, previous, first) });
+            const metrics = frameMetrics(data, previous, first);
+            // From twelve seconds on, the page is asked whether a start
+            // control is still there. One browser, one page, no reload.
+            if (at >= 12000) {
+              const ui = await startControls(page, canvasBox);
+              metrics.startUi = ui.controls.length > 0 || ui.overlay;
+              frames.push({ at, png, metrics, startControls: ui.controls, overlay: ui.overlay });
+            } else {
+              frames.push({ at, png, metrics });
+            }
             if (!first) first = data;
             previous = data;
             if (capped) break;
@@ -1354,10 +1441,21 @@ async function capture() {
             score: frame.score,
             colours: frame.metrics.colours,
             motion: Number(frame.metrics.motion.toFixed(4)),
+            centreStep: Number((frame.metrics.centreStep ?? 0).toFixed(4)),
+            edgeStep: Number((frame.metrics.edgeStep ?? 0).toFixed(4)),
+            startUi: frame.metrics.startUi ?? null,
+            controls: frame.startControls ?? undefined,
             why: frame.why,
           }));
           if (best.metrics.centreMean < 8 || best.metrics.centreMean > 248) {
             remember(row, 'reject', 'every frame is blank', { frames: brief });
+            continue;
+          }
+          // A start button at both twelve and eighteen seconds means the game
+          // never began, even if its title screen has moving parts.
+          const late = frames.filter((frame) => frame.at >= 12000);
+          if (late.length >= 2 && late.every((frame) => frame.metrics.startUi === true)) {
+            remember(row, 'reject', 'a start control was still on screen at 18s', { frames: brief });
             continue;
           }
           if (best.metrics.motion < 0.0025) {
