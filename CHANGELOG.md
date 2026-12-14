@@ -5,6 +5,43 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.0] - 2026-12-14
+
+A gate that runs for hours without losing its place, and 22 more games. The
+catalogue holds **2,207 games**, live at <https://opencodepers.github.io/gamehub/>.
+The release comes with `gamehub-v1.8.0-site.zip` for the built site and
+`gamehub-v1.8.0-catalogue.zip` for the data only.
+
+### Added
+
+- A resumable gate. `tools/ingest/out/gate-progress.json` records every
+  repository and its answer, and is written after each batch of 200. A later
+  run skips what it holds: on this batch it skipped 8,914 rows that were already
+  checked.
+- A rate-limit wait. Before each batch the gate reads `GET /rate_limit`; when
+  fewer than 100 calls are left it sleeps until the reset, counts the wait and
+  carries on. Nothing is dropped on a 403. This batch needed **0 waits** because
+  the cheap test kept the gate inside the window.
+- A cheap gate first. A repository is judged from its own description, topics,
+  size and a build at the root, `dist/` or `docs/` before any API call; the
+  repository tree is fetched only when those words say it may be a game. The
+  whole 8,914-row pool was checked in one turn, where 1.7.0 managed 156 rows.
+- `--minutes` on the gate as well as on the capture, so each turn stops cleanly.
+- 22 games, each with a picture of its play field, a description of ten to
+  twenty words, a genre, tags, an SPDX licence and its source. All 22 play
+  inside GameHub.
+
+### Notes
+
+- This batch added **22** games from the sliced search pool. The gate passed 346
+  of 8,914 rows; the browser kept 226 pictures; the eyes kept 22. The rest
+  showed a title card, a blank canvas, a loading card or a UI mock.
+- Per source: 22 from the sliced GitHub search, 0 from the js13kGames archive,
+  0 from the jam topics, 0 from the code search.
+- The 1,079 rows that already passed the gate are still waiting for the browser,
+  at about 10 to 15 pages a minute. The picture pass was not reopened: 561
+  cards still show a designed cover.
+
 ## [1.7.0] - 2026-12-14
 
 A harvest that no longer stops at a thousand rows, and a capture that survives a

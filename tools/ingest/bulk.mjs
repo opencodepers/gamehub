@@ -86,9 +86,13 @@ let coreRemaining = 5000;
 async function api(url, { search = false } = {}) {
   for (let attempt = 0; attempt < 3; attempt += 1) {
     if (search && searchRemaining < 2) await waitForReset(searchReset);
-    // A spent core window is not worth an hour of waiting: the raw host holds
-    // the README and the licence file, and the search result holds both facts.
-    if (!search && coreRemaining < 5) return null;
+    // A spent core window is waited out, not a reason to answer null: a null
+    // is indistinguishable from "no such repository" to the caller.
+    if (!search && coreRemaining < 5) {
+      console.log('core rate limit reached, waiting 60s');
+      await sleep(60000);
+      continue;
+    }
     const res = await fetch(`${API}${url}`, {
       headers: {
         authorization: `Bearer ${TOKEN}`,
@@ -771,7 +775,10 @@ async function treeOf(repo) {
  * name only a loader. The tree finds the page, and a script later in the
  * repository proves the loop when the page itself names a stub.
  */
-async function repoBuild(row) {
+/** The three paths that hold a build most often. A cheap pass tries these. */
+const QUICK_PATHS = ['index.html', 'dist/index.html', 'docs/index.html'];
+
+async function repoBuild(row, deep = true) {
   if (buildCache.has(row.repo)) return buildCache.get(row.repo);
   const tried = new Set();
   let best = null;
@@ -787,14 +794,15 @@ async function repoBuild(row) {
   };
 
   // The usual paths cost nothing but a raw fetch, so they go first.
-  for (const file of BUILD_PATHS) {
+  for (const file of deep ? BUILD_PATHS : QUICK_PATHS) {
     const build = await look(file);
     if (build?.marked) break;
   }
 
   // A jam repository hides its build in a subfolder, and a bundled build can
-  // name only a loader. The tree finds the page and the script that loops.
-  if (!best || !best.marked) {
+  // name only a loader. The tree finds the page and the script that loops. It
+  // costs an API call, so a repository with no game in its own words skips it.
+  if (deep && (!best || !best.marked)) {
     const entries = await treeOf(row.repo);
     const pages = entries
       .filter((entry) => /(^|\/)index\.html$/i.test(entry.path))
@@ -830,9 +838,30 @@ async function repoBuild(row) {
   return found;
 }
 
+/** The core rate limit, or null when the call fails. */
+async function coreRate() {
+  try {
+    const res = await fetch(`${API}/rate_limit`, {
+      headers: { authorization: `Bearer ${TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': UA },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) return null;
+    const body = await res.json();
+    return body.resources?.core ?? null;
+  } catch {
+    return null;
+  }
+}
+
 async function gate() {
   const limit = Number(arg('limit', '0'));
   const concurrency = Number(arg('concurrency', '6'));
+  // One batch writes its answers before the next one starts, so a stop costs
+  // one batch of work at most.
+  const batchSize = Number(arg('batch', '200'));
+  // --minutes stops the run cleanly between batches.
+  const minutes = Number(arg('minutes', '0'));
+  const deadline = minutes ? Date.now() + minutes * 60000 : 0;
   // --retry rechecks every refusal; --retry="no game described" only one kind.
   const retryValue = arg('retry', '');
   const retry = process.argv.some((value) => value === '--retry' || value.startsWith('--retry='));
@@ -840,6 +869,35 @@ async function gate() {
   const source = arg('source', '');
   const cache = loadCache();
   const known = taken();
+
+  // Every answer is written here at once, so a later run skips it even when
+  // the cache write did not happen yet.
+  const PROGRESS_FILE = path.join(OUT, 'gate-progress.json');
+  const progress = { updated: null, batches: 0, waits: 0, rows: {} };
+  try {
+    Object.assign(progress, JSON.parse(fs.readFileSync(PROGRESS_FILE, 'utf8')));
+  } catch {
+    /* the first run has no progress file */
+  }
+  if (!progress.rows) progress.rows = {};
+  const writeProgress = () => {
+    progress.updated = new Date().toISOString();
+    fs.writeFileSync(PROGRESS_FILE, `${JSON.stringify(progress, null, 1)}\n`);
+  };
+  // A spent window is waited out, never a reason to drop a row.
+  const waitForRate = async () => {
+    const core = await coreRate();
+    if (!core) return;
+    coreRemaining = core.remaining;
+    if (core.remaining >= 100) return;
+    const waitMs = Math.max(5000, core.reset * 1000 - Date.now() + 2000);
+    console.log(`rate limit low (${core.remaining} calls left): waiting ${Math.round(waitMs / 1000)}s`);
+    progress.waits += 1;
+    writeProgress();
+    await sleep(waitMs);
+    const after = await coreRate();
+    if (after) coreRemaining = after.remaining;
+  };
   if (flag('reset')) {
     // A rule change makes every old answer worth a second look, except for the
     // repositories the catalogue already holds.
@@ -859,6 +917,8 @@ async function gate() {
         (retry && row.gate.status === 'reject' && (!retryWhy || row.gate.why === retryWhy)),
     )
     .filter((row) => !known.repo.has(normUrl(`https://github.com/${row.repo}`)))
+    // A row the progress file already holds is done, whatever the cache says.
+    .filter((row) => retry || !progress.rows[row.repo])
     // --source keeps a batch to the pools it was harvested from.
     .filter((row) => !source || row.source === source)
     // The most-starred repositories first: they are the ones people play.
@@ -870,10 +930,11 @@ async function gate() {
   let passed = 0;
   const reasons = new Map();
 
-  await mapLimit(todo, concurrency, async (row) => {
+  const worker = async (row) => {
     const reject = (why) => {
       row.gate = { status: 'reject', why, at: new Date().toISOString() };
       reasons.set(why, (reasons.get(why) ?? 0) + 1);
+      progress.rows[row.repo] = { repo: row.repo, status: 'reject', why, at: row.gate.at };
     };
     try {
       if (row.archived) return reject('archived repository');
@@ -902,8 +963,8 @@ async function gate() {
       }
       // The build is the strongest sign that this repository is a game. It is
       // checked before the licence, because it costs the same and refuses more.
-      const build = await repoBuild(row);
-      if (!build) return reject('no playable build in the repository');
+      const build = await repoBuild(row, !weak);
+      if (!build) return reject(weak ? 'no game in the repository\'s own words, no build' : 'no playable build in the repository');
       row.build = build;
 
       // A licence file has to be there, and it has to be one the catalogue
@@ -961,6 +1022,13 @@ async function gate() {
       }
       row.demo = demo.url;
       row.gate = { status: 'pass', why: 'licence, demo 200, game', embed: demo.embed, style: demo.title.slice(0, 80), at: new Date().toISOString() };
+      progress.rows[row.repo] = {
+        repo: row.repo,
+        status: 'pass',
+        why: row.gate.why,
+        demo: row.demo,
+        at: row.gate.at,
+      };
       passed += 1;
     } catch (error) {
       reject(`gate error ${String(error?.message ?? error).slice(0, 40)}`);
@@ -972,11 +1040,27 @@ async function gate() {
         console.log(`gate ${done}/${todo.length}, passed ${passed}`);
       }
     }
-  });
+  };
+
+  for (let start = 0; start < todo.length; start += batchSize) {
+    if (deadline && Date.now() > deadline) {
+      console.log(`gate: wall clock reached after ${done} rows; the next turn continues`);
+      break;
+    }
+    await waitForRate();
+    await mapLimit(todo.slice(start, start + batchSize), concurrency, worker);
+    progress.batches += 1;
+    writeProgress();
+    saveCache(cache);
+    console.log(
+      `gate batch ${progress.batches}: ${done}/${todo.length} checked, ${passed} passed, ${progress.waits} waits`,
+    );
+  }
 
   saveCache(cache);
+  writeProgress();
   fs.writeFileSync(CANDIDATE_FILE, `${JSON.stringify(Object.values(cache.repos).sort((a, b) => b.stars - a.stars), null, 1)}\n`);
-  console.log(`gate: ${todo.length} checked, ${passed} passed`);
+  console.log(`gate: ${todo.length} checked, ${passed} passed, ${progress.waits} rate-limit waits`);
   for (const [why, count] of [...reasons.entries()].sort((a, b) => b[1] - a[1])) console.log(`  ${count}  ${why}`);
 }
 

@@ -10,3 +10,6 @@ tools/ingest/out/bulk-sheets/
 .DS_Store
 gamehub-v*-site.zip
 gamehub-v*-catalogue.zip
+
+# Run artefacts: a resume file is rebuilt by the next run.
+tools/ingest/out/gate-progress.json
