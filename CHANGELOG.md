@@ -5,6 +5,37 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-14
+
+A picture pass over every card that still showed a designed cover. The
+catalogue stays at **2,066 games**, live at <https://opencodepers.github.io/gamehub/>.
+The release comes with `gamehub-v1.3.0-site.zip` for the built site and
+`gamehub-v1.3.0-catalogue.zip` for the data only.
+
+### Changed
+
+- 142 cards that showed a drawn tile now show a real picture of the game:
+  69 from a screenshot or GIF in the game's own repository, 5 from the play
+  page's social image, and 68 from a slow live capture with a longer wait, a
+  click to start and a retry after a pause.
+- The split is now 1,494 real pictures and 572 designed covers, down from 1,352
+  and 714. Both numbers come from `data/screens.json`.
+- Every picture is cropped and resized the same way as the old ones: 880 by
+  495, centre, WebP quality 84, so the grid stays even.
+- `review/no-picture.md` is rebuilt for the 572 games that kept the drawn tile.
+  It now gives one reason per game, and each reason is one of the same buckets
+  the About page counts.
+
+### Notes
+
+The pass tried the repository first: README images, the `screenshots`, `docs`,
+`assets` and `images` folders, and the page's social image. Every candidate had
+to be at least 640 px wide. Pictures were rejected when they showed a start
+screen, a menu, a logo, cover art, a sprite sheet, an editor, a store page or a
+nearly blank canvas, so the drawn tile stayed. Of the 572 left, 114 have an
+empty canvas, 24 never finish loading, 12 answer with a 429 error page, and the
+rest stay on a title, menu, instructions or store page.
+
 ## [1.2.0] - 2026-12-13
 
 58 new games, and every one of them checked by eye and by hand. The catalogue
