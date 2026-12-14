@@ -31,6 +31,8 @@ import {
   FRAME_SHAPE,
 } from './frame-score.mjs';
 import { blockWhy } from './blocklist.mjs';
+import { featuresOf } from './frame-features.mjs';
+import { modelScore } from './frame-model.mjs';
 
 /**
  * The words a start button uses. A page that still shows one eighteen seconds
@@ -1486,6 +1488,13 @@ async function capture() {
               .raw()
               .toBuffer({ resolveWithObject: true });
             const metrics = frameMetrics(data, previous, first);
+            // The trained model's opinion of this frame, recorded but not used
+            // to pick: its measured accuracy does not beat the old rule.
+            try {
+              metrics.modelScore = modelScore(await featuresOf(png));
+            } catch {
+              metrics.modelScore = null;
+            }
             // From twelve seconds on, the page is asked whether a start
             // control is still there. One browser, one page, no reload.
             if (step.ui) {
@@ -1536,6 +1545,7 @@ async function capture() {
             clickStart: frame.metrics.clickStart == null ? null : Number(frame.metrics.clickStart.toFixed(4)),
             clickKeep: frame.metrics.clickKeep == null ? null : Number(frame.metrics.clickKeep.toFixed(4)),
             startUi: frame.metrics.startUi ?? null,
+            modelScore: frame.metrics.modelScore ?? null,
             controls: frame.startControls ?? undefined,
             why: frame.why,
           }));

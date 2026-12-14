@@ -5,7 +5,7 @@ The table lists each game with the licence recorded in `data/games.json` and its
 A game from itch.io is credited to the author named on its page, and itch.io hosts it and serves the build.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2333.
+Games: 2338.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -354,6 +354,7 @@ Games: 2333.
 | Bull Rush | MIT | [winsznx/bull-rush](https://github.com/winsznx/bull-rush) |
 | Bullet Hell | MIT | [selenebun/bullethell](https://github.com/selenebun/bullethell) |
 | BulletStorm Arena - 3D FPS Shooter | MIT | [kamalesh404/multiplayer-fps-game](https://github.com/kamalesh404/multiplayer-fps-game) |
+| Bumper to Billions | free | [happydistractionsstudio on itch.io](https://happydistractionsstudio.itch.io/bumper-to-billions) |
 | Bunny Runner | MIT | [omsingh02/bunny](https://github.com/omsingh02/bunny) |
 | Buoing: Black Hole | MIT | [js13kGames/buoing-black-hole](https://github.com/js13kGames/buoing-black-hole) |
 | Burger Burner Deluxe | MIT | [jstamant/burger-burner-deluxe](https://github.com/jstamant/burger-burner-deluxe) |
@@ -604,10 +605,12 @@ Games: 2333.
 | Desrever | MIT | [js13kGames/desrever1](https://github.com/js13kGames/desrever1) |
 | Destiny Echo Web | AGPL-3.0-or-later | [KnowSky404/destiny-echo-web](https://github.com/KnowSky404/destiny-echo-web) |
 | Deus x Machina | free | [artchive on itch.io](https://artchive.itch.io/deus-x-machina) |
+| Devil.Milk.Cry. | free | [MakoTeam on itch.io](https://makoteam.itch.io/devil-milk-cry) |
 | Dewdrop Farm | MIT | [js13kGames/dewdrop-farm](https://github.com/js13kGames/dewdrop-farm) |
 | DGS | MIT | [Dominux/DGS](https://github.com/Dominux/DGS) |
 | diablo-js | MIT | [mitallast/diablo-js.git](https://github.com/mitallast/diablo-js.git) |
 | Dice | MPL-2.0 | [grrd01/Dice](https://github.com/grrd01/Dice) |
+| Dice Incremental | free | [Blitzok on itch.io](https://blitzok.itch.io/dice-incremental) |
 | DiceDecidesFate | MIT | [C1200/DiceDecidesFate](https://github.com/C1200/DiceDecidesFate) |
 | DiceRoller | GPL-3.0-only | [Qubus0/diceRoller](https://github.com/Qubus0/diceRoller) |
 | dicethulhu | MIT | [Piturnah/dicethulhu](https://github.com/Piturnah/dicethulhu) |
@@ -682,6 +685,7 @@ Games: 2333.
 | Dwarfs There And Back Again | MIT | [js13kGames/dwarfs-there-and-back-again](https://github.com/js13kGames/dwarfs-there-and-back-again) |
 | Dye Hard | MIT | [js13kGames/dye-hard](https://github.com/js13kGames/dye-hard) |
 | EAAITO | MIT | [js13kGames/eaaito](https://github.com/js13kGames/eaaito) |
+| Earth ReGen | free | [Disagreeg on itch.io](https://disagreeg.itch.io/earth-regen) |
 | Earth The Orbitless Planet | MIT | [js13kGames/earth-the-orbitless-planet](https://github.com/js13kGames/earth-the-orbitless-planet) |
 | Eat My Dust | MIT | [junsikshim/eat-my-dust](https://github.com/junsikshim/eat-my-dust) |
 | ECGaming | BSD-3-Clause | [GeorgeFejer91/ECGaming](https://github.com/GeorgeFejer91/ECGaming) |
@@ -2320,6 +2324,7 @@ Games: 2333.
 | Yet Another Doom Clone | GPL-3.0-only | [js13kGames/yet-another-doom-clone](https://github.com/js13kGames/yet-another-doom-clone) |
 | Yet Another Idle RPG | MIT | [miktaew/yet-another-idle-rpg](https://github.com/miktaew/yet-another-idle-rpg) |
 | Yet Another MOBA | MIT | [carlini/js13k2021-yet-another-moba](https://github.com/carlini/js13k2021-yet-another-moba) |
+| Yip Yap! You're a Kobold Now | free | [lucidadragon on itch.io](https://lucidadragon.itch.io/youreakoboldnow) |
 | YKnytt | MIT | [youkaicountry/yknytt](https://github.com/youkaicountry/yknytt) |
 | You Have To Get Off Line | MIT | [js13kGames/you-have-to-get-off-line](https://github.com/js13kGames/you-have-to-get-off-line) |
 | You Stole my Heart! | free | [saltiepng on itch.io](https://saltiepng.itch.io/you-stole-my-heart) |

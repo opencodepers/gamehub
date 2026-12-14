@@ -6,7 +6,7 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 2,333 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 2,338 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
 | Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,772 cards use one. |
@@ -100,6 +100,10 @@ Audit and prune: keep the catalogue honest.
 | `prune-audit.mjs` | Removes what is not a game, with one written reason each, and keeps the full pruned list. |
 | `prune-not-games.mjs` | Removes a named list of slugs that are not games, either one `--reason` for all or a `--reasons` file with one line per slug. |
 | `credits.mjs` | Regenerates `CREDITS.md` from `data/games.json`. |
+| `frame-features.mjs` | One picture to 324 numbers that need no GPU: 16 by 16 grey thumbnail, 4 by 4 by 4 colour histogram, edge density in the middle and at the edges, count and cover of large glyph-like blobs. |
+| `train-frame-model.mjs` | Trains and measures the gameplay-versus-menu classifier on `data/frame-labels.json`, five folds grouped by page. `--write` saves the model to `out/frame-model.json`. |
+| `frame-model.mjs` | Scores one picture with the saved model. The capture records `modelScore` for every frame; the pick does not use it. |
+| `contact-sheet.mjs` | 24 numbered picks on one page with the title under each, and the same numbers in a log. Needs `FONTCONFIG_FILE` to point at a font config. |
 
 Support files: `README.md` (the pipeline in short), `fonts/` and `fonts.conf` (fonts for the review sheets), `out/` (scratch output, not committed except where noted).
 

@@ -42,6 +42,34 @@ Six frames a game, scored and written to the capture file. A copy of a
 commercial game and a page that links a shop are refused by rule. 15 copies and
 1 shop front never reached the browser.
 
+## Tried and failed: a learned picture picker (1.17.0)
+
+Three cheap signals had failed, so the picker was taught from the pictures
+already judged by eye. `data/frame-labels.json` holds 97 pictures, each with its
+page, its frame and the label `gameplay` or `menu`. `frame-features.mjs` turns a
+picture into 324 numbers: a 16 by 16 grey thumbnail, a 4 by 4 by 4 colour
+histogram, edge density in the middle and at the edges, and the count and cover
+of large glyph-like blobs. `train-frame-model.mjs` fits logistic regression and
+five nearest neighbours on those numbers, with five folds grouped by page.
+
+Measured on the 97 pictures:
+
+| Rule | Right | Wrong | Accuracy |
+| --- | ---: | ---: | ---: |
+| Logistic regression | 47 | 50 | 48.5% |
+| Five nearest neighbours | 53 | 44 | 54.6% |
+| The old rule (frame score 0.5) | 46 | 51 | 47.4% |
+| Always saying the common label | 56 | 41 | 57.7% |
+
+The learned model beats the old rule by 7 points and still loses to a model
+that always says "menu". It does not earn a place in the pick, so it does not
+change the pick. Its score is written for every frame in the capture file as
+`modelScore`, so a later, better model can be compared on the same rows.
+
+What the numbers say: 97 pictures are too few for 324 numbers, and a title
+screen and a game share the same low-level look. The next step is more labels,
+not a bigger model.
+
 ## Tried and failed: the click test (1.16.0)
 
 After the first frame the capture clicks the middle of the canvas twice, with a
@@ -62,10 +90,15 @@ The hit rate fell from 9 of 29 to 5 of 28.
 
 ## Next: the scorer still keeps menus
 
-On a sample of 29 picks, 9 showed the game running. A menu with an animated
-background scores like a game. The fix is to read the page as well as the
-picture: a start button that is still on screen, or a canvas that only changes
-at its edges, should count against a frame.
+On a sample of 26 picks, 4 showed the game running. A menu with an animated
+background scores like a game, and the learned model of 1.17.0 does not beat
+the old rule by enough to help. Two ways forward, both cheap to try:
+
+1. More labels. Every capture run adds about ten judged pictures; at 300 the
+   same model can be measured again on the same folds.
+2. A picture of the page, not only the frame: the itch.io page shows the game's
+   own cover and its tags, and a game with a `Play` button still on screen has
+   not started.
 
 ## Blocked: the browser on heavy pages
 
