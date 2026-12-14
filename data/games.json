@@ -6308,6 +6308,28 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "bunny",
+    "title": "Bunny Runner",
+    "pitch": "Hop a rabbit between three lanes, jumping logs and rocks for gem combos at speed.",
+    "description": "Hop a rabbit between three lanes, jumping logs and rocks for gem combos at speed.",
+    "genre": "Action",
+    "tags": [
+      "endless-runner",
+      "3d",
+      "threejs",
+      "rabbit",
+      "lanes"
+    ],
+    "repo": "https://github.com/omsingh02/bunny",
+    "licence": "MIT",
+    "playUrl": "https://bunny.omsingh.me",
+    "embed": true,
+    "thumbnail": "shots/bunny.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "buoing-black-hole",
     "title": "Buoing: Black Hole",
     "pitch": "No description from the author yet.",
@@ -6370,6 +6392,28 @@
     "thumbnail": "shots/business-tycoon.webp",
     "added": "2026-12-11",
     "embed": true
+  },
+  {
+    "slug": "bussy",
+    "title": "Bussy",
+    "pitch": "Drive a bus around a top-down city, picking up passengers and dodging traffic.",
+    "description": "Drive a bus around a top-down city, picking up passengers and dodging traffic.",
+    "genre": "Action",
+    "tags": [
+      "driving",
+      "bus",
+      "top-down",
+      "traffic",
+      "city"
+    ],
+    "repo": "https://github.com/nasso/bussy",
+    "licence": "Apache-2.0",
+    "playUrl": "https://nasso.github.io/bussy",
+    "embed": true,
+    "thumbnail": "shots/bussy.webp",
+    "year": 2024,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "bye-bye-alien",
@@ -7725,6 +7769,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "chimeway",
+    "title": "Chimeway",
+    "pitch": "Hit four keys as notes reach the line while riding three synthesized railway tracks.",
+    "description": "Hit four keys as notes reach the line while riding three synthesized railway tracks.",
+    "genre": "Action",
+    "tags": [
+      "rhythm",
+      "music",
+      "four-key",
+      "railway",
+      "web-audio"
+    ],
+    "repo": "https://github.com/QXinHan/chimeway",
+    "licence": "MIT",
+    "playUrl": "https://qxinhan.github.io/chimeway",
+    "embed": true,
+    "thumbnail": "shots/chimeway.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "chinesechessonline",
@@ -14525,6 +14591,28 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "football-game",
+    "title": "Football Game",
+    "pitch": "Play a two-minute arcade football match, passing and shooting against a rival team.",
+    "description": "Play a two-minute arcade football match, passing and shooting against a rival team.",
+    "genre": "Action",
+    "tags": [
+      "football",
+      "sports",
+      "arcade",
+      "match",
+      "team"
+    ],
+    "repo": "https://github.com/pea1bee/football-game",
+    "licence": "MIT",
+    "playUrl": "https://pea1bee.github.io/football-game",
+    "embed": true,
+    "thumbnail": "shots/football-game.webp",
+    "year": 2021,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "for-ofoughr",
     "title": "For O'Foughr",
     "pitch": "For O'Foughr is a fast-moving action game you can play in the browser. In this world, you either follow god OFoughr or youre against him.",
@@ -17599,6 +17687,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "huejumper2k",
+    "title": "Hue Jumper",
+    "pitch": "Steer a low-poly car down a random road, passing checkpoints before the clock runs out.",
+    "description": "Steer a low-poly car down a random road, passing checkpoints before the clock runs out.",
+    "genre": "Action",
+    "tags": [
+      "racing",
+      "3d",
+      "tiny",
+      "checkpoints",
+      "procedural"
+    ],
+    "repo": "https://github.com/KilledByAPixel/HueJumper2k",
+    "licence": "GPL-3.0-only",
+    "playUrl": "https://killedbyapixel.github.io/HueJumper2k",
+    "embed": true,
+    "thumbnail": "shots/huejumper2k.webp",
+    "year": 2019,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "humwinanddarbold",
@@ -23535,6 +23645,28 @@
     "added": "2026-12-11"
   },
   {
+    "slug": "minigolf",
+    "title": "Mini Golf Mania",
+    "pitch": "Putt a ball through a bright course, aiming past ramps and fences into the hole.",
+    "description": "Putt a ball through a bright mini golf course, aiming past ramps and fences.",
+    "genre": "Action",
+    "tags": [
+      "golf",
+      "putting",
+      "sports",
+      "course",
+      "arcade"
+    ],
+    "repo": "https://github.com/LCmaster/minigolf",
+    "licence": "MIT",
+    "playUrl": "https://minigolfmania.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/minigolf.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "minilens",
     "title": "Minilens",
     "pitch": "No description from the author yet.",
@@ -26428,6 +26560,28 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "overdrive-city",
+    "title": "Overdrive City",
+    "pitch": "Steal cars, take jobs and outrun the police in a procedurally built open city.",
+    "description": "Steal cars, take jobs and outrun the police in a procedural open city.",
+    "genre": "Action",
+    "tags": [
+      "driving",
+      "open-world",
+      "3d",
+      "police",
+      "procedural"
+    ],
+    "repo": "https://github.com/appleweiping/overdrive-city",
+    "licence": "MIT",
+    "playUrl": "https://appleweiping.github.io/overdrive-city",
+    "embed": true,
+    "thumbnail": "shots/overdrive-city.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
+  },
+  {
     "slug": "overrun",
     "title": "Overrun",
     "pitch": "Hold a top-down arena against waves, or join 4v4 team matches and a 2v2v2v2 squad royale. Every model, texture and sound is generated in code.",
@@ -26654,6 +26808,28 @@
     "year": 2017,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "pangrum",
+    "title": "Pangrum",
+    "pitch": "Build words from seven letters in a daily puzzle, finding every one before you stop.",
+    "description": "Build words from seven letters in a daily puzzle, finding all of them.",
+    "genre": "Puzzle",
+    "tags": [
+      "word",
+      "daily",
+      "letters",
+      "spelling",
+      "quiz"
+    ],
+    "repo": "https://github.com/danielroe/pangrum",
+    "licence": "MIT",
+    "playUrl": "https://pangrum.com",
+    "embed": true,
+    "thumbnail": "shots/pangrum.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "panzercorn",
@@ -27770,6 +27946,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "pixelrpgrun",
+    "title": "Pixel RPG Run",
+    "pitch": "Sprint away from dinosaurs, grab coins and trade with the merchants who appear as your score climbs.",
+    "description": "Run from dinosaurs, collect coins and trade with merchants who appear as your score climbs.",
+    "genre": "Action",
+    "tags": [
+      "endless-runner",
+      "rpg",
+      "pixel-art",
+      "coins",
+      "dino"
+    ],
+    "repo": "https://github.com/imshota1009/PixelRPGRun",
+    "licence": "Apache-2.0",
+    "playUrl": "https://imshota1009.github.io/PixelRPGRun",
+    "embed": true,
+    "thumbnail": "shots/pixelrpgrun.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "pixeltown",
@@ -30817,6 +31015,28 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "ridgedash",
+    "title": "RidgeDash",
+    "pitch": "Drive a small car over rolling pixel hills, managing fuel and flipping for extra points.",
+    "description": "Drive a small car over rolling pixel hills, managing fuel and flipping for extra points.",
+    "genre": "Action",
+    "tags": [
+      "driving",
+      "physics",
+      "pixel-art",
+      "hill-climb",
+      "fuel"
+    ],
+    "repo": "https://github.com/Forairaaaaa/RidgeDash",
+    "licence": "MIT",
+    "playUrl": "https://forairaaaaa.github.io/RidgeDash",
+    "embed": true,
+    "thumbnail": "shots/ridgedash.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "right",
@@ -34301,6 +34521,28 @@
     "year": 2020,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "songless",
+    "title": "Songless",
+    "pitch": "Name 1,760 songs from clips that start at a fifth of a second and grow with every miss.",
+    "description": "Guess 1,760 songs from clips that grow from a fifth of a second to sixteen.",
+    "genre": "Puzzle",
+    "tags": [
+      "music",
+      "quiz",
+      "guessing",
+      "spotify",
+      "audio"
+    ],
+    "repo": "https://github.com/Gunjankumar55/songless",
+    "licence": "MIT",
+    "playUrl": "https://songlesss.vercel.app",
+    "embed": true,
+    "thumbnail": "shots/songless.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14"
   },
   {
     "slug": "sorcerers",

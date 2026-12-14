@@ -7,24 +7,25 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [1.2.0] - 2026-12-13
 
-47 new games, and every one of them checked by eye and by hand. The catalogue
-holds **2,055 games**, live at <https://opencodepers.github.io/gamehub/>.
+58 new games, and every one of them checked by eye and by hand. The catalogue
+holds **2,066 games**, live at <https://opencodepers.github.io/gamehub/>.
 The release comes with `gamehub-v1.2.0-site.zip` for the built site and
 `gamehub-v1.2.0-catalogue.zip` for the data only.
 
 ### Added
 
-- 47 games from GitHub topics and keyword searches, the jam organisations
-  (js13kGames) and the large curated lists: match-three and word puzzles, tower
-  defence, city and farm simulations, racing, shooters, card games, RPGs and
-  visual novels. Each has a captured play-field picture, a ten-to-twenty word
-  description, a genre, tags, an SPDX licence and its source repository.
-- 35 of the new games allow framing, so they play inside GameHub. The other 12
+- 58 games from GitHub topics and keyword searches, the jam organisations
+  (js13kGames), the large curated lists and a second pass over the thin genres:
+  match-three and word puzzles, tower defence, city and farm simulations,
+  racing, rhythm games, shooters, card games, RPGs and visual novels. Each has
+  a captured play-field picture, a ten-to-twenty word description, a genre,
+  tags, an SPDX licence and its source repository.
+- 46 of the new games allow framing, so they play inside GameHub. The other 12
   are real games that block framing and open in a new tab.
 
 ### Changed
 
-- The catalogue counts follow the data: 2,055 games, 1,341 real screenshots and
+- The catalogue counts follow the data: 2,066 games, 1,352 real screenshots and
   714 designed covers, in `README.md`, `docs/REPO-MAP.md`, `data/meta.json`,
   `data/first-slice.json` and `public/catalogue.json`.
 - Four short licence ids from the new entries (`GPL-3.0`, `GPL-2.0`,
@@ -33,12 +34,13 @@ The release comes with `gamehub-v1.2.0-site.zip` for the built site and
 
 ### Notes
 
-The aim was 200 games. The search covered all 13 requested topics, 30 keyword
+The aim was 200 games. The search covered the requested topics, 30 keyword
 phrases across the thin genres, the js13kGames organisation, the Game Off
-organisations and the two big curated lists. Most of what was left in that long
-tail was engines, tools, asset packs, store pages and jam pages that only offer
-a download, so 47 games passed the bar. The rest of the candidates that did load
-were opened and refused by eye.
+organisations and the large curated lists, then a slow second capture pass over
+every page that had failed to draw a play field. Most of what was left in that
+long tail was engines, tools, asset packs, store pages and jam pages that only
+offer a download, so 58 games passed the bar. The rest of the candidates that
+did load were opened and refused by eye.
 
 ### Fixed
 

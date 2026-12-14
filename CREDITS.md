@@ -4,7 +4,7 @@ GameHub is a catalogue. Every game here was made by other people and stays under
 The table lists each game with the licence recorded in `data/games.json` and the source repository.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 2055.
+Games: 2066.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -323,9 +323,11 @@ Games: 2055.
 | Bull Rush | MIT | [winsznx/bull-rush](https://github.com/winsznx/bull-rush) |
 | Bullet Hell | MIT | [selenebun/bullethell](https://github.com/selenebun/bullethell) |
 | BulletStorm Arena - 3D FPS Shooter | MIT | [kamalesh404/multiplayer-fps-game](https://github.com/kamalesh404/multiplayer-fps-game) |
+| Bunny Runner | MIT | [omsingh02/bunny](https://github.com/omsingh02/bunny) |
 | Buoing: Black Hole | MIT | [js13kGames/buoing-black-hole](https://github.com/js13kGames/buoing-black-hole) |
 | Burger Burner Deluxe | MIT | [jstamant/burger-burner-deluxe](https://github.com/jstamant/burger-burner-deluxe) |
 | Business Tycoon | MIT | [TeamDay-AI/business-tycoon](https://github.com/TeamDay-AI/business-tycoon) |
+| Bussy | Apache-2.0 | [nasso/bussy](https://github.com/nasso/bussy) |
 | Bye Bye Alien | MIT | [xnt/bye-bye-alien](https://github.com/xnt/bye-bye-alien) |
 | bye-roll | MIT | [js13kGames/bye-roll](https://github.com/js13kGames/bye-roll) |
 | Byte Armada | GPL-3.0-only | [js13kGames/byte-armada](https://github.com/js13kGames/byte-armada) |
@@ -393,6 +395,7 @@ Games: 2055.
 | ChessyCiv | AGPL-3.0-only | [SpaceCowGoesMoo-GameStudio/ChessyCiv](https://github.com/SpaceCowGoesMoo-GameStudio/ChessyCiv) |
 | Chicken On A Line | MIT | [js13kGames/chicken-on-a-line](https://github.com/js13kGames/chicken-on-a-line) |
 | Chime Valley | MIT | [wangshengithub/chime-valley](https://github.com/wangshengithub/chime-valley) |
+| Chimeway | MIT | [QXinHan/chimeway](https://github.com/QXinHan/chimeway) |
 | Chinese Chess Online | MIT | [frei-x/ChineseChessOnline](https://github.com/frei-x/ChineseChessOnline) |
 | Chogan | MIT | [choganhq/chogan](https://github.com/choganhq/chogan) |
 | Chokepoint | MIT | [vectorviolet/chokepoint](https://github.com/vectorviolet/chokepoint) |
@@ -724,6 +727,7 @@ Games: 2055.
 | Fluid Table Tennis | MIT | [anirudhjoshi/fluid_table_tennis](https://github.com/anirudhjoshi/fluid_table_tennis) |
 | Fly South | MIT | [js13kGames/fly-south](https://github.com/js13kGames/fly-south) |
 | Focus Hunt | MIT | [dhmmasson/focusHunt](https://github.com/dhmmasson/focusHunt) |
+| Football Game | MIT | [pea1bee/football-game](https://github.com/pea1bee/football-game) |
 | For O'Foughr | MIT | [lopis/for-o-fourgh](https://github.com/lopis/for-o-fourgh) |
 | Force of Elementals | MIT | [js13kGames/force-of-elementals](https://github.com/js13kGames/force-of-elementals) |
 | Forgotten Island | MIT | [js13kGames/forgotten-island](https://github.com/js13kGames/forgotten-island) |
@@ -871,6 +875,7 @@ Games: 2055.
 | How to Send Back | MIT | [js13kGames/how-to-send-back](https://github.com/js13kGames/how-to-send-back) |
 | HTML Game EarthDefense | BSD-3-Clause | [MDecker-MobileComputing/HTML_Game_EarthDefense](https://github.com/MDecker-MobileComputing/HTML_Game_EarthDefense) |
 | HTMX Invaders | MIT | [lucas-rollin/htmx-invaders](https://github.com/lucas-rollin/htmx-invaders) |
+| Hue Jumper | GPL-3.0-only | [KilledByAPixel/HueJumper2k](https://github.com/KilledByAPixel/HueJumper2k) |
 | Hue Nicorn | MIT | [js13kGames/hue-nicorn](https://github.com/js13kGames/hue-nicorn) |
 | Humwin and Darbold | Unlicense | [markusfisch/HumwinAndDarbold](https://github.com/markusfisch/HumwinAndDarbold) |
 | Hungario | MIT | [zees-games/game-hungario](https://github.com/zees-games/game-hungario) |
@@ -1127,6 +1132,7 @@ Games: 2055.
 | Mineslitter | MIT | [schibir/mineslitter](https://github.com/schibir/mineslitter) |
 | Minesweeper | GPL-3.0-only | [michaelbutler/minesweeper](https://github.com/michaelbutler/minesweeper) |
 | MineWorld | MIT | [EVEDensity/MineWorld](https://github.com/EVEDensity/MineWorld) |
+| Mini Golf Mania | MIT | [LCmaster/minigolf](https://github.com/LCmaster/minigolf) |
 | Minilens | GPL-3.0-only | [KOBUGE-Games/minilens.git](https://github.com/KOBUGE-Games/minilens.git) |
 | Minipunk | MIT | [js13kGames/minipunk](https://github.com/js13kGames/minipunk) |
 | MiniRAID Melon | MIT | [Fairy-Neko/miniRAID_melon](https://github.com/Fairy-Neko/miniRAID_melon) |
@@ -1268,6 +1274,7 @@ Games: 2055.
 | Out OF Office | Apache-2.0 | [js13kGames/out-of-office](https://github.com/js13kGames/out-of-office) |
 | Outpost Siege | MIT | [Aleksandr-Litvinenko/OutpostSiegeTD](https://github.com/Aleksandr-Litvinenko/OutpostSiegeTD) |
 | OVERCLOCK.EXE | MIT | [ehgoodenough/overclock](https://github.com/ehgoodenough/overclock) |
+| Overdrive City | MIT | [appleweiping/overdrive-city](https://github.com/appleweiping/overdrive-city) |
 | Overrun | Apache-2.0 | [Mahdi-mortazavi/overrun](https://github.com/Mahdi-mortazavi/overrun) |
 | OverTake | MIT | [serakib/OverTake](https://github.com/serakib/OverTake) |
 | Pac Fpom | ISC | [massivedev0/pac-fpom](https://github.com/massivedev0/pac-fpom) |
@@ -1279,6 +1286,7 @@ Games: 2055.
 | Paddle Duel | Unlicense | [jesuslovestyler/Paddle-duel](https://github.com/jesuslovestyler/Paddle-duel) |
 | Paint Board | MIT | [LHRUN/paint-board](https://github.com/LHRUN/paint-board) |
 | Pandemia | MIT | [satanas/pandemia](https://github.com/satanas/pandemia) |
+| Pangrum | MIT | [danielroe/pangrum](https://github.com/danielroe/pangrum) |
 | Panzercorn | MIT | [js13kGames/panzercorn](https://github.com/js13kGames/panzercorn) |
 | Paperback | ISC | [zalan24/Paperback](https://github.com/zalan24/Paperback) |
 | Paradise Isle | MIT | [appleweiping/paradise-isle](https://github.com/appleweiping/paradise-isle) |
@@ -1327,6 +1335,7 @@ Games: 2055.
 | Pixel Fortress | GPL-3.0-or-later | [dorianbayart/pixel-fortress](https://github.com/dorianbayart/pixel-fortress) |
 | Pixel Leap | MIT | [chenjunquan798/pixel-leap](https://github.com/chenjunquan798/pixel-leap) |
 | Pixel Quest | MIT | [jyp90/pixel-quest](https://github.com/jyp90/pixel-quest) |
+| Pixel RPG Run | Apache-2.0 | [imshota1009/PixelRPGRun](https://github.com/imshota1009/PixelRPGRun) |
 | Pixel Valentine | MIT | [JuanLara18/pixel-valentine](https://github.com/JuanLara18/pixel-valentine) |
 | Pixelfx | MIT | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) |
 | PIXELTOWN | GPL-3.0-only | [RaulSalasSahuquillo/PIXELTOWN](https://github.com/RaulSalasSahuquillo/PIXELTOWN) |
@@ -1469,6 +1478,7 @@ Games: 2055.
 | Rick Survival | MIT | [yudinikita/rick-survival](https://github.com/yudinikita/rick-survival) |
 | Ricochet Reaper | MIT | [CursedPrograms/RicochetReaper](https://github.com/CursedPrograms/RicochetReaper) |
 | Ridge Run | MIT | [dcjaychou-design/Ridge-Run](https://github.com/dcjaychou-design/Ridge-Run) |
+| RidgeDash | MIT | [Forairaaaaa/RidgeDash](https://github.com/Forairaaaaa/RidgeDash) |
 | Right | MIT | [js13kGames/right](https://github.com/js13kGames/right) |
 | RimPocalypse | MIT | [cosmic-canopy-studio/rimpocalypse](https://github.com/cosmic-canopy-studio/rimpocalypse) |
 | Rin The Cat Sorceresses | MIT | [js13kGames/rin-the-cat-sorceresses](https://github.com/js13kGames/rin-the-cat-sorceresses) |
@@ -1634,6 +1644,7 @@ Games: 2055.
 | Solid Pixi | MIT | [sammccord/solid-pixi](https://github.com/sammccord/solid-pixi) |
 | Solitaire | GPL-3.0-only | [milsaware/Javascript-Solitaire](https://github.com/milsaware/Javascript-Solitaire) |
 | Solitaire Lib | MIT | [zzymyn/SolitaireLib](https://github.com/zzymyn/SolitaireLib) |
+| Songless | MIT | [Gunjankumar55/songless](https://github.com/Gunjankumar55/songless) |
 | Sorcerers | GPL-3.0-only | [lorgan3/sorcerers](https://github.com/lorgan3/sorcerers) |
 | sos | MIT | [js13kGames/sos](https://github.com/js13kGames/sos) |
 | Soul Not Found | MIT | [js13kGames/soul-not-found](https://github.com/js13kGames/soul-not-found) |
