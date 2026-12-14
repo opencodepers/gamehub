@@ -2463,6 +2463,26 @@
   "added": "2026-12-13"
  },
  {
+  "slug": "archipel",
+  "title": "Archipel",
+  "pitch": "Archipel — a browser strategy game, free to play in your browser.",
+  "description": "Archipel is a browser strategy game with a public web build and source. MIT on GitHub.",
+  "genre": "Strategy",
+  "tags": [
+   "strategy",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/masa3418/archipel",
+  "licence": "MIT",
+  "playUrl": "https://masa3418.github.io/archipel/",
+  "embed": true,
+  "thumbnail": "shots/archipel.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "area-404-signal-not-found",
   "title": "area-404-signal-not-found",
   "pitch": "Walk through a dark room and find the signal. A js13kGames 2020 entry built with three.js and made with WebXR in mind.",
@@ -3961,6 +3981,26 @@
   "year": 2019,
   "players": "both",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "bakemono",
+  "title": "Bakemono",
+  "pitch": "Bakemono — a browser adventure game, free to play in your browser.",
+  "description": "Bakemono is a browser adventure game with a public web build and source. MIT on GitHub.",
+  "genre": "RPG",
+  "tags": [
+   "roguelike",
+   "rpg",
+   "browser"
+  ],
+  "repo": "https://github.com/zzzfu411/bakemono",
+  "licence": "MIT",
+  "playUrl": "https://zzzfu411.github.io/bakemono/",
+  "embed": true,
+  "thumbnail": "shots/bakemono.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "ball-and-wall",
@@ -6135,6 +6175,26 @@
   "added": "2026-12-13"
  },
  {
+  "slug": "breakoutgame",
+  "title": "BreakoutGame",
+  "pitch": "BreakoutGame — a browser puzzle game, free to play in your browser.",
+  "description": "BreakoutGame is a browser puzzle game with a public web build and source. MIT on GitHub.",
+  "genre": "Puzzle",
+  "tags": [
+   "retro",
+   "arcade",
+   "puzzle"
+  ],
+  "repo": "https://github.com/Yelle-stack/BreakoutGame",
+  "licence": "MIT",
+  "playUrl": "https://breakout-game-indol.vercel.app/",
+  "embed": true,
+  "thumbnail": "shots/breakoutgame.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "brewing-disaster",
   "title": "Brewing Disaster",
   "pitch": "No description from the author yet.",
@@ -6808,6 +6868,27 @@
   "year": 2026,
   "players": "single",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "cafe-rush",
+  "title": "Cafe Rush",
+  "pitch": "Cafe Rush — a browser action game, free to play in your browser.",
+  "description": "Cafe Rush is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "arcade",
+   "one-button",
+   "action"
+  ],
+  "repo": "https://github.com/engincanklmci/cafe-rush",
+  "licence": "MIT",
+  "playUrl": "https://engincanklmci.github.io/cafe-rush/",
+  "embed": true,
+  "thumbnail": "shots/cafe-rush.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "calculuser",
@@ -7770,6 +7851,26 @@
   "added": "2026-12-13"
  },
  {
+  "slug": "chain-drop-lab",
+  "title": "Chain Drop Lab",
+  "pitch": "Chain Drop Lab — a browser puzzle game, free to play in your browser.",
+  "description": "Chain Drop Lab is a browser puzzle game with a public web build and source. MIT on GitHub.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/AICoderProject/chain-drop-lab",
+  "licence": "MIT",
+  "playUrl": "https://aicoderproject.github.io/chain-drop-lab/",
+  "embed": true,
+  "thumbnail": "shots/chain-drop-lab.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "changing-world",
   "title": "Changing World",
   "pitch": "Steer through a maze to reach decision points and settle the fate of the world's socks. The controller rotates as you go, so watch which way is up.",
@@ -8500,6 +8601,27 @@
   "thumbnail": "shots/claude-of-tanks.webp",
   "added": "2026-12-11",
   "embed": false
+ },
+ {
+  "slug": "clawd-pop",
+  "title": "Clawd Pop",
+  "pitch": "Clawd Pop — a browser action game, free to play in your browser.",
+  "description": "Clawd Pop is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "shooter",
+   "procedural",
+   "3d",
+   "action"
+  ],
+  "repo": "https://github.com/VibezZzCoder/clawd-pop",
+  "licence": "MIT",
+  "playUrl": "https://vibezzzcoder.github.io/clawd-pop/",
+  "embed": true,
+  "thumbnail": "shots/clawd-pop.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "clawdia",
@@ -11819,6 +11941,26 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "doodle-jump-website-game",
+  "title": "Doodle Jump Website",
+  "pitch": "Doodle Jump Website — a browser platformer, free to play in your browser.",
+  "description": "Doodle Jump Website is a browser platformer with a public web build and source. ISC on GitHub.",
+  "genre": "Platformer",
+  "tags": [
+   "retro",
+   "platformer",
+   "arcade"
+  ],
+  "repo": "https://github.com/nikhilrana2715/Doodle-Jump-website-Game",
+  "licence": "ISC",
+  "playUrl": "https://nova-hop.vercel.app/",
+  "embed": true,
+  "thumbnail": "shots/doodle-jump-website-game.webp",
+  "year": 2025,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "doom",
   "title": "Doom",
   "pitch": "Play the 1993 shooter in the browser through a WebAssembly port of PrBoom. This build adds widescreen, higher frame rates and upscaled textures.",
@@ -11964,6 +12106,26 @@
   "year": 2026,
   "players": "single",
   "added": "2026-12-13"
+ },
+ {
+  "slug": "doudou-maze",
+  "title": "Doudou Maze",
+  "pitch": "Doudou Maze — a browser puzzle game, free to play in your browser.",
+  "description": "Doudou Maze is a browser puzzle game with a public web build and source. MIT on GitHub.",
+  "genre": "Puzzle",
+  "tags": [
+   "retro",
+   "puzzle",
+   "arcade"
+  ],
+  "repo": "https://github.com/ColinAIbyte/doudou-maze",
+  "licence": "MIT",
+  "playUrl": "https://colinaibyte.github.io/doudou-maze/",
+  "embed": true,
+  "thumbnail": "shots/doudou-maze.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "downunderagain",
@@ -14070,6 +14232,28 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "fallen-memoir",
+  "title": "Fallen Memoir",
+  "pitch": "Fallen Memoir — a browser adventure game, free to play in your browser.",
+  "description": "Fallen Memoir is a browser adventure game with a public web build and source. MIT on GitHub.",
+  "genre": "RPG",
+  "tags": [
+   "roguelike",
+   "dungeon",
+   "pixel-art",
+   "retro",
+   "rpg"
+  ],
+  "repo": "https://github.com/kraewon7422/fallen-memoir",
+  "licence": "MIT",
+  "playUrl": "https://kraewon7422.github.io/fallen-memoir/",
+  "embed": true,
+  "thumbnail": "shots/fallen-memoir.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "falling-down",
   "title": "Falling Down",
   "pitch": "Steer a hero with the mouse across an orange field of falling bars and drifting orbs. The platform jumper is upside-down, built for a jam about reversal.",
@@ -14089,6 +14273,26 @@
   "year": 2015,
   "players": "single",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "fallingblocks",
+  "title": "FallingBlocks",
+  "pitch": "FallingBlocks — a browser puzzle game, free to play in your browser.",
+  "description": "FallingBlocks is a browser puzzle game with a public web build and source. MIT on GitHub.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "browser",
+   "open source"
+  ],
+  "repo": "https://github.com/MechtaFork/FallingBlocks",
+  "licence": "MIT",
+  "playUrl": "https://mechtafork.github.io/FallingBlocks/",
+  "embed": true,
+  "thumbnail": "shots/fallingblocks.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "fallowtide",
@@ -14363,6 +14567,26 @@
   "year": 2019,
   "players": "single",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "fight-game-with-js",
+  "title": "Fight With",
+  "pitch": "Fight With — a browser action game, free to play in your browser.",
+  "description": "Fight With is a browser action game with a public web build and source. Apache-2.0 on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "two-player",
+   "action",
+   "browser"
+  ],
+  "repo": "https://github.com/Elchin-Novruzov/Fight-game-With-JS",
+  "licence": "Apache-2.0",
+  "playUrl": "https://elchin-novruzov.github.io/Fight-game-With-JS/",
+  "embed": true,
+  "thumbnail": "shots/fight-game-with-js.webp",
+  "year": 2024,
+  "players": "both",
+  "added": "2026-12-14"
  },
  {
   "slug": "filenotfound",
@@ -14668,6 +14892,26 @@
   "year": 2021,
   "players": "single",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "fish",
+  "title": "Fish",
+  "pitch": "Fish — a browser simulation game, free to play in your browser.",
+  "description": "Fish is a browser simulation game with a public web build and source. AGPL-3.0-only on GitHub.",
+  "genre": "Simulation",
+  "tags": [
+   "simulation",
+   "procedural",
+   "3d"
+  ],
+  "repo": "https://github.com/daiyu3659/fish",
+  "licence": "AGPL-3.0-only",
+  "playUrl": "https://daiyu3659.github.io/fish/",
+  "embed": true,
+  "thumbnail": "shots/fish.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "fknight",
@@ -15233,6 +15477,28 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "fortuna-dice-show",
+  "title": "Fortuna Dice Show",
+  "pitch": "Fortuna Dice Show — a browser card game, free to play in your browser.",
+  "description": "Fortuna Dice Show is a browser card game with a public web build and source. MIT on GitHub.",
+  "genre": "Board & Cards",
+  "tags": [
+   "roguelike",
+   "dungeon",
+   "board",
+   "strategy",
+   "cards"
+  ],
+  "repo": "https://github.com/jeiel85/fortuna-dice-show",
+  "licence": "MIT",
+  "playUrl": "https://jeiel85.github.io/fortuna-dice-show/",
+  "embed": true,
+  "thumbnail": "shots/fortuna-dice-show.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "founders-way",
   "title": "Founders Way",
   "pitch": "Founders Way is a idle game you can play in the browser. Open-source 3D startup tycoon: build your own company idea and test it against realistic rules.",
@@ -15504,6 +15770,27 @@
   "year": 2022,
   "players": "single",
   "added": "2026-12-13"
+ },
+ {
+  "slug": "from-nothing",
+  "title": "From Nothing",
+  "pitch": "From Nothing — a browser platformer, free to play in your browser.",
+  "description": "From Nothing is a browser platformer with a public web build and source. MIT on GitHub.",
+  "genre": "Platformer",
+  "tags": [
+   "retro",
+   "platformer",
+   "arcade",
+   "procedural"
+  ],
+  "repo": "https://github.com/DevRubenArevalo/from-nothing",
+  "licence": "MIT",
+  "playUrl": "https://devrubenarevalo.github.io/from-nothing/",
+  "embed": true,
+  "thumbnail": "shots/from-nothing.webp",
+  "year": 2025,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "frontier-of-hell",
@@ -16010,6 +16297,26 @@
   "year": 2026,
   "players": "single",
   "added": "2026-12-13"
+ },
+ {
+  "slug": "game-time",
+  "title": "Time",
+  "pitch": "Time — a browser platformer, free to play in your browser.",
+  "description": "Time is a browser platformer with a public web build and source. MIT on GitHub.",
+  "genre": "Platformer",
+  "tags": [
+   "platformer",
+   "two-player",
+   "browser"
+  ],
+  "repo": "https://github.com/esayler/game-time",
+  "licence": "MIT",
+  "playUrl": "https://cat-dog-game.surge.sh/",
+  "embed": true,
+  "thumbnail": "shots/game-time.webp",
+  "year": 2016,
+  "players": "both",
+  "added": "2026-12-14"
  },
  {
   "slug": "gantt-runner",
@@ -17277,6 +17584,26 @@
   "thumbnail": "shots/guitar-bro.webp",
   "added": "2026-12-11",
   "embed": true
+ },
+ {
+  "slug": "gun-runner",
+  "title": "Gun Runner",
+  "pitch": "Gun Runner — a browser action game, free to play in your browser.",
+  "description": "Gun Runner is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "platformer",
+   "shooter",
+   "action"
+  ],
+  "repo": "https://github.com/nickdraper8/gun-runner",
+  "licence": "MIT",
+  "playUrl": "https://nickdraper8.github.io/gun-runner/",
+  "embed": true,
+  "thumbnail": "shots/gun-runner.webp",
+  "year": 2020,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "gunturion-shoot-the-purple-buildings",
@@ -18600,6 +18927,26 @@
   "year": 2014,
   "players": "single",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "icy-tower-reloaded",
+  "title": "Icy Tower Reloaded",
+  "pitch": "Icy Tower Reloaded — a browser platformer, free to play in your browser.",
+  "description": "Icy Tower Reloaded is a browser platformer with a public web build and source. MIT on GitHub.",
+  "genre": "Platformer",
+  "tags": [
+   "retro",
+   "platformer",
+   "arcade"
+  ],
+  "repo": "https://github.com/baselhusam/icy-tower-reloaded",
+  "licence": "MIT",
+  "playUrl": "https://baselhusam.github.io/icy-tower-reloaded/",
+  "embed": true,
+  "thumbnail": "shots/icy-tower-reloaded.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "idle-merchant-guild",
@@ -20172,6 +20519,26 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "jumpjump",
+  "title": "JumpJump",
+  "pitch": "JumpJump — a browser platformer, free to play in your browser.",
+  "description": "JumpJump is a browser platformer with a public web build and source. MIT on GitHub.",
+  "genre": "Platformer",
+  "tags": [
+   "pixel-art",
+   "platformer",
+   "browser"
+  ],
+  "repo": "https://github.com/MechtaFork/JumpJump",
+  "licence": "MIT",
+  "playUrl": "https://mechtafork.github.io/JumpJump/",
+  "embed": true,
+  "thumbnail": "shots/jumpjump.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "jumpso",
   "title": "jumpso",
   "pitch": "jumpso is a platform game you can play in the browser. a pointless explorer adventure, in need of good design.",
@@ -21127,6 +21494,26 @@
   "year": 2026,
   "players": "single",
   "added": "2026-12-13"
+ },
+ {
+  "slug": "large-language-mayhem",
+  "title": "Large Language Mayhem",
+  "pitch": "Large Language Mayhem — a browser action game, free to play in your browser.",
+  "description": "Large Language Mayhem is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "pixel-art",
+   "multiplayer",
+   "action"
+  ],
+  "repo": "https://github.com/PrabhjotSodhi/large-language-mayhem",
+  "licence": "MIT",
+  "playUrl": "https://largelanguagemayhem.netlify.app/",
+  "embed": true,
+  "thumbnail": "shots/large-language-mayhem.webp",
+  "year": 2026,
+  "players": "both",
+  "added": "2026-12-14"
  },
  {
   "slug": "larn",
@@ -24990,6 +25377,26 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "monster-quest",
+  "title": "Monster Quest",
+  "pitch": "Monster Quest — a browser action game, free to play in your browser.",
+  "description": "Monster Quest is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "arcade",
+   "action"
+  ],
+  "repo": "https://github.com/intfai/monster-quest",
+  "licence": "MIT",
+  "playUrl": "https://intfai.github.io/monster-quest/",
+  "embed": true,
+  "thumbnail": "shots/monster-quest.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "monster-steps",
   "title": "Monster Steps",
   "pitch": "Cross a grid where a monster appears every 13 steps you take. Each of the 13 levels asks you to plan the whole route before you move.",
@@ -26523,6 +26930,26 @@
   "year": 2020,
   "players": "single",
   "added": "2026-12-11"
+ },
+ {
+  "slug": "odoakersaquariumspiel",
+  "title": "OdoakersAquariumSpiel",
+  "pitch": "OdoakersAquariumSpiel — a browser action game, free to play in your browser.",
+  "description": "OdoakersAquariumSpiel is a browser action game with a public web build and source. GPL-3.0-only on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "3d",
+   "action"
+  ],
+  "repo": "https://github.com/marcelpetrick/OdoakersAquariumSpiel",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://marcelpetrick.github.io/OdoakersAquariumSpiel/",
+  "embed": true,
+  "thumbnail": "shots/odoakersaquariumspiel.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "of-all-trades",
@@ -28155,6 +28582,26 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "payload-synthesis",
+  "title": "Payload Synthesis",
+  "pitch": "Payload Synthesis — a browser puzzle game, free to play in your browser.",
+  "description": "Payload Synthesis is a browser puzzle game with a public web build and source. MIT on GitHub.",
+  "genre": "Puzzle",
+  "tags": [
+   "puzzle",
+   "3d",
+   "browser"
+  ],
+  "repo": "https://github.com/fanquanpp/payload-synthesis",
+  "licence": "MIT",
+  "playUrl": "https://fanquanpp.github.io/payload-synthesis/",
+  "embed": true,
+  "thumbnail": "shots/payload-synthesis.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "pcbart-eagle",
   "title": "PCBArt Eagle",
   "pitch": "PCBArt Eagle is a card and board game you can play in the browser. Turn any picture into a real circuit board you can order.",
@@ -29692,6 +30139,26 @@
   "added": "2026-12-13"
  },
  {
+  "slug": "pong-game-html5-canvas-javascript-browser-game",
+  "title": "Pong",
+  "pitch": "Pong — a browser action game, free to play in your browser.",
+  "description": "Pong is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "physics",
+   "action"
+  ],
+  "repo": "https://github.com/MDJAmin/pong-game-html5-canvas-javascript-browser-game",
+  "licence": "MIT",
+  "playUrl": "https://mdjamin.github.io/pong-game-html5-canvas-javascript-browser-game/",
+  "embed": true,
+  "thumbnail": "shots/pong-game-html5-canvas-javascript-browser-game.webp",
+  "year": 2024,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "poopicorn",
   "title": "Poopicorn",
   "pitch": "Farm rainbow poppies while pegacorns eat the crop, latch your hose onto one and pump until it pops. Their poo feeds the next row, and upgrades keep you going.",
@@ -30151,6 +30618,26 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "projectpark2",
+  "title": "ProjectPark2",
+  "pitch": "ProjectPark2 — a browser action game, free to play in your browser.",
+  "description": "ProjectPark2 is a browser action game with a public web build and source. ISC on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "physics",
+   "3d",
+   "action"
+  ],
+  "repo": "https://github.com/jas-singh-code/ProjectPark2",
+  "licence": "ISC",
+  "playUrl": "https://jas-singh-code.github.io/ProjectPark2/",
+  "embed": true,
+  "thumbnail": "shots/projectpark2.webp",
+  "year": 2021,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "projectstarfish",
   "title": "projectStarfish",
   "pitch": "Drag to set the power and angle, then throw a starfish as far as you can before the timer runs out. Small pushes in the air keep it flying.",
@@ -30171,6 +30658,26 @@
   "year": 2026,
   "players": "single",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "promptly-dead",
+  "title": "Promptly Dead",
+  "pitch": "Promptly Dead — a browser puzzle game, free to play in your browser.",
+  "description": "Promptly Dead is a browser puzzle game with a public web build and source. MIT on GitHub.",
+  "genre": "Puzzle",
+  "tags": [
+   "pixel-art",
+   "puzzle",
+   "browser"
+  ],
+  "repo": "https://github.com/V-Songbird/promptly-dead",
+  "licence": "MIT",
+  "playUrl": "https://v-songbird.github.io/promptly-dead/",
+  "embed": true,
+  "thumbnail": "shots/promptly-dead.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "pronto",
@@ -30235,6 +30742,28 @@
   "year": 2026,
   "players": "both",
   "added": "2026-12-13"
+ },
+ {
+  "slug": "psycho-odin",
+  "title": "Psycho Odin",
+  "pitch": "Psycho Odin — a browser action game, free to play in your browser.",
+  "description": "Psycho Odin is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "puzzle",
+   "arcade",
+   "racing",
+   "action"
+  ],
+  "repo": "https://github.com/skorotkiewicz/psycho-odin",
+  "licence": "MIT",
+  "playUrl": "https://sekor.eu.org/psycho-odin/",
+  "embed": true,
+  "thumbnail": "shots/psycho-odin.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "pulse",
@@ -32915,6 +33444,26 @@
   "added": "2026-12-13"
  },
  {
+  "slug": "role-playing-game",
+  "title": "Role Playing",
+  "pitch": "Role Playing — a browser adventure game, free to play in your browser.",
+  "description": "Role Playing is a browser adventure game with a public web build and source. MIT on GitHub.",
+  "genre": "RPG",
+  "tags": [
+   "pixel-art",
+   "rpg",
+   "browser"
+  ],
+  "repo": "https://github.com/Omar-webcloud/Role-Playing-Game",
+  "licence": "MIT",
+  "playUrl": "https://omar-webcloud.github.io/Role-Playing-Game/",
+  "embed": true,
+  "thumbnail": "shots/role-playing-game.webp",
+  "year": 2025,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "roll-for-mischief",
   "title": "Roll For Mischief",
   "pitch": "Roll For Mischief is a role-playing game you can play in the browser. A rogue-like tabletop ruleset inspired Battle Royale where you compete to be the last cat standing in a sprawling metropolis.",
@@ -35337,6 +35886,26 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "slink-io",
+  "title": "Slink Io",
+  "pitch": "Slink Io — a browser action game, free to play in your browser.",
+  "description": "Slink Io is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "arcade",
+   "action"
+  ],
+  "repo": "https://github.com/Samuelpedroso-dev/slink-io",
+  "licence": "MIT",
+  "playUrl": "https://slink-io.vercel.app/",
+  "embed": true,
+  "thumbnail": "shots/slink-io.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "slop-dungeon",
   "title": "Slop Dungeon",
   "pitch": "A chaotic one-to-six player dungeon crawl over WebRTC.",
@@ -36074,6 +36643,26 @@
   "year": 2026,
   "players": "single",
   "added": "2026-12-13"
+ },
+ {
+  "slug": "sovereign-arcade",
+  "title": "Sovereign Arcade",
+  "pitch": "Sovereign Arcade — a browser action game, free to play in your browser.",
+  "description": "Sovereign Arcade is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "retro",
+   "arcade",
+   "action"
+  ],
+  "repo": "https://github.com/VrtxOmega/sovereign-arcade",
+  "licence": "MIT",
+  "playUrl": "https://vrtxomega.github.io/sovereign-arcade/",
+  "embed": true,
+  "thumbnail": "shots/sovereign-arcade.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "soyuz-404",
@@ -40392,6 +40981,26 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "thebilleh",
+  "title": "TheBilleh",
+  "pitch": "TheBilleh — a browser adventure game, free to play in your browser.",
+  "description": "TheBilleh is a browser adventure game with a public web build and source. GPL-3.0-only on GitHub.",
+  "genre": "RPG",
+  "tags": [
+   "roguelike",
+   "rpg",
+   "browser"
+  ],
+  "repo": "https://github.com/ezioleq/TheBilleh",
+  "licence": "GPL-3.0-only",
+  "playUrl": "https://ezioleq.github.io/TheBilleh/",
+  "embed": true,
+  "thumbnail": "shots/thebilleh.webp",
+  "year": 2021,
+  "players": "single",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "thecoders-game",
   "title": "Thecoders Game",
   "pitch": "No description from the author yet.",
@@ -43037,6 +43646,28 @@
   "added": "2026-12-12"
  },
  {
+  "slug": "void-harvest-game",
+  "title": "Void Harvest",
+  "pitch": "Void Harvest — a browser adventure game, free to play in your browser.",
+  "description": "Void Harvest is a browser adventure game with a public web build and source. MIT on GitHub.",
+  "genre": "RPG",
+  "tags": [
+   "roguelike",
+   "shooter",
+   "multiplayer",
+   "two-player",
+   "rpg"
+  ],
+  "repo": "https://github.com/VictorZakharov/void-harvest-game",
+  "licence": "MIT",
+  "playUrl": "https://vh.wellscoped.dev/",
+  "embed": true,
+  "thumbnail": "shots/void-harvest-game.webp",
+  "year": 2025,
+  "players": "both",
+  "added": "2026-12-14"
+ },
+ {
   "slug": "void-runner",
   "title": "Void Runner",
   "pitch": "Sprint across floating moon bridges, jump broken paths and slide under gates while the world speeds up. Coins and shields build a combo multiplier.",
@@ -44827,6 +45458,28 @@
   "year": 2022,
   "players": "single",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "z-battle-yard",
+  "title": "Z Battle Yard",
+  "pitch": "Z Battle Yard — a browser action game, free to play in your browser.",
+  "description": "Z Battle Yard is a browser action game with a public web build and source. MIT on GitHub.",
+  "genre": "Action",
+  "tags": [
+   "shooter",
+   "horror",
+   "survival",
+   "3d",
+   "action"
+  ],
+  "repo": "https://github.com/miguelrg14/Z-Battle-Yard",
+  "licence": "MIT",
+  "playUrl": "https://miguelrg14.github.io/Z-Battle-Yard/",
+  "embed": true,
+  "thumbnail": "shots/z-battle-yard.webp",
+  "year": 2026,
+  "players": "single",
+  "added": "2026-12-14"
  },
  {
   "slug": "zabobon",

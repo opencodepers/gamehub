@@ -5,6 +5,49 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.0] - 2026-12-14
+
+A harvest that no longer stops at a thousand rows, and a capture that survives a
+page that kills the browser. The catalogue holds **2,185 games**, live at
+<https://opencodepers.github.io/gamehub/>. The release comes with
+`gamehub-v1.7.0-site.zip` for the built site and `gamehub-v1.7.0-catalogue.zip`
+for the data only.
+
+### Added
+
+- Sliced harvest. The search API stops at 1,000 results per query, so a query
+  that hits the cap is asked again in six star bands (`0`, `1..2`, `3..9`,
+  `10..49`, `50..499`, `>=500`), and a band that is still capped is asked
+  again for each year of the last push, 2013 to now. Six description phrases
+  (`"html5 game"`, `"browser game"`, `"playable in your browser"`,
+  `"canvas game"`, `"made in 48 hours"`, `"game jam entry"`) are asked the
+  same way. The pool grew from 33,618 to **46,894** repositories, 13,276 new
+  candidates, and `topic:canvas-game` alone returned 6,093 results in 21
+  slices where one query used to give 1,000.
+- A resumable capture. `out/capture-progress.json` records the repository, the
+  answer and the shot file after every page, and a later run skips it. Three
+  pages in a row that stop answering, or three that kill the browser, close it
+  and start a new one; each restart is logged and counted. `--minutes=40` stops
+  the run cleanly at the wall clock, so a long batch can finish over two runs.
+- 32 games, each with a picture of its play field, a description of ten to
+  twenty words, a genre, tags, an SPDX licence and its source. All 32 allow
+  framing and play inside GameHub.
+
+### Notes
+
+- The batch target was 300 new games. It added 32. The slicing found 13,276 new
+  candidates and the gate passed 156 of the ones it reached (the tree lookup
+  runs out of API calls after about 5,000 rows an hour), so the browser had 209
+  pages to open. It kept 237 pictures across the whole run, 149 of them in the
+  review sheets, and the eyes kept 32: most of the rest showed a title card, a
+  blank canvas, an empty UI card or a wallpaper. This batch had **21 browser
+  restarts** over 152 pages; one heavy page still costs a page and sometimes a
+  browser.
+- The 150 entries that passed the gate in 1.6.0 were opened through the resume:
+  26 of them kept a picture, and the ones that are in the catalogue came from
+  that pool.
+- The picture pass was not reopened: 561 cards still show a designed cover.
+
 ## [1.6.0] - 2026-12-14
 
 A new source for the pipeline, and a stricter gate in front of the browser. The

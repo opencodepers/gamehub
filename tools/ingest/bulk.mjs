@@ -232,13 +232,79 @@ const KEYWORDS = [
   'raylib web game', 'pygame web game', 'love2d html5 game',
 ];
 
+/**
+ * Description phrases, asked with `in:description`. A phrase is a stronger
+ * sign than a topic: a repository that says it is a browser game usually is
+ * one, whatever else it carries.
+ */
+const PHRASES = [
+  '"html5 game"',
+  '"browser game"',
+  '"playable in your browser"',
+  '"canvas game"',
+  '"made in 48 hours"',
+  '"game jam entry"',
+];
+
+/** The star bands of a sliced query. */
+const STAR_BANDS = ['0', '1..2', '3..9', '10..49', '50..499', '>=500'];
+
+/** Every page of one search, up to the 1,000-result cap. */
+async function searchPages(q, label, source, cache, seen) {
+  let added = 0;
+  let total = 0;
+  for (let page = 1; page <= 10; page += 1) {
+    const url = `/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=100&page=${page}`;
+    const body = await api(url, { search: true });
+    if (!body?.items?.length) break;
+    total = body.total_count ?? total;
+    for (const item of body.items) {
+      if (record(cache, seen, item, { label, source })) added += 1;
+    }
+    if (body.items.length < 100) break;
+  }
+  return { added, total };
+}
+
+/**
+ * One query, sliced until every slice fits under the 1,000-result cap. A query
+ * that is capped is asked again per star band, and a band that is still capped
+ * is asked again per year of the last push. Each slice is its own search, so a
+ * popular topic no longer stops at a thousand rows.
+ */
+async function searchSliced(q, label, source, cache, seen) {
+  const base = await searchPages(q, label, source, cache, seen);
+  let added = base.added;
+  let slices = 1;
+  let total = base.total;
+  if (base.total >= 1000) {
+    const now = new Date().getFullYear();
+    for (const band of STAR_BANDS) {
+      const bandQuery = `${q} stars:${band}`;
+      const bandResult = await searchPages(bandQuery, `${label} stars:${band}`, source, cache, seen);
+      added += bandResult.added;
+      slices += 1;
+      total += bandResult.total;
+      if (bandResult.total < 1000) continue;
+      for (let year = 2013; year <= now; year += 1) {
+        const yearQuery = `${bandQuery} pushed:${year}-01-01..${year}-12-31`;
+        const yearResult = await searchPages(yearQuery, `${label} stars:${band} ${year}`, source, cache, seen);
+        added += yearResult.added;
+        slices += 1;
+        total += yearResult.total;
+      }
+    }
+  }
+  return { added, total, slices };
+}
+
 async function harvestSearch() {
-  const pages = Number(arg('pages', '3'));
   const cache = loadCache();
   const seen = new Set(Object.keys(cache.repos));
   const queries = [
     ...TOPICS.map((topic) => ({ q: `topic:${topic} fork:false`, label: `topic:${topic}` })),
     ...KEYWORDS.map((words) => ({ q: `${words} in:name,description,readme fork:false`, label: words })),
+    ...PHRASES.map((words) => ({ q: `${words} in:description fork:false`, label: `phrase:${words}` })),
   ];
   const only = arg('query', '');
   // --new skips a query every earlier run already asked, which saves the whole
@@ -251,47 +317,9 @@ async function harvestSearch() {
   let added = 0;
 
   for (const { q, label } of list) {
-    for (let page = 1; page <= pages; page += 1) {
-      const url = `/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=100&page=${page}`;
-      const body = await api(url, { search: true });
-      if (!body?.items?.length) break;
-      for (const item of body.items) {
-        const repo = item.full_name;
-        if (seen.has(repo)) {
-          // The same repository found by a second query keeps one row.
-          if (!cache.repos[repo].queries.includes(label)) cache.repos[repo].queries.push(label);
-          continue;
-        }
-        seen.add(repo);
-        cache.repos[repo] = {
-          repo,
-          name: item.name,
-          owner: item.owner?.login ?? repo.split('/')[0],
-          title: clean(item.name),
-          description: clean(item.description ?? ''),
-          stars: item.stargazers_count ?? 0,
-          pushedAt: item.pushed_at ?? '',
-          createdAt: item.created_at ?? '',
-          licence: LICENCE_ALIAS[item.license?.spdx_id] ?? item.license?.spdx_id ?? '',
-          licenceName: item.license?.name ?? '',
-          licenceFile: Boolean(item.license),
-          homepage: clean(item.homepage ?? ''),
-          archived: Boolean(item.archived),
-          fork: Boolean(item.fork),
-          size: item.size ?? 0,
-          topics: item.topics ?? [],
-          links: [],
-          demo: '',
-          source: 'search',
-          queries: [label],
-          gate: null,
-          capture: null,
-        };
-        added += 1;
-      }
-      console.log(`${label} page ${page}: ${body.items.length} rows, ${added} new repositories`);
-      if (body.items.length < 100) break;
-    }
+    const result = await searchSliced(q, label, 'search', cache, seen);
+    added += result.added;
+    console.log(`${label}: ${result.total} results in ${result.slices} slices, ${result.added} new repositories`);
     saveCache(cache);
   }
 
@@ -440,9 +468,12 @@ async function harvest() {
   if (mode === 'jam' || mode === 'all') added += await harvestJam(cache, seen, pages);
   if (mode === 'build' || mode === 'all') added += await harvestBuilds(cache, seen);
 
-  const rows = Object.values(cache.repos).sort((a, b) => b.stars - a.stars);
+  // A source saves the cache itself, so the summary reads the file, not the
+  // copy this call started with.
+  const latest = loadCache();
+  const rows = Object.values(latest.repos).sort((a, b) => b.stars - a.stars);
   fs.writeFileSync(CANDIDATE_FILE, `${JSON.stringify(rows, null, 1)}\n`);
-  console.log(`harvest (${mode}): ${rows.length} repositories in the pool, ${seen.size - before} new in this call`);
+  console.log(`harvest (${mode}): ${rows.length} repositories in the pool, ${rows.length - before} new in this call`);
   void added;
 }
 
@@ -977,10 +1008,30 @@ async function capture() {
   const workers = Math.min(2, Number(arg('workers', '2')));
   // --source keeps a batch to the pools it was harvested from.
   const source = arg('source', '');
+  // --minutes stops the run cleanly, so a long batch can finish over two runs.
+  const minutes = Number(arg('minutes', '0'));
+  const deadline = minutes ? Date.now() + minutes * 60000 : 0;
   const sharp = (await import('sharp')).default;
   const { chromium } = await import('playwright');
   const cache = loadCache();
   const known = taken();
+
+  // Every page that is done is written here at once, so a later run skips it
+  // even when the cache write did not happen yet.
+  const PROGRESS_FILE = path.join(OUT, 'capture-progress.json');
+  const progress = { updated: null, restarts: 0, rows: {} };
+  try {
+    Object.assign(progress, JSON.parse(fs.readFileSync(PROGRESS_FILE, 'utf8')));
+  } catch {
+    /* the first run has no progress file */
+  }
+  if (!progress.rows) progress.rows = {};
+  const writeProgress = () => {
+    progress.updated = new Date().toISOString();
+    fs.writeFileSync(PROGRESS_FILE, `${JSON.stringify(progress, null, 1)}\n`);
+  };
+  let restarts = 0;
+  let stopped = false;
   if (flag('retry')) {
     // A browser that dies takes the page with it. That is not a verdict on the
     // game, so those rows are cleared and tried again.
@@ -999,6 +1050,8 @@ async function capture() {
   }
   const todo = Object.values(cache.repos)
     .filter((row) => row.gate?.status === 'pass' && !row.capture)
+    // A row the progress file already holds is done, whatever the cache says.
+    .filter((row) => !progress.rows[row.repo])
     .filter((row) => !source || row.source === source)
     .filter((row) => !known.repo.has(normUrl(`https://github.com/${row.repo}`)))
     .filter((row) => !known.url.has(normUrl(row.demo)))
@@ -1010,6 +1063,8 @@ async function capture() {
 
   const LAUNCH = {
     args: ['--no-sandbox', '--disable-dev-shm-usage', '--mute-audio', '--use-gl=swiftshader', '--enable-unsafe-swiftshader'],
+    // A launch that hangs must fail, not wait for ever.
+    timeout: 25000,
   };
   fs.mkdirSync(SHOTS, { recursive: true });
   const queue = [...todo];
@@ -1026,6 +1081,15 @@ async function capture() {
   const remember = (row, status, why, extra = {}) => {
     row.capture = { status, why, at: new Date().toISOString(), ...extra };
     reasons.set(why, (reasons.get(why) ?? 0) + 1);
+    progress.rows[row.repo] = {
+      repo: row.repo,
+      status,
+      why,
+      slug: extra.slug ?? null,
+      shot: extra.slug ? `shots/${extra.slug}.webp` : null,
+      at: row.capture.at,
+    };
+    writeProgress();
   };
 
   const tries = new Map();
@@ -1034,9 +1098,35 @@ async function capture() {
     Array.from({ length: workers }, async () => {
       // One browser per worker: a page that brings its browser down leaves the
       // other worker alone, and the row is put back in the queue.
-      let browser = await chromium.launch(LAUNCH);
-      while (queue.length && (!target || kept < target)) {
+      const startBrowser = async () => {
+        for (let attempt = 1; attempt <= 2; attempt += 1) {
+          try {
+            return await chromium.launch(LAUNCH);
+          } catch (error) {
+            console.log(`chromium launch failed: ${String(error?.message ?? error).slice(0, 60)}`);
+            await new Promise((resolve) => setTimeout(resolve, 2000));
+          }
+        }
+        return null;
+      };
+      let browser = await startBrowser();
+      let timeouts = 0;
+      let deaths = 0;
+      while (queue.length && (!target || kept < target) && !stopped) {
+        if (deadline && Date.now() > deadline) {
+          stopped = true;
+          console.log(`capture: wall clock reached after ${done} pages, ${kept} kept`);
+          break;
+        }
         const row = queue.shift();
+        if (!browser) {
+          browser = await startBrowser();
+          if (!browser) {
+            queue.unshift(row);
+            await new Promise((resolve) => setTimeout(resolve, 5000));
+            continue;
+          }
+        }
         let page;
         try {
           const slug = slugOf(row);
@@ -1059,11 +1149,11 @@ async function capture() {
           }
           // The first frame: a consent banner or a title screen is fine here,
           // because it only serves to prove that the picture changed.
-          const before = await page.screenshot({ type: 'png' });
+          const before = await page.screenshot({ type: 'png', timeout: 12000 });
           await start(page);
           await page.waitForTimeout(1300);
           const canvasBox = await biggestCanvas(page);
-          const after = await page.screenshot({ type: 'png' });
+          const after = await page.screenshot({ type: 'png', timeout: 12000 });
           if (!canvasBox) {
             remember(row, 'reject', 'no canvas on the page');
             continue;
@@ -1099,15 +1189,36 @@ async function capture() {
           kept += 1;
         } catch (error) {
           const message = String(error?.message ?? error);
-          if (/browser has been closed|Target page, context or browser|browser\.newPage|Target crashed|Protocol error/i.test(message)) {
-            await browser.close().catch(() => {});
-            browser = await chromium.launch(LAUNCH);
+          const died = /browser has been closed|Target page, context or browser|browser\.newPage|Target crashed|Protocol error/i.test(message);
+          const timedOut = /Timeout|timed out/i.test(message);
+          if (died || timedOut) {
+            timeouts = timedOut ? timeouts + 1 : 0;
+            deaths = died ? deaths + 1 : 0;
+            // Three failures in a row mean the browser is spent, not the rows:
+            // replace it once and carry on. One crash costs a page, not the
+            // whole browser, so a launch is not paid for every heavy game.
+            if (timeouts >= 3 || deaths >= 3) {
+              // A browser that stopped answering can also stop closing; the
+              // close gets a short window and the new one starts anyway.
+              await Promise.race([
+                browser?.close().catch(() => {}),
+                new Promise((resolve) => setTimeout(resolve, 8000)),
+              ]);
+              browser = await startBrowser();
+              progress.restarts += 1;
+              restarts += 1;
+              const why = died ? 'three pages killed it' : 'three timeouts in a row';
+              console.log(`chromium restart ${restarts} (${why}) at ${new Date().toISOString()}`);
+              writeProgress();
+              timeouts = 0;
+              deaths = 0;
+            }
             const count = (tries.get(row.repo) ?? 0) + 1;
             tries.set(row.repo, count);
             if (count <= 2) {
               queue.push(row);
             } else {
-              remember(row, 'reject', 'browser died three times');
+              remember(row, 'reject', timedOut ? 'page timed out three times' : 'browser died three times');
             }
           } else {
             remember(row, 'reject', `page error ${message.slice(0, 40)}`);
@@ -1115,18 +1226,27 @@ async function capture() {
         } finally {
           done += 1;
           // The page is closed as soon as the game is done with it.
-          if (page) await page.close().catch(() => {});
+          if (page) {
+            await Promise.race([
+              page.close().catch(() => {}),
+              new Promise((resolve) => setTimeout(resolve, 6000)),
+            ]);
+          }
           if (done % 10 === 0) {
             saveCache(cache);
             console.log(`capture ${done}/${todo.length}, kept ${kept}`);
           }
         }
       }
-      await browser.close().catch(() => {});
+      await Promise.race([
+        browser?.close().catch(() => {}),
+        new Promise((resolve) => setTimeout(resolve, 8000)),
+      ]);
     }),
   );
   saveCache(cache);
-  console.log(`capture: ${todo.length} pages, ${kept} kept`);
+  writeProgress();
+  console.log(`capture: ${todo.length} pages, ${kept} kept, ${restarts} restarts`);
   for (const [why, count] of [...reasons.entries()].sort((a, b) => b[1] - a[1])) console.log(`  ${count}  ${why}`);
 }
 
@@ -1175,6 +1295,7 @@ async function clip(page, box) {
   const y = Math.max(0, Math.min(box.y, viewport.height - 100));
   return page.screenshot({
     type: 'png',
+    timeout: 12000,
     clip: {
       x,
       y,

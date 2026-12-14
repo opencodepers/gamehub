@@ -6,10 +6,10 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 2,153 of them. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 2,185 of them. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
-| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,592 cards use one. |
+| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,624 cards use one. |
 | Pipeline scratch files | `tools/ingest/out/` | `bulk-cache.json` (every repository the bulk pipeline has checked), `bulk-candidates.json`, `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
@@ -110,9 +110,9 @@ four steps, each with its own file, so a stopped run keeps its work.
 
 | Step | Gate | Output |
 | --- | --- | --- |
-| `harvest` | none: it only collects, from four sources — the repository search over topics and phrases, the js13kGames organisation, the jam topics (`js13k`, `js13kgames`, `ludum-dare`, `ggj`, `game-jam`, `gamedevjs`), and the code search for a `dist/` build with a canvas. Each row keeps its source. | `out/bulk-candidates.json` and the cache: repo, stars, last push, licence, homepage, topics, description, source |
+| `harvest` | none: it only collects, from four sources — the repository search over topics, keyword phrases and description phrases, the js13kGames organisation, the jam topics (`js13k`, `js13kgames`, `ludum-dare`, `ggj`, `game-jam`, `gamedevjs`), and the code search for a `dist/` build with a canvas. The search stops at 1,000 results per query, so a capped query is sliced by star band and then by year of the last push; each slice is its own search. Each row keeps its source. | `out/bulk-candidates.json` and the cache: repo, stars, last push, licence, homepage, topics, description, source |
 | `gate` | a build in the repository: an `index.html` at the root or in `dist/`, `build/`, `docs/` or a subfolder the tree finds, with a canvas and a game engine or a game loop in the page or its scripts; not an engine, the engine's own example, a template, tool, tutorial, asset pack, portfolio, remake or remaster; a licence file with an SPDX id the catalogue records; a demo or Pages link that answers 200 as HTML and holds a canvas element | the demo URL, the build path and the `embed` answer |
-| `capture` | one Chromium, two pages at a time, a page per game closed at once; a canvas of 320 by 240 or more, a frame that is not blank or flat, and a frame that changed after input | `public/shots/<slug>.webp`, 880 by 495 |
+| `capture` | one Chromium, two pages at a time, a page per game closed at once; a canvas of 320 by 240 or more, a frame that is not blank or flat, and a frame that changed after input. It is resumable: `out/capture-progress.json` is written after every page, a new browser replaces one that three pages in a row left unanswered, and `--minutes=40` stops cleanly. | `public/shots/<slug>.webp`, 880 by 495; `out/capture-progress.json` |
 | `add` | no duplicate slug, title, play URL or repository; a description of ten to twenty words from the repository | one row in `games.json`, `screens.json` (`ok`) and `frames.json` |
 
 ```bash

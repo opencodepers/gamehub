@@ -1,0 +1,1222 @@
+{
+ "updated": "2026-12-14T07:28:02.428Z",
+ "restarts": 21,
+ "rows": {
+  "Aveek-Saha/Chrome-dinosaur-game-clone": {
+   "repo": "Aveek-Saha/Chrome-dinosaur-game-clone",
+   "status": "reject",
+   "why": "blank or flat frame (sd 0)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:12:01.501Z"
+  },
+  "johannruiz/Daytona-USA-Web": {
+   "repo": "johannruiz/Daytona-USA-Web",
+   "status": "reject",
+   "why": "browser died three times",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:12:03.103Z"
+  },
+  "js13kGames/4o4": {
+   "repo": "js13kGames/4o4",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "4o4",
+   "shot": "shots/4o4.webp",
+   "at": "2026-12-14T06:45:45.888Z"
+  },
+  "js13kGames/robotstxt": {
+   "repo": "js13kGames/robotstxt",
+   "status": "reject",
+   "why": "blank or flat frame (sd 16)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:45:50.970Z"
+  },
+  "js13kGames/rino-finding-love": {
+   "repo": "js13kGames/rino-finding-love",
+   "status": "reject",
+   "why": "browser died three times",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:45:58.168Z"
+  },
+  "CursedPrograms/KillerStardust": {
+   "repo": "CursedPrograms/KillerStardust",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "killerstardust",
+   "shot": "shots/killerstardust.webp",
+   "at": "2026-12-14T06:53:31.758Z"
+  },
+  "JVidalN/brick-game-car-racing": {
+   "repo": "JVidalN/brick-game-car-racing",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:53:32.120Z"
+  },
+  "nickdraper8/gun-runner": {
+   "repo": "nickdraper8/gun-runner",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "gun-runner",
+   "shot": "shots/gun-runner.webp",
+   "at": "2026-12-14T06:53:37.221Z"
+  },
+  "VrtxOmega/sovereign-arcade": {
+   "repo": "VrtxOmega/sovereign-arcade",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sovereign-arcade",
+   "shot": "shots/sovereign-arcade.webp",
+   "at": "2026-12-14T06:53:43.354Z"
+  },
+  "DhanushNehru/grand-theft-car": {
+   "repo": "DhanushNehru/grand-theft-car",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "grand-theft-car",
+   "shot": "shots/grand-theft-car.webp",
+   "at": "2026-12-14T06:53:51.748Z"
+  },
+  "baselhusam/icy-tower-reloaded": {
+   "repo": "baselhusam/icy-tower-reloaded",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "icy-tower-reloaded",
+   "shot": "shots/icy-tower-reloaded.webp",
+   "at": "2026-12-14T06:54:01.130Z"
+  },
+  "Omar-webcloud/Role-Playing-Game": {
+   "repo": "Omar-webcloud/Role-Playing-Game",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "role-playing-game",
+   "shot": "shots/role-playing-game.webp",
+   "at": "2026-12-14T06:54:08.347Z"
+  },
+  "vCore420/Cynrith": {
+   "repo": "vCore420/Cynrith",
+   "status": "reject",
+   "why": "page error page.evaluate: TypeError: Cannot read pr",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:54:10.926Z"
+  },
+  "jas-singh-code/ProjectPark2": {
+   "repo": "jas-singh-code/ProjectPark2",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "projectpark2",
+   "shot": "shots/projectpark2.webp",
+   "at": "2026-12-14T06:54:14.165Z"
+  },
+  "V-Songbird/promptly-dead": {
+   "repo": "V-Songbird/promptly-dead",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "promptly-dead",
+   "shot": "shots/promptly-dead.webp",
+   "at": "2026-12-14T06:54:18.598Z"
+  },
+  "QueCue/snake-game": {
+   "repo": "QueCue/snake-game",
+   "status": "reject",
+   "why": "duplicate slug",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:54:18.606Z"
+  },
+  "HypnoLaser/Snaik": {
+   "repo": "HypnoLaser/Snaik",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:54:24.130Z"
+  },
+  "MDJAmin/pong-game-html5-canvas-javascript-browser-game": {
+   "repo": "MDJAmin/pong-game-html5-canvas-javascript-browser-game",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "pong-game-html5-canvas-javascript-browser-game",
+   "shot": "shots/pong-game-html5-canvas-javascript-browser-game.webp",
+   "at": "2026-12-14T06:54:30.053Z"
+  },
+  "thecrusader25225/space-shooter": {
+   "repo": "thecrusader25225/space-shooter",
+   "status": "reject",
+   "why": "duplicate slug",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:54:30.067Z"
+  },
+  "jackyscript/rpg-game": {
+   "repo": "jackyscript/rpg-game",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "rpg-game",
+   "shot": "shots/rpg-game.webp",
+   "at": "2026-12-14T06:54:36.358Z"
+  },
+  "tinkerer0/mote_game": {
+   "repo": "tinkerer0/mote_game",
+   "status": "reject",
+   "why": "blank or flat frame (sd 15)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:54:44.885Z"
+  },
+  "fanquanpp/payload-synthesis": {
+   "repo": "fanquanpp/payload-synthesis",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "payload-synthesis",
+   "shot": "shots/payload-synthesis.webp",
+   "at": "2026-12-14T06:54:56.694Z"
+  },
+  "cvkissing-tech/Cake-Stack--Sweet-Rush": {
+   "repo": "cvkissing-tech/Cake-Stack--Sweet-Rush",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "cake-stack-sweet-rush",
+   "shot": "shots/cake-stack-sweet-rush.webp",
+   "at": "2026-12-14T06:55:04.206Z"
+  },
+  "MarcoZorn/Metronomicon": {
+   "repo": "MarcoZorn/Metronomicon",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:55:08.158Z"
+  },
+  "DevRubenArevalo/from-nothing": {
+   "repo": "DevRubenArevalo/from-nothing",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "from-nothing",
+   "shot": "shots/from-nothing.webp",
+   "at": "2026-12-14T06:55:10.401Z"
+  },
+  "fanquanpp/destijl-platformer": {
+   "repo": "fanquanpp/destijl-platformer",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "destijl-platformer",
+   "shot": "shots/destijl-platformer.webp",
+   "at": "2026-12-14T06:55:13.269Z"
+  },
+  "iamrichmack111/clownword-desert": {
+   "repo": "iamrichmack111/clownword-desert",
+   "status": "reject",
+   "why": "browser died three times",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:56:03.116Z"
+  },
+  "QianLieXian/simple-isaac-made-in-html-by-gpt5": {
+   "repo": "QianLieXian/simple-isaac-made-in-html-by-gpt5",
+   "status": "reject",
+   "why": "browser died three times",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:56:22.792Z"
+  },
+  "VibezZzCoder/coqui-3d": {
+   "repo": "VibezZzCoder/coqui-3d",
+   "status": "reject",
+   "why": "page timed out three times",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:56:39.153Z"
+  },
+  "aymansalkhatib/ghasaq": {
+   "repo": "aymansalkhatib/ghasaq",
+   "status": "reject",
+   "why": "page timed out three times",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:56:44.297Z"
+  },
+  "bence-toth/space-drifter": {
+   "repo": "bence-toth/space-drifter",
+   "status": "reject",
+   "why": "blank or flat frame (sd 9)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:02.093Z"
+  },
+  "giorgosn/wallbrawl": {
+   "repo": "giorgosn/wallbrawl",
+   "status": "reject",
+   "why": "blank or flat frame (sd 10)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:02.242Z"
+  },
+  "ChristianOellers/Vector-Storm": {
+   "repo": "ChristianOellers/Vector-Storm",
+   "status": "reject",
+   "why": "blank or flat frame (sd 5)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:07.374Z"
+  },
+  "Deseteral/shelter-rampage": {
+   "repo": "Deseteral/shelter-rampage",
+   "status": "reject",
+   "why": "blank or flat frame (sd 0)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:07.488Z"
+  },
+  "tonym128/ArduRacerFx": {
+   "repo": "tonym128/ArduRacerFx",
+   "status": "reject",
+   "why": "blank or flat frame (sd 10)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:15.507Z"
+  },
+  "JellyFish2077/dungeon-py": {
+   "repo": "JellyFish2077/dungeon-py",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:15.510Z"
+  },
+  "humancto/rogue-ts": {
+   "repo": "humancto/rogue-ts",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:21.189Z"
+  },
+  "yzbx1379/ECHO-TOWER": {
+   "repo": "yzbx1379/ECHO-TOWER",
+   "status": "reject",
+   "why": "blank or flat frame (sd 7)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:23.934Z"
+  },
+  "saacostam/3d-tower-defense": {
+   "repo": "saacostam/3d-tower-defense",
+   "status": "reject",
+   "why": "blank or flat frame (sd 5)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:29.810Z"
+  },
+  "thegamerbay/neon-dopamine": {
+   "repo": "thegamerbay/neon-dopamine",
+   "status": "reject",
+   "why": "blank or flat frame (sd 20)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:57:35.716Z"
+  },
+  "Srynetix/sc-space-shooter": {
+   "repo": "Srynetix/sc-space-shooter",
+   "status": "reject",
+   "why": "blank or flat frame (sd 20)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:58:08.910Z"
+  },
+  "ascender1729/asteroid-dodge": {
+   "repo": "ascender1729/asteroid-dodge",
+   "status": "reject",
+   "why": "blank or flat frame (sd 11)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:58:14.323Z"
+  },
+  "Zombie-Kaiser/delver-web": {
+   "repo": "Zombie-Kaiser/delver-web",
+   "status": "reject",
+   "why": "blank or flat frame (sd 0)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:58:16.015Z"
+  },
+  "richardyusan/multihero-web": {
+   "repo": "richardyusan/multihero-web",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:58:19.335Z"
+  },
+  "Samuelpedroso-dev/slink-io": {
+   "repo": "Samuelpedroso-dev/slink-io",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "slink-io",
+   "shot": "shots/slink-io.webp",
+   "at": "2026-12-14T06:58:24.238Z"
+  },
+  "nikhilrana2715/Doodle-Jump-website-Game": {
+   "repo": "nikhilrana2715/Doodle-Jump-website-Game",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "doodle-jump-website-game",
+   "shot": "shots/doodle-jump-website-game.webp",
+   "at": "2026-12-14T06:58:25.565Z"
+  },
+  "Sunrit-dev/june-gun-game": {
+   "repo": "Sunrit-dev/june-gun-game",
+   "status": "reject",
+   "why": "blank or flat frame (sd 3)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:58:31.335Z"
+  },
+  "engincanklmci/cafe-rush": {
+   "repo": "engincanklmci/cafe-rush",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "cafe-rush",
+   "shot": "shots/cafe-rush.webp",
+   "at": "2026-12-14T06:58:35.817Z"
+  },
+  "mokrosi/Gravity-Goose-Browser-Games": {
+   "repo": "mokrosi/Gravity-Goose-Browser-Games",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "gravity-goose-browser-games",
+   "shot": "shots/gravity-goose-browser-games.webp",
+   "at": "2026-12-14T06:58:42.326Z"
+  },
+  "VISHNU-ARAVIND-99/Retro-Snake-Game": {
+   "repo": "VISHNU-ARAVIND-99/Retro-Snake-Game",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:58:47.500Z"
+  },
+  "MechtaFork/JumpJump": {
+   "repo": "MechtaFork/JumpJump",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "jumpjump",
+   "shot": "shots/jumpjump.webp",
+   "at": "2026-12-14T06:58:54.473Z"
+  },
+  "ColinAIbyte/doudou-maze": {
+   "repo": "ColinAIbyte/doudou-maze",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "doudou-maze",
+   "shot": "shots/doudou-maze.webp",
+   "at": "2026-12-14T06:59:01.275Z"
+  },
+  "HimanshuYadxx/snake-game": {
+   "repo": "HimanshuYadxx/snake-game",
+   "status": "reject",
+   "why": "duplicate slug",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:02.345Z"
+  },
+  "Mark44928/GrubBlastersHTML": {
+   "repo": "Mark44928/GrubBlastersHTML",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "grubblastershtml",
+   "shot": "shots/grubblastershtml.webp",
+   "at": "2026-12-14T06:59:11.163Z"
+  },
+  "daiyu3659/fish": {
+   "repo": "daiyu3659/fish",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "fish",
+   "shot": "shots/fish.webp",
+   "at": "2026-12-14T06:59:11.909Z"
+  },
+  "masa3418/archipel": {
+   "repo": "masa3418/archipel",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "archipel",
+   "shot": "shots/archipel.webp",
+   "at": "2026-12-14T06:59:18.880Z"
+  },
+  "VibezZzCoder/EUC-thrills": {
+   "repo": "VibezZzCoder/EUC-thrills",
+   "status": "reject",
+   "why": "blank or flat frame (sd 5)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:19.442Z"
+  },
+  "karinnielsen/strike-first": {
+   "repo": "karinnielsen/strike-first",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:24.477Z"
+  },
+  "mikeldking/vimberman": {
+   "repo": "mikeldking/vimberman",
+   "status": "reject",
+   "why": "blank or flat frame (sd 5)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:26.686Z"
+  },
+  "Cabbagetic/asteroids-game": {
+   "repo": "Cabbagetic/asteroids-game",
+   "status": "reject",
+   "why": "blank or flat frame (sd 17)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:32.141Z"
+  },
+  "rishibanota/Code-Arcade": {
+   "repo": "rishibanota/Code-Arcade",
+   "status": "reject",
+   "why": "duplicate slug",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:32.147Z"
+  },
+  "marcelpetrick/OdoakersAquariumSpiel": {
+   "repo": "marcelpetrick/OdoakersAquariumSpiel",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "odoakersaquariumspiel",
+   "shot": "shots/odoakersaquariumspiel.webp",
+   "at": "2026-12-14T06:59:38.644Z"
+  },
+  "PJH-Eric/draw-guess": {
+   "repo": "PJH-Eric/draw-guess",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:43.180Z"
+  },
+  "PJH-Eric/stair-kids": {
+   "repo": "PJH-Eric/stair-kids",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:44.343Z"
+  },
+  "taggedzi/neon-nexis": {
+   "repo": "taggedzi/neon-nexis",
+   "status": "reject",
+   "why": "blank or flat frame (sd 6)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:49.612Z"
+  },
+  "jdardash/alien-escape": {
+   "repo": "jdardash/alien-escape",
+   "status": "reject",
+   "why": "blank or flat frame (sd 13)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:50.056Z"
+  },
+  "MetaMaaz/broker-tycoon": {
+   "repo": "MetaMaaz/broker-tycoon",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:54.873Z"
+  },
+  "jthecoder12/BrickBreakerNew": {
+   "repo": "jthecoder12/BrickBreakerNew",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T06:59:55.385Z"
+  },
+  "JaiGod/deadline-district": {
+   "repo": "JaiGod/deadline-district",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:00:00.310Z"
+  },
+  "miguelrg14/Z-Battle-Yard": {
+   "repo": "miguelrg14/Z-Battle-Yard",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "z-battle-yard",
+   "shot": "shots/z-battle-yard.webp",
+   "at": "2026-12-14T07:00:08.863Z"
+  },
+  "Jayanth7416/deathloop-ai": {
+   "repo": "Jayanth7416/deathloop-ai",
+   "status": "reject",
+   "why": "blank or flat frame (sd 8)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:00:14.141Z"
+  },
+  "slonce70/zombie-world-rescue": {
+   "repo": "slonce70/zombie-world-rescue",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "zombie-world-rescue",
+   "shot": "shots/zombie-world-rescue.webp",
+   "at": "2026-12-14T07:00:18.970Z"
+  },
+  "kraewon7422/fallen-memoir": {
+   "repo": "kraewon7422/fallen-memoir",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "fallen-memoir",
+   "shot": "shots/fallen-memoir.webp",
+   "at": "2026-12-14T07:00:19.766Z"
+  },
+  "db0/hypnagonia": {
+   "repo": "db0/hypnagonia",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:00:24.410Z"
+  },
+  "BaseMax/WebSnakeGame": {
+   "repo": "BaseMax/WebSnakeGame",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "websnakegame",
+   "shot": "shots/websnakegame.webp",
+   "at": "2026-12-14T07:00:30.050Z"
+  },
+  "AICoderProject/chain-drop-lab": {
+   "repo": "AICoderProject/chain-drop-lab",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "chain-drop-lab",
+   "shot": "shots/chain-drop-lab.webp",
+   "at": "2026-12-14T07:00:35.618Z"
+  },
+  "DSDmark/PingPong": {
+   "repo": "DSDmark/PingPong",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "pingpong",
+   "shot": "shots/pingpong.webp",
+   "at": "2026-12-14T07:00:39.100Z"
+  },
+  "imshota1009/Bloom-Keeper": {
+   "repo": "imshota1009/Bloom-Keeper",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:01:01.905Z"
+  },
+  "OutlawAndy/asteroids": {
+   "repo": "OutlawAndy/asteroids",
+   "status": "reject",
+   "why": "blank or flat frame (sd 9)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:01:06.282Z"
+  },
+  "jennhuynh02/Sushi-Go-Round": {
+   "repo": "jennhuynh02/Sushi-Go-Round",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sushi-go-round",
+   "shot": "shots/sushi-go-round.webp",
+   "at": "2026-12-14T07:01:07.147Z"
+  },
+  "ezioleq/TheBilleh": {
+   "repo": "ezioleq/TheBilleh",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "thebilleh",
+   "shot": "shots/thebilleh.webp",
+   "at": "2026-12-14T07:01:12.555Z"
+  },
+  "Adoptsomekids/Piolin-Bird-Phaser-Videogame": {
+   "repo": "Adoptsomekids/Piolin-Bird-Phaser-Videogame",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:01:13.753Z"
+  },
+  "ArcE404/a-spaceship-game": {
+   "repo": "ArcE404/a-spaceship-game",
+   "status": "reject",
+   "why": "blank or flat frame (sd 35)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:01:19.700Z"
+  },
+  "gadiim/Space_Blast": {
+   "repo": "gadiim/Space_Blast",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "space-blast",
+   "shot": "shots/space-blast.webp",
+   "at": "2026-12-14T07:01:25.252Z"
+  },
+  "jeiel85/fortuna-dice-show": {
+   "repo": "jeiel85/fortuna-dice-show",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "fortuna-dice-show",
+   "shot": "shots/fortuna-dice-show.webp",
+   "at": "2026-12-14T07:01:31.208Z"
+  },
+  "ctbot000/soccer-game": {
+   "repo": "ctbot000/soccer-game",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:01:37.862Z"
+  },
+  "fanquanpp/overflow-pigment": {
+   "repo": "fanquanpp/overflow-pigment",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:01:43.080Z"
+  },
+  "MechtaFork/FallingBlocks": {
+   "repo": "MechtaFork/FallingBlocks",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "fallingblocks",
+   "shot": "shots/fallingblocks.webp",
+   "at": "2026-12-14T07:01:51.154Z"
+  },
+  "OJ102/IRLSurfer": {
+   "repo": "OJ102/IRLSurfer",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "irlsurfer",
+   "shot": "shots/irlsurfer.webp",
+   "at": "2026-12-14T07:01:58.152Z"
+  },
+  "qiansunBAGE/pause-water": {
+   "repo": "qiansunBAGE/pause-water",
+   "status": "reject",
+   "why": "blank or flat frame (sd 6)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:02:03.371Z"
+  },
+  "wychmod/air-poker": {
+   "repo": "wychmod/air-poker",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "air-poker",
+   "shot": "shots/air-poker.webp",
+   "at": "2026-12-14T07:02:04.636Z"
+  },
+  "jamesccupps/EightFold": {
+   "repo": "jamesccupps/EightFold",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "eightfold",
+   "shot": "shots/eightfold.webp",
+   "at": "2026-12-14T07:02:10.803Z"
+  },
+  "PrabhjotSodhi/large-language-mayhem": {
+   "repo": "PrabhjotSodhi/large-language-mayhem",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "large-language-mayhem",
+   "shot": "shots/large-language-mayhem.webp",
+   "at": "2026-12-14T07:02:11.286Z"
+  },
+  "xiuxxx0/snake-game": {
+   "repo": "xiuxxx0/snake-game",
+   "status": "reject",
+   "why": "duplicate slug",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:02:11.292Z"
+  },
+  "esayler/game-time": {
+   "repo": "esayler/game-time",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "game-time",
+   "shot": "shots/game-time.webp",
+   "at": "2026-12-14T07:02:16.943Z"
+  },
+  "rafiul254/Memory_Heist": {
+   "repo": "rafiul254/Memory_Heist",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "memory-heist",
+   "shot": "shots/memory-heist.webp",
+   "at": "2026-12-14T07:02:21.311Z"
+  },
+  "rrc-898/ascii-arcade": {
+   "repo": "rrc-898/ascii-arcade",
+   "status": "reject",
+   "why": "blank or flat frame (sd 10)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:02:22.210Z"
+  },
+  "Yelle-stack/BreakoutGame": {
+   "repo": "Yelle-stack/BreakoutGame",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "breakoutgame",
+   "shot": "shots/breakoutgame.webp",
+   "at": "2026-12-14T07:02:26.524Z"
+  },
+  "ProPaint/openairstrike": {
+   "repo": "ProPaint/openairstrike",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:02:38.171Z"
+  },
+  "tulustul/shutter-asylum": {
+   "repo": "tulustul/shutter-asylum",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "shutter-asylum",
+   "shot": "shots/shutter-asylum.webp",
+   "at": "2026-12-14T07:02:43.614Z"
+  },
+  "skorotkiewicz/psycho-odin": {
+   "repo": "skorotkiewicz/psycho-odin",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "psycho-odin",
+   "shot": "shots/psycho-odin.webp",
+   "at": "2026-12-14T07:02:52.976Z"
+  },
+  "Hope41/the-mitigator": {
+   "repo": "Hope41/the-mitigator",
+   "status": "reject",
+   "why": "blank or flat frame (sd 0)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:02:58.173Z"
+  },
+  "k4j8/my-game": {
+   "repo": "k4j8/my-game",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:03:03.682Z"
+  },
+  "Elchin-Novruzov/Fight-game-With-JS": {
+   "repo": "Elchin-Novruzov/Fight-game-With-JS",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "fight-game-with-js",
+   "shot": "shots/fight-game-with-js.webp",
+   "at": "2026-12-14T07:03:08.887Z"
+  },
+  "LeonWilzer/Godot-Test-FPS": {
+   "repo": "LeonWilzer/Godot-Test-FPS",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:03:16.798Z"
+  },
+  "simondiep/retro-racer": {
+   "repo": "simondiep/retro-racer",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "retro-racer",
+   "shot": "shots/retro-racer.webp",
+   "at": "2026-12-14T07:03:24.656Z"
+  },
+  "alaingalvan/ora": {
+   "repo": "alaingalvan/ora",
+   "status": "reject",
+   "why": "blank or flat frame (sd 4)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:03:29.982Z"
+  },
+  "zees-games/fc-weapons": {
+   "repo": "zees-games/fc-weapons",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:03:35.308Z"
+  },
+  "luangrezende/dungeon-scape-lua": {
+   "repo": "luangrezende/dungeon-scape-lua",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "dungeon-scape-lua",
+   "shot": "shots/dungeon-scape-lua.webp",
+   "at": "2026-12-14T07:04:46.624Z"
+  },
+  "jkarjala/starmines-tng": {
+   "repo": "jkarjala/starmines-tng",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "starmines-tng",
+   "shot": "shots/starmines-tng.webp",
+   "at": "2026-12-14T07:04:52.757Z"
+  },
+  "intfai/monster-quest": {
+   "repo": "intfai/monster-quest",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "monster-quest",
+   "shot": "shots/monster-quest.webp",
+   "at": "2026-12-14T07:04:58.341Z"
+  },
+  "dozer8383/galactic-grand-prix": {
+   "repo": "dozer8383/galactic-grand-prix",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "galactic-grand-prix",
+   "shot": "shots/galactic-grand-prix.webp",
+   "at": "2026-12-14T07:05:04.123Z"
+  },
+  "zees-games/mg-buses-from-hell": {
+   "repo": "zees-games/mg-buses-from-hell",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:05:09.441Z"
+  },
+  "anvibe/coinsole": {
+   "repo": "anvibe/coinsole",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:05:22.520Z"
+  },
+  "Noaquim/sticky-clash": {
+   "repo": "Noaquim/sticky-clash",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "sticky-clash",
+   "shot": "shots/sticky-clash.webp",
+   "at": "2026-12-14T07:05:30.752Z"
+  },
+  "taciano-perez/santa-paravia-web": {
+   "repo": "taciano-perez/santa-paravia-web",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:05:35.713Z"
+  },
+  "Lingelo/bomberman.js": {
+   "repo": "Lingelo/bomberman.js",
+   "status": "reject",
+   "why": "duplicate slug",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:05:35.715Z"
+  },
+  "TheIceTube/IceTube": {
+   "repo": "TheIceTube/IceTube",
+   "status": "reject",
+   "why": "blank or flat frame (sd 12)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:05:41.212Z"
+  },
+  "VibezZzCoder/clawd-pop": {
+   "repo": "VibezZzCoder/clawd-pop",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "clawd-pop",
+   "shot": "shots/clawd-pop.webp",
+   "at": "2026-12-14T07:06:23.360Z"
+  },
+  "zzzfu411/bakemono": {
+   "repo": "zzzfu411/bakemono",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "bakemono",
+   "shot": "shots/bakemono.webp",
+   "at": "2026-12-14T07:06:30.519Z"
+  },
+  "rei1024/game-of-life-3d": {
+   "repo": "rei1024/game-of-life-3d",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "game-of-life-3d",
+   "shot": "shots/game-of-life-3d.webp",
+   "at": "2026-12-14T07:06:42.005Z"
+  },
+  "zees-games/game-hide-n-seek": {
+   "repo": "zees-games/game-hide-n-seek",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:06:47.381Z"
+  },
+  "windowod/northline-rally": {
+   "repo": "windowod/northline-rally",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:06:53.162Z"
+  },
+  "zees-games/mg-dangerous-delivery": {
+   "repo": "zees-games/mg-dangerous-delivery",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:06:58.403Z"
+  },
+  "zees-games/lam-maps": {
+   "repo": "zees-games/lam-maps",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:07:50.791Z"
+  },
+  "VictorZakharov/void-harvest-game": {
+   "repo": "VictorZakharov/void-harvest-game",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "void-harvest-game",
+   "shot": "shots/void-harvest-game.webp",
+   "at": "2026-12-14T07:08:52.961Z"
+  },
+  "Nuu-maan/type-race": {
+   "repo": "Nuu-maan/type-race",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "type-race",
+   "shot": "shots/type-race.webp",
+   "at": "2026-12-14T07:09:11.331Z"
+  },
+  "LeonGrothus/pygame-pinball": {
+   "repo": "LeonGrothus/pygame-pinball",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:09:16.439Z"
+  },
+  "Misstery13/Syncopation": {
+   "repo": "Misstery13/Syncopation",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "syncopation",
+   "shot": "shots/syncopation.webp",
+   "at": "2026-12-14T07:09:21.659Z"
+  },
+  "hvboulders/claude-crypt": {
+   "repo": "hvboulders/claude-crypt",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:09:27.762Z"
+  },
+  "lexdoudkin/tokken": {
+   "repo": "lexdoudkin/tokken",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "tokken",
+   "shot": "shots/tokken.webp",
+   "at": "2026-12-14T07:09:49.650Z"
+  },
+  "Nonahex-4/cambrian-apex": {
+   "repo": "Nonahex-4/cambrian-apex",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:09:54.631Z"
+  },
+  "bilzz1326/starlight": {
+   "repo": "bilzz1326/starlight",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "starlight",
+   "shot": "shots/starlight.webp",
+   "at": "2026-12-14T07:25:08.605Z"
+  },
+  "dieselinc/dieselroids": {
+   "repo": "dieselinc/dieselroids",
+   "status": "reject",
+   "why": "blank or flat frame (sd 24)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:25:13.936Z"
+  },
+  "wonderful-guy/pixel-duel": {
+   "repo": "wonderful-guy/pixel-duel",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "pixel-duel",
+   "shot": "shots/pixel-duel.webp",
+   "at": "2026-12-14T07:25:19.481Z"
+  },
+  "Lemelson/casino-by-ai": {
+   "repo": "Lemelson/casino-by-ai",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "casino-by-ai",
+   "shot": "shots/casino-by-ai.webp",
+   "at": "2026-12-14T07:25:25.006Z"
+  },
+  "sgrprmnk/tableTennis": {
+   "repo": "sgrprmnk/tableTennis",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "tabletennis",
+   "shot": "shots/tabletennis.webp",
+   "at": "2026-12-14T07:25:30.529Z"
+  },
+  "J4S0Nc/flappybrent": {
+   "repo": "J4S0Nc/flappybrent",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "flappybrent",
+   "shot": "shots/flappybrent.webp",
+   "at": "2026-12-14T07:25:36.614Z"
+  },
+  "jcfieldsdev/columns": {
+   "repo": "jcfieldsdev/columns",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "columns",
+   "shot": "shots/columns.webp",
+   "at": "2026-12-14T07:25:42.477Z"
+  },
+  "goufugui615-ui/zeus-path-to-godhood": {
+   "repo": "goufugui615-ui/zeus-path-to-godhood",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "zeus-path-to-godhood",
+   "shot": "shots/zeus-path-to-godhood.webp",
+   "at": "2026-12-14T07:25:50.330Z"
+  },
+  "mert574/gravity-pong": {
+   "repo": "mert574/gravity-pong",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:25:58.833Z"
+  },
+  "Z3R0ZIGMA/VOID": {
+   "repo": "Z3R0ZIGMA/VOID",
+   "status": "reject",
+   "why": "blank or flat frame (sd 10)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:26:04.473Z"
+  },
+  "Ralpberry-Labs/super-dario": {
+   "repo": "Ralpberry-Labs/super-dario",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "super-dario",
+   "shot": "shots/super-dario.webp",
+   "at": "2026-12-14T07:26:10.825Z"
+  },
+  "Md-Manam-Khan/Orbit-Hopper": {
+   "repo": "Md-Manam-Khan/Orbit-Hopper",
+   "status": "reject",
+   "why": "blank or flat frame (sd 6)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:26:19.400Z"
+  },
+  "silent-reader-cn/duo-fold-game": {
+   "repo": "silent-reader-cn/duo-fold-game",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "duo-fold-game",
+   "shot": "shots/duo-fold-game.webp",
+   "at": "2026-12-14T07:27:01.225Z"
+  },
+  "A-z-i-z-z/emberdeep": {
+   "repo": "A-z-i-z-z/emberdeep",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "emberdeep",
+   "shot": "shots/emberdeep.webp",
+   "at": "2026-12-14T07:27:08.950Z"
+  },
+  "3289987054/lunar-colony": {
+   "repo": "3289987054/lunar-colony",
+   "status": "reject",
+   "why": "nothing moved and the frame is plain",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:27:14.934Z"
+  },
+  "zeekecc/novaduel": {
+   "repo": "zeekecc/novaduel",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "novaduel",
+   "shot": "shots/novaduel.webp",
+   "at": "2026-12-14T07:27:21.328Z"
+  },
+  "ColinAIbyte/neon-maze": {
+   "repo": "ColinAIbyte/neon-maze",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "neon-maze",
+   "shot": "shots/neon-maze.webp",
+   "at": "2026-12-14T07:27:26.912Z"
+  },
+  "hc-ui/battle-royale-lite": {
+   "repo": "hc-ui/battle-royale-lite",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-14T07:27:32.672Z"
+  },
+  "JJDBT/token-survivors": {
+   "repo": "JJDBT/token-survivors",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "token-survivors",
+   "shot": "shots/token-survivors.webp",
+   "at": "2026-12-14T07:27:40.867Z"
+  },
+  "BMKoscak/merry-sling": {
+   "repo": "BMKoscak/merry-sling",
+   "status": "keep",
+   "why": "play field capture",
+   "slug": "merry-sling",
+   "shot": "shots/merry-sling.webp",
+   "at": "2026-12-14T07:28:02.428Z"
+  }
+ }
+}
