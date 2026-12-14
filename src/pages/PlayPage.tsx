@@ -148,7 +148,11 @@ export function PlayPage({ slug }: { slug: string }) {
         )}
       </div>
 
-      {!canFrame && <p className="stage-line">Opens on {site} in a new tab.</p>}
+      {!canFrame && (
+        <p className="stage-line">
+          {site} does not allow another site to show its games in a frame, so Play opens the game there in a new tab.
+        </p>
+      )}
 
       <ShareRow game={game} />
 

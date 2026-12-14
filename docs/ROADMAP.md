@@ -3,19 +3,25 @@
 What the catalogue needs next, in the order that gives the most honest games for
 the least time.
 
-## Done in 1.9.0: itch.io
+## Done: itch.io and the Internet Archive
 
-itch.io is now the fifth source. `tools/ingest/harvest-itch.mjs` walks its own
-HTML5 browse pages at one request every twelve seconds, and 20 games came from
-158 pages. The source is worth a second run: its builds are lighter than the
-GitHub Pages builds, so the browser keeps far more of them, and the free listing
-goes deeper than one turn can walk.
+itch.io is the fifth source and the Internet Archive is the sixth.
+`harvest-itch.mjs` walks itch.io's HTML5 browse pages at one request every
+twelve seconds; `harvest-archive.mjs --wide` reads the Archive's emulator
+collections, where every item states a licence and plays in the Archive's own
+frame.
 
-## Blocked: the browser on this machine
+Both are worth another run, and both are slow for one reason: the capture.
+itch.io and Archive pages take about 40 to 60 seconds each here, and the browser
+keeps about one page in two, so 60 games is a few hours of wall clock in one
+sitting.
 
-729 rows passed the gate and still need a picture. Chromium dies on the heavy
-WebGL pages here — three pages in a row kill it — so a run keeps about one page
-in twenty from that pool. itch.io builds do not have this problem.
+## Blocked: the browser on heavy pages
+
+The 729 GitHub rows that passed the gate still need a picture. Chromium dies on
+their heavy WebGL pages — three pages in a row kill it — so a run keeps about
+one page in twenty from that pool. itch.io and Archive pages do not have this
+problem.
 
 Two ways out, in order of cost:
 
@@ -24,15 +30,13 @@ Two ways out, in order of cost:
 2. Skip the browser for a row whose play page is a still picture only: the same
    `og:image` pass the catalogue already uses for a card.
 
-## Next source: the Internet Archive
+## Next source: jam archives with a JSON index
 
-`tools/ingest/harvest-archive.mjs` already reads the Archive's HTML5 collection,
-where each item states its licence and its play link. A build there is a game
-with a frame, not a repository to judge. This is the next source to walk, and it
-answers the licence question better than itch.io does.
+Gamedev.js and Ludum Dare publish entry lists with play links, and a jam entry
+is a game by definition. That is the next source to walk: it answers the
+question "is this a game?" before a browser is spent on it.
 
-After that, the jam archives with a JSON index — Gamedev.js and Ludum Dare
-publish entry lists with play links — then `*.github.io` sites with a canvas.
+After that, `*.github.io` sites with a canvas.
 
 ## The picture pass
 

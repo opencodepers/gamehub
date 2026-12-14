@@ -89,6 +89,22 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* A page that refuses a frame plays on its own site: the card says so and
+   opens it in a new tab, so the reader never lands on a refusal. */
+.card-play {
+  font-size: 12px;
+  line-height: 1.4;
+  margin-left: auto;
+  color: var(--text);
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.card-play:hover {
+  color: var(--faint);
+}
+
 /* Played badge */
 .played-badge {
   position: absolute;

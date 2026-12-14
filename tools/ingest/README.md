@@ -10,6 +10,7 @@ off.
 export github=<your GitHub token>                        # never printed, never written
 node tools/ingest/bulk.mjs harvest --source=all          # every source -> out/bulk-candidates.json
 node tools/ingest/harvest-itch.mjs --minutes=20           # itch.io HTML5 pages -> out/candidates-itch.json
+node tools/ingest/harvest-archive.mjs --wide --pages=2     # Archive items -> out/candidates-archive.json
 node tools/ingest/bulk.mjs import                        # those rows join the same cache
 node tools/ingest/bulk.mjs gate --limit=6000             # build, licence, demo URL, is it a game
 node tools/ingest/bulk.mjs capture --limit=1100          # browser: plays? picture? -> shots
@@ -58,6 +59,29 @@ like a list or a tool.
 - **Politeness.** One request at a time with a twelve-second gap and our own
 user agent. A 429 or a 403 is a block: the walk stops, counts it and says so in
 `out/itch-stats.json`. It resumes from `out/itch-progress.json`.
+
+## `harvest-archive.mjs` — the sixth source
+
+The Internet Archive's software library plays its items in the Archive's own
+emulator, so an item is a game with a frame, not a repository to judge.
+
+```bash
+node tools/ingest/harvest-archive.mjs --wide --pages=2
+node tools/ingest/harvest-archive.mjs              # the three narrow collections
+```
+
+- **Where it reads.** The search API, with `licenseurl:*` in the query, so every
+  item already states a licence. `--wide` adds the rest of the emulator
+  collections: MS-DOS, Apple, arcade and computer software.
+- **What it keeps.** An item only when it names a title and a creator, states a
+  licence or a public-domain mark, and its embed page answers 200 as the
+  emulator page. The entry keeps the creator, the licence, the item URL and the
+  frame; CREDITS.md names both.
+- **What it refuses, with a count.** A fan remake of a commercial title, a
+  borrow-only or lending item, an item with no licence, an item whose frame does
+  not answer.
+- **The picture.** The emulator canvas is rescaled or hidden, so the capture
+  clips the emulator container, not a canvas element.
 
 ## Run the next batch
 

@@ -16,4 +16,8 @@ export interface Game {
   players: Players;
   /** ISO date this entry was added to the catalogue. */
   added: string;
+  /** The name the page gives, for an itch.io game or an Archive item. */
+  author?: string;
+  /** The page refuses framing, so the card and the play page open it outside. */
+  outsite?: boolean;
 }

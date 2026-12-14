@@ -5,6 +5,51 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.10.0] - 2026-12-14
+
+The Internet Archive joins as the sixth source, itch.io goes deeper, and 18
+more games are in the catalogue. A page that refuses framing now opens in a new
+tab from its card and its play page. The catalogue holds **2,245 games**, live
+at <https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.10.0-site.zip` and `gamehub-v1.10.0-catalogue.zip`.
+
+### Added
+
+- `tools/ingest/harvest-archive.mjs --wide`: a walk of the Archive's emulator
+  collections over the search API, with `licenseurl:*` in the query so every
+  item states a licence. An item is kept only when it names a title and a
+  creator, states a licence or a public-domain mark, and its embed page answers
+  as the emulator page. Refused with a count: a fan remake of a commercial
+  title, a borrow-only or lending item, an item with no licence or no creator.
+- `bulk.mjs import` now takes both `candidates-itch.json` and
+  `candidates-archive.json`, so both sources walk through the same gate, the
+  same capture and the same eye review.
+- The capture clips the emulator container for an Archive item, because its
+  canvas is hidden or rescaled; an itch build draws in a frame, so the capture
+  clips the frame.
+- Cards and play pages for a page that refuses framing: the card says **Play ↗**
+  and opens the game on its own site, and the play page shows the picture, a
+  Play button and one line that says why it opens outside.
+- 18 games: 17 from itch.io and 1 from the Internet Archive.
+
+### Notes
+
+- Per source: **17 from itch.io**, **1 from the Internet Archive**, 0 from the
+  sliced GitHub search, 0 from the js13kGames archive, 0 from the jam topics, 0
+  from the code search.
+- itch.io walk so far: 393 requests, 339 game pages read, 194 passed the page
+  checks. Refused: 60 paid, 56 with no play field, 18 demos, 5 without a
+  description, 3 fan remakes, 2 paid listings, 1 adult page.
+- Archive walk: 263 items read in the wide query, 168 candidates. Refused: 67
+  with no licence, 14 with no creator, 8 fan remakes, 6 duplicates.
+- The target for this turn was 60 new itch.io games and the turn reached 17.
+  The limit is the capture, not the source: each page takes 40 to 60 seconds
+  here, the browser keeps about one page in two, and it hangs on one page in
+  every run. The walk holds 194 itch candidates now, so the next runs start
+  from a full queue.
+- The 729 gated GitHub rows still wait for a browser; a short drain ran at the
+  start of the turn and kept what it could.
+
 ## [1.9.0] - 2026-12-14
 
 itch.io joins as the fifth source, and 20 of its free browser games join the

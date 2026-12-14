@@ -60,8 +60,12 @@ const LICENCES = new Set([
   'free',
 ]);
 
-/** A source is a GitHub repository or an itch.io game page, never a store. */
-const SOURCE_URL = /^(https:\/\/github\.com\/[^/\s]+\/[^/\s]+\/?|https:\/\/[a-z0-9-]+\.itch\.io\/[a-z0-9-]+\/?)$/;
+/**
+ * A source is a GitHub repository, an itch.io game page or an Internet Archive
+ * item. Never a store or a bare play frame.
+ */
+const SOURCE_URL =
+  /^(https:\/\/github\.com\/[^/\s]+\/[^/\s]+\/?|https:\/\/[a-z0-9-]+\.itch\.io\/[a-z0-9-]+\/?|https:\/\/archive\.org\/details\/[A-Za-z0-9._-]+\/?)$/;
 
 const GENRES = new Set([
   'Action',
@@ -201,8 +205,10 @@ describe('catalogue', () => {
   it('takes an itch.io game page as a source and nothing else', () => {
     expect('https://veltes.itch.io/von-neumann').toMatch(SOURCE_URL);
     expect('https://github.com/opencodepers/gamehub').toMatch(SOURCE_URL);
+    expect('https://archive.org/details/rubik_202308').toMatch(SOURCE_URL);
     expect('https://example.com/a-game').not.toMatch(SOURCE_URL);
     expect('https://itch.io/embed-upload/123').not.toMatch(SOURCE_URL);
+    expect('https://archive.org/embed/rubik_202308').not.toMatch(SOURCE_URL);
   });
 
   it('has a local screenshot for every game with a real shot', () => {

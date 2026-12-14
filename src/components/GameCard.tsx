@@ -64,6 +64,19 @@ export function GameCard({ game }: { game: Game }) {
             </a>
           )}
           <span className="card-year">{game.year}</span>
+          {/* A page that refuses framing plays on its own site, and the card
+              says so before the reader opens the entry. */}
+          {game.outsite && (
+            <a
+              className="card-play"
+              href={game.playUrl}
+              target="_blank"
+              rel="noreferrer noopener"
+              title="This page does not allow a frame, so it opens on its own site"
+            >
+              Play ↗
+            </a>
+          )}
         </div>
       </div>
     </article>

@@ -61,7 +61,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "jontopielski"
+    "author": "jontopielski",
+    "outsite": true
   },
   {
     "slug": "100bcards",
@@ -2086,7 +2087,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "zephyo"
+    "author": "zephyo",
+    "outsite": true
   },
   {
     "slug": "an-http-story",
@@ -4147,7 +4149,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "moshimoru"
+    "author": "moshimoru",
+    "outsite": true
   },
   {
     "slug": "barbenheim-13",
@@ -5046,7 +5049,31 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "try-froggery"
+    "author": "try-froggery",
+    "outsite": true
+  },
+  {
+    "slug": "bitterroot",
+    "title": "Bitterroot",
+    "pitch": "Bitterroot is the story of the cursed Bitterroot Mansion, and the secrets. Bitterroot is free to play in the browser on itch.io, by Horatiu.nyc.",
+    "description": "A candle burns on the title screen of this horror story. Free game by Horatiu.nyc on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://horatiunyc.itch.io/bitterroot",
+    "licence": "free",
+    "playUrl": "https://horatiunyc.itch.io/bitterroot",
+    "embed": true,
+    "thumbnail": "shots/bitterroot.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "Horatiu.nyc",
+    "outsite": true
   },
   {
     "slug": "bittrip-js13kgame",
@@ -6830,7 +6857,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "mintychew"
+    "author": "mintychew",
+    "outsite": true
   },
   {
     "slug": "bye-bye-alien",
@@ -7250,6 +7278,29 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "captchaware",
+    "title": "CaptchaWare",
+    "pitch": "CaptchaWare is a game where you complete captchas in quick succession! it's. CaptchaWare is free to play in the browser on itch.io, by PaperHatProjects.",
+    "description": "Solve a small captcha puzzle on a plain white page. Free game by PaperHatProjects on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://paperhatprojects.itch.io/captchaware",
+    "licence": "free",
+    "playUrl": "https://paperhatprojects.itch.io/captchaware",
+    "embed": true,
+    "thumbnail": "shots/captchaware.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "PaperHatProjects",
+    "outsite": true
+  },
+  {
     "slug": "capture-the-deck",
     "title": "Capture The Deck",
     "pitch": "Capture The Deck is a card and board game you can play in the browser. A free two-player card game in your browser, played with a full 54-card deck including both Jokers.",
@@ -7289,6 +7340,52 @@
     "year": 2024,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "capybara-village",
+    "title": "Capybara Village",
+    "pitch": "A cozy little capybara-themed game This game was Created for the Game. Capybara Village is free to play in the browser on itch.io, by playinstinct.",
+    "description": "Build a small village for capybaras. Free game by playinstinct on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://playinstinct.itch.io/capybara-village",
+    "licence": "free",
+    "playUrl": "https://playinstinct.itch.io/capybara-village",
+    "embed": true,
+    "thumbnail": "shots/capybara-village.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "playinstinct",
+    "outsite": true
+  },
+  {
+    "slug": "caramel-action-returns",
+    "title": "[SMALL] Caramel Action Micro",
+    "pitch": "[!!! WARNING : THE WEB BUILD RUNS LIKE SHIT! PLEASE USE IT. [SMALL] Caramel Action Micro is free to play in the browser on itch.io, by boghog.",
+    "description": "A tiny pixel action game with coins and a grid. Free game by boghog on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://boghog.itch.io/caramel-action-returns",
+    "licence": "free",
+    "playUrl": "https://boghog.itch.io/caramel-action-returns",
+    "embed": true,
+    "thumbnail": "shots/caramel-action-returns.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "boghog",
+    "outsite": true
   },
   {
     "slug": "cardice",
@@ -8875,7 +8972,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "2druin"
+    "author": "2druin",
+    "outsite": true
   },
   {
     "slug": "click-it",
@@ -11383,7 +11481,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "cinnamew"
+    "author": "cinnamew",
+    "outsite": true
   },
   {
     "slug": "descensus2",
@@ -11822,6 +11921,29 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "dndg",
+    "title": "Dungeons & Degenerate Gamblers",
+    "pitch": "Dungeons & Degenerate Gamblers You've never played blackjack with cards. Dungeons & Degenerate Gamblers is free to play in the browser on itch.io, by Purple Moss Collectors.",
+    "description": "A card game of dungeons and degenerate gamblers. Free game by Purple Moss Collectors on itch.io.",
+    "genre": "Board & Cards",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "board-cards"
+    ],
+    "repo": "https://purplemosscollectors.itch.io/dndg",
+    "licence": "free",
+    "playUrl": "https://purplemosscollectors.itch.io/dndg",
+    "embed": true,
+    "thumbnail": "shots/dndg.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "Purple Moss Collectors",
+    "outsite": true
+  },
+  {
     "slug": "do-not-look-back",
     "title": "Do Not Look Back!",
     "pitch": "A WebXR shoot-out built for js13kGames 2019, where the theme was back. It plays in the browser and in a headset.",
@@ -12071,7 +12193,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "lxgically-speaking"
+    "author": "lxgically-speaking",
+    "outsite": true
   },
   {
     "slug": "dont-die-to-ghosts",
@@ -13815,7 +13938,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "miaomarue"
+    "author": "miaomarue",
+    "outsite": true
   },
   {
     "slug": "equal-to-p",
@@ -15526,7 +15650,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "femboyashy"
+    "author": "femboyashy",
+    "outsite": true
   },
   {
     "slug": "flour-oh-flour",
@@ -16932,6 +17057,29 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "get-yoked-2",
+    "title": "GET YOKED: Extreme Bodybuilding",
+    "pitch": "GET YOKED is a Roguelike , Deckbuilder game about becoming an ABSOLUTE. GET YOKED: Extreme Bodybuilding is free to play in the browser on itch.io, by gregs-games.",
+    "description": "Build a bodybuilder and start a career. Free game by gregs-games on itch.io.",
+    "genre": "Board & Cards",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "board-cards"
+    ],
+    "repo": "https://gregs-games.itch.io/get-yoked-2",
+    "licence": "free",
+    "playUrl": "https://gregs-games.itch.io/get-yoked-2",
+    "embed": true,
+    "thumbnail": "shots/get-yoked-2.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "gregs-games",
+    "outsite": true
+  },
+  {
     "slug": "gh-space-shooter",
     "title": "GH Space Shooter",
     "pitch": "GH Space Shooter is a fast-moving action game you can play in the browser. Transform your GitHub contribution graph into an animated space shooter GIF.",
@@ -17574,6 +17722,29 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "goodbye-doggy",
+    "title": "goodbye, doggy",
+    "pitch": "Your good life as a family pet has come to an abrupt. goodbye, doggy is free to play in the browser on itch.io, by Picogram.",
+    "description": "A quiet night scene with a small dog. Free game by Picogram on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://picogram.itch.io/goodbye-doggy",
+    "licence": "free",
+    "playUrl": "https://picogram.itch.io/goodbye-doggy",
+    "embed": true,
+    "thumbnail": "shots/goodbye-doggy.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "Picogram",
+    "outsite": true
+  },
+  {
     "slug": "google-chrome-dino",
     "title": "Chrome Dino",
     "pitch": "Jump the cacti, duck the birds and see how far the desert goes. A recreation of the Chrome offline dinosaur, day and night included.",
@@ -18154,7 +18325,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "couriercatstudio"
+    "author": "couriercatstudio",
+    "outsite": true
   },
   {
     "slug": "harvest-hollow",
@@ -18625,6 +18797,29 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "honey-dress-up",
+    "title": "Honey Dress Up",
+    "pitch": "'Honey Dress Up' is a simple dress up game, but with a. Honey Dress Up is free to play in the browser on itch.io, by bun_tired.",
+    "description": "Dress a character from a closet of clothes. Free game by bun_tired on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://bun-tired.itch.io/honey-dress-up",
+    "licence": "free",
+    "playUrl": "https://bun-tired.itch.io/honey-dress-up",
+    "embed": true,
+    "thumbnail": "shots/honey-dress-up.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "bun_tired",
+    "outsite": true
+  },
+  {
     "slug": "hook-a-fish",
     "title": "Hook A Fish",
     "pitch": "Hook A Fish is a fast-moving action game you can play in the browser. Inspired by childhood memories, you will face a fun, fast-paced fishing challenge against the clock.",
@@ -18828,7 +19023,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "sfour-s4"
+    "author": "sfour-s4",
+    "outsite": true
   },
   {
     "slug": "how-to-send-back",
@@ -22896,6 +23092,29 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "little-big-space-clicker",
+    "title": "Little Big Space Clicker",
+    "pitch": ">>> Wishlist our games on Steam to support us <<< Little Big. Little Big Space Clicker is free to play in the browser on itch.io, by lyamgtt.",
+    "description": "Click a pink laptop to earn space coins. Free game by lyamgtt on itch.io.",
+    "genre": "Idle",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "idle"
+    ],
+    "repo": "https://lyamgtt.itch.io/little-big-space-clicker",
+    "licence": "free",
+    "playUrl": "https://lyamgtt.itch.io/little-big-space-clicker",
+    "embed": true,
+    "thumbnail": "shots/little-big-space-clicker.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "lyamgtt",
+    "outsite": true
+  },
+  {
     "slug": "little-last-light-web",
     "title": "Little Last Light Web",
     "pitch": "Dodge creatures around fixed turrets and earn energy for the run. Brighter light pays more but pulls more enemies, and bought turrets stay for the next try.",
@@ -23084,7 +23303,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "digitarium"
+    "author": "digitarium",
+    "outsite": true
   },
   {
     "slug": "loderunner-in-a-box",
@@ -26244,6 +26464,29 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "my-keyboard-is-full-of-ants",
+    "title": "My Keyboard is Full of Ants!",
+    "pitch": "Made in 48 hours for the Ludum Dare 56 Compo! If you. My Keyboard is Full of Ants! is free to play in the browser on itch.io, by plasmastarfish.",
+    "description": "Ants crawl across a keyboard on your screen. Free game by plasmastarfish on itch.io.",
+    "genre": "RPG",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "rpg"
+    ],
+    "repo": "https://plasmastarfish.itch.io/my-keyboard-is-full-of-ants",
+    "licence": "free",
+    "playUrl": "https://plasmastarfish.itch.io/my-keyboard-is-full-of-ants",
+    "embed": true,
+    "thumbnail": "shots/my-keyboard-is-full-of-ants.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "plasmastarfish",
+    "outsite": true
+  },
+  {
     "slug": "my-little-armageddon",
     "title": "Little Armageddon",
     "pitch": "Little Armageddon — a 2026 js13kGames strategy game by @fed135, free in your browser.",
@@ -26283,7 +26526,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "ossuario"
+    "author": "ossuario",
+    "outsite": true
   },
   {
     "slug": "mythical-meadows-godot",
@@ -27240,6 +27484,29 @@
     "added": "2026-12-12"
   },
   {
+    "slug": "nosferatooth",
+    "title": "NOSFER-A-TOOTH",
+    "pitch": "NOSFER-A-TOOTH is a Roguelike Autobattler , but you re a toothless vampire. NOSFER-A-TOOTH is free to play in the browser on itch.io, by gregs-games.",
+    "description": "A vampire tale with a toothy grin. Free game by gregs-games on itch.io.",
+    "genre": "Idle",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "idle"
+    ],
+    "repo": "https://gregs-games.itch.io/nosferatooth",
+    "licence": "free",
+    "playUrl": "https://gregs-games.itch.io/nosferatooth",
+    "embed": true,
+    "thumbnail": "shots/nosferatooth.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "gregs-games",
+    "outsite": true
+  },
+  {
     "slug": "not-13",
     "title": "Not 13",
     "pitch": "Not 13 is a fast-moving action game you can play in the browser. Game where you pick an item that doesnt have 13 of it on the screen as fast as possible to get high score!",
@@ -27506,6 +27773,29 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "of-the-world",
+    "title": "Of The World",
+    "pitch": "You can play this in browser if you like, but if I. Of The World is free to play in the browser on itch.io, by temmie.",
+    "description": "A red-haired hero starts a new run. Free game by temmie on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://tuyoki.itch.io/of-the-world",
+    "licence": "free",
+    "playUrl": "https://tuyoki.itch.io/of-the-world",
+    "embed": true,
+    "thumbnail": "shots/of-the-world.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "temmie",
+    "outsite": true
   },
   {
     "slug": "off-line",
@@ -30797,6 +31087,29 @@
     "year": 2023,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "potion-master",
+    "title": "Potion Master",
+    "pitch": "Potion Master is a cozy, pixel-art game about harvesting materials and brewing. Potion Master is free to play in the browser on itch.io, by ome6a1717.",
+    "description": "Mix potions in a small puzzle game. Free game by ome6a1717 on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://ome6a1717.itch.io/potion-master",
+    "licence": "free",
+    "playUrl": "https://ome6a1717.itch.io/potion-master",
+    "embed": true,
+    "thumbnail": "shots/potion-master.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "ome6a1717",
+    "outsite": true
   },
   {
     "slug": "poust",
@@ -34397,6 +34710,27 @@
     "added": "2026-12-13"
   },
   {
+    "slug": "rubik-202308",
+    "title": "Rubik 202308",
+    "pitch": "Rubik DOS game is a browser game from the Internet. Rubik 202308 runs in the browser from the Internet Archive, by Tomasz Zielinski.",
+    "description": "A DOS Rubik's cube puzzle, run in the browser. Browser game by Tomasz Zielinski from the Internet Archive, CC-PDM-1.0.",
+    "genre": "Action",
+    "tags": [
+      "internet archive",
+      "browser",
+      "action"
+    ],
+    "repo": "https://archive.org/details/rubik_202308",
+    "licence": "CC-PDM-1.0",
+    "playUrl": "https://archive.org/embed/rubik_202308",
+    "embed": true,
+    "thumbnail": "shots/rubik-202308.webp",
+    "year": 1998,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "Tomasz Zielinski"
+  },
+  {
     "slug": "rubiks-cube",
     "title": "Rubik Cube",
     "pitch": "Turn a 3D Rubik cube face by face until every side is one colour. You can pick the size, from 2 by 2 up to 10 by 10, and the whole cube is drawn in Three.js.",
@@ -36332,7 +36666,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "teambeanloop"
+    "author": "teambeanloop",
+    "outsite": true
   },
   {
     "slug": "sk8border",
@@ -36399,6 +36734,29 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "sketchy-individuals",
+    "title": "Sketchy Individuals",
+    "pitch": "*This is a browser game and will not show up in the. Sketchy Individuals is free to play in the browser on itch.io, by shawcat.",
+    "description": "A small grid puzzle with red and green tiles. Free game by shawcat on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://shawcat.itch.io/sketchy-individuals",
+    "licence": "free",
+    "playUrl": "https://shawcat.itch.io/sketchy-individuals",
+    "embed": true,
+    "thumbnail": "shots/sketchy-individuals.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "shawcat",
+    "outsite": true
   },
   {
     "slug": "skifree-js",
@@ -37261,7 +37619,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "kadabura"
+    "author": "kadabura",
+    "outsite": true
   },
   {
     "slug": "soulslike-simulator",
@@ -39944,6 +40303,29 @@
     "embed": false
   },
   {
+    "slug": "swordfight",
+    "title": "Swordfight!!",
+    "pitch": "NOTICE: Leaderboards are functional again and can be accessed through the trophy. Swordfight!! is free to play in the browser on itch.io, by Studio-19.",
+    "description": "Duel with a sword in a stone dungeon. Free game by Studio-19 on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://studio-19.itch.io/swordfight",
+    "licence": "free",
+    "playUrl": "https://studio-19.itch.io/swordfight",
+    "embed": true,
+    "thumbnail": "shots/swordfight.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "Studio-19",
+    "outsite": true
+  },
+  {
     "slug": "swords-quills",
     "title": "Swords & Quills",
     "pitch": "Swords & Quills is a strategy game you can play in the browser. Swords & Quills is a grand (tiny?) strategy game set in 13th Century British Isles.",
@@ -40938,7 +41320,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "sephazon"
+    "author": "sephazon",
+    "outsite": true
   },
   {
     "slug": "the-game-name-is-feed-fish",
@@ -41309,6 +41692,29 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "the-prey-who-prayed",
+    "title": "The Prey Who Prayed",
+    "pitch": "Brine is what you feel, citrine is what i eat. Feel my. The Prey Who Prayed is free to play in the browser on itch.io, by Kivu.",
+    "description": "A short visual novel with a talking animal. Free game by Kivu on itch.io.",
+    "genre": "Action",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "action"
+    ],
+    "repo": "https://kiv7u.itch.io/the-prey-who-prayed",
+    "licence": "free",
+    "playUrl": "https://kiv7u.itch.io/the-prey-who-prayed",
+    "embed": true,
+    "thumbnail": "shots/the-prey-who-prayed.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "Kivu",
+    "outsite": true
   },
   {
     "slug": "the-qubit-factory",
@@ -42968,6 +43374,29 @@
     "year": 2022,
     "players": "single",
     "added": "2026-12-12"
+  },
+  {
+    "slug": "trigaea",
+    "title": "Trigaea",
+    "pitch": "Winner of IFDB's Trailblazer Award of 2022 - Player's Choice Could you. Trigaea is free to play in the browser on itch.io, by RynGM.",
+    "description": "Explore a strange world on foot. Free game by RynGM on itch.io.",
+    "genre": "RPG",
+    "tags": [
+      "itch.io",
+      "free",
+      "browser",
+      "rpg"
+    ],
+    "repo": "https://ryngm.itch.io/trigaea",
+    "licence": "free",
+    "playUrl": "https://ryngm.itch.io/trigaea",
+    "embed": true,
+    "thumbnail": "shots/trigaea.webp",
+    "year": 2026,
+    "players": "single",
+    "added": "2026-12-14",
+    "author": "RynGM",
+    "outsite": true
   },
   {
     "slug": "trimps",
@@ -45875,7 +46304,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "itslamba"
+    "author": "itslamba",
+    "outsite": true
   },
   {
     "slug": "xiicur-surviivors",
@@ -46247,7 +46677,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "saltiepng"
+    "author": "saltiepng",
+    "outsite": true
   },
   {
     "slug": "your-other-half",
@@ -46269,7 +46700,8 @@
     "year": 2026,
     "players": "single",
     "added": "2026-12-14",
-    "author": "miaomarue"
+    "author": "miaomarue",
+    "outsite": true
   },
   {
     "slug": "youre-the-os",

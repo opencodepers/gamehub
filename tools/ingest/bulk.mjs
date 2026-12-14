@@ -162,14 +162,17 @@ function saveCache(cache) {
 }
 
 /**
- * An itch.io row has a game page, not a repository. It is keyed by that page,
- * so the progress files, the duplicate checks and the credit line all work on
- * the one URL a reader can open.
+ * An itch.io or Internet Archive row has a game page, not a repository. It is
+ * keyed by that page, so the progress files, the duplicate checks and the
+ * credit line all work on the one URL a reader can open.
  */
 const isItch = (row) => row.source === 'itch';
+const isArchive = (row) => row.source === 'archive';
+const isExternal = (row) => isItch(row) || isArchive(row);
 
-/** The source a reader can check: a repository, or the itch.io page. */
-const sourceUrl = (row) => (isItch(row) ? row.playUrl ?? row.page : `https://github.com/${row.repo}`);
+/** The source a reader can check: a repository, an itch.io page or an item. */
+const sourceUrl = (row) =>
+  isItch(row) ? row.playUrl ?? row.page : isArchive(row) ? row.page : `https://github.com/${row.repo}`;
 
 function loadCandidates() {
   return fs.existsSync(CANDIDATE_FILE) ? JSON.parse(fs.readFileSync(CANDIDATE_FILE, 'utf8')) : [];
@@ -947,10 +950,10 @@ async function gate() {
       progress.rows[row.repo] = { repo: row.repo, status: 'reject', why, at: row.gate.at };
     };
     try {
-      // An itch.io row has no repository. The page states the author and the
-      // licence or "free"; the frame is the game itself, so the canvas check
-      // runs on the frame and the entry keeps the page as its play URL.
-      if (isItch(row)) {
+      // An itch.io or Archive row has no repository. The page states the 
+      // author and the licence; the frame is the game itself, so the canvas
+      // check runs on the frame and the entry keeps the page as its play URL.
+      if (isExternal(row)) {
         if (!row.licence) return reject('no licence stated');
         if (!row.author) return reject('no named author');
         if (String(row.description ?? '').length < 25) return reject('no description to write from');
@@ -1262,9 +1265,10 @@ async function capture() {
           // `commit` returns as soon as the response arrives; the game gets its
           // time to draw below, which is what matters for the picture.
           // The itch frame holds the game; the page around it holds the pitch.
-          const playTarget = isItch(row) ? row.embedUrl ?? row.demo : row.demo;
+          const playTarget = isExternal(row) ? row.embedUrl ?? row.demo : row.demo;
           await page.goto(playTarget, { waitUntil: 'commit', timeout: 9000 });
-          await page.waitForTimeout(2200);
+          // An emulator or a framed build needs longer before it draws.
+          await page.waitForTimeout(isExternal(row) ? 5200 : 2200);
           // A page that says chart, editor or documentation in its title is not
           // a game, whatever its canvas does.
           const pageTitle = clean(await page.title().catch(() => ''));
@@ -1277,7 +1281,14 @@ async function capture() {
           const before = await page.screenshot({ type: 'png', timeout: 12000 });
           await start(page);
           await page.waitForTimeout(1300);
-          const canvasBox = await biggestCanvas(page);
+          let canvasBox = await biggestCanvas(page);
+          if (!canvasBox && isExternal(row)) {
+            canvasBox =
+              (await biggestFrame(page)) ??
+              (await playArea(page)) ??
+              // An emulator whose canvas is rescaled draws across the page.
+              { x: 0, y: 80, width: 1280, height: 640 };
+          }
           const after = await page.screenshot({ type: 'png', timeout: 12000 });
           if (!canvasBox) {
             remember(row, 'reject', 'no canvas on the page');
@@ -1297,7 +1308,7 @@ async function capture() {
             continue;
           }
           // Crop to the play field when the canvas fills the viewport, else the page.
-          const shot = canvasBox.width >= 640 && canvasBox.height >= 360 ? await clip(page, canvasBox) : after;
+          const shot = canvasBox.width >= 480 && canvasBox.height >= 320 ? await clip(page, canvasBox) : after;
           const webp = await sharp(shot)
             .resize(SHOT_WIDTH, SHOT_HEIGHT, { fit: 'cover', position: 'centre' })
             .webp({ quality: 84 })
@@ -1401,7 +1412,42 @@ async function start(page) {
   }
 }
 
+/**
+ * The largest visible frame, with its page position. An Archive item and an
+ * itch.io build draw inside a frame, so the page has no canvas of its own.
+ */
+async function biggestFrame(page) {
+  return page.evaluate(() => {
+    const boxes = [...document.querySelectorAll('iframe')].map((frame) => {
+      const rect = frame.getBoundingClientRect();
+      return { x: rect.x, y: rect.y, width: rect.width, height: rect.height };
+    });
+    const visible = boxes.filter((box) => box.width >= 320 && box.height >= 240 && box.y < 900);
+    visible.sort((a, b) => b.width * b.height - a.width * a.height);
+    return visible[0] ?? null;
+  });
+}
+
 /** The largest visible canvas, with its page position. */
+/**
+ * The play area of an emulator page: the Archive draws the game in a container
+ * whose canvas is hidden or scaled, so the container is what a picture needs.
+ */
+async function playArea(page) {
+  return page.evaluate(() => {
+    const found = [
+      ...document.querySelectorAll('#emulator, .emulator, [id*="emulator" i], [class*="emulator" i], canvas'),
+    ]
+      .map((node) => {
+        const rect = node.getBoundingClientRect();
+        return { x: rect.x, y: rect.y, width: rect.width, height: rect.height };
+      })
+      .filter((box) => box.width >= 320 && box.height >= 240 && box.y < 900);
+    found.sort((a, b) => b.width * b.height - a.width * a.height);
+    return found[0] ?? null;
+  });
+}
+
 async function biggestCanvas(page) {
   return page.evaluate(() => {
     const canvases = [...document.querySelectorAll('canvas')].map((canvas) => {
@@ -1633,14 +1679,16 @@ async function add() {
     // Itch.io games are free but not open source, and the card says so.
     const tags = isItch(row)
       ? [...new Set(['itch.io', 'free', 'browser', genre.toLowerCase().replace(/[^a-z]+/g, '-')])].slice(0, 5)
-      : pickTags(text, genre);
+      : isArchive(row)
+        ? [...new Set(['internet archive', 'browser', genre.toLowerCase().replace(/[^a-z]+/g, '-')])].slice(0, 5)
+        : pickTags(text, genre);
     const licence = row.licence;
     const repoUrl = sourceUrl(row);
 
     // Ten to twenty words, all of them true and taken from the source. An
     // itch.io entry names its author and the site, because it has no repository.
     // An itch.io description carries kaomoji and emoji; a card does not.
-    const blurb = isItch(row)
+    const blurb = isExternal(row)
       ? clean(row.description)
           .replace(/[^\x20-\x7E]/g, ' ')
           .replace(/\s+/g, ' ')
@@ -1649,7 +1697,9 @@ async function add() {
     const phrase = GENRE_PHRASE[genre] ?? 'browser';
     const tail = isItch(row)
       ? `game by ${row.author} on itch.io, free to play.`
-      : `${sentence(phrase)} game for the browser, ${licence} source at ${row.repo}.`;
+      : isArchive(row)
+        ? `browser game by ${row.author} from the Internet Archive, ${licence}.`
+        : `${sentence(phrase)} game for the browser, ${licence} source at ${row.repo}.`;
     const budget = 20 - words(tail).length;
     const body = cut(sentence(blurb), Math.max(6, budget));
     if (!body) {
@@ -1664,8 +1714,10 @@ async function add() {
     }
     const pitch = isItch(row)
       ? `${body}. ${title} is free to play in the browser on itch.io, by ${row.author}.`.slice(0, 220)
-      : `${body}. ${title} plays in the browser, and the source is on GitHub.`.slice(0, 220);
-    const year = isItch(row)
+      : isArchive(row)
+        ? `${body}. ${title} runs in the browser from the Internet Archive, by ${row.author}.`.slice(0, 220)
+        : `${body}. ${title} plays in the browser, and the source is on GitHub.`.slice(0, 220);
+    const year = isExternal(row)
       ? Number(row.year) || 2024
       : Number(String(row.createdAt).slice(0, 4)) || Number(String(row.pushedAt).slice(0, 4)) || 2024;
     const players = /\b(two.?player|2.?player|multiplayer|co.?op|pvp|versus)\b/i.test(text) ? 'both' : 'single';
@@ -1685,8 +1737,11 @@ async function add() {
       year,
       players,
       added: DAY,
-      // The catalogue credits an itch.io game by the name the page gives.
-      ...(isItch(row) ? { author: row.author } : {}),
+      // The catalogue credits an itch.io game by the name the page gives, and
+      // an Archive item by its creator and its identifier.
+      ...(isExternal(row) ? { author: row.author } : {}),
+      // A page that refuses framing opens on its own site, and the card says so.
+      ...(isItch(row) ? { outsite: true } : {}),
     });
     known.slug.add(slug);
     known.title.add(titleKey(title));
@@ -1718,47 +1773,57 @@ async function add() {
  * gate, the capture and the add step treat like any other, with the game page
  * as its source and its play URL.
  */
-async function importItch() {
-  const file = path.join(OUT, 'candidates-itch.json');
-  if (!fs.existsSync(file)) {
-    console.log(`import: ${file} is missing; run harvest-itch.mjs first`);
-    return;
-  }
-  const list = JSON.parse(fs.readFileSync(file, 'utf8'));
+async function importExternal() {
+  const files = [
+    { file: path.join(OUT, 'candidates-itch.json'), source: 'itch' },
+    { file: path.join(OUT, 'candidates-archive.json'), source: 'archive' },
+  ];
   const cache = loadCache();
   const known = taken();
-  const seen = new Set(Object.values(cache.repos).filter(isItch).map((row) => normUrl(sourceUrl(row))));
-  let added = 0;
-  let skipped = 0;
-  for (const candidate of list) {
-    const key = `itch:${String(candidate.page).replace(/^https?:\/\//, '')}`;
-    if (cache.repos[key] || seen.has(normUrl(candidate.playUrl)) || known.url.has(normUrl(candidate.playUrl))) {
-      skipped += 1;
+  for (const { file, source } of files) {
+    if (!fs.existsSync(file)) {
+      console.log(`import: ${file} is missing; run its harvester first`);
       continue;
     }
-    cache.repos[key] = {
-      repo: key,
-      source: 'itch',
-      page: candidate.page,
-      playUrl: candidate.playUrl,
-      embedUrl: candidate.embedUrl,
-      name: candidate.slug,
-      title: candidate.title,
-      author: candidate.author,
-      description: candidate.description,
-      topics: [...candidate.genres, ...candidate.tags],
-      licence: candidate.licence,
-      year: candidate.year,
-      stars: 0,
-      size: 0,
-      createdAt: `${candidate.year}-01-01T00:00:00Z`,
-      pushedAt: `${candidate.year}-01-01T00:00:00Z`,
-    };
-    seen.add(normUrl(candidate.playUrl));
-    added += 1;
+    const list = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const seen = new Set(
+      Object.values(cache.repos)
+        .filter((row) => row.source === source)
+        .map((row) => normUrl(sourceUrl(row))),
+    );
+    let added = 0;
+    let skipped = 0;
+    for (const candidate of list) {
+      const key = `${source}:${String(candidate.page).replace(/^https?:\/\//, '')}`;
+      if (cache.repos[key] || seen.has(normUrl(candidate.playUrl)) || known.url.has(normUrl(candidate.playUrl))) {
+        skipped += 1;
+        continue;
+      }
+      const year = Number(candidate.year) || 2024;
+      cache.repos[key] = {
+        repo: key,
+        source,
+        page: candidate.page,
+        playUrl: candidate.playUrl,
+        embedUrl: candidate.embedUrl ?? candidate.playUrl,
+        name: candidate.slug,
+        title: candidate.title,
+        author: candidate.author,
+        description: candidate.description,
+        topics: [...(candidate.genres ?? []), ...(candidate.tags ?? [])],
+        licence: candidate.licence,
+        year,
+        stars: 0,
+        size: 0,
+        createdAt: `${year}-01-01T00:00:00Z`,
+        pushedAt: `${year}-01-01T00:00:00Z`,
+      };
+      seen.add(normUrl(candidate.playUrl));
+      added += 1;
+    }
+    saveCache(cache);
+    console.log(`import ${source}: ${added} added, ${skipped} already here, ${list.length} in the file`);
   }
-  saveCache(cache);
-  console.log(`import: ${added} itch.io games added, ${skipped} already here, ${list.length} in the file`);
 }
 
 /**
@@ -1813,7 +1878,7 @@ async function all() {
   await add();
 }
 
-const STEPS = { harvest, gate, capture, add, report, recover, import: importItch, all };
+const STEPS = { harvest, gate, capture, add, report, recover, import: importExternal, all };
 if (!STEPS[step]) {
   console.error(`bulk: unknown step ${step}. Try harvest, import, gate, capture, add, report, recover or all.`);
   process.exit(1);
