@@ -43,9 +43,10 @@ for the data only.
   blank canvas, an empty UI card or a wallpaper. This batch had **21 browser
   restarts** over 152 pages; one heavy page still costs a page and sometimes a
   browser.
-- The 150 entries that passed the gate in 1.6.0 were opened through the resume:
-  26 of them kept a picture, and the ones that are in the catalogue came from
-  that pool.
+- The 150 entries that passed the gate in 1.6.0 were opened through the resume.
+  26 of them kept a picture, and 21 rows in the progress file came from that
+  pool. None of the 26 reached the catalogue this time: each one showed a title
+  card, a blank canvas or a page that is not a game.
 - The picture pass was not reopened: 561 cards still show a designed cover.
 
 ## [1.6.0] - 2026-12-14
