@@ -1,6 +1,6 @@
 {
- "checkedAt": "2026-12-14T23:36:03.524Z",
- "total": 2351,
+ "checkedAt": "2026-12-15T00:39:13.997Z",
+ "total": 2454,
  "dead": [
   {
    "slug": "ancientbeast",
@@ -42,6 +42,13 @@
    "playUrl": "https://tic80.com/dev/congusbongus/grow_quickly",
    "ok": false,
    "status": 405,
+   "rateLimited": false
+  },
+  {
+   "slug": "high-speed",
+   "playUrl": "https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-2018-4-check-out-starter-assets-first-person-thi-32351",
+   "ok": false,
+   "status": 404,
    "rateLimited": false
   },
   {
@@ -91,9 +98,9 @@
   {
    "slug": "1000000-shrimp",
    "playUrl": "https://jontopielski.itch.io/1000000-shrimp",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "100bcards",
@@ -208,6 +215,13 @@
    "rateLimited": false
   },
   {
+   "slug": "1923-air-combat",
+   "playUrl": "https://1923-air-combat.enesbuyuk.com/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "1hgj-77-ice-breaker",
    "playUrl": "https://ojdon.github.io/1hgj-77-ice-breaker",
    "ok": true,
@@ -282,6 +296,13 @@
    "playUrl": "https://girishlade111.github.io/3D-runner-game",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "3d-shooting-game-unity",
+   "playUrl": "http://assetstore.unity.com/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -439,6 +460,13 @@
    "rateLimited": false
   },
   {
+   "slug": "a-pair-of-squares",
+   "playUrl": "https://jfxr.frozenfractal.com/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "a-ship-in-time",
    "playUrl": "https://play.js13kgames.com/a-ship-in-time",
    "ok": true,
@@ -462,9 +490,9 @@
   {
    "slug": "a-step-in-time",
    "playUrl": "https://sambigos.itch.io/a-step-in-time",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "a-tourist-in-paris",
@@ -518,9 +546,9 @@
   {
    "slug": "about-time",
    "playUrl": "https://ameblohsh.itch.io/about-time",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "absorbed",
@@ -644,9 +672,9 @@
   {
    "slug": "after-sun",
    "playUrl": "https://nojoy.itch.io/after-sun",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "afterglow",
@@ -679,9 +707,9 @@
   {
    "slug": "agent-pyxel",
    "playUrl": "https://pitiit.itch.io/agent-pyxel",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "ai-begone",
@@ -693,6 +721,13 @@
   {
    "slug": "ai-death-game",
    "playUrl": "https://deathgame.ai.yami.net",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "air65-fpv-sim",
+   "playUrl": "https://tpcameron-cc.github.io/air65-fpv-sim/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -714,6 +749,13 @@
   {
    "slug": "airstry",
    "playUrl": "https://airstry.com",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "alaas-game",
+   "playUrl": "https://springfolk.github.io/alaas-game/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -770,9 +812,9 @@
   {
    "slug": "almostheroic",
    "playUrl": "https://xvw.itch.io/almost-heroic",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "alter",
@@ -782,11 +824,18 @@
    "rateLimited": false
   },
   {
+   "slug": "amazing",
+   "playUrl": "https://bmshouse.github.io/amazing/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "an-average-day-at-the-cat-cafe",
    "playUrl": "https://zephyo.itch.io/an-average-day-at-the-cat-cafe",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "an-http-story",
@@ -819,6 +868,13 @@
   {
    "slug": "angband",
    "playUrl": "https://angband.live/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "angels-zero",
+   "playUrl": "https://angels-zero.pages.dev/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -889,9 +945,9 @@
   {
    "slug": "antipacman",
    "playUrl": "https://vmikhav.itch.io/antipacman",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "antsy-alien-attack-pico",
@@ -1085,9 +1141,9 @@
   {
    "slug": "astrorunner",
    "playUrl": "https://orangomango.itch.io/astrorunner",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "asylum",
@@ -1386,9 +1442,9 @@
   {
    "slug": "backpackless",
    "playUrl": "https://awkravchuk.itch.io/backpackless",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "backroom-level-0",
@@ -1538,6 +1594,13 @@
    "rateLimited": false
   },
   {
+   "slug": "bassbarricade",
+   "playUrl": "https://cioffosplat.github.io/BassBarricade/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "bataille",
    "playUrl": "https://bataille.ovh",
    "ok": true,
@@ -1672,6 +1735,13 @@
    "rateLimited": false
   },
   {
+   "slug": "bemilanche",
+   "playUrl": "https://bemilanche.netlify.app/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "bemuse",
    "playUrl": "https://bemuse.ninja",
    "ok": true,
@@ -1777,6 +1847,13 @@
    "rateLimited": false
   },
   {
+   "slug": "birodalmak",
+   "playUrl": "https://skynet.lospolo.hu/birodalmak/en/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "bit-back-in-time",
    "playUrl": "https://play.js13kgames.com/bit-back-in-time",
    "ok": true,
@@ -1793,16 +1870,16 @@
   {
    "slug": "bitbout",
    "playUrl": "https://okaybenji.itch.io/bitbout",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "bite-your-tongue",
    "playUrl": "https://try-froggery.itch.io/bite-your-tongue",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "bitterroot",
@@ -1882,6 +1959,13 @@
    "rateLimited": false
   },
   {
+   "slug": "black-desert-idle",
+   "playUrl": "https://blackdesertidle.maxyull.fr/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "black-hole-square",
    "playUrl": "https://quinten.github.io/black-hole-square/",
    "ok": true,
@@ -1931,6 +2015,13 @@
    "rateLimited": false
   },
   {
+   "slug": "blameless",
+   "playUrl": "https://blameless.petruha.ge/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "blast",
    "playUrl": "https://ratel00.github.io/blast",
    "ok": true,
@@ -1961,9 +2052,9 @@
   {
    "slug": "blastoff",
    "playUrl": "https://ranger-nf.itch.io/blastoff",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "blend",
@@ -2050,6 +2141,13 @@
    "rateLimited": false
   },
   {
+   "slug": "blockverse",
+   "playUrl": "https://appleweiping.github.io/blockverse/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "bloom",
    "playUrl": "https://nightlightwrks.itch.io/bloom",
    "ok": true,
@@ -2075,6 +2173,13 @@
    "playUrl": "https://play.js13kgames.com/bo-the-dog",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "boat-chase",
+   "playUrl": "https://hammadshakeelai.github.io/Boat-Chase/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -2145,6 +2250,13 @@
    "playUrl": "https://play.js13kgames.com/book-of-death",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "bootrogue",
+   "playUrl": "https://parkertomatoes.github.io/v86/?type=mbr&content=5UBQuBAAUFCwAVBQQM0QuAC4jtiOwL7lfYnlil4CAF4DdP6LRgglgkENbRqSMcAx%2F7UI86tQ6AcBWIPANDycdQMFZAQ9AA9y7NFmCLj4Abv4C3MBk3kDg8Bol8YF8IB%2BAxpyA8YHDL8sB7hqfFC7BQBLS7AGiIFg%2F4gBiIGgAHnw%2FzXHBQEOgEYGARnA6GQAzRaPBYjgLEy0Ajz%2FdA48AXQKPPx0BDwEdTe0KPbsk4oBPPB0LTzOcwQ8sXckPARyII05twZ0JjyxcxY8GHdNxgX6dBU8CHQNchg8D3QD9l4Cw%2Bk2%2F%2F5GAcP%2BRgDD%2F9b32Lv%2F1gNGBHj%2BiUYEu5gP6AMAikYDMclBg%2BgKc%2FoFOgroBACRSHXuiQdLS8MkH9DgiMSSin4A%2F9YoxnIQiNf%2F1ipGAXID6Lf%2FzRbr58YF%2BsMF%2BgFQl9HquLEAuRoAcwRX86tf0epzCbEIqoHHnwDi%2BbcV%2F9aRtwT%2F1ojF0OhAtKD25AHIKOwk%2FgQEXynHsMm7zbvoEQCwurv6uugJAP7NefSwyLvNvFFX6BUAiNjoEAD%2ByXn3iPjoBwBfWYHHoADDPPp1H%2F%2FWPAZzDQJGAywFPBd9%2BgRE6ww8C5MuilgNk3ICsPo8zXQEPLp1B4A9sXUCsM6qR8Ow%2B%2FZmCARTiUYIMOT294jgmEDDBQ8EGAhPVao%3D",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -2220,9 +2332,9 @@
   {
    "slug": "break2zero",
    "playUrl": "https://7thsoftware.itch.io/break2zero",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "breakout-game",
@@ -2248,6 +2360,13 @@
   {
    "slug": "breakoutgame",
    "playUrl": "https://breakout-game-indol.vercel.app/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "breakthefuckout",
+   "playUrl": "https://www.bonnee.me/breakthefuckout/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -2318,6 +2437,13 @@
   {
    "slug": "bru-boegie-get-da-sugar",
    "playUrl": "https://mikdog.itch.io/bru-boegie-get-da-sugar",
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
+  },
+  {
+   "slug": "bs3d",
+   "playUrl": "https://bs3d.winphonew.eu/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -2409,20 +2535,27 @@
   {
    "slug": "burger-burner-deluxe",
    "playUrl": "https://jstamant.itch.io/burger-burner",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "burrilka",
    "playUrl": "https://echerryart.itch.io/burrilka",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "business-tycoon",
    "playUrl": "https://tycoon.teamday.ai",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "businessfactory",
+   "playUrl": "https://expo.dev/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -2437,9 +2570,9 @@
   {
    "slug": "by-the-last-petal",
    "playUrl": "https://mintychew.itch.io/by-the-last-petal",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "bye-bye-alien",
@@ -2540,11 +2673,18 @@
    "rateLimited": false
   },
   {
+   "slug": "canadahex-ca",
+   "playUrl": "https://canadahex.ca/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "candy",
    "playUrl": "https://harmonymonroe.itch.io/candy",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "cant-find-the-page",
@@ -2556,6 +2696,13 @@
   {
    "slug": "cant-get-back",
    "playUrl": "https://play.js13kgames.com/cant-get-back/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "canvas-car",
+   "playUrl": "https://amargopastor.github.io/canvas-car/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -2612,16 +2759,16 @@
   {
    "slug": "capybara-village",
    "playUrl": "https://playinstinct.itch.io/capybara-village",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "caramel-action-returns",
    "playUrl": "https://boghog.itch.io/caramel-action-returns",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "cardice",
@@ -2633,9 +2780,9 @@
   {
    "slug": "cards-n-castles",
    "playUrl": "https://sambigos.itch.io/cardsncastles",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "carrot-defense",
@@ -2759,6 +2906,13 @@
   {
    "slug": "cat-shooter",
    "playUrl": "https://cat-shooter.vercel.app",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "cat-simulator-endless-city",
+   "playUrl": "https://shifulegend.github.io/cat-simulator-endless-city/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -2908,6 +3062,13 @@
    "playUrl": "https://steve245270533.github.io/character-simulator",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "chatchat",
+   "playUrl": "https://chatchatgame.netlify.app/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -3072,6 +3233,13 @@
    "rateLimited": false
   },
   {
+   "slug": "city-builder-3000",
+   "playUrl": "https://citybuilder.mulletiq.com/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "city-of-lost-drones",
    "playUrl": "https://play.js13kgames.com/city-of-lost-drones",
    "ok": true,
@@ -3104,6 +3272,13 @@
    "playUrl": "https://venerons.github.io/civis",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "civitas",
+   "playUrl": "https://civitas.reneo.app/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -3179,9 +3354,9 @@
   {
    "slug": "clean-the-carpet",
    "playUrl": "https://2druin.itch.io/clean-the-carpet",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "click-it",
@@ -3221,9 +3396,9 @@
   {
    "slug": "cluck-shift",
    "playUrl": "https://niloybhattacharjee.itch.io/cluck-shift",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "clumsybird",
@@ -3249,6 +3424,13 @@
   {
    "slug": "codebattle",
    "playUrl": "https://codebattle.hexlet.io",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "codeclicker",
+   "playUrl": "https://cixzhang.github.io/codeclicker/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -3315,6 +3497,13 @@
    "ok": false,
    "status": 429,
    "rateLimited": true
+  },
+  {
+   "slug": "comblitz",
+   "playUrl": "https://assetstore.unity.com/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "comeback",
@@ -3424,9 +3613,9 @@
   {
    "slug": "corntacular-spectacular",
    "playUrl": "https://icoso.itch.io/corntacular-spectacular",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "corona-market",
@@ -3438,9 +3627,9 @@
   {
    "slug": "cosmic-dash-jam-2025",
    "playUrl": "https://insality.itch.io/cosmic-dash",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "cosmic-shooters",
@@ -3466,9 +3655,9 @@
   {
    "slug": "cottagecore-dress-up",
    "playUrl": "https://annaglin.itch.io/cottagecore-dress-up",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "counterfire",
@@ -3569,6 +3758,13 @@
    "rateLimited": false
   },
   {
+   "slug": "critter",
+   "playUrl": "https://mooflu.github.io/critter/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "critter-defense",
    "playUrl": "https://play.js13kgames.com/critter-defense/",
    "ok": true,
@@ -3581,6 +3777,13 @@
    "ok": false,
    "status": 429,
    "rateLimited": true
+  },
+  {
+   "slug": "crownbreaker",
+   "playUrl": "https://hitsuki-ban.github.io/CrownBreaker/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "crusaders-and-their-journeys",
@@ -3702,6 +3905,13 @@
    "rateLimited": false
   },
   {
+   "slug": "cuting-gumoku-game",
+   "playUrl": "https://pumatlarge.github.io/cuting-gumoku-game/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "cyber-game-architecture",
    "playUrl": "https://cyber-game-architecture-game-client.vercel.app",
    "ok": true,
@@ -3720,6 +3930,13 @@
    "playUrl": "https://play.js13kgames.com/cyber-shmup",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "cyberfortress",
+   "playUrl": "https://borross.github.io/CyberFortress/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -4005,9 +4222,9 @@
   {
    "slug": "deliwar",
    "playUrl": "https://graphicedit.itch.io/deliwar",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "delixia",
@@ -4033,9 +4250,9 @@
   {
    "slug": "demonettes",
    "playUrl": "https://onelevelstudio.itch.io/demonettes",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "demonology",
@@ -4047,9 +4264,9 @@
   {
    "slug": "dermimis",
    "playUrl": "https://cinnamew.itch.io/dermimis",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "descensus2",
@@ -4152,9 +4369,9 @@
   {
    "slug": "dicedecidesfate",
    "playUrl": "https://c1200.itch.io/dice-decides-fate",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "diceroller",
@@ -4299,16 +4516,16 @@
   {
    "slug": "dog-wash",
    "playUrl": "https://tony-lindorock.itch.io/dog-wash",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "dome-romantik",
    "playUrl": "https://bippinbits.itch.io/dome-romantik",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "domination",
@@ -4500,6 +4717,13 @@
    "rateLimited": false
   },
   {
+   "slug": "drive-simulator-3d-thre-js",
+   "playUrl": "https://drive-simulator-3d-thre-js.vercel.app/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "droneworld",
    "playUrl": "https://droneworld.openbloc.com",
    "ok": true,
@@ -4535,6 +4759,13 @@
    "rateLimited": false
   },
   {
+   "slug": "dubulrubul",
+   "playUrl": "https://lettier.com/dubulrubul/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "duckhunt-js",
    "playUrl": "https://duckhuntjs.com",
    "ok": true,
@@ -4551,9 +4782,9 @@
   {
    "slug": "dude-sidescroll",
    "playUrl": "https://diguifi.itch.io/dudes-quest",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "duelo",
@@ -4663,9 +4894,9 @@
   {
    "slug": "earth-regen",
    "playUrl": "https://disagreeg.itch.io/earth-regen",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "earth-the-orbitless-planet",
@@ -4679,6 +4910,13 @@
    "playUrl": "https://play.js13kgames.com/eat-my-dust",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "eating-disorder",
+   "playUrl": "https://superlinkx.github.io/eating-disorder/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -4787,11 +5025,18 @@
    "rateLimited": false
   },
   {
-   "slug": "elephant",
-   "playUrl": "https://zahkros.itch.io/elephant-in-the-room",
+   "slug": "elements-shmup",
+   "playUrl": "https://fatboycrew.github.io/elements-shmup/",
    "ok": true,
    "status": 200,
    "rateLimited": false
+  },
+  {
+   "slug": "elephant",
+   "playUrl": "https://zahkros.itch.io/elephant-in-the-room",
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "elevatorsaga",
@@ -4833,6 +5078,13 @@
    "playUrl": "https://operasoftware.github.io/Emberwind",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "emerald-bayou",
+   "playUrl": "https://vheissu.github.io/emerald-bayou/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -5060,6 +5312,13 @@
    "rateLimited": false
   },
   {
+   "slug": "exilum",
+   "playUrl": "https://exilum.vercel.app/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "exit-not-found",
    "playUrl": "https://play.js13kgames.com/exit-not-found",
    "ok": true,
@@ -5106,6 +5365,13 @@
    "playUrl": "https://play.js13kgames.com/eyesore",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "f1-neuroevolution",
+   "playUrl": "https://aifriend.github.io/f1-neuroevolution/?track=monaco&cars=30&speed=1/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -5195,9 +5461,9 @@
   {
    "slug": "fallowtide",
    "playUrl": "https://plasmastarfish.itch.io/fallowtide",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "fantastic-monster-chronicles",
@@ -5235,6 +5501,13 @@
    "rateLimited": false
   },
   {
+   "slug": "fashion-crochet",
+   "playUrl": "https://gholab.github.io/Fashion-Crochet-/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "fat-kids-on-trampoline",
    "playUrl": "https://play.js13kgames.com/fat-kids-on-trampoline",
    "ok": true,
@@ -5256,11 +5529,18 @@
    "rateLimited": false
   },
   {
-   "slug": "feed-my-vampire-girlfriend",
-   "playUrl": "https://blushrelay.itch.io/feed-my-vampire-girlfriend",
+   "slug": "febril",
+   "playUrl": "https://itch.io/jam/gmtk-jam-2022/rate/1621579",
    "ok": true,
    "status": 200,
    "rateLimited": false
+  },
+  {
+   "slug": "feed-my-vampire-girlfriend",
+   "playUrl": "https://blushrelay.itch.io/feed-my-vampire-girlfriend",
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "felicity-and-the-fifth-element-love",
@@ -5419,9 +5699,9 @@
   {
    "slug": "flamesimpleplatformer",
    "playUrl": "https://ufrshubham.itch.io/square-boy",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "flappy-ball",
@@ -5538,9 +5818,9 @@
   {
    "slug": "fluto",
    "playUrl": "https://pataya.itch.io/fluto",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "fly-south",
@@ -5580,9 +5860,9 @@
   {
    "slug": "forest-nothing",
    "playUrl": "https://quantumgames-studio.itch.io/forest-nothing",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "forgotten-island",
@@ -5720,9 +6000,9 @@
   {
    "slug": "from-below",
    "playUrl": "https://mhughson.itch.io/from-below",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "from-nothing",
@@ -5825,9 +6105,9 @@
   {
    "slug": "gaia-maker",
    "playUrl": "https://garkimasera.itch.io/gaia-maker",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "galactic-backfire",
@@ -5902,15 +6182,22 @@
   {
    "slug": "game-off-2017",
    "playUrl": "https://kenamick.itch.io/kickpunch",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "game-off-2026-2",
    "playUrl": "https://vladimirli.github.io/game-off-2026",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "game-rhyflitzer",
+   "playUrl": "https://rhyflitzer.ch/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -6021,9 +6308,9 @@
   {
    "slug": "get-yoked-2",
    "playUrl": "https://gregs-games.itch.io/get-yoked-2",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "gh-space-shooter",
@@ -6266,9 +6553,9 @@
   {
    "slug": "gourdlets",
    "playUrl": "https://aunty-games.itch.io/gourdlets",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "grainearsopposite",
@@ -6280,9 +6567,9 @@
   {
    "slug": "grand-fix",
    "playUrl": "https://lonebot.itch.io/grand-fix",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "grandma-gta",
@@ -6322,9 +6609,9 @@
   {
    "slug": "gravity-shift",
    "playUrl": "https://ubejelly.itch.io/gravity-shift",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "gravolve",
@@ -6525,9 +6812,9 @@
   {
    "slug": "hellhuntgb",
    "playUrl": "https://t19gs.itch.io/hellhuntgb",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "hellshard",
@@ -6541,6 +6828,13 @@
    "playUrl": "https://play.js13kgames.com/hels-trial",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "hermes-idleviber",
+   "playUrl": "https://hermes-idleviber.netlify.app/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -6590,6 +6884,13 @@
    "playUrl": "https://hideandseekk.vercel.app",
    "ok": true,
    "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "high-speed",
+   "playUrl": "https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-2018-4-check-out-starter-assets-first-person-thi-32351",
+   "ok": false,
+   "status": 404,
    "rateLimited": false
   },
   {
@@ -6644,9 +6945,9 @@
   {
    "slug": "hold-still-skeleton",
    "playUrl": "https://modhanami.itch.io/hold-still-skeleton",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "holder-of-place",
@@ -6726,6 +7027,13 @@
    "rateLimited": false
   },
   {
+   "slug": "hovercraft-world-oss",
+   "playUrl": "https://hovercraft-play.pages.dev/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "hoverla",
    "playUrl": "https://play.js13kgames.com/hoverla",
    "ok": true,
@@ -6742,9 +7050,9 @@
   {
    "slug": "how-to-date-an-entity",
    "playUrl": "https://sfour-s4.itch.io/how-to-date-an-entity",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "how-to-send-back",
@@ -6812,9 +7120,9 @@
   {
    "slug": "hunt-shadow",
    "playUrl": "https://bluestreak0.itch.io/hunt-for-the-shadow-rider",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "huntharvest",
@@ -6910,9 +7218,9 @@
   {
    "slug": "icy-porch",
    "playUrl": "https://jebouin.itch.io/icy-porch",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "icy-tower-reloaded",
@@ -6943,6 +7251,13 @@
    "rateLimited": false
   },
   {
+   "slug": "idlegambling",
+   "playUrl": "https://idlegambling.netlify.app/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "impact",
    "playUrl": "https://deciduously.github.io/impact",
    "ok": true,
@@ -6966,9 +7281,9 @@
   {
    "slug": "incremental-corp",
    "playUrl": "https://jaaydenh.itch.io/incremental-corp",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "inert",
@@ -7001,6 +7316,13 @@
   {
    "slug": "infinite-pokemon",
    "playUrl": "https://infinite-pokemon-blond.vercel.app",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "ink-flight",
+   "playUrl": "https://starknightt.github.io/ink-flight/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -7169,9 +7491,9 @@
   {
    "slug": "its-a-promise",
    "playUrl": "https://foxpancakes.itch.io/its-a-promise",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "ive-lost-my-parents",
@@ -7192,6 +7514,20 @@
    "playUrl": "https://vidushisen.github.io/Jack-s-Escape-Jodhpur-Zombie-Outbreak",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "jamblob-sandbox",
+   "playUrl": "https://brepre109.github.io/jamblob-sandbox/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "japan-rail-sim",
+   "playUrl": "https://alzin.github.io/japan-rail-sim/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -7260,6 +7596,13 @@
   {
    "slug": "jazz",
    "playUrl": "https://play.js13kgames.com/jazz/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "jeff-fx-forge",
+   "playUrl": "https://jeffstudio-dev.github.io/Jeff-FX-forge/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -7580,6 +7923,13 @@
    "rateLimited": false
   },
   {
+   "slug": "kea-game",
+   "playUrl": "https://kea.chrisbarlow.nz/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "keep-calm",
    "playUrl": "https://play.js13kgames.com/keep-calm",
    "ok": true,
@@ -7638,6 +7988,13 @@
   {
    "slug": "kill-9",
    "playUrl": "https://play.js13kgames.com/kill-9/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "kimochi",
+   "playUrl": "https://kimochiapp.com/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -7715,9 +8072,9 @@
   {
    "slug": "knucklehead",
    "playUrl": "https://inboundshovel.itch.io/knucklehead",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "konterball",
@@ -7771,9 +8128,9 @@
   {
    "slug": "la-kolektanto",
    "playUrl": "https://moisesjbc.itch.io/la-kolektanto",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "labirynth",
@@ -7801,6 +8158,13 @@
    "playUrl": "https://play.js13kgames.com/labyrinth-vr-experience",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "ladderjs",
+   "playUrl": "https://ladderjs.7tonshark.com/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -7904,16 +8268,16 @@
   {
    "slug": "ld42-game",
    "playUrl": "https://glitchman.itch.io/ld42-game",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "ld44-stabman",
    "playUrl": "https://noahro.itch.io/stabman",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "ld45-sabotage",
@@ -7930,6 +8294,13 @@
    "rateLimited": false
   },
   {
+   "slug": "ld48-nuclearblaze-48h",
+   "playUrl": "https://deepnight.net/games/nuclear-blaze/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "ld48-sweet-dreams",
    "playUrl": "https://lehaine.com/sweet-dreams",
    "ok": true,
@@ -7939,9 +8310,9 @@
   {
    "slug": "ld52",
    "playUrl": "https://yopox.itch.io/mad-veggies",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "ld55necrogirl",
@@ -7960,6 +8331,13 @@
   {
    "slug": "ldjam53",
    "playUrl": "https://skitefall.itch.io/deliverpunch",
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
+  },
+  {
+   "slug": "leap-o-fate",
+   "playUrl": "https://panpov.github.io/leap-o-fate/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -8044,9 +8422,9 @@
   {
    "slug": "lidar-dungeon",
    "playUrl": "https://wojciech-graj.itch.io/lidar-dungeon",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "lido-space",
@@ -8063,6 +8441,13 @@
    "rateLimited": false
   },
   {
+   "slug": "life-battle",
+   "playUrl": "https://static.feishare.net/auto_cell_battle/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "life-death-tower-defense",
    "playUrl": "https://play.js13kgames.com/life-death-tower-defense",
    "ok": true,
@@ -8070,11 +8455,18 @@
    "rateLimited": false
   },
   {
-   "slug": "lifecycler",
-   "playUrl": "https://cxreiff.itch.io/lifecycler",
+   "slug": "life3d",
+   "playUrl": "https://life.petruha.ge/",
    "ok": true,
    "status": 200,
    "rateLimited": false
+  },
+  {
+   "slug": "lifecycler",
+   "playUrl": "https://cxreiff.itch.io/lifecycler",
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "light-of-the-altar",
@@ -8093,16 +8485,16 @@
   {
    "slug": "light-shadow",
    "playUrl": "https://propuke.itch.io/light-shadow",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "lights-out",
    "playUrl": "https://remarkablegames.itch.io/lights-out",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "ligungi",
@@ -8156,9 +8548,9 @@
   {
    "slug": "little-big-space-clicker",
    "playUrl": "https://lyamgtt.itch.io/little-big-space-clicker",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "little-last-light-web",
@@ -8168,11 +8560,18 @@
    "rateLimited": false
   },
   {
+   "slug": "little-spaceship",
+   "playUrl": "https://luchoc-dev.github.io/little-spaceship/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "little-spy",
    "playUrl": "https://wimpress.itch.io/little-spy",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "littlejsworld",
@@ -8254,6 +8653,13 @@
   {
    "slug": "loomvale",
    "playUrl": "https://loomvale.vercel.app",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "los-flight-simulator",
+   "playUrl": "https://m72900024.github.io/LOS-Flight-Simulator/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -8583,6 +8989,13 @@
   {
    "slug": "maligna-kodera-classic",
    "playUrl": "https://krzyhau.itch.io/maligna-kodera",
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
+  },
+  {
+   "slug": "mall-bats",
+   "playUrl": "https://mall-bats.vercel.app/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -8592,6 +9005,13 @@
    "playUrl": "https://play.js13kgames.com/mane-course",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "manual-brick-breaker",
+   "playUrl": "https://manual-brick-breaker.netlify.app/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -8632,9 +9052,9 @@
   {
    "slug": "marvinc",
    "playUrl": "https://marvellous.itch.io/marvellous-inc",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "mastermind",
@@ -8716,9 +9136,9 @@
   {
    "slug": "may-i-take-your-order",
    "playUrl": "https://alexisroyce.itch.io/may-i-take-your-order",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "maz",
@@ -8730,6 +9150,13 @@
   {
    "slug": "maze-runner",
    "playUrl": "https://bharathkumarravichandran.github.io/maze-runner/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "maze-winner",
+   "playUrl": "https://colliecoder.github.io/maze-winner/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -8863,9 +9290,9 @@
   {
    "slug": "merge-devour",
    "playUrl": "https://hmn3rrr.itch.io/merge-devour",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "meteor-breaker",
@@ -9029,6 +9456,13 @@
    "rateLimited": false
   },
   {
+   "slug": "miniracing",
+   "playUrl": "https://miniracing.hammantlabs.com/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "miniraid-melon",
    "playUrl": "https://fairy-neko.github.io/miniRAID_melon",
    "ok": true,
@@ -9148,18 +9582,25 @@
    "rateLimited": false
   },
   {
+   "slug": "moksha",
+   "playUrl": "https://weirdcodesofficial.github.io/MOKSHA/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "moloch",
    "playUrl": "https://sadblockgames.itch.io/moloch",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "mona-slime-adventure",
    "playUrl": "https://bhun.itch.io/mona-slime-adventure",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "mongol-march",
@@ -9171,9 +9612,9 @@
   {
    "slug": "monkeywarp",
    "playUrl": "https://cstoquer.itch.io/monkey-warp",
-   "ok": true,
-   "status": 302,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "monster-quest",
@@ -9187,6 +9628,13 @@
    "playUrl": "https://play.js13kgames.com/monster-steps",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "monster-tapper",
+   "playUrl": "https://romeototo.github.io/monster-tapper/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -9241,9 +9689,9 @@
   {
    "slug": "moonwatch",
    "playUrl": "https://thejaspel.itch.io/moonwatch",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "mor-chess-2",
@@ -9281,6 +9729,13 @@
    "rateLimited": false
   },
   {
+   "slug": "mttrbox",
+   "playUrl": "https://mttrbox.vercel.app/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "multiplayer-fps-game",
    "playUrl": "https://multiplayer-fps-game.onrender.com",
    "ok": true,
@@ -9304,9 +9759,9 @@
   {
    "slug": "mushrooming",
    "playUrl": "https://red-sauce.itch.io/mushrooming",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "music-video-games",
@@ -9339,9 +9794,9 @@
   {
    "slug": "my-own-sweet-dionaea",
    "playUrl": "https://ossuario.itch.io/my-own-sweet-dionaea",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "mythical-meadows-godot",
@@ -9386,6 +9841,13 @@
    "rateLimited": false
   },
   {
+   "slug": "nations-reforged",
+   "playUrl": "https://dandanitman.github.io/Nations-Reforged/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "navigate-me",
    "playUrl": "https://kolegaliterat.itch.io/navigate-me",
    "ok": true,
@@ -9423,6 +9885,13 @@
   {
    "slug": "neko-shift-public",
    "playUrl": "https://neko-shift.vercel.app",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "neon-arena",
+   "playUrl": "https://byjuanga.github.io/Neon-arena/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -9668,9 +10137,9 @@
   {
    "slug": "nosferatooth",
    "playUrl": "https://gregs-games.itch.io/nosferatooth",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "not-13",
@@ -9703,9 +10172,9 @@
   {
    "slug": "novena",
    "playUrl": "https://haraiva.itch.io/novena",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "noxious-nebula",
@@ -9731,9 +10200,9 @@
   {
    "slug": "nxtwpn10",
    "playUrl": "https://graebor.itch.io/nxtwpn10",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "nyx-felis-and-lampyris",
@@ -9890,6 +10359,13 @@
    "rateLimited": false
   },
   {
+   "slug": "okr-miner",
+   "playUrl": "https://game.thisai.fun/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "old-car-game",
    "playUrl": "https://amithviswas.github.io/Old-Car-Game",
    "ok": true,
@@ -9948,9 +10424,9 @@
   {
    "slug": "only-one-js13k",
    "playUrl": "https://cemalgnlts.itch.io/only-one",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "open-historia",
@@ -9971,6 +10447,13 @@
    "playUrl": "https://solidgeeks.github.io/open-source-the-world",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "opencoaster",
+   "playUrl": "https://opencoaster.noriagentic.com/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -10303,6 +10786,13 @@
    "rateLimited": false
   },
   {
+   "slug": "park-shift-game",
+   "playUrl": "https://andreashxc.github.io/park-shift-game/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "particle-clicker",
    "playUrl": "https://particle-clicker.github.io/particle-clicker",
    "ok": true,
@@ -10340,9 +10830,9 @@
   {
    "slug": "paused",
    "playUrl": "https://cyfo.itch.io/paused",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "pawfect-stack",
@@ -10387,6 +10877,13 @@
    "rateLimited": false
   },
   {
+   "slug": "peach-dash",
+   "playUrl": "https://peach-dash.vercel.app/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "peep-break",
    "playUrl": "https://peepbreak.netlify.app",
    "ok": true,
@@ -10424,9 +10921,9 @@
   {
    "slug": "penguin-platformer",
    "playUrl": "https://wojciech-graj.itch.io/penguin-platform",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "peppertown",
@@ -10891,6 +11388,13 @@
    "rateLimited": false
   },
   {
+   "slug": "pomerium-quest",
+   "playUrl": "https://effect.website/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "pong-almost-from-scratch",
    "playUrl": "https://luxedo.github.io/pong-almost-from-scratch",
    "ok": true,
@@ -10935,9 +11439,9 @@
   {
    "slug": "porcelain-heart",
    "playUrl": "https://cinnamew.itch.io/porcelain-heart",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "porydrive-20",
@@ -10949,9 +11453,9 @@
   {
    "slug": "potion-master",
    "playUrl": "https://ome6a1717.itch.io/potion-master",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "poust",
@@ -11061,9 +11565,9 @@
   {
    "slug": "project-earth",
    "playUrl": "https://anstabo.itch.io/project-earth",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "project-galaxy",
@@ -11098,6 +11602,13 @@
    "playUrl": "https://nickesc.github.io/projectStarfish",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "projektseminar-e-business",
+   "playUrl": "https://der-mehlmann.github.io/Projektseminar_E-Business/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -11159,16 +11670,16 @@
   {
    "slug": "pumpkin-cafe",
    "playUrl": "https://ilymeiib.itch.io/pumpkin-cafe",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "purple-tentacle",
    "playUrl": "https://emlise.itch.io/purple-tentacle",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "purplflow",
@@ -11657,9 +12168,9 @@
   {
    "slug": "red-handed",
    "playUrl": "https://badpiggy.itch.io/red-handed",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "redocted",
@@ -11671,9 +12182,9 @@
   {
    "slug": "redrunner",
    "playUrl": "https://bayat.itch.io/red-runner",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "refuel-the-factory",
@@ -11699,6 +12210,13 @@
   {
    "slug": "reldens",
    "playUrl": "https://demo.reldens.com",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "remixed-dungeon",
+   "playUrl": "https://pvs-studio.com/en/pvs-studio/?utm_source=website&utm_medium=github&utm_campaign=open_source/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -12007,6 +12525,20 @@
   {
    "slug": "roboden",
    "playUrl": "https://quasilyte.itch.io/roboden",
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
+  },
+  {
+   "slug": "robotstxt",
+   "playUrl": "https://play.js13kgames.com/robotstxt/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "rocambolli",
+   "playUrl": "https://ericoporto.github.io/rocambolli/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -12072,6 +12604,13 @@
    "playUrl": "https://joomy.korkutblech.com/rocqsweeper",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "rogue",
+   "playUrl": "https://cjshmyr.github.io/rogue/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -12301,9 +12840,9 @@
   {
    "slug": "sabotage",
    "playUrl": "https://deepnight.itch.io/sabotage",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "sacred-spark",
@@ -12329,9 +12868,9 @@
   {
    "slug": "safe-tea",
    "playUrl": "https://joelq.itch.io/safe-tea",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "salvadoran-reclamation-ms-13",
@@ -12448,9 +12987,9 @@
   {
    "slug": "schichtwechsel",
    "playUrl": "https://mauipi.itch.io/schichtwechsel",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "sciara-of-colors",
@@ -12469,9 +13008,9 @@
   {
    "slug": "scrapyardsteal",
    "playUrl": "https://felartaillier.itch.io/scrapyardsteal",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "scribble",
@@ -12525,9 +13064,9 @@
   {
    "slug": "second-sight-dead-reckoning",
    "playUrl": "https://spoiledsweet.itch.io/second-sight-dead-reckoning",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "secret-republic-browser-based-cyber-security-rpg-v3",
@@ -12541,6 +13080,13 @@
    "playUrl": "https://play.js13kgames.com/sector-13",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "seedlands-web-sandbox",
+   "playUrl": "https://seedlands-game.github.io/seedlands-web-sandbox/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -12721,9 +13267,9 @@
   {
    "slug": "shippedtoosoon",
    "playUrl": "https://geekymoose.itch.io/shippedtoosoon",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "shmup-re",
@@ -12784,9 +13330,9 @@
   {
    "slug": "shredoka-magical-girl-skateboarding",
    "playUrl": "https://mrkogamedev.itch.io/shredoka-magical-girl-skateboarding",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "shutdown",
@@ -12819,9 +13365,9 @@
   {
    "slug": "signal-lost",
    "playUrl": "https://vuvko.itch.io/signal-lost",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "signalmon",
@@ -12929,8 +13475,22 @@
    "rateLimited": false
   },
   {
+   "slug": "skybreak-protocol",
+   "playUrl": "https://peilinzhong2008.github.io/Skybreak-Protocol/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "skyline-builder",
    "playUrl": "https://skyline-builder.hardickraj.in/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "skyline-runner",
+   "playUrl": "https://wjd0011.github.io/skyline-runner/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -12959,6 +13519,13 @@
   {
    "slug": "slop-dungeon",
    "playUrl": "https://slop-dungeon.vercel.app/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "slot-game",
+   "playUrl": "https://n1md7.github.io/slot-game/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -12994,9 +13561,9 @@
   {
    "slug": "smash-n-dab",
    "playUrl": "https://grey2scale.itch.io/smash-n-dab",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "smooth-snake",
@@ -13160,6 +13727,20 @@
    "rateLimited": false
   },
   {
+   "slug": "sokobang",
+   "playUrl": "https://sokobang.obfusk.dev/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "solar-colony",
+   "playUrl": "https://kikyujin.github.io/solar_colony/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "solaris",
    "playUrl": "https://solaris.games/",
    "ok": true,
@@ -13190,6 +13771,13 @@
   {
    "slug": "songless",
    "playUrl": "https://songlesss.vercel.app",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "sootplane",
+   "playUrl": "https://eeman1113.github.io/sootplane/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -13629,6 +14217,20 @@
    "rateLimited": false
   },
   {
+   "slug": "speed-snek",
+   "playUrl": "https://thekakkun.github.io/speed-snek/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "spike-sprint",
+   "playUrl": "https://shifulegend.github.io/spike-sprint/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "spinhook",
    "playUrl": "https://spinhook.ir",
    "ok": true,
@@ -13645,9 +14247,9 @@
   {
    "slug": "splitsecond",
    "playUrl": "https://benjaminnavarro.itch.io/splitsecond",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "stack",
@@ -13876,9 +14478,9 @@
   {
    "slug": "sub-dragon",
    "playUrl": "https://deepnight.itch.io/sub-dragon",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "sub13",
@@ -13925,9 +14527,9 @@
   {
    "slug": "suika-shapes",
    "playUrl": "https://zanthous.itch.io/suika-shapes",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "sum-zero",
@@ -14079,9 +14681,9 @@
   {
    "slug": "supertux-classic",
    "playUrl": "https://alzter-s.itch.io/supertux-classic",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "supertuxkart",
@@ -14133,6 +14735,13 @@
    "rateLimited": false
   },
   {
+   "slug": "svrljig-auto-theft",
+   "playUrl": "https://svrljig-auto-theft.comanjoni.workers.dev/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "swimming-with-sharks",
    "playUrl": "https://play.js13kgames.com/swimming-with-sharks",
    "ok": true,
@@ -14156,9 +14765,9 @@
   {
    "slug": "sword-banner",
    "playUrl": "https://bitrotgames.itch.io/sword-banner",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "swordfight",
@@ -14196,6 +14805,13 @@
    "rateLimited": false
   },
   {
+   "slug": "szr-autostrad",
+   "playUrl": "https://njarrar.github.io/SZR-Autostrad/amman/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "t5c",
    "playUrl": "https://t5c.onrender.com",
    "ok": true,
@@ -14212,9 +14828,9 @@
   {
    "slug": "taileater",
    "playUrl": "https://szunami.itch.io/taileater",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "take-the-network-offline",
@@ -14413,6 +15029,13 @@
    "rateLimited": false
   },
   {
+   "slug": "the-cold-chair",
+   "playUrl": "https://the-cold-chair-preview.conor-afe.workers.dev/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "the-colorful-journey",
    "playUrl": "https://play.js13kgames.com/the-colorful-journey",
    "ok": true,
@@ -14499,9 +15122,9 @@
   {
    "slug": "the-forests-end",
    "playUrl": "https://sephazon.itch.io/the-forests-end",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "the-game-name-is-feed-fish",
@@ -14639,9 +15262,9 @@
   {
    "slug": "the-not-very-golden-age-of-piracy",
    "playUrl": "https://seadads.itch.io/the-not-very-golden-age-of-piracy",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "the-orchids-edge",
@@ -14819,6 +15442,13 @@
    "rateLimited": false
   },
   {
+   "slug": "theechosplitter",
+   "playUrl": "https://echo.luminesight.com/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "theharness",
    "playUrl": "https://thenanox.github.io/theharness",
    "ok": true,
@@ -14938,6 +15568,13 @@
    "rateLimited": false
   },
   {
+   "slug": "threetapheroes",
+   "playUrl": "https://telegram.me/threetapheroesbot/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "through-the-ages",
    "playUrl": "https://through-the-ages-d17de.firebaseapp.com/benchmark3",
    "ok": true,
@@ -14977,6 +15614,13 @@
    "playUrl": "https://bridge-mind.github.io/tideline",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "tiger",
+   "playUrl": "https://rahulatrkm.github.io/tiger/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -15073,9 +15717,9 @@
   {
    "slug": "toadallyawesome",
    "playUrl": "https://jeremymorgan.itch.io/toadally-awesome",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "together-again",
@@ -15155,6 +15799,13 @@
    "rateLimited": false
   },
   {
+   "slug": "tower-of-time-game",
+   "playUrl": "https://www.augmentcode.com/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "towerdefense",
    "playUrl": "https://victorribeiro.com/towerDefense",
    "ok": true,
@@ -15192,9 +15843,9 @@
   {
    "slug": "trapped",
    "playUrl": "https://starzonmyarmz.itch.io/trapped",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "trashmageddon-recycled",
@@ -15248,6 +15899,13 @@
   {
    "slug": "tricky-keys",
    "playUrl": "https://saturnyoshi.itch.io/tricky-keys",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
+   "slug": "tricky-track",
+   "playUrl": "https://ustymukhman.github.io/tricky-track/dist/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -15323,6 +15981,13 @@
    "rateLimited": false
   },
   {
+   "slug": "tu95-bear",
+   "playUrl": "https://harrisbasra.com/tu95-bear/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "tube-masters",
    "playUrl": "https://play.js13kgames.com/tube-masters",
    "ok": true,
@@ -15395,9 +16060,9 @@
   {
    "slug": "tux-racer",
    "playUrl": "https://0x00eb.itch.io/tux-racer",
-   "ok": false,
-   "status": 429,
-   "rateLimited": true
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
   },
   {
    "slug": "tuxpusher",
@@ -15453,6 +16118,13 @@
    "playUrl": "https://atxgreene.github.io/Ugh-Guys-",
    "ok": true,
    "status": 301,
+   "rateLimited": false
+  },
+  {
+   "slug": "ultimate-coin-toss",
+   "playUrl": "https://coin-toss.coldempire.de/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -15617,6 +16289,13 @@
    "rateLimited": false
   },
   {
+   "slug": "universe-timeline",
+   "playUrl": "https://mrhakan.github.io/universe-timeline/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "unloved-13",
    "playUrl": "https://play.js13kgames.com/unloved-13",
    "ok": true,
@@ -15750,6 +16429,13 @@
    "rateLimited": false
   },
   {
+   "slug": "violencetown",
+   "playUrl": "https://violencetown.russelldangerr.com/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "virtual-batting-cage",
    "playUrl": "https://jesuslovestyler.github.io/Virtual-batting-cage",
    "ok": true,
@@ -15820,6 +16506,13 @@
    "rateLimited": false
   },
   {
+   "slug": "voxelia",
+   "playUrl": "https://sehzad-in.github.io/voxelia/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "vue-hextris",
    "playUrl": "https://pengfeiw.github.io/minicode/hextris",
    "ok": true,
@@ -15838,6 +16531,13 @@
    "playUrl": "https://play.js13kgames.com/wake-the-cat",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "walk-inside-real-device-cloud-data-center-3d-in",
+   "playUrl": "https://littledummy445.github.io/Walk-inside-real-device-cloud-data-center-3D-in-WebGL/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -16002,6 +16702,13 @@
    "rateLimited": false
   },
   {
+   "slug": "web-racing",
+   "playUrl": "https://www.racez.io/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "webosu-2-github-io",
    "playUrl": "https://webosu-2.github.io",
    "ok": true,
@@ -16081,9 +16788,9 @@
   {
    "slug": "wicked-plague",
    "playUrl": "https://locus-motion.itch.io/wicked-plague",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "widelands",
@@ -16111,6 +16818,13 @@
    "playUrl": "https://play.js13kgames.com/wind-rider",
    "ok": true,
    "status": 307,
+   "rateLimited": false
+  },
+  {
+   "slug": "windsurf-simulator",
+   "playUrl": "https://windsurfsimulator.com/",
+   "ok": true,
+   "status": 200,
    "rateLimited": false
   },
   {
@@ -16172,9 +16886,9 @@
   {
    "slug": "wonderflower",
    "playUrl": "https://squiggythings.itch.io/wonderflower",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   },
   {
    "slug": "wonderfulness-is-mandatory",
@@ -16226,6 +16940,13 @@
    "rateLimited": false
   },
   {
+   "slug": "worldhood",
+   "playUrl": "https://worldhood.org/",
+   "ok": true,
+   "status": 200,
+   "rateLimited": false
+  },
+  {
    "slug": "wormage-demo",
    "playUrl": "https://wormage.flabs.tech",
    "ok": true,
@@ -16249,13 +16970,20 @@
   {
    "slug": "wrangle-ranch",
    "playUrl": "https://benbonk.itch.io/wrangle-ranch",
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
+  },
+  {
+   "slug": "wreckbox",
+   "playUrl": "https://itslamba.itch.io/wreckbox",
    "ok": true,
    "status": 200,
    "rateLimited": false
   },
   {
-   "slug": "wreckbox",
-   "playUrl": "https://itslamba.itch.io/wreckbox",
+   "slug": "wumpus-torture-simulator",
+   "playUrl": "https://winchxyz.github.io/wumpus-torture-simulator/",
    "ok": true,
    "status": 200,
    "rateLimited": false
@@ -16529,9 +17257,9 @@
   {
    "slug": "zundamahjong",
    "playUrl": "https://demching.itch.io/mahjong",
-   "ok": true,
-   "status": 200,
-   "rateLimited": false
+   "ok": false,
+   "status": 429,
+   "rateLimited": true
   }
  ]
 }

@@ -20,11 +20,11 @@ const byslug = new Map(rows.map((row) => [row.slug, row]));
 const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 
 // 561 cards show a designed cover: a `placeholder` row or a `menu` row.
-// The 1.3.0 pass took the count from 714 to 572, and the 1.4.0 start-input
-// pass took it to 561. Every remaining game has its reason in
-// review/no-picture.md. This number only goes down. Raise it only when a
-// capture is proven blank, and say why in the change.
-const DESIGNED_COVER_CEILING = 561;
+// 1.20.0 split adding from picturing: a game may go in with the designed tile
+// and the browser upgrades it later, so the cover count rises with the
+// catalogue. Real pictures never go back. 1,805 cards showed a real play field
+// at 1.20.0; this floor only goes up.
+const REAL_PICTURE_FLOOR = 1805;
 
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {
@@ -57,9 +57,19 @@ describe('screenshot decisions', () => {
     expect(bad).toEqual([]);
   });
 
-  it('never lets the designed-cover count go up between builds', () => {
-    const covers = rows.filter((row) => row.status === 'placeholder' || row.status === 'menu').length;
-    expect(covers).toBeLessThanOrEqual(DESIGNED_COVER_CEILING);
+  it('never lets the real-picture count fall', () => {
+    const real = rows.filter((row) => row.status === 'ok' || row.status === 'recaptured').length;
+    expect(real).toBeGreaterThanOrEqual(REAL_PICTURE_FLOOR);
+  });
+
+  it('gives a card that waits for the browser the designed tile, not an error', () => {
+    const waiting = rows.filter(
+      (row) => row.status === 'placeholder' && /waiting for the browser pass/.test(row.reason),
+    );
+    expect(waiting.length).toBeGreaterThan(0);
+    expect(menuBucket(waiting[0].reason)).toBe('no usable frame');
+    const menus = rows.filter((row) => row.status === 'menu');
+    expect(menus.length).toBeLessThanOrEqual(417);
   });
 
   it('counts real shots and fallback tiles for the About page', () => {

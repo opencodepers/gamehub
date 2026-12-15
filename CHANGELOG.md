@@ -5,6 +5,55 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.20.0] - 2026-12-14
+
+**Adding is split from picturing: a game goes in when it passes the gate, and
+the browser then upgrades its card.** The catalogue holds **2,453 games**
+(+102), live at <https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.20.0-site.zip` and `gamehub-v1.20.0-catalogue.zip`.
+
+### Added
+
+- **Add without a picture.** `bulk.mjs add` now takes a row that passed the
+  gate with no browser pass. Its card shows the designed tile, its screen row
+  says `placeholder, waiting for the browser pass`, and the About page counts
+  it under the designed tiles. Nothing on the tile says "no screenshot".
+- **A stricter content gate for those rows.** The old gate, plus the fan and
+  commercial blocklist, plus a word guard (no tool, bot, library, template,
+  shop or other device), plus a live check that the play link answers 2xx now.
+  A review of the 140 rows that came through pruned 39 as not a game or a port
+  of a commercial game; the cache rows were closed so they cannot come back.
+- **Upgrade pass.** `capture --upgrade` walks the existing cards that still
+  show the designed tile, oldest first, and records in
+  `tools/ingest/out/upgraded.json` each card that becomes a real picture.
+
+### Measured: the hang rule
+
+A hung page (the 40 s cap) now closes only that page; the browser is kept, and
+replaced only when the page will not close. On the same upgrade queue:
+
+| Hang rule | Pages read | Kept | Hangs closed, browser kept | Browser replacements | Restarts |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Replace the whole browser (old) | 70 in 20 min | 5 | 0 | 12 | 22 |
+| Close the page only (new) | 70 in 21 min | 10 | 6 | 0 | 3 (all planned) |
+
+The two runs read the same number of pages in about the same time, and the
+page rule ends with no browser replacement and no run stopped by three hangs.
+The page rule stays. The two queues held different rows, so the kept counts
+are a sign, not a proof.
+
+### Changed
+
+- One walk with the Idle, Board & Cards, Simulation and Strategy lists twelve
+  pages deeper kept 60 games.
+- The 102 new games came from the gate-pass pool: GitHub source rows that had
+  passed the gate in earlier turns (Simulation +42, Action +22, Idle +9,
+  Strategy +10, Puzzle +7, RPG +5, Platformer +5, Board & Cards +2).
+- Two upgrade runs read 110 pages and gave 15 cards a real picture. Real
+  pictures 1,790 to 1,805; designed tiles 561 to 649.
+- Idle 48 to 57, Board & Cards 85 to 87, Simulation 164 to 206, Strategy 146
+  to 156.
+
 ## [1.19.0] - 2026-12-14
 
 **The two bottlenecks were fixed and measured, and the wider click rule did not

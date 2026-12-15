@@ -75,7 +75,7 @@ const GENRE_WORDS = [
  */
 const PREFERRED = /(tag-idle|tag-clicker|tag-incremental|tag-idle-game|genre-card|tag-board-game|tag-card-game|tag-boardgames|genre-simulation|tag-simulation|genre-strategy|tag-strategy|tag-tycoon|tag-management|tag-city-builder)/i;
 const ordered = [...BROWSE].sort((a, b) => Number(PREFERRED.test(b)) - Number(PREFERRED.test(a)));
-const pagesFor = (url) => (PREFERRED.test(url) ? PAGES + 8 : PAGES);
+const pagesFor = (url) => (PREFERRED.test(url) ? PAGES + 12 : PAGES);
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const norm = (value) => String(value ?? '').trim().replace(/\/+$/, '').toLowerCase();

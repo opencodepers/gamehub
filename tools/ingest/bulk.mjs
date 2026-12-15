@@ -122,6 +122,9 @@ const FRAME_MIN_SCORE = Number(process.env.FRAME_MIN_SCORE ?? 0.5);
 const CLICK_ANY = Number(process.env.CLICK_ANY ?? 0);
 // A fresh browser on purpose after this many pages, before it falls over.
 const FRESH_AFTER = 20;
+// On a hang: 'page' closes only the hung page and keeps the browser; 'browser'
+// replaces the whole browser, as it did before 1.20.0.
+const HANG_RULE = process.env.HANG_RULE ?? 'page';
 
 const API = 'https://api.github.com';
 const OUT = 'tools/ingest/out';
@@ -1248,6 +1251,8 @@ async function capture() {
   const workers = Math.min(2, Number(arg('workers', '2')));
   // --source keeps a batch to the pools it was harvested from.
   const source = arg('source', '');
+  // --upgrade: spend the browser on cards that still show the designed tile.
+  const upgrade = flag('upgrade');
     // A clean stop after 35 minutes unless the run asks for another limit, so a
   // turn always ends with its work saved. --minutes=0 runs with no limit.
   const minutes = Number(arg('minutes', '35'));
@@ -1290,18 +1295,47 @@ async function capture() {
     console.log(`retry: ${cleared} pages whose browser died`);
     saveCache(cache);
   }
-  const todo = Object.values(cache.repos)
-    .filter((row) => row.gate?.status === 'pass' && !row.capture)
-    // A row the progress file already holds is done, whatever the cache says.
-    .filter((row) => !progress.rows[row.repo])
-    .filter((row) => !source || row.source === source)
-    .filter((row) => !known.repo.has(normUrl(sourceUrl(row))))
-    .filter((row) => !known.url.has(normUrl(row.demo)))
-    // Stars are a poor guide: the most-starred repository under a game topic
-    // is usually the engine. A game-shaped row is captured first.
-    .sort((a, b) => gameScore(b) - gameScore(a) || b.stars - a.stars)
-    .slice(0, limit || undefined);
-  console.log(`capture: ${todo.length} pages`);
+  const gameBySlug = new Map(
+    JSON.parse(fs.readFileSync('data/games.json', 'utf8')).map((game) => [game.slug, game]),
+  );
+  const screenBySlug = new Map(
+    JSON.parse(fs.readFileSync('data/screens.json', 'utf8')).map((screen) => [screen.slug, screen]),
+  );
+  // --upgrade takes the existing cards that show the designed tile, oldest
+  // first, and nothing else. A new row waits until the upgrade list is empty.
+  const upgradeTodo = upgrade
+    ? Object.values(cache.repos)
+        .filter((row) => row.gate?.status === 'pass' && row.capture?.status !== 'keep')
+        .filter((row) => !progress.rows[row.repo])
+        .filter((row) => {
+          const slug = row.capture?.slug ?? slugOf(row);
+          const screen = screenBySlug.get(slug);
+          return gameBySlug.has(slug) && screen && (screen.status === 'placeholder' || screen.status === 'menu');
+        })
+        .sort((a, b) => {
+          const sa = a.capture?.slug ?? slugOf(a);
+          const sb = b.capture?.slug ?? slugOf(b);
+          return (
+            String(gameBySlug.get(sa).added ?? '').localeCompare(String(gameBySlug.get(sb).added ?? '')) ||
+            sa.localeCompare(sb)
+          );
+        })
+        .slice(0, limit || undefined)
+    : null;
+  const todo =
+    upgradeTodo ??
+    Object.values(cache.repos)
+      .filter((row) => row.gate?.status === 'pass' && !row.capture)
+      // A row the progress file already holds is done, whatever the cache says.
+      .filter((row) => !progress.rows[row.repo])
+      .filter((row) => !source || row.source === source)
+      .filter((row) => !known.repo.has(normUrl(sourceUrl(row))))
+      .filter((row) => !known.url.has(normUrl(row.demo)))
+      // Stars are a poor guide: the most-starred repository under a game topic
+      // is usually the engine. A game-shaped row is captured first.
+      .sort((a, b) => gameScore(b) - gameScore(a) || b.stars - a.stars)
+      .slice(0, limit || undefined);
+  console.log(`capture: ${todo.length} pages${upgrade ? ' to upgrade' : ''}`);
 
   const LAUNCH = {
     args: ['--no-sandbox', '--disable-dev-shm-usage', '--mute-audio', '--use-gl=swiftshader', '--enable-unsafe-swiftshader'],
@@ -1318,7 +1352,27 @@ async function capture() {
   ]);
   let kept = 0;
   let done = 0;
+  let hangsKept = 0;
+  let hangReplacements = 0;
   const reasons = new Map();
+  const upgradedList = [];
+
+  // A card that had no real picture now has one: its screen status becomes
+  // real, and the log says which cards changed.
+  const markUpgraded = (slug, best) => {
+    const screensFile = 'data/screens.json';
+    const screensNow = JSON.parse(fs.readFileSync(screensFile, 'utf8'));
+    const hit = screensNow.find((screen) => screen.slug === slug);
+    const genre = (gameBySlug.get(slug)?.genre ?? 'game').toLowerCase();
+    if (hit) {
+      hit.status = 'recaptured';
+      hit.reason = `photo pass, ${genre}`;
+    }
+    fs.writeFileSync(screensFile, `${JSON.stringify(screensNow, null, 2)}\n`);
+    upgradedList.push({ slug, at: new Date().toISOString(), score: best.score, why: 'photo pass' });
+    fs.writeFileSync(path.join(OUT, 'upgraded.json'), `${JSON.stringify(upgradedList, null, 1)}\n`);
+    console.log(`upgrade: ${slug} now has a real picture`);
+  };
 
   const remember = (row, status, why, extra = {}) => {
     row.capture = { status, why, at: new Date().toISOString(), ...extra };
@@ -1379,8 +1433,8 @@ async function capture() {
         let capped = false;
         let watchdog;
         try {
-          const slug = slugOf(row);
-          if (usedSlugs.has(slug)) {
+          const slug = upgrade ? (row.capture?.slug ?? slugOf(row)) : slugOf(row);
+          if (!upgrade && usedSlugs.has(slug)) {
             remember(row, 'reject', 'duplicate slug');
             continue;
           }
@@ -1568,24 +1622,41 @@ async function capture() {
             chosen: { at: best.at, score: best.score, colours: best.metrics.colours },
             frames: brief,
           });
+          if (upgrade) markUpgraded(slug, best);
           kept += 1;
         } catch (error) {
           const message = String(error?.message ?? error);
           if (capped) {
-            // A hung page is one page's fault, so the browser is replaced and
-            // the row goes back in the queue once.
+            // A hung page is one page's fault. Under the page rule the hung
+            // page is closed and the browser is kept; a new browser starts
+            // only when the close failed or the old browser rule is asked for.
             hangStreak += 1;
             console.log(
               `capture: page cap ${PAGE_CAP_MS / 1000}s reached (hang ${hangStreak} in a row) at ${new Date().toISOString()}`,
             );
-            await Promise.race([
-              browser?.close().catch(() => {}),
-              new Promise((resolve) => setTimeout(resolve, 8000)),
-            ]);
-            browser = await startBrowser();
-            progress.restarts += 1;
-            restarts += 1;
-            writeProgress();
+            let closed = !page;
+            if (page) {
+              closed = await Promise.race([
+                page
+                  .close()
+                  .then(() => true)
+                  .catch(() => false),
+                new Promise((resolve) => setTimeout(() => resolve(false), 6000)),
+              ]);
+            }
+            if (HANG_RULE === 'browser' || !closed) {
+              await Promise.race([
+                browser?.close().catch(() => {}),
+                new Promise((resolve) => setTimeout(resolve, 8000)),
+              ]);
+              browser = await startBrowser();
+              progress.restarts += 1;
+              restarts += 1;
+              hangReplacements += 1;
+              writeProgress();
+            } else {
+              hangsKept += 1;
+            }
             // The count lives on the row, not in memory, so a page that hangs
             // in one run is not tried again in the next one.
             row.hangs = (row.hangs ?? 0) + 1;
@@ -1672,7 +1743,10 @@ async function capture() {
   );
   saveCache(cache);
   writeProgress();
-  console.log(`capture: ${todo.length} pages, ${kept} kept, ${restarts} restarts`);
+  console.log(
+    `capture: ${todo.length} pages${upgrade ? ' to upgrade' : ''}, ${kept} kept, ${restarts} restarts; hang rule ${HANG_RULE}: ${hangsKept} pages closed with the browser kept, ${hangReplacements} browser replacements`,
+  );
+  if (upgrade) console.log(`upgrade: ${upgradedList.length} cards now have a real picture`);
   for (const [why, count] of [...reasons.entries()].sort((a, b) => b[1] - a[1])) console.log(`  ${count}  ${why}`);
 }
 
@@ -1934,19 +2008,69 @@ async function add() {
 
   const onlyFile = arg('only', '');
   const only = onlyFile ? new Set(JSON.parse(fs.readFileSync(onlyFile, 'utf8'))) : null;
+  // A game that passed the gate goes in now, with the designed tile; the
+  // browser pass adds a real picture later, whenever it reaches the card. A
+  // row that was looked at and refused stays out, and so does a copy of a
+  // commercial game or a shop front.
+  const PREFERRED_GENRE = /^(Idle|Board & Cards|Simulation|Strategy)$/;
+  // The stricter content gate for a row that goes in without a browser pass:
+  // the old gate said yes, and now the words must also say game and must not
+  // say tool, bot, shop or template. A row that only passed the browser is
+  // judged by the browser, as before.
+  const NOT_GAME_WORDS =
+    /\b(publishing|word processor|spreadsheet|pdf|invoice|markdown|code editor|compiler|debugger|linter|framework|library|sdk|chat ?bot|twitch|kick drops|drops|scraper|crawler|monitor|dashboard|portfolio|resume|cv builder|calculator|todo|bookmark|rss|downloader|converter|vpn|proxy|font|icon set|wallpaper|template|boilerplate|starter|asset pack|tutorial|course|documentation|wiki|blog|forum|shop|store|e-?commerce|landing page|website builder|api client|automation|bot\b|docker|kubernetes|container|cli\b|toolkit|build tools|perception|dataset|benchmark|hosting|deploy)/i;
+  const GAME_WORDS =
+    /\b(game|games|gameplay|play|player|level|score|arcade|puzzle|shoot|shooter|platformer|quest|dungeon|battle|fight|race|racing|strategy|simulat\w*|idle|incremental|clicker|card|board|tower defen[cs]e|rpg|roguelike|adventure|jump|maze|match|farm|tycoon|builder|sandbox|multiplayer|enemy|boss|coins?|points|world|defend|explore|survive|collect|solve|build)\b/i;
+  const gateWordsOk = (row) => {
+    if (row.capture?.status === 'keep') return true;
+    const text = `${row.title} ${row.description}`;
+    return !NOT_GAME_WORDS.test(text) && GAME_WORDS.test(text);
+  };
+  const gameUrl = new Set(games.map((game) => normUrl(game.playUrl)));
+  const capturedAt = new Map();
+  const linkOk = async (url) => {
+    try {
+      const res = await fetch(url, {
+        redirect: 'follow',
+        signal: AbortSignal.timeout(9000),
+        headers: { 'user-agent': UA },
+      });
+      await res.arrayBuffer().catch(() => {});
+      return res.status >= 200 && res.status < 400;
+    } catch {
+      return false;
+    }
+  };
   const pool = Object.values(cache.repos)
-    .filter((row) => row.capture?.status === 'keep')
-    .filter((row) => !only || only.has(row.capture.slug))
+    .filter((row) => row.capture?.status === 'keep' || (row.gate?.status === 'pass' && !row.capture))
+    .filter((row) => !only || only.has(row.capture?.slug ?? slugOf(row)))
     .filter((row) => !known.repo.has(normUrl(sourceUrl(row))))
-    .filter((row) => !known.url.has(normUrl(row.capture.demo)))
-    .filter((row) => fs.existsSync(path.join(SHOTS, `${row.capture.slug}.webp`)))
-    .sort((a, b) => b.stars - a.stars);
+    .filter((row) => !known.url.has(normUrl(row.capture?.demo ?? row.demo)))
+    .filter((row) => !gameUrl.has(normUrl(row.capture?.demo ?? row.demo)))
+    .filter((row) => blockWhy({ title: row.title, description: row.description }) === '')
+    .filter((row) => gateWordsOk(row))
+    .filter((row) =>
+      row.capture?.status === 'keep' ? fs.existsSync(path.join(SHOTS, `${row.capture.slug}.webp`)) : true,
+    )
+    // The four thin shelves first, then the best starred of the rest.
+    .sort((a, b) => {
+      const ga = pickGenre(`${a.title} ${a.description}`, a.topics);
+      const gb = pickGenre(`${b.title} ${b.description}`, b.topics);
+      return Number(PREFERRED_GENRE.test(gb)) - Number(PREFERRED_GENRE.test(ga)) || b.stars - a.stars;
+    });
 
   const entries = [];
   const skipped = [];
   for (const row of pool) {
     if (entries.length >= target) break;
-    const slug = row.capture.slug;
+    const captured = row.capture?.status === 'keep';
+    // A game without a browser pass is added only when its play link answers
+    // now: the catalogue never lists a link that is dead on the day it lands.
+    if (!captured && !(await linkOk(row.demo))) {
+      skipped.push({ repo: row.repo, why: 'play link did not answer' });
+      continue;
+    }
+    const slug = captured ? row.capture.slug : slugOf(row);
     if (!slug || known.slug.has(slug)) {
       skipped.push({ repo: row.repo, why: 'duplicate slug' });
       continue;
@@ -2012,6 +2136,7 @@ async function add() {
       : Number(String(row.createdAt).slice(0, 4)) || Number(String(row.pushedAt).slice(0, 4)) || 2024;
     const players = /\b(two.?player|2.?player|multiplayer|co.?op|pvp|versus)\b/i.test(text) ? 'both' : 'single';
 
+    capturedAt.set(slug, captured);
     entries.push({
       slug,
       title,
@@ -2021,12 +2146,14 @@ async function add() {
       tags,
       repo: repoUrl,
       licence,
-      playUrl: row.capture.demo,
-      embed: Boolean(row.capture.embed),
+      playUrl: captured ? row.capture.demo : row.demo,
+      embed: Boolean(captured ? row.capture.embed : row.gate?.embed),
       thumbnail: `shots/${slug}.webp`,
       year,
       players,
       added: DAY,
+      // true when a real play-field picture came with this entry; false means
+      // the card shows the designed tile until the browser pass upgrades it.
       // The catalogue credits an itch.io game by the name the page gives, and
       // an Archive item by its creator and its identifier.
       ...(isExternal(row) ? { author: row.author } : {}),
@@ -2047,7 +2174,14 @@ async function add() {
 
   const merged = [...games, ...entries].sort((a, b) => a.slug.localeCompare(b.slug));
   for (const entry of entries) {
-    screens.push({ slug: entry.slug, status: 'ok', reason: `play field capture, ${entry.genre.toLowerCase()}` });
+    // A card with a real picture says so; a card that waits for the browser
+    // pass shows the designed tile, and the reason maps to the "no usable
+    // frame" bucket on the About page.
+    screens.push(
+      capturedAt.get(entry.slug)
+        ? { slug: entry.slug, status: 'ok', reason: `play field capture, ${entry.genre.toLowerCase()}` }
+        : { slug: entry.slug, status: 'placeholder', reason: 'placeholder, waiting for the browser pass' },
+    );
     // An itch.io game page never allows a frame, whatever its frame build does:
     // the play page opens it on itch.io instead of showing a refusal.
     frames[entry.slug] = !entry.outsite && entry.embed ? 'allowed' : 'blocked';

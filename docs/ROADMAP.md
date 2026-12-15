@@ -42,6 +42,31 @@ Six frames a game, scored and written to the capture file. A copy of a
 commercial game and a page that links a shop are refused by rule. 15 copies and
 1 shop front never reached the browser.
 
+## The hang rule: close the page, keep the browser (1.20.0)
+
+A hung page (40 s cap) closes only that page now; the browser is replaced only
+when the page will not close. Measured on the upgrade queue:
+
+| Hang rule | Pages read | Kept | Hangs closed, browser kept | Browser replacements | Restarts |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Replace the whole browser (old) | 70 in 20 min | 5 | 0 | 12 | 22 |
+| Close the page only (new) | 70 in 21 min | 10 | 6 | 0 | 3 (all planned) |
+
+The page rule stays: pages read per minute are the same, and no browser is
+spent on a hang. `HANG_RULE=browser` brings the old rule back for a test.
+
+## Adding is split from picturing (1.20.0)
+
+A game that passes the gate goes into the catalogue at once, with the designed
+tile; the browser pass upgrades cards to real pictures later. The 102 new games
+all came from rows that already passed the gate: GitHub source rows from the
+earlier pools (Simulation +42, Action +22, Strategy +10, Idle +9, Puzzle +7,
+RPG +5, Platformer +5, Board & Cards +2). The browser gave 15 cards a real
+picture in two runs.
+
+The picture pass still caps how good the cards look, but it no longer caps how
+many games the catalogue has.
+
 ## Tried and failed: the wider click rule (1.19.0)
 
 The old click rule refuses a page when the middle of the picture does not change
@@ -134,16 +159,14 @@ the games draw their start prompt on the canvas inside an itch.io iframe.
 Centre motion does not separate a menu with an animated middle from a game.
 The hit rate fell from 9 of 29 to 5 of 28.
 
-## Next: why a hang still replaces the browser
+## Next: the word guard on the gate itself
 
-A page that hits the 40 second cap closes the browser and starts a new one. In
-1.19.0 that happened 17 times in one run of 52 pages. Each hang also counts
-against the row, so two hangs close it. Two things to try next:
-
-1. Close only the page on a hang, and let the same browser take the next row;
-   start a new browser only when the page close itself fails.
-2. Measure how long itch.io's frame takes to draw its canvas on this machine,
-   so the cap is set from data, not from a habit.
+The first 140 rows added without a browser pass included 24 that were not games
+and 4 that were ports of commercial games. The word guard in `add` caught most;
+the eye caught the rest. The next step is to put the same word guard into the
+gate, so such a row is refused before it joins the pool, and to give the
+gate-only path one more check: a canvas on the play page that the gate has seen
+itself.
 
 The wider click rule and the learned picture picker both stay out: neither beat
 the bar on the labelled set.

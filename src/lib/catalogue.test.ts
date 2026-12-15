@@ -212,9 +212,11 @@ describe('catalogue', () => {
   });
 
   it('has a local screenshot for every game with a real shot', () => {
+    // Only a real play-field shot names a file on disk. A placeholder card
+    // shows the designed tile and needs no picture (1.20.0).
     const shown = new Set(
       (screens as { slug: string; status: string }[])
-        .filter((row) => row.status === 'ok' || row.status === 'recaptured' || row.status === 'placeholder')
+        .filter((row) => row.status === 'ok' || row.status === 'recaptured')
         .map((row) => row.slug),
     );
     for (const game of games) {
