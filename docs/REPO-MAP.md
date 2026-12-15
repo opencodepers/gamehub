@@ -6,10 +6,10 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 3,006 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 3,406 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
-| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,871 cards use one. |
+| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 2,038 cards use one. |
 | Pipeline scratch files | `tools/ingest/out/` | `bulk-cache.json` (every repository the bulk pipeline has checked), `bulk-candidates.json`, `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
@@ -31,9 +31,12 @@ Harvest: find candidate games and write `out/candidates-*.json`.
 | `harvest-named-topics.mjs` | The four topics `html5-game`, `browser-game`, `phaser`, `love2d`; love2d is kept only with a web build. |
 | `harvest-new-pools.mjs` | Reads topics not used before and checks each page for a title, a description and a frame. |
 | `harvest-js13k.mjs` | Reads the js13kGames archive, year by year. |
-| `harvest-itch.mjs` | Reads free HTML5 games on itch.io that have a public repository. |
+| `harvest-itch.mjs` | Reads free HTML5 games on itch.io from its browse lists, tag by tag, depth-interleaved inside priority groups (Idle, Board & Cards, Simulation, Strategy first); the shelf tag is kept on the record. |
 | `harvest-jams.mjs` | Reads jam entries that ship a browser build. |
-| `harvest-ldjam.mjs` | Reads Ludum Dare entries from the ldjam.com JSON API. |
+| `harvest-ldjam.mjs` | Reads Ludum Dare entries from the ldjam.com JSON API, event by event (`--from`, `--to`, `--minutes`, `--gap`, per-event resumability). |
+| `merge-ldjam.mjs` | Turns `out/candidates-ldjam.json` into cache rows with the jam title, play link and licence. |
+| `merge-archive.mjs` | Turns `out/archive-pool.json` into cache rows for the Internet Archive. |
+| `merge-gate.mjs` | Merges a gate copy's answers and progress back into the main cache, preferring a pass over a reject. |
 | `harvest-archive.mjs` | Reads browser games from the Internet Archive. |
 | `harvest-lists.mjs` | Reads the big curated open-source game lists. |
 | `harvest-lists-extra.mjs` | Reads the curated lists the earlier passes did not open (awesome-open-source-games-list, awesome-jsgames, All-of-Awesome/awesome-games, awesome-browser-games). |

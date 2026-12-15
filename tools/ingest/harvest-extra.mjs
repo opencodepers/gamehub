@@ -63,6 +63,24 @@ const QUERIES = [
   'godot wild jam 2024 in:readme', 'godot wild jam 2025 in:readme', 'godot wild jam 2023 in:readme',
   'gamedevjs 2024 in:name,description', 'gamedevjs 2023 in:name,description', 'game-off 2024 in:name,description',
   'ludum dare 56 in:readme', 'ludum dare 57 in:readme',
+  // 1.23.0: jam repos by year (Ludum Dare, GMTK, Godot Wild Jam, Gamedev.js,
+  // game-off, Global Game Jam) and the GitHub topics the earlier walks skipped.
+  'topic:ludum-dare-59', 'topic:ludum-dare-60', 'topic:ldjam-59', 'topic:ldjam-60',
+  'ludum dare 58 in:readme', 'ludum dare 59 in:readme', 'ludum dare 60 in:readme',
+  'gmtk jam 2022 in:readme', 'gmtk game jam 2026 in:readme',
+  'godot wild jam 2022 in:readme', 'godot wild jam 2026 in:readme',
+  'gamedevjs 2025 in:name,description', 'gamedevjs 2026 in:name,description',
+  'game-off 2021 in:name,description', 'game-off 2022 in:name,description', 'game-off 2023 in:name,description',
+  'global game jam 2023 in:readme', 'global game jam 2024 in:readme', 'brackeys game jam in:readme',
+  'ludum dare in:name,description', 'gmtk in:name,description', 'js13k in:name,description', 'godotwildjam in:name',
+  'topic:godot4', 'topic:retro-game', 'topic:arcade', 'topic:browser-game', 'topic:web-game',
+  'topic:html5-canvas', 'topic:javascript-games', 'topic:indie-game', 'topic:simulation-games',
+  'topic:management-game', 'topic:tycoon-games', 'topic:colony-builder', 'topic:factory-game',
+  'topic:deck-builder', 'topic:deck-building-game', 'topic:card-games', 'topic:board-games',
+  '"idle game" in:readme', '"incremental game" in:readme', '"card game" in:readme',
+  '"board game" in:readme', '"deckbuilder" in:description', '"deck builder" in:description',
+  '"city builder" in:name', '"idle game" in:name', '"board game" in:name', '"card game" in:name',
+  '"tycoon" in:description', '"factory" in:description', '"colony" in:description',
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

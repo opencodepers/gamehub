@@ -83,6 +83,25 @@ const BROWSE = [
   'https://itch.io/games/tag-resource-management/html5',
   'https://itch.io/games/tag-text-based/html5',
   'https://itch.io/games/tag-turn-based/html5',
+  // 1.23.0: deeper shelves for the four thin genres and the newest/top lists.
+  'https://itch.io/games/tag-poker/html5',
+  'https://itch.io/games/tag-idle-rpg/html5',
+  'https://itch.io/games/tag-idleclicker/html5',
+  'https://itch.io/games/tag-deckbuilder/html5',
+  'https://itch.io/games/tag-turn-based-strategy/html5',
+  'https://itch.io/games/tag-card-games/html5',
+  'https://itch.io/games/tag-board-games/html5',
+  'https://itch.io/games/tag-deck-building-game/html5',
+  'https://itch.io/games/tag-idle-games/html5',
+  'https://itch.io/games/tag-incremental-games/html5',
+  'https://itch.io/games/tag-clicker-games/html5',
+  'https://itch.io/games/tag-management-game/html5',
+  'https://itch.io/games/tag-tycoon-game/html5',
+  'https://itch.io/games/tag-colony-builder/html5',
+  'https://itch.io/games/tag-factory-game/html5',
+  'https://itch.io/games/tag-auto-battler/html5',
+  'https://itch.io/games/tag-turn-based-game/html5',
+  'https://itch.io/games/tag-strategy-game/html5',
 ];
 
 const PART_OF_SITE = /\b(awesome|list of|collection of|curated|showcase|asset pack|starter (kit|template)|game engine|level editor|map editor|tutorial|documentation)\b/i;
@@ -106,11 +125,11 @@ const GENRE_WORDS = [
  */
 const PREFERRED = /(tag-idle|tag-clicker|tag-incremental|tag-idle-game|tag-deck|tag-cards|tag-card|tag-board|tag-boardgame|tag-tabletop|tag-solitaire|tag-mahjong|tag-chess|tag-dice|genre-card|tag-simulation|tag-management|tag-tycoon|tag-city-builder|tag-farming|tag-colony|tag-automation|tag-factory|tag-resource|tag-text-based|tag-turn-based|genre-simulation|genre-strategy|tag-strategy)/i;
 // 1.21.0: the Idle and Board & Cards tags go before every other shelf.
-const THIN = /(?:tag|genre)-(idle|idle-game|idle-games|clicker|clicker-game|incremental|incremental-game|idle-clicker|card|cards|card-game|board|board-game|boardgame|deck|deckbuilding|deck-building|roguelike-deckbuilder|solitaire|mahjong|dice|chess|tabletop)\b/i;
+const THIN = /(?:tag|genre)-(idle|idle-game|idle-games|idle-rpg|idleclicker|clicker|clicker-game|clicker-games|incremental|incremental-game|incremental-games|idle-clicker|card|cards|card-game|card-games|board|board-game|board-games|boardgame|deck|deckbuilder|deckbuilding|deck-building|deck-building-game|roguelike-deckbuilder|solitaire|mahjong|dice|chess|poker|tabletop|turn-based-strategy|turn-based-game|strategy-game|auto-battler)\b/i;
 const ordered = [...BROWSE].sort(
   (a, b) => Number(THIN.test(b)) - Number(THIN.test(a)) || Number(PREFERRED.test(b)) - Number(PREFERRED.test(a)),
 );
-const pagesFor = (url) => (PREFERRED.test(url) ? PAGES + 24 : PAGES);
+const pagesFor = (url) => (PREFERRED.test(url) || THIN.test(url) ? PAGES + 24 : PAGES);
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const norm = (value) => String(value ?? '').trim().replace(/\/+$/, '').toLowerCase();
@@ -259,8 +278,12 @@ function readGame(html, cell) {
               : 'free';
   const description = strip(html.match(/<div[^>]*class="[^"]*formatted_description[^"]*"[^>]*>([\s\S]*?)<\/div>/)?.[1] ?? '').slice(0, 400);
   if (description.length < 20) return { why: 'no description' };
-  const genres = [...html.matchAll(/href="\/games\/genre-([a-z0-9-]+)"/g)].map((m) => m[1].replace(/-/g, ' '));
-  const tags = [...html.matchAll(/href="\/games\/tag-([a-z0-9-]+)"/g)].map((m) => m[1]).slice(0, 12);
+  // Links are absolute on some page layouts and root-relative on others.
+  const genres = [...html.matchAll(/href="[^"]*\/games\/genre-([a-z0-9-]+)/g)].map((m) => m[1].replace(/-/g, ' '));
+  const pageTags = [...new Set([...html.matchAll(/href="[^"]*\/games\/tag-([a-z0-9-]+)/g)].map((m) => m[1]))];
+  // The shelf a game was found on is a real tag too, and it is kept first when
+  // the page itself gives no tags (1.23.0).
+  const tags = [...new Set([cell.shelf, ...pageTags].filter(Boolean))].slice(0, 12);
   const year =
     Number(html.match(/Release date[\s\S]{0,200}?(\d{4})/)?.[1]) ||
     Number(html.match(/itemprop="datePublished" content="(\d{4})/)?.[1]) ||
@@ -358,46 +381,77 @@ async function main() {
   const onlyRe = onlyArg ? new RegExp(onlyArg, 'i') : null;
   const walk = [...fromKept, ...ordered].filter((url) => !onlyRe || onlyRe.test(url));
 
+  // 1.23.0: the walk is depth-interleaved inside priority groups, so the
+  // board/card, idle, then simulation/strategy tag lists are all walked a page
+  // at a time before the rest of the site, and no one list is left deep-only.
+  const PRIORITY = [
+    // Idle first: the shelf still needs the most new games in 1.23.0.
+    /(?:^|\/)(?:tag-(?:idle|idle-game|idle-games|idle-rpg|idleclicker|idle-clicker|clicker|clicker-game|clicker-games|incremental|incremental-game|incremental-games))\/html5$/i,
+    /(?:^|\/)(?:tag-(?:board-game|boardgame|board-games|card-game|card-games|cards?|deck-building|deck-building-game|deckbuilding|deckbuilder|roguelike-deckbuilder|solitaire|mahjong|chess|poker|dice|tabletop|turn-based-strategy|auto-battler)|genre-card)\/html5$/i,
+    /(?:^|\/)(?:tag-(?:simulation|management|management-game|tycoon|tycoon-game|city-builder|colony-sim|colony-builder|farming|automation|factory|factory-game|resource-management|turn-based|turn-based-game|strategy-game)|genre-(?:simulation|strategy))\/html5$/i,
+  ];
+  const rankOf = (url) => {
+    const i = PRIORITY.findIndex((re) => re.test(url));
+    return i === -1 ? PRIORITY.length : i;
+  };
+  const doneCount = (base) => {
+    let d = 0;
+    for (let p = 1; p <= pagesFor(base); p += 1) {
+      const u = p === 1 ? base : `${base}?page=${p}`;
+      if (progress.pages[u]?.done) d += 1;
+    }
+    return d;
+  };
+  const queue = [];
+  for (let rank = 0; rank <= PRIORITY.length; rank += 1) {
+    const group = walk.filter((url) => rankOf(url) === rank).sort((a, b) => doneCount(a) - doneCount(b));
+    if (!group.length) continue;
+    const maxPage = Math.max(...group.map(pagesFor));
+    for (let page = 1; page <= maxPage; page += 1) {
+      for (const base of group) {
+        if (page <= pagesFor(base)) queue.push(page === 1 ? base : `${base}?page=${page}`);
+      }
+    }
+  }
+
   // A listing page is walked game by game before the next one is opened, so a
   // short run spends its time on games and not on a long queue of indexes.
-  for (const base of walk) {
+  for (const url of queue) {
     if (blocked || Date.now() > STOP_AT) break;
-    for (let page = 1; page <= pagesFor(base); page += 1) {
-      if (blocked || Date.now() > STOP_AT) break;
-      const url = page === 1 ? base : `${base}?page=${page}`;
-      if (progress.pages[url]?.done) continue;
-      const html = !progress.pages[url] ? await fetchPage(url) : null;
-      const cells = html ? cellsOf(html) : (progress.pages[url]?.cells ?? 0);
-      if (html) {
-        stats.listing += 1;
-        progress.pages[url] = { cells: cells.length, at: new Date().toISOString() };
-        save();
-        console.log(`${url}: ${cells.length} games`);
-        if (!cells.length) {
-          unreadable('listing page with no games');
-          break;
-        }
-        // The cell list is stored, so a resumed run has the games to walk.
-        progress.pages[url].list = cells;
-        save();
-      }
-      const list = progress.pages[url].list ?? [];
-      const freeListing = /\/free\//.test(url);
-      let left = 0;
-      for (const cell of list) {
-        if (blocked || Date.now() > STOP_AT || stats.kept >= MAX) {
-          left += 1;
-          continue;
-        }
-        await consider({ ...cell, freeListing });
-      }
-      // A page is done only when every game on it was looked at. A stop in
-      // the middle leaves the rest of the list for the next run.
-      if (left) break;
-      progress.pages[url].done = true;
+    if (progress.pages[url]?.done) continue;
+    const html = !progress.pages[url] ? await fetchPage(url) : null;
+    const cells = html ? cellsOf(html) : (progress.pages[url]?.cells ?? 0);
+    if (html) {
+      stats.listing += 1;
+      progress.pages[url] = { cells: cells.length, at: new Date().toISOString() };
       save();
-      if (left === 0 && Date.now() > STOP_AT) break;
+      console.log(`${url}: ${cells.length} games`);
+      if (!cells.length) {
+        unreadable('listing page with no games');
+        continue;
+      }
+      // The cell list is stored, so a resumed run has the games to walk.
+      progress.pages[url].list = cells;
+      save();
     }
+    // A blocked or unread first page has no stored list yet: skip it.
+    if (!progress.pages[url]) continue;
+    const list = progress.pages[url].list ?? [];
+    const freeListing = /\/free\//.test(url);
+    let left = 0;
+    for (const cell of list) {
+      if (blocked || Date.now() > STOP_AT || stats.kept >= MAX) {
+        left += 1;
+        continue;
+      }
+      const shelf = (url.match(/\/(?:tag|genre)-([a-z0-9-]+)\/html5/) ?? [])[1] ?? '';
+      await consider({ ...cell, freeListing, shelf });
+    }
+    // A page is done only when every game on it was looked at. A stop in
+    // the middle leaves the rest of the list for the next run.
+    if (left) continue;
+    progress.pages[url].done = true;
+    save();
   }
 
   // Every kept game carries its record in the progress file, so a stopped run

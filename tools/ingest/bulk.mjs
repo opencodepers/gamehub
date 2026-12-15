@@ -252,7 +252,17 @@ async function mapLimit(items, limit, worker) {
 
 function loadCache() {
   if (!fs.existsSync(CACHE_FILE)) return { version: 1, updated: '', repos: {} };
-  const cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8'));
+  // Another process may be swapping the file in; a short parse failure is retried.
+  let cache;
+  for (let attempt = 0; attempt < 6; attempt += 1) {
+    try {
+      cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8'));
+      break;
+    } catch (error) {
+      if (attempt === 5) throw error;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 400);
+    }
+  }
   cache.repos ??= {};
   return cache;
 }
@@ -260,7 +270,10 @@ function loadCache() {
 function saveCache(cache) {
   cache.updated = new Date().toISOString();
   fs.mkdirSync(OUT, { recursive: true });
-  fs.writeFileSync(CACHE_FILE, `${JSON.stringify(cache, null, 1)}\n`);
+  // Write beside the cache and rename, so a reader never sees half a file.
+  const temp = `${CACHE_FILE}.tmp-${process.pid}`;
+  fs.writeFileSync(temp, `${JSON.stringify(cache, null, 1)}\n`);
+  fs.renameSync(temp, CACHE_FILE);
 }
 
 /**
@@ -734,13 +747,18 @@ async function fetchReadme(repo) {
 }
 
 async function probe(url, depth = 0) {
-  for (let attempt = 0; attempt < 2; attempt += 1) {
+  for (let attempt = 0; attempt < 3; attempt += 1) {
     try {
       const res = await fetch(url, {
         headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml' },
         redirect: 'follow',
         signal: AbortSignal.timeout(12000),
       });
+      // itch.io answers 429 to a fast client and then 200 a moment later.
+      if (res.status === 429 && attempt < 2) {
+        await sleep(6000 + attempt * 6000);
+        continue;
+      }
       if (!res.ok) return { ok: false, why: `http ${res.status}` };
       const type = res.headers.get('content-type') ?? '';
       if (!/html|xml|text\/plain/i.test(type)) return { ok: false, why: `type ${type.slice(0, 20)}` };
@@ -1107,7 +1125,7 @@ async function gate() {
       // definition, so it skips only the test that asks for a game word.
       const guard = wordWhy(
         { title: row.title, description: row.description, topics: row.topics ?? [] },
-        { requireGame: row.source !== 'jam' && row.source !== 'js13k' && String(row.description ?? '').length >= 25 },
+        { requireGame: row.source !== 'jam' && row.source !== 'js13k' && row.source !== 'ldjam' && String(row.description ?? '').length >= 25 },
       );
       if (guard) return reject(guard);
       // An itch.io or Archive row has no repository. The page states the 
@@ -1188,7 +1206,7 @@ async function gate() {
       if (COMMERCIAL.test(text)) return reject('remake of a commercial title');
       if (/\bremaster(ed)?\b/i.test(text)) return reject('remaster of a commercial title');
       if (ENGINE_OWNER.test(row.owner)) return reject('engine organisation example');
-      if (EXAMPLE_NAME.test(row.name) && row.source !== 'jam' && row.source !== 'js13k') {
+      if (EXAMPLE_NAME.test(row.name) && row.source !== 'jam' && row.source !== 'js13k' && row.source !== 'ldjam') {
         return reject('example, sample or template repository');
       }
       // The build is the strongest sign that this repository is a game. It is
@@ -1228,7 +1246,7 @@ async function gate() {
       }
       // A jam entry often has one short line and a README; both are enough to
       // write a description from.
-      const minDescription = row.source === 'jam' || row.source === 'js13k' ? 8 : 25;
+      const minDescription = row.source === 'jam' || row.source === 'js13k' || row.source === 'ldjam' ? 8 : 25;
       if (row.description.length < minDescription) return reject('no description to write from');
 
       // The demo has to answer 200 before a browser is spent on it.
@@ -1397,10 +1415,12 @@ async function capture() {
         .sort((a, b) => {
           const sa = a.capture?.slug ?? slugOf(a);
           const sb = b.capture?.slug ?? slugOf(b);
-          return (
+          const order =
             String(gameBySlug.get(sa).added ?? '').localeCompare(String(gameBySlug.get(sb).added ?? '')) ||
-            sa.localeCompare(sb)
-          );
+            sa.localeCompare(sb);
+          // --reverse walks the queue from the newest designed card, so a second
+          // browser pass can work the other end at the same time.
+          return flag('reverse') ? -order : order;
         })
         .slice(0, limit || undefined)
     : null;
@@ -1451,8 +1471,13 @@ async function capture() {
       hit.reason = `photo pass, ${genre}`;
     }
     fs.writeFileSync(screensFile, `${JSON.stringify(screensNow, null, 2)}\n`);
+    const upgradedFile = path.join(OUT, 'upgraded.json');
+    const allUpgraded = fs.existsSync(upgradedFile) ? JSON.parse(fs.readFileSync(upgradedFile, 'utf8')) : [];
+    if (!allUpgraded.some((item) => item.slug === slug)) {
+      allUpgraded.push({ slug, at: new Date().toISOString(), score: best.score, why: 'photo pass' });
+    }
     upgradedList.push({ slug, at: new Date().toISOString(), score: best.score, why: 'photo pass' });
-    fs.writeFileSync(path.join(OUT, 'upgraded.json'), `${JSON.stringify(upgradedList, null, 1)}\n`);
+    fs.writeFileSync(upgradedFile, `${JSON.stringify(allUpgraded, null, 1)}\n`);
     console.log(`upgrade: ${slug} now has a real picture`);
   };
 
@@ -1959,7 +1984,7 @@ async function difference(sharp, before, after) {
 // ---------------------------------------------------------------------------
 
 const GENRE_WORDS = [
-  ['Board & Cards', /\b(board ?game|card game|cards|chess|checkers|dice|solitaire|poker|mahjong|domino|deck ?build)\b/i],
+  ['Board & Cards', /\b(board ?games?|card ?games?|cards|card battler|chess|checkers|dice|solitaire|poker|mahjong|domino(?:es)?|deck.?build\w*|deck-building|tabletop)\b/i],
   ['Platformer', /\b(platformer|platform game|platform|side.?scroll)\b/i],
   ['Puzzle', /\b(puzzle|maze|match.?3|2048|logic game|sokoban|jigsaw|word game|trivia quiz|tetris|breakout|snake)\b/i],
   ['Idle', /\b(idle|incremental|clicker|tycoon|auto.?battler)\b/i],
@@ -2060,7 +2085,7 @@ function slugOf(row) {
 // decides the thin shelves first: a game the page marks `idle` is an idle
 // game even when it is also tagged puzzle or platform.
 const SHELF_TOPIC = [
-  ['Idle', /^(idle|idle-game|idle-games|clicker|clicker-game|incremental|incremental-game|incremental-games|idle-clicker)$/i],
+  ['Idle', /^(idle.*|clicker.*|incremental.*|auto-battler)$/i],
   ['Board & Cards', /^(board-game|boardgame|boardgames|card-game|cardgame|card-games|cards?|deckbuilding|deck-building|deckbuilder|deck-builders|roguelike-deckbuilder|solitaire|mahjong|dice|chess|tabletop|poker|domino)$/i],
 ];
 
@@ -2090,6 +2115,8 @@ function pickTags(text, genre) {
 /** The repository blurb as one clean sentence, without links or badges. */
 function blurbOf(row) {
   return clean(row.description)
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/https?:\/\/\S+/g, '')
     .replace(/\s*[|·]\s*/g, ', ')
     .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu, ' ')
@@ -2133,6 +2160,9 @@ async function add() {
   // The same word guard the gate uses (tools/ingest/wordguard.mjs).
   const gateWordsOk = (row) => {
     if (row.capture?.status === 'keep') return true;
+    // A jam entry is a game by definition, so its short blurb is not asked
+    // to name a game word.
+    if (row.source === 'jam' || row.source === 'js13k' || row.source === 'ldjam') return true;
     return wordWhy({ title: row.title, description: row.description, topics: row.topics ?? [] }, { requireGame: true }) === '';
   };
   const gameUrl = new Set(games.map((game) => normUrl(game.playUrl)));
@@ -2162,6 +2192,9 @@ async function add() {
     return false;
   };
   const pool = Object.values(cache.repos)
+    // Rows made only to give an existing catalogue card a second browser pass
+    // never become new entries.
+    .filter((row) => !row.upgradeOnly)
     .filter((row) => row.capture?.status === 'keep' || (row.gate?.status === 'pass' && !row.capture))
     .filter((row) => !only || only.has(row.capture?.slug ?? slugOf(row)))
     .filter((row) => !known.repo.has(normUrl(sourceUrl(row))))
@@ -2172,6 +2205,8 @@ async function add() {
     .filter((row) =>
       row.capture?.status === 'keep' ? fs.existsSync(path.join(SHOTS, `${row.capture.slug}.webp`)) : true,
     )
+    // --source keeps a batch to the pools it was harvested from (comma list).
+    .filter((row) => !arg('source', '') || arg('source', '').split(',').includes(row.source ?? 'none'))
     // --genre fills one shelf to its own target (for example the Idle and
     // Board & Cards shelves of 1.21.0).
     .filter((row) => !arg('genre', '') || pickGenre(`${row.title} ${row.description}`, row.topics ?? []) === arg('genre', ''))
@@ -2203,7 +2238,9 @@ async function add() {
       skipped.push({ repo: row.repo, why: 'duplicate slug' });
       continue;
     }
-    const title = isItch(row) ? clean(row.title) : titleOf(row);
+    // A jam archive or Internet Archive item knows its own title; the repository name may be a code name.
+    const jamNamed = row.source === 'ldjam' || row.source === 'jam' || row.source === 'js13k' || row.source === 'archive';
+    const title = isItch(row) || jamNamed ? clean(row.title) : titleOf(row);
     if (known.title.has(titleKey(title))) {
       skipped.push({ repo: row.repo, why: `duplicate title ${title}` });
       continue;

@@ -3,6 +3,48 @@
 What the catalogue needs next, in the order that gives the most honest games for
 the least time.
 
+## Where the new games came from (1.23.0)
+
+| Batch | Found | Gated | Passed | Entries |
+| --- | ---: | ---: | ---: | ---: |
+| itch.io deeper walk (Idle, Board & Cards, Simulation, Strategy tags first) | 1,511 kept; 399 new rows | 399 | 300 | 295 |
+| Ludum Dare API by year (events 1 to 60) | 271 candidates; 242 rows | 242 | 74 | 64 |
+| GitHub extra topics, phrases and jam years | 1,373 new rows (6,174 in file) | 922 added; 37 browser-rescued | 37 | 37 |
+| Internet Archive emulator pool | 12 new rows (180 in pool) | 12 | 5 | 5 |
+
+401 entries joined: 3,005 to 3,406. By genre: Idle +149, Action +129,
+Board & Cards +96, Puzzle +8, Simulation +6, Strategy +6, RPG +4,
+Platformer +3. Idle 294 and Board & Cards 209 passed their aims (60 and 30).
+30 non-games, fan games, demos and copies were pruned with a reason.
+What worked: the itch.io tag walk, walked shelf-first and depth-interleaved,
+gave 295 entries in a day; the jam API and the extra GitHub queries gave 101,
+largely through browser rescue of rows whose play page answers 429 to curl.
+What is left in the pool: the itch tag lists are deep (34 pages each) and the
+walk resumes at the same page; the GitHub extra gate now awaits only rows the
+gate has not seen.
+
+## The picture pass (1.23.0)
+
+Rules unchanged (see the 1.22.0 measurement below): middle click rule, frame
+rule, page-only hang rule, fresh browser every 20 pages, 35-minute clean stop.
+
+167 designed cards got a real picture (aim 200). Real pictures 1,871 to 2,038;
+designed tiles 1,368 (368 menu, 1,000 placeholder), up because 401 new entries
+entered with their designed tile. The queue still holds 775 pages that passed
+the gate and show the designed tile; it resumes from the same progress file.
+
+Why the aim was missed: the first windows of the day kept about 20 cards per
+35 minutes; the later windows met the hard tail (pages that hang, die three
+times, or never change after a click). A second-pass helper gave the 625
+existing designed cards with no passing row a browser try again (238 no cache
+row, 387 old refused gate rows, plus rows whose browser died or hung); those
+rows are marked `upgradeOnly` and never enter the catalogue. The last pair of
+runs read 233 and 150 pages, kept 9 and 9, closed 36 and 48 hangs with the
+browser kept, replaced 0 browsers and restarted 30 and 8 times.
+
+Next: keep the two shards on the 775-page queue; the click rule refuses 138
+of the old designed cards and those stay refused.
+
 ## The picture rules measured again (1.22.0)
 
 The 50-card target was missed in 1.21.0 because designed cards often do not

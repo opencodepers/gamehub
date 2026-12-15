@@ -243,7 +243,7 @@ describe('catalogue', () => {
   // 1.2.0 added 189 checked games, so the floor is 2,050. This floor only goes
   // down when entries are removed on purpose.
   it('holds at least 2050 games', () => {
-    expect(games.length).toBeGreaterThanOrEqual(2050);
+    expect(games.length).toBeGreaterThanOrEqual(3400);
   });
 
   it('has no title that reads like a list or a repository handle', () => {

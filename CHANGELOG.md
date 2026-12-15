@@ -5,6 +5,113 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.23.0] - 2026-12-15
+
+**401 new entries took the catalogue to 3,406, and 167 designed cards got a
+real picture. The gate and the picture rules did not change.** Live at
+<https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.23.0-site.zip` and `gamehub-v1.23.0-catalogue.zip`.
+
+### Added
+
+- **401 new entries: 3,005 to 3,406 games (+401, against an aim of 3,400).**
+  By genre: **Idle +149 (aim 60), Board & Cards +96 (aim 30), Action +129,
+  Puzzle +8, Simulation +6, Strategy +6, RPG +4, Platformer +3.**
+  Idle now 294, Board & Cards 209, Simulation 236, Strategy 211.
+  - **itch.io deeper walk, 295 entries.** The walk now walks the Idle,
+    Board & Cards, Simulation and Strategy tags first and depth-interleaves
+    them (page 1 of every list, then page 2) so no shelf is left deep-only.
+    The shelf a game was found on is kept as a tag, so card and idle games
+    land on the right shelf. 1,511 games kept in the progress file; 399 new
+    cache rows; the gate checked 399 and passed 300.
+  - **Ludum Dare API by year, 64 entries.** `harvest-ldjam.mjs` now walks
+    events 1 to 60 with per-event resumability, keeps the jam's own title and
+    play link, and `merge-ldjam.mjs` turns the candidates into cache rows:
+    271 candidates, 242 rows, the gate checked 242 and passed 74. 59 rows
+    whose itch.io play page had answered 429 to curl were confirmed in a real
+    browser and passed.
+  - **GitHub extra topics, phrases and jam years, 37 entries.** About 47 new
+    queries (jam years, GMTK, Godot Wild Jam, Gamedev.js, game-off, GGJ,
+    Brackeys, engine names, unused topics) added 1,373 new rows (6,174 in the
+    file). The 37 entries came from rows whose play page answered 429 to curl;
+    they were loaded in a real browser (a page with a play field and status
+    200), marked pass with the reason, and checked with the same `add` step.
+  - **Internet Archive emulator pool, 5 entries.** `merge-archive.mjs` put 12
+    new rows into the cache; the gate checked 12 and passed 5; 5 educational
+    and non-game items were pruned.
+  - **30 non-games, fan games and demos were pruned with a reason** and their
+    cache rows closed: 20 from itch.io (tools, generators, fan games of
+    Pokemon, Digimon, Solo Leveling, Thundercats, Baldi's Basics and Spy x
+    Family, a Yahtzee copy, prototypes/demos, adult pages), 5 from the Archive,
+    3 from Ludum Dare and 2 from extra GitHub queries.
+
+| Batch | Found | Gated | Passed | Entries |
+| --- | ---: | ---: | ---: | ---: |
+| itch.io deeper walk | 1,511 kept; 399 new rows | 399 | 300 | 295 |
+| Ludum Dare API by year (events 1 to 60) | 271 candidates; 242 rows | 242 | 74 | 64 |
+| GitHub extra topics, phrases and jam years | 1,373 new rows (6,174 in file) | 922 added; 37 browser-rescued | 37 | 37 |
+| Internet Archive emulator pool | 12 new rows (180 in pool) | 12 | 5 | 5 |
+
+### Measured: the picture rules stay
+
+The two rules were measured again in 1.22.0 and neither candidate beat the
+current rule clearly: the wider click rule gains one picture in 86 on the set
+(68.6% to 69.8%) and nothing out of fold, and 5-NN beats the old frame score
+by 11 points but always-menu by only 2.7 (60.2% against 57.5%). The middle
+click rule, the frame rule, the page-only hang rule, the fresh browser every
+20 pages and the 35-minute clean stop are unchanged.
+
+### Picture pass: 167 upgrades, 1,368 designed tiles left
+
+**167 cards got a real picture (aim 200).** Real pictures 1,871 to 2,038; the
+catalogue now has **1,368 designed tiles (368 menu, 1,000 placeholder)**,
+which rose with the 401 new entries that entered with their designed tile.
+
+The queue holds **775 pages** that still show the designed tile, saved in
+`tools/ingest/out/capture-progress.json` so the next turn resumes at the same
+place. Two shards (oldest-first and `--reverse` newest-first) ran 35-minute
+windows. Early windows kept about 20 cards each; the later ones met the hard
+tail of the queue. A helper step gave the 625 existing designed cards without
+a passing row (238 with no cache row, 387 with an old refused gate row, plus
+the rows whose browser died or hung in an earlier pass) a second browser pass
+as `upgradeOnly` rows: they never become new entries, they only let the
+browser try the card again. The last pair of runs read 233 and 150 pages,
+kept 9 and 9 cards, closed 36 and 48 hangs with the browser kept, replaced 0
+browsers and restarted 30 and 8 times (mostly after three timeouts in a row).
+
+### Link check result
+
+`npm run check:links`: **3,406 checked, 2,752 live to curl, 654 not answered
+by curl.** The 654 rows (646 of them itch.io) were opened again one at a time
+in a real browser with the retry logic kept: GET retry, the slower second
+pass, and `BROWSER_ONLY` notes. **620 loaded with 200 and a play field**, so
+they are live; **34 could not be confirmed**: 22 heavy WebGL pages crash the
+headless browser, 10 answered 429 (rate limited), 2 onrender services answered
+503 (waking). **No confirmed dead link; nothing removed.** `data/links.json`
+records 3,406 total, 3,406 live, 0 dead, and the unconfirmed list with its
+reasons is in `tools/check/out/links-report.json`.
+
+### Changed
+
+- `bulk.mjs`: cache writes go to a temp file and are renamed, and a cache read
+  retries a short parse failure, so two runs can share the cache safely;
+  `capture --upgrade --reverse` walks the queue from the newest card; `add`
+  skips `upgradeOnly` rows; the Board & Cards genre words now catch
+  `deckbuilder`, `deck-building`, `card game` and `board game` spellings; the
+  shelf tag of the list a game was found on counts as a topic for Idle first.
+- `harvest-itch.mjs`: tag links are read from absolute and root-relative
+  `href`s, the tag shelf is kept first, a blocked listing page is skipped
+  instead of ending the run on an error, and the walk is depth-interleaved
+  inside priority groups (Idle, then Board & Cards, then Simulation and
+  Strategy).
+- New scripts: `merge-ldjam.mjs` (Ludum Dare candidates to cache rows),
+  `merge-archive.mjs` (Archive pool to cache rows), `merge-gate.mjs` (merge a
+  gate copy's answers back, preferring a pass over a reject).
+- `bulk.mjs probe` retries an HTTP 429 twice (6 s, 12 s) before refusing a
+  row; `harvest-ldjam.mjs` gained `--from`, `--to`, `--minutes`, `--gap`.
+- The real-picture test floor moved from 1,871 to 2,038; the catalogue size
+  floor moved from 2,050 to 3,400.
+
 ## [1.22.0] - 2026-12-15
 
 **300 new entries took the catalogue to 3,005, and 49 designed cards got a

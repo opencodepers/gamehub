@@ -1,7 +1,11 @@
 // Harvest Ludum Dare games from the ldjam.com JSON API.
 // Usage:
 //   node tools/ingest/harvest-ldjam.mjs --dry
-//   node tools/ingest/harvest-ldjam.mjs --events=6 --max=500
+//   node tools/ingest/harvest-ldjam.mjs --from=54 --to=1 --minutes=35 --max=5000
+//
+// 1.23.0: --from and --to walk a range of events, newest first; every event
+// that finishes is recorded in out/ldjam-progress.json, so a later run starts
+// at the next unwalked event and keeps every candidate already found.
 //
 // Shape, learned from the site's own calls:
 //   event id   GET /vx/node2/walk/1/events/ludum-dare/<n>?node
@@ -20,17 +24,22 @@ import { ALLOWED, get, licenceFromId, repoLicence } from './licence.mjs';
 const OUT = 'tools/ingest/out';
 const API = 'https://api.ldjam.com/vx';
 const DRY = process.argv.includes('--dry');
-const MAX = Number((process.argv.find((a) => a.startsWith('--max=')) ?? '--max=500').split('=')[1]);
+const MAX = Number((process.argv.find((a) => a.startsWith('--max=')) ?? '--max=5000').split('=')[1]);
 const EVENTS = Number((process.argv.find((a) => a.startsWith('--events=')) ?? '--events=6').split('=')[1]);
+const FROM = Number((process.argv.find((a) => a.startsWith('--from=')) ?? '--from=60').split('=')[1]);
+const TO = Number((process.argv.find((a) => a.startsWith('--to=')) ?? `--to=${FROM - EVENTS + 1}`).split('=')[1]);
+const MINUTES = Number((process.argv.find((a) => a.startsWith('--minutes=')) ?? '--minutes=35').split('=')[1]);
+const STOP_AT = Date.now() + MINUTES * 60000;
 const HTML5_TAG = '42336';
-const GAP = 1500;
+const GAP = Number((process.argv.find((a) => a.startsWith('--gap=')) ?? '--gap=1500').split('=')[1]);
 const PROGRESS = path.join(OUT, 'ldjam-progress.json');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const norm = (value) => String(value ?? '').trim().replace(/\/+$/, '').toLowerCase();
 const stats = { requests: 0, games: 0, notHtml5: 0, noRepo: 0, noLicence: 0, duplicate: 0, kept: 0 };
 
-const progress = fs.existsSync(PROGRESS) ? JSON.parse(fs.readFileSync(PROGRESS, 'utf8')) : { licences: {} };
+const progress = fs.existsSync(PROGRESS) ? JSON.parse(fs.readFileSync(PROGRESS, 'utf8')) : { licences: {}, events: {} };
+progress.events ??= {};
 // Write as we go: a run that hits its time cap must not lose what it found.
 const flush = () => {
   if (DRY) return;
@@ -71,7 +80,14 @@ const pool = fs.existsSync(poolFile) ? JSON.parse(fs.readFileSync(poolFile, 'utf
 const knownUrls = new Set([...games, ...pool].map((g) => norm(g.playUrl ?? g.homepage)));
 const knownTitles = new Set([...games, ...pool].map((g) => String(g.title).toLowerCase().replace(/[^a-z0-9]/g, '')));
 const knownAuthors = new Set([...games, ...pool].map((g) => String(g.author ?? '').toLowerCase()));
-const kept = [];
+const kept = fs.existsSync(path.join(OUT, 'candidates-ldjam.json'))
+  ? JSON.parse(fs.readFileSync(path.join(OUT, 'candidates-ldjam.json'), 'utf8'))
+  : [];
+for (const row of kept) {
+  knownUrls.add(norm(row.playUrl ?? row.homepage));
+  knownTitles.add(String(row.title).toLowerCase().replace(/[^a-z0-9]/g, ''));
+  if (row.author) knownAuthors.add(String(row.author).toLowerCase());
+}
 
 const unescape = (text) =>
   String(text ?? '')
@@ -97,13 +113,16 @@ function urlsOf(node) {
 async function harvestEvent(eventNumber) {
   const meta = await api(`/node2/walk/1/events/ludum-dare/${eventNumber}?node`);
   const eventId = meta?.node_id;
-  if (!eventId) {
-    console.error(`event ${eventNumber}: no node id`);
-    return;
+  const firstNode = meta?.node?.[0];
+  if (!eventId || firstNode?.type !== 'event') {
+    console.error(`event ${eventNumber}: no event node`);
+    return null;
   }
   console.error(`event ${eventNumber} -> ${eventId}`);
 
+  const before = kept.length;
   for (let offset = 0; offset < 900 && kept.length < MAX; offset += 100) {
+    if (Date.now() > STOP_AT) return false;
     const feed = await api(
       `/node/feed/${eventId}/reverse+parent/item/game/compo+jam+extra?limit=100&offset=${offset}`,
     );
@@ -121,6 +140,9 @@ async function harvestEvent(eventNumber) {
     flush();
     console.error(`event ${eventNumber} offset ${offset}: kept ${kept.length}`);
   }
+  progress.events[eventNumber] = { at: new Date().toISOString(), kept: kept.length - before };
+  flush();
+  return true;
 }
 
 async function considerGame(node, allNodes, eventNumber) {
@@ -183,14 +205,25 @@ async function considerGame(node, allNodes, eventNumber) {
 }
 
 async function main() {
-  // The last six events that have games: 60 down to 55.
-  const newest = 60;
-  for (let i = 0; i < EVENTS && kept.length < MAX; i += 1) {
-    await harvestEvent(newest - i);
+  // --from and --to walk events newest first: 60 down to 55 by default.
+  let stopped = false;
+  for (let eventNumber = FROM; eventNumber >= TO && kept.length < MAX; eventNumber -= 1) {
+    if (progress.events[eventNumber]) continue;
+    if (Date.now() > STOP_AT) {
+      stopped = true;
+      break;
+    }
+    const finished = await harvestEvent(eventNumber);
+    if (finished === false) {
+      stopped = true;
+      break;
+    }
+    if (finished === null) progress.events[eventNumber] = { at: new Date().toISOString(), none: true };
+    flush();
   }
   flush();
 
-  console.log('requests', stats.requests, stats);
+  console.log('requests', stats.requests, stats, { walked: Object.keys(progress.events).length, stopped, keptTotal: kept.length });
   if (DRY) {
     for (const c of kept.slice(0, 20)) console.log(`${c.slug} | ${c.licence} | ${c.playUrl}`);
     console.log(`dry: would write ${kept.length}, wrote nothing`);

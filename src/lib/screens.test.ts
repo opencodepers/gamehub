@@ -19,12 +19,12 @@ const rows = screens as Entry[];
 const byslug = new Map(rows.map((row) => [row.slug, row]));
 const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 
-// 561 cards show a designed cover: a `placeholder` row or a `menu` row.
+// 1,368 cards show a designed cover: a `placeholder` row or a `menu` row.
 // 1.20.0 split adding from picturing: a game may go in with the designed tile
 // and the browser upgrades it later, so the cover count rises with the
-// catalogue. Real pictures never go back. 1,805 cards showed a real play field
-// at 1.20.0; this floor only goes up.
-const REAL_PICTURE_FLOOR = 1871;
+// catalogue. Real pictures never go back. 1,871 cards showed a real play field
+// at 1.22.0 and 2,038 at 1.23.0; this floor only goes up.
+const REAL_PICTURE_FLOOR = 2038;
 
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {
