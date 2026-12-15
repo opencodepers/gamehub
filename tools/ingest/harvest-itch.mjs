@@ -52,6 +52,37 @@ const BROWSE = [
   // The lists the queue is thinnest on: what is new and what is popular now.
   'https://itch.io/games/newest/html5',
   'https://itch.io/games/top-rated/html5',
+  // 1.21.0: the two thin shelves get their own tags first, then more tag
+  // pages, then the free-web genre shelves.
+  'https://itch.io/games/tag-idle-game/html5',
+  'https://itch.io/games/tag-idle-games/html5',
+  'https://itch.io/games/tag-incremental/html5',
+  'https://itch.io/games/tag-incremental-game/html5',
+  'https://itch.io/games/tag-clicker-game/html5',
+  'https://itch.io/games/tag-idle-clicker/html5',
+  'https://itch.io/games/tag-board-game/html5',
+  'https://itch.io/games/tag-boardgame/html5',
+  'https://itch.io/games/tag-card-game/html5',
+  'https://itch.io/games/tag-cards/html5',
+  'https://itch.io/games/tag-deckbuilding/html5',
+  'https://itch.io/games/tag-deck-building/html5',
+  'https://itch.io/games/tag-roguelike-deckbuilder/html5',
+  'https://itch.io/games/tag-solitaire/html5',
+  'https://itch.io/games/tag-mahjong/html5',
+  'https://itch.io/games/tag-chess/html5',
+  'https://itch.io/games/tag-dice/html5',
+  'https://itch.io/games/tag-tabletop/html5',
+  'https://itch.io/games/tag-simulation/html5',
+  'https://itch.io/games/tag-management/html5',
+  'https://itch.io/games/tag-tycoon/html5',
+  'https://itch.io/games/tag-city-builder/html5',
+  'https://itch.io/games/tag-farming/html5',
+  'https://itch.io/games/tag-colony-sim/html5',
+  'https://itch.io/games/tag-automation/html5',
+  'https://itch.io/games/tag-factory/html5',
+  'https://itch.io/games/tag-resource-management/html5',
+  'https://itch.io/games/tag-text-based/html5',
+  'https://itch.io/games/tag-turn-based/html5',
 ];
 
 const PART_OF_SITE = /\b(awesome|list of|collection of|curated|showcase|asset pack|starter (kit|template)|game engine|level editor|map editor|tutorial|documentation)\b/i;
@@ -73,9 +104,13 @@ const GENRE_WORDS = [
  * The two thin shelves: Idle (about 47 games) and Board & Cards (84). When the
  * walk can choose, it walks these lists first and one page deeper.
  */
-const PREFERRED = /(tag-idle|tag-clicker|tag-incremental|tag-idle-game|genre-card|tag-board-game|tag-card-game|tag-boardgames|genre-simulation|tag-simulation|genre-strategy|tag-strategy|tag-tycoon|tag-management|tag-city-builder)/i;
-const ordered = [...BROWSE].sort((a, b) => Number(PREFERRED.test(b)) - Number(PREFERRED.test(a)));
-const pagesFor = (url) => (PREFERRED.test(url) ? PAGES + 12 : PAGES);
+const PREFERRED = /(tag-idle|tag-clicker|tag-incremental|tag-idle-game|tag-deck|tag-cards|tag-card|tag-board|tag-boardgame|tag-tabletop|tag-solitaire|tag-mahjong|tag-chess|tag-dice|genre-card|tag-simulation|tag-management|tag-tycoon|tag-city-builder|tag-farming|tag-colony|tag-automation|tag-factory|tag-resource|tag-text-based|tag-turn-based|genre-simulation|genre-strategy|tag-strategy)/i;
+// 1.21.0: the Idle and Board & Cards tags go before every other shelf.
+const THIN = /(?:tag|genre)-(idle|idle-game|idle-games|clicker|clicker-game|incremental|incremental-game|idle-clicker|card|cards|card-game|board|board-game|boardgame|deck|deckbuilding|deck-building|roguelike-deckbuilder|solitaire|mahjong|dice|chess|tabletop)\b/i;
+const ordered = [...BROWSE].sort(
+  (a, b) => Number(THIN.test(b)) - Number(THIN.test(a)) || Number(PREFERRED.test(b)) - Number(PREFERRED.test(a)),
+);
+const pagesFor = (url) => (PREFERRED.test(url) ? PAGES + 24 : PAGES);
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const norm = (value) => String(value ?? '').trim().replace(/\/+$/, '').toLowerCase();
@@ -296,9 +331,36 @@ async function main() {
     console.log(`kept ${stats.kept}: ${found.title} by ${found.author} (${found.licence})`);
   };
 
+  // itch.io game pages carry no "more like this" list in their HTML, so the
+  // walk takes the tags of the games we already hold on the two thin shelves
+  // and walks those tag shelves first: the same idea, one step removed.
+  const thinTags = new Map();
+  for (const row of Object.values(progress.games)) {
+    if (row.status !== 'keep' || !row.record) continue;
+    const text = `${row.record.genres?.join(' ') ?? ''} ${row.record.tags?.join(' ') ?? ''}`;
+    if (!/idle|incremental|clicker|card|board|deck|dice|solitaire|mahjong|chess/i.test(text)) continue;
+    for (const tag of row.record.tags ?? []) {
+      if (!/^[a-z0-9-]{3,24}$/.test(tag)) continue;
+      thinTags.set(tag, (thinTags.get(tag) ?? 0) + 1);
+    }
+  }
+  const have = new Set(ordered.map((url) => (url.match(/tag-([a-z0-9-]+)/) ?? [])[1]).filter(Boolean));
+  const fromKept = [...thinTags.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .map(([tag]) => tag)
+    .filter((tag) => !have.has(tag))
+    .slice(0, 12)
+    .map((tag) => `https://itch.io/games/tag-${tag}/html5`);
+  if (fromKept.length) console.log(`from the tags of games we hold: ${fromKept.map((u) => u.match(/tag-([a-z0-9-]+)/)[1]).join(', ')}`);
+  // --only=REGEX walks only the lists that match it (for example the idle and
+  // clicker tags), so a short run spends its time on one shelf.
+  const onlyArg = (process.argv.find((a) => a.startsWith('--only=')) ?? '').split('=')[1] ?? '';
+  const onlyRe = onlyArg ? new RegExp(onlyArg, 'i') : null;
+  const walk = [...fromKept, ...ordered].filter((url) => !onlyRe || onlyRe.test(url));
+
   // A listing page is walked game by game before the next one is opened, so a
   // short run spends its time on games and not on a long queue of indexes.
-  for (const base of ordered) {
+  for (const base of walk) {
     if (blocked || Date.now() > STOP_AT) break;
     for (let page = 1; page <= pagesFor(base); page += 1) {
       if (blocked || Date.now() > STOP_AT) break;
@@ -321,9 +383,20 @@ async function main() {
       }
       const list = progress.pages[url].list ?? [];
       const freeListing = /\/free\//.test(url);
-      for (const cell of list) await consider({ ...cell, freeListing });
+      let left = 0;
+      for (const cell of list) {
+        if (blocked || Date.now() > STOP_AT || stats.kept >= MAX) {
+          left += 1;
+          continue;
+        }
+        await consider({ ...cell, freeListing });
+      }
+      // A page is done only when every game on it was looked at. A stop in
+      // the middle leaves the rest of the list for the next run.
+      if (left) break;
       progress.pages[url].done = true;
       save();
+      if (left === 0 && Date.now() > STOP_AT) break;
     }
   }
 

@@ -5,6 +5,84 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.21.0] - 2026-12-15
+
+**The word guard now stands at the gate, the walk goes deeper, and 256 new
+games join the catalogue.** The catalogue holds **2,709 games** (+256), live
+at <https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.21.0-site.zip` and `gamehub-v1.21.0-catalogue.zip`.
+
+### Added
+
+- **The word guard is in the gate.** `tools/ingest/wordguard.mjs` holds one
+  rule set shared by the gate and `add`: it refuses an engine demo, editor,
+  template, tutorial, portfolio, blank canvas, tool, bot, shop front, and a
+  port or copy of a commercial game. The gate runs it as the first check in
+  the worker and writes the reason on the cache row; `add` refuses the same
+  rows. `bulk.mjs guard` swept the old pool with it. **1,162 rows were
+  refused** — 407 from the old pool (324 reads like a non-game, 59 no game in
+  the words, 24 port or copy of a commercial game) and 755 at gate entry
+  (441, 221 and 93). The pool holds only real candidates after this.
+- **DOM games pass the gate.** A page with no canvas but a script, a button
+  and game words is accepted as a DOM game (reason `licence, demo 200, DOM
+  game`).
+- **New sources.** `harvest-extra.mjs` asks 75 new GitHub queries (idle,
+  incremental, clicker, card, deck-building, board, dice, solitaire, mahjong,
+  Godot/Phaser/Pixi/Three game topics and jam years) and writes 2,076 rows.
+  `harvest-lists-extra.mjs` reads four curated lists not opened before (624
+  rows). `harvest-forges.mjs` tries Codeberg (429, search refused) and
+  SourceHut (27 projects, none with a licence and a play link): 0 rows. The
+  Internet Archive HTML5 subject gave 49 items, most CC-BY-NC with no
+  licence recorded: 0 added.
+- **The itch.io walk goes deeper.** `harvest-itch.mjs` continues past the last
+  done page, sorts the idle, clicker, card, board, deck, dice and solitaire
+  shelves first, walks tags of kept idle and card games, and takes an
+  `--only=` filter for one shelf. Three runs read 584 game pages, kept 281
+  and the gate passed 265; after review 88 became entries.
+- **A shelf tag decides the thin shelves first.** A page tagged `idle`, `clicker`,
+  `incremental`, `card`, `deckbuilder`, `board-game`, `solitaire`, `mahjong`,
+  `dice` or `chess` goes to that shelf even when it also fits another genre.
+
+### Measured: the gate and the sources
+
+| Batch | Checked | Passed |
+| --- | ---: | ---: |
+| Extra GitHub topics and phrases | 800 | 19 |
+| Extra idle and card queries | 631 | 12 |
+| Curated lists | 204 | 1 |
+| itch.io HTML5, three runs | 349 | 265 |
+
+The extra GitHub pools and the lists gave 32 gate passes, a thin return; the
+itch.io tag walk gave most of the new entries.
+
+### Measured: the upgrade pass
+
+A run no longer stops on three hangs in a row: it starts a fresh browser and
+continues. Four runs on the oldest designed cards, two pages at a time:
+
+| Run | Pages read | Kept | Hangs closed, browser kept | Browser replacements | Restarts |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| First, stop on three hangs (old) | 36 | 2 | 10 | 0 | 4 (stopped) |
+| Second | 62 | 7 | 39 | 0 | 25 |
+| Third | 80 | 4 | 20 | 0 | 34 |
+| Fourth | 80 | 5 | 15 | 0 | 36 |
+
+**18 cards got a real picture** (1,805 to 1,823; 886 designed tiles remain:
+401 menu and 485 placeholder). The aim was 50; the pass kept 18 in 258 pages,
+because the middle did not change after a click on most designed cards.
+
+### Changed
+
+- New games: **Action +122, Strategy +39, Idle +37, Board & Cards +19 (need 15),
+  Puzzle +14, RPG +12, Simulation +9, Platformer +4** — 177 open-source
+  GitHub entries and 88 free itch.io entries.
+- Genres now: Action 1,430 · Puzzle 348 · Simulation 215 · Strategy 195 ·
+  Platformer 174 · RPG 147 · Board & Cards 106 · Idle 94.
+- Two review passes removed 73 entries that were not games, ports, fan games,
+  demos or collections; each cache row was closed so it cannot come back.
+- The capture keeps a link check short when the gate just loaded the same demo
+  (`demo 200`): one try, and a 429 there is the rate limit, not a dead link.
+
 ## [1.20.0] - 2026-12-14
 
 **Adding is split from picturing: a game goes in when it passes the gate, and

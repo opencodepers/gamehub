@@ -3,6 +3,52 @@
 What the catalogue needs next, in the order that gives the most honest games for
 the least time.
 
+## The word guard at the gate (1.21.0)
+
+One rule set (`tools/ingest/wordguard.mjs`) is the first check in the gate
+worker and the same guard runs in `add`. It refuses an engine demo, editor,
+template, tutorial, portfolio, blank canvas, tool, bot, shop front, and a port
+or copy of a commercial game; the reason is recorded on the cache row.
+`bulk.mjs guard` swept the old pool too. 1,162 rows were refused: 407 from the
+old pool (324 reads like a non-game, 59 no game in the words, 24 port or copy
+of a commercial game) and 755 at gate entry (441, 221, 93).
+
+## Where the new games came from (1.21.0)
+
+| Batch | Rows found | Gated | Passed |
+| --- | ---: | ---: | ---: |
+| Extra GitHub topics and phrases (`harvest-extra.mjs`) | 2,076 | 800 | 19 |
+| Extra idle and card queries | — | 631 | 12 |
+| Curated lists (`harvest-lists-extra.mjs`) | 624 | 204 | 1 |
+| Codeberg and SourceHut (`harvest-forges.mjs`) | 27 | 0 | 0 |
+| Internet Archive HTML5 subject | 49 | 0 | 0 |
+| itch.io HTML5, deeper walk (three runs) | 584 game pages | 349 | 265 |
+
+584 game pages read, 281 kept, 265 gate passes, 88 entries after review. The
+open GitHub topics and the lists gave only 32 gate passes; the itch.io tag
+walk (idle, clicker, incremental tags past page 7, card genre past page 17)
+gave the rest. Codeberg refused search with 429, SourceHut projects had no
+licence and play link, and the Archive's HTML5 items were mostly CC-BY-NC
+with no licence recorded.
+
+New games by genre: Action +122, Strategy +39, Idle +37, Board & Cards +19,
+Puzzle +14, RPG +12, Simulation +9, Platformer +4 (2,453 to 2,709).
+
+## The hang rule moves to the page (1.21.0)
+
+Three hangs in a row no longer stop an upgrade run: it starts a fresh browser
+and continues. Four runs on the oldest designed cards:
+
+| Run | Pages read | Kept | Hangs closed, browser kept | Restarts |
+| --- | ---: | ---: | ---: | ---: |
+| First (old stop rule) | 36 | 2 | 10 | 4 |
+| Second | 62 | 7 | 39 | 25 |
+| Third | 80 | 4 | 20 | 34 |
+| Fourth | 80 | 5 | 15 | 36 |
+
+18 cards got a real picture in 258 pages. The cap that remains is the middle
+click rule: most designed cards do not change in the middle after a click.
+
 ## Done: itch.io and the Internet Archive
 
 itch.io is the fifth source and the Internet Archive is the sixth.

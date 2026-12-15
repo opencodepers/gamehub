@@ -33,6 +33,7 @@ import {
 } from './frame-score.mjs';
 import { clickCanvas, SCHEDULE } from './click.mjs';
 import { blockWhy } from './blocklist.mjs';
+import { wordWhy, wordBucket } from './wordguard.mjs';
 import { featuresOf } from './frame-features.mjs';
 import { modelScore } from './frame-model.mjs';
 
@@ -273,7 +274,13 @@ const isExternal = (row) => isItch(row) || isArchive(row);
 
 /** The source a reader can check: a repository, an itch.io page or an item. */
 const sourceUrl = (row) =>
-  isItch(row) ? row.playUrl ?? row.page : isArchive(row) ? row.page : `https://github.com/${row.repo}`;
+  isItch(row)
+    ? row.playUrl ?? row.page
+    : isArchive(row)
+      ? row.page
+      : /^https?:\/\//.test(row.repo)
+        ? row.repo
+        : `https://github.com/${row.repo}`;
 
 function loadCandidates() {
   return fs.existsSync(CANDIDATE_FILE) ? JSON.parse(fs.readFileSync(CANDIDATE_FILE, 'utf8')) : [];
@@ -840,6 +847,37 @@ async function licenceFromFiles(row) {
  */
 const SCRIPT_SRC = /<script[^>]+src=["']([^"']+)["']/gi;
 
+/**
+ * A game built from buttons and the DOM rather than a canvas: a clicker, a
+ * card game, a board game. 1.21.0: the gate accepts it when the page has a
+ * script, controls a player can press, and the words of a game with numbers
+ * in them (score, coins, cards, gold). Its card shows the designed tile until
+ * a browser pass gives it a real picture.
+ */
+const DOM_WORDS =
+  /\b(score|coins?|gold|money|cash|gems?|energy|click|clicks|upgrade|upgrades|level|levels|play|start|pause|card|cards|deck|draw|shuffle|board|tile|tiles|turn|turns|buy|prestige|idle|wave|waves|enemy|enemies|health|mana|attack|defend|points?|win|lose|game over|resource|resources|build|mine|farm|crop|sell|shop|craft|inventory|quest|xp|exp|boss|damage|hit|hp|mp|dice|roll|move|pawn|check|checkmate|king|queen|knight|bishop|rook|suit|spade|heart|club|diamond)\b/i;
+
+function domPageOk(html) {
+  const text = String(html)
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ');
+  const interactive = /<button|onclick=|addEventListener|role=["']button|class=["'][^"']*(btn|button|card|tile|cell)/i.test(html);
+  const scripted = /<script/i.test(html);
+  const words = new Set((text.match(DOM_WORDS) ?? []).map((word) => word.toLowerCase()));
+  return { ok: scripted && interactive && words.size >= 3, words: words.size };
+}
+
+async function domBuild(repo) {
+  for (const file of QUICK_PATHS) {
+    const html = await fetchText(`https://raw.githubusercontent.com/${repo}/HEAD/${file}`);
+    if (!html || html.length < 400) continue;
+    if (!domPageOk(html).ok) continue;
+    return { path: file, engine: false, scripts: (html.match(/<script/gi) ?? []).length, bytes: html.length, dom: true };
+  }
+  return null;
+}
+
 /** One index.html, read with the scripts it names. */
 async function inspectBuild(repo, file) {
   const html = await fetchText(`https://raw.githubusercontent.com/${repo}/HEAD/${file}`);
@@ -981,6 +1019,10 @@ async function gate() {
   const retry = process.argv.some((value) => value === '--retry' || value.startsWith('--retry='));
   const retryWhy = retryValue || '';
   const source = arg('source', '');
+  // --pick=REGEX keeps a batch to rows whose own words match it (for example
+  // the Idle and Board & Cards words, so the thin shelves fill first).
+  const pick = arg('pick', '');
+  const pickRe = pick ? new RegExp(pick, 'i') : null;
   const cache = loadCache();
   const known = taken();
 
@@ -1035,6 +1077,9 @@ async function gate() {
     .filter((row) => retry || !progress.rows[row.repo])
     // --source keeps a batch to the pools it was harvested from.
     .filter((row) => !source || row.source === source)
+    .filter((row) => !pickRe || pickRe.test(`${row.title} ${row.description} ${(row.topics ?? []).join(' ')}`))
+    // --repo keeps a batch to one repository; a debugging aid.
+    .filter((row) => !arg('repo', '') || row.repo.includes(arg('repo', '')))
     // A page that hung twice in earlier runs is not worth a third try.
     .filter((row) => (row.hangs ?? 0) < 2)
     // The most-starred repositories first: they are the ones people play.
@@ -1053,6 +1098,18 @@ async function gate() {
       progress.rows[row.repo] = { repo: row.repo, status: 'reject', why, at: row.gate.at };
     };
     try {
+      // itch.io refuses a fast client: one page at a time with a gap.
+      if (row.source === 'itch') await sleep(7000);
+      // The word guard runs first: a row that reads like an engine demo, an
+      // editor, a template, a tutorial, a portfolio, a blank canvas or a port
+      // of a commercial game is refused here, before any browser or build
+      // check, and the reason stays with the row. A jam entry is a game by
+      // definition, so it skips only the test that asks for a game word.
+      const guard = wordWhy(
+        { title: row.title, description: row.description, topics: row.topics ?? [] },
+        { requireGame: row.source !== 'jam' && row.source !== 'js13k' && String(row.description ?? '').length >= 25 },
+      );
+      if (guard) return reject(guard);
       // An itch.io or Archive row has no repository. The page states the 
       // author and the licence; the frame is the game itself, so the canvas
       // check runs on the frame and the entry keeps the page as its play URL.
@@ -1093,6 +1150,23 @@ async function gate() {
         passed += 1;
         return;
       }
+      // A repository outside GitHub (Codeberg, SourceHut) has no build check
+      // here: it needs a licence the catalogue records, a play link that
+      // answers with a canvas, and a description. The page is the test.
+      if (!/^https:\/\/github\.com\//i.test(row.repo)) {
+        if (!row.licence || !LICENCES.has(row.licence)) return reject('no licence stated');
+        if (String(row.description ?? '').length < 25) return reject('no description to write from');
+        if (!row.playHint && !row.homepage) return reject('no play link');
+        const page = await probe(row.playHint || row.homepage);
+        if (!page.ok) return reject(`no demo url answers (${row.playHint || row.homepage} ${page.why})`);
+        if (!page.hasCanvas) return reject('demo page has no canvas');
+        if (NOT_GAME_CATEGORY.test(page.title ?? '') || NOT_A_GAME.test(page.title ?? '')) return reject('play page is not a game');
+        row.demo = page.finalUrl;
+        row.gate = { status: 'pass', why: 'licence, demo 200, canvas', embed: page.embed, style: page.title.slice(0, 80), at: new Date().toISOString() };
+        progress.rows[row.repo] = { repo: row.repo, status: 'pass', why: row.gate.why, demo: row.demo, at: row.gate.at };
+        passed += 1;
+        return;
+      }
       if (row.archived) return reject('archived repository');
       // A code-search hit does not carry a size; only a known small size counts.
       if (row.size > 0 && row.size < 20) return reject('repository is nearly empty');
@@ -1119,7 +1193,10 @@ async function gate() {
       }
       // The build is the strongest sign that this repository is a game. It is
       // checked before the licence, because it costs the same and refuses more.
-      const build = await repoBuild(row, !weak);
+      let build = await repoBuild(row, !weak);
+      // A DOM game (clicker, card, board) has no canvas; the page's words and
+      // controls decide instead.
+      if (!build) build = await domBuild(row.repo);
       if (!build) return reject(weak ? 'no game in the repository\'s own words, no build' : 'no playable build in the repository');
       row.build = build;
 
@@ -1166,7 +1243,12 @@ async function gate() {
         tried.push(`${url} ${result.why}`);
       }
       if (!demo) return reject(`no demo url answers${tried.length ? ` (${tried[0]})` : ''}`);
-      if (!demo.hasCanvas) return reject('demo page has no canvas');
+      let domDemo = false;
+      if (!demo.hasCanvas && build.dom) {
+        const pageHtml = await fetchText(demo.url);
+        domDemo = pageHtml ? domPageOk(pageHtml).ok : false;
+      }
+      if (!demo.hasCanvas && !domDemo) return reject('demo page has no canvas');
       if (NOT_GAME_CATEGORY.test(demo.title ?? '') || NOT_A_GAME.test(demo.title ?? '')) {
         return reject('play page is not a game');
       }
@@ -1177,7 +1259,7 @@ async function gate() {
         return reject('demo url is malformed');
       }
       row.demo = demo.url;
-      row.gate = { status: 'pass', why: 'licence, demo 200, game', embed: demo.embed, style: demo.title.slice(0, 80), at: new Date().toISOString() };
+      row.gate = { status: 'pass', why: domDemo ? 'licence, demo 200, DOM game' : 'licence, demo 200, game', embed: demo.embed, style: demo.title.slice(0, 80), at: new Date().toISOString() };
       progress.rows[row.repo] = {
         repo: row.repo,
         status: 'pass',
@@ -1388,6 +1470,18 @@ async function capture() {
     writeProgress();
   };
 
+  // Save only what the capture changed, on a freshly read cache, so a gate or
+  // a merge running at the same time is not overwritten.
+  const saveRows = () => {
+    const disk = loadCache();
+    for (const [key, row] of Object.entries(cache.repos)) {
+      if (!row.capture && row.hangs == null) continue;
+      if (!disk.repos[key]) continue;
+      if (row.capture) disk.repos[key].capture = row.capture;
+      if (row.hangs != null) disk.repos[key].hangs = row.hangs;
+    }
+    saveCache(disk);
+  };
   const tries = new Map();
 
   await Promise.all(
@@ -1663,10 +1757,20 @@ async function capture() {
             tries.set(row.repo, row.hangs);
             if (row.hangs <= 2) queue.push(row);
             else remember(row, 'reject', 'page hung twice');
-            saveCache(cache);
+            saveRows();
+            // Three hung pages in a row can mean the browser itself is stuck.
+            // The run does not stop: it starts a fresh browser and goes on.
             if (hangStreak >= 3) {
-              stopped = true;
-              console.log(`capture: three hangs in a row; stopping after ${done} pages, ${kept} kept`);
+              await Promise.race([
+                browser?.close().catch(() => {}),
+                new Promise((resolve) => setTimeout(resolve, 8000)),
+              ]);
+              browser = await startBrowser();
+              progress.restarts += 1;
+              restarts += 1;
+              hangStreak = 0;
+              pagesOnBrowser = 0;
+              console.log(`capture: three hangs in a row; fresh browser and on (${restarts} restarts)`);
             }
             continue;
           }
@@ -1730,7 +1834,7 @@ async function capture() {
             console.log(`capture: fresh browser after ${FRESH_AFTER} pages (${fresh}) at ${new Date().toISOString()}`);
           }
           if (done % 10 === 0) {
-            saveCache(cache);
+            saveRows();
             console.log(`capture ${done}/${todo.length}, kept ${kept}`);
           }
         }
@@ -1741,7 +1845,7 @@ async function capture() {
       ]);
     }),
   );
-  saveCache(cache);
+  saveRows();
   writeProgress();
   console.log(
     `capture: ${todo.length} pages${upgrade ? ' to upgrade' : ''}, ${kept} kept, ${restarts} restarts; hang rule ${HANG_RULE}: ${hangsKept} pages closed with the browser kept, ${hangReplacements} browser replacements`,
@@ -1952,7 +2056,16 @@ function slugOf(row) {
   return slug;
 }
 
+// An explicit shelf tag on the page (itch.io tags and genres, GitHub topics)
+// decides the thin shelves first: a game the page marks `idle` is an idle
+// game even when it is also tagged puzzle or platform.
+const SHELF_TOPIC = [
+  ['Idle', /^(idle|idle-game|idle-games|clicker|clicker-game|incremental|incremental-game|incremental-games|idle-clicker)$/i],
+  ['Board & Cards', /^(board-game|boardgame|boardgames|card-game|cardgame|card-games|cards?|deckbuilding|deck-building|deckbuilder|deck-builders|roguelike-deckbuilder|solitaire|mahjong|dice|chess|tabletop|poker|domino)$/i],
+];
+
 function pickGenre(text, topics) {
+  for (const [genre, re] of SHELF_TOPIC) if ((topics ?? []).some((topic) => re.test(topic))) return genre;
   const topicText = topics.join(' ');
   for (const [genre, re] of GENRE_WORDS) if (re.test(topicText)) return genre;
   for (const [genre, re] of GENRE_WORDS) if (re.test(text)) return genre;
@@ -2017,29 +2130,36 @@ async function add() {
   // the old gate said yes, and now the words must also say game and must not
   // say tool, bot, shop or template. A row that only passed the browser is
   // judged by the browser, as before.
-  const NOT_GAME_WORDS =
-    /\b(publishing|word processor|spreadsheet|pdf|invoice|markdown|code editor|compiler|debugger|linter|framework|library|sdk|chat ?bot|twitch|kick drops|drops|scraper|crawler|monitor|dashboard|portfolio|resume|cv builder|calculator|todo|bookmark|rss|downloader|converter|vpn|proxy|font|icon set|wallpaper|template|boilerplate|starter|asset pack|tutorial|course|documentation|wiki|blog|forum|shop|store|e-?commerce|landing page|website builder|api client|automation|bot\b|docker|kubernetes|container|cli\b|toolkit|build tools|perception|dataset|benchmark|hosting|deploy)/i;
-  const GAME_WORDS =
-    /\b(game|games|gameplay|play|player|level|score|arcade|puzzle|shoot|shooter|platformer|quest|dungeon|battle|fight|race|racing|strategy|simulat\w*|idle|incremental|clicker|card|board|tower defen[cs]e|rpg|roguelike|adventure|jump|maze|match|farm|tycoon|builder|sandbox|multiplayer|enemy|boss|coins?|points|world|defend|explore|survive|collect|solve|build)\b/i;
+  // The same word guard the gate uses (tools/ingest/wordguard.mjs).
   const gateWordsOk = (row) => {
     if (row.capture?.status === 'keep') return true;
-    const text = `${row.title} ${row.description}`;
-    return !NOT_GAME_WORDS.test(text) && GAME_WORDS.test(text);
+    return wordWhy({ title: row.title, description: row.description, topics: row.topics ?? [] }, { requireGame: true }) === '';
   };
   const gameUrl = new Set(games.map((game) => normUrl(game.playUrl)));
   const capturedAt = new Map();
-  const linkOk = async (url) => {
-    try {
-      const res = await fetch(url, {
-        redirect: 'follow',
-        signal: AbortSignal.timeout(9000),
-        headers: { 'user-agent': UA },
-      });
-      await res.arrayBuffer().catch(() => {});
-      return res.status >= 200 && res.status < 400;
-    } catch {
-      return false;
+  const linkOk = async (url, gateSawDemo = false) => {
+    // itch.io answers 429 to a fast client and then 200 a moment later, so a
+    // 429 is waited out instead of counted as a dead link. When the gate just
+    // loaded this same demo (its why says `demo 200`), one try is enough: a
+    // 429 here is the rate limit, not a dead link.
+    const tries = gateSawDemo ? 1 : 4;
+    for (let attempt = 0; attempt < tries; attempt += 1) {
+      if (attempt > 0 || (!gateSawDemo && /itch\.io/.test(String(url)))) await sleep(3000 + attempt * 4000);
+      try {
+        const res = await fetch(url, {
+          redirect: 'follow',
+          signal: AbortSignal.timeout(12000),
+          headers: { 'user-agent': UA },
+        });
+        await res.arrayBuffer().catch(() => {});
+        if (res.status >= 200 && res.status < 400) return true;
+        if (gateSawDemo && (res.status === 429 || res.status === 403)) return true;
+        if (res.status !== 429) return false;
+      } catch {
+        if (attempt === tries - 1) return false;
+      }
     }
+    return false;
   };
   const pool = Object.values(cache.repos)
     .filter((row) => row.capture?.status === 'keep' || (row.gate?.status === 'pass' && !row.capture))
@@ -2052,6 +2172,9 @@ async function add() {
     .filter((row) =>
       row.capture?.status === 'keep' ? fs.existsSync(path.join(SHOTS, `${row.capture.slug}.webp`)) : true,
     )
+    // --genre fills one shelf to its own target (for example the Idle and
+    // Board & Cards shelves of 1.21.0).
+    .filter((row) => !arg('genre', '') || pickGenre(`${row.title} ${row.description}`, row.topics ?? []) === arg('genre', ''))
     // The four thin shelves first, then the best starred of the rest.
     .sort((a, b) => {
       const ga = pickGenre(`${a.title} ${a.description}`, a.topics);
@@ -2066,7 +2189,7 @@ async function add() {
     const captured = row.capture?.status === 'keep';
     // A game without a browser pass is added only when its play link answers
     // now: the catalogue never lists a link that is dead on the day it lands.
-    if (!captured && !(await linkOk(row.demo))) {
+    if (!captured && !(await linkOk(row.demo, /demo 200/.test(row.gate?.why ?? '')))) {
       skipped.push({ repo: row.repo, why: 'play link did not answer' });
       continue;
     }
@@ -2297,6 +2420,64 @@ async function report() {
   console.log(`  already in the catalogue ${count((row) => inGames.has(normUrl(sourceUrl(row))))}`);
 }
 
+/**
+ * The guard sweep: applies the word guard to rows that already sit in the pool
+ * (gate pass, no capture) and to rows not gated yet, and writes the refusal
+ * reason on each. The gate runs the same guard for every new row, so the pool
+ * holds only rows whose own words say game.
+ */
+async function guardSweep() {
+  const cache = loadCache();
+  const buckets = {};
+  const bucketsUntouched = {};
+  let refused = 0;
+  let clean = 0;
+  for (const row of Object.values(cache.repos)) {
+    if (row.gate?.status === 'reject') continue;
+    if (row.capture?.status === 'keep') continue;
+    const why = wordWhy(
+      { title: row.title, description: row.description, topics: row.topics ?? [] },
+      { requireGame: row.source !== 'jam' && row.source !== 'js13k' && String(row.description ?? '').length >= 25 },
+    );
+    if (!why) {
+      clean += 1;
+      continue;
+    }
+    if (row.gate?.status === 'pass') {
+      row.gate = { status: 'reject', why, at: new Date().toISOString() };
+      const b = wordBucket(why);
+      buckets[b] = (buckets[b] ?? 0) + 1;
+      refused += 1;
+      row.guardAt = new Date().toISOString();
+    } else {
+      const b = wordBucket(why);
+      bucketsUntouched[b] = (bucketsUntouched[b] ?? 0) + 1;
+    }
+  }
+  saveCache(cache);
+  const out = { at: new Date().toISOString(), refusedFromPool: refused, buckets, clean, waiting: bucketsUntouched };
+  fs.writeFileSync(path.join(OUT, 'guard-sweep.json'), `${JSON.stringify(out, null, 1)}\n`);
+  console.log(`guard: refused ${refused} rows from the pool`, JSON.stringify(buckets), `| ${clean} clean kept`);
+  console.log(`guard: waiting rows with a guard hit (refused at gate time)`, JSON.stringify(bucketsUntouched));
+}
+
+/** Put the rows from out/extra-rows.json into the cache. Known repositories are skipped. */
+async function mergeExtra() {
+  const cache = loadCache();
+  const rows = ['extra-rows.json', 'list-rows.json', 'forge-rows.json'].flatMap((name) => {
+    const file = path.join(OUT, name);
+    return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
+  });
+  let added = 0;
+  for (const row of rows) {
+    if (cache.repos[row.repo]) continue;
+    cache.repos[row.repo] = row;
+    added += 1;
+  }
+  saveCache(cache);
+  console.log(`merge-extra: ${added} rows added, ${rows.length} in the file`);
+}
+
 async function all() {
   await harvest();
   await gate();
@@ -2304,7 +2485,7 @@ async function all() {
   await add();
 }
 
-const STEPS = { harvest, gate, capture, add, report, recover, import: importExternal, all };
+const STEPS = { harvest, gate, capture, add, report, recover, import: importExternal, guard: guardSweep, 'merge-extra': mergeExtra, all };
 if (!STEPS[step]) {
   console.error(`bulk: unknown step ${step}. Try harvest, import, gate, capture, add, report, recover or all.`);
   process.exit(1);
