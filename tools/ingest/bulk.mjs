@@ -2189,7 +2189,12 @@ async function add() {
     const captured = row.capture?.status === 'keep';
     // A game without a browser pass is added only when its play link answers
     // now: the catalogue never lists a link that is dead on the day it lands.
-    if (!captured && !(await linkOk(row.demo, /demo 200/.test(row.gate?.why ?? '')))) {
+    // The gate saw the itch.io play field already (`free HTML5 page, play
+    // field`), so one try is enough there too: a 429 on the embed host is the
+    // rate limit, not a dead link.
+    const gateSawDemo =
+      /demo 200/.test(row.gate?.why ?? '') || (row.source === 'itch' && /play field/.test(row.gate?.why ?? ''));
+    if (!captured && !(await linkOk(row.demo, gateSawDemo))) {
       skipped.push({ repo: row.repo, why: 'play link did not answer' });
       continue;
     }

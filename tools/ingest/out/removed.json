@@ -2126,5 +2126,469 @@
   "repo": "https://github.com/pipriles/vc",
   "reason": "abandoned port of another work",
   "removed": "2026-12-15"
+ },
+ {
+  "slug": "chimeway",
+  "title": "Chimeway",
+  "playUrl": "https://qxinhan.github.io/chimeway",
+  "repo": "https://github.com/QXinHan/chimeway",
+  "reason": "play link and repository are gone (404 page, GitHub repository Not Found)",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "high-speed",
+  "title": "High Speed",
+  "playUrl": "https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-2018-4-check-out-starter-assets-first-person-thi-32351",
+  "repo": "https://github.com/daniel-szulc/High-Speed",
+  "reason": "play link was a Unity Asset Store page, not a playable web build; the repository has no live demo",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "isowords",
+  "title": "Isowords",
+  "playUrl": "https://www.isowords.xyz",
+  "repo": "https://github.com/pointfreeco/isowords",
+  "reason": "play page is an App Store listing, not a game in the browser; the repository is an iOS app",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "kulon",
+  "title": "Kulon",
+  "playUrl": "https://kulon.devanka.id",
+  "repo": "https://github.com/devanka761/kulon",
+  "reason": "site does not answer (connection timeout on http and https); repository has no other play link",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "arcade-fun-mcp",
+  "title": "Arcade Fun Mcp",
+  "playUrl": "https://arcade.fun/",
+  "repo": "https://github.com/FlicLabs/arcade-fun-mcp",
+  "reason": "not a game: browser game studio, templates and publishing tool",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "bad-monday-simulator",
+  "title": "Bad Monday Simulator",
+  "playUrl": "https://lumpytouch.itch.io/bad-monday-simulator",
+  "repo": "https://lumpytouch.itch.io/bad-monday-simulator",
+  "reason": "fan game mixing Garfield and Undertale characters",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "camera-lab",
+  "title": "Camera Lab",
+  "playUrl": "https://aaronghent.github.io/camera-lab/",
+  "repo": "https://github.com/AaronGhent/camera-lab",
+  "reason": "not a game: camera system library",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "castelo-do-juramento-demo",
+  "title": "Castelo Do Juramento Demo",
+  "playUrl": "https://spiritstonesrafa-ux.github.io/castelo-do-juramento-demo/jogar/",
+  "repo": "https://github.com/spiritstonesrafa-ux/castelo-do-juramento-demo",
+  "reason": "playable demo",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "danger-room-tactics",
+  "title": "Danger Room Tactics",
+  "playUrl": "https://imburnin.itch.io/danger-room-tactics",
+  "repo": "https://imburnin.itch.io/danger-room-tactics",
+  "reason": "X-Men fan game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "demade-buckshot-roulette",
+  "title": "Demade Buckshot Roulette v1.1",
+  "playUrl": "https://dave-toppings.itch.io/demade-buckshot-roulette",
+  "repo": "https://dave-toppings.itch.io/demade-buckshot-roulette",
+  "reason": "demake of a commercial game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "digievolucao-a-jornada",
+  "title": "Digievolução: A Jornada",
+  "playUrl": "https://ozumandias2.itch.io/digievolucao-a-jornada",
+  "repo": "https://ozumandias2.itch.io/digievolucao-a-jornada",
+  "reason": "Digimon fan game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "dimos",
+  "title": "Dimos",
+  "playUrl": "https://dimensional.org/",
+  "repo": "https://github.com/dimensionalOS/dimos",
+  "reason": "not a game: platform for physical space agents",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "enterprise-e",
+  "title": "Enterprise E",
+  "playUrl": "https://ittuann.github.io/2021/08/30/Car",
+  "repo": "https://github.com/ittuann/Enterprise_E",
+  "reason": "not a game: embedded smart car competition code",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "every-extend-extra-pico-8-edition",
+  "title": "Every Extend Extra - Pico 8 Edition",
+  "playUrl": "https://n0ba.itch.io/every-extend-extra-pico-8-edition",
+  "repo": "https://n0ba.itch.io/every-extend-extra-pico-8-edition",
+  "reason": "demake of a commercial game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "fiddlebops",
+  "title": "Fiddlebops",
+  "playUrl": "https://vibegtag.itch.io/fiddlebops",
+  "repo": "https://vibegtag.itch.io/fiddlebops",
+  "reason": "Incredibox mod",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "furry-oc-creator",
+  "title": "Furry OC Creator",
+  "playUrl": "https://bloopy-woopy.itch.io/furry-oc-creator",
+  "repo": "https://bloopy-woopy.itch.io/furry-oc-creator",
+  "reason": "character creator, not a game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "future-agi",
+  "title": "Future Agi",
+  "playUrl": "https://futureagi.com/",
+  "repo": "https://github.com/future-agi/future-agi",
+  "reason": "not a game: LLM evaluation platform",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "geometry-dash-tower-defense",
+  "title": "Geometry Dash Tower Defense",
+  "playUrl": "https://firedemon119.itch.io/geometry-dash-tower-defense",
+  "repo": "https://firedemon119.itch.io/geometry-dash-tower-defense",
+  "reason": "Geometry Dash fan game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "gravity-sandbox",
+  "title": "Gravity Sandbox",
+  "playUrl": "https://gravity-sandbox.netlify.app/",
+  "repo": "https://github.com/siddharthroy12/Gravity-Sandbox",
+  "reason": "physics toy, not a game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "greedy-goddess",
+  "title": "Faithkeeper",
+  "playUrl": "https://inexorablecompulsion.itch.io/greedy-goddess",
+  "repo": "https://inexorablecompulsion.itch.io/greedy-goddess",
+  "reason": "prototype with placeholder art",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "incredibox-sprunki",
+  "title": "Incredibox - Sprunki",
+  "playUrl": "https://maxysprunkimodsandsb33.itch.io/incredibox-sprunki",
+  "repo": "https://maxysprunkimodsandsb33.itch.io/incredibox-sprunki",
+  "reason": "Incredibox fan mod",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "incredibox-sprunki-di",
+  "title": "Incredibox - Sprunki Diploshifted",
+  "playUrl": "https://maxysprunkimodsandsb33.itch.io/incredibox-sprunki-di",
+  "repo": "https://maxysprunkimodsandsb33.itch.io/incredibox-sprunki-di",
+  "reason": "Incredibox fan mod",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "liftoff",
+  "title": "Liftoff",
+  "playUrl": "https://demo.useliftoff.com/",
+  "repo": "https://github.com/Tameyer41/liftoff",
+  "reason": "not a game: mock interview practice tool",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "love-at-lost-light",
+  "title": "Love at Lost Light",
+  "playUrl": "https://mistyl.itch.io/love-at-lost-light",
+  "repo": "https://mistyl.itch.io/love-at-lost-light",
+  "reason": "Transformers fan game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "monster-girl-maker",
+  "title": "Monster Girl Maker",
+  "playUrl": "https://ghoulkiss.itch.io/monster-girl-maker",
+  "repo": "https://ghoulkiss.itch.io/monster-girl-maker",
+  "reason": "character creator, not a game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "myquimicalab-github-io",
+  "title": "MyQuimicaLab Github Io",
+  "playUrl": "https://myquimicalab.github.io/",
+  "repo": "https://github.com/MyQuimicaLab/MyQuimicaLab.github.io",
+  "reason": "not a game: chemistry teaching project",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "nedo",
+  "title": "Nedo",
+  "playUrl": "https://zhoujingyu.com/nedo/",
+  "repo": "https://github.com/zhojyu/nedo",
+  "reason": "not a game: neural solver implementation",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "openrct2-worldparkleague",
+  "title": "OpenRCT2 WorldParkLeague",
+  "playUrl": "https://crawlfoundry.com/",
+  "repo": "https://github.com/lia-xim/OpenRCT2-WorldParkLeague",
+  "reason": "plugin for another game, not a standalone game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "origamisimulator",
+  "title": "OrigamiSimulator",
+  "playUrl": "https://origamisimulator.org/",
+  "repo": "https://github.com/amandaghassaei/OrigamiSimulator",
+  "reason": "not a game: origami simulator",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "over-the-garden-wall-unofficial-fan-game",
+  "title": "Over the Garden Wall (Unofficial Fan Game)",
+  "playUrl": "https://sundaydrivegames.itch.io/over-the-garden-wall-unofficial-fan-game",
+  "repo": "https://sundaydrivegames.itch.io/over-the-garden-wall-unofficial-fan-game",
+  "reason": "fan game of a commercial series",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "owlos",
+  "title": "Owlos",
+  "playUrl": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2FOWLOS",
+  "repo": "https://github.com/KirinDenis/owlos",
+  "reason": "not a game: IoT firmware and toolset",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "phonepad",
+  "title": "Phonepad",
+  "playUrl": "https://rj45thompson.github.io/anchor-demo/phonepad/",
+  "repo": "https://github.com/rj45Thompson/phonepad",
+  "reason": "not a game: phone-as-gamepad tool",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "ploink",
+  "title": "ploink",
+  "playUrl": "https://pyrocreep.itch.io/ploink",
+  "repo": "https://pyrocreep.itch.io/ploink",
+  "reason": "Steam demo page",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "posoxai",
+  "title": "PosoxAI",
+  "playUrl": "https://posoxai.github.io/PanelHouseBuildGame/",
+  "repo": "https://github.com/posoxAI/posoxAI",
+  "reason": "a collection of eleven small games, not one game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "primeiro-jogo-gdevelop",
+  "title": "Primeiro Jogo",
+  "playUrl": "https://paulapeclat.com.br/",
+  "repo": "https://github.com/paulapeclat/primeiro-jogo-gdevelop",
+  "reason": "not a game: GDevelop workshop for children",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "quirk",
+  "title": "Quirk",
+  "playUrl": "https://algassert.com/quirk",
+  "repo": "https://github.com/Strilanc/Quirk",
+  "reason": "quantum circuit simulator toy, not a game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "rarkanoid",
+  "title": "Rarkanoid",
+  "playUrl": "https://sfxr.me/",
+  "repo": "https://github.com/roushou/rarkanoid",
+  "reason": "Arkanoid clone",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "relaxing-3d-game",
+  "title": "Relaxing 3D",
+  "playUrl": "https://clicker-3d-game.netlify.app/",
+  "repo": "https://github.com/ProUnebit/Relaxing-3D-Game",
+  "reason": "Three.js scene demo",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "richupio",
+  "title": "Richup.io",
+  "playUrl": "https://richup.itch.io/richupio",
+  "repo": "https://richup.itch.io/richupio",
+  "reason": "Monopoly clone",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "sandbox",
+  "title": "Sandbox: fluid simulator",
+  "playUrl": "https://benkt1.itch.io/sandbox",
+  "repo": "https://benkt1.itch.io/sandbox",
+  "reason": "fluid simulator toy, not a game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "slope-plus",
+  "title": "Slope Plus",
+  "playUrl": "https://coweggs.itch.io/slope-plus",
+  "repo": "https://coweggs.itch.io/slope-plus",
+  "reason": "modded copy of another game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "small-fires",
+  "title": "Small Fires",
+  "playUrl": "https://medowlarken.itch.io/small-fires",
+  "repo": "https://medowlarken.itch.io/small-fires",
+  "reason": "Dragon Age fan game (Ferelden, Orlais)",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "space-impact",
+  "title": "Space Impact",
+  "playUrl": "https://gamekiller168.github.io/Space_Impact/",
+  "repo": "https://github.com/GameKiller168/Space_Impact",
+  "reason": "remake of Nokia's Space Impact",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "spaceinvadersgame-using-js",
+  "title": "Spaceinvadersgame Using",
+  "playUrl": "https://thenocturnalguy.github.io/spaceinvadersgame-using-js/",
+  "repo": "https://github.com/thenocturnalguy/spaceinvadersgame-using-js",
+  "reason": "Space Invaders clone",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "tadc",
+  "title": "Tadc",
+  "playUrl": "https://slayyyyer.github.io/tadc/",
+  "repo": "https://github.com/slayyyyer/tadc",
+  "reason": "fan game of The Amazing Digital Circus",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "tatakae-web",
+  "title": "Tatakae",
+  "playUrl": "https://2125874054.github.io/tatakae-web/",
+  "repo": "https://github.com/2125874054/tatakae-web",
+  "reason": "Attack on Titan themed deckbuilder fan game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "teach",
+  "title": "Teach",
+  "playUrl": "https://httpspycharmhelpers.github.io/Teach/",
+  "repo": "https://github.com/httpspycharmhelpers/Teach",
+  "reason": "not a game: 3D math teaching tool",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "text-rts",
+  "title": "Text Rts",
+  "playUrl": "https://zaechus.github.io/text-rts-web/",
+  "repo": "https://github.com/Zaechus/text-rts",
+  "reason": "work-in-progress prototype",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "the-prince-is-a-10-but-prologue",
+  "title": "THE PRINCE IS A 10, BUT... (Prologue)",
+  "playUrl": "https://beauvdalen.itch.io/the-prince-is-a-10-but-prologue",
+  "repo": "https://beauvdalen.itch.io/the-prince-is-a-10-but-prologue",
+  "reason": "prologue demo",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "tsunami-tactics",
+  "title": "Tsunami Tactics",
+  "playUrl": "https://nyoroko.itch.io/tsunami-tactics",
+  "repo": "https://nyoroko.itch.io/tsunami-tactics",
+  "reason": "demo",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "underhand",
+  "title": "Underhand",
+  "playUrl": "https://daviris.itch.io/underhand",
+  "repo": "https://daviris.itch.io/underhand",
+  "reason": "fan continuation of the commercial app Underhand",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "vermis",
+  "title": "Vermis - Fan Game",
+  "playUrl": "https://duehringadam.itch.io/vermis",
+  "repo": "https://duehringadam.itch.io/vermis",
+  "reason": "fan game",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "web",
+  "title": "Web",
+  "playUrl": "https://bsms-web.com/",
+  "repo": "https://github.com/BSMS-Web-App/web",
+  "reason": "not a game: full-stack web application",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "webgl-boxes",
+  "title": "Webgl Boxes",
+  "playUrl": "https://webgl-boxes.netlify.app/",
+  "repo": "https://github.com/szym-mie/webgl_boxes",
+  "reason": "prototype of a 3D shooter",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "xenon-2-js",
+  "title": "Xenon 2",
+  "playUrl": "https://richorama.github.io/xenon-2-js/",
+  "repo": "https://github.com/richorama/xenon-2-js",
+  "reason": "remake of the commercial game Xenon 2",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "pip-petting-simulator",
+  "title": "Pip Petting Simulator",
+  "playUrl": "https://montyote.itch.io/pip-petting-simulator",
+  "repo": "https://montyote.itch.io/pip-petting-simulator",
+  "reason": "fan game set in The Owl House world (Belos)",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "sporbs-demo",
+  "title": "Sporbs",
+  "playUrl": "https://whonosestudios.itch.io/sporbs-demo",
+  "repo": "https://whonosestudios.itch.io/sporbs-demo",
+  "reason": "demo build of Sporbs",
+  "removed": "2026-12-15"
+ },
+ {
+  "slug": "capt-caspian",
+  "title": "Capt Caspian",
+  "playUrl": "https://assetstore.unity.com/packages/2d/characters/sunny-land-103349",
+  "repo": "https://github.com/AliAbdullahSadiq/Capt_Caspian",
+  "reason": "play link was a Unity Asset Store asset pack, not a playable web build; the repository has no live demo",
+  "removed": "2026-12-15"
  }
 ]

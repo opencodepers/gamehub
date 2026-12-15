@@ -5,6 +5,120 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.22.0] - 2026-12-15
+
+**300 new entries took the catalogue to 3,005, and 49 designed cards got a
+real picture. The picture rules did not change: no measured candidate beat
+them clearly.** Live at <https://opencodepers.github.io/gamehub/>. The release
+carries `gamehub-v1.22.0-site.zip` and `gamehub-v1.22.0-catalogue.zip`.
+
+### Added
+
+- **300 new entries, 5 dead links removed: 2,709 to 3,005 games (+296).**
+  210 free itch.io entries and 90 open-source GitHub entries. By genre:
+  **Action +168, Idle +51, RPG +23, Simulation +15, Puzzle +15, Strategy +10,
+  Platformer +7, Board & Cards +7.** Idle now 145, Board & Cards 113.
+  - **itch.io deeper walk:** one 38-minute walk (191 requests, 6 listing pages,
+    185 game pages) kept 96 games; the gate checked 96 and passed 70. The rest
+    of the itch entries came from gated rows of the earlier deeper walks.
+  - **GitHub extra topics:** 60 new queries (simulation, strategy, idle, cards,
+    remaining open topics, GMTK, Godot Wild Jam, Gamedev.js, Ludum Dare and
+    game-off years) found 2,101 new rows (4,177 in the file); the gate checked
+    1,323 rows and passed 33. 20 entries landed.
+  - **js13kGames archive by year:** `merge-js13k.mjs` put 388 archive rows
+    (2013 to 2025) into the cache; the gate checked 140 and passed 77. 8 entries
+    landed (most archive entries were already held).
+  - Every gated row went in at once with its designed tile; no game waited for
+    a picture. 57 non-games, fan games, demos, collections and clones found in
+    review were pruned with a reason, and their cache rows closed.
+
+### Measured: the picture rules stay
+
+Two candidates were measured on the labelled sets before any rule change.
+
+| Rule | Right | Wrong | Accuracy |
+| --- | ---: | ---: | ---: |
+| **Click rule, 86 measured pages (41 gameplay, 45 menu), 5 folds by page** | | | |
+| Old rule: the middle changes after a click (0.002) | 59 | 27 | 68.6% |
+| Wider rule: whole picture changes (0.007, best on the set) | 60 | 26 | 69.8% |
+| Wider rule, threshold chosen on the other folds | 59 | 27 | 68.6% |
+| Old rule OR whole picture (threshold on other folds) | 57 | 29 | 66.3% |
+| Largest change of the four numbers (threshold on other folds) | 58 | 28 | 67.4% |
+| Logistic regression on the four click numbers, out of fold | 57 | 29 | 66.3% |
+| **Frame rule, 261 labelled pictures (150 gameplay, 111 menu), 5 folds** | | | |
+| Old rule: picture score at 0.5 | 129 | 132 | 49.4% |
+| Logistic regression on the 324 features | 126 | 135 | 48.3% |
+| Five nearest neighbours | 157 | 104 | 60.2% |
+| Always saying the common label (menu) | 150 | 111 | 57.5% |
+
+The wider click rule gains one picture in 86 on the set and nothing out of
+fold; the nearest-neighbour model beats the old frame score by 11 points but
+beats always-menu by only 2.7 points. Neither is a clear win, so the middle
+click rule and the frame score still decide. The measured numbers are in
+`data/click-measure.json` and `data/frame-labels.json`.
+
+### Measured: the upgrade run
+
+One run on the oldest designed cards, page-only hang rule, two pages at a
+time, fresh browser after every 20 pages, clean stop at 35 minutes:
+
+| Pages read | Kept | Hangs closed, browser kept | Browser replacements | Restarts | Fresh browsers |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 170 | 49 | 27 | 0 | 4 | 8 |
+
+**49 cards got a real picture** (aim 40). Real pictures 1,823 to 1,871;
+designed tiles 1,134 (399 menu, 735 placeholder).
+
+### Fixed: dead links, checked once by hand each
+
+- **Removed with reasons (4):** `chimeway` (page and repository 404),
+  `high-speed` (play link was a Unity Asset Store page), `isowords` (App Store
+  landing page, no browser build), `kulon` (site times out).
+- **Play link replaced (3):** `dunkman` and `growquickly` now use their
+  TIC-80 play pages (`tic80.com/play?cart=1179` and `?cart=964`), which load a
+  canvas; `ancientbeast` now uses `www.freezingmoon.org/AncientBeast/` (200,
+  the game's own page and app bundle; the old host sits behind a Cloudflare
+  check that crashed the headless browser).
+- **Kept with a browser note (1):** `still-time` answers 403 to curl (Cloudflare)
+  and loads in a browser with a title screen and PLAY (`BROWSER_ONLY` in
+  `tools/check/links.mjs`).
+- **Live again on retest (4):** `doudizhu`, `gh-space-shooter`,
+  `resonance-field` and `home` answer 200 now.
+
+### Fixed: the 10 links the 1.22.0 link check flagged
+
+- **Removed with reasons (1):** `capt-caspian`, whose play link was a Unity
+  Asset Store asset pack (404), not a playable build; the repository has no
+  live demo.
+- **Play link replaced (1):** `js13kgames2021inascent` now uses the jam's own
+  player, `play.js13kgames.com/in-ascent/`, which loads four canvases.
+- **Kept with a browser note (2):** `renpy-match3` (403 to curl, loads in a
+  browser with its player frame) and `home` (itch answers 403 or 429 to curl at
+  times, loads in a browser).
+- **Live on GET (3):** `doudizhu`, `gh-space-shooter` and `resonance-field`
+  refuse HEAD (401 or 405) and answer 200 to a GET; `links.mjs` now retries with
+  a GET before calling any link dead, and retries a slug that timed out or met a
+  rate limit once more in a slower second pass.
+
+### Link check result
+
+`npm run check:links`: **3,005 checked, 0 dead, 9 rate limited.** Once ten
+workers had walked the catalogue, itch.io answered curl with 429 or a timeout
+from this runner's address. The 396 rows it declined were opened again in a real
+browser one at a time: 387 loaded with 200 (including the five non-itch links
+that had timed out), and 9 still answered 429 and count as rate limited, not
+dead.
+
+### Changed
+
+- `bulk.mjs add` gives an itch.io row whose gate saw the play field the same
+  one-try link check as a `demo 200` row: a 429 on the embed host is the rate
+  limit, not a dead link. This cut an add batch from about 35 minutes to 2.5.
+- `harvest-extra.mjs` learned new topics, phrases and jam-year queries;
+  `merge-js13k.mjs` is new; `harvest-itch.mjs` `--only=` was used for the thin
+  shelves.
+- The real-picture test floor moved from 1,805 to 1,871.
+
 ## [1.21.0] - 2026-12-15
 
 **The word guard now stands at the gate, the walk goes deeper, and 256 new

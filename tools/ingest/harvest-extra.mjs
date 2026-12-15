@@ -47,6 +47,22 @@ const QUERIES = [
   '"board game" in:description', '"browser game" in:description', '"html5 game" in:description',
   '"web game" in:description', '"tycoon game" in:description', '"management game" in:description',
   '"strategy game" in:description', '"puzzle game" in:description', '"idle" in:name,description',
+  // 1.22.0: remaining open topics, simulation and strategy shelves, more jam
+  // years (GMTK, Godot Wild Jam, Gamedev.js, Ludum Dare, game-off).
+  'topic:game-off', 'topic:gmtk', 'topic:gmtk-jam', 'topic:ldjam', 'topic:ludum-dare',
+  'topic:webgl-game', 'topic:canvas-game', 'topic:javascript-game', 'topic:html5', 'topic:html5-games',
+  'topic:city-builder', 'topic:tycoon', 'topic:management', 'topic:colony-sim', 'topic:factory',
+  'topic:automation', 'topic:turn-based-strategy', 'topic:turn-based', 'topic:tower-defense',
+  'topic:auto-battler', 'topic:strategy-game', 'topic:simulation', 'topic:simulation-game',
+  'topic:board', 'topic:card', 'topic:cards-game', 'topic:phaserjs', 'topic:pixi', 'topic:godot4',
+  'topic:godot-game', 'topic:roguelike', 'topic:idle-rpg', 'topic:incremental-idle',
+  '"city builder" in:description', '"tower defense" in:description', '"auto battler" in:description',
+  '"simulation game" in:description', '"roguelike deckbuilder" in:description', '"idle rpg" in:description',
+  '"clicker" in:name', '"incremental" in:name', '"tycoon" in:name', '"simulator" in:name,description',
+  'gmtk jam 2024 in:readme', 'gmtk jam 2025 in:readme', 'gmtk jam 2023 in:readme',
+  'godot wild jam 2024 in:readme', 'godot wild jam 2025 in:readme', 'godot wild jam 2023 in:readme',
+  'gamedevjs 2024 in:name,description', 'gamedevjs 2023 in:name,description', 'game-off 2024 in:name,description',
+  'ludum dare 56 in:readme', 'ludum dare 57 in:readme',
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

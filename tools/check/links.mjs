@@ -28,20 +28,26 @@ async function once(url, method = '-sIL') {
 export const BROWSER_ONLY = {
   beerplop: '405 to curl, loads in a browser: speed picker then the idle field',
   pychess: '405 to curl, loads in a browser: lobby with PLAY, PUZZLES, LEARN',
+  'still-time': '403 to curl (Cloudflare check), loads in a browser: title screen with PLAY, ROOMS, SOUND, MUSIC',
+  home: '403 or 429 to curl at times, loads in a browser: Another Home page with the play field',
+  'renpy-match3': '403 to curl, loads in a browser: Ren\'Py Match3 with the player frame',
 };
 
 /** itch.io and a few hosts answer 429 when a run hits them hard, so retry once. */
 async function check(url) {
   const first = await once(url);
-  // Some hosts refuse HEAD. Ask again with a GET before calling a link dead.
-  if (first.status === 403 || first.status === 405) {
-    const get = await once(url, '-sL');
-    if (get.ok) return get;
+  if (first.ok) return first;
+  // Many hosts refuse HEAD (401, 403, 405), so always ask again with a GET
+  // before calling a link dead.
+  const get = await once(url, '-sL');
+  if (get.ok) return get;
+  const limited = first.status === 429 || get.status === 429;
+  if (first.status === 0 || get.status === 0 || limited) {
+    await new Promise((r) => setTimeout(r, 3000));
+    const second = await once(url, '-sL');
+    return second.ok ? second : { ...second, rateLimited: second.status === 429 && limited };
   }
-  if (first.ok || (first.status !== 429 && first.status !== 0)) return first;
-  await new Promise((r) => setTimeout(r, 3000));
-  const second = await once(url);
-  return second.ok ? second : { ...second, rateLimited: first.status === 429 && second.status === 429 };
+  return get.status ? get : first;
 }
 
 async function main() {
@@ -75,6 +81,34 @@ async function main() {
   }
 
   await Promise.all(Array.from({ length: 10 }, worker));
+
+  // A second, slower pass picks up links that timed out or met a rate limit
+  // while ten workers were busy (itch.io does this after a few dozen pages).
+  let slow = 0;
+  async function slower() {
+    while (slow < results.length) {
+      const index = slow;
+      slow += 1;
+      const r = results[index];
+      if (r.ok) continue;
+      await new Promise((res) => setTimeout(res, 900));
+      let again = await once(r.playUrl, '-sL');
+      if (!again.ok) {
+        await new Promise((res) => setTimeout(res, 2000));
+        again = await once(r.playUrl, '-sL');
+      }
+      if (again.ok) {
+        r.ok = true;
+        r.status = again.status;
+        r.rateLimited = false;
+      } else if (again.status === 429) {
+        r.rateLimited = true;
+      } else if (again.status !== 0) {
+        r.status = again.status;
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 2 }, slower));
 
   const dead = results.filter((r) => !r.ok && !r.rateLimited);
   const limited = results.filter((r) => r.rateLimited);

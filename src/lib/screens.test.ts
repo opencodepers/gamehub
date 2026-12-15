@@ -24,7 +24,7 @@ const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 // and the browser upgrades it later, so the cover count rises with the
 // catalogue. Real pictures never go back. 1,805 cards showed a real play field
 // at 1.20.0; this floor only goes up.
-const REAL_PICTURE_FLOOR = 1805;
+const REAL_PICTURE_FLOOR = 1871;
 
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {

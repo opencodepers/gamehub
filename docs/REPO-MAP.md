@@ -6,10 +6,10 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 2,709 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 3,006 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
-| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,823 cards use one. |
+| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 1,871 cards use one. |
 | Pipeline scratch files | `tools/ingest/out/` | `bulk-cache.json` (every repository the bulk pipeline has checked), `bulk-candidates.json`, `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
@@ -39,7 +39,7 @@ Harvest: find candidate games and write `out/candidates-*.json`.
 | `harvest-lists-extra.mjs` | Reads the curated lists the earlier passes did not open (awesome-open-source-games-list, awesome-jsgames, All-of-Awesome/awesome-games, awesome-browser-games). |
 | `harvest-extra.mjs` | Asks the GitHub search API new topics and phrases: idle, incremental, clicker, card, deck-building, board, dice, solitaire, mahjong, Godot/Phaser/Pixi/Three game topics and jam years. Writes `out/extra-rows.json`. |
 | `harvest-forges.mjs` | Tries Codeberg (answer: 429, search refused) and reads SourceHut's public project search; records the answer in `out/forge-report.json`. |
-| `merge-pool.mjs`, `merge-extra` | Put `out/pool-new.json`, `out/extra-rows.json`, `out/list-rows.json` and `out/forge-rows.json` into the cache as rows the gate judges like any other. |
+| `merge-pool.mjs`, `merge-extra`, `merge-js13k.mjs` | Put `out/pool-new.json`, `out/extra-rows.json`, `out/list-rows.json`, `out/forge-rows.json` and the js13kGames archive candidates (`out/candidates-js13k-archive.json`, years 2013 to 2025) into the cache as rows the gate judges like any other. |
 | `wordguard.mjs` | The word guard the gate and `add` share: refuses an engine demo, editor, template, tutorial, portfolio, blank canvas, tool, bot, shop front, or a port or copy of a commercial game. `bulk.mjs guard` sweeps old pool rows with it and writes `out/guard-sweep.json`. |
 | `deps.mjs` | Finds games by the engine or library named in a README, rather than by topic. |
 | `js13k.mjs` | Reads the `js13kGames` GitHub organisation and builds the jam play URLs. |

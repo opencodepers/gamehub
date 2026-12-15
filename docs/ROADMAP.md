@@ -3,6 +3,48 @@
 What the catalogue needs next, in the order that gives the most honest games for
 the least time.
 
+## The picture rules measured again (1.22.0)
+
+The 50-card target was missed in 1.21.0 because designed cards often do not
+change in the middle after a click. Two candidates were measured on the
+labelled sets before any rule change.
+
+| Rule | Right | Wrong | Accuracy |
+| --- | ---: | ---: | ---: |
+| Click, old: middle changes (0.002), 86 pages | 59 | 27 | 68.6% |
+| Click, wider: whole picture changes (0.007) | 60 | 26 | 69.8% |
+| Click, wider, threshold from other folds | 59 | 27 | 68.6% |
+| Click, old OR whole, threshold from other folds | 57 | 29 | 66.3% |
+| Click, largest of the four numbers, out of fold | 58 | 28 | 67.4% |
+| Click, logistic on four numbers, out of fold | 57 | 29 | 66.3% |
+| Frame, old score at 0.5, 261 pictures | 129 | 132 | 49.4% |
+| Frame, logistic on 324 features | 126 | 135 | 48.3% |
+| Frame, five nearest neighbours | 157 | 104 | 60.2% |
+| Frame, always saying the common label | 150 | 111 | 57.5% |
+
+A one-picture gain is not enough, and 5-NN beats the old frame score by 11
+points but always-menu by only 2.7. Both rules stay as they are.
+
+With the rules unchanged, one upgrade run read 170 pages in 35 minutes with the
+page-only hang rule, a fresh browser every 20 pages (8 fresh browsers), 4
+restarts and 27 hangs closed with the browser kept. 49 cards got a real
+picture, against an aim of 40. The queue still holds 459 designed cards that
+passed the gate and were not walked in this run.
+
+## Where the new games came from (1.22.0)
+
+| Batch | Found | Gated | Passed | Entries |
+| --- | ---: | ---: | ---: | ---: |
+| itch.io HTML5, 38-minute walk | 96 kept | 96 | 70 | 70 on the turn (210 itch entries with the earlier gated pool) |
+| GitHub extra topics, phrases and jam years | 2,101 rows | 1,323 | 33 | 20 |
+| js13kGames archive by year (`merge-js13k.mjs`) | 388 rows | 140 | 77 | 8 |
+| GitHub older gate-pass pool | — | — | — | 61 |
+
+300 entries joined and 5 dead links were removed: 2,709 to 3,005. By genre:
+Action +168, Idle +51, RPG +23, Simulation +15, Puzzle +15, Strategy +10,
+Platformer +7, Board & Cards +7. 57 non-games, fan games, demos, collections
+and clones were pruned with a reason and their cache rows closed.
+
 ## The word guard at the gate (1.21.0)
 
 One rule set (`tools/ingest/wordguard.mjs`) is the first check in the gate
