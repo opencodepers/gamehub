@@ -9,7 +9,7 @@ A catalogue of **2,453 free games that run in a browser** — 2,309 open source,
 
 **Download:** [the site as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.20.0-site.zip) for any static host, or [the catalogue data as a zip](https://github.com/opencodepers/gamehub/releases/latest/download/gamehub-v1.20.0-catalogue.zip) to reuse the games list. The [release notes](https://github.com/opencodepers/gamehub/releases/latest) say what changed.
 
-![The Discover page: 2,453 games, one tab](docs/screens/discover-1440.png)
+![The All games page: 2,453 games, one tab](docs/screens/discover-1440.png)
 
 ## What is in it
 
@@ -20,7 +20,7 @@ A catalogue of **2,453 free games that run in a browser** — 2,309 open source,
 
 ![A game page: play stage, facts, tags and similar games](docs/screens/game-page-1440.png)
 
-![The catalogue on a phone, 390 px wide](docs/screens/all-games-390.png)
+![The catalogue on a phone, 430 px wide](docs/screens/all-games-390.png)
 
 ## The catalogue in numbers
 
