@@ -6,10 +6,10 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 3,574 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 3,737 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
-| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 2,120 cards use one. |
+| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 2,722 cards use one. |
 | Pipeline scratch files | `tools/ingest/out/` | `bulk-cache.json` (every repository the bulk pipeline has checked), `bulk-candidates.json`, `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
@@ -80,6 +80,7 @@ Pictures: give a card a real shot.
 | Script | What it does |
 | --- | --- |
 | `capture.mjs` | Plans and runs the screenshot pass, then converts PNG to WebP and rejects blank frames. |
+| `rescue.mjs` | Second picture path for designed tiles the main pass keeps refusing: long wait with no click, one click centre, one click at the Play position, GitHub raw `index.html`, and the itch.io page screenshot gallery (marked as a page image); same frame checks and capture rules, with `out/rescue-progress.json`. |
 | `capture.inpage.cjs` | Browser runner the chat sandbox calls for the capture step. |
 | `capture2.inpage.cjs` | First-frame screenshots for verified candidates. |
 | `capture3.inpage.cjs` | Reaches the play field rather than the menu: waits for a canvas or frame to paint. |

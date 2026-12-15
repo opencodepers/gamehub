@@ -23,8 +23,9 @@ const LIVE = new Set(['ok', 'recaptured', 'placeholder', 'menu']);
 // 1.20.0 split adding from picturing: a game may go in with the designed tile
 // and the browser upgrades it later, so the cover count rises with the
 // catalogue. Real pictures never go back. 1,871 cards showed a real play field
-// at 1.22.0, 2,038 at 1.23.0 and 2,120 at 1.24.0; this floor only goes up.
-const REAL_PICTURE_FLOOR = 2120;
+// at 1.22.0, 2,038 at 1.23.0, 2,120 at 1.24.0 and 2,722 at 1.25.0; this floor
+// only goes up.
+const REAL_PICTURE_FLOOR = 2722;
 
 describe('screenshot decisions', () => {
   it('covers every game in the catalogue', () => {

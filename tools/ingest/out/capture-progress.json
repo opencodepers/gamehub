@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T14:28:17.452Z",
- "restarts": 583,
+ "updated": "2026-12-15T15:24:29.895Z",
+ "restarts": 598,
  "rows": {
   "Aveek-Saha/Chrome-dinosaur-game-clone": {
    "repo": "Aveek-Saha/Chrome-dinosaur-game-clone",
@@ -18369,6 +18369,430 @@
    "slug": "chaotic-pets",
    "shot": "shots/chaotic-pets.webp",
    "at": "2026-12-15T14:28:16.512Z"
+  },
+  "itch:inthelight.itch.io/yugioh-dotr-framework": {
+   "repo": "itch:inthelight.itch.io/yugioh-dotr-framework",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:49:27.164Z"
+  },
+  "itch:sierpinski-simon.itch.io/warrior-cats": {
+   "repo": "itch:sierpinski-simon.itch.io/warrior-cats",
+   "status": "keep",
+   "why": "best of 6 frames (score 11.07)",
+   "slug": "warrior-cats",
+   "shot": "shots/warrior-cats.webp",
+   "at": "2026-12-15T14:49:35.850Z"
+  },
+  "itch:vanoustudio.itch.io/waifucardcollector": {
+   "repo": "itch:vanoustudio.itch.io/waifucardcollector",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:49:49.629Z"
+  },
+  "seashapeland/voidfall": {
+   "repo": "seashapeland/voidfall",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:50:15.964Z"
+  },
+  "itch:shilfs19.itch.io/twoplayermahjong": {
+   "repo": "itch:shilfs19.itch.io/twoplayermahjong",
+   "status": "keep",
+   "why": "best of 6 frames (score 7.37)",
+   "slug": "twoplayermahjong",
+   "shot": "shots/twoplayermahjong.webp",
+   "at": "2026-12-15T14:50:50.346Z"
+  },
+  "upgrade2:this-place-is-ours": {
+   "repo": "upgrade2:this-place-is-ours",
+   "status": "keep",
+   "why": "best of 6 frames (score 10.71)",
+   "slug": "this-place-is-ours",
+   "shot": "shots/this-place-is-ours.webp",
+   "at": "2026-12-15T14:52:29.774Z"
+  },
+  "itch:neodisk.itch.io/tarot-idle": {
+   "repo": "itch:neodisk.itch.io/tarot-idle",
+   "status": "keep",
+   "why": "best of 6 frames (score 15.65)",
+   "slug": "tarot-idle",
+   "shot": "shots/tarot-idle.webp",
+   "at": "2026-12-15T14:53:34.778Z"
+  },
+  "itch:risingpixel.itch.io/street-reigns": {
+   "repo": "itch:risingpixel.itch.io/street-reigns",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:54:54.197Z"
+  },
+  "itch:pierre-vandermaesen.itch.io/stranded": {
+   "repo": "itch:pierre-vandermaesen.itch.io/stranded",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:55:34.274Z"
+  },
+  "itch:kloonigames.itch.io/solitairesweeper": {
+   "repo": "itch:kloonigames.itch.io/solitairesweeper",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:56:58.495Z"
+  },
+  "upgrade2:snakegame-using-js": {
+   "repo": "upgrade2:snakegame-using-js",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:57:49.795Z"
+  },
+  "upgrade2:snake-and-ladder": {
+   "repo": "upgrade2:snake-and-ladder",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:58:14.948Z"
+  },
+  "upgrade2:slsq": {
+   "repo": "upgrade2:slsq",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:58:37.165Z"
+  },
+  "upgrade2:small-things": {
+   "repo": "upgrade2:small-things",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:58:39.377Z"
+  },
+  "upgrade2:slots-and-sorcery": {
+   "repo": "upgrade2:slots-and-sorcery",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T14:59:02.184Z"
+  },
+  "upgrade:silent-meridian": {
+   "repo": "upgrade:silent-meridian",
+   "status": "reject",
+   "why": "page hung twice",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:01:22.416Z"
+  },
+  "upgrade2:shot-shell": {
+   "repo": "upgrade2:shot-shell",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:02:47.545Z"
+  },
+  "itch:aprikotgames.itch.io/shenzhen-io-solitaire-in-tic-80": {
+   "repo": "itch:aprikotgames.itch.io/shenzhen-io-solitaire-in-tic-80",
+   "status": "keep",
+   "why": "best of 6 frames (score 13.88)",
+   "slug": "shenzhen-io-solitaire-in-tic-80",
+   "shot": "shots/shenzhen-io-solitaire-in-tic-80.webp",
+   "at": "2026-12-15T15:04:05.394Z"
+  },
+  "upgrade2:sheep-wolf-clothes": {
+   "repo": "upgrade2:sheep-wolf-clothes",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:04:27.348Z"
+  },
+  "upgrade2:safari-tycoon": {
+   "repo": "upgrade2:safari-tycoon",
+   "status": "keep",
+   "why": "best of 6 frames (score 13.7)",
+   "slug": "safari-tycoon",
+   "shot": "shots/safari-tycoon.webp",
+   "at": "2026-12-15T15:05:45.269Z"
+  },
+  "upgrade2:rustshine": {
+   "repo": "upgrade2:rustshine",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:06:19.499Z"
+  },
+  "upgrade2:roster-lock": {
+   "repo": "upgrade2:roster-lock",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:06:49.561Z"
+  },
+  "upgrade2:rooftop-defense-idle-zombie-tower-defense": {
+   "repo": "upgrade2:rooftop-defense-idle-zombie-tower-defense",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:07:10.069Z"
+  },
+  "upgrade2:roller-riches": {
+   "repo": "upgrade2:roller-riches",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:07:12.881Z"
+  },
+  "itch:rascaldevworks.itch.io/roll-for-support": {
+   "repo": "itch:rascaldevworks.itch.io/roll-for-support",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:07:31.273Z"
+  },
+  "upgrade2:roberts": {
+   "repo": "upgrade2:roberts",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:07:52.485Z"
+  },
+  "itch:chaostheorygames.itch.io/rogue-vector": {
+   "repo": "itch:chaostheorygames.itch.io/rogue-vector",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:07:53.061Z"
+  },
+  "upgrade2:robbys-day-out": {
+   "repo": "upgrade2:robbys-day-out",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:08:13.837Z"
+  },
+  "upgrade2:rise-and-fall": {
+   "repo": "upgrade2:rise-and-fall",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:08:20.809Z"
+  },
+  "upgrade2:rift-manager": {
+   "repo": "upgrade2:rift-manager",
+   "status": "reject",
+   "why": "page title is not a game",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:08:34.414Z"
+  },
+  "upgrade2:riko": {
+   "repo": "upgrade2:riko",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:08:37.695Z"
+  },
+  "upgrade2:renpy-match3": {
+   "repo": "upgrade2:renpy-match3",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:09:15.236Z"
+  },
+  "upgrade2:rebound-jam-version": {
+   "repo": "upgrade2:rebound-jam-version",
+   "status": "keep",
+   "why": "best of 6 frames (score 14.07)",
+   "slug": "rebound-jam-version",
+   "shot": "shots/rebound-jam-version.webp",
+   "at": "2026-12-15T15:09:40.473Z"
+  },
+  "upgrade2:rabbit-game": {
+   "repo": "upgrade2:rabbit-game",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:10:29.529Z"
+  },
+  "upgrade2:probably-poker": {
+   "repo": "upgrade2:probably-poker",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:11:44.890Z"
+  },
+  "upgrade2:poultrymania": {
+   "repo": "upgrade2:poultrymania",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:11:54.205Z"
+  },
+  "upgrade2:potato-tactics": {
+   "repo": "upgrade2:potato-tactics",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:12:08.650Z"
+  },
+  "upgrade2:pop": {
+   "repo": "upgrade2:pop",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:12:19.292Z"
+  },
+  "upgrade2:plus-infinity": {
+   "repo": "upgrade2:plus-infinity",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:12:26.972Z"
+  },
+  "upgrade2:pixel-me-in": {
+   "repo": "upgrade2:pixel-me-in",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:12:37.548Z"
+  },
+  "upgrade2:pine-creek": {
+   "repo": "upgrade2:pine-creek",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:12:49.752Z"
+  },
+  "itch:riruriroo.itch.io/paewang": {
+   "repo": "itch:riruriroo.itch.io/paewang",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:15:13.019Z"
+  },
+  "upgrade:otherworlds": {
+   "repo": "upgrade:otherworlds",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:15:32.452Z"
+  },
+  "itch:flatworld.itch.io/onirica": {
+   "repo": "itch:flatworld.itch.io/onirica",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:16:08.928Z"
+  },
+  "itch:armaisdiaz.itch.io/orbitrivals": {
+   "repo": "itch:armaisdiaz.itch.io/orbitrivals",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:16:10.659Z"
+  },
+  "itch:tatsu-san.itch.io/nico-robin-clicker": {
+   "repo": "itch:tatsu-san.itch.io/nico-robin-clicker",
+   "status": "keep",
+   "why": "best of 6 frames (score 7.74)",
+   "slug": "nico-robin-clicker",
+   "shot": "shots/nico-robin-clicker.webp",
+   "at": "2026-12-15T15:17:24.016Z"
+  },
+  "upgrade2:narinig-mo-ba": {
+   "repo": "upgrade2:narinig-mo-ba",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:18:49.080Z"
+  },
+  "upgrade:mossism": {
+   "repo": "upgrade:mossism",
+   "status": "reject",
+   "why": "the picture never moved (title or menu only)",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:19:04.912Z"
+  },
+  "upgrade2:mona-maze": {
+   "repo": "upgrade2:mona-maze",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:19:07.866Z"
+  },
+  "itch:ninjaslave.itch.io/mojang-on-wings": {
+   "repo": "itch:ninjaslave.itch.io/mojang-on-wings",
+   "status": "reject",
+   "why": "the middle did not change after a click",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:19:29.056Z"
+  },
+  "itch:cookiecrayon.itch.io/mingle": {
+   "repo": "itch:cookiecrayon.itch.io/mingle",
+   "status": "keep",
+   "why": "best of 6 frames (score 14.79)",
+   "slug": "mingle",
+   "shot": "shots/mingle.webp",
+   "at": "2026-12-15T15:20:36.895Z"
+  },
+  "upgrade2:mflll": {
+   "repo": "upgrade2:mflll",
+   "status": "reject",
+   "why": "every frame is blank",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:21:45.769Z"
+  },
+  "upgrade2:marble-machine": {
+   "repo": "upgrade2:marble-machine",
+   "status": "reject",
+   "why": "no canvas on the page",
+   "slug": null,
+   "shot": null,
+   "at": "2026-12-15T15:23:57.351Z"
   }
  }
 }

@@ -5,6 +5,94 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.25.0] - 2026-12-15
+
+**163 new entries took the catalogue to 3,737, and 602 designed cards got a
+real picture. The gate and the picture rules did not change.** Live at
+<https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.25.0-site.zip` and `gamehub-v1.25.0-catalogue.zip`.
+
+### Added
+
+- **163 new entries: 3,574 to 3,737 games (+163, against an aim of +150).**
+  By genre: **Board & Cards +152, Idle +9, Strategy +2.**
+  Idle now 369, Board & Cards 422, Simulation 236, Strategy 213.
+  - **itch.io shelf walks, 163 entries.** `harvest-itch.mjs` walked the same
+    Board & Cards, Simulation and Strategy tag lists with `--only`, one
+    request every 12 seconds, in three windows. `bulk.mjs import` added 217
+    new rows in total (71, 59 and 87); the same gate checked them and
+    `bulk.mjs add` wrote the entries. The third window's `add` also took rows
+    that had passed the gate in an earlier window.
+
+| Batch | Found | Gated | Passed | Entries |
+| --- | ---: | ---: | ---: | ---: |
+| itch.io shelf walk, window 1 | 71 new rows | 71 | 55 | 53 |
+| itch.io shelf walk, window 2 | 59 new rows | 59 | 48 | 46 |
+| itch.io shelf walk, window 3 | 87 new rows | 87 | 55 new | 64 |
+
+### Picture pass: 602 upgrades, 1,015 designed tiles left
+
+**602 cards got a real picture (aim 400).** Real pictures 2,120 to 2,722.
+Designed tiles 1,454 to 1,015 (358 menu, 657 placeholder): down 439 while 163
+new entries entered with their designed tile. The designed tile count is under
+the 1,100 aim.
+
+The rules did not change: middle click rule (0.002), frame rule, page-only
+hang rule (40 s page cap, browser kept), fresh browser every 20 pages,
+35-minute clean stop. At most four browser pages ran at once across all
+processes.
+
+**Queue pass: 17 upgrades.** The 753-row queue was resumed from
+`tools/ingest/out/capture-progress.json` and not rebuilt. Two shards (each 2
+pages) read about 300 pages. **461 queued rows are left** (142 original, 147
+first-pass `upgrade:`, 172 second-pass `upgrade2:`; 449 unique cards),
+resumable from the same progress file. The user-facing name for this queue is
+the 736-row queue; 753 rows were pending at the start of this pass.
+
+**Second path for designed tiles with no good queue row: 585 upgrades.**
+`tools/ingest/rescue.mjs` tried a different method per site, with the same
+frame checks (shows the game, not a menu, logo or loading screen):
+
+| Method | What it does | Attempts | Cards won |
+| --- | --- | ---: | ---: |
+| `wait` | Direct play URL (itch frame build where known), no click, frames at 8, 12, 16 and 20 s, best frame by the existing frame score | 391 | 63 |
+| `click-centre` | One click in the middle, frames at 3, 8 and 15 s; the middle must change after the click | 79 | 3 |
+| `click-play` | One click at the Play/Start position (or lower centre), frames at 3, 8 and 15 s | 57 | 3 |
+| `raw` | GitHub-hosted games: the raw page path (`index.html`) or Pages index, same wait checks | 13 | 1 |
+| `gallery` | itch.io cards whose live capture kept failing: the game page's own screenshot gallery, first image that shows the play field, downscaled to 880 by 495 | 724 | 515 |
+
+17 queue upgrades plus 585 second-path upgrades give the 602. **The method
+that worked best was the itch.io page gallery: 515 cards.** It is used only
+where live capture keeps failing; its screens are marked `page image, itch
+page gallery, <genre>` with `source: itch-page-screenshot` so they are known
+as page images, not live captures. Every kept gallery picture was viewed on
+contact sheets: **144 candidate images on 127 cards were rejected** (menu,
+logo, title card or banner), the card was reverted and the gallery tried the
+next image.
+
+### Link check result
+
+`npm run check:links`: **3,737 checked, 3,632 live to curl, 105 not answered
+by curl (mostly itch.io: status 0 or timeout).** The 105 were opened again one
+at a time in a real browser with the retry logic kept (GET retry, slower
+second try). **104 loaded with 200 and a play field**, so they are live.
+**1 could not be confirmed**: `gh-space-shooter` crashes the headless browser
+on load (also unconfirmed in 1.24.0). **No confirmed dead link; nothing
+removed.** Of the 163 new entries, 78 were in the curl-failed list and all 78
+loaded 200 in the browser; the rest answered curl. `data/links.json` records
+3,737 total, 3,737 live, 0 dead, with `gh-space-shooter` listed as
+unconfirmed; details are in `tools/check/out/links-report.json`.
+
+### Changed
+
+- `tools/ingest/rescue.mjs`: second picture path with `wait`, `click-centre`,
+  `click-play`, `raw` and `gallery`; `--slice`, `--site`, `--minutes`,
+  `--workers`, `--relaxed`, `--retryNoGallery`, `--retryWeak`; `merge` writes
+  `tools/ingest/out/rescue-progress.json`. Documented in
+  `tools/ingest/README.md` and `docs/REPO-MAP.md`.
+- README, ROADMAP, REPO-MAP, CREDITS, the test floors (3,700 games, 2,722
+  real pictures) and the progress files updated.
+
 ## [1.24.0] - 2026-12-15
 
 **168 new entries took the catalogue to 3,574, and 83 designed cards got a

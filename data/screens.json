@@ -991,8 +991,9 @@
   },
   {
     "slug": "aerofoil",
-    "status": "placeholder",
-    "reason": "same title screen after start attempts"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "age-of-ai",
@@ -1311,8 +1312,9 @@
   },
   {
     "slug": "dude-sidescroll",
-    "status": "menu",
-    "reason": "same title screen after start attempts"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, platformer",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dungeon-something",
@@ -1856,8 +1858,9 @@
   },
   {
     "slug": "project-ascent",
-    "status": "menu",
-    "reason": "same title screen after start attempts"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, platformer",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "project4d",
@@ -2156,8 +2159,9 @@
   },
   {
     "slug": "traveler-of-the-light",
-    "status": "menu",
-    "reason": "dark scene with menu"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, platformer",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tretas-navais",
@@ -2182,7 +2186,7 @@
   {
     "slug": "try-harder",
     "status": "placeholder",
-    "reason": "same title screen after start attempts"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "ts-phaser-game-jumper",
@@ -3076,8 +3080,9 @@
   },
   {
     "slug": "404kph",
-    "status": "menu",
-    "reason": "still an empty canvas after start attempts"
+    "status": "recaptured",
+    "reason": "photo pass, action (one click, centre)",
+    "source": "rescue-click-centre"
   },
   {
     "slug": "afterlife",
@@ -3191,8 +3196,9 @@
   },
   {
     "slug": "coding-golf-broken-links",
-    "status": "menu",
-    "reason": "title screen with prompt"
+    "status": "recaptured",
+    "reason": "photo pass, puzzle (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "comeback",
@@ -3731,8 +3737,9 @@
   },
   {
     "slug": "hayan-mara",
-    "status": "menu",
-    "reason": "429 error page"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "javascript-roulette",
@@ -3976,8 +3983,9 @@
   },
   {
     "slug": "book-of-death",
-    "status": "menu",
-    "reason": "same title screen after start attempts"
+    "status": "recaptured",
+    "reason": "photo pass, action (one click, play position)",
+    "source": "rescue-click-play"
   },
   {
     "slug": "please-play-again",
@@ -4181,8 +4189,9 @@
   },
   {
     "slug": "a-box-invaders",
-    "status": "placeholder",
-    "reason": "still an empty canvas after start attempts"
+    "status": "recaptured",
+    "reason": "photo pass, action (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "right",
@@ -4491,8 +4500,9 @@
   },
   {
     "slug": "beyonder",
-    "status": "placeholder",
-    "reason": "still an empty canvas after start attempts"
+    "status": "recaptured",
+    "reason": "photo pass, action (one click, centre)",
+    "source": "rescue-click-centre"
   },
   {
     "slug": "endless-death",
@@ -4702,7 +4712,7 @@
   {
     "slug": "deliwar",
     "status": "placeholder",
-    "reason": "same title screen after start attempts"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "marvinc",
@@ -4751,8 +4761,9 @@
   },
   {
     "slug": "godot-wild-jam-29",
-    "status": "placeholder",
-    "reason": "same title screen after start attempts"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "timer-madness",
@@ -5006,8 +5017,9 @@
   },
   {
     "slug": "assault-on-city-13",
-    "status": "placeholder",
-    "reason": "same title screen after start attempts"
+    "status": "recaptured",
+    "reason": "photo pass, strategy (one click, play position)",
+    "source": "rescue-click-play"
   },
   {
     "slug": "cat-mouse-hunt",
@@ -5742,7 +5754,7 @@
   {
     "slug": "toadallyawesome",
     "status": "placeholder",
-    "reason": "same title screen after start attempts"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "citadel-game",
@@ -5911,8 +5923,9 @@
   },
   {
     "slug": "super-is-hot",
-    "status": "placeholder",
-    "reason": "same title screen after start attempts"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "atasteoftheirownmedicine-gameoff2022",
@@ -5932,7 +5945,7 @@
   {
     "slug": "beans-of-power",
     "status": "placeholder",
-    "reason": "loading wasm bar"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "moon-dragoon",
@@ -6661,8 +6674,9 @@
   },
   {
     "slug": "game-off-2017",
-    "status": "menu",
-    "reason": "itch landing page"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ctfbourgpalette",
@@ -7061,8 +7075,9 @@
   },
   {
     "slug": "navigate-me",
-    "status": "menu",
-    "reason": "429 error page"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "jimao",
@@ -8916,8 +8931,9 @@
   },
   {
     "slug": "ball-and-wall",
-    "status": "menu",
-    "reason": "still an empty canvas after start attempts"
+    "status": "recaptured",
+    "reason": "photo pass, action (raw index.html page)",
+    "source": "rescue-raw"
   },
   {
     "slug": "beatrix",
@@ -12761,33 +12777,39 @@
   },
   {
     "slug": "faire-lamoure-aux-plantes",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hardware-constructor",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "militaryincrementalcomplex",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "one-more-legion",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "please-dont-scrap-me",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "powder-and-profit",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-game-dev-tree",
@@ -12796,13 +12818,15 @@
   },
   {
     "slug": "victorian-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "angrymountaingods",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bloodzap-lite",
@@ -12816,13 +12840,15 @@
   },
   {
     "slug": "dice-of-destiny",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dice-of-los-suenos",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "flight-deck",
@@ -12831,8 +12857,9 @@
   },
   {
     "slug": "fog-of-tiles",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "free-shipping-inc",
@@ -12851,13 +12878,15 @@
   },
   {
     "slug": "minijam",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "protect-the-wall",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "quick-kingdoms",
@@ -12877,7 +12906,7 @@
   {
     "slug": "absolute-war-1936",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "apeirozoic",
@@ -12891,8 +12920,9 @@
   },
   {
     "slug": "capo",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cards-of-the-bog",
@@ -12901,13 +12931,15 @@
   },
   {
     "slug": "chibilization",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cornet-defence",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "doodle-destroy",
@@ -12916,13 +12948,15 @@
   },
   {
     "slug": "fronts-redrawn",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "genjiro-samurai-defense",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "golden-goal",
@@ -12931,18 +12965,20 @@
   },
   {
     "slug": "mare-keeper",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, strategy"
   },
   {
     "slug": "modernfrontlines",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "nation-builder",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "northburg",
@@ -12951,13 +12987,15 @@
   },
   {
     "slug": "ociraml",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ostrom",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "out-of-signal",
@@ -12971,18 +13009,21 @@
   },
   {
     "slug": "pcb-defense",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "pico-nations",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, strategy (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "poker-face",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "portalethium",
@@ -12991,18 +13032,21 @@
   },
   {
     "slug": "potato-tactics",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "red-skull-reef",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rush-tower",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "school-fight",
@@ -13016,18 +13060,21 @@
   },
   {
     "slug": "sh4de",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "shot-shell",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "singularity-machine-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "slotforge-tower-defense",
@@ -13036,8 +13083,9 @@
   },
   {
     "slug": "slots-and-sorcery",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "space-order-mine",
@@ -13046,8 +13094,9 @@
   },
   {
     "slug": "stet",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "team-building",
@@ -13056,18 +13105,20 @@
   },
   {
     "slug": "the-great-war-1914-1918",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tombstone-tactics",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "war-room",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "kul-ve-kivilcim",
@@ -13396,18 +13447,21 @@
   },
   {
     "slug": "cleanse-the-moon",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "super-auto-pets",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mergeciv",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rooftop-defense-idle-zombie-tower-defense",
@@ -13426,8 +13480,9 @@
   },
   {
     "slug": "caravan-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "civimax",
@@ -13441,53 +13496,63 @@
   },
   {
     "slug": "godsbane",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hoard-sweeper",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "idlewizard",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "loop-for-a-while",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "pictomancer",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "plinko-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "quackyard",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "slice-to-meet-you",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "super-auto-incremental",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tenebrarium",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tiny-idle-creatures",
@@ -13496,13 +13561,15 @@
   },
   {
     "slug": "yokaiidle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "zone-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cubelight",
@@ -13516,13 +13583,15 @@
   },
   {
     "slug": "shouldibuyit",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "wu-wei",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "symbiants",
@@ -13536,8 +13605,9 @@
   },
   {
     "slug": "a-tiny-world",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dice-warfare",
@@ -13546,18 +13616,20 @@
   },
   {
     "slug": "fractured-front",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "gravebell",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "metamorph-overlord",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "reflector",
@@ -13566,28 +13638,32 @@
   },
   {
     "slug": "rift-manager",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "roster-lock",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sector-29-last-light",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "serious-business",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "this-place-is-ours",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, strategy"
   },
   {
     "slug": "autopeli",
@@ -13601,13 +13677,15 @@
   },
   {
     "slug": "marble-race-creator",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "narinig-mo-ba",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "nightclub-showdown",
@@ -13616,28 +13694,33 @@
   },
   {
     "slug": "noble",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "stacks-jungle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "test-fire",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "candy-box-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "drone-workshop",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ent",
@@ -13646,8 +13729,9 @@
   },
   {
     "slug": "evercraft-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "exponential-locomotion",
@@ -13966,8 +14050,9 @@
   },
   {
     "slug": "4o4",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, puzzle (one click, centre)",
+    "source": "rescue-click-centre"
   },
   {
     "slug": "rino-finding-love",
@@ -13981,8 +14066,9 @@
   },
   {
     "slug": "black-resin",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, platformer (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "20-days-gmtk",
@@ -14006,23 +14092,27 @@
   },
   {
     "slug": "architect-of-souls",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ash-and-rime",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "assigned-fighter-at-birth",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "auto-factory",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ballad-of-the-bard",
@@ -14031,8 +14121,9 @@
   },
   {
     "slug": "bannertide",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "battle-of-windows",
@@ -14046,13 +14137,14 @@
   },
   {
     "slug": "blessed-be-the-chamber",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bold-line",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "broadside",
@@ -14071,8 +14163,9 @@
   },
   {
     "slug": "colonel",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "conquests",
@@ -14081,13 +14174,14 @@
   },
   {
     "slug": "cosmo-cargo",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "devour-the-flesh",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "dungeonslots",
@@ -14096,38 +14190,45 @@
   },
   {
     "slug": "electro-mech",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "embercourt-dynasty",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "emperus",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "follow-me",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "frostlit",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "fumo-td",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "god",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "green-crust",
@@ -14136,8 +14237,9 @@
   },
   {
     "slug": "grimhorde",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "heaven-invaders",
@@ -14146,8 +14248,9 @@
   },
   {
     "slug": "hellscaper",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, puzzle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hibernia",
@@ -14161,8 +14264,9 @@
   },
   {
     "slug": "kazmir-liberation",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "king-for-a-knight",
@@ -14171,18 +14275,21 @@
   },
   {
     "slug": "kingdomos",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "lavatro",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, rpg",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "money-wheel",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "monster-master",
@@ -14191,8 +14298,9 @@
   },
   {
     "slug": "mysterious-island-castaways",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "neuro-sama-tutel-rancher",
@@ -14216,18 +14324,21 @@
   },
   {
     "slug": "purple-carrot-eater",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rise-and-fall",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rogue-vector",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, rpg",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rolling-for-royalty",
@@ -14236,28 +14347,33 @@
   },
   {
     "slug": "rome-105-bc",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rot",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rune-factory",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, puzzle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sadminnight",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sixty-hertz",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "social-rebellion",
@@ -14266,23 +14382,27 @@
   },
   {
     "slug": "solar-oasis",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "space-scrap-ld42",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "spooky-pics",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "stranded",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "super-rarity-orbs",
@@ -14291,8 +14411,9 @@
   },
   {
     "slug": "swarm-the-throne",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-healer-saga",
@@ -14301,13 +14422,15 @@
   },
   {
     "slug": "there-can-be-only-one",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "townfolks",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, rpg",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "trappypixel",
@@ -14316,13 +14439,15 @@
   },
   {
     "slug": "ultratap",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "unnamed-fantasy-waiting-game",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "vapormancer",
@@ -14346,8 +14471,9 @@
   },
   {
     "slug": "as-you-wish",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "blackout",
@@ -14356,13 +14482,15 @@
   },
   {
     "slug": "bonnies-bakery",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "costae",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, action (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "curse-of-the-lich-king",
@@ -14371,33 +14499,37 @@
   },
   {
     "slug": "date-senbei",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, action (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "deluge-sermon-for-the-dead",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dont-rock-the-boat",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "eat-not-want-not",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "empty",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, puzzle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "finns-fin-tastic-adventure",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "frog-corral",
@@ -14416,8 +14548,9 @@
   },
   {
     "slug": "grovebound",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, rpg",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "heir-to-the-stars-the-path-of-time",
@@ -14426,18 +14559,21 @@
   },
   {
     "slug": "i-want-to-wear-your-wool",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, rpg (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "job-hunting-9000",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "keep-dreaming",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "last-train-home",
@@ -14452,17 +14588,18 @@
   {
     "slug": "maidenly-feast",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "mingle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, action"
   },
   {
     "slug": "mollys-marvelous-photos",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "obey-me-the-rewrite",
@@ -14486,18 +14623,20 @@
   },
   {
     "slug": "sheep-wolf-clothes",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "skaian-survey",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "slsq",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "still-standing",
@@ -14506,18 +14645,20 @@
   },
   {
     "slug": "sweet-valentine-chocolatier",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-body-monstrous",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-midnight-bakery",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "vacant",
@@ -14526,13 +14667,15 @@
   },
   {
     "slug": "where-theres-a-will",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "wrestle-jump-2",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cat-hero-adventure",
@@ -14546,8 +14689,9 @@
   },
   {
     "slug": "recycler",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tear-it-down",
@@ -14561,8 +14705,9 @@
   },
   {
     "slug": "tiny-genesis",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "thewronguniverse",
@@ -14576,8 +14721,9 @@
   },
   {
     "slug": "back",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, action (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "js13k-404-file-not-found",
@@ -14621,8 +14767,8 @@
   },
   {
     "slug": "safari-tycoon",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle"
   },
   {
     "slug": "gilded-floor",
@@ -14686,13 +14832,15 @@
   },
   {
     "slug": "ai-data-center-tycoon",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "atomic-test-incremental",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "clicky-cursors",
@@ -14711,23 +14859,27 @@
   },
   {
     "slug": "daoscape",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "datacenter-tycoon",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ddm",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "delvers",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "die-to-rise-idle",
@@ -14746,13 +14898,15 @@
   },
   {
     "slug": "fish-eat-fish",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "healtd-incremental",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "heartclicker",
@@ -14766,53 +14920,63 @@
   },
   {
     "slug": "idle-hamlet",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "idle-sands",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "idlegambler",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "idlerpg",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "incremental-carnis",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "infinite-monkeys-simulation",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ink-and-brine",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "look-i-made-a-thing",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "numberblocks-sandbox",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "onepixel",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "oscillight",
@@ -14821,33 +14985,38 @@
   },
   {
     "slug": "rewind-loop",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "roachonomics",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "roadsite-adventurer-pub",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "roller-riches",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "rustshine",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "scrapyard-robot-mobile",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "slimy-clicker",
@@ -14856,8 +15025,9 @@
   },
   {
     "slug": "slop-watch",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sortsys",
@@ -14871,8 +15041,9 @@
   },
   {
     "slug": "the-reincarnation-system",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "treasure-crabs",
@@ -14886,8 +15057,9 @@
   },
   {
     "slug": "underworld-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "wenya-xiuxian-idle-cultivation-clicker",
@@ -14901,18 +15073,21 @@
   },
   {
     "slug": "burrowlings",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "but-you-seem-fine",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "confidential-killings",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "drillbit-depths",
@@ -14921,13 +15096,15 @@
   },
   {
     "slug": "elevator-goes-up",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "finding-needle-in-the-stack",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "get-rich-quick",
@@ -14936,8 +15113,9 @@
   },
   {
     "slug": "in-the-dark-2",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, puzzle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "increlight",
@@ -14946,18 +15124,20 @@
   },
   {
     "slug": "ld59",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "masterpiece-puzzle-my-museum",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, puzzle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mflll",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "mycelium-runner",
@@ -14966,13 +15146,15 @@
   },
   {
     "slug": "pine-creek",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, rpg",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "progress-station",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "purrfect-disaster",
@@ -14981,8 +15163,8 @@
   },
   {
     "slug": "rebound-jam-version",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, rpg"
   },
   {
     "slug": "robo-brick",
@@ -15011,18 +15193,21 @@
   },
   {
     "slug": "stockroom",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sweepcremental",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "third-shift",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "alley-cat",
@@ -15116,23 +15301,27 @@
   },
   {
     "slug": "lunaculture",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "1256-sim",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "archivist",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bodybuilder-sim-tycoon",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bomb-the-quarry",
@@ -15151,8 +15340,9 @@
   },
   {
     "slug": "crack-some-eggs",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "evil-incremental",
@@ -15161,8 +15351,9 @@
   },
   {
     "slug": "feed-the-vessel",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "green-new-deal-simulator",
@@ -15171,8 +15362,9 @@
   },
   {
     "slug": "harvest-the-field",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "inflation-stress-reduction",
@@ -15182,27 +15374,31 @@
   {
     "slug": "kittys-clawset",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "layoff-tycoon",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mission-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "one-grave-to-fill",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ottos-basketball-game",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "quantum-dodge",
@@ -15211,23 +15407,27 @@
   },
   {
     "slug": "sisyphus-incremental",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "station-master",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-deconsecration-initiative",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "workbench-tycoon",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ludum-dare-52",
@@ -15236,18 +15436,21 @@
   },
   {
     "slug": "ld51",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "this-metal-heart-still-beats",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ld51-bugzapper",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sisyphusloop",
@@ -15261,8 +15464,9 @@
   },
   {
     "slug": "ludum-dare-50",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ld-50-delay-the-inevitable",
@@ -15271,28 +15475,33 @@
   },
   {
     "slug": "ld50-snowman",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ld50",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "unstable-block-stacker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "powersupply",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ld49",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "who-let-the-cows-out",
@@ -15311,13 +15520,14 @@
   },
   {
     "slug": "ldjam-47",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sir-runalot",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "ludum-dare-46",
@@ -15346,8 +15556,9 @@
   },
   {
     "slug": "invertebrae",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, puzzle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "24-hours",
@@ -15367,17 +15578,17 @@
   {
     "slug": "ludumdare43",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "ld42-bitjester",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "ludumdare42",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "roberts",
@@ -15386,13 +15597,15 @@
   },
   {
     "slug": "winnitronlauncher",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "fight-for-the-mike",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "animal-crackers",
@@ -15426,13 +15639,15 @@
   },
   {
     "slug": "eighth-heaven",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "endless-scroll",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "feed-axel",
@@ -15442,12 +15657,13 @@
   {
     "slug": "flirting",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "fourearedfox",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "from-soldier-to-general",
@@ -15456,38 +15672,45 @@
   },
   {
     "slug": "homicidy",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "i-had-another-dream-about-you-last-night",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "is-it-that-deep-bro",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "love-take-back",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, rpg",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mahou-shoujo-santa-claus",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "my-micro-room",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "my-vampire-boyfriend-smokes-lucky-strikes",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "nightblood",
@@ -15496,8 +15719,9 @@
   },
   {
     "slug": "nurse-boy-0",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "on-the-road",
@@ -15512,12 +15736,13 @@
   {
     "slug": "picodriller",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "princess-protocol",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "project-madison",
@@ -15526,8 +15751,9 @@
   },
   {
     "slug": "robbys-day-out",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "scale-the-depths",
@@ -15536,13 +15762,15 @@
   },
   {
     "slug": "sonata-of-fire",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tennagame",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "trust-me-i-got-this",
@@ -15556,28 +15784,33 @@
   },
   {
     "slug": "what-girls-do-in-the-dark",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "witherspring-wilds",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "godot-open-rts",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "zoc",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "end-of-eden",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "gmtk2023",
@@ -15586,33 +15819,39 @@
   },
   {
     "slug": "bevy-jam-simulator",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "echoes-of-the-shattering",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "torah-timeline",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "indie-games-website-simulator",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, simulation",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hackjack",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bubble-brawl",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "neo-repair-kawaiitech",
@@ -15622,12 +15861,13 @@
   {
     "slug": "mugen-studio",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "mossism",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hello-platformer-demo",
@@ -15636,13 +15876,15 @@
   },
   {
     "slug": "ba-lancer-gamedev-js-jam-2025",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "apple-crisis",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "colorful-rain",
@@ -15651,8 +15893,9 @@
   },
   {
     "slug": "wetpaper",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ggj2025-bubbletrubble",
@@ -15661,8 +15904,9 @@
   },
   {
     "slug": "combie-zombie",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "game-off-2024",
@@ -15676,13 +15920,15 @@
   },
   {
     "slug": "komiksgj2025",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "pokelock",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "space-deflation",
@@ -15696,23 +15942,26 @@
   },
   {
     "slug": "gmtk2023-duckdodge",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ancient-secrets",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "gameoff2024roguelab",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "scrap-signal",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "interrogation",
@@ -15721,28 +15970,33 @@
   },
   {
     "slug": "chaos-shift",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "packing-sim",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "oeom-sgj-2025",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "playing-with-yourself",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "gamejam-rvdh-2025-canuts",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mgg12-submission",
@@ -15751,13 +16005,15 @@
   },
   {
     "slug": "avoid-the-void",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "spritestack2d",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dn-famitracker",
@@ -15766,8 +16022,9 @@
   },
   {
     "slug": "ld60",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ld58",
@@ -15776,43 +16033,50 @@
   },
   {
     "slug": "ashveil",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, rpg",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ldjam58-collector",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "deepseak",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "fishing-game",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "small-things",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bnuuy",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "ld-56",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "vox-regis",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "summoning",
@@ -15827,7 +16091,7 @@
   {
     "slug": "blood-of-the-altar",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "ld54",
@@ -15846,8 +16110,9 @@
   },
   {
     "slug": "aetheria",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "allele-dh",
@@ -15856,8 +16121,9 @@
   },
   {
     "slug": "ante-mortem",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "babataire-ex",
@@ -15866,18 +16132,19 @@
   },
   {
     "slug": "bamboo-mahjong",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "basketball-battler-1947",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "battle-mahjong",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "bdw",
@@ -15886,13 +16153,15 @@
   },
   {
     "slug": "biscuits-bills",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "blitz-mahjong",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "boxing-card-game",
@@ -15901,8 +16170,9 @@
   },
   {
     "slug": "breathless-crown",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bug-deckbuilder",
@@ -15911,8 +16181,9 @@
   },
   {
     "slug": "cacasburg",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cardening",
@@ -15921,13 +16192,14 @@
   },
   {
     "slug": "catfish-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "celestial-particles",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "changan-ward",
@@ -15946,8 +16218,9 @@
   },
   {
     "slug": "checkmight",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cinderoath-idle-rpg",
@@ -15956,8 +16229,9 @@
   },
   {
     "slug": "civ-hero",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "covenantoftiles",
@@ -15986,8 +16260,9 @@
   },
   {
     "slug": "dragons-mahjong",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dread-chess",
@@ -16001,8 +16276,9 @@
   },
   {
     "slug": "drunk-gobblin-bar-fight",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "edens-gate-idle",
@@ -16011,28 +16287,32 @@
   },
   {
     "slug": "excremental-game-legassy",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "faster-than-light-snail",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "fatecaller",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "feed-the-hole",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "gaiadon-eternal-quest",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "gembot",
@@ -16046,33 +16326,39 @@
   },
   {
     "slug": "grounds-for-rent-jam",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hearthlight-hollow",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "high-stakes-idle-blackjack",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hk-mahjong-master",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "holy-craps",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "honzo-hozaiden",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hue",
@@ -16091,28 +16377,33 @@
   },
   {
     "slug": "index-it",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "jesters-vesper",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "kehidupan-wni",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "large-scale-battles",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "lights-cards-action",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "loop-it-good",
@@ -16121,8 +16412,9 @@
   },
   {
     "slug": "maddi",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "magic-sevens",
@@ -16131,38 +16423,45 @@
   },
   {
     "slug": "mahjong-connect",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mahjong-hangout",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mahjong-legend-solitaire",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mankind-must-bleed",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "midwest-goodbye",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mini-kingdom",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mise-en-place",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mmcbti",
@@ -16171,8 +16470,9 @@
   },
   {
     "slug": "mold-rush",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "moon-garden",
@@ -16181,13 +16481,15 @@
   },
   {
     "slug": "moongarden",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mu-valley-of-the-unasked",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "nekodamashi",
@@ -16196,23 +16498,27 @@
   },
   {
     "slug": "nono",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "not-your-pawn",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "oops-wrong-button",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "order-automatica",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "paper-press-factory",
@@ -16222,12 +16528,13 @@
   {
     "slug": "pawnbarian-classic",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "pin-up-solitaire-a-retro-card-game-experience",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "poker-man",
@@ -16236,18 +16543,20 @@
   },
   {
     "slug": "poofle-mutation-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "probably-poker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "procrastinaire",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "pushjong",
@@ -16256,8 +16565,9 @@
   },
   {
     "slug": "resettle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "river-tiles",
@@ -16266,8 +16576,9 @@
   },
   {
     "slug": "roll-for-support",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "roundabout-roguelike-rythm-trading-bard-game",
@@ -16276,28 +16587,33 @@
   },
   {
     "slug": "scissors-solitude",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "shroomspire",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "slime-harvest",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "solitaire",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "solitaire-3d",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "solitairota",
@@ -16306,18 +16622,21 @@
   },
   {
     "slug": "spellbound",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "spirit-reaper",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "stacked-deck",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sunfloweron",
@@ -16331,13 +16650,14 @@
   },
   {
     "slug": "terrapy",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "texas-holdem-poker",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "the-duke",
@@ -16346,28 +16666,31 @@
   },
   {
     "slug": "the-promotion",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-sould-collector-idle-game",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-things-we-deal-with",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "too-many-pigeons",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle"
   },
   {
     "slug": "tourism-tycoon",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "turtle-mahjong",
@@ -16376,8 +16699,9 @@
   },
   {
     "slug": "ur",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "village-defence",
@@ -16397,7 +16721,7 @@
   {
     "slug": "wordpile",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "egg-related-videogame",
@@ -16406,8 +16730,9 @@
   },
   {
     "slug": "exponential-typing",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "greed-knights",
@@ -16426,23 +16751,27 @@
   },
   {
     "slug": "masks-all-the-way-down",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "my-uncle-says-i-can-make-1000000-on-the-internet",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "one-more-siege",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "riko",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, puzzle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rising-wind-island",
@@ -16451,13 +16780,15 @@
   },
   {
     "slug": "samurai-garden",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "snowed-in",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tower-merge",
@@ -16466,8 +16797,9 @@
   },
   {
     "slug": "wash-em-all",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, action",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "abyss-girl",
@@ -16481,8 +16813,9 @@
   },
   {
     "slug": "all-in-mom",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "apple-clicker",
@@ -16496,8 +16829,9 @@
   },
   {
     "slug": "bee-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "builder",
@@ -16527,7 +16861,7 @@
   {
     "slug": "click-lolly",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "clicker-followers",
@@ -16536,8 +16870,9 @@
   },
   {
     "slug": "clicker-prophecy",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "clickthebutton",
@@ -16561,18 +16896,21 @@
   },
   {
     "slug": "cryptominer",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "demonidle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dog-walking-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dont-spill-out",
@@ -16581,13 +16919,15 @@
   },
   {
     "slug": "dopagaki-treasure99",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ewghscaiwtpofsatoowc-save-the-world",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "form-shift",
@@ -16601,18 +16941,21 @@
   },
   {
     "slug": "ghibli-koi-pond",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "good-dog",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "httpsstickman-clicker-under-constructionnetlifya",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hummus-clicker",
@@ -16621,8 +16964,9 @@
   },
   {
     "slug": "idle-farm",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "idle-hacker",
@@ -16632,17 +16976,19 @@
   {
     "slug": "idle-realms",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "lazar-inc",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "lemon-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "lets-farm-incremental-game",
@@ -16651,13 +16997,15 @@
   },
   {
     "slug": "lofibes",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "monster-casino",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "moon-mochi",
@@ -16671,23 +17019,26 @@
   },
   {
     "slug": "nosheepallowed",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "nuclear-power-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "one-card-poker",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "overcog",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "pokerxslots",
@@ -16701,8 +17052,9 @@
   },
   {
     "slug": "poultrymania",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "quantum-cell-an-idle-evolution",
@@ -16721,13 +17073,15 @@
   },
   {
     "slug": "slumbers-lumber",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "space-cafe-manager",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "spontaneous-planetal-collapse",
@@ -16742,12 +17096,13 @@
   {
     "slug": "streamclicker",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "surv",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "taco-clicker",
@@ -16756,13 +17111,15 @@
   },
   {
     "slug": "tarnised-isle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "texas-lanes-poker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-100-year-kingdom",
@@ -16771,8 +17128,9 @@
   },
   {
     "slug": "the-golden-caravan",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-great-machine",
@@ -16796,8 +17154,9 @@
   },
   {
     "slug": "treetapper",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "turbo-rallye-clicker-4000",
@@ -16811,18 +17170,21 @@
   },
   {
     "slug": "voxel-void",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "wavelatro",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "welcome-dear-human-friendship-farming",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "wild-seas",
@@ -16831,8 +17193,9 @@
   },
   {
     "slug": "wild-west-poker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "you-got",
@@ -16852,22 +17215,24 @@
   {
     "slug": "asteroiden-mine",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "banners-begone",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "buzzzy-buzzy-beez",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "clicker-ascenso",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "cult-of-the-cat",
@@ -16881,13 +17246,14 @@
   },
   {
     "slug": "idle-axe-endless-bounce",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "juragan-koin",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "midnight-idle",
@@ -16896,8 +17262,9 @@
   },
   {
     "slug": "nibble",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "orb-of-creation",
@@ -16906,18 +17273,21 @@
   },
   {
     "slug": "sandwerk-sand-removing-game",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "shleep",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-bestest-knight",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-button",
@@ -16926,8 +17296,9 @@
   },
   {
     "slug": "trust-the-system",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "when-will-i-die",
@@ -16937,7 +17308,7 @@
   {
     "slug": "evisceratethisgirl",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "indebted",
@@ -16946,33 +17317,39 @@
   },
   {
     "slug": "all-aboard-the-train-defense-express",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cashclickerwithagun",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dig-and-delve",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dont-press-the-button",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "energy-supply",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ensis-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "firestarter",
@@ -16981,8 +17358,9 @@
   },
   {
     "slug": "infinite-chef",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "lootun",
@@ -16992,7 +17370,7 @@
   {
     "slug": "mine-reality",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "noggin-thumper",
@@ -17006,23 +17384,26 @@
   },
   {
     "slug": "signal",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "solar-tycoon",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "soul-builder",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sunmender",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "to-cleanse-the-orbs",
@@ -17106,8 +17487,9 @@
   },
   {
     "slug": "2018js13k-entry",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, action (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "it-man",
@@ -17131,8 +17513,9 @@
   },
   {
     "slug": "backspaceit",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, action (one click, play position)",
+    "source": "rescue-click-play"
   },
   {
     "slug": "back-online-js13k",
@@ -17236,13 +17619,15 @@
   },
   {
     "slug": "2-1024-loops",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "arsenal-gear",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ashka-simulator",
@@ -17251,13 +17636,15 @@
   },
   {
     "slug": "azuclicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "emu-otori-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "fantastic-annihilation",
@@ -17267,12 +17654,13 @@
   {
     "slug": "farm-merge",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "frutaigeraqua",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "gambletron-arcade",
@@ -17287,62 +17675,70 @@
   {
     "slug": "icecubeclicker2",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "idle-journey",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "overemployed-empire",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "proto-sum",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "real-friends",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "refuge-2050",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "rice",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "runecut",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "skill-check-simulator",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "slimeow-game",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "snatch-the-catch",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "sonis-sari-sari-store",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-boiler-room",
@@ -17356,8 +17752,9 @@
   },
   {
     "slug": "why-have-i-googled-it-up",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "you-are-a-writer",
@@ -17366,43 +17763,51 @@
   },
   {
     "slug": "1-popcorn-left",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "big-floppa-the-game",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cockpit-simulator",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cyberpunk-night-club",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "flame-forged",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "library",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "life-cycle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mencabrona",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "pet-shelter-sim",
@@ -17411,13 +17816,15 @@
   },
   {
     "slug": "praise-the-cube",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ravaged-space",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "shrink-self",
@@ -17427,7 +17834,7 @@
   {
     "slug": "snowball-simulator-bfdi",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "sweet-home",
@@ -17436,18 +17843,21 @@
   },
   {
     "slug": "terraforming-titans",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-alterhistorians-conquest",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-time-intern",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "touch-grass-simulator",
@@ -17456,18 +17866,21 @@
   },
   {
     "slug": "babel",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bow-before-the-horde",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cirno-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "eminem-simulator",
@@ -17476,23 +17889,27 @@
   },
   {
     "slug": "kraken-catch-em",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "manusclick",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "more-curiosity",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "pick-me-up",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "smarthome",
@@ -17501,43 +17918,49 @@
   },
   {
     "slug": "solar-salvage-co",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "yamada",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "yukana-clicker",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "animal-gatcha",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "chord-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "exodelve",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "haystacker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "nico-robin-clicker",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "oh-no-gf-too-hot",
@@ -17546,33 +17969,39 @@
   },
   {
     "slug": "this-game-is-addicting",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "all-in-on-red",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bernard",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "blend-battalion",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "bunny-baby-bonanza",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "bunnymahjong",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "button-with-a-cat",
@@ -17581,18 +18010,20 @@
   },
   {
     "slug": "card-doctor-the-game",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "carnival",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "champions-realm",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "cozy-mahjong",
@@ -17601,38 +18032,45 @@
   },
   {
     "slug": "cursed-to-golf",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "dam-haji",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "deadlinez",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "decades",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "demonbones",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "eldritch-dimensions",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ggteahouse",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hai-mahjong",
@@ -17641,8 +18079,9 @@
   },
   {
     "slug": "heatwave",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "hex-advance",
@@ -17651,28 +18090,32 @@
   },
   {
     "slug": "hexagram-mahjong",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "i-cannot-leave-my-car-because-i-am-anxious",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "incredible-magic",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "incremental-booster-packs",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "inscryption-multiplayer-godot",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "klondike-solitaire",
@@ -17681,58 +18124,67 @@
   },
   {
     "slug": "lowercase-mine",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
   },
   {
     "slug": "mahjong-acorn-garden",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mahjong-burrow",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mahjong-dubai",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mahjong-jade-gold",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mahjong-rift",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mahjong-sanctuary",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "mahjong-solitaire",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "mahjong-steps-4-player-authentic-mahjong-not-sol",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "matchmaker-in-heaven",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "mojang-on-wings",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "ohio-chess",
@@ -17746,73 +18198,82 @@
   },
   {
     "slug": "orbitrivals",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "paewang",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "raccoons-with-jobs",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "riichi-mahjong-rs",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "risingrevolution",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "risofauna",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "roguesolitaire",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "rooks-last-stand",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "seven-seals",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "shenzhen-io-solitaire-in-tic-80",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "sillymon-busters",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "skinymo",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "slay-the-zomboss",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "snap-jack",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "solitairesweeper",
@@ -17821,52 +18282,992 @@
   },
   {
     "slug": "street-reigns",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tarot-idle",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, idle"
   },
   {
     "slug": "the-bogey",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "the-last-piece-standing",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "tictako",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "tri-peaks-city",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
   },
   {
     "slug": "twoplayermahjong",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "waifucardcollector",
     "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "reason": "page image rejected by review; waiting for another picture"
   },
   {
     "slug": "warrior-cats",
-    "status": "placeholder",
-    "reason": "placeholder, waiting for the browser pass"
+    "status": "recaptured",
+    "reason": "photo pass, board & cards"
   },
   {
     "slug": "yugioh-dotr-framework",
     "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "a-dice-meal",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "alien-chess",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "ashen-lantern",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "bankshot-arcana",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "bareking",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "becoming-death",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "buildyourbento",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "caminhos-da-cidadania",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "chaotic-chess",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "chessmate",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "collect-or-dice",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "conan-throwbrien",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "crimson-control-roguelite",
+    "status": "placeholder",
     "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "croaker",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "cursed-pawn",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "dead-dice-redemption",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "dead-money",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "deadship",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "dice-souls",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "dicehands",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "dicezilla",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "diemunition",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "doomweaver-tactics",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "duel-of-warlords",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "emberbound",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "emberfall",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "gear-spirit-saga",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "ghoti",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "hasan",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "hidden-legends-inc-the-vault-trading-card-game",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "liars-dice",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "mythgard",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "neko-hado-exodus",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "nemoroth",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "neon-pact",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "one-sword-jianghu",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "papa-presente",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "poker-offline",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "poker-slots",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "processo-seletivo",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "puzzletro",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "quarantine-poker",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "recollectus",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "ritual-generator",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "routemania",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "runicforce",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, strategy",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "segfault",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "tabletop-tumble",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "the-minoan-labyrinth",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "the-wolf-beyond-the-table",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "tide-voyage",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "xingzuo-temple-deckbuilder",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "xingzuo-temple-roguelike-deckbuilder",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "alien-boy-cosmic-casino",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "amber-forest",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "big-two",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "bitbeastarena",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "blackjack-play",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "cards-of-ruin-demo",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "cashflowpoly",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "chameleon",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "clockwork-cleanup",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "deadhand",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "decked-out",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "domino-gaple-portrait",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "eve-of-agi",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "flip-jacks",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "game-of-gods",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "hana-koipoker",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "honest-abe",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "hook-havoc",
+    "status": "recaptured",
+    "reason": "photo pass, idle (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "igisoro",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "just-a-card-game",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "kang-casino",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "levers-of-democracy",
+    "status": "recaptured",
+    "reason": "photo pass, idle (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "lowland-keepers",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "my-game-closet",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "nomad-city",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "pip-pip-hooray",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "poker",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "poker-flash-royale",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "poker-realms",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "rogue-holdem-after-hours",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "rogue-quest",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "sandu-ish",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "scrapboys",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "skin-that-smoke-wagon",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "slotro",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "stormgrid",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, idle",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "tom8-0",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "totallynormalpoker",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "trash-cards",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "triverse",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "ttfe",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "velvet21",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "wailab-poker-mtt-trainer",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "willowmere-hollow-poker",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "wtbtttai",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "yoifuda",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "aegean-mahjong",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "alitaka-standalone-demo",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "bbacademy",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "bbmini",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "briscola-heroes",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "bythenumbers",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "cauldron",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "chess-escape",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "chess-romance",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "chess-roulette",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "chesslike",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "chessnovice",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "citygrid",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "classic-solitaire",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "coin-troll-blackjack",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "corrida-de-cartas",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "deckmate",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "dice-hunters",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "dice-vice",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "dicebound",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "dream-catchers-incorporated",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "easy-american-mahjong",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "f-f-f-f",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "fourpenny-zoo",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "godschess",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "golf-solitaire-roguelite",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "good-coffee-naples-and-your-trusty-deck-of-cards",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "hark",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "kaalub",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "klondike-solitaire-pixel-edition",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "knight-errant",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "knights-and-rooks",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "kord",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "lotus-mahjong-solitaire",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "magic-memory",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "maharf",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "mahjong-bloom",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "mahjong-hearth",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "mahjong-war",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "mahjong-zen",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "menhir-mahjong",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "mergesolitaire",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "midnight-interrogation",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "nine-seals-journal",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "nyanmahjong-skymaru",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "oracle-of-prosdokia",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "prompt-pray",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "random-solitaire",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "remorse-chess",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "rocketdice",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "royal-downfall",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "shithead",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "siamesechess",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "slotmate",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "solitaire-classic",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "sushiitaire",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "texan-chess",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "tianhu",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
+  },
+  {
+    "slug": "tile-match",
+    "status": "placeholder",
+    "reason": "placeholder, waiting for the browser pass"
+  },
+  {
+    "slug": "turbo-deck",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "up",
+    "status": "recaptured",
+    "reason": "photo pass, board & cards (long wait, no click)",
+    "source": "rescue-wait"
+  },
+  {
+    "slug": "wonder-atelier",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "wordpyramid",
+    "status": "recaptured",
+    "reason": "page image, itch page gallery, board & cards",
+    "source": "itch-page-screenshot"
+  },
+  {
+    "slug": "ygo80",
+    "status": "placeholder",
+    "reason": "page image rejected by review; waiting for another picture"
   }
 ]

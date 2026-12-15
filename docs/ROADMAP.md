@@ -3,6 +3,47 @@
 What the catalogue needs next, in the order that gives the most honest games for
 the least time.
 
+## Where the new games came from (1.25.0)
+
+| Batch | Found | Gated | Passed | Entries |
+| --- | ---: | ---: | ---: | ---: |
+| itch.io shelf walk, window 1 (Board & Cards, Simulation, Strategy tags) | 71 new rows | 71 | 55 | 53 |
+| itch.io shelf walk, window 2 | 59 new rows | 59 | 48 | 46 |
+| itch.io shelf walk, window 3 | 87 new rows | 87 | 55 new | 64 |
+
+163 entries joined: 3,574 to 3,737. By genre: Board & Cards +152, Idle +9,
+Strategy +2. Idle 369, Board & Cards 422, Simulation 236, Strategy 213. The
+same targeted itch.io shelf walk (`--only`, 12 seconds between requests) with
+the same gate gave all 163 entries in three 25-minute windows. Window 3's
+`add` also took rows that had passed the gate in an earlier window.
+What is left: the itch tag lists are deep and `harvest-itch.mjs` resumes at
+the same page; other sources were not walked in 1.25.0.
+
+## The picture pass (1.25.0)
+
+Rules unchanged: middle click rule (0.002), frame rule, page-only hang rule
+(40 s page cap, browser kept), fresh browser every 20 pages, 35-minute clean
+stop. At most four browser pages ran at once.
+
+602 cards got a real picture (aim 400). Real pictures 2,120 to 2,722;
+designed tiles 1,454 to 1,015 (358 menu, 657 placeholder), down 439 while 163
+new entries came in with their designed tile; under the 1,100 aim. The
+753-row queue was resumed from its progress file and not rebuilt; the queue
+pass added 17 upgrades and 461 rows are left (449 cards).
+
+The second path (`rescue.mjs`) added 585 upgrades with different methods per
+site: wait 63, click-centre 3, click-play 3, raw `index.html` 1, and the
+itch.io page gallery 515. The itch.io page gallery was the best method by far:
+it runs only on cards whose live capture keeps failing, takes the first page
+gallery image that shows the play field, marks it as a page image (not a live
+capture), and every keep was viewed: 144 images on 127 cards were rejected as
+menus, logos, titles or banners and the next image was tried.
+
+Next: resume the queue from `capture-progress.json` (461 rows, 449 cards), and
+run more `wait` / `click-centre` passes over the remaining designed
+non-itch.io cards (the samples gave few keeps, so the gallery stays the
+best-yield path for itch.io).
+
 ## Where the new games came from (1.24.0)
 
 | Batch | Found | Gated | Passed | Entries |

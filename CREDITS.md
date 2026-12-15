@@ -5,7 +5,7 @@ The table lists each game with the licence recorded in `data/games.json` and its
 A game from itch.io is credited to the author named on its page, and itch.io hosts it and serves the build.
 Screenshots in `public/shots/` were taken from the running web builds and belong to their projects.
 
-Games: 3574.
+Games: 3737.
 
 | Game | Licence | Source |
 | --- | --- | --- |
@@ -83,6 +83,7 @@ Games: 3574.
 | a Box Invaders | GPL-3.0-only | [js13kGames/a-box-invaders](https://github.com/js13kGames/a-box-invaders) |
 | A Dark Room | MPL-2.0 | [doublespeakgames/adarkroom](https://github.com/doublespeakgames/adarkroom) |
 | A Day In The Life | MIT | [js13kGames/a-day-in-the-life](https://github.com/js13kGames/a-day-in-the-life) |
+| A Dice Meal | free | [geegaz on itch.io](https://geegaz.itch.io/a-dice-meal) |
 | A Dog's Adventure | MIT | [js13kGames/a-dogs-adventure](https://github.com/js13kGames/a-dogs-adventure) |
 | A Game | free | [DoubleMadness on itch.io](https://doublemadnessstudio.itch.io/a-game) |
 | A Game About Feeding A Black Hole | free | [Aarimous on itch.io](https://aarimous.itch.io/a-game-about-feeding-a-black-hole) |
@@ -117,6 +118,7 @@ Games: 3574.
 | AdoerTetris.js | MIT | [adoer/adoerTetris.js](https://github.com/adoer/adoerTetris.js) |
 | Adventure Time | MIT | [harsh-98/Adventure-Time](https://github.com/harsh-98/Adventure-Time) |
 | Adventures of Red | MIT | [RedEdge967/adventures-of-red](https://github.com/RedEdge967/adventures-of-red) |
+| Aegean Mahjong | free | [Kumbara Games on itch.io](https://kumbara-games.itch.io/aegean-mahjong) |
 | Aelbahkat The Lost Islands | MIT | [js13kGames/aelbahkat-the-lost-islands](https://github.com/js13kGames/aelbahkat-the-lost-islands) |
 | Aerofoil | GPL-2.0-only | [elasota/Aerofoil](https://github.com/elasota/Aerofoil) |
 | Aetheria | free | [3vynia on itch.io](https://3vynia.itch.io/aetheria) |
@@ -143,9 +145,12 @@ Games: 3574.
 | Airstry | MIT | [patrickklaeren/Airstry](https://github.com/patrickklaeren/Airstry) |
 | Alaas | MIT | [Springfolk/alaas-game](https://github.com/Springfolk/alaas-game) |
 | Alien Attacker | GPL-3.0-only | [JignasP/Alien-Attacker](https://github.com/JignasP/Alien-Attacker) |
+| ALIEN BOY: COSMIC CASINO | free | [dee-buddz on itch.io](https://dee-buddz.itch.io/alien-boy-cosmic-casino) |
+| Alien Chess | free | [adonisdevs on itch.io](https://adonisdevs.itch.io/alien-chess) |
 | Alien Spaceship | GPL-3.0-only | [js13kGames/alien-spaceship](https://github.com/js13kGames/alien-spaceship) |
 | Alien War Begins | GPL-3.0-only | [js13kGames/alien-war-begins](https://github.com/js13kGames/alien-war-begins) |
 | Alienix | MIT | [DanMat/Alienix](https://github.com/DanMat/Alienix) |
+| Alitaka | free | [sleepyfikou on itch.io](https://sleepyfikou.itch.io/alitaka-standalone-demo) |
 | All Aboard! The Train Defense Express | free | [likadev on itch.io](https://likadev.itch.io/all-aboard-the-train-defense-express) |
 | ALL IN MOM | free | [alonelystudio on itch.io](https://alonelystudio.itch.io/all-in-mom) |
 | All in on Red | free | [Piglet Sandwich Studios on itch.io](https://piglet-sandwich-studios.itch.io/all-in-on-red) |
@@ -161,6 +166,7 @@ Games: 3574.
 | AlmostHeroic | MIT | [RMEx/AlmostHeroic](https://github.com/RMEx/AlmostHeroic) |
 | Alter | MIT | [js13kGames/alter](https://github.com/js13kGames/alter) |
 | Amazing | MIT | [bmshouse/amazing](https://github.com/bmshouse/amazing) |
+| Amber Forest | free | [Auguste_Eden on itch.io](https://auguste-eden.itch.io/amber-forest) |
 | Amsterdoom Web | MIT | [Game3DEE/adoom](https://github.com/Game3DEE/adoom) |
 | Amyra Ind Usa Export | MIT | [edock-in/amyra-ind-usa-export](https://github.com/edock-in/amyra-ind-usa-export) |
 | an average day at the cat cafe | free | [zephyo on itch.io](https://zephyo.itch.io/an-average-day-at-the-cat-cafe) |
@@ -222,6 +228,7 @@ Games: 3574.
 | ASCII TypeScript Shooter | MIT | [battle-slug/ascii-typescript-shooter](https://github.com/battle-slug/ascii-typescript-shooter) |
 | asdf | MIT | [js13kGames/asdf](https://github.com/js13kGames/asdf) |
 | Ash & Rime | free | [Makeen Technology on itch.io](https://makeen-technology.itch.io/ash-and-rime) |
+| Ashen Lantern | free | [brotherhoodfrvr on itch.io](https://brotherhoodfrvr.itch.io/ashen-lantern) |
 | Ashka Simulator | free | [Fros1ka on itch.io](https://fros1ka.itch.io/ashka-simulator) |
 | Ashveil | MIT | [FunB4nan/Ashveil](https://github.com/FunB4nan/Ashveil) |
 | Ashworth Station | MIT | [AUAggy/ashworth-station](https://github.com/AUAggy/ashworth-station) |
@@ -310,11 +317,14 @@ Games: 3574.
 | Balloon Pump Simulator | free | [moshimoru on itch.io](https://moshimoru.itch.io/balloon-pump-simulator) |
 | Balloons Popper | ISC | [sarthakdabhi/balloons-popper](https://github.com/sarthakdabhi/balloons-popper) |
 | Bamboo Mahjong / 竹庭麻雀 | free | [leoshayne on itch.io](https://leoshayne.itch.io/bamboo-mahjong) |
+| Bank Break Poker | free | [emeraldcoastgames on itch.io](https://emeraldcoastgames.itch.io/poker-slots) |
+| BANKSHOT ARCANA | free | [Gunilaya Studios on itch.io](https://gunilaya-studios.itch.io/bankshot-arcana) |
 | Banners Begone! | free | [Dreadpon on itch.io](https://dreadpon.itch.io/banners-begone) |
 | Bannertide | free | [Challenging Games on itch.io](https://challenging-games.itch.io/bannertide) |
 | Banshee | MIT | [disperse/ld51](https://github.com/disperse/ld51) |
 | Barbenheim 13 | MIT | [js13kGames/barbenheim-13](https://github.com/js13kGames/barbenheim-13) |
 | Bardo | ISC | [mracette/bardo](https://github.com/mracette/bardo) |
+| Bare King | free | [shrewbrain on itch.io](https://shrewbrain.itch.io/bareking) |
 | Barry In Space | ISC | [ZYXPlay/js13k-2021-entry](https://github.com/ZYXPlay/js13k-2021-entry) |
 | Barry The Bird | ISC | [vonloxx/js13k-2020](https://github.com/vonloxx/js13k-2020) |
 | Bartender | Apache-2.0 | [imshota1009/Bartender-EN](https://github.com/imshota1009/Bartender-EN) |
@@ -341,6 +351,7 @@ Games: 3574.
 | Beatit | ISC | [js13kGames/beatit](https://github.com/js13kGames/beatit) |
 | Beatrix | MIT | [cxong/Beatrix](https://github.com/cxong/Beatrix) |
 | Beats Not Found | ISC | [BenjaminWFox/beats-js13k2020](https://github.com/BenjaminWFox/beats-js13k2020) |
+| Becoming Death | free | [GingaaBread on itch.io](https://gingaabread.itch.io/becoming-death) |
 | Bee Clicker | free | [Vince Fischer on itch.io](https://vincefischer.itch.io/bee-clicker) |
 | Bee Kind | MIT | [picosonic/js13k-2022](https://github.com/picosonic/js13k-2022) |
 | Bee vs Hornets | MIT | [tw365-org/bee-vs-hornets](https://github.com/tw365-org/bee-vs-hornets) |
@@ -379,6 +390,7 @@ Games: 3574.
 | Biscuit's Bills | free | [Plagiatus on itch.io](https://plagiatus.itch.io/biscuits-bills) |
 | BiT - Back in Time | MIT | [js13kGames/bit-back-in-time](https://github.com/js13kGames/bit-back-in-time) |
 | Bit Butcher | MIT | [js13kGames/bit-butcher](https://github.com/js13kGames/bit-butcher) |
+| Bitbeast Arena 1.5 Alpha | free | [saucelayer on itch.io](https://saucelayer.itch.io/bitbeastarena) |
 | bitbout | MIT | [okaybenji/bitbout](https://github.com/okaybenji/bitbout) |
 | BitcoinMiner Idle Game | free | [MarcalTineo on itch.io](https://marcaltineo.itch.io/bitcoinminer-idle-game) |
 | Bite Your Tongue | free | [try-froggery on itch.io](https://try-froggery.itch.io/bite-your-tongue) |
@@ -401,6 +413,7 @@ Games: 3574.
 | Black Site | MIT | [alviya-fatima/black-site](https://github.com/alviya-fatima/black-site) |
 | Black Zen White | CC0-1.0 | [Boodbarbak/black-zen-white](https://github.com/Boodbarbak/black-zen-white) |
 | Blackcathacker | MIT | [js13kGames/blackcathacker](https://github.com/js13kGames/blackcathacker) |
+| Blackjack Play - 3D Blackjack Trainer | free | [Blackjack Play on itch.io](https://blackjack-play.itch.io/blackjack-play) |
 | Blackout | free | [freshgames on itch.io](https://freshgames.itch.io/blackout) |
 | Blade 13 Prism Break | MIT | [js13kGames/blade-13-prism-break](https://github.com/js13kGames/blade-13-prism-break) |
 | Blade Gunner | ISC | [herebefrogs/bladegunner](https://github.com/herebefrogs/bladegunner) |
@@ -486,6 +499,7 @@ Games: 3574.
 | Bridge The Gap | MIT | [js13kGames/bridge-the-gap](https://github.com/js13kGames/bridge-the-gap) |
 | Bridges | Apache-2.0 | [zgrossbart/bridges](https://github.com/zgrossbart/bridges) |
 | Bring The Number Back | MIT | [js13kGames/bring-the-number-back](https://github.com/js13kGames/bring-the-number-back) |
+| Briscola Heroes | free | [forjum on itch.io](https://forjum.itch.io/briscola-heroes) |
 | Broadside | free | [Liammc877 on itch.io](https://liammc877.itch.io/broadside) |
 | Brogue | AGPL-3.0-only | [tmewett/BrogueCE](https://github.com/tmewett/BrogueCE) |
 | Broken Bounty | GPL-3.0-only | [Costava/broken-bounty](https://github.com/Costava/broken-bounty) |
@@ -507,11 +521,14 @@ Games: 3574.
 | Buggy SnAkE | ISC | [Calanthe/snake13k](https://github.com/Calanthe/snake13k) |
 | Buggytar | GPL-3.0-only | [js13kGames/buggytar](https://github.com/js13kGames/buggytar) |
 | Build A Bot | Unlicense | [jesuslovestyler/Build-a-bot](https://github.com/jesuslovestyler/Build-a-bot) |
+| Build your Bento | free | [ravensa on itch.io](https://ravensa.itch.io/buildyourbento) |
 | Bull Rush | MIT | [winsznx/bull-rush](https://github.com/winsznx/bull-rush) |
 | Bullet | ISC | [MarTango/bullet-game](https://github.com/MarTango/bullet-game) |
 | Bullet Hell | MIT | [selenebun/bullethell](https://github.com/selenebun/bullethell) |
 | BulletStorm Arena - 3D FPS Shooter | MIT | [kamalesh404/multiplayer-fps-game](https://github.com/kamalesh404/multiplayer-fps-game) |
 | Bumper to Billions | free | [happydistractionsstudio on itch.io](https://happydistractionsstudio.itch.io/bumper-to-billions) |
+| BUMPERS & BROADSWORDS ACADEMY | free | [CURSED BOOTLEG INC on itch.io](https://hwilson.itch.io/bbacademy) |
+| BUMPERS & BROADSWORDS MINI [GBC] | free | [CURSED BOOTLEG INC on itch.io](https://hwilson.itch.io/bbmini) |
 | Bunny Baby Bonanza | free | [Daebak on itch.io](https://daebak.itch.io/bunny-baby-bonanza) |
 | BUNNY LOST! | MIT | [eoinmcg/bunnylost](https://github.com/eoinmcg/bunnylost) |
 | Bunny Mahjong | free | [theamazingnastya on itch.io](https://theamazingnastya.itch.io/bunnymahjong) |
@@ -531,6 +548,7 @@ Games: 3574.
 | Buzzsaw Cat | MIT | [DPS2004/ld45](https://github.com/DPS2004/ld45) |
 | BUZZZY BUZZY BEEZ | free | [✨hekate✨ on itch.io](https://aghoulprince.itch.io/buzzzy-buzzy-beez) |
 | By the Last Petal | free | [mintychew on itch.io](https://mintychew.itch.io/by-the-last-petal) |
+| By The Numbers | free | [GiriGiri Games on itch.io](https://girigirigames.itch.io/bythenumbers) |
 | Bye Bye Alien | MIT | [xnt/bye-bye-alien](https://github.com/xnt/bye-bye-alien) |
 | bye-roll | MIT | [js13kGames/bye-roll](https://github.com/js13kGames/bye-roll) |
 | Byte Armada | GPL-3.0-only | [js13kGames/byte-armada](https://github.com/js13kGames/byte-armada) |
@@ -547,6 +565,7 @@ Games: 3574.
 | Calculords | free | [richjoslin on itch.io](https://richjoslin.itch.io/calculords) |
 | Calculuser | GPL-3.0-only | [biyuehu/calculuser](https://github.com/biyuehu/calculuser) |
 | Cambrian Apex | MIT | [Nonahex-4/cambrian-apex](https://github.com/Nonahex-4/cambrian-apex) |
+| Caminhos da Cidadania | free | [Igor Flores on itch.io](https://igorflores.itch.io/caminhos-da-cidadania) |
 | Can you hear me | MIT | [fbedussi/can-you-hear-me](https://github.com/fbedussi/can-you-hear-me) |
 | Can't Get Back | MIT | [js13kGames/cant-get-back](https://github.com/js13kGames/cant-get-back) |
 | Canadahex Ca | MIT | [rezmoss/canadahex.ca](https://github.com/rezmoss/canadahex.ca) |
@@ -560,6 +579,7 @@ Games: 3574.
 | captains-log | GPL-3.0-only | [js13kGames/captains-log](https://github.com/js13kGames/captains-log) |
 | CaptchaWare | free | [PaperHatProjects on itch.io](https://paperhatprojects.itch.io/captchaware) |
 | Capture The Deck | Unlicense | [jesuslovestyler/Capture-the-deck](https://github.com/jesuslovestyler/Capture-the-deck) |
+| Capture the King's Heart! Chess Dating Sim | free | [TheFuriousLucario on itch.io](https://thefuriouslucario.itch.io/chess-romance) |
 | Capybara Game | Apache-2.0 | [luizbizzio/capybara](https://github.com/luizbizzio/capybara) |
 | Capybara Village | free | [playinstinct on itch.io](https://playinstinct.itch.io/capybara-village) |
 | Car | MIT | [amargopastor/canvas-car](https://github.com/amargopastor/canvas-car) |
@@ -569,6 +589,7 @@ Games: 3574.
 | Cardening | free | [ohoodie on itch.io](https://ohoodie.itch.io/cardening) |
 | Cardice | ISC | [jonathan-vallet/js13k-2020](https://github.com/jonathan-vallet/js13k-2020) |
 | Cards N Castles | MIT | [samuelbigos/cards_n_castles](https://github.com/samuelbigos/cards_n_castles) |
+| Cards of Ruin | free | [skillva on itch.io](https://skillva.itch.io/cards-of-ruin-demo) |
 | Cards of the Bog | free | [abhimonk on itch.io](https://abhimonk.itch.io/cards-of-the-bog) |
 | Carnival | free | [rojen.random on itch.io](https://rojenrandom.itch.io/carnival) |
 | Carpov: Gone Fishing | free | [bevk on itch.io](https://bevk.itch.io/carpov-gone-fishing) |
@@ -577,6 +598,7 @@ Games: 3574.
 | Carve | MIT | [zengks/carve-game](https://github.com/zengks/carve-game) |
 | Cascadium | free | [aboxwithinabox on itch.io](https://aboxwithinabox.itch.io/plinko-idle) |
 | Cash Clicker: With a Gun! | free | [geg dier on itch.io](https://geg-dier.itch.io/cashclickerwithagun) |
+| Cashflowpoly | free | [adhiciptaplayground on itch.io](https://adhiciptaplayground.itch.io/cashflowpoly) |
 | Casino By Ai | MIT | [Lemelson/casino-by-ai](https://github.com/Lemelson/casino-by-ai) |
 | Casse-Briques SC | GPL-3.0-only | [vbatcnam/casseBriqueSC](https://github.com/vbatcnam/casseBriqueSC) |
 | Castle Climb | ISC | [veu/js13k2015](https://github.com/veu/js13k2015) |
@@ -610,6 +632,7 @@ Games: 3574.
 | Cathar | Apache-2.0 | [js13kGames/cathar](https://github.com/js13kGames/cathar) |
 | Cathedral Builder | MIT | [js13kGames/cathedral-builder](https://github.com/js13kGames/cathedral-builder) |
 | Cats are assholes | free | [Deepnight Games on itch.io](https://deepnight.itch.io/cats-are-assholes) |
+| Cauldron | free | [Doc Tonberry on itch.io](https://doctonberry.itch.io/cauldron) |
 | Cave Story | GPL-3.0-only | [midzer/nxengine-evo](https://github.com/midzer/nxengine-evo) |
 | Caviardeul | MIT | [julienc91/caviardeul](https://github.com/julienc91/caviardeul) |
 | Cayley | MIT | [lauramionel/cayley-flight-simulator](https://github.com/lauramionel/cayley-flight-simulator) |
@@ -622,12 +645,15 @@ Games: 3574.
 | Cezanne City | MIT | [emollick/cezanne-city](https://github.com/emollick/cezanne-city) |
 | Cga Jam | MIT | [oliverbenns/cga-jam](https://github.com/oliverbenns/cga-jam) |
 | Chain Drop Lab | MIT | [AICoderProject/chain-drop-lab](https://github.com/AICoderProject/chain-drop-lab) |
+| Chameleon | free | [gameproducermatt on itch.io](https://gameproducermatt.itch.io/chameleon) |
 | Champions Realm | free | [championsrealm on itch.io](https://championsrealm.itch.io/champions-realm) |
 | Chang'an Ward | free | [jokerpan12 on itch.io](https://jokerpan12.itch.io/changan-ward) |
 | Changing World | MIT | [js13kGames/changing-world](https://github.com/js13kGames/changing-world) |
 | Chaos | MIT | [js13kGames/chaos](https://github.com/js13kGames/chaos) |
 | Chaos Cubes | free | [slurpas on itch.io](https://slurpas.itch.io/chaoscubes) |
 | Chaos Shift | MIT | [CupCake-666/chaos-shift](https://github.com/CupCake-666/chaos-shift) |
+| Chaos Solitaire | free | [Anton on itch.io](https://antonmakesgames.itch.io/random-solitaire) |
+| Chaotic Chess | free | [RAMIXANG on itch.io](https://ramixang.itch.io/chaotic-chess) |
 | Chaotic Pets | free | [nearq on itch.io](https://nearq.itch.io/chaotic-pets) |
 | Character Simulator | GPL-3.0-only | [Steve245270533/character-simulator](https://github.com/Steve245270533/character-simulator) |
 | Charming up the Corporate Ladder | free | [Brewed Leaves on itch.io](https://brewed-leaves.itch.io/charming-up-the-corporate-ladder) |
@@ -637,8 +663,13 @@ Games: 3574.
 | Checkmight | free | [checkmight on itch.io](https://checkmight.itch.io/checkmight) |
 | Cherry Rescue! | free | [GrafxKid on itch.io](https://grafxkid.itch.io/cherry-rescue) |
 | Chess | Unlicense | [jesuslovestyler/Chess](https://github.com/jesuslovestyler/Chess) |
+| Chess Escape | free | [Ahmet Kamil Keleş on itch.io](https://aslangames.itch.io/chess-escape) |
+| Chess Roulette | free | [MugCostanza64 on itch.io](https://mugcostanza64.itch.io/chess-roulette) |
 | Chess Royale | MIT | [Nikhil-creat/chess-royale](https://github.com/Nikhil-creat/chess-royale) |
 | Chessformer | free | [rob1221 on itch.io](https://rob1221.itch.io/chessformer) |
+| ChessLike | free | [Jambav on itch.io](https://jambavgames.itch.io/chesslike) |
+| Chessmate | free | [itizso on itch.io](https://itizso.itch.io/chessmate) |
+| Chessnovice | free | [Johnybot on itch.io](https://johnybot.itch.io/chessnovice) |
 | ChessPursuit | MIT | [Saturnyn/ChessPursuit](https://github.com/Saturnyn/ChessPursuit) |
 | ChessyCiv | AGPL-3.0-only | [SpaceCowGoesMoo-GameStudio/ChessyCiv](https://github.com/SpaceCowGoesMoo-GameStudio/ChessyCiv) |
 | Chibilization | free | [Jaun on itch.io](https://jaun.itch.io/chibilization) |
@@ -667,6 +698,7 @@ Games: 3574.
 | City Builder 3000 | MIT | [merijnvanes/city-builder-3000](https://github.com/merijnvanes/city-builder-3000) |
 | City of Lost Drones | Apache-2.0 | [js13kGames/city-of-lost-drones](https://github.com/js13kGames/city-of-lost-drones) |
 | Citybound | AGPL-3.0-only | [citybound/citybound](https://github.com/citybound/citybound) |
+| Citygrid Browser Edition | free | [watermeloncandysunset on itch.io](https://watermeloncandysunset.itch.io/citygrid) |
 | CivHero | free | [whalebunny on itch.io](https://whalebunny.itch.io/civ-hero) |
 | Civic Nightmare | MIT | [Daniele-Cangi/civic-nightmare](https://github.com/Daniele-Cangi/civic-nightmare) |
 | CIVIMAX | free | [bolodev on itch.io](https://bolodev.itch.io/civimax) |
@@ -677,6 +709,7 @@ Games: 3574.
 | Clash of Space | MIT | [Rajspeaks/clash-of-space](https://github.com/Rajspeaks/clash-of-space) |
 | Classic Pool | MIT | [henshmi/Classic-Pool-Game](https://github.com/henshmi/Classic-Pool-Game) |
 | Classic Snake V2 | MIT | [sartaj1995/classic_snake__v2](https://github.com/sartaj1995/classic_snake__v2) |
+| Classic Solitaire | free | [fbeline on itch.io](https://fbeline.itch.io/classic-solitaire) |
 | ClassiCube | BSD-3-Clause | [ClassiCube/ClassiCube](https://github.com/ClassiCube/ClassiCube) |
 | Claude of Legends | MIT | [killian01/claude-of-legends](https://github.com/killian01/claude-of-legends) |
 | Claude of Tanks | MIT | [Kevin-Liu-01/Claude-of-Tanks](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
@@ -701,6 +734,7 @@ Games: 3574.
 | Clicky Cursors | MIT | [f4b1 on itch.io](https://f4b1.itch.io/clicky-cursors) |
 | Clock Patience | GPL-3.0-only | [milsaware/Javascript-Clock-Patience-Solitaire](https://github.com/milsaware/Javascript-Clock-Patience-Solitaire) |
 | Clock Ticker - Incremental Game | free | [jorava on itch.io](https://jorava.itch.io/clock-ticker) |
+| Clockwork Cleanup | free | [dstears on itch.io](https://dstears.itch.io/clockwork-cleanup) |
 | Clone not found | ISC | [sergiulucutar/js15KGames2020](https://github.com/sergiulucutar/js15KGames2020) |
 | Close To Me | ISC | [js13kGames/close-to-me](https://github.com/js13kGames/close-to-me) |
 | Cloudapocalypsis now: the learning of machines | ISC | [salc2/2018js13k-entry](https://github.com/salc2/2018js13k-entry) |
@@ -719,9 +753,11 @@ Games: 3574.
 | Coin Puncher | free | [Challenging Games on itch.io](https://challenging-games.itch.io/coin-puncher) |
 | Coin Pusher | GPL-2.0-only | [mrbid/CoinPusher](https://github.com/mrbid/CoinPusher) |
 | Coin Quest | free | [CozyMesh on itch.io](https://cozymesh.itch.io/coinquest) |
+| Coin Troll Blackjack | free | [Wrench Syndicate on itch.io](https://wrenchsyndicate.itch.io/coin-troll-blackjack) |
 | Cold Chair | MIT | [conorbronsdon/the-cold-chair](https://github.com/conorbronsdon/the-cold-chair) |
 | Coler | MIT | [js13kGames/coler](https://github.com/js13kGames/coler) |
 | Collect & Conquer | MIT | [nidup/collect-and-conquer](https://github.com/nidup/collect-and-conquer) |
+| Collect or DIcE | free | [flingeris on itch.io](https://flingeris.itch.io/collect-or-dice) |
 | Colonel: Regimental Command | free | [EllisMatthew1829 on itch.io](https://ellismatthew1829.itch.io/colonel) |
 | Colonia 42 Marte | MIT | [MarcioMoura2022/colonia-42-marte](https://github.com/MarcioMoura2022/colonia-42-marte) |
 | Color Thief | MIT | [js13kGames/color-thief](https://github.com/js13kGames/color-thief) |
@@ -736,6 +772,7 @@ Games: 3574.
 | Commando Unit: Kazmir Liberation | free | [NuTrynity on itch.io](https://nutrynity.itch.io/kazmir-liberation) |
 | Competitive Typo Annihilation | MIT | [Michcioperz/typo13k](https://github.com/Michcioperz/typo13k) |
 | Complicit | Unlicense | [js13kGames/complicit](https://github.com/js13kGames/complicit) |
+| Conan Throwbrien | free | [spelafort on itch.io](https://spelafort.itch.io/conan-throwbrien) |
 | Condensed Milk Quest | MIT | [thatguynikita/condensed-milk-quest](https://github.com/thatguynikita/condensed-milk-quest) |
 | Cóndor de los Andes | MIT | [Robertzu43/condor-andes](https://github.com/Robertzu43/condor-andes) |
 | Conduit | CC0-1.0 | [reheated/ph](https://github.com/reheated/ph) |
@@ -757,6 +794,7 @@ Games: 3574.
 | Cornet Defence | free | [Prawcin on itch.io](https://prawcin.itch.io/cornet-defence) |
 | Corntacular Spectacular | free | [Icoso on itch.io](https://icoso.itch.io/corntacular-spectacular) |
 | Corona Market | GPL-3.0-only | [dordchn/corona-market](https://github.com/dordchn/corona-market) |
+| Corrida de Cartas | free | [bloodwormcarioca on itch.io](https://bloodwormcarioca.itch.io/corrida-de-cartas) |
 | Cosmic Dash | MIT | [Insality/cosmic-dash-jam-2025](https://github.com/Insality/cosmic-dash-jam-2025) |
 | Cosmic Shooters | MIT | [js13kGames/cosmic-shooters](https://github.com/js13kGames/cosmic-shooters) |
 | Cosmo Cargo | free | [Pixelnest Studio on itch.io](https://pixelnest.itch.io/cosmo-cargo) |
@@ -786,10 +824,12 @@ Games: 3574.
 | Crayon Contraptions | MIT | [winchxyz/crayon-contraptions](https://github.com/winchxyz/crayon-contraptions) |
 | Crazy 8S | Unlicense | [jesuslovestyler/Crazy-8s](https://github.com/jesuslovestyler/Crazy-8s) |
 | Cricket Arena | MIT | [bhushanj71/crictrend](https://github.com/bhushanj71/crictrend) |
+| Crimson Control Roguelite | free | [feijyut on itch.io](https://feijyut.itch.io/crimson-control-roguelite) |
 | Critical Core 2 | MIT | [BenjaminHalko/Critical-Core-2](https://github.com/BenjaminHalko/Critical-Core-2) |
 | Critter | GPL-2.0-only | [mooflu/critter](https://github.com/mooflu/critter) |
 | Critter Defense | MIT | [olsn/qmarks](https://github.com/olsn/qmarks) |
 | Critter Switcher | free | [torcado on itch.io](https://torcado.itch.io/critter-switcher) |
+| Croaker | free | [joedaywalt on itch.io](https://joedaywalt.itch.io/croaker) |
 | Crossy Road | MIT | [EvanBacon/Expo-Crossy-Road](https://github.com/EvanBacon/Expo-Crossy-Road) |
 | Crown of Ashes and Flames | free | [coeluvr on itch.io](https://coeluvr.itch.io/crown-of-ashes-and-flames) |
 | CrownBreaker | MIT | [Hitsuki-Ban/CrownBreaker](https://github.com/Hitsuki-Ban/CrownBreaker) |
@@ -813,6 +853,7 @@ Games: 3574.
 | Cuqueclicker | MIT | [flipbit03/cuqueclicker](https://github.com/flipbit03/cuqueclicker) |
 | Curse of the Lich King | free | [Johan Peitz on itch.io](https://johanpeitz.itch.io/curse-of-the-lich-king) |
 | Cursed Elevator | MIT | [js13kGames/cursed-elevator](https://github.com/js13kGames/cursed-elevator) |
+| Cursed Pawn | free | [deflig on itch.io](https://deflig.itch.io/cursed-pawn) |
 | Cursed Snake | MIT | [CursedPrograms/cursed-snake](https://github.com/CursedPrograms/cursed-snake) |
 | Cursed to Golf | free | [liamedwards on itch.io](https://liamedwards.itch.io/cursed-to-golf) |
 | Curvy Copter | MIT | [jacekmiecznikowski/curvy-copter](https://github.com/jacekmiecznikowski/curvy-copter) |
@@ -848,11 +889,15 @@ Games: 3574.
 | Date Senbei | free | [NomnomNami on itch.io](https://nomnomnami.itch.io/date-senbei) |
 | Dave Gnukem | GPL-2.0-only | [davidjoffe/dave_gnukem](https://github.com/davidjoffe/dave_gnukem) |
 | Dawn Breaker | MIT | [js13kGames/dawn-breaker](https://github.com/js13kGames/dawn-breaker) |
+| Dead Dice Redemption | free | [becher on itch.io](https://becher.itch.io/dead-dice-redemption) |
 | Dead Dont Die | CC0-1.0 | [js13kGames/the-dead-dont-die](https://github.com/js13kGames/the-dead-dont-die) |
+| Dead Money | free | [Boiled Goose Games on itch.io](https://boiledgoosegames.itch.io/dead-money) |
 | dead-again | MIT | [js13kGames/dead-again](https://github.com/js13kGames/dead-again) |
 | Deadgrid | Apache-2.0 | [thecarsonford-dotcom/deadgrid](https://github.com/thecarsonford-dotcom/deadgrid) |
+| Deadhand | free | [targinotwins on itch.io](https://targinotwins.itch.io/deadhand) |
 | Deadlinez | free | [New Beings on itch.io](https://newbeings.itch.io/deadlinez) |
 | Deadly Affection | MIT | [js13kGames/deadly-affection](https://github.com/js13kGames/deadly-affection) |
+| DEADSHIP | free | [sib_kyo on itch.io](https://sib-kyo.itch.io/deadship) |
 | Dearth of Mana | Unlicense | [JBarrows/LD42-BitJester](https://github.com/JBarrows/LD42-BitJester) |
 | Death Estate | MIT | [jayther/js13k-2022-death](https://github.com/jayther/js13k-2022-death) |
 | Death Game | MIT | [lcapps-luke/js13k-death](https://github.com/lcapps-luke/js13k-death) |
@@ -871,6 +916,8 @@ Games: 3574.
 | DECHO | GPL-3.0-only | [toon-van-berkel/DECHO](https://github.com/toon-van-berkel/DECHO) |
 | Deck OF Cards | MIT | [deck-of-cards/deck-of-cards](https://github.com/deck-of-cards/deck-of-cards) |
 | Deckdelve | GPL-3.0-only | [orumcan/Deckdelve](https://github.com/orumcan/Deckdelve) |
+| Decked Out | free | [Crygos on itch.io](https://crygos.itch.io/decked-out) |
+| Deckmate | free | [SydneyTheClown on itch.io](https://sydneytheclown.itch.io/deckmate) |
 | Deep Salvage | MIT | [oryn-dev/babylonjs-submarine-game](https://github.com/oryn-dev/babylonjs-submarine-game) |
 | Deep Space | MIT | [Eray114514/Deep-Space](https://github.com/Eray114514/Deep-Space) |
 | DeeperAndDeeper | MIT | [dhmmasson/deeperAndDeeper](https://github.com/dhmmasson/deeperAndDeeper) |
@@ -909,15 +956,22 @@ Games: 3574.
 | diablo-js | MIT | [mitallast/diablo-js.git](https://github.com/mitallast/diablo-js.git) |
 | Dice | MPL-2.0 | [grrd01/Dice](https://github.com/grrd01/Dice) |
 | Dice Cup Five | MIT | [OMerkel/dice_cup_five](https://github.com/OMerkel/dice_cup_five) |
+| Dice Hands | free | [ottoojala on itch.io](https://ottoojala.itch.io/dicehands) |
+| Dice Hunters | free | [KineticKeeper on itch.io](https://yhkk.itch.io/dice-hunters) |
 | Dice Incremental | free | [Blitzok on itch.io](https://blitzok.itch.io/dice-incremental) |
 | Dice of Destiny | free | [JestemStefan on itch.io](https://jestemstefan.itch.io/dice-of-destiny) |
 | Dice of Los Sueños | free | [Zitta on itch.io](https://zittacheng.itch.io/dice-of-los-suenos) |
+| Dice Souls | free | [featurekreep on itch.io](https://featurekreep.itch.io/dice-souls) |
+| Dice Vice | free | [semitone games on itch.io](https://semitone-games.itch.io/dice-vice) |
 | Dice Warfare | free | [BadHorse on itch.io](https://badhorse.itch.io/dice-warfare) |
 | Dice with Kali | free | [ragtaggames on itch.io](https://ragtaggames.itch.io/dice-with-kali) |
+| Dicebound | free | [Derly on itch.io](https://derly.itch.io/dicebound) |
 | DiceDecidesFate | MIT | [C1200/DiceDecidesFate](https://github.com/C1200/DiceDecidesFate) |
 | DiceRoller | GPL-3.0-only | [Qubus0/diceRoller](https://github.com/Qubus0/diceRoller) |
 | dicethulhu | MIT | [Piturnah/dicethulhu](https://github.com/Piturnah/dicethulhu) |
+| Dicezilla | free | [pixelage42 on itch.io](https://pixelage42.itch.io/dicezilla) |
 | Die to Rise IDLE | free | [sczuka on itch.io](https://sczuka.itch.io/die-to-rise-idle) |
+| DIEmunition | free | [jamadoo-games on itch.io](https://jamadoo-games.itch.io/diemunition) |
 | Dig and Delve | free | [Anneka Tran on itch.io](https://annekatran.itch.io/dig-and-delve) |
 | Digger | MIT | [js13kGames/digger](https://github.com/js13kGames/digger) |
 | Dinner for Two | ISC | [Feenposhleen/js13k25](https://github.com/Feenposhleen/js13k25) |
@@ -944,6 +998,7 @@ Games: 3574.
 | Dog Wash | free | [tony-lindorock on itch.io](https://tony-lindorock.itch.io/dog-wash) |
 | Dome Romantik | free | [bippinbits on itch.io](https://bippinbits.itch.io/dome-romantik) |
 | Domination | MIT | [js13kGames/domination](https://github.com/js13kGames/domination) |
+| Domino Gaple Portrait | free | [madfalstudio on itch.io](https://madfalstudio.itch.io/domino-gaple-portrait) |
 | Don't Axe the Messenger | free | [lxgically-speaking on itch.io](https://lxgically-speaking.itch.io/dont-axe-the-messenger) |
 | Don't Panic Island | MIT | [hennie42/DontPanicIsland](https://github.com/hennie42/DontPanicIsland) |
 | Don't Press The Button | free | [Loumunix on itch.io](https://loumunix.itch.io/dont-press-the-button) |
@@ -961,6 +1016,7 @@ Games: 3574.
 | Doom | GPL-2.0-only | [GMH-Code/Dwasm](https://github.com/GMH-Code/Dwasm) |
 | Doom 2D Forever | GPL-3.0-only | [Doom2D/Doom2D-Forever](https://github.com/Doom2D/Doom2D-Forever) |
 | Doomtcha | GPL-2.0-only | [GithubAnant/doomtcha](https://github.com/GithubAnant/doomtcha) |
+| Doomweaver Tactics | free | [elminster37 on itch.io](https://elminster37.itch.io/doomweaver-tactics) |
 | Dose Response | AGPL-3.0-only | [tryjumping/dose-response](https://github.com/tryjumping/dose-response) |
 | DOTR Card Battle Framework | free | [InTheLight on itch.io](https://inthelight.itch.io/yugioh-dotr-framework) |
 | Double Shift | MIT | [FishRaposo/double-shift](https://github.com/FishRaposo/double-shift) |
@@ -977,6 +1033,7 @@ Games: 3574.
 | Dread Chess ♙ | free | [nulltale on itch.io](https://nulltale.itch.io/dread-chess) |
 | Dreader | free | [Donitz on itch.io](https://donitz.itch.io/dreader) |
 | Dream Arcade | MIT | [Ritrls/dream-arcade-demo](https://github.com/Ritrls/dream-arcade-demo) |
+| Dream Catchers Incorporated | free | [Foster Turtle on itch.io](https://foster-turtle.itch.io/dream-catchers-incorporated) |
 | Dream Fish | free | [webchelowek on itch.io](https://webchelowek.itch.io/dream-fish) |
 | Dreaming Of Fire | MIT | [js13kGames/dreaming-of-fire](https://github.com/js13kGames/dreaming-of-fire) |
 | Dreamscape | GPL-3.0-only | [ginomartelli/Dream-scape](https://github.com/ginomartelli/Dream-scape) |
@@ -995,6 +1052,7 @@ Games: 3574.
 | Duck Hunt JS | MIT | [MattSurabian/DuckHunt-JS](https://github.com/MattSurabian/DuckHunt-JS) |
 | Duckshot | MIT | [GuerraXe/duckshot](https://github.com/GuerraXe/duckshot) |
 | Dude's Quest | MIT | [diguifi/Dude-SideScroll](https://github.com/diguifi/Dude-SideScroll) |
+| Duel of Warlords | free | [Viltord on itch.io](https://viltord.itch.io/duel-of-warlords) |
 | Duelo | MIT | [js13kGames/duelo](https://github.com/js13kGames/duelo) |
 | Dunekeep Rts | Apache-2.0 | [andreashxc/dunekeep-rts](https://github.com/andreashxc/dunekeep-rts) |
 | Dung Salvation | MIT | [javitocor/Dung-Salvation-Shooter-Game-JS](https://github.com/javitocor/Dung-Salvation-Shooter-Game-JS) |
@@ -1020,6 +1078,7 @@ Games: 3574.
 | Earth ReGen | free | [Disagreeg on itch.io](https://disagreeg.itch.io/earth-regen) |
 | Earth The Orbitless Planet | MIT | [js13kGames/earth-the-orbitless-planet](https://github.com/js13kGames/earth-the-orbitless-planet) |
 | EasterEggs | ISC | [GowthamGoush/EasterEggs](https://github.com/GowthamGoush/EasterEggs) |
+| Easy American Mahjong | free | [easyamericanmahjong on itch.io](https://easyamericanmahjong.itch.io/easy-american-mahjong) |
 | Eat Baguetto! | free | [AtreyuGB on itch.io](https://atreyugb.itch.io/eatbaguetto) |
 | Eat My Dust | MIT | [junsikshim/eat-my-dust](https://github.com/junsikshim/eat-my-dust) |
 | Eat not, Want not | free | [Sitrex on itch.io](https://sitrex.itch.io/eat-not-want-not) |
@@ -1057,8 +1116,10 @@ Games: 3574.
 | Ember Drover | MIT | [wonderful-guy/ember-drover](https://github.com/wonderful-guy/ember-drover) |
 | Ember Run | MIT | [kAizen-larp/ember-run](https://github.com/kAizen-larp/ember-run) |
 | Ember Vigil | MIT | [gujixuan12-rgb/ember-vigil](https://github.com/gujixuan12-rgb/ember-vigil) |
+| Emberbound | free | [Lucifero98 on itch.io](https://lucifero98.itch.io/emberbound) |
 | Embercourt Dynasty | free | [veinmerch on itch.io](https://veinmerch.itch.io/embercourt-dynasty) |
 | Emberdeep | MIT | [A-z-i-z-z/emberdeep](https://github.com/A-z-i-z-z/emberdeep) |
+| Emberfall | free | [tidecameron on itch.io](https://tidecameron.itch.io/emberfall) |
 | Emberwind | BSD-3-Clause | [operasoftware/Emberwind](https://github.com/operasoftware/Emberwind) |
 | Emerald Bayou | MIT | [Vheissu/emerald-bayou](https://github.com/Vheissu/emerald-bayou) |
 | Emergency Mode | GPL-2.0-only | [RichTeaMan/emergency-mode](https://github.com/RichTeaMan/emergency-mode) |
@@ -1099,6 +1160,7 @@ Games: 3574.
 | escape-or-die | MIT | [js13kGames/escape-or-die](https://github.com/js13kGames/escape-or-die) |
 | esviji | MIT | [esviji/esviji](https://github.com/esviji/esviji) |
 | Euphrosine Wants Ten Dots | MIT | [Quinten/euphrosine-wants-ten-dots](https://github.com/Quinten/euphrosine-wants-ten-dots) |
+| Eve of AGI | free | [11leaf-studio on itch.io](https://11leaf-studio.itch.io/eve-of-agi) |
 | EverCraft Idle | free | [yukitarogames on itch.io](https://yukitarogames.itch.io/evercraft-idle) |
 | Every Alien Loves 404 | ISC | [devyumao/js13k-every-alien-loves-404](https://github.com/devyumao/js13k-every-alien-loves-404) |
 | Evil Glitch | ISC | [agar3s/devil-glitches](https://github.com/agar3s/devil-glitches) |
@@ -1124,6 +1186,7 @@ Games: 3574.
 | Extremadura Survivors | GPL-3.0-only | [sergiosanchezcustodio/extremadura-survivors](https://github.com/sergiosanchezcustodio/extremadura-survivors) |
 | Extremely Extreme Sports | MIT | [kuviman/extremely-extreme-sports](https://github.com/kuviman/extremely-extreme-sports) |
 | EYESORE | ISC | [studiouniverse/Eyesore](https://github.com/studiouniverse/Eyesore) |
+| F-F-F-F | free | [GoldenDreamStudio on itch.io](https://goldendreamstudio.itch.io/f-f-f-f) |
 | F1 Neuroevolution | MIT | [aifriend/f1-neuroevolution](https://github.com/aifriend/f1-neuroevolution) |
 | F1 Racer | MIT | [jatt47508/f1-racer](https://github.com/jatt47508/f1-racer) |
 | F117a Stealth Glider | MPL-2.0 | [catachresis-colloquium/F117a-Stealth-Glider](https://github.com/catachresis-colloquium/F117a-Stealth-Glider) |
@@ -1205,6 +1268,7 @@ Games: 3574.
 | Flight Deck | free | [cole_of_oklahoma on itch.io](https://cole-of-oklahoma.itch.io/flight-deck) |
 | Flightline Sprint | GPL-3.0-only | [VibezZzCoder/flightline-sprint](https://github.com/VibezZzCoder/flightline-sprint) |
 | Flip Flop | MIT | [js13kGames/flip-flop](https://github.com/js13kGames/flip-flop) |
+| Flip Jacks | free | [scottdoxey on itch.io](https://scottdoxey.itch.io/flip-jacks) |
 | Flippy | MIT | [Rybar/js13k_2015](https://github.com/Rybar/js13k_2015) |
 | Flirting | free | [Visager on itch.io](https://visager.itch.io/flirting) |
 | Flock | MIT | [flipcomputing/flock](https://github.com/flipcomputing/flock) |
@@ -1237,6 +1301,7 @@ Games: 3574.
 | Founders Way | AGPL-3.0-only | [tobeficv/founders-way](https://github.com/tobeficv/founders-way) |
 | Four Letter Blocks | MIT | [donkirkby/four-letter-blocks](https://github.com/donkirkby/four-letter-blocks) |
 | fourfold | MIT | [js13kGames/fourfold](https://github.com/js13kGames/fourfold) |
+| Fourpenny Zoo | free | [Mercury Wave on itch.io](https://mercurywave.itch.io/fourpenny-zoo) |
 | FPS2 | MIT | [Parking-Master/FPS2](https://github.com/Parking-Master/FPS2) |
 | FPV Drone Sim | MIT | [AndriiShramko/ShramkoGSFPV](https://github.com/AndriiShramko/ShramkoGSFPV) |
 | FractalAttackOnlineLite | MIT | [mrbid/FractalAttackOnlineLite](https://github.com/mrbid/FractalAttackOnlineLite) |
@@ -1296,6 +1361,7 @@ Games: 3574.
 | Gastown | Apache-2.0 | [nulljosh/gastown](https://github.com/nulljosh/gastown) |
 | Gauguin | GPL-3.0-only | [meikpiep/gauguin](https://github.com/meikpiep/gauguin) |
 | Gear of War | MIT | [js13kGames/gear-of-war](https://github.com/js13kGames/gear-of-war) |
+| GEAR SPIRIT SAGA | free | [HARA-K on itch.io](https://hara-k.itch.io/gear-spirit-saga) |
 | Gecko Blaster | ISC | [eoinmcg/gecko](https://github.com/eoinmcg/gecko) |
 | Gelavolt | MIT | [doczi-dominik/gelavolt](https://github.com/doczi-dominik/gelavolt) |
 | Gem of truth | MIT | [ryancat/js13k2019](https://github.com/ryancat/js13k2019) |
@@ -1317,6 +1383,7 @@ Games: 3574.
 | GH Space Shooter | MIT | [czl9707/gh-space-shooter](https://github.com/czl9707/gh-space-shooter) |
 | Ghibli Koi Pond | free | [fishnsteve on itch.io](https://fishnsteve.itch.io/ghibli-koi-pond) |
 | Ghost Mode | MIT | [js13kGames/ghost-mode](https://github.com/js13kGames/ghost-mode) |
+| Ghoti | free | [Witchery_Zzz on itch.io](https://witchery-zzz.itch.io/ghoti) |
 | Giant Leap | MIT | [js13kGames/giant-leap](https://github.com/js13kGames/giant-leap) |
 | Gib | MIT | [js13kGames/gib](https://github.com/js13kGames/gib) |
 | Gibbonacci | MIT | [martin-tale-archive/gibbonacci](https://github.com/martin-tale-archive/gibbonacci) |
@@ -1356,8 +1423,11 @@ Games: 3574.
 | Godot Roguelike | MIT | [statico/godot-roguelike-example](https://github.com/statico/godot-roguelike-example) |
 | godot wild jam 29 | MIT | [Mateus-Carmo31/godot-wild-jam-29](https://github.com/Mateus-Carmo31/godot-wild-jam-29) |
 | Godsbane Idle | free | [nyrio on itch.io](https://nyrio.itch.io/godsbane) |
+| GodsChess | free | [TwinStudioGame on itch.io](https://twinstudiogame.itch.io/godschess) |
 | Golden Goal: Football Manager | free | [Faltun on itch.io](https://faltun.itch.io/golden-goal) |
 | Golf Solitaire | GPL-2.0-only | [milsaware/Javascript-Golf-Solitaire](https://github.com/milsaware/Javascript-Golf-Solitaire) |
+| Golf Solitaire Roguelite | free | [hopem on itch.io](https://hopem.itch.io/golf-solitaire-roguelite) |
+| Good Coffee, Naples and your Trusty Deck of Cards | free | [RebelNightmare on itch.io](https://rebelnightmare.itch.io/good-coffee-naples-and-your-trusty-deck-of-cards) |
 | Good Dog | free | [M Dawg on itch.io](https://mdawg74.itch.io/good-dog) |
 | goodbye | free | [barrels on itch.io](https://artsybarrels.itch.io/goodbye) |
 | goodbye, doggy | free | [Picogram on itch.io](https://picogram.itch.io/goodbye-doggy) |
@@ -1402,6 +1472,7 @@ Games: 3574.
 | Hai Mahjong | free | [DBDigitalApps on itch.io](https://dbdigitalapps.itch.io/hai-mahjong) |
 | Hall of Humanity | AGPL-3.0-only | [VELD-Dev/hall-humanite](https://github.com/VELD-Dev/hall-humanite) |
 | Halloween Scrooge | free | [Vanade [ Hamilton Hour ] on itch.io](https://hamiltonhour.itch.io/halloween-scrooge) |
+| Hana-KoiPoker | free | [taka4um on itch.io](https://taka4um.itch.io/hana-koipoker) |
 | Hanafuda Koi-Koi | GPL-3.0-only | [c-w-z/hanafuda](https://github.com/c-w-z/hanafuda) |
 | Hand of the Spider | free | [aeprojects on itch.io](https://aeprojects.itch.io/bug-deckbuilder) |
 | Hang By A Thread | ISC | [js13kGames/hang-by-a-thread](https://github.com/js13kGames/hang-by-a-thread) |
@@ -1410,8 +1481,10 @@ Games: 3574.
 | Happy Birthday Jerry | MIT | [js13kGames/happy-birthday-jerry](https://github.com/js13kGames/happy-birthday-jerry) |
 | Happy Cat Tavern: Typing Challenge | free | [couriercatstudio on itch.io](https://couriercatstudio.itch.io/happy-cat-tavern) |
 | Hardware Constructor | free | [PandaGamesStudio on itch.io](https://pandagamesstudio.itch.io/hardware-constructor) |
+| HARK | free | [protzz on itch.io](https://protzz.itch.io/hark) |
 | Harvest Hollow | MIT | [KrasimirKralev/harvest-hollow](https://github.com/KrasimirKralev/harvest-hollow) |
 | Harvest the Field | free | [braendie on itch.io](https://braendie.itch.io/harvest-the-field) |
+| Hasan | free | [ami on itch.io](https://amigames.itch.io/hasan) |
 | Hatchstone | MIT | [helavika/hatchstone](https://github.com/helavika/hatchstone) |
 | Hayan Mara | GPL-3.0-only | [srvylod/hayan-mara](https://github.com/srvylod/hayan-mara) |
 | Haystacker – Needle in a Haystack Game | free | [ZoomyGames on itch.io](https://zoomygames.itch.io/haystacker) |
@@ -1443,6 +1516,7 @@ Games: 3574.
 | HexGL | MIT | [BKcore/HexGL](https://github.com/BKcore/HexGL) |
 | Hexit | MIT | [Calbabreaker/hexit](https://github.com/Calbabreaker/hexit) |
 | Hibernia | free | [JackOatley on itch.io](https://jackoatley.itch.io/hibernia) |
+| Hidden Legends Inc. The Vault Trading Card Game | free | [Kyro618 on itch.io](https://kyro618.itch.io/hidden-legends-inc-the-vault-trading-card-game) |
 | Hide and Seek | MIT | [arpittyagi102/HideandSeek](https://github.com/arpittyagi102/HideandSeek) |
 | Hideaway | MIT | [Homie-Wu/hideaway](https://github.com/Homie-Wu/hideaway) |
 | High Stakes: Idle Blackjack | free | [jayjay17 on itch.io](https://jayjay17.itch.io/high-stakes-idle-blackjack) |
@@ -1460,9 +1534,11 @@ Games: 3574.
 | Hollow Pines Farm | MIT | [ctbot000/hollow-pines-farm](https://github.com/ctbot000/hollow-pines-farm) |
 | Holy Craps! | free | [EhEye Games on itch.io](https://eheyegames.itch.io/holy-craps) |
 | Homicidy | free | [TheQuackory on itch.io](https://thequackory.itch.io/homicidy) |
+| Honest Abe Cannot Be Trusted | free | [checkmate101 on itch.io](https://checkmate101.itch.io/honest-abe) |
 | Honey Dress Up | free | [bun_tired on itch.io](https://bun-tired.itch.io/honey-dress-up) |
 | Hong Kong Mahjong Master | free | [leslie25 on itch.io](https://leslie25.itch.io/hk-mahjong-master) |
 | Hook A Fish | AGPL-3.0-only | [dammafra/hook-a-fish](https://github.com/dammafra/hook-a-fish) |
+| Hook Havoc | free | [colongkk on itch.io](https://colongkk.itch.io/hook-havoc) |
 | Hoosdere | GPL-3.0-only | [js13kGames/hoosdere](https://github.com/js13kGames/hoosdere) |
 | Hooves Of Hope | MIT | [js13kGames/hooves-of-hope](https://github.com/js13kGames/hooves-of-hope) |
 | Hoping for a Home | free | [AVeryShinyCoin on itch.io](https://averyshinycoin.itch.io/hoping-for-a-home) |
@@ -1531,6 +1607,7 @@ Games: 3574.
 | IdleGambler | free | [jeldrik on itch.io](https://jeldrik.itch.io/idlegambler) |
 | IdleGambling | MIT | [mfbulut/IdleGambling](https://github.com/mfbulut/IdleGambling) |
 | idleRPG | free | [Grajo69 on itch.io](https://grajo69.itch.io/idlerpg) |
+| Igisoro | free | [solawk on itch.io](https://solawk.itch.io/igisoro) |
 | Impact | MIT | [deciduously/impact](https://github.com/deciduously/impact) |
 | Impossible Solution | Apache-2.0 | [YYN192/impossible-solution](https://github.com/YYN192/impossible-solution) |
 | in ASCENT | MIT | [foumart/JS.13kGames.2021_inAscent](https://github.com/foumart/JS.13kGames.2021_inAscent) |
@@ -1605,6 +1682,7 @@ Games: 3574.
 | Jewelsback | MIT | [ErickPetru/js13k-jewelsback](https://github.com/ErickPetru/js13k-jewelsback) |
 | Jezzball Transgender | MIT | [tassaron/jezzball-transgender](https://github.com/tassaron/jezzball-transgender) |
 | Jimao | MIT | [odin1024/jimao](https://github.com/odin1024/jimao) |
+| Jimmy Blitz and the Rocket Dice | free | [BOIDBWAIN on itch.io](https://boidbwain.itch.io/rocketdice) |
 | JOB HUNTING 9000 (gamejam ver.) | free | [axetrax1 on itch.io](https://axetrax1.itch.io/job-hunting-9000) |
 | Joe's space | ISC | [montfoc/js13kgames2021](https://github.com/montfoc/js13kgames2021) |
 | Jogo da Memória | GPL-3.0-only | [victormalvao/Memory-game-BSI](https://github.com/victormalvao/Memory-game-BSI) |
@@ -1642,11 +1720,14 @@ Games: 3574.
 | JunoJS | MIT | [js13kGames/junojs](https://github.com/js13kGames/junojs) |
 | Juragan Koin | free | [yadut9225 on itch.io](https://yadut9225.itch.io/juragan-koin) |
 | Jurassic Nursery | MIT | [Platane/jurassic-nursery](https://github.com/Platane/jurassic-nursery) |
+| Just a card game | free | [zefo-zadkiel on itch.io](https://zefo-zadkiel.itch.io/just-a-card-game) |
 | Just Go Straight | MIT | [js13kGames/just-go-straight](https://github.com/js13kGames/just-go-straight) |
 | K1n3kt Archery | GPL-3.0-only | [js13kGames/k1n3kt-archery](https://github.com/js13kGames/k1n3kt-archery) |
+| Kaalub | free | [I Mukki Game Studio on itch.io](https://i-mukki-game-studio.itch.io/kaalub) |
 | Kaetram | MPL-2.0 | [Kaetram/Kaetram-Open](https://github.com/Kaetram/Kaetram-Open) |
 | Kaiju Dokan | MIT | [tanuu5/kaiju-dokan](https://github.com/tanuu5/kaiju-dokan) |
 | Kalidoface 2D | ISC | [yeemachine/kalidoface-2d](https://github.com/yeemachine/kalidoface-2d) |
+| KANG CASINO: Baccarat & Blackjack Simulator | free | [goonmig on itch.io](https://goonmig.itch.io/kang-casino) |
 | Kars | Apache-2.0 | [alvinwan/kars](https://github.com/alvinwan/kars) |
 | Kazukis Escape | MIT | [js13kGames/kazukis-escape](https://github.com/js13kGames/kazukis-escape) |
 | Kea | MIT | [cgbarlow/kea-game](https://github.com/cgbarlow/kea-game) |
@@ -1677,12 +1758,16 @@ Games: 3574.
 | Kittens Crossing | MIT | [js13kGames/kittens-crossing](https://github.com/js13kGames/kittens-crossing) |
 | Kittys Clawset | free | [Ash K on itch.io](https://ash-k.itch.io/kittys-clawset) |
 | Kleptokitty | MIT | [js13kGames/kleptokitty](https://github.com/js13kGames/kleptokitty) |
+| Klondike Solitaire: Pixel Edition | free | [Less Coded on itch.io](https://lesscoded.itch.io/klondike-solitaire-pixel-edition) |
 | Knight | MIT | [js13kGames/knight](https://github.com/js13kGames/knight) |
+| Knight-errant | free | [fractalsunrise on itch.io](https://fractalsunrise.itch.io/knight-errant) |
+| Knights and Rooks | free | [Stingby12 on itch.io](https://stingby12.itch.io/knights-and-rooks) |
 | Knights of Acre | MIT | [js13kGames/knights-of-acre](https://github.com/js13kGames/knights-of-acre) |
 | Knights Quest | MIT | [zjlabs/js13kgames2020-submission](https://github.com/zjlabs/js13kgames2020-submission) |
 | Knucklehead | free | [inboundshovel on itch.io](https://inboundshovel.itch.io/knucklehead) |
 | KomiksGJ2025 | GPL-3.0-only | [Muppetsg2/KomiksGJ2025](https://github.com/Muppetsg2/KomiksGJ2025) |
 | Konterball | MIT | [madebywild/konterball](https://github.com/madebywild/konterball) |
+| Kord | free | [octavegamesstudio on itch.io](https://octavegamesstudio.itch.io/kord) |
 | KRAKEN CATCH 'EM | free | [OmenSoft on itch.io](https://wompthecat.itch.io/kraken-catch-em) |
 | Krida | MIT | [shubhattin/krida](https://github.com/shubhattin/krida) |
 | Kristal Quest | MIT | [samme/kristal-quest](https://github.com/samme/kristal-quest) |
@@ -1716,6 +1801,7 @@ Games: 3574.
 | Last Viking | MIT | [sacerdev/last-viking](https://github.com/sacerdev/last-viking) |
 | Laundry in Debt | MIT | [kucingkode/laundry-in-debt](https://github.com/kucingkode/laundry-in-debt) |
 | Lavatro | free | [Stuck Pixel Studio on itch.io](https://stuck-pixel-studio.itch.io/lavatro) |
+| LawaK: Prompt & Pray | free | [LarchM on itch.io](https://larchm.itch.io/prompt-pray) |
 | Layoff Tycoon | free | [Doot on itch.io](https://dodoot.itch.io/layoff-tycoon) |
 | Lazar Inc | free | [aidenf-dev on itch.io](https://aidenf-dev.itch.io/lazar-inc) |
 | Lazer Car | MIT | [js13kGames/lazer-car](https://github.com/js13kGames/lazer-car) |
@@ -1734,6 +1820,8 @@ Games: 3574.
 | Leonida | MIT | [bridge-mind/leonida](https://github.com/bridge-mind/leonida) |
 | Lepricons Rush | MIT | [js13kGames/lepricons-rush](https://github.com/js13kGames/lepricons-rush) |
 | Let's Farm Incremental Game (Version 1) | free | [Benjamin Mai on itch.io](https://bcmai.itch.io/lets-farm-incremental-game) |
+| Levers of Democracy | free | [Phil42 on itch.io](https://phil42.itch.io/levers-of-democracy) |
+| Liar's Dice | free | [kainakamura on itch.io](https://kainakamura.itch.io/liars-dice) |
 | LibreCorsa | AGPL-3.0-only | [librecorsa/librecorsa](https://github.com/librecorsa/librecorsa) |
 | LibreCraft | ISC | [psiie/13k-voxelcraft](https://github.com/psiie/13k-voxelcraft) |
 | LibreHold | AGPL-3.0-only | [librehold-game/librehold](https://github.com/librehold-game/librehold) |
@@ -1815,9 +1903,11 @@ Games: 3574.
 | Lost Tab The Evil Autoplaying Video Strikes Again | MIT | [js13kGames/lost-tab-the-evil-autoplaying-video-strikes-again](https://github.com/js13kGames/lost-tab-the-evil-autoplaying-video-strikes-again) |
 | Lost Time | MIT | [js13kGames/lost-time](https://github.com/js13kGames/lost-time) |
 | Lost Vision | MIT | [js13kGames/lost-vision](https://github.com/js13kGames/lost-vision) |
+| Lotus Mahjong Solitaire | free | [LotusLampGames on itch.io](https://lotuslampgames.itch.io/lotus-mahjong-solitaire) |
 | Loud Maze | MIT | [js13kGames/loud-maze](https://github.com/js13kGames/loud-maze) |
 | LOVE TAKE BACK | free | [maduzu on itch.io](https://maduzu.itch.io/love-take-back) |
 | lowercase mine | free | [Kevin Hutchins on itch.io](https://khutchins.itch.io/lowercase-mine) |
+| Lowland Keepers | free | [twotinydice on itch.io](https://twotinydice.itch.io/lowland-keepers) |
 | Luanti (Minetest) | LGPL-2.1-only | [luanti-org/luanti](https://github.com/luanti-org/luanti) |
 | Lucky Alien | MIT | [deltea/luckyalien](https://github.com/deltea/luckyalien) |
 | Lucky Charm | ISC | [js13kGames/lucky-charm](https://github.com/js13kGames/lucky-charm) |
@@ -1833,22 +1923,28 @@ Games: 3574.
 | Mad Veggies | CC0-1.0 | [yopox/LD52](https://github.com/yopox/LD52) |
 | MADDI | free | [noahuxui on itch.io](https://noahuxui.itch.io/maddi) |
 | Magic Attic | MIT | [BeastX889/magic-attic](https://github.com/BeastX889/magic-attic) |
+| Magic Memory | free | [Edna Novoa on itch.io](https://shuni-ata.itch.io/magic-memory) |
 | Magic Sevens | free | [aokengames on itch.io](https://aokengames.itch.io/magic-sevens) |
 | Magic Tower Custom Codex | MIT | [HK-Kenneth/magic-tower-custom-codex](https://github.com/HK-Kenneth/magic-tower-custom-codex) |
 | magik-404 | CC0-1.0 | [js13kGames/magik-404](https://github.com/js13kGames/magik-404) |
 | Magna Carta | MIT | [anttihaavikko/magna-carta](https://github.com/anttihaavikko/magna-carta) |
 | Mahalle Tactics | MIT | [busrakoyuncu/mahalle-tactics](https://github.com/busrakoyuncu/mahalle-tactics) |
+| Maharf | free | [BaracktoLight on itch.io](https://baracktolight.itch.io/maharf) |
 | Mahjong | Unlicense | [jesuslovestyler/Mahjong](https://github.com/jesuslovestyler/Mahjong) |
+| Mahjong Bloom | free | [Qizhou-Guo on itch.io](https://qizhou-guo.itch.io/mahjong-bloom) |
 | Mahjong Burrow | free | [NewKrok on itch.io](https://newkrok.itch.io/mahjong-burrow) |
 | Mahjong Connect | free | [ifcoltransg on itch.io](https://ifcoltransg.itch.io/mahjong-connect) |
 | Mahjong Dubai — 16-Tile Taiwanese Mahjong | free | [mahjongdubai on itch.io](https://mahjongdubai.itch.io/mahjong-dubai) |
 | Mahjong Hangout | free | [balqisgautama on itch.io](https://balqisgautama.itch.io/mahjong-hangout) |
+| Mahjong Hearth | free | [yonderkit on itch.io](https://yonderkit.itch.io/mahjong-hearth) |
 | Mahjong Legend: Solitaire | free | [kiss3lue on itch.io](https://kiss3lue.itch.io/mahjong-legend-solitaire) |
 | Mahjong On Wings | free | [NinjaSlave on itch.io](https://ninjaslave.itch.io/mojang-on-wings) |
 | Mahjong Rift · 雀境：无限摸牌 | free | [PDNZ on itch.io](https://pdnz.itch.io/mahjong-rift) |
 | Mahjong Sanctuary – Free Mahjong Solitaire | free | [Klyo Games on itch.io](https://klyogames.itch.io/mahjong-sanctuary) |
 | Mahjong Solitaire: Acorn Garden | free | [dotorium on itch.io](https://dotorium.itch.io/mahjong-acorn-garden) |
 | Mahjong Steps — 4-Player Mahjong (Not Solitaire) | free | [francisling on itch.io](https://francisling.itch.io/mahjong-steps-4-player-authentic-mahjong-not-solitaire) |
+| Mahjong War | free | [Less is Pie on itch.io](https://less-is-pie.itch.io/mahjong-war) |
+| Mahjong Zen | free | [handygames_studio on itch.io](https://handygames-studio.itch.io/mahjong-zen) |
 | Mahjong: Jade & Gold | free | [MiecioG on itch.io](https://mieciog.itch.io/mahjong-jade-gold) |
 | Mahou Shoujo Santa Claus | free | [tenshistudios on itch.io](https://tenshistudios.itch.io/mahou-shoujo-santa-claus) |
 | Mai | MIT | [js13kGames/mai](https://github.com/js13kGames/mai) |
@@ -1918,10 +2014,12 @@ Games: 3574.
 | Memory Game | Apache-2.0 | [sromku/memory-game](https://github.com/sromku/memory-game) |
 | Mencabrona Stealing Simulator | free | [vila6 on itch.io](https://vila6.itch.io/mencabrona) |
 | Mend | free | [Point N' Sheep on itch.io](https://pointnsheep.itch.io/mend) |
+| Menhir Mahjong | free | [Travelling Korrigan on itch.io](https://travellingkorrigan.itch.io/menhir-mahjong) |
 | Meoq N Shadow | AGPL-3.0-only | [js13kGames/meoq-n-shadow](https://github.com/js13kGames/meoq-n-shadow) |
 | Meow Meow Fuzzyface | MIT | [choar816/meow-meow-fuzzyface](https://github.com/choar816/meow-meow-fuzzyface) |
 | Meow Mountain | MIT | [js13kGames/meow-mountain](https://github.com/js13kGames/meow-mountain) |
 | Merge & Devour | free | [hmn3rrr on itch.io](https://hmn3rrr.itch.io/merge-devour) |
+| Merge Solitaire | free | [Sandro Ponticelli on itch.io](https://liteninja.itch.io/mergesolitaire) |
 | MergeCiv | free | [defsnot on itch.io](https://defsnot.itch.io/mergeciv) |
 | Merry Sling | MIT | [BMKoscak/merry-sling](https://github.com/BMKoscak/merry-sling) |
 | Metamorph Overlord! | free | [Z_Teal on itch.io](https://z-teal.itch.io/metamorph-overlord) |
@@ -1934,6 +2032,7 @@ Games: 3574.
 | micropolisJS | GPL-3.0-only | [graememcc/micropolisJS.git](https://github.com/graememcc/micropolisJS.git) |
 | midfightmasses | Apache-2.0 | [toastergoldie/midfightmasses](https://github.com/toastergoldie/midfightmasses) |
 | Midnight Idle | free | [AccurateCat on itch.io](https://accuratecat.itch.io/midnight-idle) |
+| MIDNIGHT INTERROGATION | free | [haruka_apps on itch.io](https://haruka-apps-games.itch.io/midnight-interrogation) |
 | Midnight Paws | MIT | [js13kGames/midnight-paws](https://github.com/js13kGames/midnight-paws) |
 | Midnight Prowler | MIT | [Liang-CH/Midnight-Prowler](https://github.com/Liang-CH/Midnight-Prowler) |
 | Midwest Goodbye | free | [nonstick-studios-llc on itch.io](https://nonstick-studios-llc.itch.io/midwest-goodbye) |
@@ -2016,6 +2115,7 @@ Games: 3574.
 | MU: Valley of the Unasked | free | [quietkit on itch.io](https://quietkit.itch.io/mu-valley-of-the-unasked) |
 | Mugen Studio | MIT | [energyjp/mugen-studio](https://github.com/energyjp/mugen-studio) |
 | Multi-Shine | free | [Ian on itch.io](https://savetheseasons.itch.io/multi-shine) |
+| Multiplayer Big Two /Big 2 大老二 鋤大弟 | free | [remonvs on itch.io](https://remonvs.itch.io/big-two) |
 | Multiplayer X O | MIT | [CodingWithEnjoy/React-Multiplayer-X-O](https://github.com/CodingWithEnjoy/React-Multiplayer-X-O) |
 | Murder Map Monkey | MIT | [baturinsky/mumamo](https://github.com/baturinsky/mumamo) |
 | Muse MIDI DX | GPL-3.0-only | [shan-sherif/muse-midi-dx](https://github.com/shan-sherif/muse-midi-dx) |
@@ -2023,6 +2123,7 @@ Games: 3574.
 | Music Video Games | BSD-3-Clause | [GizClaw/music-video-games](https://github.com/GizClaw/music-video-games) |
 | Musical Match Saga | MIT | [hannahro15/Musical-Match-Saga](https://github.com/hannahro15/Musical-Match-Saga) |
 | my father's long, long legs | free | [ztul on itch.io](https://ztul.itch.io/mflll) |
+| My Game Closet | free | [jfurd1337 on itch.io](https://jfurd1337.itch.io/my-game-closet) |
 | My Keyboard is Full of Ants! | free | [plasmastarfish on itch.io](https://plasmastarfish.itch.io/my-keyboard-is-full-of-ants) |
 | my micro room | free | [mkrysht on itch.io](https://mkrysht.itch.io/my-micro-room) |
 | My Minions Can't be This INCOMPETENT! | free | [tenafe on itch.io](https://tenafe.itch.io/mmcbti) |
@@ -2030,6 +2131,7 @@ Games: 3574.
 | My Uncle Says I Can Make $1.000.000 on the Internet | free | [Xackii on itch.io](https://xackii.itch.io/my-uncle-says-i-can-make-1000000-on-the-internet) |
 | My Vampire Boyfriend Smokes Lucky Strikes | free | [justacarrot on itch.io](https://justacarrot.itch.io/my-vampire-boyfriend-smokes-lucky-strikes) |
 | Mycelium Runner | free | [digitarium on itch.io](https://digitarium.itch.io/mycelium-runner) |
+| Mythgard | free | [rhinogamesinc on itch.io](https://rhinogamesinc.itch.io/mythgard) |
 | Mythical Meadows Godot | MPL-2.0 | [jhanp12/mythical-meadows-godot](https://github.com/jhanp12/mythical-meadows-godot) |
 | N-Body Gravity | MIT | [lemmingapex/n-body-gravity](https://github.com/lemmingapex/n-body-gravity) |
 | n-gon | GPL-3.0-only | [landgreen/n-gon.git](https://github.com/landgreen/n-gon.git) |
@@ -2049,6 +2151,7 @@ Games: 3574.
 | necrotic-commander | MIT | [js13kGames/necrotic-commander](https://github.com/js13kGames/necrotic-commander) |
 | Need for JS | MIT | [tinawebdev/need-for-js](https://github.com/tinawebdev/need-for-js) |
 | Neko Shift | Apache-2.0 | [euuuuuuan/neko-shift-public](https://github.com/euuuuuuan/neko-shift-public) |
+| Neko-Hado Exodus | free | [Neko-Hado Project on itch.io](https://nekohadoh.itch.io/neko-hado-exodus) |
 | NEO REPAIR: KAWAIITECH | MIT | [aureahora/neo-repair-kawaiitech](https://github.com/aureahora/neo-repair-kawaiitech) |
 | Neon Arena | MIT | [Byjuanga/Neon-arena](https://github.com/Byjuanga/Neon-arena) |
 | Neon Breaker | MIT | [UCAS-yangxb/neon-breaker](https://github.com/UCAS-yangxb/neon-breaker) |
@@ -2059,6 +2162,7 @@ Games: 3574.
 | Neon Ledger | MIT | [jeiel85/neon-ledger](https://github.com/jeiel85/neon-ledger) |
 | Neon Mayhem | Apache-2.0 | [pranshuparmar/neon-mayhem](https://github.com/pranshuparmar/neon-mayhem) |
 | Neon Maze | MIT | [ColinAIbyte/neon-maze](https://github.com/ColinAIbyte/neon-maze) |
+| Neon Pact | free | [pixelhearth on itch.io](https://pixelhearth.itch.io/neon-pact) |
 | Neon Racing | MIT | [bhanu2006-24/racing-game](https://github.com/bhanu2006-24/racing-game) |
 | Neon Serpent | MIT | [HH200606/neon-serpent](https://github.com/HH200606/neon-serpent) |
 | Neon Siege | MIT | [123a-lhw/neon-siege](https://github.com/123a-lhw/neon-siege) |
@@ -2093,6 +2197,7 @@ Games: 3574.
 | Nightclub showdown | free | [Deepnight Games on itch.io](https://deepnight.itch.io/nightclub-showdown) |
 | nilo | MIT | [js13kGames/nilo](https://github.com/js13kGames/nilo) |
 | Nine Lives Later - Deja Meow | ISC | [stefanforsberg/js13k2025](https://github.com/stefanforsberg/js13k2025) |
+| NINE SEALS | free | [wailcraft on itch.io](https://wailcraft.itch.io/nine-seals-journal) |
 | Nitro Lancer | MIT | [VitSoonYoung/SpriteStack2D](https://github.com/VitSoonYoung/SpriteStack2D) |
 | Nixie FX | MIT | [azakhary/nixie-fx](https://github.com/azakhary/nixie-fx) |
 | NO Flight Zone 13 | MIT | [js13kGames/no-flight-zone-13](https://github.com/js13kGames/no-flight-zone-13) |
@@ -2105,6 +2210,7 @@ Games: 3574.
 | Noggin Thumper | free | [DaylenGG on itch.io](https://daylengg.itch.io/noggin-thumper) |
 | Noi Trieu Ngu | MIT | [leky90/noi-trieu-ngu](https://github.com/leky90/noi-trieu-ngu) |
 | Noir Walking Simulator | GPL-3.0-only | [dvhx/game-noir-walking-simulator](https://github.com/dvhx/game-noir-walking-simulator) |
+| Nomad City | free | [dielecktrik on itch.io](https://dielecktrik.itch.io/nomad-city) |
 | Nomis | MIT | [js13kGames/nomis](https://github.com/js13kGames/nomis) |
 | Nomis 2 | MIT | [js13kGames/nomis-2](https://github.com/js13kGames/nomis-2) |
 | Non Mewtonian Cat | GPL-3.0-only | [js13kGames/non-mewtonian-cat](https://github.com/js13kGames/non-mewtonian-cat) |
@@ -2129,6 +2235,7 @@ Games: 3574.
 | Numerus Maximus | GPL-3.0-only | [SimplePotential/NumerusMaximus](https://github.com/SimplePotential/NumerusMaximus) |
 | Nurse Boy 0 | free | [bun_tired on itch.io](https://bun-tired.itch.io/nurse-boy-0) |
 | NXTWPN10 | free | [Graeme Borland on itch.io](https://graebor.itch.io/nxtwpn10) |
+| NyangNyang Majong | free | [SHONEUNGSUK on itch.io](https://shoneungsuk.itch.io/nyanmahjong-skymaru) |
 | Nyx Felis And Lampyris | MIT | [js13kGames/nyx-felis-and-lampyris](https://github.com/js13kGames/nyx-felis-and-lampyris) |
 | O Empire Reborn | MIT | [aeiouvcode/o-empire-reborn](https://github.com/aeiouvcode/o-empire-reborn) |
 | Oath | GPL-3.0-only | [kiedtl/roguelike](https://github.com/kiedtl/roguelike) |
@@ -2173,6 +2280,7 @@ Games: 3574.
 | One More Legion | free | [ali_ayan on itch.io](https://ali-ayan.itch.io/one-more-legion) |
 | One More Siege | free | [yaxworks on itch.io](https://yaxworks.itch.io/one-more-siege) |
 | One Punch 1000 Demons | MIT | [js13kGames/one-punch-1000-demons](https://github.com/js13kGames/one-punch-1000-demons) |
+| One Sword Jianghu | free | [chaosluar on itch.io](https://chaosluar.itch.io/one-sword-jianghu) |
 | one-guard | Unlicense | [js13kGames/one-guard](https://github.com/js13kGames/one-guard) |
 | OnePixel | free | [alexdotcodes on itch.io](https://alexdotcodes.itch.io/onepixel) |
 | Onirica | free | [flatworld on itch.io](https://flatworld.itch.io/onirica) |
@@ -2194,6 +2302,7 @@ Games: 3574.
 | OpenXcom | GPL-3.0-only | [mrmrcoleman/OpenXcomWASM](https://github.com/mrmrcoleman/OpenXcomWASM) |
 | Operation Cleanaholeic | MIT | [js13kGames/operation-cleanaholeic](https://github.com/js13kGames/operation-cleanaholeic) |
 | Operation Ironhold | MIT | [StarKnightt/operation-ironhold](https://github.com/StarKnightt/operation-ironhold) |
+| Oracle of Prosdokia | free | [ImpliedAmpersand on itch.io](https://impliedampersand.itch.io/oracle-of-prosdokia) |
 | Orb Of Creation | free | [Marple on itch.io](https://marple.itch.io/orb-of-creation) |
 | Orbit Hopper | MIT | [Md-Manam-Khan/Orbit-Hopper](https://github.com/Md-Manam-Khan/Orbit-Hopper) |
 | Orbit Jump | MIT | [js13kGames/orbit-jump](https://github.com/js13kGames/orbit-jump) |
@@ -2247,6 +2356,7 @@ Games: 3574.
 | Pangrum | MIT | [danielroe/pangrum](https://github.com/danielroe/pangrum) |
 | Panzer | MIT | [saklis/Panzer](https://github.com/saklis/Panzer) |
 | Panzercorn | MIT | [js13kGames/panzercorn](https://github.com/js13kGames/panzercorn) |
+| Papá Presente | free | [lealdexter on itch.io](https://lealdexter.itch.io/papa-presente) |
 | Paper Plane | free | [slecornu on itch.io](https://slecornu.itch.io/paper-plane) |
 | Paper Press Factory | free | [olirud on itch.io](https://olirud.itch.io/paper-press-factory) |
 | Paperback | ISC | [zalan24/Paperback](https://github.com/zalan24/Paperback) |
@@ -2309,6 +2419,7 @@ Games: 3574.
 | Ping Pong | MIT | [pkprajapati7402/Ping-Pong-Game](https://github.com/pkprajapati7402/Ping-Pong-Game) |
 | Pinpaws | MIT | [Sandeep-AIPM/pinpaws](https://github.com/Sandeep-AIPM/pinpaws) |
 | Pip | MIT | [playpip/pip-web](https://github.com/playpip/pip-web) |
+| PIP PIP HOORAY! | free | [rentonl on itch.io](https://rentonl.itch.io/pip-pip-hooray) |
 | Pirates of the Glitchy Sea | MIT | [js13kGames/pirates-of-the-glitchy-sea](https://github.com/js13kGames/pirates-of-the-glitchy-sea) |
 | Pixel | MIT | [carlosrafaelgn/pixel](https://github.com/carlosrafaelgn/pixel) |
 | Pixel Cricket | MIT | [Vimal9RAM-NAP/pixel-cricket](https://github.com/Vimal9RAM-NAP/pixel-cricket) |
@@ -2353,9 +2464,13 @@ Games: 3574.
 | Poke Survivors | MIT | [giovanneluna/poke-survivors](https://github.com/giovanneluna/poke-survivors) |
 | PokeLock | MIT | [emberwing-dash/PokeLock](https://github.com/emberwing-dash/PokeLock) |
 | Pokemon Survivors | MIT | [pedrobarretto/pokemon-survivors](https://github.com/pedrobarretto/pokemon-survivors) |
+| Poker | free | [t0astedchipz on itch.io](https://t0astedchipz.itch.io/poker) |
 | POKER FACE | free | [T4RAN on itch.io](https://t4ran.itch.io/poker-face) |
+| Poker Flash Royale | free | [pokerroyal on itch.io](https://pokerroyal.itch.io/poker-flash-royale) |
 | Poker Mysterio | MIT | [js13kGames/poker-mysterio](https://github.com/js13kGames/poker-mysterio) |
+| Poker Offline | free | [natomarcacini on itch.io](https://natomarcacini.itch.io/poker-offline) |
 | Poker Penguin | MIT | [AlessandroBonomo28/Poker-Penguin](https://github.com/AlessandroBonomo28/Poker-Penguin) |
+| Poker Realms | free | [rebornasyou on itch.io](https://rebornasyou.itch.io/poker-realms) |
 | Poker x Slots | free | [Valkamo on itch.io](https://valkamo.itch.io/pokerxslots) |
 | Poker-Man | free | [lavwa on itch.io](https://lavwa.itch.io/poker-man) |
 | PokerTH | AGPL-3.0-only | [narmod/pokerth-web-client](https://github.com/narmod/pokerth-web-client) |
@@ -2399,6 +2514,7 @@ Games: 3574.
 | Prison Escape | MIT | [js13kGames/prison-escape](https://github.com/js13kGames/prison-escape) |
 | Pro Pool | MIT | [XingS117/pro-pool](https://github.com/XingS117/pro-pool) |
 | Probably Poker | free | [tonyfinale on itch.io](https://tonyfinale.itch.io/probably-poker) |
+| Processo Seletivo | free | [Suna on itch.io](https://sunanowakusei.itch.io/processo-seletivo) |
 | PROCRASTINAIRE: Solitairy Confinement | free | [cloakedninjas on itch.io](https://cloakedninjas.itch.io/procrastinaire) |
 | Programmer Quest | ISC | [NicolaPasquali/offline-game](https://github.com/NicolaPasquali/offline-game) |
 | Progress Knight | Unlicense | [ihtasham42/progress-knight](https://github.com/ihtasham42/progress-knight) |
@@ -2438,6 +2554,7 @@ Games: 3574.
 | Puzzle Black Cat Combat | MIT | [js13kGames/puzzle-black-cat-combat](https://github.com/js13kGames/puzzle-black-cat-combat) |
 | Puzzle From Hell | Apache-2.0 | [js13kGames/puzzle-from-hell](https://github.com/js13kGames/puzzle-from-hell) |
 | PuzzleScript | MIT | [increpare/PuzzleScript.git](https://github.com/increpare/PuzzleScript.git) |
+| PuzzleTro | free | [lyingdragon on itch.io](https://lyingdragon.itch.io/puzzletro) |
 | PvZ | Apache-2.0 | [evilgaoshu/PvZ](https://github.com/evilgaoshu/PvZ) |
 | PyChess | AGPL-3.0-only | [gbtami/pychess-variants](https://github.com/gbtami/pychess-variants) |
 | Q1K3 | MIT | [phoboslab/q1k3](https://github.com/phoboslab/q1k3) |
@@ -2450,6 +2567,7 @@ Games: 3574.
 | Quantum | MIT | [stared/quantum-game](https://github.com/stared/quantum-game) |
 | Quantum Cell: An Idle Evolution | free | [happydistractionsstudio on itch.io](https://happydistractionsstudio.itch.io/quantum-cell-an-idle-evolution) |
 | Quantum Dodge (Jam Edition) | free | [barribob on itch.io](https://barribob.itch.io/quantum-dodge) |
+| Quarantine Poker | free | [hugopeeters on itch.io](https://hugopeeters.itch.io/quarantine-poker) |
 | Quark | GPL-3.0-only | [jusemon/quark](https://github.com/jusemon/quark) |
 | Quick Dungeon Crawler on Demand | AGPL-3.0-only | [Werkstattl/quick-dungeon-crawler-rpg-od](https://github.com/Werkstattl/quick-dungeon-crawler-rpg-od) |
 | Quick Kingdoms | free | [Corey Hardt on itch.io](https://coreyhardt.itch.io/quick-kingdoms) |
@@ -2507,6 +2625,7 @@ Games: 3574.
 | Real Friends | free | [jakeberry on itch.io](https://jakeberry.itch.io/real-friends) |
 | Realms IN Embers | AGPL-3.0-only | [michael-chipmates/realms-in-embers](https://github.com/michael-chipmates/realms-in-embers) |
 | Rebound | ISC | [coderitual/rebound](https://github.com/coderitual/rebound) |
+| Recollectus | free | [SlightlyMadman on itch.io](https://slightlymadman.itch.io/recollectus) |
 | Rectball | GPL-3.0-only | [danirod/rectball](https://github.com/danirod/rectball) |
 | ReCycler | free | [Lemespien on itch.io](https://lemespien.itch.io/recycler) |
 | Red Billion | GPL-3.0-only | [Costava/red-billion](https://github.com/Costava/red-billion) |
@@ -2522,6 +2641,7 @@ Games: 3574.
 | Regresso | MIT | [lopis/regresso](https://github.com/lopis/regresso) |
 | Reldens | MIT | [damian-pastorini/reldens](https://github.com/damian-pastorini/reldens) |
 | Remixed Dungeon | GPL-3.0-only | [NYRDS/remixed-dungeon](https://github.com/NYRDS/remixed-dungeon) |
+| REMORSE CHESS | free | [Watheus Henry on itch.io](https://watheushenry.itch.io/remorse-chess) |
 | Renpy Match3 | MIT | [remarkablegames/renpy-match3](https://github.com/remarkablegames/renpy-match3) |
 | Repeewsenim | MIT | [chinchang/js13k-2019](https://github.com/chinchang/js13k-2019) |
 | Repeewsenim VR | MIT | [chinchang/js13k-2019-2](https://github.com/chinchang/js13k-2019-2) |
@@ -2570,6 +2690,7 @@ Games: 3574.
 | Rising Wind Island | free | [Shiv Games on itch.io](https://shivart.itch.io/rising-wind-island) |
 | Risky Nav | MIT | [js13kGames/risky-nav](https://github.com/js13kGames/risky-nav) |
 | Risofauna | free | [unless games on itch.io](https://unlessgames.itch.io/risofauna) |
+| Ritual generator | free | [Kes Beacon on itch.io](https://kesbeacon.itch.io/ritual-generator) |
 | River Morning | MIT | [StarKnightt/river-morning](https://github.com/StarKnightt/river-morning) |
 | River Raid 2K | MIT | [joaoneto/river-raid-2k](https://github.com/joaoneto/river-raid-2k) |
 | River Tiles | free | [Llewelyn 'NylePudding' Griffiths on itch.io](https://nylepudding.itch.io/river-tiles) |
@@ -2603,6 +2724,8 @@ Games: 3574.
 | Roclicker | AGPL-3.0-only | [teri-farti/Roclicker](https://github.com/teri-farti/Roclicker) |
 | Rocqsweeper | MIT | [joom/rocqsweeper](https://github.com/joom/rocqsweeper) |
 | Rogue | ISC | [cjshmyr/rogue](https://github.com/cjshmyr/rogue) |
+| Rogue Holdem · After Hours | free | [demystify on itch.io](https://demystify.itch.io/rogue-holdem-after-hours) |
+| Rogue Quest | free | [curds-crowns on itch.io](https://curds-crowns.itch.io/rogue-quest) |
 | Rogue Solitaire | free | [Profour on itch.io](https://profour.itch.io/roguesolitaire) |
 | Rogue Vector | free | [chaostheorygames on itch.io](https://chaostheorygames.itch.io/rogue-vector) |
 | Roguelike Universe: Visualising Influence | MIT | [Spaxe/roguelike-universe](https://github.com/Spaxe/roguelike-universe) |
@@ -2627,7 +2750,9 @@ Games: 3574.
 | Round Robin | MIT | [js13kGames/round-robin](https://github.com/js13kGames/round-robin) |
 | Round Royale | MIT | [coderitual/round-royale](https://github.com/coderitual/round-royale) |
 | Roundabout: ~ Roguelike & Rythm ~ Trading Bard Game | free | [manchae on itch.io](https://manchae.itch.io/roundabout-roguelike-rythm-trading-bard-game) |
+| Routemania | free | [Roadtrip Games on itch.io](https://roadtripgames.itch.io/routemania) |
 | Row | ISC | [js13kGames/row](https://github.com/js13kGames/row) |
+| Royal Downfall | free | [Antoine L. on itch.io](https://ledoc.itch.io/royal-downfall) |
 | Royal Game of Ur | MIT | [RoyalUr/RoyalUr.net](https://github.com/RoyalUr/RoyalUr.net) |
 | Royal Ur | BSD-3-Clause | [danaugrs/royal-ur](https://github.com/danaugrs/royal-ur) |
 | Roygbiv | MIT | [js13kGames/roygbiv](https://github.com/js13kGames/roygbiv) |
@@ -2646,6 +2771,7 @@ Games: 3574.
 | Rune Factory | free | [Funday Games on itch.io](https://funday-games.itch.io/rune-factory) |
 | RuneCut | free | [angrypickle92 on itch.io](https://angrypickle92.itch.io/runecut) |
 | Runekeeper | MIT | [arikwex/runekeeper](https://github.com/arikwex/runekeeper) |
+| RunicForce | free | [quasilyte on itch.io](https://quasilyte.itch.io/runicforce) |
 | Runicorn Zombie Apocalypse | MIT | [js13kGames/runicorn-zombie-apocalypse](https://github.com/js13kGames/runicorn-zombie-apocalypse) |
 | Rush TO The Rainbow | MIT | [js13kGames/rush-to-the-rainbow](https://github.com/js13kGames/rush-to-the-rainbow) |
 | Rush Tower | free | [Rush Tower on itch.io](https://rush-tower.itch.io/rush-tower) |
@@ -2665,6 +2791,7 @@ Games: 3574.
 | Sanalbahce | MIT | [BatuhanKlcky/sanalbahce](https://github.com/BatuhanKlcky/sanalbahce) |
 | Sandboxels | MIT | [R74nCom/sandboxels](https://github.com/R74nCom/sandboxels) |
 | Sandspiel | MIT | [MaxBittker/sandspiel](https://github.com/MaxBittker/sandspiel) |
+| Sandu ish! | free | [prismagamelab on itch.io](https://prismagamelab.itch.io/sandu-ish) |
 | Sandwerk | free | [PizzaChalle on itch.io](https://pizzachalle.itch.io/sandwerk-sand-removing-game) |
 | Santy is Home | free | [kulu on itch.io](https://kulurc.itch.io/santy-is-home) |
 | Saptcha | MIT | [js13kGames/saptcha](https://github.com/js13kGames/saptcha) |
@@ -2686,6 +2813,7 @@ Games: 3574.
 | Scissors' Solitude | free | [puleo on itch.io](https://puleo.itch.io/scissors-solitude) |
 | scrap arena | MIT | [Malek-Debug/scrap-arena](https://github.com/Malek-Debug/scrap-arena) |
 | Scrap Signal | MIT | [kodzukye/scrap-signal](https://github.com/kodzukye/scrap-signal) |
+| ScrapBoys | free | [nibellink on itch.io](https://nibellink.itch.io/scrapboys) |
 | Scrapyard Robot (Mobile) | free | [dadddydarko on itch.io](https://dadddydarko.itch.io/scrapyard-robot-mobile) |
 | ScrapyardSteal | MIT | [stephthedevops/ScrapyardSteal](https://github.com/stephthedevops/ScrapyardSteal) |
 | Scribble | MIT | [scriptnull/scribble](https://github.com/scriptnull/scribble) |
@@ -2701,6 +2829,7 @@ Games: 3574.
 | Sector 29: Last Light | free | [Sector29game on itch.io](https://sector29game.itch.io/sector-29-last-light) |
 | Secure Club | MIT | [YashRana738/The-Secure-Club](https://github.com/YashRana738/The-Secure-Club) |
 | Seedlands Sandbox | Apache-2.0 | [seedlands-game/seedlands-web-sandbox](https://github.com/seedlands-game/seedlands-web-sandbox) |
+| Segfault | free | [MicroGames on itch.io](https://videogiochitop.itch.io/segfault) |
 | semantle umap | MIT | [derpylz/semantle_umap](https://github.com/derpylz/semantle_umap) |
 | senshi | MIT | [js13kGames/senshi](https://github.com/js13kGames/senshi) |
 | Series of Tubes | MIT | [fjaeckel/seriesoftubes](https://github.com/fjaeckel/seriesoftubes) |
@@ -2737,6 +2866,7 @@ Games: 3574.
 | SHIFTer | Unlicense | [mixiotez/SHIFTer](https://github.com/mixiotez/SHIFTer) |
 | Shikken | MIT | [js13kGames/shikken](https://github.com/js13kGames/shikken) |
 | ShippedTooSoon | GPL-3.0-only | [geekymoose/ShippedTooSoon](https://github.com/geekymoose/ShippedTooSoon) |
+| Shithead | free | [Tuesday Club on itch.io](https://tc-tuesday-club.itch.io/shithead) |
 | Shleep | free | [bippinbits on itch.io](https://bippinbits.itch.io/shleep) |
 | Shmup.re | MIT | [af/shmup.re](https://github.com/af/shmup.re) |
 | Shooooooot | ISC | [js13kGames/shooooooot](https://github.com/js13kGames/shooooooot) |
@@ -2752,6 +2882,7 @@ Games: 3574.
 | Shroomspire | free | [megurte on itch.io](https://megurte.itch.io/shroomspire) |
 | Shutdown | MIT | [js13kGames/shutdown](https://github.com/js13kGames/shutdown) |
 | SHUTTLEDECK | ISC | [arikwex/space-js13k2021](https://github.com/arikwex/space-js13k2021) |
+| SiameseChess | free | [FaMuLan on itch.io](https://famulan.itch.io/siamesechess) |
 | Signal | MIT | [DavidWang1231/signal-defender](https://github.com/DavidWang1231/signal-defender) |
 | Signal Decay | MIT | [js13kGames/signal-decay](https://github.com/js13kGames/signal-decay) |
 | Signal King | free | [tetramollaxx on itch.io](https://tetramollaxx.itch.io/ld59) |
@@ -2782,6 +2913,7 @@ Games: 3574.
 | Sketchy Individuals | free | [shawcat on itch.io](https://shawcat.itch.io/sketchy-individuals) |
 | skifree.js | MIT | [basicallydan/skifree.js.git](https://github.com/basicallydan/skifree.js.git) |
 | Skill Check Simulator | free | [4ydam on itch.io](https://4ydam.itch.io/skill-check-simulator) |
+| Skin That Smoke Wagon! | free | [communiongames on itch.io](https://communiongames.itch.io/skin-that-smoke-wagon) |
 | Skinymo | free | [Marmotte Thor on itch.io](https://marmotte-thor.itch.io/skinymo) |
 | Skull Ocean | MIT | [js13kGames/skull-ocean](https://github.com/js13kGames/skull-ocean) |
 | Sky Isles | MIT | [stas4000/sky-isles](https://github.com/stas4000/sky-isles) |
@@ -2804,6 +2936,8 @@ Games: 3574.
 | Slot Tactics | free | [hmishatv on itch.io](https://hmishatv.itch.io/slot-tactics) |
 | Slotforge Tower Defense | free | [tgairborne on itch.io](https://tgairborne.itch.io/slotforge-tower-defense) |
 | SlotJS | MIT | [Danziger/slotjs](https://github.com/Danziger/slotjs) |
+| SLOTMATE | free | [YDG on itch.io](https://ydg-dev.itch.io/slotmate) |
+| Slotro | free | [greenlvrgames on itch.io](https://greenlvrgames.itch.io/slotro) |
 | Slots & Sorcery | free | [Milkbag Games on itch.io](https://milkbaggames.itch.io/slots-and-sorcery) |
 | Slugoborus | free | [Yogurt The Horse on itch.io](https://yogurtthehorse.itch.io/slugoborus) |
 | Slumber's Lumber | free | [DameGev on itch.io](https://damegev.itch.io/slumbers-lumber) |
@@ -2858,6 +2992,7 @@ Games: 3574.
 | Solitaire | GPL-3.0-only | [milsaware/Javascript-Solitaire](https://github.com/milsaware/Javascript-Solitaire) |
 | Solitaire : Klondike | free | [wmcmurray on itch.io](https://wmcmurray.itch.io/klondike-solitaire) |
 | Solitaire 3D | free | [siamand on itch.io](https://siamand.itch.io/solitaire-3d) |
+| Solitaire Classic | free | [Jayalakshmi Annamalai on itch.io](https://jayaann.itch.io/solitaire-classic) |
 | Solitaire Lib | MIT | [zzymyn/SolitaireLib](https://github.com/zzymyn/SolitaireLib) |
 | Solitaire Project | free | [binarynonsense on itch.io](https://binarynonsense.itch.io/solitaire) |
 | Solitaire Sweeper | free | [kloonigames on itch.io](https://kloonigames.itch.io/solitairesweeper) |
@@ -2930,6 +3065,7 @@ Games: 3574.
 | SPACEWAR ALMOST FROM SCRATCH | GPL-3.0-only | [luxedo/spacewar-almost-from-scratch](https://github.com/luxedo/spacewar-almost-from-scratch) |
 | Spacewrecked | MIT | [js13kGames/spacewrecked](https://github.com/js13kGames/spacewrecked) |
 | Spacing Guild | GPL-3.0-only | [js13kGames/spacing-guild](https://github.com/js13kGames/spacing-guild) |
+| Spades: Game of Gods | free | [nigmaticsound on itch.io](https://nigmaticsound.itch.io/game-of-gods) |
 | Spare Me | MIT | [js13kGames/spare-me](https://github.com/js13kGames/spare-me) |
 | Spatial Poker | MIT | [js13kGames/spatial-poker](https://github.com/js13kGames/spatial-poker) |
 | Special Order | free | [bun_tired on itch.io](https://bun-tired.itch.io/special-order) |
@@ -3001,6 +3137,7 @@ Games: 3574.
 | Storm of Chaos | GPL-3.0-only | [foumart/JS.13kGames.2018_StormOfChaos](https://github.com/foumart/JS.13kGames.2018_StormOfChaos) |
 | Storm of the Chaos Bane | GPL-3.0-only | [js13kGames/storm-of-the-chaos-bane](https://github.com/js13kGames/storm-of-the-chaos-bane) |
 | Storm Passage | MIT | [heldeneye/storm-passage](https://github.com/heldeneye/storm-passage) |
+| Stormgrid | free | [Rogedeen on itch.io](https://rogedeen.itch.io/stormgrid) |
 | Strainworks | MIT | [AlexAgo83/strainworks](https://github.com/AlexAgo83/strainworks) |
 | Stranded | free | [Pierre Vandermaesen on itch.io](https://pierre-vandermaesen.itch.io/stranded) |
 | Stranger Things Jump | MIT | [lzaquine/Stranger-Things-Jump-The-Game](https://github.com/lzaquine/Stranger-Things-Jump-The-Game) |
@@ -3051,6 +3188,7 @@ Games: 3574.
 | Suroi | GPL-3.0-only | [HasangerGames/suroi](https://github.com/HasangerGames/suroi) |
 | Surviving The Elements | MIT | [js13kGames/surviving-the-elements](https://github.com/js13kGames/surviving-the-elements) |
 | Survivors | MIT | [superman2211/survivors](https://github.com/superman2211/survivors) |
+| Sushiitaire!! | free | [DiyankaDee on itch.io](https://diyankadee.itch.io/sushiitaire) |
 | Sussy Bird | MIT | [AmanRai8/sussy_bird](https://github.com/AmanRai8/sussy_bird) |
 | Suupaa Yunikoon | MIT | [js13kGames/suupaa-yunikoon](https://github.com/js13kGames/suupaa-yunikoon) |
 | Svrljig Auto Theft | MIT | [comanjoni/svrljig-auto-theft](https://github.com/comanjoni/svrljig-auto-theft) |
@@ -3075,6 +3213,7 @@ Games: 3574.
 | T5c | MIT | [orion3dgames/t5c](https://github.com/orion3dgames/t5c) |
 | Taba | AGPL-3.0-only | [awf-cpu/taba](https://github.com/awf-cpu/taba) |
 | TableTennis | MIT | [sgrprmnk/tableTennis](https://github.com/sgrprmnk/tableTennis) |
+| Tabletop Tumble | free | [Twenmod on itch.io](https://twenmod.itch.io/tabletop-tumble) |
 | Tabulakas: The Roguelike Clicker | free | [skur-developer on itch.io](https://skur-developer.itch.io/tabulakas-the-roguelike-clicker) |
 | Taco Clicker | free | [tacoclicker on itch.io](https://tacoclicker.itch.io/taco-clicker) |
 | Tail Eater | Apache-2.0 | [szunami/taileater](https://github.com/szunami/taileater) |
@@ -3113,6 +3252,7 @@ Games: 3574.
 | Tessel | GPL-3.0-or-later | [gvtulder/tessel](https://github.com/gvtulder/tessel) |
 | Test Fire: Armor Penetration Sim | free | [matthewz80 on itch.io](https://matthewz80.itch.io/test-fire) |
 | tether! | MIT | [rayhanadev/tether](https://github.com/rayhanadev/tether) |
+| Texan Chess | free | [Ryan Pratt on itch.io](https://rerric.itch.io/texan-chess) |
 | Texas Hold'em | MIT | [aaronrs2002/texas-holdem](https://github.com/aaronrs2002/texas-holdem) |
 | Texas Hold'em Poker | free | [cold45 on itch.io](https://cold45.itch.io/texas-holdem-poker) |
 | Texas Lane'em Poker | free | [Arnold Rauers on itch.io](https://tinytouchtales.itch.io/texas-lanes-poker) |
@@ -3150,6 +3290,7 @@ Games: 3574.
 | The Forest | MIT | [streetalchemist/JS13K2017-The-Forest](https://github.com/streetalchemist/JS13K2017-The-Forest) |
 | The Forest's End | free | [sephazon on itch.io](https://sephazon.itch.io/the-forests-end) |
 | The Game Dev Tree | free | [The Paper Pilot on itch.io](https://thepaperpilot.itch.io/the-game-dev-tree) |
+| The Game of Nemoroth | free | [azgoroth on itch.io](https://azgoroth.itch.io/nemoroth) |
 | The Golden Caravan | free | [Bigfoot Gaming on itch.io](https://huevoquilmes.itch.io/the-golden-caravan) |
 | The Great Escape | ISC | [700HelpGroup/TheGreatEscape](https://github.com/700HelpGroup/TheGreatEscape) |
 | The Great Machine | free | [GrimlessBBS on itch.io](https://grimlessbbs.itch.io/the-great-machine) |
@@ -3175,6 +3316,7 @@ Games: 3574.
 | The Matr13k | ISC | [agar3s/js13k2018](https://github.com/agar3s/js13k2018) |
 | The Melon Man | MIT | [who-is-apo/The-Melon-Man](https://github.com/who-is-apo/The-Melon-Man) |
 | The Midnight Bakery | free | [dreamingamaris on itch.io](https://dreamingamaris.itch.io/the-midnight-bakery) |
+| The Minoan Labyrinth | free | [Feufochmar on itch.io](https://feufochmar.itch.io/the-minoan-labyrinth) |
 | The Mongol Horde | MIT | [reece-bennett/js13k2023](https://github.com/reece-bennett/js13k2023) |
 | The Multiverse | free | [bruceskii on itch.io](https://bruceskii.itch.io/the-multiverse) |
 | The Mysterious Island: Castaways | free | [D.B. Waldtier on itch.io](https://waldtier.itch.io/mysterious-island-castaways) |
@@ -3209,6 +3351,7 @@ Games: 3574.
 | The Weather Inside | MIT | [BernieTv/The-Weather-Inside](https://github.com/BernieTv/The-Weather-Inside) |
 | The Whale of Ogre Street | free | [MamaParty on itch.io](https://mamaparty.itch.io/the-whale-of-ogre-street) |
 | The Wilds | MIT | [CptNope/Survival-Game](https://github.com/CptNope/Survival-Game) |
+| The Wolf Beyond the Table | free | [Joey the chubby fox on itch.io](https://joeychubbyfox.itch.io/the-wolf-beyond-the-table) |
 | The Zen of Hangman | MIT | [michaelkolesidis/the-zen-of-hangman](https://github.com/michaelkolesidis/the-zen-of-hangman) |
 | the-cat-jumper | Apache-2.0 | [js13kGames/the-cat-jumper](https://github.com/js13kGames/the-cat-jumper) |
 | the-unavoidable | MIT | [js13kGames/the-unavoidable](https://github.com/js13kGames/the-unavoidable) |
@@ -3238,15 +3381,18 @@ Games: 3574.
 | Threes! AI | GPL-3.0-only | [halfrost/threes-ai](https://github.com/halfrost/threes-ai) |
 | Threetapheroes | ISC | [alessiocali/threetapheroes](https://github.com/alessiocali/threetapheroes) |
 | Through the Ages | MIT | [jwlodek/Through-The-Ages](https://github.com/jwlodek/Through-The-Ages) |
+| Tianhu: Mahjong Roguelike | free | [playdog-dev on itch.io](https://playdog-dev.itch.io/tianhu) |
 | Tiao | AGPL-3.0-only | [trebeljahr/tiao](https://github.com/trebeljahr/tiao) |
 | Tic Tac Toe | MIT | [TbhVishal/Modern-Tic-Tac-Toe-WebGame](https://github.com/TbhVishal/Modern-Tic-Tac-Toe-WebGame) |
 | Tic Tac Toe Game | CC0-1.0 | [girishlade111/Tic-Tac-Toe-game](https://github.com/girishlade111/Tic-Tac-Toe-game) |
 | Tic Tac Woe | MIT | [lynchbyte/js13k_Death](https://github.com/lynchbyte/js13k_Death) |
 | TicTAKO | free | [Salty_Pizza on itch.io](https://salty-pizza.itch.io/tictako) |
 | Tide of the Templars | MIT | [js13kGames/tide-of-the-templars](https://github.com/js13kGames/tide-of-the-templars) |
+| Tide Voyage | free | [archemo on itch.io](https://archemo.itch.io/tide-voyage) |
 | Tideline | MIT | [bridge-mind/tideline](https://github.com/bridge-mind/tideline) |
 | Tidemote | GPL-3.0-only | [thallada/tidemote](https://github.com/thallada/tidemote) |
 | Tiger | MIT | [rahulatrkm/tiger](https://github.com/rahulatrkm/tiger) |
+| Tile match | free | [Daniel on itch.io](https://daniel-pham.itch.io/tile-match) |
 | Tiles Puzzle | MIT | [OMerkel/tiles_puzzle](https://github.com/OMerkel/tiles_puzzle) |
 | tilesCollector | MIT | [dhmmasson/tilesCollector](https://github.com/dhmmasson/tilesCollector) |
 | Tim E Scape | GPL-3.0-only | [BitBrigade/Tim-E-Scape](https://github.com/BitBrigade/Tim-E-Scape) |
@@ -3265,11 +3411,13 @@ Games: 3574.
 | tiny-ink | MIT | [kpdzhnv/LD-56](https://github.com/kpdzhnv/LD-56) |
 | Tinydefence2 | GPL-3.0-only | [Milchreis/tinydefence2](https://github.com/Milchreis/tinydefence2) |
 | Tir | MIT | [js13kGames/tir](https://github.com/js13kGames/tir) |
+| To the Far East | free | [moranthug on itch.io](https://moranthug.itch.io/ttfe) |
 | ToadallyAwesome | CC0-1.0 | [JeremyMorgan/ToadallyAwesome](https://github.com/JeremyMorgan/ToadallyAwesome) |
 | Toasty | MIT | [JRJurman/love2d-toasty](https://github.com/JRJurman/love2d-toasty) |
 | Together Again | ISC | [ashbhir/js13kgames-2018](https://github.com/ashbhir/js13kgames-2018) |
 | Token Survivors | MIT | [JJDBT/token-survivors](https://github.com/JJDBT/token-survivors) |
 | Tokken | MIT | [lexdoudkin/tokken](https://github.com/lexdoudkin/tokken) |
+| TOM8-0 | free | [heinzdbv on itch.io](https://heinzdbv.itch.io/tom8-0) |
 | Tombstone Tactics | free | [Robin Field on itch.io](https://robinfield.itch.io/tombstone-tactics) |
 | Too Many Pigeons! | free | [okhhen on itch.io](https://okhhen.itch.io/too-many-pigeons) |
 | Toontown Anywhere | BSD-3-Clause | [lPuffyy/toontown-anywhere](https://github.com/lPuffyy/toontown-anywhere) |
@@ -3280,6 +3428,7 @@ Games: 3574.
 | Tornado Simulator | MIT | [oryn-dev/babylonjs-tornado-simulator](https://github.com/oryn-dev/babylonjs-tornado-simulator) |
 | TOSIOS | MIT | [halftheopposite/TOSIOS](https://github.com/halftheopposite/TOSIOS) |
 | Toss Office | free | [Ravenous Den on itch.io](https://ravenous-den.itch.io/toss-office) |
+| Totally Normal Poker | free | [mr-misfire on itch.io](https://mr-misfire.itch.io/totallynormalpoker) |
 | Totamon. Evolution Clicker | free | [brian-miller on itch.io](https://brian-miller.itch.io/totamon-evolution-clicker) |
 | Totes Signal | GPL-2.0-only | [nebulausername/totes-signal](https://github.com/nebulausername/totes-signal) |
 | Touch Grass Simulator | free | [quwhack on itch.io](https://quwhack.itch.io/touch-grass-simulator) |
@@ -3298,6 +3447,7 @@ Games: 3574.
 | train tilt | MIT | [mrjoshuamclean/train-tilt](https://github.com/mrjoshuamclean/train-tilt) |
 | Trapped | MIT | [starzonmyarmz/trapped](https://github.com/starzonmyarmz/trapped) |
 | Trappy Pixel | free | [agent4125 on itch.io](https://agent4125.itch.io/trappypixel) |
+| Trash Cards | free | [werewolf2188 on itch.io](https://werewolf2188.itch.io/trash-cards) |
 | trashmageddon: RECYCLED | free | [Sensei Xiongmao on itch.io](https://sensei-xiongmao.itch.io/trashmageddon-recycled) |
 | Traveler of the Light | MIT | [pamisu-m/traveler-of-the-light](https://github.com/pamisu-m/traveler-of-the-light) |
 | Treasure Crabs | free | [barribob on itch.io](https://barribob.itch.io/treasure-crabs) |
@@ -3315,6 +3465,7 @@ Games: 3574.
 | Trimps | GPL-2.0-only | [Trimps/Trimps.github.io](https://github.com/Trimps/Trimps.github.io) |
 | Triskai Deka Phobia Card Game | MIT | [js13kGames/triskai-deka-phobia-card-game](https://github.com/js13kGames/triskai-deka-phobia-card-game) |
 | Triskatopia | MIT | [js13kGames/triskatopia](https://github.com/js13kGames/triskatopia) |
+| Triverse | free | [atavismus on itch.io](https://atavismus.itch.io/triverse) |
 | Troposphere | MIT | [js13kGames/troposphere](https://github.com/js13kGames/troposphere) |
 | Truco Argentino | MIT | [marianogappa/truco](https://github.com/marianogappa/truco) |
 | Truffle Wizard | free | [timknauf on itch.io](https://timknauf.itch.io/truffle-wizard) |
@@ -3325,6 +3476,7 @@ Games: 3574.
 | Tu95 Bear | MIT | [harrisbasra/tu95-bear](https://github.com/harrisbasra/tu95-bear) |
 | Tube Masters | MIT | [js13kGames/tube-masters](https://github.com/js13kGames/tube-masters) |
 | Tunnel Trouble | Unlicense | [jesuslovestyler/Tunnel-trouble](https://github.com/jesuslovestyler/Tunnel-trouble) |
+| Turbo Deck | free | [DRS on itch.io](https://kozarto.itch.io/turbo-deck) |
 | Turbo Kart Rally | MIT | [bridge-mind/turbo-kart-rally](https://github.com/bridge-mind/turbo-kart-rally) |
 | Turbo Rallye Clicker 4000 | free | [sticmac on itch.io](https://sticmac.itch.io/turbo-rallye-clicker-4000) |
 | Turf War: Taipei | MIT | [madeyexz/turfwar](https://github.com/madeyexz/turfwar) |
@@ -3353,6 +3505,7 @@ Games: 3574.
 | Un-Stabled | MIT | [hammerfrenzy/Un-Stabled](https://github.com/hammerfrenzy/Un-Stabled) |
 | Unangband | GPL-2.0-only | [DGoldDragon28/Unangband](https://github.com/DGoldDragon28/Unangband) |
 | Unbox Super Card | free | [AltheaGames on itch.io](https://altheagames.itch.io/unbox-super-card) |
+| Undead Pairs | free | [timsamoff on itch.io](https://timsamoff.itch.io/up) |
 | Under the Crypt | GPL-3.0-only | [js13kGames/under-the-crypt](https://github.com/js13kGames/under-the-crypt) |
 | Undercover | MIT | [MASJV/undercover-game](https://github.com/MASJV/undercover-game) |
 | UNDERRUN | ISC | [phoboslab/underrun](https://github.com/phoboslab/underrun) |
@@ -3399,6 +3552,7 @@ Games: 3574.
 | Velia | MIT | [lucid-lake/velia](https://github.com/lucid-lake/velia) |
 | Velocity | MIT | [Faris-IT/velocity-game](https://github.com/Faris-IT/velocity-game) |
 | Velocity.io — Browser FPS | MIT | [kamalesh404/velocity.io](https://github.com/kamalesh404/velocity.io) |
+| VELVET 21 | free | [cestbon on itch.io](https://cestbon.itch.io/velvet21) |
 | Vendredi | GPL-3.0-only | [js13kGames/vendredi](https://github.com/js13kGames/vendredi) |
 | Verloren | MIT | [ecj2/verloren](https://github.com/ecj2/verloren) |
 | Very Simple Tetris | MIT | [NickScherbakov/very-simple-tetris-created-by-Copilot](https://github.com/NickScherbakov/very-simple-tetris-created-by-Copilot) |
@@ -3429,6 +3583,7 @@ Games: 3574.
 | Vr Oi Simulator | MIT | [sun2snow/vr-oi-simulator](https://github.com/sun2snow/vr-oi-simulator) |
 | Vue Hextris | MIT | [pengfeiw/vue-hextris](https://github.com/pengfeiw/vue-hextris) |
 | Wahoo | GPL-3.0-or-later | [RobLoach/wahoo](https://github.com/RobLoach/wahoo) |
+| Wai Lab Poker MTT Trainer | free | [wailab on itch.io](https://wailab.itch.io/wailab-poker-mtt-trainer) |
 | Waifu Card Collector | free | [VanouSTUDIO on itch.io](https://vanoustudio.itch.io/waifucardcollector) |
 | Wake the Cat | ISC | [ElementalSystems/WakeTheCat](https://github.com/ElementalSystems/WakeTheCat) |
 | Wall Go | MIT | [schaoss/wall-go](https://github.com/schaoss/wall-go) |
@@ -3479,6 +3634,7 @@ Games: 3574.
 | Whistleblower | MIT | [js13kGames/whistleblower](https://github.com/js13kGames/whistleblower) |
 | Who Let The Cows Out | Apache-2.0 | [Omlahid/who-let-the-cows-out](https://github.com/Omlahid/who-let-the-cows-out) |
 | Who Would You Choose | MIT | [js13kGames/who-would-you-choose](https://github.com/js13kGames/who-would-you-choose) |
+| Who's the best Tic-Tac-Toe AI? | free | [droqen on itch.io](https://droqen.itch.io/wtbtttai) |
 | Why have I googled it up? | free | [IDLE BUM on itch.io](https://idlebum.itch.io/why-have-i-googled-it-up) |
 | Wicked Plague | free | [Locus-motion on itch.io](https://locus-motion.itch.io/wicked-plague) |
 | Wickfall | MIT | [ShibaInu0817/wickfall](https://github.com/ShibaInu0817/wickfall) |
@@ -3488,6 +3644,7 @@ Games: 3574.
 | Wild Seas | free | [maxxiwise on itch.io](https://maxxiwise.itch.io/wild-seas) |
 | Wild West Poker | free | [IriGames on itch.io](https://irigames.itch.io/wild-west-poker) |
 | WildMaid | free | [thiori on itch.io](https://thiori.itch.io/wildmaid) |
+| Willowmere Hollow Poker! | free | [im1t8 on itch.io](https://im1t8.itch.io/willowmere-hollow-poker) |
 | Wind Rider | MIT | [js13kGames/wind-rider](https://github.com/js13kGames/wind-rider) |
 | Windsurf Simulator | MIT | [viachm/windsurf-simulator](https://github.com/viachm/windsurf-simulator) |
 | WinWin | MIT | [js13kGames/winwin](https://github.com/js13kGames/winwin) |
@@ -3499,12 +3656,14 @@ Games: 3574.
 | Wobble Beach | MIT | [l4ci/wobble-beach](https://github.com/l4ci/wobble-beach) |
 | Wolf And Sheep | MIT | [js13kGames/wolf-and-sheep](https://github.com/js13kGames/wolf-and-sheep) |
 | Wolfenstein 3D | GPL-2.0-only | [midzer/wolf4sdl](https://github.com/midzer/wolf4sdl) |
+| Wonder Atelier | free | [Robin Noah on itch.io](https://robinnoah.itch.io/wonder-atelier) |
 | wonder-wanderer-3 | AGPL-3.0-only | [js13kGames/wonder-wanderer-3](https://github.com/js13kGames/wonder-wanderer-3) |
 | Wonderflower | free | [squiggythings on itch.io](https://squiggythings.itch.io/wonderflower) |
 | Wonderfulness Is Mandatory | MIT | [js13kGames/wonderfulness-is-mandatory](https://github.com/js13kGames/wonderfulness-is-mandatory) |
 | Woom | GPL-2.0-only | [js13kGames/woom](https://github.com/js13kGames/woom) |
 | wor | MIT | [zacharymarshal/wor](https://github.com/zacharymarshal/wor) |
 | Word Code Breaker | MIT | [OMerkel/word_code_breaker](https://github.com/OMerkel/word_code_breaker) |
+| Word Pyramid | free | [kloonigames on itch.io](https://kloonigames.itch.io/wordpyramid) |
 | Word Salad | GPL-3.0-only | [traceypooh/word-salad](https://github.com/traceypooh/word-salad) |
 | Word Strike | MIT | [nn0z/Word-Strike](https://github.com/nn0z/Word-Strike) |
 | Word Target | MIT | [NARUDESIGNS/word-target](https://github.com/NARUDESIGNS/word-target) |
@@ -3526,6 +3685,8 @@ Games: 3574.
 | Wwyd Livive Net | MIT | [jpeckenpaugh/wwyd-livive-net](https://github.com/jpeckenpaugh/wwyd-livive-net) |
 | Xiicur Surviivors | GPL-3.0-only | [js13kGames/xiicur-surviivors](https://github.com/js13kGames/xiicur-surviivors) |
 | Xiiivious | MIT | [beeglebug/js13k-21](https://github.com/beeglebug/js13k-21) |
+| Xingzuo Temple Deckbuilder v0.8 (Jam ver) | free | [Aru on itch.io](https://arusoft.itch.io/xingzuo-temple-deckbuilder) |
+| Xingzuo Temple Roguelike Deckbuilder v0.91 | free | [Aru on itch.io](https://arusoft.itch.io/xingzuo-temple-roguelike-deckbuilder) |
 | Xiu Xian Game | AGPL-3.0-only | [onblog/xiu-xian-game](https://github.com/onblog/xiu-xian-game) |
 | Xnaja | MIT | [ravenastar-js/xnaja](https://github.com/ravenastar-js/xnaja) |
 | Xonix JS | MIT | [michelebucelli/xonix-js](https://github.com/michelebucelli/xonix-js) |
@@ -3540,8 +3701,10 @@ Games: 3574.
 | Yet Another Doom Clone | GPL-3.0-only | [js13kGames/yet-another-doom-clone](https://github.com/js13kGames/yet-another-doom-clone) |
 | Yet Another Idle RPG | MIT | [miktaew/yet-another-idle-rpg](https://github.com/miktaew/yet-another-idle-rpg) |
 | Yet Another MOBA | MIT | [carlini/js13k2021-yet-another-moba](https://github.com/carlini/js13k2021-yet-another-moba) |
+| YGO80 | free | [draovar on itch.io](https://draovar.itch.io/ygo80) |
 | Yip Yap! You're a Kobold Now | free | [lucidadragon on itch.io](https://lucidadragon.itch.io/youreakoboldnow) |
 | YKnytt | MIT | [youkaicountry/yknytt](https://github.com/youkaicountry/yknytt) |
+| Yoifuda | free | [andante-liberal on itch.io](https://andante-liberal.itch.io/yoifuda) |
 | Yokai Idle | free | [ottotsuma on itch.io](https://ottotsuma.itch.io/yokaiidle) |
 | you are a writer | free | [thewriterwins on itch.io](https://thewriterwins.itch.io/you-are-a-writer) |
 | You are likely to be eaten by a grue | MIT | [TenaciousSlug/yaltbebag](https://github.com/TenaciousSlug/yaltbebag) |

@@ -40,6 +40,34 @@ games, because the pool is mostly engines and demos. The 1.6.0 sources start
 where the games are. The js13kGames organisation alone holds more than 2,600
 entries, and a jam entry is a game by definition.
 
+## `rescue.mjs` — second picture path for hard designed tiles
+
+When the main `capture --upgrade` pass keeps refusing a designed tile, this
+script tries a different method per site. Every method keeps the same bar:
+the picture must show the game, not a menu, not a logo, not a loading screen;
+the same frame checks are applied (blank, motion, frame score, late start
+control). The browser methods keep the same capture rules: 40 s page cap with
+the page-only hang rule, a fresh browser after 20 pages, and a 35-minute
+clean stop. The methods, one line each:
+
+| Method | One line |
+| --- | --- |
+| `--method=wait` | Open the game's own direct play URL (the itch frame build for itch.io), wait longer and do not click: frames at 8, 12, 16 and 20 s, best frame by the existing frame score; if the page screenshot is blank but the canvas drew (headless WebGL), the canvas image is read for the same checks. |
+| `--method=click-centre` | One click in the middle of the canvas or frame, frames at 3, 8 and 15 s, keep the best frame by the existing frame score; the middle must change after the click. |
+| `--method=click-play` | The same single click at the usual Play button position (a visible Play/Start control, else lower centre), frames at 3, 8 and 15 s. |
+| `--method=raw` | For GitHub-hosted games: open the raw page path (`index.html`) directly, or the Pages index / a raw render of `index.html` when the play URL is a repo URL; same wait checks. |
+| `--method=gallery` | For itch.io cards whose live capture keeps failing: read the game page's own screenshot gallery, take the first image that passes the play-field checks (not a logo, banner, menu or loading screen), downscale it to 880x495 WebP, and mark the screen row `page image, itch page gallery, <genre>` with `source: itch-page-screenshot` so it is known as a page image, not a live capture. |
+
+`--slice=i/n` splits the cards for two processes, `--site=js13k,itch,...`
+keeps to one site, `--minutes=35` stops cleanly, `--relaxed` adds a second,
+visually reviewed pass for galleries that failed the strict checks, and
+`--retryNoGallery` / `--retryWeak` ask a throttled page or a failed gallery
+once more. `merge` applies any unapplied keep to `data/screens.json` and
+writes the combined log to `out/rescue-progress.json`. A visual review of the
+kept gallery pictures is part of the pass: menus, logos, title cards and
+banners are reverted with the same tooling and the gallery tries the next
+image.
+
 ## `harvest-itch.mjs` — the fifth source
 
 itch.io states what a page is, so the walk trusts the page and checks it twice:
