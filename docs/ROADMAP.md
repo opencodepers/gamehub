@@ -38,7 +38,7 @@ passed the gate and were not walked in this run.
 | itch.io HTML5, 38-minute walk | 96 kept | 96 | 70 | 70 on the turn (210 itch entries with the earlier gated pool) |
 | GitHub extra topics, phrases and jam years | 2,101 rows | 1,323 | 33 | 20 |
 | js13kGames archive by year (`merge-js13k.mjs`) | 388 rows | 140 | 77 | 8 |
-| GitHub older gate-pass pool | — | — | — | 61 |
+| GitHub older gate-pass pool | — | — | — | 62 |
 
 300 entries joined and 5 dead links were removed: 2,709 to 3,005. By genre:
 Action +168, Idle +51, RPG +23, Simulation +15, Puzzle +15, Strategy +10,
