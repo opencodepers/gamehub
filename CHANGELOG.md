@@ -5,6 +5,92 @@ All notable changes to GameHub are recorded here.
 The format is from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.24.0] - 2026-12-15
+
+**168 new entries took the catalogue to 3,574, and 83 designed cards got a
+real picture. The gate and the picture rules did not change.** Live at
+<https://opencodepers.github.io/gamehub/>. The release carries
+`gamehub-v1.24.0-site.zip` and `gamehub-v1.24.0-catalogue.zip`.
+
+### Added
+
+- **168 new entries: 3,406 to 3,574 games (+168, against an aim of 3,500).**
+  By genre: **Idle +66, Board & Cards +61, Action +40, Puzzle +1.**
+  Idle now 360, Board & Cards 270, Simulation 236, Strategy 211.
+  - **itch.io shelf walk, 127 entries.** `harvest-itch.mjs` resumed the same
+    tag lists (deep pages) at one request every 12 seconds; 179 new rows were
+    imported, the gate checked 179 and passed 133, and 127 became entries.
+    The Idle-first walks kept 63 Idle entries. One walk was limited with
+    `--only` to the Board & Cards, Simulation and Strategy shelves and kept
+    70 candidates in 25 minutes; 64 became entries (61 Board & Cards, 3 Idle).
+  - **js13kGames pass pool, 41 entries.** 41 rows that had passed the gate in
+    an earlier run (40 Action, 1 Puzzle) were still unused in the pool and
+    were added with the same `add` step; no new js13k gating was done.
+  - **Sources skipped:** GitHub extra, Ludum Dare, the curated lists and the
+    Archive gave almost nothing in 1.23.0 once their pools were used. The
+    unanswered rows in the cache were checked again (307 rows): 0 passed, so
+    no new walk was run there.
+
+| Batch | Found | Gated | Passed | Entries |
+| --- | ---: | ---: | ---: | ---: |
+| itch.io shelf walks (Idle tags; Board & Cards, Simulation, Strategy with `--only`) | 179 new rows | 179 | 133 | 127 |
+| js13kGames pass pool (gated in earlier runs) | 41 pooled rows | earlier | 41 | 41 |
+| GitHub list, extra and search unanswered rows | 307 rows | 307 | 0 | 0 |
+
+### Picture pass: 83 upgrades, 1,454 designed tiles left
+
+**83 cards got a real picture (aim 400).** Real pictures 2,038 to 2,120. The
+catalogue now has **1,454 designed tiles: 368 menu and 1,086 placeholder**
+(up from 1,368 because 168 new entries entered with their designed tile).
+
+The rules did not change: middle click rule (0.002), frame rule, page-only
+hang rule (40 s page cap, browser kept), fresh browser every 20 pages,
+35-minute clean stop.
+
+The 775-page upgrade queue was resumed from
+`tools/ingest/out/capture-progress.json` and not rebuilt. Two processes (each
+with 2 pages) ran 35-minute windows on disjoint hash slices (`--shard=i/n`, a
+queue-selection option; no rule change). `--reverse` and `--fresh` (only rows
+that never had a browser pass) were added to choose which slice is tried
+first. A second-pass helper added 408 `upgrade2:` rows for designed cards that
+had no queue row yet; those rows never become entries, they only let the
+browser try the card again.
+
+Why the aim was missed: the queued pages were the hard tail. The first full
+window kept 15 and 24 cards in 365 and 333 pages; the last window read 151
+and 169 pages, kept 5 and 2, closed 66 and 57 hangs with the browser kept,
+replaced 0 browsers and restarted 15 and 9 times. Most refusals were "the
+middle did not change after a click", "no canvas on the page" and "page hung
+twice". **736 queued rows are left** (261 original rows, 161 first-pass rows,
+314 second-pass rows; 734 unique cards), resumable from the same progress
+file.
+
+### Link check result
+
+`npm run check:links`: **3,574 checked, 3,397 live to curl, 177 not answered
+by curl (169 itch.io, 8 other).** The 177 were opened again one at a time in a
+real browser with the retry logic kept: GET retry, the slower second pass and
+`BROWSER_ONLY` notes. **174 loaded with 200 and a play field**, so they are
+live. **3 could not be confirmed**: `dunkman`, `gh-space-shooter` and
+`inflation-stress-reduction` crash the headless browser on load. **No
+confirmed dead link; nothing removed.** `data/links.json` records 3,574
+total, 3,574 live, 0 dead, and the unconfirmed list with its reasons is in
+`tools/check/out/links-report.json`.
+
+The **34 unconfirmed rows from 1.23.0 were tried once more** (22 WebGL
+crashes, 10 rate-limited, 2 waking services): 9 now loaded 200 in the
+browser, 23 more answer 200 to curl now, and 2 (`gh-space-shooter`,
+`inflation-stress-reduction`) still crash the headless browser.
+
+### Changed
+
+- `bulk.mjs capture`: `--shard=i/n` splits the upgrade queue into fixed
+  slices and `--fresh` keeps to rows that never had a browser pass. Queue
+  selection only; the click, frame, hang, 20-page restart and 35-minute stop
+  rules are untouched.
+- README, ROADMAP, REPO-MAP, CREDITS, the test floors (3,500 games, 2,120
+  real pictures) and the progress files updated.
+
 ## [1.23.0] - 2026-12-15
 
 **401 new entries took the catalogue to 3,406, and 167 designed cards got a

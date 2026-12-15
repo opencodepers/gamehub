@@ -1353,6 +1353,10 @@ async function capture() {
   const source = arg('source', '');
   // --upgrade: spend the browser on cards that still show the designed tile.
   const upgrade = flag('upgrade');
+  // --fresh keeps the upgrade pass to rows that never had a browser pass
+  // (the original catalogue rows, not the second-pass rows). The rules are
+  // the same; this only chooses which cards are tried first.
+  const fresh = flag('fresh');
     // A clean stop after 35 minutes unless the run asks for another limit, so a
   // turn always ends with its work saved. --minutes=0 runs with no limit.
   const minutes = Number(arg('minutes', '35'));
@@ -1407,6 +1411,7 @@ async function capture() {
     ? Object.values(cache.repos)
         .filter((row) => row.gate?.status === 'pass' && row.capture?.status !== 'keep')
         .filter((row) => !progress.rows[row.repo])
+        .filter((row) => !fresh || !row.upgradeOnly)
         .filter((row) => {
           const slug = row.capture?.slug ?? slugOf(row);
           const screen = screenBySlug.get(slug);
@@ -1424,6 +1429,24 @@ async function capture() {
         })
         .slice(0, limit || undefined)
     : null;
+  // --shard=i/n keeps only the upgrade rows whose key hashes to slice i of n.
+  // The split is fixed per row, so several browser passes can work the same
+  // queue at once without repeating a page. The capture rules are unchanged.
+  const shardArg = arg('shard', '');
+  if (upgradeTodo && shardArg) {
+    const [index, count] = shardArg.split('/').map(Number);
+    if (Number.isInteger(index) && Number.isInteger(count) && count > 0 && index >= 0 && index < count) {
+      const hashOf = (text) => {
+        let hash = 2166136261;
+        for (let i = 0; i < text.length; i += 1) {
+          hash ^= text.charCodeAt(i);
+          hash = Math.imul(hash, 16777619);
+        }
+        return hash >>> 0;
+      };
+      upgradeTodo.splice(0, upgradeTodo.length, ...upgradeTodo.filter((row) => hashOf(row.repo) % count === index));
+    }
+  }
   const todo =
     upgradeTodo ??
     Object.values(cache.repos)

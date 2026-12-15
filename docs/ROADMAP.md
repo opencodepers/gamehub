@@ -3,6 +3,51 @@
 What the catalogue needs next, in the order that gives the most honest games for
 the least time.
 
+## Where the new games came from (1.24.0)
+
+| Batch | Found | Gated | Passed | Entries |
+| --- | ---: | ---: | ---: | ---: |
+| itch.io shelf walks (Idle tags; Board & Cards, Simulation, Strategy with `--only`) | 179 new rows | 179 | 133 | 127 |
+| js13kGames pass pool (gated in earlier runs) | 41 pooled rows | earlier | 41 | 41 |
+| GitHub list, extra and search unanswered rows | 307 rows | 307 | 0 | 0 |
+
+168 entries joined: 3,406 to 3,574. By genre: Idle +66, Board & Cards +61,
+Action +40, Puzzle +1. Idle 360, Board & Cards 270, Simulation 236,
+Strategy 211. The targeted shelf walk had the best yield: 70 kept candidates
+in 25 minutes, 64 entries. The GitHub extra, Ludum Dare, list and Archive
+pools were skipped because they gave almost nothing in 1.23.0, and every
+unanswered row in the cache failed the gate (0 passed).
+What is left: the itch tag lists are deep (34 pages per list) and
+`harvest-itch.mjs` resumes at the same page; extra, list, search and js13k
+have no unanswered rows that pass the gate.
+
+## The picture pass (1.24.0)
+
+Rules unchanged: middle click rule (0.002), frame rule, page-only hang rule
+(40 s page cap, browser kept), fresh browser every 20 pages, 35-minute clean
+stop.
+
+83 designed cards got a real picture (aim 400). Real pictures 2,038 to 2,120;
+designed tiles 1,454 (368 menu, 1,086 placeholder), up because 168 new
+entries entered with their designed tile. The 775-page queue was resumed from
+its progress file and not rebuilt.
+
+Why the aim was missed: the queue is the hard tail after 1.23.0's 167
+upgrades. Two processes of 2 pages read the queue on disjoint hash slices
+(`--shard=i/n`), newest first (`--reverse`) and original rows first
+(`--fresh`). The first 35-minute window kept 15 and 24 cards in 365 and 333
+pages. The last window read 151 and 169 pages, kept 5 and 2, closed 66 and 57
+hangs with the browser kept, replaced 0 browsers and restarted 15 and 9
+times. Most refusals were "the middle did not change after a click", "no
+canvas on the page" and "page hung twice". A second-pass helper gave the
+remaining designed cards 408 `upgrade2:` rows (never entries) to try again;
+314 of those rows are still queued.
+
+Next: resume the 736-row queue (734 cards) with `capture --upgrade
+--shard=0/2 --fresh` and `--shard=1/2 --fresh`. The 368 menu cards have been
+refused under the click and frame rules and stay refused until a rule
+changes.
+
 ## Where the new games came from (1.23.0)
 
 | Batch | Found | Gated | Passed | Entries |

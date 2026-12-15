@@ -6,10 +6,10 @@ Where everything lives, what each script does, and how one game gets from a sour
 
 | What | Where | Notes |
 | --- | --- | --- |
-| The catalogue | `data/games.json` | One object per game: 3,406 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
+| The catalogue | `data/games.json` | One object per game: 3,574 of them. An itch.io or Archive entry carries an `author` field and its page URL in `repo`; `outsite` marks a page that refuses framing. The single source of truth for the app and the sitemap. |
 | Card review | `data/screens.json` | One row per game: `status` (`ok`, `recaptured`, `placeholder`, `menu`) and a `reason`. |
 | Collections and links | `data/collections.json`, `data/links.json` | 11 rules over the data, and the last result of `tools/check/links.mjs`. |
-| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 2,038 cards use one. |
+| Pictures | `public/shots/<slug>.webp` | WebP, 880 by 495, quality 84. Served at `/gamehub/shots/<slug>.webp`. 2,120 cards use one. |
 | Pipeline scratch files | `tools/ingest/out/` | `bulk-cache.json` (every repository the bulk pipeline has checked), `bulk-candidates.json`, `candidates-*.json`, `fresh-verified.jsonl`, `audit.jsonl`, `pruned-all.json` and the progress files. |
 | App code | `src/` | `pages/` one file per route, `components/` the cards, rows and bars, `lib/` data reading, filters, search and routing. |
 | Built files | `dist/` | Made by `npm run build`. `sitemap.xml` and `robots.txt` come from `tools/site/build-seo.mjs`. |
@@ -24,7 +24,7 @@ Harvest: find candidate games and write `out/candidates-*.json`.
 
 | Script | What it does |
 | --- | --- |
-| `bulk.mjs` | The current machine: `harvest` asks the GitHub API over 114 topics and 79 keyword phrases, `gate` checks licence, demo URL and that the repository is a game, `capture` opens the play page in a browser and keeps a picture of the play field, `add` writes the entry. One cache, `out/bulk-cache.json`, so a later run only checks what is new. See [the pipeline](#the-bulk-pipeline). |
+| `bulk.mjs` | The current machine: `harvest` asks the GitHub API over 114 topics and 79 keyword phrases, `gate` checks licence, demo URL and that the repository is a game, `capture` opens the play page in a browser and keeps a picture of the play field (`--upgrade` walks the designed cards, with `--shard=i/n`, `--reverse` and `--fresh` choosing which slice and order; the rules are the same), `add` writes the entry. One cache, `out/bulk-cache.json`, so a later run only checks what is new. See [the pipeline](#the-bulk-pipeline). |
 | `harvest.mjs` | Reads GitHub search topics, writes `out/candidates.json`. No token needed. |
 | `harvest-repos.mjs` | Reads more GitHub topics plus two curated lists, keeps repos with a live web build. |
 | `harvest-topics.mjs` | Reads GitHub topics and keeps only repos whose live web build answers. |

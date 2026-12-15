@@ -242,8 +242,8 @@ describe('catalogue', () => {
   // demos, store pages and placeholder jam titles went. Releases 1.1.0 and
   // 1.2.0 added 189 checked games, so the floor is 2,050. This floor only goes
   // down when entries are removed on purpose.
-  it('holds at least 2050 games', () => {
-    expect(games.length).toBeGreaterThanOrEqual(3400);
+  it('holds at least 3500 games', () => {
+    expect(games.length).toBeGreaterThanOrEqual(3500);
   });
 
   it('has no title that reads like a list or a repository handle', () => {
